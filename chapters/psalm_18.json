@@ -1,0 +1,493 @@
+{
+  "book": "Psalm",
+  "chapter": 18,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Cosmic Rescue of God’s Anointed — Birth-Pangs of Death Broken (Acts 2:24), Cherub-Mounted Theophany, Drawn Like Moses From Many Waters & Head of the Gentiles (Rom 15:9): David’s victory song (parallel to 2 Sam 22) functions as a full-scale Messianic blueprint of Christ’s descent into Hades, earth-shaking resurrection deliverance (vv. 4–16), triumph over enemies (vv. 28–42), and enthronement as Head of the Gentiles who confess God’s Name among the nations (vv. 43, 49–50)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "I will love thee, O Lord, my strength.",
+      "highlights": [],
+      "lxx_verse": 2
+    },
+    {
+      "verse": 2,
+      "text": "The Lord is my firm support, and my refuge, and my deliverer; my God is my helper, I will hope in him; [he is] my defender, and the horn of my salvation, and my helper.",
+      "highlights": [],
+      "lxx_verse": 3,
+      "glosses": [
+        {
+          "phrase": "my firm support",
+          "greek": "στερέωμά μου",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT calls God 'my Rock/Cliff' (sela) and 'my Shield' (magen, cf. Gen 15:1); LXX avoids stone-idol confusion by using 'my firmament/support' and 'my defender.'"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "I will call upon the Lord with praises, and I shall be saved from mine enemies.",
+      "highlights": [],
+      "lxx_verse": 4
+    },
+    {
+      "verse": 4,
+      "text": "The pangs of death compassed me, and the torrents of ungodliness troubled me exceedingly.",
+      "highlights": [
+        {
+          "phrase": "The pangs of death compassed me, and the torrents of ungodliness troubled me exceedingly.",
+          "type": "lxx_bridge",
+          "preview": "ὠδῖνες θανάτου (“BIRTH-PANGS OF DEATH”) → Quoted VERBATIM by Peter at Pentecost in Acts 2:24 (“loosing the pangs of death”) to prove Christ’s resurrection from Hades!",
+          "hebrew": "אֲפָפוּנִי חֶבְלֵי־מָוֶת וְנַחֲלֵי בְלִיַּעַל יְבַעֲתוּנִי (chevlei-mavet — “The cords of death encompassed me, and the torrents of Belial/destruction assailed me”)",
+          "lxx_greek": "περιέσχον με ὠδῖνες θανάτου, καὶ χείμαρροι ἀνομίας ἐξετάραξάν με (ōdines thanatou — “The birth-pangs of death encompassed me, and torrents of lawlessness troubled me exceedingly”)",
+          "nt_key": "Acts 2:24; Psalm 116:3; 2 Samuel 22:5–6; Revelation 1:18",
+          "note": "Watch a famous Septuagint pun become an Apostolic cornerstone: Hebrew ch-b-l means either “cords/snares” (MT v. 4) OR “labor-pangs” (reading the same consonants with different vowels). The LXX chose ὠδῖνες θανάτου (“birth-pangs of death,” repeated in v. 5 “pangs of Hades”)—and Peter quoted that EXACT Greek phrase at Pentecost in Acts 2:24 (“having loosed the birth-pangs of death, because it was not possible that He should be held by it”), turning the tomb into a birth canal of resurrection!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ps18_messianic_blueprint"
+        }
+      ],
+      "lxx_verse": 5
+    },
+    {
+      "verse": 5,
+      "text": "The pangs of hell came round about me: the snares of death prevented me.",
+      "highlights": [],
+      "lxx_verse": 6,
+      "glosses": [
+        {
+          "phrase": "The pangs of hell",
+          "greek": "ὠδῖνες ᾅδου",
+          "tag": "NT Link",
+          "tip": "Greek ōdines hadou ('birth-pangs of Hades') — MT reads 'cords of Sheol'; LXX's 'birth-pangs' directly powers Peter's Pentecost sermon in Acts 2:24!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And when I was afflicted I called upon the Lord, and cried to my God: he heard my voice out of his holy temple, and my cry shall enter before him, [even] into his ears.",
+      "highlights": [],
+      "lxx_verse": 7
+    },
+    {
+      "verse": 7,
+      "text": "Then the earth shook and quaked, and the foundations of the mountains were disturbed, and were shaken, because God was angry with them.",
+      "highlights": [
+        {
+          "phrase": "Then the earth shook and quaked, and the foundations of the mountains were disturbed, and were shaken, because God was angry with them.",
+          "type": "typology_clock",
+          "preview": "COSMIC THEOPHANY QUAKE → Echoed at Sinai (Exod 19:18), Calvary (Matt 27:51), Habakkuk 3:6, Joel 2:30–31 & the Day of the Lord (Rev 6:12–14; 16:18)!",
+          "hebrew": "וַתִּגְעַשׁ וַתִּרְעַשׁ הָאָרֶץ וּמוֹסְדֵי הָרִים יִרְגָּזוּ (“Then the earth reeled and rocked, and the foundations of the mountains trembled”)",
+          "lxx_greek": "καὶ ἐσαλεύθη καὶ ἔντρομος ἐγενήθη ἡ γῆ, καὶ τὰ θεμέλια τῶν ὀρέων ἐταράχθησαν καὶ ἐσαλεύθησαν (“And the earth was shaken and trembled, and the foundations of the mountains were troubled and shaken”)",
+          "nt_key": "Habakkuk 3:6; Joel 2:30–31; Matthew 27:51; Revelation 6:12–14; Revelation 16:18",
+          "note": "When the Righteous Sufferer cries out from the jaws of Hades (vv. 4–6), God’s answer out of His heavenly temple shakes creation’s foundations (v. 7) with smoke, fire, and coals (v. 8)—linking David’s deliverance straight to the earth-splitting theophany of Calvary (Matt 27:51) and the final wrath of Habakkuk 3 and Revelation 16!",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ps18_messianic_blueprint"
+        }
+      ],
+      "lxx_verse": 8
+    },
+    {
+      "verse": 8,
+      "text": "There went up a smoke in his wrath, and fire burst into a flame at his presence: coals were kindled at it.",
+      "highlights": [],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 9,
+      "text": "And he bowed the heaven, and came down: and thick darkness was under his feet.",
+      "highlights": [],
+      "lxx_verse": 10
+    },
+    {
+      "verse": 10,
+      "text": "And he mounted on cherubs and flew: he flew on the wings of winds.",
+      "highlights": [
+        {
+          "phrase": "And he mounted on cherubs and flew: he flew on the wings of winds.",
+          "type": "typology_clock",
+          "preview": "THRONE-CHARIOT DESCENT (MERKAVAH) → Exact Cherubim throne-chariot of Ezekiel 1 & 10 and Habakkuk 3:8’s chariots of salvation descending through dark clouds!",
+          "hebrew": "וַיִּרְכַּב עַל־כְּרוּב וַיָּעֹף וַיֵּדֶא עַל־כַּנְפֵי־רוּחַ (“And He rode upon a cherub and flew; He swooped swiftly upon the wings of the wind”)",
+          "lxx_greek": "καὶ ἐπέβη ἐπὶ χερουβιν καὶ ἐπετάσθη, ἐπετάσθη ἐπὶ πτερύγων ἀνέμων (“And He mounted upon cherubim and flew; He flew upon the wings of winds”)",
+          "nt_key": "Ezekiel 1:15–26; Ezekiel 10:18–19; Habakkuk 3:8; Psalm 104:3; Revelation 19:11",
+          "note": "God bows the heavens (v. 9) and rides His living Cherubim throne-chariot (Merkavah) out of His secret dark-cloud pavilion (v. 11)—matching Ezekiel 1’s winged cherubs and Habakkuk 3:8’s “chariots of salvation” riding forth to rescue His Anointed.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ],
+      "lxx_verse": 11
+    },
+    {
+      "verse": 11,
+      "text": "And he made darkness his secret place: round about him was his tabernacle, [even] dark water in the clouds of the air.",
+      "highlights": [],
+      "lxx_verse": 12
+    },
+    {
+      "verse": 12,
+      "text": "At the brightness before him the clouds passed, hail and coals of fire.",
+      "highlights": [],
+      "lxx_verse": 13
+    },
+    {
+      "verse": 13,
+      "text": "The Lord also thundered from heaven, and the Highest uttered his voice.",
+      "highlights": [],
+      "lxx_verse": 14
+    },
+    {
+      "verse": 14,
+      "text": "And he sent forth [his] weapons, and scattered them; and multiplied lightnings, and routed them.",
+      "highlights": [],
+      "lxx_verse": 15
+    },
+    {
+      "verse": 15,
+      "text": "And the springs of waters appeared, and the foundations of the world were exposed, at thy rebuke, O Lord, at the blasting of the breath of thy wrath.",
+      "highlights": [],
+      "lxx_verse": 16,
+      "glosses": [
+        {
+          "phrase": "the foundations of the world were exposed",
+          "greek": "ἀνεκαλύφθη τὰ θεμέλια τῆς οἰκουμένης",
+          "tag": "Greek Nuance",
+          "tip": "Same 'uncovered foundations' apocalyptic imagery as Hab 3:13 and Ezek 13:14 — creation stripped bare before God's wrath."
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "He sent from on high and took me, he drew me to himself out of many waters.",
+      "highlights": [
+        {
+          "phrase": "He sent from on high and took me, he drew me to himself out of many waters.",
+          "type": "lxx_bridge",
+          "preview": "יַמְשֵׁנִי (“HE DREW ME OUT”) — MOSES’ EXACT NAME VERB! → Appears ONLY in Exodus 2:10 (“Moses — drawn from water”) and Ps 18:16 / 2 Sam 22:17; Messiah is the Greater Moses pulled from death & “many waters”!",
+          "hebrew": "יִשְׁלַח מִמָּרוֹם יִקָּחֵנִי יַמְשֵׁנִי מִמַּיִם רַבִּים (yamsheni — “He sent from on high, He took me; He drew me out of many waters”)",
+          "lxx_greek": "ἐξαπέστειλεν ἐξ ὕψους καὶ ἔλαβέν με, προσελάβετό με ἐξ ὑδάτων πολλῶν (“He sent forth from on high and took me; He drew me to Himself out of many waters”)",
+          "nt_key": "Exodus 2:10; 2 Samuel 22:17; Isaiah 12:3; Habakkuk 3:13–15; Revelation 17:15",
+          "note": "A stunning hidden Hebrew gem: the verb מָשָׁה (mashah, “draw out of water”) occurs ONLY TWICE in the entire Old Testament—naming Moses in Exodus 2:10 (“because I drew him out of the water”) and right here in Psalm 18:16 (and its twin 2 Sam 22:17)! God reaches down from heaven to draw His Anointed out of “many waters” (chaos, death, and hostile nations, cf. Rev 17:15)—making Christ the Greater Moses raised up out of the deep!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ps18_messianic_blueprint"
+        }
+      ],
+      "lxx_verse": 17
+    },
+    {
+      "verse": 17,
+      "text": "He will deliver me from my mighty enemies, and from them that hate me; for they are stronger than I.",
+      "highlights": [],
+      "lxx_verse": 18
+    },
+    {
+      "verse": 18,
+      "text": "They prevented me in the day of mine affliction: but the Lord was my stay against [them].",
+      "highlights": [],
+      "lxx_verse": 19
+    },
+    {
+      "verse": 19,
+      "text": "And he brought me out into a wide place: he will deliver me, because he has pleasure in me.",
+      "highlights": [],
+      "lxx_verse": 20
+    },
+    {
+      "verse": 20,
+      "text": "And the Lord will recompense me according to my righteousness; even according to the purity of my hands will he recompense me.",
+      "highlights": [],
+      "lxx_verse": 21
+    },
+    {
+      "verse": 21,
+      "text": "For I have kept the ways of the Lord and have not wickedly departed from my God.",
+      "highlights": [],
+      "lxx_verse": 22
+    },
+    {
+      "verse": 22,
+      "text": "For all his judgments were before me, and his ordinances departed not from me.",
+      "highlights": [],
+      "lxx_verse": 23
+    },
+    {
+      "verse": 23,
+      "text": "And I shall be blameless with him, and shall keep myself from mine iniquity.",
+      "highlights": [],
+      "lxx_verse": 24
+    },
+    {
+      "verse": 24,
+      "text": "And the Lord shall recompense me according to my righteousness, and according to the purity of my hands before his eyes.",
+      "highlights": [],
+      "lxx_verse": 25
+    },
+    {
+      "verse": 25,
+      "text": "With the holy thou wilt be holy; and with the innocent man thou wilt be innocent.",
+      "highlights": [],
+      "lxx_verse": 26
+    },
+    {
+      "verse": 26,
+      "text": "And with the excellent [man] thou wilt be excellent; and with the perverse thou wilt shew frowardness.",
+      "highlights": [],
+      "lxx_verse": 27
+    },
+    {
+      "verse": 27,
+      "text": "For thou wilt save the lowly people, and wilt humble the eyes of the proud.",
+      "highlights": [],
+      "lxx_verse": 28
+    },
+    {
+      "verse": 28,
+      "text": "For thou, O Lord, wilt light my lamp: my God, thou wilt lighten my darkness.",
+      "highlights": [],
+      "lxx_verse": 29
+    },
+    {
+      "verse": 29,
+      "text": "For by thee shall I be delivered from a troop; and by my God I will pass over a wall.",
+      "highlights": [
+        {
+          "phrase": "For by thee shall I be delivered from a troop; and by my God I will pass over a wall.",
+          "type": "typology_clock",
+          "preview": "THE EMPOWERED ARMY LEAPING THE WALL → Paired with v. 33 (“feet like hinds’ feet,” Hab 3:19) & v. 34 (“arms like a bronze bow”) — echoed in Joel 2:7–9 & Rev 19:14!",
+          "hebrew": "כִּי־בְךָ אָרֻץ גְּדוּד וּבֵאלֹהַי אֲדַלֶּג־שׁוּר (“For by You I can run against a troop, and by my God I can leap over a wall”)",
+          "lxx_greek": "ὅτι ἐν σοὶ ῥυσθήσομαι ἀπὸ πειρατηρίου, καὶ ἐν τῷ θεῷ μου ὑπερβήσομαι τεῖχος (“For by You I shall be delivered from a band of raiders, and by my God I shall pass over a wall”)",
+          "nt_key": "Joel 2:7–9; Habakkuk 3:19; Zechariah 9:13–14; Revelation 19:14",
+          "note": "Notice the dramatic shift in the second half of Psalm 18 (vv. 28–42): after being delivered from death and lighted with God’s lamp (v. 28), the Anointed King—and by union, His delivered people—are supernaturally outfitted for victory: scaling walls (v. 29), swift as deer on the high places (v. 33 = verbatim Hab 3:19!), bending a bow of bronze (v. 34), and trampling enemies underfoot (v. 38 → Rom 16:20; Eph 1:22)!",
+          "confidence": "echo",
+          "anchor": "nested_clocks"
+        }
+      ],
+      "lxx_verse": 30
+    },
+    {
+      "verse": 30,
+      "text": "[As for] my God, his way is perfect: the oracles of the Lord are tried in the fire; he is a protector of all them that hope in him.",
+      "highlights": [],
+      "lxx_verse": 31
+    },
+    {
+      "verse": 31,
+      "text": "For who is God but the Lord? and who is a God except our God?",
+      "highlights": [],
+      "lxx_verse": 32
+    },
+    {
+      "verse": 32,
+      "text": "[It is] God that girds me with strength, and has made my way blameless:",
+      "highlights": [],
+      "lxx_verse": 33
+    },
+    {
+      "verse": 33,
+      "text": "who strengthens my feet as hart's feet, and sets me upon high places.",
+      "highlights": [],
+      "lxx_verse": 34,
+      "glosses": [
+        {
+          "phrase": "hart's feet",
+          "greek": "πόδας ἐλάφου",
+          "tag": "NT Link",
+          "tip": "Verbatim parallel to Habakkuk 3:19 ('He will make my feet like hinds' feet, and make me walk upon my high places')."
+        }
+      ]
+    },
+    {
+      "verse": 34,
+      "text": "He instructs my hands for war; and thou hast made my arms [as] a brazen bow.",
+      "highlights": [],
+      "lxx_verse": 35
+    },
+    {
+      "verse": 35,
+      "text": "And thou hast made me secure in my salvation: and thy right hand has helped me, and thy correction has upheld me to the end; yea, thy correction itself shall instruct me.",
+      "highlights": [],
+      "lxx_verse": 36
+    },
+    {
+      "verse": 36,
+      "text": "Thou hast made room for my goings under me, and my footsteps did not fail.",
+      "highlights": [],
+      "lxx_verse": 37
+    },
+    {
+      "verse": 37,
+      "text": "I will pursue mine enemies, and overtake them; and I will not turn back until they are consumed.",
+      "highlights": [],
+      "lxx_verse": 38
+    },
+    {
+      "verse": 38,
+      "text": "I will dash them to pieces and they shall not be able to stand: they shall fall under my feet.",
+      "highlights": [],
+      "lxx_verse": 39
+    },
+    {
+      "verse": 39,
+      "text": "For thou hast girded me with strength for war: thou hast beaten down under me all that rose up against me.",
+      "highlights": [],
+      "lxx_verse": 40
+    },
+    {
+      "verse": 40,
+      "text": "And thou hast made mine enemies turn their backs before me; and thou hast destroyed them that hated me.",
+      "highlights": [],
+      "lxx_verse": 41
+    },
+    {
+      "verse": 41,
+      "text": "They cried, but there was no deliverer: [even] to the Lord, but he hearkened not to them.",
+      "highlights": [],
+      "lxx_verse": 42
+    },
+    {
+      "verse": 42,
+      "text": "I will grind them as the mud of the streets: and I will beat them small as dust before the wind.",
+      "highlights": [],
+      "lxx_verse": 43
+    },
+    {
+      "verse": 43,
+      "text": "Deliver me from the gainsayings of the people: thou shalt make me head of the Gentiles: a people whom I knew not served me,",
+      "highlights": [
+        {
+          "phrase": "thou shalt make me head of the Gentiles: a people whom I knew not served me,",
+          "type": "legal_covenant",
+          "preview": "HEAD OF THE GENTILES (κεφαλὴν ἐθνῶν) → Foreshadows the Son of Man’s universal dominion over all nations (Dan 7:14; Eph 1:22; Rev 22:3)!",
+          "hebrew": "תְּשִׂימֵנִי לְרֹאשׁ גּוֹיִם עַם לֹא־יָדַעְתִּי יַעַבְדוּנִי (“You made me the head of the nations; a people whom I had not known shall serve me”)",
+          "lxx_greek": "καταστήσεις με εἰς κεφαλὴν ἐθνῶν· λαός, ὃν οὐκ ἔγνων, ἐδούλευσέν μοι (“You shall appoint me head of the Gentiles; a people whom I knew not served me”)",
+          "nt_key": "Daniel 7:14; Ephesians 1:22; Ephesians 2:12–19; Revelation 22:3",
+          "note": "David’s historical conquests never reached all Gentile nations—here the Spirit lifts the song straight onto David’s greater Son (v. 50 “His Anointed / Christ and His seed forever”), appointed Head over all nations so formerly estranged Gentiles voluntarily obey at the mere hearing of His voice (v. 44)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps18_messianic_blueprint"
+        }
+      ],
+      "lxx_verse": 44
+    },
+    {
+      "verse": 44,
+      "text": "at the hearing of the ear they obeyed me: the strange children lied to me.",
+      "highlights": [],
+      "lxx_verse": 45
+    },
+    {
+      "verse": 45,
+      "text": "The strange children waxed old, and fell away from their paths through lameness.",
+      "highlights": [],
+      "lxx_verse": 46
+    },
+    {
+      "verse": 46,
+      "text": "The Lord lives; and blessed [be] my God; and let the God of my salvation be exalted.",
+      "highlights": [],
+      "lxx_verse": 47
+    },
+    {
+      "verse": 47,
+      "text": "[It is] God that avenges me, and has subdued the nations under me;",
+      "highlights": [],
+      "lxx_verse": 48
+    },
+    {
+      "verse": 48,
+      "text": "my deliverer from angry enemies: thou shalt set me on high above them that rise up against me: thou shalt deliver me from the unrighteous man.",
+      "highlights": [],
+      "lxx_verse": 49
+    },
+    {
+      "verse": 49,
+      "text": "Therefore will I confess to thee, O Lord, among the Gentiles, and sing to thy name.",
+      "highlights": [
+        {
+          "phrase": "Therefore will I confess to thee, O Lord, among the Gentiles, and sing to thy name.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM PAULINE QUOTE IN ROMANS 15:9 → Paul stitches LXX Ps 17:50 right next to LXX Deut 32:43 to prove Messiah leads Gentile believers into praising Israel’s God!",
+          "hebrew": "עַל־כֵּן אוֹדְךָ בַגּוֹיִם יְהוָה וּלְשִׁמְךָ אֲזַמֵּרָה (“Therefore I will give thanks to You among the nations, O YHWH, and sing praises to Your name”)",
+          "lxx_greek": "Διὰ τοῦτο ἐξομολογήσομαί σοι ἐν ἔθνεσιν, κύριε, καὶ τῷ ὀνόματί σου ψαλῶ (“Therefore I will confess/praise You among the Gentiles, O Lord, and sing to Your name”)",
+          "nt_key": "Romans 15:8–12; Deuteronomy 32:43; Psalm 117:1; Isaiah 11:10",
+          "note": "Paul quotes LXX Psalm 17:50 WORD FOR WORD in Romans 15:9—the opening link of his four-part OT catena (Ps 18:49 + Deut 32:43 + Ps 117:1 + Isa 11:10)—showing that Christ became a servant to the circumcision to confirm the promises to the patriarchs AND so that the Gentiles might glorify God for His mercy alongside Israel, never replacing her!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps18_messianic_blueprint"
+        }
+      ],
+      "lxx_verse": 50
+    },
+    {
+      "verse": 50,
+      "text": "[God] magnifies the deliverances of his king; and deals mercifully with David his anointed, and his seed, for ever.",
+      "highlights": [],
+      "lxx_verse": 51,
+      "glosses": [
+        {
+          "phrase": "his anointed",
+          "greek": "τῷ χριστῷ αὐτοῦ",
+          "tag": "Greek Nuance",
+          "tip": "Literally 'to His Christ' (Heb. le-meshicho) 'and to His seed forever' — anchoring the entire psalm in the eternal Davidic Messiah (2 Sam 7:12–16)."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 17,
+  "lxx_structural_note": "MT Psalm 18 = LXX Psalm 17 (+1 verse offset throughout because LXX numbers the long historical superscription about David’s deliverance from Saul as v. 1, making LXX 17:2 = MT 18:1 and LXX 17:51 = MT 18:50). Both verse numbers are tracked cleanly so all MT/e-Sword notes align 1-to-1!",
+  "exhibits": [
+    {
+      "id": "ps18_messianic_blueprint",
+      "type": "table",
+      "title": "Psalm 18 (LXX 17) — Messianic Resurrection & Gentile-Headship Blueprint",
+      "subtitle": "How David’s victory song links Moses, Habakkuk 3, Pentecost (Acts 2), and Romans 15 into one Christological arc.",
+      "verses": [
+        4,
+        7,
+        16,
+        43,
+        49
+      ],
+      "columns": [
+        "Psalm 18 (LXX 17) Anchor",
+        "Exact MT / LXX Mechanism",
+        "Apostolic & Prophetic Unlock"
+      ],
+      "rows": [
+        [
+          "vv. 4–5 (LXX 5–6): Pangs of death & Hades",
+          "MT chevlei (“cords”) → LXX ὠδῖνες (“birth-pangs”)",
+          "Acts 2:24 — Peter quotes LXX verbatim for Jesus’ resurrection!"
+        ],
+        [
+          "vv. 7–15 (LXX 8–16): Quake, fire & Cherubim",
+          "God bows heaven, rides Cherubim, exposes foundations",
+          "Habakkuk 3:6–15; Matt 27:51 (Calvary quake); Rev 16:18"
+        ],
+        [
+          "v. 16 (LXX 17): Drawn from many waters",
+          "Rare Heb. verb יַמְשֵׁנִי (mashah) — shared ONLY with Exod 2:10!",
+          "Messiah as the Greater Moses rescued from death & nations (Rev 17:15)"
+        ],
+        [
+          "v. 43 (LXX 44): Head of the Gentiles",
+          "LXX κεφαλὴν ἐθνῶν (“head of the nations”)",
+          "Daniel 7:14; Ephesians 1:22; Revelation 22:3"
+        ],
+        [
+          "vv. 49–50 (LXX 50–51): Praise among Gentiles + “His Christ”",
+          "LXX ἐξομολογήσομαί σοι ἐν ἔθνεσιν + τῷ χριστῷ αὐτοῦ",
+          "Romans 15:9 — Paul’s opening proof-text for Gentile inclusion alongside Israel!"
+        ]
+      ]
+    }
+  ]
+}

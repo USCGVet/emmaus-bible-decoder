@@ -287,6 +287,17 @@
       "subtitle": "Royal enthronement decree of the Anointed Son (Χριστός) contrasting the nations snapping off"
     },
     {
+      "id": "psalm_18",
+      "file": "chapters/psalm_18.json",
+      "book": "Psalm",
+      "chapter": 18,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 18",
+      "lxxLabel": "LXX 17",
+      "subtitle": "The Cosmic Rescue of God’s Anointed — Birth-Pangs of Death Broken (Acts 2:24), Cherub-Mounte"
+    },
+    {
       "id": "psalm_90",
       "file": "chapters/psalm_90.json",
       "book": "Psalm",
@@ -386,6 +397,17 @@
       "subtitle": "Gentiles Found, The Preserved Wine-Cluster Remnant, & Millennial Mortality: Paul quotes LXX "
     },
     {
+      "id": "jeremiah_4",
+      "file": "chapters/jeremiah_4.json",
+      "book": "Jeremiah",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 4",
+      "lxxLabel": "LXX 4",
+      "subtitle": "Creation Unwound (Tohu va-Vohu), False-Peace Deception, Dan & Ephraim’s Alarm, Torn Tabernac"
+    },
+    {
       "id": "jeremiah_28",
       "file": "chapters/jeremiah_28.json",
       "book": "Jeremiah",
@@ -406,6 +428,17 @@
       "label": "Jeremiah 31",
       "lxxLabel": "LXX 38",
       "subtitle": "The New Covenant & The Sun-and-Moon Guarantee: Replacement Theology always stops reading at "
+    },
+    {
+      "id": "jeremiah_51",
+      "file": "chapters/jeremiah_51.json",
+      "book": "Jeremiah",
+      "chapter": 51,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 51",
+      "lxxLabel": "LXX 28",
+      "subtitle": "The Master OT Blueprint of Revelation 17–18 — Babylon’s Golden Cup, Dwelling on Many Waters,"
     },
     {
       "id": "ezekiel_1",
@@ -560,6 +593,17 @@
       "label": "Daniel 4",
       "lxxLabel": "LXX 4",
       "subtitle": "Nebuchadnezzar’s royal proclamation of his humbling: decreed by the heavenly Council of Watc"
+    },
+    {
+      "id": "daniel_7",
+      "file": "chapters/daniel_7.json",
+      "book": "Daniel",
+      "chapter": 7,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Daniel 7",
+      "lxxLabel": "LXX 7",
+      "subtitle": "The Master End-Times Courtroom — Four Sea-Beasts, the Little Horn, the 3.5-Year Clock, the A"
     },
     {
       "id": "daniel_9",
@@ -758,6 +802,17 @@
       "label": "Revelation 11",
       "lxxLabel": "GNT",
       "subtitle": "The 1,260-day / 42-month core crisis of the Two Witnesses and the Seventh Trumpet: illustrat"
+    },
+    {
+      "id": "revelation_17",
+      "file": "chapters/revelation_17.json",
+      "book": "Revelation",
+      "chapter": 17,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 17",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Mystery Babylon & the Scarlet Abyss-Beast: John fuses Jeremiah 51 (“many wa"
     }
   ]
 }

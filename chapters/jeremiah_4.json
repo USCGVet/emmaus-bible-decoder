@@ -1,0 +1,347 @@
+{
+  "book": "Jeremiah",
+  "chapter": 4,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Creation Unwound (Tohu va-Vohu), False-Peace Deception, Dan & Ephraim’s Alarm, Torn Tabernacle Curtains & the Scarlet Harlot Turned On by Her Lovers: God calls Judah to heart-circumcision (v. 4), warns of the northern Destroyer-Lion (v. 7) and false-peace delusion (v. 10), sounds calamity from Dan and Mount Ephraim (v. 15), tears the Tabernacle curtains (v. 20), unwinds Genesis 1 back to tohu va-vohu without making a full end (vv. 23–27), and unveils the scarlet-and-gold harlot whose lovers turn to seek her life (v. 30 → Rev 17:4, 16)!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "If Israel will return to me, saith the Lord, he shall return: and if he will remove his abominations out of his mouth, and fear before me, and swear,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "The Lord lives, with truth, in judgment and righteousness, then shall nations bless by him, and by him they shall praise God in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For thus saith the Lord to the men of Juda, and to the inhabitants of Jerusalem, Break up fresh ground for yourselves, and sow not among thorns.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Break up fresh ground",
+          "greek": "Νεώσατε ἑαυτοῖς νεώματα",
+          "tag": "NT Link",
+          "tip": "MT 'break up your fallow ground' — exact parallel to Hosea 10:12 & Jesus' Parable of the Sower ('sow not among thorns,' Matt 13:7)."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Circumcise yourselves to your God, and circumcise your hardness of heart, ye men of Juda, and inhabitants of Jerusalem: lest my wrath go forth as fire, and burn, and there be none to quench it, because of the evil of your devices.",
+      "highlights": [
+        {
+          "phrase": "Circumcise yourselves to your God, and circumcise your hardness of heart, ye men of Juda, and inhabitants of Jerusalem:",
+          "type": "legal_covenant",
+          "preview": "σκληροκαρδίαν (“HARDNESS OF HEART”) → Moses & Jeremiah already preached inner heart-circumcision (Deut 10:16; Rom 2:29; Col 2:11) long before the New Testament!",
+          "hebrew": "הִמֹּלוּ לַיהוָה וְהָסִרוּ עָרְלוֹת לְבַבְכֶם (orlot levavkhem — “Circumcise yourselves to YHWH, and remove the foreskins of your heart”)",
+          "lxx_greek": "περιτμήθητε τῷ θεῷ ὑμῶν, καὶ περιτέμεσθε τὴν σκληροκαρδίαν ὑμῶν (sklērokardian — “Be circumcised to your God, and circumcise your hardness of heart”)",
+          "nt_key": "Deuteronomy 10:16; Romans 2:28–29; Colossians 2:11; Mark 10:5",
+          "note": "Long before Paul wrote Romans 2:29 (“circumcision is that of the heart, in the spirit”), Torah (Deut 10:16; 30:6) and Jeremiah 4:4 already declared that outward ritual without a broken, circumcised heart cannot ward off fiery judgment. Notice how LXX renders Hebrew “foreskins of the heart” directly as σκληροκαρδίαν (“hardness of heart”)—the exact word Jesus uses in Mark 10:5!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "hardness of heart",
+          "greek": "τὴν σκληροκαρδίαν ὑμῶν",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'foreskins of your heart' (orlot levavkhem); LXX explains the metaphor directly as 'hardness of heart' (cf. Mark 10:5; Rom 2:29)."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Declare ye in Juda, and let it be heard in Jerusalem: say ye, Sound the trumpet in the land; cry ye aloud: say ye, Gather yourselves together, and let us enter into the fortified cities.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Gather up [your wares] and flee to Sion: hasten, stay not: for I will bring evils from the north, and great destruction.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The lion is gone up from his lair, he has roused [himself] to the destruction of the nations, and has gone forth out of his place, to make the land desolate; and the cities shall be destroyed, so as to be without inhabitant.",
+      "highlights": [
+        {
+          "phrase": "The lion is gone up from his lair, he has roused [himself] to the destruction of the nations, and has gone forth out of his place,",
+          "type": "typology_clock",
+          "preview": "THE DESTROYER-LION FROM THE NORTH → Nebuchadnezzar (Dan 7:4 winged lion) prefigures the end-times imperial conqueror & 1st-seal rider (Rev 6:2; 13:2)!",
+          "hebrew": "עָלָה אַרְיֵה מִסֻּבְּכוֹ וּמַשְׁחִית גּוֹיִם נָסָע (mashchit goyim — “A lion has gone up from his thicket, and a destroyer of nations has set out”)",
+          "lxx_greek": "ἀνέβη λέων ἐκ τῆς μάνδρας αὐτοῦ, καὶ ἐξολεθρεύων ἔθνη ἐξῆρεν (“A lion has gone up from his lair, and a destroyer of nations has departed”)",
+          "nt_key": "Daniel 7:4; Revelation 6:2; Revelation 13:2; Jeremiah 25:9",
+          "note": "Jeremiah casts Babylon’s invading emperor as a “lion” and “destroyer of nations” (Heb. mashchit, same root as the Passover Destroyer in Exod 12:23)—providing the exact animal symbol Daniel 7:4 uses for Babylon’s winged lion and Revelation 13:2 weaves into the end-times Beast’s lion-mouth.",
+          "confidence": "echo",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "For these things gird yourselves with sackclothes, and lament, and howl: for the anger of the Lord is not turned away from you.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And it shall come to pass in that day, saith the Lord, that the heart of the king shall perish, and the heart of the princes; and the priests shall be amazed, and the prophets shall wonder.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And I said, O sovereign Lord, verily thou hast greatly deceived this people and Jerusalem, saying, There shall be peace; whereas behold, the sword has reached even to their soul.",
+      "highlights": [
+        {
+          "phrase": "verily thou hast greatly deceived this people and Jerusalem, saying, There shall be peace; whereas behold, the sword has reached even to their soul.",
+          "type": "legal_covenant",
+          "preview": "FALSE-PEACE DELUSION & DECEIVING SPIRIT → Court prophets promised “Peace!” by misapplying Isaiah 37 while God permitted judicial delusion (1 Kgs 22:22; Ezek 13:10; 1 Thess 5:3)!",
+          "hebrew": "אָכֵן הַשֵּׁא הִשֵּׁאתָ לָעָם הַזֶּה וְלִירוּשָׁלִַם לֵאמֹר שָׁלוֹם יִהְיֶה לָכֶם וְנָגְעָה הַחֶרֶב עַד־הַנָּפֶשׁ (“Surely You have greatly deceived this people and Jerusalem, saying, ‘You shall have peace,’ whereas the sword reaches to the soul”)",
+          "lxx_greek": "ὄντως ἀπάτῃ ἠπάτησας τὸν λαὸν τοῦτον καὶ τὴν Ιερουσαλημ λέγων Εἰρήνη ἔσται ὑμῖν, καὶ ἰδοὺ ἥψατο ἡ μάχαιρα ἕως τῆς ψυχῆς αὐτῶν (“Truly You have utterly deceived this people and Jerusalem, saying, ‘Peace shall be to you,’ and behold the sword has touched even to their soul”)",
+          "nt_key": "1 Kings 22:19–23; Ezekiel 13:10; Jeremiah 28:9; 2 Thessalonians 2:11; 1 Thessalonians 5:3",
+          "note": "God Himself never lies (1 Pet 2:22), yet in judicial wrath He permits lying spirits in the mouths of flattering prophets (1 Kgs 22:19–23; 2 Thess 2:11) who cry “Peace!” when a nation refuses repentance—just as Judah’s court prophets clung to Hezekiah’s 100-year-old deliverance from Sennacherib (Isa 37) to deny Nebuchadnezzar’s coming sword.",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer4_uncreation_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "At that time they shall say to this people and to Jerusalem, [There is] a spirit of error in the wilderness: the way of the daughter of my people is not to purity, nor to holiness.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "a spirit of error",
+          "greek": "πνεῦμα πλανήσεως",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'a scorching hot wind' (ruach tsach) from the desert; LXX translates ruach spiritually as 'a spirit of error/deception' (cf. 1 John 4:6; 2 Thess 2:11)."
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "[But] a spirit of full vengeance shall come upon me; and now I declare my judgments against them.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Behold, he shall come up as a cloud, and his chariots as a tempest: his horses are swifter than eagles. Woe unto us! for we are in misery.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Cleanse thine heart from wickedness, O Jerusalem, that thou mayest be saved: how long will thy grievous thoughts be within thee?",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For a voice of one publishing from Dan shall come, and trouble out of mount Ephraim shall be heard of.",
+      "highlights": [
+        {
+          "phrase": "For a voice of one publishing from Dan shall come, and trouble out of mount Ephraim shall be heard of.",
+          "type": "typology_clock",
+          "preview": "DAN & MOUNT EPHRAIM PAIRED IN CALAMITY → The exact two tribes omitted from Revelation 7’s 144,000 list appear side by side as the northern herald of trouble (cf. Jer 8:16)!",
+          "hebrew": "כִּי קוֹל מַגִּיד מִדָּן וּמַשְׁמִיעַ אָוֶן מֵהַר אֶפְרָיִם (“For a voice declares from Dan, and proclaims trouble/iniquity from Mount Ephraim”)",
+          "lxx_greek": "διότι φωνὴ ἀναγγέλλοντος ἐκ Δαν ἥξει, καὶ ἀκουσθήσεται πόνος ἐξ ὄρους Εφραιμ (“For a voice of one declaring from Dan shall come, and trouble shall be heard out of Mount Ephraim”)",
+          "nt_key": "Jeremiah 8:16; Genesis 49:17; 1 Kings 12:28–30; Revelation 7:4–8",
+          "note": "Geographically, Dan (the far northern frontier) and Mount Ephraim (the central ridge approaching Jerusalem) were the two warning stations along an invader’s march south—AND the exact two sites of Jeroboam’s golden calves (1 Kgs 12:28–30). Open / 80% Rule Note: Because Dan and Ephraim are uniquely the exact two tribes omitted from Revelation 7’s 144,000 list—and Irenaeus (Against Heresies 5.30.2) linked Jeremiah 8:16’s Dan alarm to the end-times Antichrist—students watch this Dan + Ephraim pairing closely while holding any specific end-times lineage identification open.",
+          "confidence": "inconclusive",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "jer4_uncreation_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Remind ye the nations; behold, they are come: proclaim [it] in Jerusalem, that bands are approaching from a land afar off, and have uttered their voice against the cities of Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "As keepers of a field, they have surrounded her; because thou, saith the Lord, hast neglected me.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Thy ways and thy devices have brought these things upon thee; this is thy wickedness, for [it is] bitter, for it has reached to thy heart.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "I am pained in my bowels, my bowels, and the sensitive powers of my heart; my soul is in great commotion, my heart is torn: I will not be silent, for my soul has heard the sound of a trumpet, the cry of war, and of distress: it calls on destruction;",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "for all the land is distressed: suddenly [my] tabernacle is distressed, my curtains have been rent asunder.",
+      "highlights": [
+        {
+          "phrase": "suddenly [my] tabernacle is distressed, my curtains have been rent asunder.",
+          "type": "lxx_bridge",
+          "preview": "LXX “MY TABERNACLE ... MY CURTAINS RENT ASUNDER” → Vivid shadow of the sudden rending of the Temple veil at Calvary (Matt 27:51; Mark 15:38; Heb 10:20)!",
+          "hebrew": "פִּתְאֹם שֻׁדְּדוּ אֹהָלַי רֶגַע יְרִיעֹתָי (yeri’otai — “Suddenly my tents are destroyed, in a moment my curtains/tent-hangings”)",
+          "lxx_greek": "ἄφνω ἐταλαιπώρησεν ἡ σκηνή, διεσπάσθησαν αἱ δέρρεις μου (hē skēnē; diespasthēsan hai derreis mou — “Suddenly the tabernacle/tent was distressed; my skin-curtains were torn asunder”)",
+          "nt_key": "Matthew 27:51; Mark 15:38; Luke 23:45; Hebrews 10:20",
+          "note": "Notice the exact Tabernacle vocabulary: Hebrew yeri’ot (“curtains,” the signature word for the Tabernacle hangings in Exod 26:1–13) and LXX skēnē (“tabernacle”) + diespasthēsan (“torn asunder”)—anticipating the sudden rending of the Temple veil and the shattering of earthly sanctuaries when judgment strikes in a single moment (v. 20: “suddenly”).",
+          "confidence": "echo",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "How long shall I see fugitives, and hear the sound of the trumpet?",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "For the princes of my people have not known me, they are foolish and unwise children: they are wise to do evil, but [how] to do good they have not known.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "I looked upon the earth, and, behold, [it was] not; and to the sky, and there was no light in it.",
+      "highlights": [
+        {
+          "phrase": "I looked upon the earth, and, behold, [it was] not; and to the sky, and there was no light in it.",
+          "type": "lxx_bridge",
+          "preview": "ONLY OTHER TOHU VA-VOHU IN SCRIPTURE (GEN 1:2) → Complete Creation-in-Reverse (vv. 23–26: void earth, darkened sky, no man, Edenic Carmel burned) — yet v. 27 halts short of a full end!",
+          "hebrew": "רָאִיתִי אֶת־הָאָרֶץ וְהִנֵּה־תֹהוּ וָבֹהוּ וְאֶל־הַשָּׁמַיִם וְאֵין אוֹרָם (tohu va-vohu — “I looked at the earth, and behold, it was formless and void; and to the heavens, and they had no light”)",
+          "lxx_greek": "Ἐπέβλεψα ἐπὶ τὴν γῆν, καὶ ἰδοὺ οὐθέν, καὶ εἰς τὸν οὐρανόν, καὶ οὐκ ἦν τὰ φῶτα αὐτοῦ (“I looked upon the earth, and behold, nothing; and to the heaven, and its lights were not”)",
+          "nt_key": "Genesis 1:2; Isaiah 24:1–6; Isaiah 34:11; Joel 2:10; Revelation 6:12–17",
+          "note": "Here is one of the most electrifying lexical locks in the Old Testament: MT Jeremiah 4:23 is the ONLY verse outside Genesis 1:2 to use the exact Hebrew phrase tohu va-vohu (“formless and void”)! Verses 23–26 systematically run the Six Days of Creation backwards: void earth (Day 1) → lights extinguished (Day 1/4) → mountains trembling (Day 3) → birds fled & no man (Days 5–6) → fruitful Carmel turned desert (Eden reversed). Yet v. 27 inserts God’s covenant brake: “I will NOT make a full end” (cf. Rom 11:1–5)!",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer4_uncreation_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "[it was] not",
+          "greek": "οὐθέν",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT uses the exact Creation-opening phrase of Gen 1:2: tohu va-vohu ('formless and void') — the only other place in the entire Bible it occurs!"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "I beheld the mountains, and they trembled, and [I saw] all the hills in commotion.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "I looked, and, behold, there was no man, and all the birds of the sky were scared.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "I saw, and, behold, Carmel was desert, and all the cities were burnt with fire at the presence of the Lord, and at the presence of his fierce anger they were utterly destroyed.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Thus saith the Lord, The whole land shall be desolate; but I will not make a full end.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "For these things let the earth mourn, and let the sky be dark above: for I have spoken, and I will not repent; I have purposed, and I will not turn back from it.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "The whole land has recoiled from the noise of the horseman and the bent bow; they have gone into the caves, and have hidden themselves in the groves, and have gone up upon the rocks: every city was abandoned, no man dwelt in them.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And what wilt thou do? Though thou clothe thyself with scarlet, and adorn thyself with golden ornaments; though thou adorn thine eyes with stibium, thy beauty [will be] in vain: thy lovers have rejected thee, they seek thy life.",
+      "highlights": [
+        {
+          "phrase": "Though thou clothe thyself with scarlet, and adorn thyself with golden ornaments; though thou adorn thine eyes with stibium, thy beauty [will be] in vain: thy lovers have rejected thee, they seek thy life.",
+          "type": "lxx_bridge",
+          "preview": "SCARLET & GOLD HARLOT BETRAYED BY HER LOVERS → Exact OT template lifted directly into Revelation 17:4 & 17:16 (arrayed in scarlet & gold; ten-king lovers turning to destroy her)!",
+          "hebrew": "כִּי־תִלְבְּשִׁי שָׁנִי כִּי־תַעְדִּי עֲדִי־זָהָב ... מָאֲסוּ־בָךְ עֹגְבִים נַפְשֵׁךְ יְבַקֵּשׁוּ (“Though you dress in scarlet, though you adorn yourself with ornaments of gold ... your lovers despise you; they seek your life”)",
+          "lxx_greek": "ἐὰν περιβάλῃ κόκκινον καὶ κοσμήσῃ κόσμῳ χρυσῷ ... ἀπώσαντό σε οἱ ἐρασταί σου, τὴν ψυχήν σου ζητοῦσιν (kokkinon; kosmō chrysō — “Though you put on scarlet and deck yourself with golden ornament ... your lovers have thrust you away; they seek your life”)",
+          "nt_key": "Revelation 17:4; Revelation 17:16; Ezekiel 16:37–41; Ezekiel 23:22–29",
+          "note": "Compare word for word with Revelation 17:4 and 17:16: the unfaithful city decks herself in scarlet (κόκκινον) and gold ornaments (χρυσῷ) to seduce foreign powers—only for those very political lovers to despise her, strip her, and seek her life! Jeremiah 4:30 (alongside Ezek 16 & 23) supplies the exact covenant-harlot template John combines with Babylon (Jer 51; Isa 47) in Revelation 17–18.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "jer4_uncreation_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "stibium",
+          "greek": "στίβι",
+          "tag": "Greek Nuance",
+          "tip": "Dark antimony eye-paint (kohl) — same cosmetic Jezebel applied right before her downfall in 2 Kings 9:30."
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "For I have heard thy groaning as the voice of a woman in travail, as of her that brings forth her first child; the voice of the daughter of Zion shall fail through weakness, and she shall lose the strength of her hands, [saying], Woe is me! for my soul faints because of the slain.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 4,
+  "lxx_structural_note": "MT 4 = LXX 4 (exact 31-verse alignment). Notice key LXX upgrades: v. 4 reads “hardness of heart” (σκληροκαρδίαν) for MT “foreskins of your heart”; v. 11–12 renders MT’s scorching desert wind as “a spirit of error” and “a spirit of full vengeance”; and v. 23 translates Genesis 1:2’s famous tohu va-vohu (“formless and void”) starkly as οὐθέν (“nothing / it was not”)!",
+  "exhibits": [
+    {
+      "id": "jer4_uncreation_matrix",
+      "type": "table",
+      "title": "Genesis 1 Unwound (Jeremiah 4:23–27) & The Scarlet Harlot Blueprint",
+      "subtitle": "How Jeremiah 4 reverses the Creation week step by step, halts at covenant mercy, and supplies Revelation 17’s exact scarlet-harlot pattern.",
+      "verses": [
+        10,
+        15,
+        23,
+        30
+      ],
+      "columns": [
+        "Jeremiah 4 Signal",
+        "Genesis / OT Root",
+        "NT / End-Times Unlock"
+      ],
+      "rows": [
+        [
+          "Earth “was not” / tohu va-vohu + no light (v. 23)",
+          "Genesis 1:2–3 (tohu va-vohu + “Let there be light”)",
+          "Day of the Lord cosmic darkening (Joel 2:10; Matt 24:29; Rev 6:12)"
+        ],
+        [
+          "Mountains shake, no man, birds fled, Carmel desert (vv. 24–26)",
+          "Genesis 1:9–28 & Eden garden (Days 3, 5, 6 reversed)",
+          "Global shaking & sudden desolation (Isa 24:1–6; Rev 18:10–19)"
+        ],
+        [
+          "“I will not make a full end” (v. 27)",
+          "Deut 32:36; Lev 26:44 (covenant survival guarantee)",
+          "Romans 11:1–5 (God preserves a remnant by grace)"
+        ],
+        [
+          "Dan & Mount Ephraim herald calamity (v. 15)",
+          "1 Kgs 12:28–30 (twin golden-calf sites); Jer 8:16",
+          "Open watch: exact two tribes omitted in Rev 7:4–8 (restored in Ezek 48)"
+        ],
+        [
+          "Scarlet & gold harlot rejected by her lovers (v. 30)",
+          "Ezekiel 16:37–41; 2 Kings 9:30 (stibium)",
+          "Revelation 17:4 & 17:16 (scarlet/gold whore hated & burned by 10 kings)"
+        ]
+      ]
+    }
+  ]
+}

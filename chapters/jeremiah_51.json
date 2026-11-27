@@ -1,0 +1,535 @@
+{
+  "book": "Jeremiah",
+  "chapter": 51,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Master OT Blueprint of Revelation 17–18 — Babylon’s Golden Cup, Dwelling on Many Waters, Burnt Mountain, the Slain of All the Earth & the Stone Cast Into the River: God commands His people to flee Babylon’s retribution (vv. 6, 50; MT v. 45 → Rev 18:4), indicts her as a golden cup making all nations drunk (v. 7 → Rev 17:4), announces her sudden fall (v. 8 → Rev 14:8; 18:2), exposes her seated on many waters (v. 13 → Rev 17:1, 15) and as a burnt destroying mountain (v. 25 → Rev 8:8; 11:18), charges her with the slain of all the earth (v. 49 → Rev 18:24), and seals her doom with a stone-bound scroll hurled into the Euphrates (vv. 63–64 → Rev 18:21)!",
+  "anchors": [
+    "nested_clocks",
+    "politeia_commonwealth",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Thus saith the Lord; Behold, I stir up against Babylon, and against the Chaldeans dwelling therein, a deadly burning wind.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "a deadly burning wind",
+          "greek": "ἄνεμον καύσωνα διαφθείροντα",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'the spirit of a destroyer' (ruach mashchit) against 'Lev-Qamai' (an Atbash cipher for Chaldeans — which LXX decodes directly as 'Chaldeans'!)"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And I will send forth against Babylon spoilers, and they shall spoil her, and shall ravage her land. Woe to Babylon round about [her] in the day of her affliction.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Let the archer bend his bow, and him that has armour put it on: and spare ye not her young men, but destroy ye all her host.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And slain men shall fall in the land of the Chaldeans, and [men] pierced through shall fall without it.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For Israel and Juda have not been forsaken of their God, of the Lord Almighty; whereas their land was filled with iniquity against the holy things of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Flee ye out of the midst of Babylon, and deliver every one his soul: and be not overthrown in her iniquity; for it is the time of her retribution from the Lord; he is rendering to her a recompence.",
+      "highlights": [
+        {
+          "phrase": "Flee ye out of the midst of Babylon, and deliver every one his soul: and be not overthrown in her iniquity; for it is the time of her retribution from the Lord; he is rendering to her a recompence.",
+          "type": "lxx_bridge",
+          "preview": "“FLEE OUT OF THE MIDST OF BABYLON” → Direct OT source of Revelation 18:4–6 (“Come out of her, my people... reward her even as she rewarded you” — reinforced by MT v. 45 & v. 50)!",
+          "hebrew": "נֻסוּ מִתּוֹךְ בָּבֶל וּמַלְּטוּ אִישׁ נַפְשׁוֹ ... כִּי עֵת נְקָמָה הִיא לַיהוָה גְּמוּל הוּא מְשַׁלֵּם לָהּ (“Flee from the midst of Babylon, and let every man save his life ... for this is the time of YHWH’s vengeance; He is repaying her a recompense”)",
+          "lxx_greek": "Φεύγετε ἐκ μέσου Βαβυλῶνος καὶ ἀνασῴζετε ἕκαστος τὴν ψυχὴν αὐτοῦ ... ὅτι καιρὸς ἐκδικήσεως αὐτῆς ἐστιν παρὰ κυρίου, ἀνταπόδομα αὐτὸς ἀνταποδίδωσιν αὐτῇ (“Flee out of the midst of Babylon and save each one his soul ... for it is the time of her vengeance from the Lord; He Himself renders recompense to her”)",
+          "nt_key": "Revelation 18:4–6; Zechariah 2:6–7; Isaiah 48:20; Jeremiah 50:8",
+          "note": "Read v. 6 alongside MT v. 45 (“My people, go ye out of the midst of her”) and v. 50: John’s heavenly command in Revelation 18:4–6 (“Come out of her, my people, that ye be not partakers of her sins... reward her even as she rewarded you”) is lifted straight from Jeremiah 51’s warning of sudden divine retribution—echoing Lot fleeing Sodom and Noah entering the Ark before wrath strikes.",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer51_rev18_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Babylon has been a golden cup in the Lord's hand, causing all the earth to be drunken: the nations have drunk of her wine; therefore they were shaken.",
+      "highlights": [
+        {
+          "phrase": "Babylon has been a golden cup in the Lord's hand, causing all the earth to be drunken: the nations have drunk of her wine; therefore they were shaken.",
+          "type": "lxx_bridge",
+          "preview": "ποτήριον χρυσοῦν (“A GOLDEN CUP”) MAKING ALL NATIONS DRUNK → Lifted VERBATIM into Revelation 17:2, 4 (“golden cup in her hand... made drunk with her wine”) & Rev 14:8; 18:3!",
+          "hebrew": "כּוֹס־זָהָב בָּבֶל בְּיַד־יְהוָה מְשַׁכֶּרֶת כָּל־הָאָרֶץ מִיֵּינָהּ שָׁתוּ גוֹיִם (“Babylon was a golden cup in YHWH’s hand, making all the earth drunken; the nations drank of her wine”)",
+          "lxx_greek": "Ποτήριον χρυσοῦν Βαβυλὼν ἐν χειρὶ κυρίου μεθύσκον πᾶσαν τὴν γῆν· ἀπὸ τοῦ οἴνου αὐτῆς ἐπίοσαν ἔθνη (“Babylon has been a golden cup in the Lord’s hand making all the earth drunk; of her wine the nations drank”)",
+          "nt_key": "Revelation 17:2, 4; Revelation 14:8, 10; Revelation 16:19; Revelation 18:3, 6",
+          "note": "Every detail of Revelation 17:2–4’s intoxicated Harlot comes verbatim from this single verse: “golden cup” (ποτήριον χρυσοῦν), “making all the earth drunk” (μεθύσκον πᾶσαν τὴν γῆν), and “the nations drank of her wine” (ἀπὸ τοῦ οἴνου αὐτῆς ἐπίοσαν ἔθνη)—reversed in Revelation 14:10 & 16:19 when God forces Babylon to drink the undiluted cup of His own wrath!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer51_rev18_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And Babylon is fallen suddenly, and is broken to pieces: lament for her; take balm for her deadly wound, if by any means she may be healed.",
+      "highlights": [
+        {
+          "phrase": "And Babylon is fallen suddenly, and is broken to pieces:",
+          "type": "lxx_bridge",
+          "preview": "“BABYLON IS FALLEN SUDDENLY” + JUDGMENT TO HEAVEN (v. 9) → Exact angelic battle-cry of Revelation 14:8 & 18:2, 5, 10 (“Babylon is fallen... her sins reached unto heaven... in one hour”)!",
+          "hebrew": "פִּתְאֹם נָפְלָה בָבֶל וַתִּשָּׁבֵר ... v. 9: כִּי־נָגַע אֶל־הַשָּׁמַיִם מִשְׁפָּטָהּ (“Suddenly Babylon has fallen and been broken” ... v. 9: “for her judgment has reached up to heaven”)",
+          "lxx_greek": "καὶ ἄφνω ἔπεσεν Βαβυλὼν καὶ συνετρίβη ... v. 9: ὅτι ἤγγικεν εἰς οὐρανὸν τὸ κρίμα αὐτῆς (“And suddenly Babylon fell and was shattered” ... v. 9: “for her judgment has reached unto heaven”)",
+          "nt_key": "Revelation 14:8; Revelation 18:2, 5, 10, 17, 19; Isaiah 21:9; Isaiah 47:9",
+          "note": "Historical Babylon fell to Cyrus in 539 BC with minimal destruction and lingered for centuries—never fulfilling v. 8’s shattering collapse, v. 26’s “desolation forever,” or v. 64’s permanent sinking! That is why Revelation 14:8 and 18:2–19 lift Jeremiah 51:8–9 verbatim (“Babylon is fallen... her sins have reached unto heaven... in one hour!”) for the final, sudden judgment of end-times Mystery Babylon.",
+          "confidence": "locked",
+          "clock": "wrath_1yr",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer51_rev18_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "We tried to heal Babylon, but she was not healed: let us forsake her, and depart every one to his own country: for her judgment has reached to the heaven, it has mounted up to the stars.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "The Lord has brought forth his judgment: come, and let us declare in Sion the works of the Lord our God.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Prepare the arrows; fill the quivers: the Lord has stirred up the spirit of the king of the Medes: for his wrath is against Babylon, to destroy it utterly; for it is the Lord's vengeance, it is the vengeance of his people.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Lift up a standard on the walls of Babylon, prepare the quivers, rouse the guards, prepare the weapons: for the Lord has taken [the work] in hand, and will execute what he has spoken against the inhabitants of Babylon,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "dwelling on many waters, and amidst the abundance of her treasures; thine end is come verily into thy bowels.",
+      "highlights": [
+        {
+          "phrase": "dwelling on many waters, and amidst the abundance of her treasures; thine end is come verily into thy bowels.",
+          "type": "lxx_bridge",
+          "preview": "“DWELLING ON MANY WATERS” (ἐφ᾽ ὕδασι πολλοῖς) → Quoted VERBATIM in Revelation 17:1 & decoded in 17:15 as global “peoples, multitudes, nations, and tongues”!",
+          "hebrew": "שֹׁכַנְתְּ עַל־מַיִם רַבִּים רַבַּת אוֹצָרֹת בָּא קִצֵּךְ אַמַּת בִּצְעֵךְ (“O you who dwell on many waters, abundant in treasures, your end has come, the measure of your cutting-off”)",
+          "lxx_greek": "κατασκηνοῦντας ἐφ᾽ ὕδασι πολλοῖς καὶ ἐπὶ πλήθει θησαυρῶν αὐτῆς, ἥκει τὸ πέρας σου ὡς ἀληθῶς εἰς τὰ σπλάγχνα σου (“dwelling upon many waters and upon the abundance of her treasures; your end has truly come into your inward parts”)",
+          "nt_key": "Revelation 17:1; Revelation 17:15; Revelation 18:11–19; Psalm 18:16",
+          "note": "Historic Babylon straddled the Euphrates canal network (“many waters”), yet John lifts the exact LXX phrase ἐφ᾽ ὕδασι πολλοῖς (“upon many waters”) in Revelation 17:1 and explicitly expands it in 17:15: “The waters which thou sawest, where the whore sitteth, are peoples, and multitudes, and nations, and tongues”—signaling a globe-spanning maritime/commercial system rich in treasures (Rev 18:17–19).",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer51_rev18_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "For the Lord has sworn by his arm, [saying], I will fill thee with men as with locusts; and they that come down shall cry against thee.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "The Lord made the earth by his power, preparing the world by his wisdom, by his understanding he stretched out the heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "At [his] voice he makes a sound of water in the heaven, and brings up clouds from the extremity of the earth; he makes lightnings for rain, and brings light out of his treasures.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Every man has completely lost understanding; every goldsmith is confounded because of his graven [images]: for they have cast false [gods], there is no breath in them.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "They are vain works, objects of scorn; in the time of their visitation they shall perish.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Not such is Jacob's portion; for he that formed all things, he is his inheritance; the Lord is his name.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Thou scatterest for me the weapons of war: and I will scatter nations by thee, and will destroy kings by means of thee.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And by thee I will scatter the horse and his rider; and by thee I will scatter chariots and them that ride in them.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And by thee I will scatter youth and maid; and by thee I will scatter man and woman.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And by thee I will scatter the shepherd and his flock; and by thee I will scatter the husbandman and his husbandry; and by thee I will scatter leaders and the captains.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And I will recompense to Babylon and to all the Chaldeans that dwell [there] all their mischiefs that they have done to Sion before your eyes, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Behold, I am against thee, the ruined mountain, that destroys the whole earth; and I will stretch out mine hand upon thee, and will roll thee down upon the rocks, and will make thee as a burnt mountain.",
+      "highlights": [
+        {
+          "phrase": "Behold, I am against thee, the ruined mountain, that destroys the whole earth; and I will stretch out mine hand upon thee, and will roll thee down upon the rocks, and will make thee as a burnt mountain.",
+          "type": "lxx_bridge",
+          "preview": "“DESTROYING MOUNTAIN ... BURNT MOUNTAIN” → Supplies BOTH “mountain” = empire (Rev 17:9), the burning mountain hurled into the sea (Rev 8:8), & Rev 11:18’s exact verb διαφθείρω (“destroy them which destroy the earth”)!",
+          "hebrew": "הִנְנִי אֵלֶיךָ הַר הַמַּשְׁחִית נְאֻם־יְהוָה הַמַּשְׁחִית אֶת־כָּל־הָאָרֶץ ... וּנְתַתִּיךָ לְהַר שְׂרֵפָה (“Behold, I am against you, O destroying mountain, declares YHWH, which destroys the whole earth ... and I will make you a burnt mountain”)",
+          "lxx_greek": "Ἰδοὺ ἐγὼ πρὸς σέ, τὸ ὄρος τὸ διεφθαρμένον τὸ διαφθεῖρον πᾶσαν τὴν γῆν ... καὶ δώσω σε εἰς ὄρος ἐμπεπυρισμένον (“Behold, I am against you, the corrupted/ruined mountain that destroys all the earth ... and I will make you a burnt mountain”)",
+          "nt_key": "Revelation 8:8; Revelation 11:18; Revelation 17:9; Daniel 2:35",
+          "note": "Three huge biblical keys sit in this single verse: (1) Babylon sits on flat Mesopotamian plains, proving “mountain” in prophetic grammar signifies a mighty empire/kingdom (unlocking Rev 17:9’s “seven mountains” & Dan 2:35); (2) LXX’s exact verb διαφθεῖρον πᾶσαν τὴν γῆν (“destroying all the earth”) is echoed verbatim in Revelation 11:18 (“destroy them which destroy the earth,” διαφθεῖραι τοὺς διαφθείροντας τὴν γῆν)! (3) Rolling it down as a “burnt mountain” directly feeds the 2nd Trumpet of Revelation 8:8!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer51_rev18_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "And they shall not take from thee a stone for a corner, nor a stone for a foundation: for thou shalt be a desolation for ever, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Lift up a standard in the land, sound the trumpet among the nations, consecrate the nations against her, raise up kings against her by me, and [that] for the people of Achanaz; set against her engines of war; bring up against her horses as a multitude of locusts.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Bring up nations against her, [even] the king of the Medes and of the whole earth, his rulers, and all his captains.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "The earth has quaked and been troubled, because the purpose of the Lord has risen up against Babylon, to make the land of Babylon a desolation, and uninhabitable.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "The warrior of Babylon has failed to fight; they shall sit there in the siege; their power is broken; they are become like women; her tabernacles have been set on fire; her bars are broken.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "One shall rush, running to meet [another] runner, and one [shall go] with tidings to meet [another] with tidings, to bring tidings to the king of Babylon, that his city is taken.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "At the end of his passages they were taken, and his cisterns they have burnt with fire, and his warriors are going forth.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "For thus saith the Lord, The houses of the king of Babylon shall be threshed as a floor in the season; yet a little while, and her harvest shall come.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "He has devoured me, he has torn me asunder, airy darkness has come upon me; Nabuchodonosor king of Babylon has swallowed me up, as a dragon has he filled his belly with my delicacies.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "My troubles and my distresses have driven me out into Babylon, shall she that dwells in Sion say; and my blood [shall be] upon the Chaldeans dwelling [there], shall Jerusalem say.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Therefore thus saith the Lord, Behold, I will judge thine adversary, and I will execute vengeance for thee; and I will waste her sea, and dry up her fountain.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And Babylon shall be a desolation, and shall not be inhabited.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "For they rose up together as lions, and as lions' whelps.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "In their heat I will give them a draught, and make them drunk, that they may be stupified, and sleep an everlasting sleep, and not awake, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And bring thou them down as lambs to the slaughter, and rams with kids.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "How has the boast of all the earth been taken and caught in a snare! how has Babylon become a desolation among the nations!",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "The sea has come up upon Babylon with the sound of its waves, and she is covered.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "Her cities are become like a dry and trackless land; not so much as one [man] shall dwell in it, neither shall a son of man lodge in it.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And I will take vengeance on Babylon, and bring forth out of her mouth what she has swallowed down, and the nations shall no more be gathered to her:",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[Omitted in the Septuagint]",
+          "greek": "— (OG LXX omission)",
+          "tag": "LXX ⇄ MT",
+          "tip": "vv. 45–48 are absent in OG LXX. MT v. 45 reads: 'My people, go ye out of the midst of her, and deliver ye every man his soul from the fierce anger of the LORD!' (echoed in Rev 18:4)."
+        }
+      ]
+    },
+    {
+      "verse": 46,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[Omitted in the Septuagint]",
+          "greek": "— (OG LXX omission)",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT v. 46 adds: 'Lest your heart faint for the rumor heard in the land... rumor one year, rumor the next, violence in the land, ruler against ruler.'"
+        }
+      ]
+    },
+    {
+      "verse": 47,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[Omitted in the Septuagint]",
+          "greek": "— (OG LXX omission)",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT v. 47 adds: 'Therefore, behold, the days come that I will do judgment upon the graven images of Babylon, and her whole land shall be confounded.'"
+        }
+      ]
+    },
+    {
+      "verse": 48,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[Omitted in the Septuagint]",
+          "greek": "— (OG LXX omission)",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT v. 48 adds: 'Then the heaven and the earth, and all that is therein, shall sing for Babylon: for the spoilers shall come unto her from the north' (cf. Rev 18:20)."
+        }
+      ]
+    },
+    {
+      "verse": 49,
+      "text": "and in Babylon the slain men of all the earth shall fall.",
+      "highlights": [
+        {
+          "phrase": "and in Babylon the slain men of all the earth shall fall.",
+          "type": "lxx_bridge",
+          "preview": "“SLAIN MEN OF ALL THE EARTH” → Direct OT prototype of Revelation 18:24 (“in her was found the blood of prophets, saints, and all slain upon the earth”) — compare Matt 23:35 carefully under the 80% Rule!",
+          "hebrew": "גַּם־בָּבֶל לִנְפֹּל חַלְלֵי יִשְׂרָאֵל גַּם־לְבָבֶל נָפְלוּ חַלְלֵי כָל־הָאָרֶץ (“As Babylon must fall for the slain of Israel, so for Babylon have fallen the slain of all the earth”)",
+          "lxx_greek": "καὶ ἐν Βαβυλῶνι πεσοῦνται τραυματίαι πάσης τῆς γῆς (“And in Babylon the slain/wounded of all the earth shall fall”)",
+          "nt_key": "Revelation 18:24; Revelation 17:6; Matthew 23:35; Luke 11:50–51",
+          "note": "Notice the exact global blood-guilt formula shared between Jeremiah 51:49 (“slain of all the earth”) and Revelation 18:24 (“in her was found the blood of prophets, and of saints, and of all that were slain upon the earth”). Open / 80% Rule Note: Because Jesus also pronounced blood-guilt “from righteous Abel unto Zacharias” upon unbelieving Jerusalem’s leaders in Matthew 23:35 / Luke 11:50–51, students debate whether Mystery Babylon in Revelation 17–18 represents imperial Rome/global empire, apostate Jerusalem, or a composite world system. Hold the exact final-city identity open while honoring the Joseph Christian Charter (Rom 11:28; Ezek 11:16).",
+          "confidence": "inconclusive",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "jer51_rev18_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 50,
+      "text": "Go forth of the land, ye that escape, and stay not; ye that are afar off, remember the Lord, and let Jerusalem come into your mind.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "We are ashamed, because we have heard our reproach; disgrace has covered our face; aliens are come into our sanctuary, [even] into the house of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "Therefore, behold, the days come, saith the Lord, when I will take vengeance upon her graven [images]: and slain men shall fall in all her land.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "For though Babylon should go up as the heaven, and though she should strengthen her walls with her power, from me shall come they that shall destroy her, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "A sound of a cry in Babylon, and great destruction in the land of the Chaldeans:",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "for the Lord has utterly destroyed Babylon, and cut off from her the great voice sounding as many waters: he has consigned her voice to destruction.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "For distress has come upon Babylon, her warriors are taken, their bows are useless: for God recompenses them.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "The Lord recompenses, and will make her leaders and her wise men and her captains completely drunk, saith the King, the Lord Almighty is his name.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "Thus saith the Lord, The wall of Babylon was made broad, but it shall be completely broken down, and her high gates shall be burnt with fire; and the peoples shall not labour in vain, nor the nations fail in [their] rule.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "The Word which the Lord commanded the Prophet Jeremias to say to Saræas son of Nerias, son of Maasæas, when he went from Sedekias king of Juda to Babylon, in the fourth year of his reign. And Saræas was over the bounties.",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "And Jeremias wrote in a book all the evils which should come upon Babylon, [even] all these words that are written against Babylon.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "And Jeremias said to Saræas, When thou art come to Babylon, and shalt see and read all these words;",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "then thou shalt say, O Lord God, thou hast spoken against this place, to destroy it, and that there should be none to dwell in it, neither man nor beast; for it shall be a desolation for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "And it shall come to pass, when thou shalt cease from reading this book, that thou shalt bind a stone upon it, and cast it into the midst of Euphrates;",
+      "highlights": [
+        {
+          "phrase": "that thou shalt bind a stone upon it, and cast it into the midst of Euphrates;",
+          "type": "lxx_bridge",
+          "preview": "STONE-BOUND SCROLL HURLED INTO THE WATERS → Re-enacted VERBATIM by the mighty angel hurling a millstone into the sea in Revelation 18:21 (“Thus shall Babylon sink, and not rise” v. 64)!",
+          "hebrew": "תִּקְשֹׁר עָלָיו אֶבֶן וְהִשְׁלַכְתּוֹ אֶל־תּוֹךְ פְּרָת ... v. 64: כָּכָה תִּשְׁקַע בָּבֶל וְלֹא־תָקוּם (“you shall tie a stone to it and cast it into the midst of the Euphrates” ... v. 64: “Thus shall Babylon sink, to rise no more”)",
+          "lxx_greek": "ἐπιδήσεις ἐπ᾽ αὐτὸ λίθον καὶ ῥίψεις αὐτὸ εἰς μέσον τοῦ Εὐφράτου ... v. 64: Οὕτως καταδύσεται Βαβυλὼν καὶ οὐ μὴ ἀναστῇ (“you shall bind a stone upon it and cast it into the midst of the Euphrates” ... v. 64: “Thus shall Babylon sink and shall not rise”)",
+          "nt_key": "Revelation 18:21; Revelation 18:20; Isaiah 13:19–20",
+          "note": "Jeremiah seals his entire 51-chapter ministry with a dramatic prophetic sign-act carried straight into Babylon by Seraiah (593 BC): tie a stone to the scroll, hurl it into the Euphrates, and pronounce “Thus shall Babylon sink, and not rise!” Six centuries later, John watches a mighty angel re-enact this EXACT sign-act on a cosmic scale in Revelation 18:21—hurling a great millstone into the sea with the identical formula: “Thus with violence shall that great city Babylon be thrown down, and shall be found no more at all!”",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer51_rev18_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 64,
+      "text": "and shalt say, Thus shall Babylon sink, and not rise, because of the evils which I bring upon it.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Thus shall Babylon sink, and not rise",
+          "greek": "Οὕτως καταδύσεται Βαβυλὼν καὶ οὐ μὴ ἀναστῇ",
+          "tag": "NT Link",
+          "tip": "Verbatim prototype of the angel's millstone pronouncement in Revelation 18:21 — 'Thus with violence shall that great city Babylon be thrown down!'"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 28,
+  "lxx_structural_note": "MT Jeremiah 51 = LXX Jeremiah 28 (because the Septuagint places the Oracles Against the Nations in the middle of Jeremiah right after ch. 25!). Old Greek LXX genuinely omits vv. 45–48 (marked cleanly below with MT hover glosses, including MT v. 45’s famous “Come out of her, My people!” echoed in Rev 18:4), keeping vv. 1–44 and 49–64 aligned 1-to-1 with MT and e-Sword!",
+  "exhibits": [
+    {
+      "id": "jer51_rev18_blueprint",
+      "type": "table",
+      "title": "Jeremiah 51 (LXX 28) → Revelation 17–18 Verbatim Blueprint",
+      "subtitle": "Seven direct structural and lexical lifts proving John modeled Mystery Babylon’s fall straight on Jeremiah 51.",
+      "verses": [
+        6,
+        7,
+        8,
+        13,
+        25,
+        49,
+        63
+      ],
+      "columns": [
+        "Jeremiah 51 (LXX 28)",
+        "Exact LXX / MT Motif",
+        "Revelation Fulfillment"
+      ],
+      "rows": [
+        [
+          "vv. 6, 50 (MT v. 45)",
+          "“Flee out of the midst of Babylon... time of her recompense”",
+          "Rev 18:4–6 (“Come out of her, my people... reward her double”)"
+        ],
+        [
+          "v. 7",
+          "“Golden cup (ποτήριον χρυσοῦν)... nations drank of her wine”",
+          "Rev 17:2, 4; 14:8; 18:3 (golden cup & intoxicated nations)"
+        ],
+        [
+          "vv. 8–9",
+          "“Babylon is fallen suddenly... judgment reached to heaven”",
+          "Rev 14:8; 18:2, 5, 10 (“Babylon is fallen... in one hour”)"
+        ],
+        [
+          "v. 13",
+          "“Dwelling on many waters (ἐφ᾽ ὕδασι πολλοῖς), rich in treasures”",
+          "Rev 17:1, 15 (whore on many waters = peoples/nations); 18:17"
+        ],
+        [
+          "v. 25",
+          "“Mountain that destroys (διαφθεῖρον) all the earth → burnt mountain”",
+          "Rev 8:8 (burning mountain); Rev 11:18 (“destroy those who destroy the earth”); 17:9"
+        ],
+        [
+          "v. 49",
+          "“In Babylon the slain of all the earth shall fall”",
+          "Rev 18:24 (“blood of prophets, saints, and all slain on earth”)"
+        ],
+        [
+          "vv. 63–64",
+          "Stone tied to scroll cast into Euphrates: “Thus shall Babylon sink”",
+          "Rev 18:21 (Angel casts great millstone into sea: “Thus shall Babylon be thrown down”)"
+        ]
+      ]
+    }
+  ]
+}

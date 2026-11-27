@@ -1,6 +1,6 @@
 # EMMAUS — Bible Decoder · Codex Build Tracker
 
-**Current Progress:** **69 / 1,189 Chapters Decoded** (OT: 60 / 929 in Brenton LXX · NT: 9 / 260 in KJV)  
+**Current Progress:** **74 / 1,189 Chapters Decoded** (OT: 64 / 929 in Brenton LXX · NT: 10 / 260 in KJV)  
 **Integrated Study Archive (`notes/my_notes.json` & `notes/my_highlights.json`):** **100% OF ALL 66 BOOKS / 1,189 CHAPTERS** — **1,958 Study Notes** & **13,380 Highlighted Verse-Versions / 46,606 Merged Color Segments** across 970 chapters.  
 **Milestones Completed:**
 - **Milestone 1 (`lens.md` Core Anchor Spine — OT & NT):** **COMPLETE (25 / 25)** + **Annotated Chapters (+2: Ezekiel 34, John 1)**
@@ -9,8 +9,18 @@
 - **End-Times Joseph / Judah / Edom / Pierced-One Cluster:** **COMPLETE (9 / 9 — Genesis 45 & 48, Isaiah 28, Ezekiel 35–36, Obadiah 1, Amos 9, Zechariah 12–13)**
 - **End-Times Gog / 3rd Sword / Shame vs. Honor / Millennium Cluster:** **COMPLETE (7 / 7 — Numbers 24, 2 Kings 25, Daniel 12, Isaiah 65, Ezekiel 44 & 47, Romans 11 + Ezekiel 39:26 update)**
 - **Joseph Charter, Remnant & LXX Falling-Wall / Little Sanctuary Cluster:** **COMPLETE (10 / 10 — Psalm 94, Zechariah 1, Isaiah 24 & 47, Jeremiah 31, Ezekiel 11 & 13, 1 Corinthians 3, John 2, Revelation 7)**
+- **Personal Notes Priority Wave 1 (Top 5 Heaviest-Noted Chapters — 90 Personal Notes):** **COMPLETE (5 / 5 — Jeremiah 4, Psalm 18, Daniel 7, Jeremiah 51, Revelation 17)**
 
 **Ethos:** Solo chapter-by-chapter analysis (no auto-generated filler, strict 4–10 high-signal cap, exact MT/LXX/DSS verification, mandatory English translations under every Hebrew & Greek Decoder box).
+
+---
+
+## Personal Notes Priority Wave 1 (Top 5 Heaviest-Noted Chapters · 90 Notes Unlocked)
+- [x] **Jeremiah 4** (`chapters/jeremiah_4.json` — 20 notes) — Heart circumcision (`σκληροκαρδίαν`, `v. 4`), Destroyer-Lion (`v. 7`), false-peace delusion (`v. 10`), Dan & Mount Ephraim paired alarm (`v. 15` → `Rev 7`), LXX torn Tabernacle curtains (`v. 20` → `Matt 27:51`), **only other `tohu va-vohu` un-creation outside Genesis 1:2 (`vv. 23–27`)**, scarlet & gold harlot betrayed by her lovers (`v. 30` → `Rev 17:4, 16`)
+- [x] **Psalm 18 (LXX 17)** (`chapters/psalm_18.json` — 18 notes) — **LXX `ὠδῖνες θανάτου` ("birth-pangs of death", `v. 4` → verbatim Pentecost quote `Acts 2:24`!)**, cosmic quake & Cherubim throne-chariot (`vv. 7–15`), **Moses’ exact name-verb `יַמְשֵׁנִי` ("drew me out of many waters", `v. 16` → `Exod 2:10`)**, Head of the Gentiles (`v. 43`), **verbatim `Rom 15:9` Gentile praise (`v. 49`)**
+- [x] **Daniel 7** (`chapters/daniel_7.json` — 18 notes) — Four Sea-Beasts (`vv. 2–7, 12` → `Rev 13:1–2`), Little Horn `στόμα λαλοῦν μεγάλα` (`v. 8` → verbatim `Rev 13:5`), **plural heavenly thrones (`θρόνοι`) & snow-white Ancient of Days (`vv. 9–10` → `Rev 1:14; 20:4, 12`)**, **Son of Man on the clouds (`vv. 13–14` → `Mark 14:62`; OG LXX *"as Ancient of Days"*)**, war with saints (`v. 21` → `Rev 13:7`), **3.5-year clock (`v. 25` → verbatim `Rev 12:14`)**, earthly Kingdom given to the saints (`v. 27` → `Rev 5:10`)
+- [x] **Jeremiah 51 (LXX 28)** (`chapters/jeremiah_51.json` — 17 notes) — *"Flee out of the midst of Babylon"* (`v. 6`, MT `v. 45` glossed → `Rev 18:4–6`), **verbatim golden cup & intoxicated nations (`v. 7` → `Rev 17:2, 4`)**, sudden fall & judgment to heaven (`vv. 8–9` → `Rev 14:8; 18:2–10`), ***"dwelling on many waters"*** (`v. 13` → `Rev 17:1, 15`), burnt destroying mountain (`v. 25` → `Rev 8:8; 11:18`), slain of all the earth (`v. 49` → `Rev 18:24`), **stone-bound scroll hurled into Euphrates (`vv. 63–64` → verbatim `Rev 18:21`)**
+- [x] **Revelation 17** (`chapters/revelation_17.json` — 17 notes) — NT Key: Harlot on *"many waters"* (`v. 1` ← `Jer 51:13`), scarlet/gold & golden cup (`v. 4` ← `Jer 4:30; 51:7`), Mystery Babylon (`v. 5` ← `Dan 4:30; Gen 11`), Abyss-Beast going to `ἀπώλεια` (`v. 8` → `Rev 11:7; 9:11`), **7 Mountains / 7 Kings / 8th Beast (`vv. 9–11`, 80% Rule)**, Lamb as `Lord of lords` (`v. 14` ← `Deut 10:17`), **10 horns hating & burning the Harlot by God’s will (`vv. 16–18` ← `Jer 4:30; Ezek 16:39–41`, 80% Rule)**
 
 ---
 
