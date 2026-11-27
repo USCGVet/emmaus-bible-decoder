@@ -16,10 +16,10 @@ A zero-dependency, text-driven Bible study reader and lexical decoder comparing 
 ---
 
 ## Current Codex Footprint
-- **330 Decoded Chapters** (**225 OT** in Brenton LXX · **105 NT** in KJV — **27.7% of the Full Canon · 22 Complete Books: Isaiah `66/66`, Revelation `22/22`, Zechariah `14/14`, Daniel `12/12`, Micah `7/7`, Ephesians `6/6`, Lamentations `5/5`, 1 Thessalonians `5/5`, James `5/5`, 1 Peter `5/5`, Ruth `4/4`, Joel `4/4` [MT/LXX], Jonah `4/4`, Malachi `4/4`, Colossians `4/4`, Nahum `3/3`, Habakkuk `3/3`, Zephaniah `3/3`, 2 Thessalonians `3/3`, Haggai `2/2`, Obadiah `1/1`, Jude `1/1`**)
-- **1,531 High-Signal Highlights** (**3,062** translated MT/LXX/GNT language boxes)
-- **758 Inline LXX / GNT Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
-- **1,958 Integrated Study Notes** (`1,488` / `76.0%` inside decoded chapters — **Over Three-Quarters of All Notes + 100% of All 4+-Note Chapters Complete!**) & **4-Color Personal Highlights** across the full 66-book canon
+- **359 Decoded Chapters** (**225 OT** in Brenton LXX · **134 NT** in KJV — **30.2% of the Full Canon · Over Half of the New Testament [`51.5%`] · 32 Complete Books: Isaiah `66/66`, Revelation `22/22`, Zechariah `14/14`, Daniel `12/12`, Micah `7/7`, Galatians `6/6`, Ephesians `6/6`, 1 Timothy `6/6`, Lamentations `5/5`, 1 Thessalonians `5/5`, James `5/5`, 1 Peter `5/5`, 1 John `5/5`, Ruth `4/4`, Joel `4/4` [MT/LXX], Jonah `4/4`, Malachi `4/4`, Philippians `4/4`, Colossians `4/4`, 2 Timothy `4/4`, Nahum `3/3`, Habakkuk `3/3`, Zephaniah `3/3`, 2 Thessalonians `3/3`, Titus `3/3`, 2 Peter `3/3`, Haggai `2/2`, Obadiah `1/1`, Philemon `1/1`, 2 John `1/1`, 3 John `1/1`, Jude `1/1`**)
+- **1,616 High-Signal Highlights** (**3,232** translated MT/LXX/GNT language boxes)
+- **812 Inline LXX / GNT Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
+- **1,958 Integrated Study Notes** (`1,522` / `77.7%` inside decoded chapters — **All 17 Short Books [≤ 7 chs], All 5 One-Chapter Books, All Prison, Pastoral & General Epistles + 100% of All 4+-Note Chapters Complete!**) & **4-Color Personal Highlights** across the full 66-book canon
 - **Two Curated Reading Themes:** **Vigil** (dark candlelight) & **Parchment** (daylight manuscript)
 
 ---

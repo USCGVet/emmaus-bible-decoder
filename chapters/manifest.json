@@ -2938,6 +2938,28 @@
       "subtitle": "Caught Up (`Harpazo`) to the Third Heaven & Paradise, “My Grace Is Sufficient for Thee” & Pa"
     },
     {
+      "id": "galatians_1",
+      "file": "chapters/galatians_1.json",
+      "book": "Galatians",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Galatians 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Exodus Rescue From This Present Evil Age, Double `Anathema` Even Against an Angel From Heave"
+    },
+    {
+      "id": "galatians_2",
+      "file": "chapters/galatians_2.json",
+      "book": "Galatians",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Galatians 2",
+      "lxxLabel": "GNT",
+      "subtitle": "Titus Uncircumcised, Right Hands of Fellowship, Confronting Peter at Antioch, Triple `Sola F"
+    },
+    {
       "id": "galatians_3",
       "file": "chapters/galatians_3.json",
       "book": "Galatians",
@@ -2947,6 +2969,28 @@
       "label": "Galatians 3",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Six Interlocking OT Quotations Proving Justification by Faith Alone: Gospel"
+    },
+    {
+      "id": "galatians_4",
+      "file": "chapters/galatians_4.json",
+      "book": "Galatians",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Galatians 4",
+      "lxxLabel": "GNT",
+      "subtitle": "The Fulness of Time, Trinitarian “Spirit of His Son” Crying `Abba`, & Hagar/Sarah With Verba"
+    },
+    {
+      "id": "galatians_5",
+      "file": "chapters/galatians_5.json",
+      "book": "Galatians",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Galatians 5",
+      "lxxLabel": "GNT",
+      "subtitle": "Standing Fast in Liberty, Faith Working Through Love, Verbatim LXX `Leviticus 19:18` & the N"
     },
     {
       "id": "galatians_6",
@@ -3024,6 +3068,50 @@
       "label": "Ephesians 6",
       "lxxLabel": "GNT",
       "subtitle": "The Fifth Commandment, Impartial Heavenly Master & The Whole Armor of God Lifted Straight Fr"
+    },
+    {
+      "id": "philippians_1",
+      "file": "chapters/philippians_1.json",
+      "book": "Philippians",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Philippians 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Fellowship in the Core Gospel, Chains Evangelizing Caesar’s Palace, Verbatim LXX `Job 13:16`"
+    },
+    {
+      "id": "philippians_2",
+      "file": "chapters/philippians_2.json",
+      "book": "Philippians",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Philippians 2",
+      "lxxLabel": "GNT",
+      "subtitle": "The `Carmen Christi` Kenosis Hymn, Applying `Isaiah 45:21–23`’s Exclusive YHWH Oath to Jesus"
+    },
+    {
+      "id": "philippians_3",
+      "file": "chapters/philippians_3.json",
+      "book": "Philippians",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Philippians 3",
+      "lxxLabel": "GNT",
+      "subtitle": "True Heart Circumcision in the Spirit, Benjaminite Pedigree Counted Dung for Christ’s Righte"
+    },
+    {
+      "id": "philippians_4",
+      "file": "chapters/philippians_4.json",
+      "book": "Philippians",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Philippians 4",
+      "lxxLabel": "GNT",
+      "subtitle": "The Book of Life, God’s Garrison Peace, True Context of `Philippians 4:13`, Tabernacle Fragr"
     },
     {
       "id": "colossians_1",
@@ -3158,6 +3246,50 @@
       "subtitle": "The Word Running Swiftly, Honest Labor Over Idleness & Paul’s Handwritten Signature Token — "
     },
     {
+      "id": "1_timothy_1",
+      "file": "chapters/1_timothy_1.json",
+      "book": "1 Timothy",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Timothy 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Love From a Pure Heart, the Lawful Use of the Ten Commandments, the Chief of Sinners & the K"
+    },
+    {
+      "id": "1_timothy_2",
+      "file": "chapters/1_timothy_2.json",
+      "book": "1 Timothy",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Timothy 2",
+      "lxxLabel": "GNT",
+      "subtitle": "Praying for Rulers, One God & One Mediator, the Universal Ransom (`Job 33; Isa 35; Mark 10:4"
+    },
+    {
+      "id": "1_timothy_3",
+      "file": "chapters/1_timothy_3.json",
+      "book": "1 Timothy",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Timothy 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Overseer & Deacon Character, the Church as Pillar of Truth & the Six-Line Incarnation Hymn ("
+    },
+    {
+      "id": "1_timothy_4",
+      "file": "chapters/1_timothy_4.json",
+      "book": "1 Timothy",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Timothy 4",
+      "lxxLabel": "GNT",
+      "subtitle": "Latter-Times Demonic Asceticism, Goodness of Creation, Eternal Godliness & “Doctrine Matters"
+    },
+    {
       "id": "1_timothy_5",
       "file": "chapters/1_timothy_5.json",
       "book": "1 Timothy",
@@ -3167,6 +3299,105 @@
       "label": "1 Timothy 5",
       "lxxLabel": "GNT",
       "subtitle": "The Church as Covenant Family, Honoring True Widows, Household Provision & Paul Quoting Luke"
+    },
+    {
+      "id": "1_timothy_6",
+      "file": "chapters/1_timothy_6.json",
+      "book": "1 Timothy",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Timothy 6",
+      "lxxLabel": "GNT",
+      "subtitle": "Godliness With Contentment, Love of Money, Christ’s Future Appearing Refuting Preterism & Ki"
+    },
+    {
+      "id": "2_timothy_1",
+      "file": "chapters/2_timothy_1.json",
+      "book": "2 Timothy",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Timothy 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Generational Faith, Fanning the Flame, Christ Abolishing Death & Guarding the Sacred Deposit"
+    },
+    {
+      "id": "2_timothy_2",
+      "file": "chapters/2_timothy_2.json",
+      "book": "2 Timothy",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Timothy 2",
+      "lxxLabel": "GNT",
+      "subtitle": "The Unbound Word, Enduring to Reign With Christ, Rightly Cutting Scripture Against Early Pre"
+    },
+    {
+      "id": "2_timothy_3",
+      "file": "chapters/2_timothy_3.json",
+      "book": "2 Timothy",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Timothy 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Last-Days Hollow Formality, Jannes & Jambres, Inevitable Persecution & God-Breathed Scriptur"
+    },
+    {
+      "id": "2_timothy_4",
+      "file": "chapters/2_timothy_4.json",
+      "book": "2 Timothy",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Timothy 4",
+      "lxxLabel": "GNT",
+      "subtitle": "Judging the Living & the Dead, Preaching to Itching-Ear Times, Paul’s Swan Song & Delivered "
+    },
+    {
+      "id": "titus_1",
+      "file": "chapters/titus_1.json",
+      "book": "Titus",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Titus 1",
+      "lxxLabel": "GNT",
+      "subtitle": "The God Who Cannot Lie, Elder = Bishop Stewardship, Epimenides of Crete & Heart Purity Over "
+    },
+    {
+      "id": "titus_2",
+      "file": "chapters/titus_2.json",
+      "book": "Titus",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Titus 2",
+      "lxxLabel": "GNT",
+      "subtitle": "Grace as Divine Tutor, the Blessed Hope & Granville Sharp Deity Lock, and Verbatim LXX `Ps 1"
+    },
+    {
+      "id": "titus_3",
+      "file": "chapters/titus_3.json",
+      "book": "Titus",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Titus 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Civic Honor, Hosea 13:4’s Shared “Saviour” Deity Lock, New-Genesis Regeneration & Maintainin"
+    },
+    {
+      "id": "philemon_1",
+      "file": "chapters/philemon_1.json",
+      "book": "Philemon",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Philemon 1",
+      "lxxLabel": "GNT",
+      "subtitle": "The Imputation Gospel in Miniature, the Onesimus Name-Pun & Brotherhood Dismantling Slavery "
     },
     {
       "id": "hebrews_1",
@@ -3356,6 +3587,17 @@
       "subtitle": "The Book of 1 Peter Complete (5/5) — Shepherding Without Domination Until the Chief Shepherd"
     },
     {
+      "id": "2_peter_1",
+      "file": "chapters/2_peter_1.json",
+      "book": "2 Peter",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Peter 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Granville Sharp Deity Lock, Partakers of the Divine Nature, Transfiguration Eyewitnesses & t"
+    },
+    {
       "id": "2_peter_2",
       "file": "chapters/2_peter_2.json",
       "book": "2 Peter",
@@ -3367,6 +3609,39 @@
       "subtitle": "False Teachers Denying the Master Who Bought Them, Genesis 6 Watchers in Tartarus, Righteous"
     },
     {
+      "id": "2_peter_3",
+      "file": "chapters/2_peter_3.json",
+      "book": "2 Peter",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Peter 3",
+      "lxxLabel": "GNT",
+      "subtitle": "OT Prophets Still in Play, Uniformitarian Scoffers, the 1,000-Year Day Clock, the Day of God"
+    },
+    {
+      "id": "1_john_1",
+      "file": "chapters/1_john_1.json",
+      "book": "1 John",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 John 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Micah 5’s Eternal Word Touched by Human Hands, God Is Light & Righteous Forgiveness Through "
+    },
+    {
+      "id": "1_john_2",
+      "file": "chapters/1_john_2.json",
+      "book": "1 John",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 John 2",
+      "lxxLabel": "GNT",
+      "subtitle": "Our Heavenly Advocate & Propitiation, Forgiven “For His Name’s Sake,” Eden’s Threefold Trap "
+    },
+    {
       "id": "1_john_3",
       "file": "chapters/1_john_3.json",
       "book": "1 John",
@@ -3376,6 +3651,50 @@
       "label": "1 John 3",
       "lxxLabel": "GNT",
       "subtitle": "Lavished Otherworldly Love, Seeing Christ Face-to-Face (`Job 19:25–27`), Destroying the Devi"
+    },
+    {
+      "id": "1_john_4",
+      "file": "chapters/1_john_4.json",
+      "book": "1 John",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 John 4",
+      "lxxLabel": "GNT",
+      "subtitle": "Testing the Spirits by the Incarnation, “God Is Love” Defined at Calvary & Perfect Love Cast"
+    },
+    {
+      "id": "1_john_5",
+      "file": "chapters/1_john_5.json",
+      "book": "1 John",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 John 5",
+      "lxxLabel": "GNT",
+      "subtitle": "Faith’s Victory (`Νίκη`), the Threefold Witness & `Comma Johanneum` Record, Present-Tense Et"
+    },
+    {
+      "id": "2_john_1",
+      "file": "chapters/2_john_1.json",
+      "book": "2 John",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 John 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Truth Welded to Love, the Incarnation Litmus Test of Antichrist & Guarding the House Church "
+    },
+    {
+      "id": "3_john_1",
+      "file": "chapters/3_john_1.json",
+      "book": "3 John",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "3 John 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Soul Prosperity, Mission Hospitality & Exposing Church Dictator Diotrephes (Completes 3 John"
     },
     {
       "id": "jude_1",
