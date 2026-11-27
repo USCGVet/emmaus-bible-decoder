@@ -1,0 +1,301 @@
+{
+  "book": "Joel",
+  "chapter": 2,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Trumpet Alarm in Zion, Eden Turned Desert Behind the Invading Host (Rev 9:7–9; Ps 18:29, 33–34), Revelation 6:17’s Exact Source (“Who Can Resist It?”), Rending Hearts Not Garments, the Northern Adversary Destroyed Between Two Seas & Restoring the Locust-Eaten Years: Joel blows the shofar on Mount Zion for a Day of darkness and gloominess unlike any before or after (vv. 1–2 → Dan 12:1; Matt 24:21!). Before the marching army the land blooms like Eden (“a paradise of delight”); behind them lies a scorched wasteland (v. 3). Horse-like, chariot-roaring warriors scale walls without breaking rank (vv. 4–9 — your study notes link both Psalm 18:29, 33–34’s wall-leaping warriors AND Revelation 9:7–9’s locust-horses!) until sun, moon, and stars go dark and God’s voice thunders Revelation 6:17’s exact question: “The day of the LORD is great... and who shall be able to resist it?” (vv. 10–11). Yet mercy breaks through at v. 12: “Rend your hearts, and not your garments!” (v. 13 → Exod 34:6). When priests weep between porch and altar (v. 17), YHWH becomes jealous for His land, drives “the Northerner” (701 BC Assyrian type + end-time Gog/Antichrist!) to rot between the Dead Sea and Mediterranean (v. 20), sends the early and latter rain (v. 23 — MT “Teacher of Righteousness” הַמּוֹרֶה לִצְדָקָה!), restores every locust-eaten year (v. 25), and vows twice: “My people shall no more be ashamed forever!” (vv. 26–27 → Rom 9:33)!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Sound the trumpet in Sion, make a proclamation in my holy mountain, and let all the inhabitants of the land be confounded: for the day of the Lord is near;",
+      "highlights": [
+        {
+          "phrase": "Sound the trumpet in Sion, make a proclamation in my holy mountain, and let all the inhabitants of the land be confounded: for the day of the Lord is near;",
+          "type": "prophetic_link",
+          "preview": "THE ZION SHOFAR ALARM OF THE DAY OF THE LORD! → Your master cross-reference note weaves Joel 2 directly through Isaiah 13 & 34, Jeremiah 46 & 50–51, Psalm 18, Zechariah 2–5, and Revelation 6, 14, 16 & 19 — where the trumpet summons Israel to wakefulness before the Day of darkness and cloud (v. 2)!",
+          "hebrew": "תִּקְעוּ שׁוֹפָר בְּצִיּוֹן וְהָרִיעוּ בְּהַר קָדְשִׁי יִרְגְּזוּ כֹּל יֹשְׁבֵי הָאָרֶץ כִּי־בָא יוֹם־יְהוָה כִּי קָרוֹב (“Blow a shofar in Zion, sound an alarm on My holy mountain; let all inhabitants of the land tremble, for the Day of YHWH comes, for it is near”)",
+          "lxx_greek": "Σαλπίσατε σάλπιγγι ἐν Σιων, κηρύξατε ἐν ὄρει ἁγίῳ μου, καὶ συγχυθήτωσαν πάντες οἱ κατοικοῦντες τὴν γῆν, διότι πάρεστιν ἡμέρα κυρίου, ὅτι ἐγγύς (“Sound a trumpet in Zion, proclaim on My holy mountain, and let all inhabitants of the land be confounded, for the Day of the Lord is present, for it is near”)",
+          "nt_key": "Isaiah 13:6–10; 34:4–9; Zephaniah 1:14–16; Matthew 24:29–31; Revelation 6:12–17",
+          "note": "Notice how Joel 2:2 echoes Daniel 12:1 and Matthew 24:21 (“there has not been from the beginning one like it, and after it there shall not be again”)! And look at v. 3’s Eden motif: MT calls the land “like the Garden of Eden” (כְּגַן־עֵדֶן) and LXX translates it “like a paradise of delight” (ὡς παράδεισος τρυφῆς — exact LXX phrasing of Genesis 2:8 & 3:23!) scorched into desert before God’s Day!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "joel2_day_and_restoration"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "for a day of darkness and gloominess is near, a day of cloud and mist: a numerous and strong people shall be spread upon the mountains as the morning; there has not been from the beginning one like it, and after it there shall not be again even to the years of many generations.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Before them is a consuming fire, and behind them is a flame kindled: the land before them is as a paradise of delight, and behind them a desolate plain: and there shall none of them escape.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "as a paradise of delight,",
+          "greek": "ὡς παράδεισος τρυφῆς",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads כְּגַן־עֵדֶן ('like the Garden of Eden') — LXX renders Eden as 'paradise of delight' (exact Gen 2:8 & 3:23 wording), turning invasion into an Eden-reversal!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Their appearance is as the appearance of horses; and as horsemen, so shall they pursue.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "As the sound of chariots on the tops of mountains shall they leap, and as the sound of a flame of fire devouring stubble, and as a numerous and strong people setting themselves in array for battle.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Before them shall the people be crushed: every face [shall be] as the blackness of a caldron.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "As warriors shall they run, and as men of war shall they mount on the walls; and each shall move in his [right] path, and they shall not turn aside from their tracks:",
+      "highlights": [
+        {
+          "phrase": "As warriors shall they run, and as men of war shall they mount on the walls; and each shall move in his [right] path, and they shall not turn aside from their tracks:",
+          "type": "prophetic_link",
+          "preview": "WALL-SCALING INVADERS — LINKED IN YOUR NOTES TO PSALM 18:29, 33–34 & REVELATION 9:7–9! → Notice the uncanny dual mirror: vv. 4–9 describe a supernaturally disciplined, wall-climbing army whose horse-and-chariot thunder John quotes in Revelation 9:7–9, while Psalm 18:29 & 33–34 picture David’s God-empowered warriors leaping walls and treading high places!",
+          "hebrew": "כְּגִבּוֹרִים יְרֻצוּן כְּאַנְשֵׁי מִלְחָמָה יַעֲלוּ חוֹמָה וְאִישׁ בִּדְרָכָיו יֵלֵכוּן (“Like mighty warriors they run; like men of war they climb the wall; each marches in his own course”)",
+          "lxx_greek": "ὡς μαχηταὶ δραμοῦνται καὶ ὡς ἄνδρες πολεμισταὶ ἀναβήσονται ἐπὶ τὰ τείχη, καὶ ἕκαστος ἐν τῇ ὁδῷ αὐτοῦ πορεύσεται (“Like fighters they shall run and like men of war they shall climb the walls, and each shall go on his path”)",
+          "nt_key": "Revelation 9:7–10; Psalm 18:29, 33–34; Isaiah 34:9; Revelation 19:14",
+          "note": "Your study notes track vv. 4–9 across Psalm 18:29, 33–34 and Isaiah 34:9! Notice why vv. 2–11 have sparked rich discussion among careful readers: v. 11 calls this unstoppable force “His camp” executing His word (just as Assyria was “the rod of My anger” in Isa 10:5 and the locusts are “My great army” in v. 25!), yet v. 20 later expels “the Northerner” to rot in the sea—showing how God sovereignly wields even a terrifying invading army as a rod of discipline before destroying it!",
+          "confidence": "working_echo",
+          "anchor": "nested_clocks",
+          "exhibit_id": "joel2_day_and_restoration"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "and not one shall stand aloof from his brother: they shall go on weighed down with their arms, and they fall upon their weapons, yet shall they in no wise be destroyed.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "They shall seize upon the city, and run upon the walls, and go up upon the houses, and enter in through the windows as thieves.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Before them the earth shall be confounded, and the sky shall be shaken: the sun and the moon shall be darkened, and the stars shall withdraw their light.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the Lord shall utter his voice before his host: for his camp is very great: for the execution of his words is mighty: for the day of the Lord is great, very glorious, and who shall be able to [resist] it?",
+      "highlights": [
+        {
+          "phrase": "for the day of the Lord is great, very glorious, and who shall be able to [resist] it?",
+          "type": "lxx_bridge",
+          "preview": "DIRECT SOURCE OF REVELATION 6:17 (“FOR THE GREAT DAY OF HIS WRATH IS COME; AND WHO SHALL BE ABLE TO STAND?”)! → Paired with v. 10’s exact 6th-Seal blackout (“the sun and the moon shall be darkened, and the stars shall withdraw their light”), your study note nails this verbatim bridge from Joel 2:10–11 into Revelation 6:12–17!",
+          "hebrew": "כִּי־גָדוֹל יוֹם־יְהוָה וְנוֹרָא מְאֹד וּמִי יְכִילֶנּוּ (“For great is the Day of YHWH and exceedingly awesome/dreadful, and who can endure it?”)",
+          "lxx_greek": "ὅτι μεγάλη ἡ ἡμέρα τοῦ κυρίου, μεγάλη καὶ ἐπιφανὴς σφόδρα, καὶ τίς ἔσται ἱκανὸς αὐτῇ (“For great is the Day of the Lord, great and exceedingly glorious/manifest, and who will be sufficient for it?”)",
+          "nt_key": "Revelation 6:12–17; Malachi 3:2; Nahum 1:6; Isaiah 13:10; Revelation 19:11–16",
+          "note": "Look at the dramatic LXX word ἐπιφανής (“manifest / glorious”) translating Hebrew נוֹרָא (“awesome/dreadful”)—the exact same LXX rendering that appears again in Joel 3:4 [KJV 2:31] and is quoted verbatim by Peter at Pentecost in Acts 2:20! And Revelation 6:17 lifts Joel 2:11’s climactic question (“who is able to stand?”) right after quoting v. 10’s darkened sun, moon, and stars!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "joel2_day_and_restoration"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Now therefore, saith the Lord your God, turn to me with all your heart, and with fasting, and with weeping, and with lamentation:",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and rend your hearts, and not your garments, and turn to the Lord your God: for he is merciful and compassionate, long-suffering, and plenteous in mercy, and repents of evils.",
+      "highlights": [
+        {
+          "phrase": "and rend your hearts, and not your garments, and turn to the Lord your God: for he is merciful and compassionate, long-suffering, and plenteous in mercy, and repents of evils.",
+          "type": "lxx_bridge",
+          "preview": "EXODUS 34:6 MERCY BREAKING INTO JUDGMENT — GOD WANTS TORN HEARTS, NOT PERFORMATIVE CLOTHING! → Followed by v. 14 (“Who knows if He will turn and leave a blessing, grain and drink offering!” — your note recalls BOTH 701 BC Sennacherib’s miraculous reprieve in Isa 36–37 AND the bread-and-wine memorial of the Lord’s Table)!",
+          "hebrew": "וְקִרְעוּ לְבַבְכֶם וְאַל־בִּגְדֵיכֶם וְשׁוּבוּ אֶל־יְהוָה אֱלֹהֵיכֶם כִּי־חַנּוּן וְרַחוּם הוּא אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד (“And tear your heart and not your garments, and return to YHWH your God, for gracious and compassionate is He, slow to anger and abounding in covenant love”)",
+          "lxx_greek": "καὶ διαρρήξατε τὰς καρδίας ὑμῶν καὶ μὴ τὰ ἱμάτια ὑμῶν, καὶ ἐπιστράφητε πρὸς κύριον τὸν θεὸν ὑμῶν, ὅτι ἐλεήμων καὶ οἰκτίρμων ἐστίν, μακρόθυμος καὶ πολυέλεος (“And tear your hearts and not your garments, and turn back to the Lord your God, for He is merciful and compassionate, patient and rich in mercy”)",
+          "nt_key": "Exodus 34:6; Psalm 51:17; Jonah 4:2; Matthew 6:16–18; Luke 18:13–14",
+          "note": "In ancient Israel, tearing one’s cloak was the outward display of grief—easy to fake without changing the heart! Joel quotes YHWH’s own self-revelation to Moses at Sinai (Exod 34:6) to prove that even at the midnight hour of the Day of the LORD, genuine heart-repentance unleashes mercy (v. 18: “the Lord was jealous for His land and spared His people”)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "joel2_day_and_restoration"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Who knows if he will return, and repent, and leave a blessing behind him, even a meat-offering and a drink-offering to the Lord your God?",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Sound the trumpet in Sion, sanctify a fast, proclaim a [solemn] service:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "gather the people, sanctify the congregation, assemble the elders, gather the infants at the breast: let the bridegroom go forth of his chamber, and the bride out of her closet.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Between the porch and the altar let the priests that minister to the Lord weep, and say, Spare thy people, O Lord, and give not thine heritage to reproach, that the heathen should rule over them, lest they should say among the heathen, Where is their God?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "But the Lord was jealous of his land, and spared his people.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the Lord answered and said to his people, Behold, I [will] send you corn, and wine, and oil, and ye shall be satisfied with them: and I will no longer make you a reproach among the Gentiles.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And I will chase away from you the northern [adversary], and will drive him away into a dry land, and I will sink his face in the former sea, and his back parts in the latter sea, and his ill savour shall come up, and his stink shall come up, because he has wrought great things.",
+      "highlights": [
+        {
+          "phrase": "And I will chase away from you the northern [adversary], and will drive him away into a dry land, and I will sink his face in the former sea, and his back parts in the latter sea,",
+          "type": "prophetic_link",
+          "preview": "THE NORTHERNER (הַצְּפוֹנִי / τὸν ἀπὸ βορρᾶ) CRUSHED BETWEEN THE DEAD SEA AND THE MEDITERRANEAN! → Your study note connects 701 BC Assyria (Isa 10; Hab 1) — historical invaders ALWAYS entered Israel from the north — as the direct prophetic blueprint for Ezekiel 38–39’s northern Gog coalition and the end-time Antichrist!",
+          "hebrew": "וְאֶת־הַצְּפוֹנִי אַרְחִיק מֵעֲלֵיכֶם וְהִדַּחְתִּיו אֶל־אֶרֶץ צִיָּה וּשְׁמָמָה אֶת־פָּנָיו אֶל־הַיָּם הַקַּדְמֹנִי וְסֹפוֹ אֶל־הַיָּם הָאַחֲרוֹן (“And the Northerner I will drive far away from you into a parched and desolate land, his vanguard into the eastern [Dead] sea and his rearguard into the western [Mediterranean] sea”)",
+          "lxx_greek": "καὶ τὸν ἀπὸ βορρᾶ ἐκδιώξω ἀφ᾽ ὑμῶν καὶ ἐξώσω αὐτὸν εἰς γῆν ἄνυδρον, καὶ ἀφανιῶ τὸ πρόσωπον αὐτοῦ εἰς τὴν θάλασσαν τὴν πρώτην καὶ τὰ ὀπίσω αὐτοῦ εἰς τὴν θάλασσαν τὴν ἐσχάτην (“And the one from the north I will chase away from you into a waterless land, and I will destroy his front in the first sea and his rear in the last sea”)",
+          "nt_key": "Isaiah 10:24–34; 37:36; Ezekiel 38:6, 15; 39:2–11; Daniel 11:40–45",
+          "note": "Notice the remarkable double horizon your notes identify! Locust swarms normally blew into Judah from the south or east, NOT from the north—which immediately reveals that “the Northerner” (הַצְּפוֹנִי) transcends mere insects, pointing to the northern imperial invaders (701 BC Assyria, Babylon, Daniel 11:40’s King of the North, and Ezekiel 38:15’s Gog from the uttermost north) whose rotting corpse is buried between Israel’s two seas (compare Ezek 39:11’s Valley of Hamon-Gog east of the Dead Sea)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "joel2_day_and_restoration"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Be of good courage, O land; rejoice and be glad: for the Lord has done great things.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Be of good courage, ye beasts of the plain, for the plains of the wilderness have budded, for the trees have borne their fruit, the fig-tree and the vine have yielded their strength.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Rejoice then and be glad, ye children of Sion, in the Lord your God: for he has given you food fully, and he will rain on you the early and the latter rain, as before.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "for he has given you food fully, and he will rain on you the early and the latter rain,",
+          "greek": "ὅτι ἔδωκεν ὑμῖν τὰ βρώματα εἰς δικαιοσύνην, καὶ βρέξει ὑμῖν ὑετὸν πρώιμον καὶ ὄψιμον",
+          "tag": "LXX ⇄ MT",
+          "tip": "FAMOUS DSS / MT DELTA: MT reads הַמּוֹרֶה לִצְדָקָה ('the early rain in righteousness' OR 'the Teacher of Righteousness' — the Qumran Dead Sea Scrolls' famous title!), while LXX reads 'food unto righteousness' + early & latter rain (Jas 5:7)!"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "And the floors shall be filled with corn, and the presses shall overflow with wine and oil.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And I will recompense you for the years which the locust, and the caterpillar, and the palmerworm, and the cankerworm have eaten, [even] my great army, which I sent against you.",
+      "highlights": [
+        {
+          "phrase": "And I will recompense you for the years which the locust, and the caterpillar, and the palmerworm, and the cankerworm have eaten, [even] my great army, which I sent against you.",
+          "type": "lxx_bridge",
+          "preview": "GOD RESTORES THE LOCUST-EATEN YEARS + TWICE PROMISES “MY PEOPLE SHALL NEVER BE PUT TO SHAME” (vv. 26–27 → ROM 9:33)! → Right after v. 23’s early & latter rain [MT הַמּוֹרֶה לִצְדָקָה — “Teacher of Righteousness” / “rain for vindication”], God heals EVERY lost season and banishes Israel’s shame forever!",
+          "hebrew": "וְשִׁלַּמְתִּי לָכֶם אֶת־הַשָּׁנִים אֲשֶׁר אָכַל הָאַרְבֶּה הַיֶּלֶק וְהֶחָסִיל וְהַגָּזָם חֵילִי הַגָּדוֹל (“And I will repay you for the years that the swarming-locust, hopping-locust, stripping-locust, and cutting-locust have eaten, My great army”)",
+          "lxx_greek": "καὶ ἀνταποδώσω ὑμῖν ἀντὶ τῶν ἐτῶν ὧν κατέφαγεν ἡ ἀκρὶς καὶ ὁ βροῦχος καὶ ἡ ἐρυσίβη καὶ ἡ κάμπη, ἡ δύναμίς μου ἡ μεγάλη (“And I will repay you for the years which the locust, wingless locust, cankerworm, and caterpillar devoured, My great force”)",
+          "nt_key": "Isaiah 28:16; 61:7; Romans 9:33; 10:11; James 5:7; Joel 1:4",
+          "note": "Look at the breathtaking symmetry closing Joel 2: every single one of the four devourers named in Joel 1:4 is paid back in full (v. 25), and vv. 26 and 27 repeat the exact covenant refrain “My people shall never be put to shame” (οὐ μὴ καταισχυνθῇ — the identical verb quoted by Paul from Isa 28:16 in Rom 9:33 & 10:11 right before quoting Joel 3:5 [KJV 2:32] in Rom 10:13)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "joel2_day_and_restoration"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "And ye shall eat abundantly, and be satisfied, and shall praise the name of the Lord your God [for the things] which he has wrought wonderfully with you: and my people shall not be ashamed for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And ye shall know that I am in the midst of Israel, and [that] I am the Lord your God, and [that] there is none else beside me; and my people shall no more be ashamed for ever.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and my people shall no more be ashamed for ever.",
+          "greek": "καὶ οὐ μὴ καταισχυνθῇ ὁ λαός μου εἰς τὸν αἰῶνα",
+          "tag": "NT Key",
+          "tip": "Repeated back-to-back in vv. 26 & 27! Exact Greek verb (καταισχύνω) Paul joins to Joel 3:5 [KJV 2:32] in Romans 10:11–13!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 2,
+  "lxx_structural_note": "LXX & MT Joel 2 contain 27 verses (= KJV Joel 2:1–27). The famous Pentecost Spirit-outpouring verses that KJV prints as Joel 2:28–32 form their own separate 5-verse chapter in BOTH the Hebrew Masoretic Text and Brenton’s Septuagint — decoded next as Joel 3 (LXX/MT 3:1–5)!",
+  "exhibits": [
+    {
+      "id": "joel2_day_and_restoration",
+      "type": "table",
+      "title": "Joel 2 — The Pivot From Day of Wrath (vv. 1–11) to Jealous Restoration (vv. 12–27)",
+      "subtitle": "How Joel 2 links 701 BC Assyria, Psalm 18, Revelation 6 & 9, and the Qumran “Teacher of Righteousness” delta.",
+      "verses": [
+        1,
+        7,
+        11,
+        13,
+        20,
+        25
+      ],
+      "columns": [
+        "Joel 2 Section",
+        "Key Image & Text",
+        "Prophetic / NT Connection"
+      ],
+      "rows": [
+        [
+          "Alarm & Invading Host (vv. 1–9)",
+          "Shofar in Zion; Eden → desert; wall-climbing horses",
+          "Revelation 9:7–9; Psalm 18:29, 33–34; Isa 13 & 34"
+        ],
+        [
+          "Cosmic Blackout (vv. 10–11)",
+          "Sun/moon darkened; “Who can endure/resist it?”",
+          "Direct source of Revelation 6:12–17 (6th Seal!)"
+        ],
+        [
+          "Call to Repent (vv. 12–17)",
+          "“Rend your hearts, not garments”; priests weep",
+          "Exodus 34:6 mercy; 701 BC Isa 36–37 + end times"
+        ],
+        [
+          "The Northerner Expelled (v. 20)",
+          "Driven between Dead Sea & Mediterranean",
+          "Assyria (Isa 10) → Gog (Ezek 38–39) & Dan 11:40"
+        ],
+        [
+          "Rain & Restored Years (vv. 23–27)",
+          "MT “Teacher of Righteousness”; locust years repaid",
+          "James 5:7; Romans 9:33; 10:11–13 (“never ashamed”)"
+        ]
+      ]
+    }
+  ]
+}

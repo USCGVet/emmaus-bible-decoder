@@ -1255,6 +1255,39 @@
       "subtitle": "The Millennial River of Life, Healing Leaves, Joseph’s Double Portion, & Naturalized Gentile"
     },
     {
+      "id": "daniel_1",
+      "file": "chapters/daniel_1.json",
+      "book": "Daniel",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Daniel 1",
+      "lxxLabel": "LXX 1",
+      "subtitle": "Isaiah 39:6–7 Fulfilled to the Letter, Temple Vessels Carried to Shinar (Babylon), Babylon’s"
+    },
+    {
+      "id": "daniel_2",
+      "file": "chapters/daniel_2.json",
+      "book": "Daniel",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Daniel 2",
+      "lxxLabel": "LXX 2",
+      "subtitle": "Nebuchadnezzar’s Great Metallic Colossus of Four Gentile Empires (Babylon → Medo-Persia → Gr"
+    },
+    {
+      "id": "daniel_3",
+      "file": "chapters/daniel_3.json",
+      "book": "Daniel",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Daniel 3",
+      "lxxLabel": "LXX 3",
+      "subtitle": "The 60×6 Cubit Golden Image of Dura (Rev 13:15 Prototype!), Unconditional Faith (“Even If No"
+    },
+    {
       "id": "daniel_4",
       "file": "chapters/daniel_4.json",
       "book": "Daniel",
@@ -1264,6 +1297,28 @@
       "label": "Daniel 4",
       "lxxLabel": "LXX 4",
       "subtitle": "Nebuchadnezzar’s royal proclamation of his humbling: decreed by the heavenly Council of Watc"
+    },
+    {
+      "id": "daniel_5",
+      "file": "chapters/daniel_5.json",
+      "book": "Daniel",
+      "chapter": 5,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Daniel 5",
+      "lxxLabel": "LXX 5",
+      "subtitle": "Belshazzar’s Last Banquet (Oct 12, 539 BC!), Profaning Jerusalem’s Temple Vessels, “Third Ru"
+    },
+    {
+      "id": "daniel_6",
+      "file": "chapters/daniel_6.json",
+      "book": "Daniel",
+      "chapter": 6,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Daniel 6",
+      "lxxLabel": "LXX 6",
+      "subtitle": "State-Mandated King-Worship Ban, Daniel’s Open Windows Toward Jerusalem (LXX v. 11), the Sea"
     },
     {
       "id": "daniel_7",
@@ -1277,6 +1332,17 @@
       "subtitle": "The Master End-Times Courtroom — Four Sea-Beasts, the Little Horn, the 3.5-Year Clock, the A"
     },
     {
+      "id": "daniel_8",
+      "file": "chapters/daniel_8.json",
+      "book": "Daniel",
+      "chapter": 8,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Daniel 8",
+      "lxxLabel": "LXX 8",
+      "subtitle": "The Medo-Persian Ram Crushed by Alexander the Great’s Swift Greek Goat (200 Years Early!), A"
+    },
+    {
       "id": "daniel_9",
       "file": "chapters/daniel_9.json",
       "book": "Daniel",
@@ -1286,6 +1352,28 @@
       "label": "Daniel 9",
       "lxxLabel": "LXX 9",
       "subtitle": "Triggered by Daniel reading Jeremiah’s 70-year exile scroll, Gabriel arrives at the exact 3:"
+    },
+    {
+      "id": "daniel_10",
+      "file": "chapters/daniel_10.json",
+      "book": "Daniel",
+      "chapter": 10,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Daniel 10",
+      "lxxLabel": "LXX 10",
+      "subtitle": "The Glorified Linen-Clad Man Over the Tigris (Exact Blueprint of Jesus in Revelation 1:13–15"
+    },
+    {
+      "id": "daniel_11",
+      "file": "chapters/daniel_11.json",
+      "book": "Daniel",
+      "chapter": 11,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Daniel 11",
+      "lxxLabel": "LXX 11",
+      "subtitle": "The Most Detailed Historical Prophecy in Scripture (Persia → Alexander → Seleucids vs. Ptole"
     },
     {
       "id": "daniel_12",
@@ -1308,6 +1396,50 @@
       "label": "Hosea 6",
       "lxxLabel": "LXX 6",
       "subtitle": "Follows Yahweh's withdrawal to His place (Hos 5:15) with Israel's repentance song: the dual-"
+    },
+    {
+      "id": "joel_1",
+      "file": "chapters/joel_1.json",
+      "book": "Joel",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Joel 1",
+      "lxxLabel": "LXX 1",
+      "subtitle": "The Fourfold Locust Plague as a Living Blueprint of the Day of the LORD, Lion-Toothed Invade"
+    },
+    {
+      "id": "joel_2",
+      "file": "chapters/joel_2.json",
+      "book": "Joel",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Joel 2",
+      "lxxLabel": "LXX 2",
+      "subtitle": "The Trumpet Alarm in Zion, Eden Turned Desert Behind the Invading Host (Rev 9:7–9; Ps 18:29,"
+    },
+    {
+      "id": "joel_3",
+      "file": "chapters/joel_3.json",
+      "book": "Joel",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Joel 3",
+      "lxxLabel": "LXX 3",
+      "subtitle": "Pentecost’s Master Blueprint (Quoted Verbatim From the LXX by Peter in Acts 2:17–21 & Paul i"
+    },
+    {
+      "id": "joel_4",
+      "file": "chapters/joel_4.json",
+      "book": "Joel",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Joel 4",
+      "lxxLabel": "LXX 4",
+      "subtitle": "The Valley of Jehoshaphat (“YHWH Judges”), Indicting Nations Who Scattered Israel & Divided "
     },
     {
       "id": "amos_9",
@@ -1585,6 +1717,61 @@
       "subtitle": "Completes Hebrews 9’s Starting Gun argument: decoding the Law as a shadow of Christ’s once-f"
     },
     {
+      "id": "revelation_1",
+      "file": "chapters/revelation_1.json",
+      "book": "Revelation",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 1",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Unveiling of Jesus Christ, Daniel 2:28 + Zechariah 12:10 + Isaiah 44:6 "
+    },
+    {
+      "id": "revelation_2",
+      "file": "chapters/revelation_2.json",
+      "book": "Revelation",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 2",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Letters to Ephesus, Smyrna, Pergamos & Thyatira (Genesis 2, Numbers 25, 1 K"
+    },
+    {
+      "id": "revelation_3",
+      "file": "chapters/revelation_3.json",
+      "book": "Revelation",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 3",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Sardis, Philadelphia & Laodicea (Book of Life, Verbatim Isaiah 22:22 Key of"
+    },
+    {
+      "id": "revelation_4",
+      "file": "chapters/revelation_4.json",
+      "book": "Revelation",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 4",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Open Door in Heaven, Ezekiel 1 + Isaiah 6 Throne Room Merged, the Emera"
+    },
+    {
+      "id": "revelation_5",
+      "file": "chapters/revelation_5.json",
+      "book": "Revelation",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 5",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Seven-Sealed Scroll (Ezek 2:9–10 & Jer 32 Title Deed!), the Lion of Jud"
+    },
+    {
       "id": "revelation_6",
       "file": "chapters/revelation_6.json",
       "book": "Revelation",
@@ -1607,6 +1794,39 @@
       "subtitle": "The Sealed 144,000 Remnant & The Unnumbered Great Multitude: Modeled directly on Ezekiel 9:4"
     },
     {
+      "id": "revelation_8",
+      "file": "chapters/revelation_8.json",
+      "book": "Revelation",
+      "chapter": 8,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 8",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Seventh Seal’s Half-Hour Silence, Altar Fire Cast to Earth (Ezek 10:2!)"
+    },
+    {
+      "id": "revelation_9",
+      "file": "chapters/revelation_9.json",
+      "book": "Revelation",
+      "chapter": 9,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 9",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Fifth & Sixth Trumpets (Two Woes): Key to the Abyss, Abaddon/Apollyon’s"
+    },
+    {
+      "id": "revelation_10",
+      "file": "chapters/revelation_10.json",
+      "book": "Revelation",
+      "chapter": 10,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 10",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Mighty Angel Straddling Sea and Earth With Daniel’s Unsealed Little Scr"
+    },
+    {
       "id": "revelation_11",
       "file": "chapters/revelation_11.json",
       "book": "Revelation",
@@ -1616,6 +1836,61 @@
       "label": "Revelation 11",
       "lxxLabel": "GNT",
       "subtitle": "The 1,260-day / 42-month core crisis of the Two Witnesses and the Seventh Trumpet: illustrat"
+    },
+    {
+      "id": "revelation_12",
+      "file": "chapters/revelation_12.json",
+      "book": "Revelation",
+      "chapter": 12,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 12",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Sun-Clothed Woman of Israel (Gen 37:9!), the Red Dragon Sweeping One-Th"
+    },
+    {
+      "id": "revelation_13",
+      "file": "chapters/revelation_13.json",
+      "book": "Revelation",
+      "chapter": 13,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 13",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Sea-Beast Combining All Four Daniel 7 Beasts, the Healed Sword-Wound (Z"
+    },
+    {
+      "id": "revelation_14",
+      "file": "chapters/revelation_14.json",
+      "book": "Revelation",
+      "chapter": 14,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 14",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The 144,000 Standing With the Lamb on Mount Zion, Three Flying Angels (Ever"
+    },
+    {
+      "id": "revelation_15",
+      "file": "chapters/revelation_15.json",
+      "book": "Revelation",
+      "chapter": 15,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 15",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Fiery Sea of Glass, Overcomers Singing the Song of Moses & the Lamb (Ex"
+    },
+    {
+      "id": "revelation_16",
+      "file": "chapters/revelation_16.json",
+      "book": "Revelation",
+      "chapter": 16,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 16",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Seven Bowls of Wrath, Escalation of the Exodus Plagues, the Sevenfold S"
     },
     {
       "id": "revelation_17",
@@ -1638,6 +1913,50 @@
       "label": "Revelation 18",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Babylon’s One-Hour Fall (Complete OT Quotation Mosaic): Almost every verse "
+    },
+    {
+      "id": "revelation_19",
+      "file": "chapters/revelation_19.json",
+      "book": "Revelation",
+      "chapter": 19,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 19",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Fourfold “Alleluia” (Only Occurrence in the NT!), the Marriage Supper o"
+    },
+    {
+      "id": "revelation_20",
+      "file": "chapters/revelation_20.json",
+      "book": "Revelation",
+      "chapter": 20,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 20",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Satan Bound in the Abyss (Isa 24:21–22), the Sixfold 1,000-Year Reign of Ch"
+    },
+    {
+      "id": "revelation_21",
+      "file": "chapters/revelation_21.json",
+      "book": "Revelation",
+      "chapter": 21,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 21",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — New Heaven & New Earth (Isa 65:17), God’s Tabernacle With Humanity, All Tea"
+    },
+    {
+      "id": "revelation_22",
+      "file": "chapters/revelation_22.json",
+      "book": "Revelation",
+      "chapter": 22,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 22",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Eden Restored: The Crystal River & Twelve-Fruit Tree of Life (Ezek 47:1–12;"
     }
   ]
 }

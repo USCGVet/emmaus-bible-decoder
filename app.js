@@ -885,7 +885,7 @@
     { book: 'Ezekiel', chapters: 48, section: 'The Prophets', testament: 'OT' },
     { book: 'Daniel', chapters: 12, section: 'The Prophets', testament: 'OT' },
     { book: 'Hosea', chapters: 14, section: 'The Prophets', testament: 'OT' },
-    { book: 'Joel', chapters: 3, section: 'The Prophets', testament: 'OT' },
+    { book: 'Joel', chapters: 4, section: 'The Prophets', testament: 'OT' }, // MT & LXX divide Joel into 4 chapters (ch. 3 = Pentecost, ch. 4 = Valley of Jehoshaphat)
     { book: 'Amos', chapters: 9, section: 'The Prophets', testament: 'OT' },
     { book: 'Obadiah', chapters: 1, section: 'The Prophets', testament: 'OT' },
     { book: 'Jonah', chapters: 4, section: 'The Prophets', testament: 'OT' },
@@ -1611,7 +1611,10 @@
     const decodedOT = state.manifest.filter((m) => (m.testament || 'OT') === 'OT').length;
     const decodedNT = state.manifest.filter((m) => m.testament === 'NT').length;
 
-    dom.canonProgressLine.innerHTML = `<strong>${state.manifest.length}</strong> / ${totalCanonChapters.toLocaleString()} chapters decoded &nbsp;·&nbsp; OT: <strong>${decodedOT}</strong> / 929 &nbsp;·&nbsp; NT: <strong>${decodedNT}</strong> / 260`;
+    const totalOT = CANON_66.filter((b) => b.testament === 'OT').reduce((sum, b) => sum + b.chapters, 0);
+    const totalNT = CANON_66.filter((b) => b.testament === 'NT').reduce((sum, b) => sum + b.chapters, 0);
+
+    dom.canonProgressLine.innerHTML = `<strong>${state.manifest.length}</strong> / ${totalCanonChapters.toLocaleString()} chapters decoded &nbsp;·&nbsp; OT: <strong>${decodedOT}</strong> / ${totalOT} &nbsp;·&nbsp; NT: <strong>${decodedNT}</strong> / ${totalNT}`;
 
     document.querySelectorAll('[data-canon-filter]').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.canonFilter === state.canonFilter);

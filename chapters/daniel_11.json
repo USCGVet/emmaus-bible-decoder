@@ -1,0 +1,358 @@
+{
+  "book": "Daniel",
+  "chapter": 11,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Most Detailed Historical Prophecy in Scripture (Persia → Alexander → Seleucids vs. Ptolemies → Antiochus IV’s Abomination) & the Seamless Leap to the End-Time Antichrist (vv. 36–45 → 2 Thess 2:4!): So astonishingly accurate that skeptics insist it had to be written after the fact, Daniel 11 traces four Persian kings ending in Xerxes’ war on Greece (v. 2), Alexander’s fractured four-wind empire (vv. 3–4), two centuries of Seleucid “King of the North” vs. Ptolemaic “King of the South” wars (vv. 5–20, including Seleucus IV’s “raiser of taxes” pattern!), and vile Antiochus IV Epiphanes humiliated in Egypt by Roman “ships of Kittim” (v. 30 → Num 24:24!) who desecrates Jerusalem’s altar with the Abomination of Desolation (v. 31 → Matt 24:15!). Then at v. 36 the camera zooms straight past Antiochus to the final Lawless One who exalts himself above EVERY god (v. 36 → quoted verbatim by Paul in 2 Thessalonians 2:4!), honors an unknown “god of fortresses” (vv. 38–39), overruns Egypt while Edom/Moab/Ammon escape (vv. 41–42), and pitches his palace between the seas on Mount Zion before meeting his sudden end with none to help him (v. 45)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And I in the first year of Cyrus stood to strengthen and confirm [him].",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And now I will tell thee the truth. Behold, there shall yet rise up three kings in Persia: and the fourth shall be very far richer than all: and after that he is master of his wealth, he shall rise up against all the kingdoms of the Greeks.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And there shall rise up a mighty king, and he shall be lord of a great empire, and shall do according to his will.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And when his kingdom shall stand up, it shall be broken, and shall be divided to the four winds of heaven; but not to his posterity, nor according to his dominion which he ruled over: for his kingdom shall be plucked up, and [given] to others beside these.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the king of the south shall be strong; and one of their princes shall prevail against him, and shall obtain a great dominion.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And after his years they shall associate; and the daughter of the king of the south shall come to the king of the north, to make agreements with him: but she shall not retain power of arm; neither shall his seed stand: and she shall be delivered up, and they that brought her, and the maiden, and he that strengthened her in these times.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "[But] out of the flower of her root there shall arise [one on] his place, and shall come against the host, and shall enter into the strongholds of the king of the north, and shall fight against them, and prevail.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Yea, he shall carry with a body of captives into Egypt their gods with their molten [images, and] all their precious vessels of silver and gold; and he shall last longer than the king of the north.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And he shall enter into the kingdom of the king of the south, and shall return to his own land.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And his sons shall gather a multitude among many: and one shall certainly come, and overflow, and pass through, and he shall rest, and collect his strength.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the king of the south shall be greatly enraged, and shall come forth, and shall war with the king of the north: and he shall raise a great multitude; but the multitude shall be delivered into his hand.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And he shall take the multitude, and his heart shall be exalted; and he shall cast down many thousands; but he shall not prevail.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For the king of the north shall return, and bring a multitude greater than the former, and at the end of the times of years an invading army shall come with a great force, and with much substance.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And in those times many shall rise up against the king of the south; and the children of the spoilers of thy people shall exalt themselves to establish the vision; and they shall fail.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the king of the north shall come in, and cast up a mound, and take strong cities: and the arms of the king of the south shall withstand, and his chosen ones shall rise up, but there shall be no strength to stand.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And he that comes in against him shall do according to his will, and there is no one to stand before him: and he shall stand in the land of beauty, and it shall be consumed by his hand.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he shall set his face to come in with the force of his whole kingdom, and shall cause everything to prosper with him: and he shall give him the daughter of women to corrupt her: but she shall not continue, neither be on his side.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And he shall turn his face to the islands, and shall take many, and cause princes to cease from their reproach: nevertheless his own reproach shall return to him.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Then he shall turn back his face to the strength of his own land: but he shall become weak, and fall, and not be found.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And there shall arise out of his root one that shall cause a plant of the kingdom to pass over his place, earning kingly glory: and yet in those days shall he be broken, yet not openly, nor in war.",
+      "highlights": [
+        {
+          "phrase": "there shall arise out of his root one that shall cause a plant of the kingdom to pass over his place, earning kingly glory: and yet in those days shall he be broken, yet not openly, nor in war.",
+          "type": "typology_clock",
+          "preview": "MT “A RAISER OF TAXES” PRECEDING THE TEMPLE DESTROYER (v. 20 → v. 21)! → Historically Seleucus IV Philopator (187–175 BC, who sent Heliodorus to tax Jerusalem’s Temple before Antiochus IV seized power by deceit!) — mirroring the recurring pattern of Jehoiakim (2 Kgs 23:35) & Caesar Augustus (Luke 2:1)!",
+          "hebrew": "וְעָמַד עַל־כַּנּוֹ מַעֲבִיר נוֹגֵשׂ הֶדֶר מַלְכוּת וּבְיָמִים אֲחָדִים יִשָּׁבֵר וְלֹא בְאַפַּיִם וְלֹא בְמִלְחָמָה (“Then shall arise in his place one who shall send an exactor of tribute [raiser of taxes] for the glory of the kingdom; but within a few days he shall be broken, neither in anger nor in battle”)",
+          "lxx_greek": "καὶ ἀναστήσεται ἐκ τῆς ῥίζης αὐτοῦ φυτὸν βασιλείας ἐπὶ τὴν ἑτοιμασίαν αὐτοῦ παραβιβάζων πράσσων δόξαν βασιλείας, καὶ ἐν ταῖς ἡμέραις ἐκείναις συντριβήσεται καὶ οὐκ ἐν προσώποις οὐδὲ ἐν πολέμῳ (“And from his root shall arise a shoot of the kingdom in his place, causing an exactor to pass through for royal glory; and in those days he shall be broken, neither openly nor in war”)",
+          "nt_key": "2 Kings 23:35; Luke 2:1; 2 Maccabees 3:7–28; Daniel 11:21",
+          "note": "Check the uncanny historical precision! Seleucus IV Philopator sent his treasurer Heliodorus straight into Jerusalem’s Temple to levy taxes (2 Macc 3), died mysteriously (poisoned, “not in battle!”), and was immediately usurped by his brother Antiochus IV Epiphanes “by flattery/deceit” (v. 21)! Notice too the striking prophetic pattern your study note traced: heavy imperial taxation (Jehoiakim before 586 BC, Seleucus IV before 167 BC, Caesar Augustus in Luke 2:1 before 70 AD) repeatedly precedes a Temple crisis!",
+          "confidence": "working",
+          "anchor": "nested_clocks",
+          "exhibit_id": "dan11_north_antichrist"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "[One] shall stand on his place, [who] has been set at nought, and they have not put upon him the honour of the kingdom: but he shall come in prosperously, and obtain the kingdom by deceitful ways.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And the arms of him that overflows shall be washed away as with a flood from before him, and shall be broken, and [so shall be] the head of the covenant.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And because of the leagues made with him he shall work deceit: and he shall come up, and overpower them with a small nation.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And he shall enter with prosperity, and [that] into fertile districts; and he shall do what his fathers and his fathers' fathers have not done; he shall scatter among them plunder, and spoils, and wealth; and he shall devise plans against Egypt, even for a time.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And his strength and his heart shall be stirred up against the king of the south with a great force; and the king of the south shall engage in war with a great and very strong force; but [his forces] shall not stand, for they shall devise plans against him:",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "and they shall eat his provisions, and shall crush him, and he shall carry away armies as with a flood, and many shall fall down slain.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And [as for] both the kings, their hearts [are set] upon mischief, and they shall speak lies at one table; but it shall not prosper; for yet the end is for a [fixed] time.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And he shall return to his land with much substance; and his heart [shall be] against the holy covenant; and he shall perform [great deeds], and return to his own land.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "At the [set] time he shall return, and shall come into the south, but the last [expedition] shall [not] be as the first.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "For the Citians issuing forth shall come against him, and he shall be brought low, and shall return, and shall be incensed against the holy covenant: and he shall do [thus], and shall return, and have intelligence with them that have forsaken the holy covenant.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the Citians issuing forth shall come against him",
+          "greek": "εἰσελεύσονται ἐν αὐτῷ οἱ ἐκπορευόμενοι Κίτιοι",
+          "tag": "NT Link",
+          "tip": "MT 'ships of Kittim' (Num 24:24) — fulfilled historically in 168 BC when Roman fleets forced Antiochus IV out of Egypt!"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "And seeds shall spring up out of him, and they shall profane the sanctuary of strength, and they shall remove the perpetual [sacrifice], and make the abomination desolate.",
+      "highlights": [
+        {
+          "phrase": "they shall profane the sanctuary of strength, and they shall remove the perpetual [sacrifice], and make the abomination desolate.",
+          "type": "lxx_bridge",
+          "preview": "THE ABOMINATION OF DESOLATION (vv. 30–32 → MATT 24:15 & MARK 13:14)! → Fulfilled first by Antiochus IV in Dec 167 BC (after Roman “ships of Chittim” humbled him in v. 30, echoing Num 24:24!), YET cited by Jesus 200 years later as STILL FUTURE!",
+          "hebrew": "וְחִלְּלוּ הַמִּקְדָּשׁ הַמָּעוֹז וְהֵסִירוּ הַתָּמִיד וְנָתְנוּ הַשִּׁקּוּץ מְשׁוֹמֵם (“And they shall profane the temple and fortress, and shall take away the regular burnt offering, and they shall set up the abomination that makes desolate”)",
+          "lxx_greek": "καὶ βεβηλώσουσιν τὸ ἁγίασμα τῆς δυναστείας καὶ μεταστήσουσιν τὸν ἐνδελεχισμὸν καὶ δώσουσιν βδέλυγμα ἠφανισμένον (“And they shall profane the sanctuary of strength, and remove the continual sacrifice, and set up the abomination of desolation”)",
+          "nt_key": "Matthew 24:15; Mark 13:14; Numbers 24:24; 2 Thessalonians 2:4; Daniel 9:27",
+          "note": "Look at how v. 30 connects straight to Numbers 24:24! In 168 BC, Roman envoy Gaius Popilius Laenas arrived by western ships (“Citians / Kittim”) and humiliated Antiochus IV in Egypt—so furious Antiochus marched back through Jerusalem, halted daily sacrifices, and erected Zeus’ altar on God’s Temple (167 BC), sparking the heroic resistance of v. 32 (“the people who know their God shall be strong and do exploits”). Crucially, Jesus in Matthew 24:15 proved Antiochus was ONLY the type—the ultimate Abomination awaits the final Week of Daniel!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "dan11_north_antichrist"
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "And the transgressors shall bring about a covenant by deceitful ways: but a people knowing their God shall prevail, and do [valiantly].",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And the intelligent of the people shall understand much: yet they shall fall by the sword, and by flame, and by captivity, and by spoil of [many] days.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And when they are weak they shall be helped with a little help: but many shall attach themselves to them with treachery.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And [some] of them that understand shall fall, to try them as with fire, and to test [them], and that they may be manifested at the time of the end, for the matter [is] yet for a [set] time.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And he shall do according to his will, and the king shall exalt and magnify himself against every god, and shall speak great swelling words, and shall prosper until the indignation shall be accomplished: for it is coming to an end.",
+      "highlights": [
+        {
+          "phrase": "and the king shall exalt and magnify himself against every god, and shall speak great swelling words, and shall prosper until the indignation shall be accomplished:",
+          "type": "lxx_bridge",
+          "preview": "QUOTED DIRECTLY BY PAUL IN 2 THESSALONIANS 2:4 ON THE MAN OF LAWLESSNESS! → Here at v. 36 history drops away — Antiochus IV NEVER rejected ancestral gods (he worshiped Zeus!); ONLY the End-Time Antichrist exalts himself above EVERY god!",
+          "hebrew": "וְיִתְרוֹמֵם וְיִתְגַּדֵּל עַל־כָּל־אֵל וְעַל אֵל אֵלִים יְדַבֵּר נִפְלָאוֹת וְהִצְלִיחַ עַד־כָּלָה זַעַם (“And he shall exalt himself and magnify himself above every god, and shall speak astonishing things against the God of gods; he shall prosper till the indignation is accomplished”)",
+          "lxx_greek": "καὶ ὑψωθήσεται καὶ μεγαλυνθήσεται ἐπὶ πάντα θεὸν καὶ λαλήσει ὑπέρογκα καὶ κατευθυνεῖ μέχρις οὗ συντελεσθῇ ἡ ὀργή (“And he shall be exalted and magnified against every god, and speak swelling words, and prosper until the wrath is completed”)",
+          "nt_key": "2 Thessalonians 2:4; Revelation 13:5–6; Daniel 7:8, 25; Isaiah 14:13–14",
+          "note": "Here is the exact seam where Daniel 11 leaps from Antiochus IV straight into “the time of the end” (vv. 35, 40)! Antiochus IV furiously promoted the Greek gods of his fathers—whereas this final King rejects EVERY ancestral deity AND “the desire of women” (v. 37 — whether pagan Tammuz or Israel’s Messianic motherhood hope!), honoring instead an unknown “god of fortresses” (vv. 38–39 — military-occult power!) as Paul confirms verbatim in 2 Thessalonians 2:4!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "dan11_north_antichrist"
+        }
+      ]
+    },
+    {
+      "verse": 37,
+      "text": "And he shall not regard any gods of his fathers, nor the desire of women, neither shall he regard any deity: for he shall magnify himself above all.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And he shall honour the god of forces on his place: and a god whom his fathers knew not he shall honour with gold, and silver, and precious stones, and desirable things.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the god of forces on his place:",
+          "greek": "θεὸν μαωζιν ἐπὶ τόπου αὐτοῦ",
+          "tag": "Hebrew Root",
+          "tip": "Theodotion transliterates Hebrew ma'uzzim ('fortresses / strongholds') directly — an unknown strange god of raw military/occult force worshiped by the final Antichrist!"
+        }
+      ]
+    },
+    {
+      "verse": 39,
+      "text": "And he shall do [thus] in the strong places of refuge with a strange god, and shall increase his glory: and he shall subject many to them, and shall distribute the land in gifts.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And at the end of the time he shall conflict with the king of the south: and the king of the north shall come against him with chariots, and with horsemen, and with many ships; and they shall enter into the land: and he shall break in pieces, and pass on:",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "and he shall enter into the land of beauty, and many shall fail: but these shall escape out of his hand, Edom, and, Moab, and the chief of the children of Ammon.",
+      "highlights": [
+        {
+          "phrase": "he shall enter into the land of beauty, and many shall fail: but these shall escape out of his hand, Edom, and, Moab, and the chief of the children of Ammon.",
+          "type": "typology_clock",
+          "preview": "EDOM, MOAB & AMMON (MODERN JORDAN / PETRA!) ESCAPING THE ANTICHRIST’S HAND! → Direct companion to Isaiah 16:4 & Revelation 12:6, 14’s wilderness refuge for fleeing Judean believers — right before the Antichrist meets his end between the seas on Mount Zion (v. 45)!",
+          "hebrew": "וּבָא בְּאֶרֶץ הַצְּבִי וְרַבּוֹת יִכָּשֵׁלוּ וְאֵלֶּה יִמָּלְטוּ מִיָּדוֹ אֱדוֹם וּמוֹאָב וְרֵאשִׁית בְּנֵי עַמּוֹן (“He shall come into the glorious land, and tens of thousands shall fall, but these shall be delivered out of his hand: Edom and Moab and the main part of the Ammonites”)",
+          "lxx_greek": "καὶ εἰσελεύσεται εἰς τὴν γῆν τοῦ σαβι, καὶ πολλοὶ ἀσθενήσουσιν· καὶ αὗται διασωθήσονται ἐκ χειρὸς αὐτοῦ, Εδωμ καὶ Μωαβ καὶ ἀρχὴ υἱῶν Αμμων (“And he shall enter into the land of Sabi [beauty], and many shall stumble; yet these shall be saved out of his hand: Edom and Moab and the chief of the sons of Ammon”)",
+          "nt_key": "Revelation 12:6, 14; Matthew 24:16; Isaiah 16:1–4; Revelation 19:20",
+          "note": "Look at the breathtaking geographic puzzle piece locking together! When the Antichrist invades “the Glorious Land” (Israel) and overruns Egypt (vv. 41–43), ONE territory directly east of the Jordan River escapes his grasp—Edom, Moab, and Ammon (modern Jordan, including Sela/Petra of Isa 16:1–4!)—providing the exact wilderness haven of Matthew 24:16 & Revelation 12:14 before he pitches his royal tents between the Mediterranean and Dead Sea on Mount Zion and “comes to his end, with NONE to help him” (v. 45 → Rev 19:20)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "dan11_north_antichrist"
+        }
+      ]
+    },
+    {
+      "verse": 42,
+      "text": "And he shall stretch forth [his] hand over the land; and the land of Egypt shall not escape.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And he shall have the mastery over the secret [treasures] of gold and silver, and over all the desirable [possessions] of Egypt, and of the Libyans and Ethiopians in their strongholds.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "But rumours and anxieties out of the east and from the north shall trouble him; and he shall come with great wrath to destroy many.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "And he shall pitch the tabernacle of his palace between the seas in the holy mountain of beauty: [but] he shall come to his portion, and there is none to deliver him.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "pitch the tabernacle of his palace between the seas in the holy mountain of beauty:",
+          "greek": "πήξει τὴν σκηνὴν αὐτοῦ Αφαδανω ἀνὰ μέσον τῶν θαλασσῶν εἰς ὄρος σαβι ἅγιον",
+          "tag": "Prophetic Clock",
+          "tip": "Between the Mediterranean and Dead Sea on Mount Zion (Jerusalem) — the Antichrist's final headquarters before sudden defeat with none to help him (Rev 19:20)!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 11,
+  "lxx_structural_note": "MT 11 = Brenton LXX (Theodotion) 11 (exact 45-verse alignment). Look at TWO standout bridges: (1) v. 30’s “Citians” (Κίτιοι = MT כִּתִּים Kittim, Rome’s western fleets — matching Numbers 24:24!) turns Antiochus IV away from Egypt in 168 BC (Popilius Laenas drawing the famous “line in the sand”!); and (2) v. 36’s Greek ὑψωθήσεται καὶ μεγαλυνθήσεται ἐπὶ πάντα θεόν (“exalt and magnify himself above every god”) is quoted directly by Paul in 2 Thessalonians 2:4!",
+  "exhibits": [
+    {
+      "id": "dan11_north_antichrist",
+      "type": "table",
+      "title": "Daniel 11 — From Historical Empires (vv. 2–35) to the Final Antichrist (vv. 36–45)",
+      "subtitle": "How Daniel 11’s seamless prophetic timeline moves from Cyrus through Antiochus IV straight to 2 Thessalonians 2 & Revelation 12 & 19.",
+      "verses": [
+        20,
+        31,
+        36,
+        41
+      ],
+      "columns": [
+        "Section",
+        "Historical / Eschatological Subject",
+        "Key Anchor"
+      ],
+      "rows": [
+        [
+          "vv. 2–20",
+          "Persia (Xerxes) → Alexander → 2 centuries of Seleucid/Ptolemaic wars → Seleucus IV",
+          "“Raiser of taxes” (v. 20) pattern preceding Temple profanation"
+        ],
+        [
+          "vv. 21–35",
+          "Antiochus IV Epiphanes: deceit, humbled by Rome (Kittim), Temple Abomination",
+          "168–164 BC type; cited by Jesus as STILL FUTURE (Matt 24:15)"
+        ],
+        [
+          "vv. 36–39",
+          "Final Willful King exalting himself above EVERY god; unknown “god of fortresses”",
+          "Quoted verbatim in 2 Thessalonians 2:4 (Man of Lawlessness)"
+        ],
+        [
+          "vv. 40–45",
+          "Invades Israel & Egypt (Jordan/Edom/Moab/Ammon escape!) → dies at Zion alone",
+          "Wilderness refuge (Rev 12:14) → Antichrist’s end (Rev 19:20) → Dan 12:1!"
+        ]
+      ]
+    }
+  ]
+}
