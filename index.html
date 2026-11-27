@@ -19,7 +19,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
   <!-- TOP COMMAND BAR -->
@@ -124,10 +124,13 @@
     <section class="codex-pane" aria-label="Old Testament Chapter">
       <article class="codex-sheet">
         <header class="chapter-masthead">
-          <div class="masthead-kicker">
-            <span id="metaTranslation">LXX (Brenton)</span>
-            <span>·</span>
-            <span id="metaMapping" class="mapping-pill">MT 28 ⇄ LXX 35</span>
+          <div class="masthead-top-row">
+            <div class="masthead-kicker">
+              <span id="metaTranslation">LXX (Brenton)</span>
+              <span>·</span>
+              <span id="metaMapping" class="mapping-pill">MT 28 ⇄ LXX 35</span>
+            </div>
+            <nav id="chapterPagerTop" class="chapter-pager-top" aria-label="Adjacent chapter navigation"></nav>
           </div>
 
           <div class="masthead-row">
@@ -144,6 +147,9 @@
 
         <!-- Verses Container -->
         <div id="versesList" class="verses-list"></div>
+
+        <!-- Previous / Next Chapter & Book Navigation -->
+        <nav id="chapterPagerBottom" class="chapter-pager" aria-label="Chapter and book navigation"></nav>
 
         <!-- Underline Legend -->
         <footer class="codex-legend">
@@ -357,6 +363,7 @@
       <div class="kbd-grid">
         <span>Next decoded signal</span><span><kbd>J</kbd> / <kbd>→</kbd></span>
         <span>Previous decoded signal</span><span><kbd>K</kbd> / <kbd>←</kbd></span>
+        <span>Previous / next chapter</span><span><kbd>[</kbd> / <kbd>]</kbd></span>
         <span>Veiled mode (pure text)</span><span><kbd>1</kbd></span>
         <span>Decoded mode (Emmaus Lens)</span><span><kbd>2</kbd></span>
         <span>X-Ray mode (dim prose)</span><span><kbd>3</kbd></span>
@@ -371,6 +378,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

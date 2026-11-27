@@ -994,6 +994,8 @@
     clearTrailBtn: $('#clearTrailBtn'),
     metaTranslation: $('#metaTranslation'),
     metaMapping: $('#metaMapping'),
+    chapterPagerTop: $('#chapterPagerTop'),
+    chapterPagerBottom: $('#chapterPagerBottom'),
     chapterTitle: $('#chapterTitle'),
     densityBadge: $('#densityBadge'),
     chapterSummary: $('#chapterSummary'),
@@ -1310,6 +1312,8 @@
           void row.offsetWidth;
           row.classList.add('clock-pulse');
         }
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     }
 
@@ -1797,6 +1801,7 @@
     updateNotesTabBadge();
 
     renderChapterMasthead();
+    renderChapterPagers();
     renderFilterStrip();
     renderVerses();
     renderInspector();
@@ -1831,6 +1836,164 @@
       dom.lxxNoteBar.innerHTML = `<strong>${prefix}</strong> ${escapeHtml(d.lxx_structural_note)}`;
     } else {
       dom.lxxNoteBar.hidden = true;
+    }
+  }
+
+  function getEntryBook(item) {
+    if (!item) return '';
+    return item.book || String(item.label || '').replace(/\s+\d+$/, '').trim();
+  }
+
+  function getEntryMeta(item) {
+    if (!item) return '';
+    if (item.testament === 'NT') return 'NT · KJV';
+    if (item.lxxLabel) {
+      if (item.chapter && item.lxxLabel !== `LXX ${item.chapter}`) {
+        return `MT ${item.chapter} ⇄ ${item.lxxLabel}`;
+      }
+      return `OT · ${item.lxxLabel}`;
+    }
+    return item.testament === 'OT' ? 'OT · Brenton LXX' : '';
+  }
+
+  function getAdjacentChapterNav() {
+    const list = state.manifest || [];
+    const idx = list.findIndex((m) => m.id === state.currentId);
+    if (idx === -1) {
+      return { prev: null, next: null, prevBook: null, nextBook: null, currentBook: '' };
+    }
+
+    const cur = list[idx];
+    const currentBook = getEntryBook(cur);
+    const prevEntry = idx > 0 ? list[idx - 1] : null;
+    const nextEntry = idx < list.length - 1 ? list[idx + 1] : null;
+
+    const prev = prevEntry
+      ? {
+          ...prevEntry,
+          bookName: getEntryBook(prevEntry),
+          isBookChange: getEntryBook(prevEntry) !== currentBook
+        }
+      : null;
+
+    const next = nextEntry
+      ? {
+          ...nextEntry,
+          bookName: getEntryBook(nextEntry),
+          isBookChange: getEntryBook(nextEntry) !== currentBook
+        }
+      : null;
+
+    // Locate first decoded chapter of previous distinct book & next distinct book
+    let prevBook = null;
+    for (let i = idx - 1; i >= 0; i--) {
+      const b = getEntryBook(list[i]);
+      if (b !== currentBook) {
+        let firstIdx = i;
+        while (firstIdx > 0 && getEntryBook(list[firstIdx - 1]) === b) {
+          firstIdx--;
+        }
+        prevBook = { ...list[firstIdx], bookName: b };
+        break;
+      }
+    }
+
+    let nextBook = null;
+    for (let i = idx + 1; i < list.length; i++) {
+      const b = getEntryBook(list[i]);
+      if (b !== currentBook) {
+        nextBook = { ...list[i], bookName: b };
+        break;
+      }
+    }
+
+    return { prev, next, prevBook, nextBook, currentBook };
+  }
+
+  function stepChapter(delta) {
+    const { prev, next } = getAdjacentChapterNav();
+    const target = delta < 0 ? prev : next;
+    if (!target) return;
+    navigateToVerseBookmark({ chapterId: target.id, verseNum: null, pushHistory: true });
+  }
+
+  function renderChapterPagers() {
+    if (!dom.chapterPagerTop && !dom.chapterPagerBottom) return;
+    const { prev, next, prevBook, nextBook } = getAdjacentChapterNav();
+
+    // Compact top masthead stepper (always visible above the fold)
+    if (dom.chapterPagerTop) {
+      const topPrev = prev
+        ? `<button type="button" class="pager-top-btn${prev.isBookChange ? ' is-book-boundary' : ''}" data-chapter-jump="${escapeHtml(prev.id)}" title="${prev.isBookChange ? 'Previous book' : 'Previous chapter'}: ${escapeHtml(prev.label)} ([)">← <span>${escapeHtml(prev.label)}</span></button>`
+        : `<span class="pager-top-btn is-disabled" aria-disabled="true">← Start</span>`;
+
+      const topNext = next
+        ? `<button type="button" class="pager-top-btn${next.isBookChange ? ' is-book-boundary' : ''}" data-chapter-jump="${escapeHtml(next.id)}" title="${next.isBookChange ? 'Next book' : 'Next chapter'}: ${escapeHtml(next.label)} (])"><span>${escapeHtml(next.label)}</span> →</button>`
+        : `<span class="pager-top-btn is-disabled" aria-disabled="true">End →</span>`;
+
+      dom.chapterPagerTop.innerHTML = `${topPrev}<span class="pager-top-sep" aria-hidden="true"></span>${topNext}`;
+    }
+
+    // Full bottom chapter & book navigation cards (right beneath the last verse)
+    if (dom.chapterPagerBottom) {
+      const prevMeta = getEntryMeta(prev);
+      const nextMeta = getEntryMeta(next);
+
+      const prevCard = prev
+        ? `
+          <button type="button" class="chapter-pager-card is-prev${prev.isBookChange ? ' is-book-boundary' : ''}" data-chapter-jump="${escapeHtml(prev.id)}" title="Open ${escapeHtml(prev.label)} ([)">
+            <span class="pager-kicker">← ${prev.isBookChange ? 'Previous Book' : 'Previous Chapter'}</span>
+            <span class="pager-label">${escapeHtml(prev.label)}</span>
+            ${prevMeta ? `<span class="pager-meta">${escapeHtml(prevMeta)}</span>` : ''}
+          </button>
+        `
+        : `
+          <div class="chapter-pager-card is-prev is-disabled" aria-disabled="true">
+            <span class="pager-kicker">Beginning of Codex</span>
+            <span class="pager-label">${escapeHtml(state.chapterData ? `${state.chapterData.book} ${state.chapterData.chapter}` : 'Genesis 1')}</span>
+          </div>
+        `;
+
+      const nextCard = next
+        ? `
+          <button type="button" class="chapter-pager-card is-next${next.isBookChange ? ' is-book-boundary' : ''}" data-chapter-jump="${escapeHtml(next.id)}" title="Open ${escapeHtml(next.label)} (])">
+            <span class="pager-kicker">${next.isBookChange ? 'Next Book' : 'Next Chapter'} →</span>
+            <span class="pager-label">${escapeHtml(next.label)}</span>
+            ${nextMeta ? `<span class="pager-meta">${escapeHtml(nextMeta)}</span>` : ''}
+          </button>
+        `
+        : `
+          <div class="chapter-pager-card is-next is-disabled" aria-disabled="true">
+            <span class="pager-kicker">End of Codex</span>
+            <span class="pager-label">${escapeHtml(state.chapterData ? `${state.chapterData.book} ${state.chapterData.chapter}` : 'Revelation 22')}</span>
+          </div>
+        `;
+
+      // Show direct Prev Book / Next Book jump pills whenever they point to a distinct chapter from the main Prev/Next cards
+      const showPrevBookPill = prevBook && (!prev || prevBook.id !== prev.id);
+      const showNextBookPill = nextBook && (!next || nextBook.id !== next.id);
+
+      const prevBookHtml = showPrevBookPill
+        ? `<button type="button" class="chapter-book-pill" data-chapter-jump="${escapeHtml(prevBook.id)}" title="Jump to previous book: ${escapeHtml(prevBook.label)}">« Prev Book: <strong>${escapeHtml(prevBook.label)}</strong></button>`
+        : '';
+
+      const canonBtnHtml = `<button type="button" class="chapter-book-pill is-canon" data-open-canon-from-pager="1" title="Browse all 66 books (Shortcut: C)">All Books · Canon (${state.manifest.length})</button>`;
+
+      const nextBookHtml = showNextBookPill
+        ? `<button type="button" class="chapter-book-pill" data-chapter-jump="${escapeHtml(nextBook.id)}" title="Jump to next book: ${escapeHtml(nextBook.label)}">Next Book: <strong>${escapeHtml(nextBook.label)}</strong> »</button>`
+        : '';
+
+      dom.chapterPagerBottom.innerHTML = `
+        <div class="chapter-pager-grid">
+          ${prevCard}
+          ${nextCard}
+        </div>
+        <div class="chapter-pager-books">
+          ${prevBookHtml}
+          ${canonBtnHtml}
+          ${nextBookHtml}
+        </div>
+      `;
     }
   }
 
@@ -3148,6 +3311,25 @@
       navigateToVerseBookmark({ chapterId: e.target.value, verseNum: null, pushHistory: true });
     });
 
+    // Previous / Next Chapter & Book pagers (top masthead + bottom of page)
+    const handlePagerClick = (e) => {
+      const jumpBtn = e.target.closest('[data-chapter-jump]');
+      if (jumpBtn) {
+        navigateToVerseBookmark({
+          chapterId: jumpBtn.dataset.chapterJump,
+          verseNum: null,
+          pushHistory: true
+        });
+        return;
+      }
+      if (e.target.closest('[data-open-canon-from-pager]')) {
+        renderCanonModal();
+        openModal(dom.canonModal);
+      }
+    };
+    if (dom.chapterPagerTop) dom.chapterPagerTop.addEventListener('click', handlePagerClick);
+    if (dom.chapterPagerBottom) dom.chapterPagerBottom.addEventListener('click', handlePagerClick);
+
     // Topbar Back / Forward & Breadcrumb Trail
     dom.navBackBtn.addEventListener('click', () => goBackInTrail());
     dom.navForwardBtn.addEventListener('click', () => goForwardInTrail());
@@ -3729,6 +3911,10 @@
         stepSignal(1);
       } else if (e.key === 'k' || e.key === 'K' || e.key === 'ArrowLeft') {
         stepSignal(-1);
+      } else if (e.key === '[') {
+        stepChapter(-1);
+      } else if (e.key === ']') {
+        stepChapter(1);
       } else if (e.key === '1') {
         setLensMode('veiled');
       } else if (e.key === '2') {
