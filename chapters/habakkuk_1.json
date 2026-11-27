@@ -1,0 +1,215 @@
+{
+  "book": "Habakkuk",
+  "chapter": 1,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Habakkuk’s Two Bold Questions to God, Smoking-Gun LXX Habakkuk 1:5 Quoted Verbatim by Paul in Acts 13:41 (“Behold, Ye Despisers!”), the Fierce Chaldean Rod, the Ancient Tiqqun Soferim (“Surely We Shall Not Die!”) & Empire Worshipping Its Own Net: Uniquely among the Prophets, Habakkuk doesn’t preach to Judah first—he debates GOD directly! Looking at rampant violence and paralyzed justice (vv. 2–4), Habakkuk cries “How long, O LORD?” God’s shocking answer in v. 5—“Behold, ye despisers [LXX + DSS 1QpHab!], and wonder, and perish; for I work a work in your days you would never believe!”—is quoted word-for-word by Paul from Brenton’s Septuagint in Acts 13:41! God is raising up the terrifying, lightning-swift Chaldeans (Babylon, vv. 6–11) to sweep over Judah’s houses (matching Assyria in Isa 10:5 & Ezek 7:24). Stunned that God would use an even wickeder superpower to discipline Judah, Habakkuk anchors on God’s eternal holiness—“Art Thou not from everlasting, O LORD my Holy One? Surely we shall not die! Thou hast ordained him ONLY for correction” (v. 12 → Isa 26:18; Jer 17:7!)—and protests watching Babylon sweep helpless nations like fish into its dragnet and burn incense to its own military might (vv. 13–17)!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The burden which the prophet Ambacum saw.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "How long, O Lord, shall I cry out, and thou wilt not hearken? [how long] shall I cry out to thee being injured, and thou wilt not save?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "How long, O Lord, shall I cry out,",
+          "greek": "Ἕως τίνος, κύριε, κεκράξομαι",
+          "tag": "NT Link",
+          "tip": "Classic covenant lament echoed by the 5th Seal martyrs crying 'How long, O Lord?' in Revelation 6:10 (and Psalm 94:3; Zechariah 1:12)!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Wherefore hast thou shewn me troubles and griefs to look upon, misery and ungodliness? judgment is before me, and the judge receives a reward.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Therefore the law is frustrated, and judgment proceeds not effectually, for the ungodly [man] prevails over the just; therefore perverse judgment will proceed.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Behold, ye despisers, and look, and wonder marvellously, and vanish: for I work a work in your days, which ye will in no wise believe, though a man declare [it to you].",
+      "highlights": [
+        {
+          "phrase": "Behold, ye despisers, and look, and wonder marvellously, and vanish: for I work a work in your days, which ye will in no wise believe, though a man declare [it to you].",
+          "type": "lxx_bridge",
+          "preview": "SMOKING-GUN LXX + DEAD SEA SCROLLS (1QpHab) QUOTATION IN ACTS 13:41! → MT reads “among the nations” [בַּגּוֹיִם], whereas BOTH Brenton LXX (“ye despisers” οἱ καταφρονηταί) AND Qumran’s Pesher Habakkuk 1QpHab read “treacherous ones / despisers” — and Paul quotes LXX Habakkuk 1:5 verbatim in Acts 13:41 to warn unbelieving scoffers (echoing Isa 29:14 & Justin Martyr *Trypho* ch. 138 in your note)!",
+          "hebrew": "רְאוּ בַגּוֹיִם וְהַבִּיטוּ וְהִתַּמְּהוּ תְּמָהוּ כִּי־פֹעַל פֹּעֵל בִּימֵיכֶם לֹא תַאֲמִינוּ כִּי יְסֻפָּר (“Look among the nations [1QpHab: treacherous ones] and watch and be utterly astonished, for I am doing a work in your days that you would not believe if told”)",
+          "lxx_greek": "Ἴδετε, οἱ καταφρονηταί, καὶ ἐπιβλέψατε καὶ θαυμάσατε θαυμάσια καὶ ἀφανίσθητε, διότι ἔργον ἐγὼ ἐργάζομαι ἐν ταῖς ἡμέραις ὑμῶν, ὃ οὐ μὴ πιστεύσητε ἐάν τις ἐκδιηγῆται (“Behold, you despisers, and look and marvel marvelously and vanish, because a work I am working in your days which you will never believe if anyone tells it”)",
+          "nt_key": "Acts 13:40–41; Isaiah 29:14; 28:14; 1 Thessalonians 5:9",
+          "note": "Notice how ONE single Hebrew letter swap explains the entire MT vs. LXX/DSS difference: בַּגּוֹיִם (“among the nations”) vs. בּוֹגְדִים (“treacherous despisers,” which `1QpHab` explicitly reads and LXX translates οἱ καταφρονηταί)! When Paul stood in Pisidian Antioch’s synagogue (Acts 13:41), he quoted LXX Habakkuk 1:5 word-for-word—warning that rejecting God’s saving work in Christ invites a judgment just as unthinkable as Babylon’s sudden rise was to Judah!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "hab1_chaldean_rod_and_net"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Wherefore, behold, I stir up the Chaldeans, the bitter and hasty nation, that walks upon the breadth of the earth, to inherit tabernacles not his own.",
+      "highlights": [
+        {
+          "phrase": "Wherefore, behold, I stir up the Chaldeans, the bitter and hasty nation, that walks upon the breadth of the earth, to inherit tabernacles not his own.",
+          "type": "prophetic_link",
+          "preview": "GOD RAISES THE CHALDEANS (BABYLON) AS A BORROWED ROD — MIRRORING ISAIAH 10:5’S ASSYRIAN & EZEKIEL 7:24! → Your rich cross-reference note pairs Habakkuk 1:6 with Isaiah 10:5–7, Ezekiel 7:24 & 26:12, Micah 5:5–6, and Zephaniah 1:13: empires march across the breadth of earth seizing houses not their own ONLY as God’s temporary chisel—before chapter 2 smashes the chisel itself!",
+          "hebrew": "כִּי־הִנְנִי מֵקִים אֶת־הַכַּשְׂדִּים הַגּוֹי הַמַּר וְהַנִּמְהָר הַהוֹלֵךְ לְמֶרְחֲבֵי־אֶרֶץ לָרֶשֶׁת מִשְׁכָּנוֹת לֹא־לוֹ (“For behold, I am raising up the Chaldeans, that bitter and impetuous nation, marching through the breadth of earth to seize dwellings not its own”)",
+          "lxx_greek": "διότι ἰδοὺ ἐγὼ ἐξεγείρω ἐφ᾽ ὑμᾶς τοὺς Χαλδαίους, τὸ ἔθνος τὸ πικρὸν καὶ τὸ ταχινόν, τὸ πορευόμενον ἐπὶ τὰ πλάτη τῆς γῆς τοῦ κατακληρονομῆσαι σκηνώματα οὐκ αὐτοῦ (“Because behold I am stirring up against you the Chaldeans, the bitter and swift nation walking over the breadths of earth to inherit dwellings not its own”)",
+          "nt_key": "Isaiah 10:5–7; Ezekiel 7:24; 26:12; Zephaniah 1:13; Micah 5:5–6; Hebrews 10:34",
+          "note": "Read v. 8 alongside Revelation 9 & Jeremiah 4:13: swifter than leopards, fiercer than evening wolves, swooping like vultures/eagles! Historically, Neo-Babylon exploded out of obscurity after defeating Assyria at Carchemish (605 BC) to take Jerusalem—functioning as Scripture’s enduring type of every ferocious beast-empire (Rev 13) whose days are already numbered by God!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "hab1_chaldean_rod_and_net"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "He is terrible and famous; his judgment shall proceed of himself, and his dignity shall come out of himself.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And his horses shall bound [more swiftly] than leopards, and [they are] fiercer than the wolves of Arabia: and his horsemen shall ride forth, and shall rush from far; and they shall fly as an eagle hasting to eat.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Destruction shall come upon ungodly men, resisting with their adverse front, and he shall gather the captivity as the sand.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And he shall be at his ease with kings, and princes are his toys, and he shall mock at every strong-hold, and shall cast a mound, and take possession of it.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Then shall he change his spirit, and he shall pass through, and make an atonement, [saying], This strength [belongs] to my god.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "This strength [belongs] to my god.",
+          "greek": "Αὕτη ἡ ἰσχὺς τῷ θεῷ μου",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'guilty men, whose own might is their god' (זוּ כֹחוֹ לֵאלֹהוֹ) — directly prefiguring the Antichrist honoring 'the god of fortresses' in Daniel 11:38!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "[Art] not thou from the beginning, O Lord God, my Holy One? and surely we shall not die. O Lord, thou hast established it for judgment, and he has formed me to chasten [with] his correction.",
+      "highlights": [
+        {
+          "phrase": "[Art] not thou from the beginning, O Lord God, my Holy One? and surely we shall not die. O Lord, thou hast established it for judgment, and he has formed me to chasten [with] his correction.",
+          "type": "lxx_bridge",
+          "preview": "ANCIENT SCRIBAL TIQQUN SOFERIM (“WE SHALL NOT DIE” ← “THOU SHALT NOT DIE”) + THE COVENANT ANCHOR OF SURVIVAL! → Habakkuk clings to God’s eternity (“my Holy One”) and declares two ironclad truths: (1) God’s covenant people “shall NOT die” (your note pairs Jer 17:7–8 & LXX Isa 26:18 “we shall not fall”!), and (2) Babylon is appointed ONLY for corrective discipline—never total extermination!",
+          "hebrew": "הֲלוֹא אַתָּה מִקֶּדֶם יְהוָה אֱלֹהַי קְדֹשִׁי לֹא נָמוּת יְהוָה לְמִשְׁפָּט שַׂמְתּוֹ וְצוּר לְהוֹכִיחַ יְסַדְתּוֹ (“Are You not from everlasting, O YHWH my God, my Holy One? We shall not die! O YHWH, for judgment You appointed him, and O Rock, for correction You established him”)",
+          "lxx_greek": "οὐχὶ σὺ ἀπ᾽ ἀρχῆς, κύριε ὁ θεὸς ὁ ἅγιός μου; καὶ οὐ μὴ ἀποθάνωμεν. κύριε, εἰς κρίμα τέταχας αὐτόν, καὶ ἔπλασέν με τοῦ ἐλέγχειν παιδείαν αὐτοῦ (“Are You not from the beginning, O Lord God my Holy One? And we shall surely not die! O Lord, for judgment You appointed him, and He formed me to reprove His chastening”)",
+          "nt_key": "Jeremiah 17:7–8; 30:11; Isaiah 26:18; Psalm 90:2; Romans 11:1–2; 1 Corinthians 11:32",
+          "note": "Check TWO remarkable textual jewels in v. 12! First, Jewish Masoretic scribes preserved a famous marginal note (*Tiqqun Soferim* — “scribal reverence edit”) stating the earliest wording was לֹא תָמוּת (“You never die!”), adjusted to לֹא נָמוּת (“we shall not die!”) — BOTH true, because Israel cannot die precisely BECAUSE her covenant Rock never dies! Second, notice MT’s divine title צוּר (“O Rock” — Deut 32:4; 1 Cor 10:4), which LXX translates as a verb (“formed”)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "hab1_chaldean_rod_and_net"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "[His] eye is too pure to behold evil [doings], and to look upon grievous afflictions: wherefore dost thou look upon despisers? wilt thou be silent when the ungodly swallows up the just?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And wilt thou make men as the fishes of the sea, and as the reptiles which have no guide?",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "He has brought up destruction with a hook, and drawn one with a casting net, and caught another in his drags: therefore shall his heart rejoice and be glad.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Therefore will he sacrifice to his drag, and burn incense to his casting-net, because by them he has made his portion fat, and his meats choice.",
+      "highlights": [
+        {
+          "phrase": "Therefore will he sacrifice to his drag, and burn incense to his casting-net, because by them he has made his portion fat, and his meats choice.",
+          "type": "prophetic_link",
+          "preview": "EMPIRE WORSHIPPING ITS OWN MILITARY TECHNOLOGY & ECONOMIC NET — ECHOING ISAIAH 10:13–14 & DANIEL 11:38! → Sweeping helpless peoples like rulerless fish into his net (vv. 14–15), the imperial superpower deifies its own weapons and wealth-engines (“his strength is his god,” v. 11!) — prompting Habakkuk’s scorching question in v. 17: “Shall he empty his net forever and never spare slaying the nations?”",
+          "hebrew": "עַל־כֵּן יְזַבֵּחַ לְחֶרְמוֹ וִיקַטֵּר לְמִכְמַרְתּוֹ כִּי בָהֵמָּה שָׁמֵן חֶלְקוֹ וּמַאֲכָלוֹ בְּרִאָה (“Therefore he sacrifices to his net and burns incense to his dragnet, because by them his portion is fat and his food rich”)",
+          "lxx_greek": "ἕνεκεν τούτου θύσει τῇ σαγήνῃ αὐτοῦ καὶ θυμιάσει τῷ ἀμφιβλήστρῳ αὐτοῦ, ὅτι ἐν αὐτοῖς ἐλίπανεν μερίδα αὐτοῦ, καὶ τὰ βρώματα αὐτοῦ ἐκλεκτά (“Because of this he will sacrifice to his dragnet and burn incense to his casting-net, because by them he made his portion fat and his foods choice”)",
+          "nt_key": "Isaiah 10:13–14; Daniel 11:38; Revelation 13:4, 7; 18:7–19",
+          "note": "Your notes connect vv. 14–17 directly to Isaiah 10:7, 13–14 (empire boasting “by the strength of my hand I gathered all earth like eggs from a nest!”) and to hyper-technological beast-power mocking human fortresses (v. 10)! Whenever a civilization worships its own weaponry, economy, and sheer force as its god (v. 11, 16; Dan 11:38 “god of fortresses”), God’s answer in chapter 2 is already on the clock!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "hab1_chaldean_rod_and_net"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "Therefore will he cast his net, and will not spare to slay the nations continually.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 1,
+  "lxx_structural_note": "Brenton LXX Habakkuk 1 (17 verses, spelling the prophet “Ambacum”) preserves the famous Acts 13:41 reading “Behold, ye despisers [οἱ καταφρονηταί] ... and vanish” in v. 5 (matching Dead Sea Scrolls Pesher Habakkuk 1QpHab’s “treacherous ones” against MT’s “among the nations” בַּגּוֹיִם!), plus v. 11’s vivid “make atonement, saying, This strength belongs to my god.”",
+  "exhibits": [
+    {
+      "id": "hab1_chaldean_rod_and_net",
+      "type": "table",
+      "title": "Habakkuk 1 — From “How Long?” to Acts 13:41 & Empire’s Idolized Net",
+      "subtitle": "Key MT/LXX/1QpHab witnesses and canonical links across Habakkuk’s opening dialogue with God.",
+      "verses": [
+        5,
+        6,
+        12,
+        16
+      ],
+      "columns": [
+        "Habakkuk 1 Verse",
+        "Key Textual / Theological Feature",
+        "Canonical / NT Bridge"
+      ],
+      "rows": [
+        [
+          "vv. 2–4",
+          "“How long, O LORD?” amid violence & crooked courts",
+          "Psalm 94:3; Revelation 6:10 (5th Seal)"
+        ],
+        [
+          "v. 5",
+          "LXX + DSS 1QpHab: “Behold, ye despisers!” (MT: nations)",
+          "Quoted verbatim by Paul in Acts 13:41!"
+        ],
+        [
+          "vv. 6–11",
+          "Fierce Chaldeans raised as temporary rod; might = god",
+          "Isaiah 10:5; Ezekiel 7:24; Daniel 11:38"
+        ],
+        [
+          "v. 12",
+          "Tiqqun Soferim “we shall not die” + MT “O Rock”",
+          "Jeremiah 17:7–8; Isaiah 26:18; Romans 11:1–2"
+        ],
+        [
+          "vv. 14–17",
+          "Sweeping nations like fish; burning incense to dragnet",
+          "Isaiah 10:13–14; Revelation 13 & 18"
+        ]
+      ]
+    }
+  ]
+}

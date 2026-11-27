@@ -1,14 +1,16 @@
 # EMMAUS — Bible Decoder · Codex Build Tracker
 
-**Current Progress:** **194 / 1,190 Chapters Decoded** (OT: 154 / 930 in Brenton LXX · NT: 40 / 260 in KJV — **1,001 Decoder Highlights** · **462 Inline Glosses** · **920 / 1,958 Personal Notes [`47.0%`] Covered!**)  
+**Current Progress:** **206 / 1,190 Chapters Decoded** (OT: 163 / 930 in Brenton LXX · NT: 43 / 260 in KJV — **1,052 Decoder Highlights** · **487 Inline Glosses** · **1,007 / 1,958 Personal Notes [`51.4%`] Covered — OVER HALF OF ALL NOTES!**)  
 **Integrated Study Archive (`notes/my_notes.json` & `notes/my_highlights.json`):** **100% OF ALL 66 BOOKS / 1,189 KJV CHAPTERS** — **1,958 Study Notes** & **13,380 Highlighted Verse-Versions / 46,606 Merged Color Segments** across 970 chapters.  
 **Milestones Completed:**
+- **Personal Notes Priority Wave 4 + COMPLETE BOOK OF HABAKKUK (`3/3`) (12 Chapters · 87 Notes Unlocked — Crossed `200+` Chapters & `51.4%` of All Notes!):** **COMPLETE (12 / 12 — `1 Sam 10`, `Job 5`, `Ezek 3`, `Hab 1–3`, `John 6 & 12`, `1 Thess 5`, `Gen 19`, `Jer 3 & 7`)**
 - **Personal Notes Priority Wave 3 (Top 16 Remaining High-Note Chapters — 163 Notes Unlocked):** **COMPLETE (16 / 16 — `Job 30`, `Jer 8–9`, `Deut 2`, `Ps 69`, `Ezek 5`, `Zeph 2`, `Matt 5`, `Acts 10 & 13`, `Rom 10`, `Jas 2`, `Luke 19 & 21`, `2 Thess 2`, `1 Pet 1`)**
 - **FULL BOOK MILESTONE — THE ENTIRE BOOK OF ISAIAH (Isaiah 1–66 · 185+ Personal Notes Integrated):** **COMPLETE (66 / 66)**
 - **FULL BOOK MILESTONE — THE ENTIRE BOOK OF REVELATION (Revelation 1–22 · 85 Personal Notes Integrated):** **COMPLETE (22 / 22 — 7 Churches, Throne, Seals, Trumpets, Dragon, Beasts, Bowls, Babylon, Second Coming, Millennium & New Jerusalem!)**
 - **FULL BOOK MILESTONE — THE ENTIRE BOOK OF ZECHARIAH (Zechariah 1–14 · 40+ Personal Notes Integrated):** **COMPLETE (14 / 14 — All 8 Night Visions, 30 Pieces of Silver, Pierced One & Mount of Olives!)**
 - **FULL BOOK MILESTONE — THE ENTIRE BOOK OF DANIEL (Daniel 1–12 · 21 Personal Notes Integrated):** **COMPLETE (12 / 12 — Nebuchadnezzar’s Statue, Fiery Furnace, Handwriting on Wall, Lions’ Den, Four Beasts, Ram & Goat, 70 Weeks, Kings of North/South & Michael Arising!)**
 - **FULL BOOK MILESTONE — THE ENTIRE BOOK OF JOEL (Joel 1–4 MT/LXX = KJV Joel 1–3 · 14 Personal Notes Integrated):** **COMPLETE (4 / 4 — Fourfold Locusts, Zion Alarm, Verbatim LXX Pentecost Acts 2:17–21 & Valley of Jehoshaphat / Living Fountain!)**
+- **FULL BOOK MILESTONE — THE ENTIRE BOOK OF HABAKKUK (Habakkuk 1–3 · 18 Personal Notes Integrated):** **COMPLETE (3 / 3 — Verbatim LXX `Acts 13:41`, `Heb 10:37–38` / `Rom 1:17` *"The Just Shall Live by Faith"*, Early-Church LXX `3:2` & *"Though the Fig Tree Shall Not Blossom"*!)**
 - **Milestone 1 (`lens.md` Core Anchor Spine — OT & NT):** **COMPLETE (25 / 25)** + **Annotated Chapters (+2: Ezekiel 34, John 1)**
 - **Wave 2 (Genesis Opening Arc — Primeval History, Creation → Babel):** **COMPLETE (11 / 11 — Genesis 1–11)**
 - **Wave 3 Core Pillars (Patriarchs & Covenant Mechanics):** **COMPLETE (6 / 6 — Genesis 12, 14, 15, 22, 28, 49)**
@@ -19,6 +21,20 @@
 - **Personal Notes Priority Wave 2 (Next Top 5 Heaviest-Noted Chapters — 73 Notes):** **COMPLETE (5 / 5 — Matthew 24, Revelation 18, Jeremiah 6, Isaiah 10, Revelation 6)**
 
 **Ethos:** Solo chapter-by-chapter analysis (no auto-generated filler, strict 4–10 high-signal cap, exact MT/LXX/DSS verification, mandatory English translations under every Hebrew & Greek Decoder box).
+
+---
+
+## Personal Notes Priority Wave 4 + Complete Book of Habakkuk (12 Chapters · 87 Notes Unlocked)
+- [x] **Habakkuk 1–3 (COMPLETE BOOK `3/3`)** (`chapters/habakkuk_1.json`..`chapters/habakkuk_3.json` — 18 notes) — **Smoking-gun LXX + `1QpHab` `1:5` (`Acts 13:41` *"Behold, ye despisers!"*)**, Chaldean rod & idolized net (`1:6, 16`), *Tiqqun Soferim* *"we shall not die"* (`1:12`), **verbatim LXX `2:3–4` (*"He that shall come will come... the just shall live by faith"* → `Heb 10:37–38; Rom 1:17; Gal 3:11`)**, Five Woes & `2:14` earth filled with glory, **famous patristic LXX `3:2` (*"known between two living creatures"*)**, Teman warrior march (`3:3` → `Isa 63:1`), `Gen 3:15` head-crushing (`3:13`), and *"Though the fig tree shall not blossom... joy in God my Saviour [Yeshua!]"* (`3:17–19`)
+- [x] **1 Samuel 10** (`chapters/1_samuel_10.json` — 8 notes) — `4QSam^a` + LXX longer anointing (`v. 1`), two firstfruit loaves to Bethel (`v. 4`), *"turned into another man"* & *"Is Saul also among the prophets?"* (`vv. 6, 12`), 7-day Gilgal wait (`v. 8`), **direct source of `Luke 19:14` (*"Who is this man to save us?"*, `v. 27`)**
+- [x] **Job 5** (`chapters/job_5.json` — 8 notes) — **ONLY direct NT quote of Job (`v. 13` → `1 Cor 3:19`)**, fatherly chastening *"He smites and His hands heal"* (`vv. 17–18` → `Deut 32:39; Heb 12:5–6`), **six-and-seven deliverance poem (`vv. 19–26` → `Ps 91; Isa 43 & 49`)**
+- [x] **Ezekiel 3** (`chapters/ezekiel_3.json` — 8 notes) — **Exact blueprint of `Rev 10:8–10` honey-sweet scroll (`vv. 1–3`)**, whole House of Israel addressed (`v. 4`), rushing chariot-wings (`v. 13` → `Acts 2:2`), **watchman blood-accountability (`vv. 17–18` → `Acts 20:26`)**, **source of Jesus’s 7× Gospel & 7× Revelation *"He that hears, let him hear!"* (`v. 27`)**
+- [x] **John 6** (`chapters/john_6.json` — 8 notes) — NT Key: **Walking on the sea as YHWH alone (`vv. 19–21` ← `Job 9:8; Ps 107:28–30; Exod 3:14` `Ἐγώ εἰμι`!)**, singular work of God (`v. 29`), *"I am the Bread of Life"* surpassing manna (`v. 35`), **verbatim `Isa 54:13` (`v. 45`)**, fourfold Last-Day Resurrection & `Exod 17:6` smitten Rock decoded by *"spirit and life"* (`vv. 54, 63`)
+- [x] **John 12** (`chapters/john_12.json` — 8 notes) — NT Key: Palm Sunday (`Ps 118:26; Zech 9:9`), seeking Greeks triggering the Cross casting out Satan (`vv. 20–32`), **single-author refutation of "Two Isaiahs" joining LXX `Isa 53:1` + `Isa 6:10` (`vv. 38–40`)**, and **airtight Deity lock `v. 41` (*"Isaiah saw HIS [Jesus’s] glory"* = enthroned YHWH of Hosts of `Isa 6`!)**
+- [x] **1 Thessalonians 5** (`chapters/1_thessalonians_5.json` — 8 notes) — NT Key: **Exact 3-part `Jer 6:14, 24, 26, 29` *"Peace & safety / birth-pangs / no escape"* prototype (`v. 3`)**, `Isa 59:17` breastplate & helmet (`v. 8`), ***"not appointed to wrath"* (`v. 9`)**, Emmaus Berean rule (*"Despise not prophesyings; prove all things"*, `vv. 20–21`), tripartite wholeness preserved (`vv. 23–24`)
+- [x] **Genesis 19** (`chapters/genesis_19.json` — 7 notes) — **Lot rescue principle (`v. 22` → `Luke 17:28–30; 2 Pet 2:6–9`)**, **famous Trinitarian proof *"YHWH rained fire FROM YHWH out of heaven"* (`v. 24` → Justin Martyr *Trypho* 56!)**, *"Remember Lot’s wife"* (`v. 26`), Moab & Ammon (`vv. 37–38` → Ruth in Messiah’s line!)
+- [x] **Jeremiah 3** (`chapters/jeremiah_3.json` — 7 notes) — Divorced northern Israel vs. hypocritical Judah (`v. 8` → `Deut 24:1–4` solved by `Rom 7:1–4`!), *"one of a city, two of a family"* (`v. 14`), **no more Ark because Jerusalem IS *"the Throne of YHWH"* for all nations (`vv. 16–17`)**, Judah & Israel reunited (`v. 18` → `Ezek 37`)
+- [x] **Jeremiah 7** (`chapters/jeremiah_7.json` — 7 notes, LXX omits `v. 1`) — **Temple Gate Sermon: verbatim *"den of robbers"* (`v. 11` → `Matt 21:13; Mark 11:17; Luke 19:46`)**, ruined Shiloh (`v. 12`), `Exod 19` obedience before sacrifice (`vv. 22–23` → `Heb 10:5`), **origin of NT *Gehenna* (`v. 31` Topheth/Hinnom)**, `Rev 19:17` Birds’ Supper & `Rev 18:23` silenced wedding (`vv. 33–34`)
 
 ---
 

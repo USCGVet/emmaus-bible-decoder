@@ -1,0 +1,265 @@
+{
+  "book": "1 Samuel",
+  "chapter": 10,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Saul’s Secret Anointing, the Three Prophetic Signs to Bethel (Two Loaves & “Turned Into Another Man”), the Seven-Day Wait at Gilgal, “Is Saul Also Among the Prophets?” & Rejecting God’s Kingship (Echoed Verbatim by Jesus in Luke 19:14!): Samuel pours oil on Benjamite Saul’s head as Israel’s first nagid (ruler, v. 1) and confirms God’s call with three immediate signs: two men by Rachel’s tomb announcing the lost donkeys are found (v. 2), three pilgrims climbing to Bethel carrying 3 kids, 3 loaves, and wine who press TWO loaves into Saul’s hands (vv. 3–4), and a band of prophesying musicians at Gibeah where the Spirit rushes upon Saul so he is “turned into another man” with “another heart” (vv. 6, 9 → sparking the famous proverb “Is Saul also among the prophets?” vv. 11–12!). Samuel commands a decisive 7-day wait at Gilgal (v. 8 — later Saul’s fatal test in 1 Sam 13:8!), summons Israel to Mizpah (“Watchtower,” v. 17) where he rebukes them for rejecting YHWH their Deliverer (v. 19), draws Saul out from the baggage by lot (vv. 20–24), and records the sneer of worthless men—“Who is this man that shall save us?” (v. 27) — the exact rebellious cry Jesus echoes in His Nobleman Parable of Luke 19:14!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And Samuel took a vial of oil, and poured [it] on his head, and kissed him, and said to him, Has not the Lord anointed thee for a ruler over his people, over Israel? and thou shalt rule among the people of the Lord, and thou shalt save them out of the hand of their enemies; and this [shall be] the sign to thee that the Lord has anointed thee for a ruler over his inheritance.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and thou shalt rule among the people of the Lord, and thou shalt save them out of the hand of their enemies;",
+          "greek": "καὶ σὺ ἄρξεις ἐν λαῷ κυρίου, καὶ σὺ σώσεις αὐτὸν ἐκ χειρὸς ἐχθρῶν αὐτοῦ",
+          "tag": "LXX + DSS",
+          "tip": "Preserved in BOTH Brenton LXX and Dead Sea Scrolls 4QSam^a (accidentally dropped in MT by scribal eye-skip between the two occurrences of 'anointed thee for a ruler'!)!"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "[As soon] as thou shalt have departed this day from me, thou shalt find two men by the burial-place of Rachel on the mount of Benjamin, exulting greatly; and they shall say to thee, The asses are found which ye went to seek; and, behold, thy father has given up the matter of the asses, and he is anxious for you, saying, What shall I do for my son?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And thou shalt depart thence, and shalt go beyond that as far as the oak of Thabor, and thou shalt find there three men going up to God to Bæthel, one bearing three kids, and another bearing three vessels of bread, and another bearing a bottle of wine.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And they shall ask thee how thou doest, and shall give thee two presents of bread, and thou shalt receive them of their hand.",
+      "highlights": [
+        {
+          "phrase": "And they shall ask thee how thou doest, and shall give thee two presents of bread, and thou shalt receive them of their hand.",
+          "type": "prophetic_link",
+          "preview": "THREE PILGRIMS TO BETHEL (“HOUSE OF GOD” — GEN 28) GIVING TWO LOAVES OF BREAD! → Your notes explore the rich typological layers of vv. 3–6 (Luke 24:27; John 5:39): Bethel (Jacob’s Ladder), two loaves of bread (echoing Leviticus 23:17’s two Pentecost wave-loaves — Jew and Gentile united as “a new creature” in 2 Cor 5:17 & Gal 6:15!), and Saul’s Spirit-transformation right afterward in v. 6!",
+          "hebrew": "וְשָׁאֲלוּ לְךָ לְשָׁלוֹם וְנָתְנוּ לְךָ שְׁתֵּי־לֶחֶם וְלָקַחְתָּ מִיָּדָם (“And they will greet you with shalom and give you two loaves of bread, and you shall receive them from their hand”)",
+          "lxx_greek": "καὶ ἐρωτήσουσίν σε τὰ εἰς εἰρήνην καὶ δώσουσίν σοι δύο ἀπαρχὰς ἄρτων, καὶ λήμψῃ ἐκ τῆς χειρὸς αὐτῶν (“And they will ask you concerning peace and give you two firstfruit-offerings of loaves, and you shall receive from their hand”)",
+          "nt_key": "Genesis 28:12–19; Leviticus 23:17; 2 Corinthians 5:17; Galatians 6:15; Luke 24:27",
+          "note": "Catch a gorgeous LXX-only detail right in v. 4! Where MT says simply “two loaves of bread” (שְׁתֵּי־לֶחֶם), LXX explicitly calls them δύο ἀπαρχὰς ἄρτων (“two FIRSTFRUIT offerings of loaves” — exact vocabulary of Leviticus 23:17’s two Pentecost wave-loaves!), symbolizing Israel’s firstfruits honoring their anointed ruler!",
+          "confidence": "working_echo",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1sam10_signs_and_kingdom"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And afterward thou shalt go to the hill of God, where is the encampment of the Philistines; there [is] Nasib the Philistine: and it shall come to pass when ye shall have entered into the city, that thou shalt meet a band of prophets coming down from the Bama; and before them will be lutes, and a drum, and a pipe, and a harp, and they shall prophesy.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the Spirit of the Lord shall come upon thee, and thou shalt prophesy with them, and shalt be turned into another man.",
+      "highlights": [
+        {
+          "phrase": "And the Spirit of the Lord shall come upon thee, and thou shalt prophesy with them, and shalt be turned into another man.",
+          "type": "lxx_bridge",
+          "preview": "“TURNED INTO ANOTHER MAN” + “GOD GAVE HIM ANOTHER HEART” (v. 9) — SHADOWING NEW COVENANT REGENERATION (EZEK 36:26; 2 COR 5:17)! → Yet Saul’s tragic later fall proves an unforgettable OT vs. NT contrast: under Sinai, the Spirit came *upon* kings temporarily for office (and later departed in 1 Sam 16:14!), whereas in Christ the Spirit indwells believers permanently as a true “new creation” (2 Cor 5:17)!",
+          "hebrew": "וְצָלְחָה עָלֶיךָ רוּחַ יְהוָה וְהִתְנַבִּיתָ עִמָּם וְנֶהְפַּכְתָּ לְאִישׁ אַחֵר (“And the Spirit of YHWH will rush powerfully upon you, and you will prophesy with them and be turned into another man”)",
+          "lxx_greek": "καὶ ἐφαλεῖται ἐπὶ σὲ πνεῦμα κυρίου, καὶ προφητεύσεις μετ᾽ αὐτῶν καὶ στραφήσῃ εἰς ἄνδρα ἄλλον (“And the Spirit of the Lord shall leap upon you, and you shall prophesy with them and be turned into another man”)",
+          "nt_key": "Ezekiel 11:19; 36:26; John 3:3–8; 2 Corinthians 5:17; Galatians 6:15; Acts 9:1–20",
+          "note": "Look at the joyful canonical irony your v. 12 note caught: a thousand years later, another Benjamite named Saul—from the very same tribe!—was knocked to the ground on the Damascus road, filled with the Spirit, and turned into “another man” (Paul the Apostle!), prompting the exact astonishment of v. 11–12: “Is Saul also among the prophets?”!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1sam10_signs_and_kingdom"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And it shall come to pass when these signs shall come upon thee,—[then] do thou whatsoever thy hand shall find, because God [is] with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And thou shalt go down in front of Galgal, and behold, I come down to thee to offer a whole-burnt-offering and peace-offerings: seven days shalt thou wait until I shall come to thee, and I will make known to thee what thou shalt do.",
+      "highlights": [
+        {
+          "phrase": "seven days shalt thou wait until I shall come to thee, and I will make known to thee what thou shalt do.",
+          "type": "prophetic_link",
+          "preview": "THE SEVEN-DAY WAIT AT GILGAL (WHERE ISRAEL CROSSED JORDAN & WAS CIRCUMCISED IN JOSHUA 5)! → Your notes link this exact command straight to Saul’s tragic disobedience in 1 Samuel 13:8 (impatiently seizing the priest’s sacrifice before the 7th day ended!) — contrasting impatient human rule against waiting faithfully for God’s appointed seven-day clock!",
+          "hebrew": "שִׁבְעַת יָמִים תּוֹחֵל עַד־בּוֹאִי אֵלֶיךָ וְהוֹדַעְתִּי לְךָ אֵת אֲשֶׁר תַּעֲשֶׂה (“Seven days you shall wait until I come to you and make known to you what you shall do”)",
+          "lxx_greek": "ἑπτὰ ἡμέρας διαλείψεις ἕως τοῦ ἐλθεῖν με πρὸς σέ, καὶ γνωρίσω σοι ἃ ποιήσεις (“Seven days you shall wait until I come to you, and I will make known to you what you shall do”)",
+          "nt_key": "Joshua 5:2–9; 1 Samuel 13:8–14; Psalm 27:14; Habakkuk 2:3; Revelation 19:7–11",
+          "note": "Gilgal (“rolling away” of Egypt’s reproach, Josh 5:9) was Israel’s covenant launchpad inside the Promised Land! Samuel gave Saul one simple obedience test—wait seven days until the prophet-priest arrives to offer the burnt and peace offerings—proving that in God’s Kingdom, obedience to God’s Word and timing always outweighs panicked self-reliance (1 Sam 15:22)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "1sam10_signs_and_kingdom"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And it came to pass when he turned his back to depart from Samuel, God gave him another heart; and all these signs came to pass in that day.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And he comes thence to the hill, and behold a band of prophets opposite to him; and the Spirit of God came upon him, and he prophesied in the midst of them.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And all that had known him before came, and saw, and, behold, he [was] in the midst of the prophets: and the people said every one to his neighbour, What [is] this that has happened to the son of Kis? [is] Saul also among the prophets?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And one of them answered and said, And who [is] his father? and therefore it became a proverb, [Is] Saul also among the prophets?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And he ceased prophesying, and comes to the hill.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And his kinsman said to him and to his servant, Whither went ye? and they said, To seek the asses; and we saw that they were lost, and we went in to Samuel.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And his kinsman said to Saul, Tell me, I pray thee, What did Samuel say to thee?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Saul said to his kinsman, He verily told me that the asses were found. But the matter of the kingdom he told him not.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Samuel summoned all the people before the Lord to Massephath.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And he said to the children of Israel, Thus has the Lord God of Israel spoken, saying, I brought up the children of Israel out of Egypt, and I rescued you out of the hand of Pharao king of Egypt, and out of all the kingdoms that afflicted you.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And ye have this day rejected God, who is himself your Deliverer out of all your evils and afflictions; and ye said, Nay, but thou shalt set a king over us: and now stand before the Lord according to your tribes, and according to your families.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And ye have this day rejected God, who is himself your Deliverer",
+          "greek": "καὶ ὑμεῖς σήμερον ἐξουδενήκατε τὸν θεόν, ὃς αὐτός ἐστιν ὑμῶν σωτήρ",
+          "tag": "NT Link",
+          "tip": "Directly echoed in 1 Sam 8:7 and Jesus's Parable of the Ten Pounds (Luke 19:14) — human politics can never substitute for God's own Kingship!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And Samuel brought nigh all the tribes of Israel, and the tribe of Benjamin is taken by lot.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And he brings near the tribe of Benjamin by families, and the family of Mattari is taken by lot: and they bring near the family of Mattari, man by man, and Saul the son of Kis is taken; and he sought him, but he was not found.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Samuel asked yet again of the Lord, Will the man come hither? and the Lord said, Behold, he is hid among the stuff.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And he ran and took him thence, and he set him in the midst of the people; and he was higher than all the people by his shoulders and upwards.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And Samuel said to all the people, Have ye seen whom the Lord has chosen to himself, that there is none like to him among you all? And all the people took notice, and said, Let the king live!",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And Samuel told to the people the manner of the king, and wrote it in a book, and set it before the Lord: and Samuel sent away all the people, and each went to his place.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And Saul departed to his house to Gabaa; and there went with Saul mighty men whose hearts God had touched.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "But evil men said, Who [is] this man [that] shall save us? and they despised him, and brought him no gifts.",
+      "highlights": [
+        {
+          "phrase": "But evil men said, Who [is] this man [that] shall save us? and they despised him, and brought him no gifts.",
+          "type": "lxx_bridge",
+          "preview": "DIRECT OT SOURCE OF JESUS’S NOBLEMAN PARABLE IN LUKE 19:14 (“WE WILL NOT HAVE THIS MAN TO REIGN OVER US”)! → Paired with v. 19 (“ye have this day rejected God, who is Himself your Deliverer” → 1 Sam 8:7), your notes link Saul’s coronation-day scorners straight to those who despised Israel’s true Anointed King—yet notice MT adds “and he held his peace” (just as Jesus stood silent like Isaiah 53:7’s lamb before returning in power)!",
+          "hebrew": "וּבְנֵי בְלִיַּעַל אָמְרוּ מַה־יֹּשִׁעֵנוּ זֶה וַיִּבְזֻהוּ וְלֹא־הֵבִיאוּ לוֹ מִנְחָה וַיְהִי כְּמַחֲרִישׁ (“And sons of Belial said, How can this man save us? And they despised him and brought him no tribute; yet he was as one silent”)",
+          "lxx_greek": "καὶ υἱοὶ λοιμοὶ εἶπαν Τίς σώσει ἡμᾶς οὗτος; καὶ ἠτίμασαν αὐτὸν καὶ οὐκ ἤνεγκαν αὐτῷ δῶρα (“And pestilent/evil sons said, Who is this to save us? And they dishonored him and brought him no gifts”)",
+          "nt_key": "Luke 19:14, 27; 1 Samuel 8:7; 11:12–13; Isaiah 53:3, 7; John 19:15",
+          "note": "Notice the crisp textual discovery from Dead Sea Scrolls `4QSam^a` + LXX! At the end of v. 27, MT says “and he held his peace” (`כְּמַחֲרִישׁ`), whereas LXX & `4QSam^a` link that exact Hebrew consonant cluster (`כְּמֹו חֹדֶשׁ` — “about a month later”!) directly into the opening of chapter 11’s Ammonite siege! And as your Luke 19 note highlights, Jesus deliberately echoed 1 Samuel 8:7, 10:27 & 11:12–13 to frame His own rejection and future royal return!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1sam10_signs_and_kingdom"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 10,
+  "lxx_structural_note": "Brenton LXX 1 Kingdoms [1 Samuel] 10 preserves a rich longer text in v. 1 (“and thou shalt rule among the people of the Lord, and thou shalt save them out of the hand of their enemies; and this shall be the sign to thee...” — confirmed by Dead Sea Scrolls 4QSam^a against MT’s shorter reading!) and renders Mizpah as “Massephath” and Gilgal as “Galgal.”",
+  "exhibits": [
+    {
+      "id": "1sam10_signs_and_kingdom",
+      "type": "table",
+      "title": "1 Samuel 10 — Anointing, Prophetic Signs & Luke 19’s Kingship Echo",
+      "subtitle": "Key textual locks (MT/LXX/4QSam^a) and New Testament echoes across Saul’s coronation chapter.",
+      "verses": [
+        4,
+        6,
+        8,
+        27
+      ],
+      "columns": [
+        "1 Samuel 10 Scene",
+        "MT / LXX / DSS Detail",
+        "NT / Covenant Parallel"
+      ],
+      "rows": [
+        [
+          "Secret anointing (v. 1)",
+          "LXX + 4QSam^a preserve fuller royal commission",
+          "Anointed ruler (Messiah/nagid) saving Israel"
+        ],
+        [
+          "Two loaves to Bethel (vv. 3–4)",
+          "LXX calls them “two firstfruit loaves” (ἀπαρχάς)",
+          "Leviticus 23:17 Pentecost loaves; 2 Cor 5:17"
+        ],
+        [
+          "Spirit rushes on Saul (vv. 6, 9–12)",
+          "“Turned into another man” / “another heart”",
+          "Foreshadows Ezek 36:26 & Benjamite Saul → Paul!"
+        ],
+        [
+          "7-day wait at Gilgal (v. 8)",
+          "Covenant obedience test (1 Sam 13:8)",
+          "Joshua 5; Habakkuk 2:3; waiting on God’s clock"
+        ],
+        [
+          "“Who is this to save us?” (vv. 19, 27)",
+          "Rejected by worthless men; silent until ch. 11",
+          "Direct backdrop of Luke 19:14, 27 & Isa 53:7!"
+        ]
+      ]
+    }
+  ]
+}

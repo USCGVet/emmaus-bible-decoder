@@ -1,0 +1,225 @@
+{
+  "book": "Habakkuk",
+  "chapter": 3,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Warrior-Theophany March From Teman/Paran, the Famous Early-Church LXX Reading “Known Between Two Living Creatures” (v. 2!), Crushing the Wicked Head to Save “Thine Anointed” (v. 13 → Gen 3:15; Ps 18!), “Though the Fig Tree Shall Not Blossom” & Walking on High Places (vv. 17–19 → Ps 18:33!): Moving from agonized questioning (ch. 1) to watchtower faith (ch. 2), Habakkuk closes in an explosive liturgical war-hymn! Pleading “in wrath remember mercy,” Brenton LXX v. 2 preserves the celebrated patristic reading “Thou shalt be known between the two living creatures” (applied by the Church Fathers to the Ark’s cherubim, Moses & Elijah on the Mount of Transfiguration, and Christ between two thieves!). Then YHWH Himself marches in blinding light from Teman and Mount Paran (v. 3 → Deut 33:2; Isa 63:1!), shaking everlasting mountains (v. 6 → Ps 18:7!), riding salvation-chariots across split seas (vv. 8–10 → Isa 11:15!), freezing sun and moon (v. 11 → Josh 10:12!), and striding out “for the salvation [Yesha!] of Thy people, to save Thine Anointed [Messiah!], crushing the head of the house of the wicked” (v. 13 → Gen 3:15!). Trembling yet unshakable, Habakkuk delivers one of Scripture’s most beloved confessions: even when fig tree, vine, olive, field, and flock all fail, “yet I will joy in God my Saviour [Yeshua!],” who sets my feet like hinds’ feet upon high places (vv. 17–19 → Ps 18:33)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "nested_clocks",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Prayer of the Prophet Ambacum, with a Song.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "O Lord, I have heard thy report, and was afraid: I considered thy works, and was amazed: thou shalt be known between the two living creatures, thou shalt be acknowledged when the years draw nigh; thou shalt be manifested when the time is come; when my soul is troubled, thou wilt in wrath remember mercy.",
+      "highlights": [
+        {
+          "phrase": "thou shalt be known between the two living creatures, thou shalt be acknowledged when the years draw nigh; thou shalt be manifested when the time is come; when my soul is troubled, thou wilt in wrath remember mercy.",
+          "type": "lxx_bridge",
+          "preview": "FAMOUS EARLY-CHURCH LXX VARIANT (“BETWEEN TWO LIVING CREATURES” — ἐν μέσῳ δύο ζῴων)! → Because unpointed Hebrew שְׁנַיִם (“two”) and שָׁנִים (“years”) share identical consonants, LXX preserved BOTH readings side by side (“between two living creatures” + “when the years draw nigh”) — famously cited by Tertullian, Eusebius & Jerome for the two Ark Cherubim, Moses & Elijah at the Transfiguration, and Christ crucified between two thieves!",
+          "hebrew": "יְהוָה פָּעָלְךָ בְּקֶרֶב שָׁנִים חַיֵּיהוּ בְּקֶרֶב שָׁנִים תּוֹדִיעַ בְּרֹגֶז רַחֵם תִּזְכּוֹר (“O YHWH, revive Your work in the midst of the years; in the midst of the years make it known; in wrath remember mercy”)",
+          "lxx_greek": "ἐν μέσῳ δύο ζῴων γνωσθήσῃ, ἐν τῷ ἐγγίζειν τὰ ἔτη ἐπιγνωσθήσῃ, ἐν τῷ παρεῖναι τὸν καιρὸν ἀναδειχθήσῃ· ἐν τῷ ταραχθῆναι τὴν ψυχήν μου ἐν ὀργῇ ἐλέους μνησθήσῃ (“In the midst of two living creatures You shall be known; as the years draw near You shall be acknowledged; when the appointed time is present You shall be manifested; in wrath You will remember mercy”)",
+          "nt_key": "Exodus 25:22; Matthew 17:3; Luke 23:33; Psalm 103:8–14; Romans 11:32",
+          "note": "Look at the tender heart of Habakkuk’s prayer that anchors the entire end-times storm: “in wrath remember mercy” (בְּרֹגֶז רַחֵם תִּזְכּוֹר)! Even as Habakkuk envisions cosmic mountains shattering in vv. 3–15, he asks God NEVER to let judgment eclipse His covenant compassion — and the glorious LXX addition “when the appointed time [καιρός] arrives, You shall be manifested” points straight to Christ’s appearing!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "hab3_theophany_and_faith"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "God shall come from Thæman, and the Holy One from the dark shady mount Pharan. Pause.",
+      "highlights": [
+        {
+          "phrase": "God shall come from Thæman, and the Holy One from the dark shady mount Pharan.",
+          "type": "lxx_bridge",
+          "preview": "YHWH MARCHING FROM TEMAN (EDOM) & PARAN — EXACT TWIN OF DEUTERONOMY 33:2 & ISAIAH 63:1–3 (BOZRAH/EDOM WARRIOR)! → Paired with v. 4’s blinding rays streaming from His hands (“horns [rays] in His hands” — MT קַרְנַיִם מִיָּדוֹ!), v. 5’s pestilence/fire, and v. 6’s melting mountains (your notes link Psalm 18:7 & Zechariah 2:1!), God Himself retraces the Sinai-to-Canaan Exodus route in fiery Second-Coming majesty!",
+          "hebrew": "אֱלוֹהַּ מִתֵּימָן יָבוֹא וְקָדוֹשׁ מֵהַר־פָּארָן סֶלָה ... קַרְנַיִם מִיָּדוֹ לוֹ (“God comes from Teman, and the Holy One from Mount Paran, Selah ... twin rays flash from His hand”)",
+          "lxx_greek": "ὁ θεὸς ἐκ Θαιμαν ἥξει, καὶ ὁ ἅγιος ἐξ ὄρους κατασκίου δασέος· ... κέρατα ἐν χερσὶν αὐτοῦ (“God will come from Teman, and the Holy One from a shady wooded mountain ... horns/rays in His hands”)",
+          "nt_key": "Deuteronomy 33:2; Judges 5:4–5; Isaiah 63:1–3; Psalm 18:7–15; Revelation 19:11–16",
+          "note": "Watch how Habakkuk 3 fuses PAST redemption (Sinai, Red Sea, Jordan, Joshua’s sun standing still at Gibeon in v. 11!) into FUTURE Messiah-deliverance! Notice also your vv. 6–10 notes linking every verse directly to Psalm 18:7–15 and Isaiah 11:15: the same God who split the Red Sea and rode storm-cherubim for David will march from Edom/Teman (Isa 63:1) to rescue Israel at the end of days!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "hab3_theophany_and_faith"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "His excellence covered the heavens, and the earth was full of his praise. And his brightness shall be as light; [there were] horns in his hands, and he caused a mighty love of his strength.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Before his face shall go a report, and it shall go forth into the plains,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "the earth stood at his feet and trembled: he beheld, and the nations melted away: the mountains were violently burst through, the everlasting hills melted at his everlasting going forth.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Because of troubles I looked upon the tents of the Ethiopians: the tabernacles also of the land of Madiam shall be dismayed.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Wast thou angry, O Lord, with the rivers? or [was] thy wrath against the rivers, or thine anger against the sea? for thou wilt mount on thine horses, and thy chariots are salvation.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Surely thou didst bend thy bow at sceptres, saith the Lord. Pause. The land of rivers shall be torn asunder.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "The nations shall see thee and be in pain, [as thou dost] divide the moving waters: the deep uttered her voice, and raised her form on high.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "The sun was exalted, and the moon stood still in her course: thy darts shall go forth at the light, at the brightness of the gleaming of thine arms.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Thou wilt bring low the land with threatening, and in wrath thou wilt break down the nations.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Thou wentest forth for the salvation of thy people, to save thine anointed: thou shalt bring death on the heads of transgressors; thou hast brought bands upon [their] neck. Pause.",
+      "highlights": [
+        {
+          "phrase": "Thou wentest forth for the salvation of thy people, to save thine anointed: thou shalt bring death on the heads of transgressors;",
+          "type": "lxx_bridge",
+          "preview": "GENESIS 3:15 HEAD-CRUSHING + HEBREW YESHA (“SALVATION”) & MASHIACH (“MESSIAH / ANOINTED”) IN ONE LINE! → Your notes weave v. 13 right into Isaiah 12:3 (“wells of salvation”), Psalm 18:16–17, 40, and Zechariah 2:6–7: YHWH strides into battle to rescue His people and His Anointed while crushing the head of the house of the wicked (MT מָחַצְתָּ רֹאשׁ מִבֵּית רָשָׁע → Gen 3:15; Ps 110:6; Rom 16:20)!",
+          "hebrew": "יָצָאתָ לְיֵשַׁע עַמֶּךָ לְיֵשַׁע אֶת־מְשִׁיחֶךָ מָחַצְתָּ רֹאשׁ מִבֵּית רָשָׁע (“You went forth for the salvation [yesha] of Your people, for salvation with/of Your Anointed [Mashiach]; You crushed the head of the house of the wicked”)",
+          "lxx_greek": "ἐξῆλθες εἰς σωτηρίαν λαοῦ σου τοῦ σῶσαι τοὺς χριστούς σου· ἔβαλες εἰς κεφαλὰς ἀνόμων θάνατον (“You went forth for the salvation of Your people, to save Your anointed ones; You cast death upon the heads of lawless ones”)",
+          "nt_key": "Genesis 3:15; Psalm 18:16–17, 40; 110:6; Isaiah 12:3; Romans 16:20; Revelation 19:19–20",
+          "note": "Catch the staggering Hebrew grammar in MT v. 13: לְיֵשַׁע אֶת־מְשִׁיחֶךָ can read BOTH “to save Your Anointed” (historical Davidic king) AND “for salvation WITH Your Messiah [אֶת = with!]” — using the exact *Yeshua* root twice and smashing the Serpent-king’s head just as Genesis 3:15 promised!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "hab3_theophany_and_faith"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Thou didst cut asunder the heads of princes with amazement, they shall tremble in it; they shall burst their bridles, [they shall be] as a poor man devouring in secret.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And thou dost cause thine horses to enter the sea, disturbing much water.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "I watched, and my belly trembled at the sound of the prayer of my lips, and trembling entered into my bones, and my frame was troubled within me; I will rest in the day of affliction, from going up to the people of my sojourning.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For [though] the fig-tree shall bear no fruit, and there shall be no produce on the vines; the labour of the olive shall fail, and the fields shall produce no food: the sheep have failed from the pasture, and there are no oxen at the cribs;",
+      "highlights": [
+        {
+          "phrase": "For [though] the fig-tree shall bear no fruit, and there shall be no produce on the vines; the labour of the olive shall fail, and the fields shall produce no food: the sheep have failed from the pasture, and there are no oxen at the cribs;",
+          "type": "prophetic_link",
+          "preview": "SUPREME CONFESSION OF UNSHAKABLE FAITH (vv. 17–19) — FIG TREE, VINE & OLIVE FAILING YET “I WILL JOY IN GOD MY SAVIOUR [YESHUA!]” (v. 18)! → Your notes connect v. 17’s fig tree to Jeremiah 24, Matthew 24:32 & Luke 21:29 AND link v. 19 verbatim to Psalm 18:33 (“hinds’ feet upon my high places”) — proving true faith rests in WHO God is, not in stocked barns!",
+          "hebrew": "כִּי־תְאֵנָה לֹא־תִפְרָח וְאֵין יְבוּל בַּגְּפָנִים ... וַאֲנִי בַּיהוָה אֶעְלוֹזָה אָגִילָה בֵּאלֹהֵי יִשְׁעִי (“Though the fig tree should not blossom, nor fruit be on the vines ... yet I will exult in YHWH, I will rejoice in the God of my salvation [Elohei Yish’i]”)",
+          "lxx_greek": "διότι συκῆ οὐ καρποφορήσει, καὶ οὐκ ἔσται γενήματα ἐν ταῖς ἀμπέλοις ... ἐγὼ δὲ ἐν τῷ κυρίῳ ἀγαλλιάσομαι, χαρήσομαι ἐπὶ τῷ θεῷ τῷ σωτῆρί μου (“For the fig tree shall bear no fruit, and no produce on the vines ... yet I will exult in the Lord, I will rejoice in God my Saviour”)",
+          "nt_key": "Psalm 18:33; Jeremiah 24:1–8; Matthew 24:32; Luke 21:29; Philippians 4:4–13",
+          "note": "Read the closing arc of all three chapters of Habakkuk together! Chapter 1 began with a baffled cry (“How long, O LORD?”); chapter 2 planted the watchman on the Rock (“the just shall live by faith!”); and chapter 3 ends singing on the mountaintops—even if total economic collapse strips fig, vine, olive, field, sheep, and cattle, Habakkuk rejoices in “God my Salvation” (MT אֱלֹהֵי יִשְׁעִי — the exact root of Jesus’s Name *Yeshua*, mirrored in Mary’s Magnificat in Luke 1:47: “my spirit hath rejoiced in God my Saviour”)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "hab3_theophany_and_faith"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "yet I will exult in the Lord, I will joy in God my Saviour.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "I will joy in God my Saviour.",
+          "greek": "χαρήσομαι ἐπὶ τῷ θεῷ τῷ σωτῆρί μου",
+          "tag": "Hebrew/NT",
+          "tip": "MT אֱלֹהֵי יִשְׁעִי ('God of my Yesha/Salvation') — echoed almost word-for-word by Mary in the Magnificat (Luke 1:47: 'my spirit hath rejoiced in God my Saviour')!"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "The Lord God is my strength, and he will perfectly strengthen my feet; he mounts me upon high places, that I may conquer by his song.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "he mounts me upon high places,",
+          "greek": "ἐπὶ τὰ ὑψηλὰ ἐπιβιβᾷ με",
+          "tag": "OT Link",
+          "tip": "Direct echo of Psalm 18:33 ('makes my feet like hinds' feet and sets me on my high places' — MT Hab 3:19 literally has 'like hinds' feet' כָּאַיָּלוֹת!) and Deut 32:13!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 3,
+  "lxx_structural_note": "Brenton LXX Habakkuk 3 (19 verses, using “Pause” for Hebrew Selah) contains one of the most famous Septuagint textual variants in early Christian history at v. 2: “thou shalt be known between the two living creatures [ἐν μέσῳ δύο ζῴων γνωσθήσῃ]” (where MT vocalizes the same consonants as “in the midst of the years make it known”).",
+  "exhibits": [
+    {
+      "id": "hab3_theophany_and_faith",
+      "type": "table",
+      "title": "Habakkuk 3 — From Sighing to Singing: The Complete Book of Habakkuk Arc",
+      "subtitle": "How Habakkuk 3 fuses Sinai, Red Sea, Psalm 18, Isaiah 63, and Mary’s Magnificat into unshakable trust.",
+      "verses": [
+        2,
+        3,
+        13,
+        17
+      ],
+      "columns": [
+        "Habakkuk 3 Motif",
+        "MT / LXX Jewel",
+        "Canonical Echo"
+      ],
+      "rows": [
+        [
+          "v. 2 (Mercy in wrath)",
+          "LXX “known between two living creatures”",
+          "Ark cherubim; Transfiguration; Calvary thieves"
+        ],
+        [
+          "vv. 3–6 (Teman march)",
+          "Blinding rays from His hands; mountains melt",
+          "Deut 33:2; Isaiah 63:1; Psalm 18:7; Zech 14:4"
+        ],
+        [
+          "vv. 8–11 (Sea & sun)",
+          "Salvation chariots; rivers split; sun/moon halt",
+          "Psalm 18:10–15; Isaiah 11:15; Joshua 10:12"
+        ],
+        [
+          "v. 13 (Head crushed)",
+          "Salvation (Yesha) with Messiah; head smashed",
+          "Genesis 3:15; Psalm 18:16, 40; Isaiah 12:3"
+        ],
+        [
+          "vv. 17–19 (High places)",
+          "Even if fig/vine fail → “joy in God my Saviour!”",
+          "Luke 1:47 Magnificat; Psalm 18:33 hinds’ feet"
+        ]
+      ]
+    }
+  ]
+}

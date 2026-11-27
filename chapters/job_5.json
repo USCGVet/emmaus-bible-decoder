@@ -1,0 +1,260 @@
+{
+  "book": "Job",
+  "chapter": 5,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Only Direct NT Quotation of Job (v. 13 → 1 Cor 3:19!), Fatherly Chastening (“He Wounds & His Hands Heal,” vv. 17–18 → Heb 12:5–6; Deut 32:39!) & “Deliver Thee in Six Troubles, and in Seven No Evil Shall Touch Thee” (vv. 19–23 → Ps 91; Isa 43 & 49!): Speaking to suffering Job, Eliphaz utters towering biblical truths—even though he tragically misapplies them by assuming Job’s calamity proves secret sin (corrected by God in Job 42:7!). First, v. 13 proclaims that God “takes the wise in their own craftiness”—the ONLY explicit New Testament quotation from the Book of Job (1 Corinthians 3:19!). Then vv. 17–18 declare the timeless theology of loving discipline: “Blessed is the man whom the Lord reproves... He smites, and His hands heal” (echoed in Deut 32:39, Prov 3:11–12, 1 Cor 11:32, Heb 12:5–6 & Jas 1:12!). And vv. 19–26 unfurl a luminous sevenfold protection poem—rescued in six distresses and untouched in the seventh, spared from famine, sword, malicious tongues, and wild beasts in peaceful covenant with creation (your 8 study notes connect this directly across Psalm 91, Psalm 37:19, Isaiah 43:1–5, Isaiah 49:10, and deliverance through Revelation’s sevenfold judgments)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "nested_clocks",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "But call, if any one will hearken to thee, or if thou shalt see any of the holy angels.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "or if thou shalt see any of the holy angels.",
+          "greek": "ἢ εἴ τινα ἁγίων ἀγγέλων ὄψῃ",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'any of the holy ones' (קְדֹשִׁים); LXX explicitly renders 'holy angels' — confirming 'holy ones' in Job & Daniel refers to heaven's angelic council (Job 1:6; 15:15)!"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "For wrath destroys the foolish one, and envy slays him that has gone astray.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And I have seen foolish ones taking root: but suddenly their habitation was devoured.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Let their children be far from safety, and let them be crushed at the doors of vile men, and let there be no deliverer.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For what they have collected, the just shall eat; but they shall not be delivered out of calamities: let their strength be utterly exhausted.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For labour cannot by any means come out of the earth, nor shall trouble spring out of the mountains:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "yet man is born to labour, and [even so] the vulture's young seek the high places.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Nevertheless I will beseech the Lord, and will call upon the Lord, the sovereign of all;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "who does great things and untraceable, glorious things also, and marvellous, of which there is no number:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "who gives rain upon the earth, sending water on the earth:",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "who exalts the lowly, and raises up them that are lost:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "frustrating the counsels of the crafty, and their hands shall not perform the truth:",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "who takes the wise in their wisdom, and subverts the counsel of the crafty.",
+      "highlights": [
+        {
+          "phrase": "who takes the wise in their wisdom, and subverts the counsel of the crafty.",
+          "type": "lxx_bridge",
+          "preview": "THE ONLY DIRECT QUOTATION OF THE BOOK OF JOB IN THE ENTIRE NEW TESTAMENT (1 CORINTHIANS 3:19)! → Paul cites Job 5:13 right beside LXX Psalm 93:11 [94:11] to shatter human boasting: God catches arrogant schemers inside their own clever traps (just as Calvary turned Satan’s own murder plot into humanity’s redemption, 1 Cor 2:8)!",
+          "hebrew": "לֹכֵד חֲכָמִים בְּעָרְמָם וַעֲצַת נִפְתָּלִים נִמְהָרָה (“He catches the wise in their own craftiness, and the counsel of the wily is brought to a quick end”)",
+          "lxx_greek": "ὁ καταλαμβάνων σοφοὺς ἐν τῇ φρονήσει, βουλὴν δὲ πολυπλόκων ἐξέστησεν (“Who catches the wise in their prudence, and overturns the counsel of the crafty”)",
+          "nt_key": "1 Corinthians 3:19; 1:19–20; 2:8; Psalm 94:11; Isaiah 29:14",
+          "note": "Notice a fascinating textual detail in 1 Corinthians 3:19: Paul writes ὁ δρασσόμενος τοὺς σοφοὺς ἐν τῇ πανουργίᾳ αὐτῶν (“He who seizes the wise in their craftiness”), translating Hebrew בְּעָרְמָם even more literally than standard LXX φρονήσει — confirming Paul knew BOTH Hebrew and Greek Job and affirmed Job 5:13’s truth even while Job 42:7 critiques Eliphaz’s harsh accusation of Job!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "job5_chastening_seven_troubles"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "In the day darkness shall come upon them, and let them grope in the noon-day even as in the night:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and let them grope in the noon-day even as in the night:",
+          "greek": "κατὰ μεσημβρίαν δὲ ψηλαφήσαισαν ἶσα νυκτί",
+          "tag": "OT Link",
+          "tip": "Direct echo of Deuteronomy 28:29 ('grope at noonday as the blind') & Isaiah 59:10 — sudden blinding judgment turning noon into pitch night (Amos 8:9)!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "and let them perish in war, and let the weak escape from the hand of the mighty.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And let the weak have hope, but the mouth of the unjust be stopped.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But blessed [is] the man whom the Lord has reproved; and reject not thou the chastening of the Almighty.",
+      "highlights": [
+        {
+          "phrase": "But blessed [is] the man whom the Lord has reproved; and reject not thou the chastening of the Almighty.",
+          "type": "lxx_bridge",
+          "preview": "FATHERLY DISCIPLINE — PAIRED WITH v. 18 (“HE SMITES, AND HIS HANDS HEAL” → DEUT 32:39; HOS 6:1) & 1 CORINTHIANS 11:32 / HEBREWS 12:5–6! → Your study notes connect vv. 17–18 straight to 1 Corinthians 11:32 (“chastened of the Lord, that we should not be condemned with the world”) and Deuteronomy 32:39 (“I wound, and I heal”): God’s discipline is surgical mercy, never cruel destruction!",
+          "hebrew": "הִנֵּה אַשְׁרֵי אֱנוֹשׁ יוֹכִחֶנּוּ אֱלוֹהַּ וּמוּסַר שַׁדַּי אַל־תִּמְאָס (“Behold, blessed is the mortal whom God reproves; therefore do not despise the discipline of Shaddai”)",
+          "lxx_greek": "Μακάριος δὲ ἄνθρωπος ὃν ἤλεγξεν ὁ κύριος, νουθέτημα δὲ παντοκράτορος μὴ ἀπαναίνου (“Blessed is the person whom the Lord has reproved; do not refuse the admonition of the Almighty”)",
+          "nt_key": "Deuteronomy 32:39; Hosea 6:1; Proverbs 3:11–12; 1 Corinthians 11:32; Hebrews 12:5–11; James 1:12",
+          "note": "Hold BOTH canonical truths together! Eliphaz’s theology in vv. 17–18 is 100% true Scripture (echoed by Solomon in Prov 3:11–12, Paul in 1 Cor 11:32, and Hebrews 12:5–6!): God’s loving hands wound only to heal and rescue us from condemnation with the world. Eliphaz’s error was assuming EVERY suffering is punishment for hidden sin—forgetting righteous Job’s heavenly courtroom test (Job 1–2) and Messiah’s innocent suffering!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "job5_chastening_seven_troubles"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "For he causes [a man] to be in pain, and restores [him] again: he smites, and his hands heal.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Six times he shall deliver thee out of distresses: and in the seventh harm shall not touch thee.",
+      "highlights": [
+        {
+          "phrase": "Six times he shall deliver thee out of distresses: and in the seventh harm shall not touch thee.",
+          "type": "prophetic_link",
+          "preview": "THE SIX-AND-SEVEN DELIVERANCE POEM (vv. 19–23) — LINKED IN YOUR NOTES TO PSALM 91, PSALM 37:19, ISAIAH 43 & 49, AND REVELATION’S SEVENFOLD SEQUENCE! → Just as Hebrew poetry uses the ascending “six... yea, seven” idiom for complete, exhaustive rescue (Prov 6:16; Amos 1:3), vv. 20–23 promise supernatural shelter through famine, sword, slander, and wild beasts — directly echoing Ezekiel 5:17 & Revelation 6:8’s quartet overturned by God’s protection!",
+          "hebrew": "בְּשֵׁשׁ צָרוֹת יַצִּילֶךָּ וּבְשֶׁבַע לֹא־יִגַּע בְּךָ רָע (“In six distresses He will deliver you, and in seven no harm shall touch you”)",
+          "lxx_greek": "ἑξάκις ἐξ ἀναγκῶν σε ἐξελεῖται, ἐν δὲ τῷ ἑβδόμῳ οὐ μὴ ἅψηταί σου κακόν (“Six times out of distresses He shall rescue you, and in the seventh evil shall by no means touch you”)",
+          "nt_key": "Psalm 91:3–14; 37:19; Isaiah 43:1–5; 49:10; Revelation 3:10; 7:16",
+          "note": "Look at how closely your study notes weave Job 5:19–23 with Psalm 91:3–14 (“no evil shall befall thee... tread upon lion and adder”), Isaiah 43:2 (“through waters and fire”), Isaiah 49:10 (“neither hunger nor heat”), and the exact four threats of Ezekiel 5:17 / Revelation 6:8 (famine, sword, destruction, wild beasts)! And notice v. 23’s stunning Millennial harmony (“wild beasts of the field shall be at peace with thee” → Hos 2:18; Isa 11:6–9)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "job5_chastening_seven_troubles"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "In famine he shall deliver thee from death: and in war he shall free thee from the power of the sword.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "He shall hide thee from the scourge of the tongue: and thou shalt not be afraid of coming evils.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Thou shalt laugh at the unrighteous and the lawless: and thou shalt not be afraid of wild beasts.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For the wild beasts of the field shall be at peace with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Then shalt thou know that thy house shall be at peace, and the provision for thy tabernacle shall not fail.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And thou shalt know that thy seed [shall be] abundant; and thy children shall be like the herbage of the field.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And thou shalt come to the grave like ripe corn reaped in its season, or as a heap of the corn-flour collected in proper time.",
+      "highlights": [
+        {
+          "phrase": "And thou shalt come to the grave like ripe corn reaped in its season, or as a heap of the corn-flour collected in proper time.",
+          "type": "prophetic_link",
+          "preview": "HARVESTED AT FULL MATURITY IN APPOINTED SEASON — REVERSED IN JOB’S OWN DOUBLE-BLESSING RESTORATION (JOB 42:10–17)! → Though Eliphaz meant this as a conditional sermon to repent, God ultimately fulfilled every generous line of vv. 19–26 for faithful Job in chapter 42—granting double restoration, generational peace, and dying “old and full of days”!",
+          "hebrew": "תָּבוֹא בְכֶלַח אֱלֵי־קָבֶר כַּעֲלוֹת גָּדִישׁ בְּעִתּוֹ (“You shall come to the grave in full vigor, like a stacked sheaf of grain brought up in its season”)",
+          "lxx_greek": "ἐλεύσῃ δὲ ἐν τάφῳ ὥσπερ σῖτος ὥριμος κατὰ καιρὸν θεριζόμενος ἢ ὥσπερ θιμωνιὰ ἅλωνος καθ᾽ ὥραν συγκομισθεῖσα (“You shall come to the tomb like ripe wheat reaped at its season, or like a threshing-floor heap gathered in proper time”)",
+          "nt_key": "Job 42:10–17; Psalm 91:16; Isaiah 65:20–22; 2 Timothy 4:6–8",
+          "note": "Notice the poetic redemption inside the Book of Job: God rebukes Eliphaz’s false diagnosis of Job in 42:7, yet fulfills the true covenant promise of vv. 18–26 in Job’s actual life—showing that the God who permits deep trials brings His servants out “like ripe wheat gathered in its season” (compare Rev 14:14–16’s harvest of the righteous)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "job5_chastening_seven_troubles"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "Behold, we have thus sought out these matters; these are what we have heard: but do thou reflect with thyself, if thou hast done anything [wrong].",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 5,
+  "lxx_structural_note": "Brenton LXX Job 5 matches MT across all 27 verses with two colorful lexical flavors: v. 1 explicitly translates Hebrew קְדֹשִׁים (“holy ones”) as “holy angels” (ἁγίων ἀγγέλων), and v. 7 renders MT’s “sparks fly upward” (literally “sons of Resheph/flame”) as “the vulture’s young seek the high places.”",
+  "exhibits": [
+    {
+      "id": "job5_chastening_seven_troubles",
+      "type": "table",
+      "title": "Job 5 — Paul’s Only Job Quotation, Fatherly Chastening & Sevenfold Shelter",
+      "subtitle": "Sorting Eliphaz’s lasting biblical truths from his misapplication to innocent Job (Job 42:7).",
+      "verses": [
+        13,
+        17,
+        19,
+        26
+      ],
+      "columns": [
+        "Job 5 Passage",
+        "Core Principle",
+        "Canonical / NT Verification"
+      ],
+      "rows": [
+        [
+          "v. 13",
+          "God catches the wise in their own craftiness",
+          "Quoted verbatim in 1 Corinthians 3:19 (only NT quote of Job!)"
+        ],
+        [
+          "vv. 17–18",
+          "Blessed is the one God reproves; He wounds & heals",
+          "Deut 32:39; Prov 3:11–12; 1 Cor 11:32; Heb 12:5–6"
+        ],
+        [
+          "vv. 19–23",
+          "Delivered in 6 troubles; in 7th no harm; beasts at peace",
+          "Psalm 91; Isaiah 43:2; 49:10; Hosea 2:18; Rev 6:8 foil"
+        ],
+        [
+          "vv. 24–26",
+          "Peaceful tent; gathered like ripe wheat in season",
+          "Fulfilled for vindicated Job in Job 42:10–17!"
+        ]
+      ]
+    }
+  ]
+}
