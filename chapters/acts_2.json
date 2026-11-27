@@ -1,0 +1,379 @@
+{
+  "book": "Acts",
+  "chapter": 2,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Pentecost (Shavuot) & Reversing Babel — Tongues of Fire Fulfilling Isaiah 28:11 & 59:21 (v. 4!), Peter’s Verbatim LXX Joel 3 Outpouring Sermon (vv. 17–21!), David’s Resurrection Prophecy From LXX Psalm 15:8–11 [MT 16] (vv. 25–31!), Christ Enthroned via Psalm 110:1 (vv. 34–36!), “Repent & Be Baptized” (vv. 38–41!), and Voluntary First-Church Generosity (vv. 44–45!): Exactly fifty days after Passover, on the Feast of Shavuot (traditionally celebrating Sinai’s fire and Torah!), the risen Messiah pours out the Holy Spirit from heaven’s right hand (v. 33). Where Babel shattered humanity’s speech in Genesis 11, Pentecost’s tongues proclaim God’s mighty works to Jews from every nation under heaven (vv. 4–11)! Standing with the Eleven, Peter builds his inaugural sermon entirely on THREE verbatim LXX Old Testament pillars — Joel 2:28–32 [LXX 3:1–5], Psalm 16:8–11 [LXX 15], and Psalm 110:1 [LXX 109] — proving Jesus is both Lord and Messiah, piercing 3,000 hearts (mirroring the 3,000 slain at Sinai’s golden calf in Exod 32:28!), and birthing a voluntary fellowship of steadfast doctrine, table-breaking, and sacrificial love!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when the day of Pentecost was fully come, they were all with one accord in one place.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And suddenly there came a sound from heaven as of a rushing mighty wind, and it filled all the house where they were sitting.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And there appeared unto them cloven tongues like as of fire, and it sat upon each of them.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance.",
+      "highlights": [
+        {
+          "phrase": "And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance.",
+          "type": "lxx_bridge",
+          "preview": "BABEL REVERSED & SINAI FULFILLED ON SHAVUOT — LINKED TO ISAIAH 28:11 & ISAIAH 59:20–21! → Your v. 4 note connects Pentecost straight to Isaiah 59:20–21 (“My Spirit that is upon you, and My words in your mouth”) and Isaiah 28:11 (“with stammering lips and another tongue will He speak to this people” — cited by Paul in 1 Cor 14:21!), while 3,000 souls are saved (v. 41) in exact reversal of Sinai’s 3,000 slain at the golden calf (Exod 32:28)!",
+          "hebrew": "בְּלַעֲגֵי שָׂפָה וּבְלָשׁוֹן אַחֶרֶת יְדַבֵּר אֶל־הָעָם הַזֶּה ... רוּחִי אֲשֶׁר עָלֶיךָ וּדְבָרַי אֲשֶׁר־שַׂמְתִּי בְּפִיךָ (“With stammering lips and another tongue He will speak to this people [Isa 28:11] ... My Spirit that is upon you and My words which I have put in your mouth [Isa 59:21]”)",
+          "lxx_greek": "καὶ ἐπλήσθησαν πάντες πνεύματος ἁγίου, καὶ ἤρξαντο λαλεῖν ἑτέραις γλώσσαις καθὼς τὸ πνεῦμα ἐδίδου ἀποφθέγγεσθαι αὐτοῖς (“And they were all filled with the Holy Spirit, and began to speak in other languages as the Spirit gave them utterance”)",
+          "nt_key": "Genesis 11:1–9; Exodus 19:16–18; 32:28; Isaiah 28:11–16; 59:20–21; 1 Corinthians 14:21",
+          "note": "Notice the breathtaking Torah symmetry of Pentecost (Shavuot)! At Mount Sinai (50 days after the first Passover), God descended in fire and wind, gave the law on stone tablets, and 3,000 fell under the sword of the golden calf (Exod 32:28). At Mount Zion (50 days after Christ our Passover!), the Spirit descends in fire and rushing wind, writes God’s covenant on living hearts (Jer 31:33; Isa 59:21), and **about 3,000 souls are brought to life** (v. 41)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "acts2_pentecost_trilogy"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Now when this was noised abroad, the multitude came together, and were confounded, because that every man heard them speak in his own language.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And they were all amazed and marvelled, saying one to another, Behold, are not all these which speak Galilaeans?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And how hear we every man in our own tongue, wherein we were born?",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Parthians, and Medes, and Elamites, and the dwellers in Mesopotamia, and in Judaea, and Cappadocia, in Pontus, and Asia,",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Phrygia, and Pamphylia, in Egypt, and in the parts of Libya about Cyrene, and strangers of Rome, Jews and proselytes,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Cretes and Arabians, we do hear them speak in our tongues the wonderful works of God.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And they were all amazed, and were in doubt, saying one to another, What meaneth this?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Others mocking said, These men are full of new wine.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But Peter, standing up with the eleven, lifted up his voice, and said unto them, Ye men of Judaea, and all ye that dwell at Jerusalem, be this known unto you, and hearken to my words:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For these are not drunken, as ye suppose, seeing it is but the third hour of the day.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "But this is that which was spoken by the prophet Joel;",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And it shall come to pass in the last days, saith God, I will pour out of my Spirit upon all flesh: and your sons and your daughters shall prophesy, and your young men shall see visions, and your old men shall dream dreams:",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And on my servants and on my handmaidens I will pour out in those days of my Spirit; and they shall prophesy:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And I will shew wonders in heaven above, and signs in the earth beneath; blood, and fire, and vapour of smoke:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "The sun shall be turned into darkness, and the moon into blood, before that great and notable day of the Lord come:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And it shall come to pass, that whosoever shall call on the name of the Lord shall be saved.",
+      "highlights": [
+        {
+          "phrase": "And it shall come to pass, that whosoever shall call on the name of the Lord shall be saved.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX JOEL 3:1–5 [KJV JOEL 2:28–32] — YHWH’S DIVINE NAME APPLIED DIRECTLY TO JESUS CHRIST! → Quoting Joel’s entire Spirit-outpouring and cosmic blood-moon prophecy (vv. 17–21), Peter climaxes at “whosoever shall call on the Name of the LORD [κύριος = YHWH!] shall be saved” — and then reveals in vv. 36–38 that THIS LORD is Jesus of Nazareth (matching Rom 10:13)!",
+          "hebrew": "וְהָיָה כֹּל אֲשֶׁר־יִקְרָא בְּשֵׁם יְהוָה יִמָּלֵט [LXX Joel 3:5: πᾶς ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται] (“And it shall come to pass that everyone who calls on the Name of YHWH shall be delivered/saved”)",
+          "lxx_greek": "καὶ ἔσται πᾶς ὃς ἐὰν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται (“And it shall be that everyone who calls upon the Name of the Lord shall be saved”)",
+          "nt_key": "Joel 2:28–32; Romans 10:13; 1 Corinthians 1:2; Revelation 6:12",
+          "note": "Watch how Peter’s Joel citation establishes BOTH the already AND the not-yet of the Last Days! The Spirit outpouring begins right here at Pentecost (vv. 17–18), while the cosmic wonders — sun darkened and moon turned to blood before the great and terrible Day of the Lord (vv. 19–20 → Rev 6:12!) — stand at the climax of the age, with ONE unbroken lifeline across the entire era: call on the Name of the Lord Jesus and be saved!",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "acts2_pentecost_trilogy"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "Ye men of Israel, hear these words; Jesus of Nazareth, a man approved of God among you by miracles and wonders and signs, which God did by him in the midst of you, as ye yourselves also know:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain:",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Whom God hath raised up, having loosed the pains of death: because it was not possible that he should be holden of it.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "For David speaketh concerning him, I foresaw the Lord always before my face, for he is on my right hand, that I should not be moved:",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Therefore did my heart rejoice, and my tongue was glad; moreover also my flesh shall rest in hope:",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Because thou wilt not leave my soul in hell, neither wilt thou suffer thine Holy One to see corruption.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Thou hast made known to me the ways of life; thou shalt make me full of joy with thy countenance.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Men and brethren, let me freely speak unto you of the patriarch David, that he is both dead and buried, and his sepulchre is with us unto this day.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Therefore being a prophet, and knowing that God had sworn with an oath to him, that of the fruit of his loins, according to the flesh, he would raise up Christ to sit on his throne;",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "He seeing this before spake of the resurrection of Christ, that his soul was not left in hell, neither his flesh did see corruption.",
+      "highlights": [
+        {
+          "phrase": "He seeing this before spake of the resurrection of Christ, that his soul was not left in hell, neither his flesh did see corruption.",
+          "type": "lxx_bridge",
+          "preview": "DAVID PROPHESYING MESSIAH’S RESURRECTION FROM LXX PSALM 15:10 [MT PSALM 16:10]! → Peter points straight to David’s occupied tomb right there in Jerusalem (v. 29): since David’s own body DID decay, David spoke as a prophet of his greater Son — whose soul was not abandoned to Hades (ᾅδης / שְׁאוֹל) and whose flesh saw zero corruption (διαφθορά)!",
+          "hebrew": "כִּי לֹא־תַעֲזֹב נַפְשִׁי לִשְׁאוֹל לֹא־תִתֵּן חֲסִידְךָ לִרְאוֹת שָׁחַת [LXX Ps 15:10: οὐκ ἐγκαταλείψεις τὴν ψυχήν μου εἰς ᾅδην οὐδὲ δώσεις τὸν ὅσιόν σου ἰδεῖν διαφθοράν] (“For You will not abandon my soul to Sheol/Hades, nor let Your Holy One see corruption”)",
+          "lxx_greek": "προϊδὼν ἐλάλησεν περὶ τῆς ἀναστάσεως τοῦ Χριστοῦ ὅτι οὔτε ἐγκατελείφθη εἰς ᾅδην οὔτε ἡ σὰρξ αὐτοῦ εἶδεν διαφθοράν (“Foreseeing this, he spoke concerning the resurrection of the Christ, that neither was He abandoned to Hades nor did His flesh see corruption”)",
+          "nt_key": "Psalm 16:8–11; 132:11; Acts 13:34–37; 1 Corinthians 15:4, 20",
+          "note": "Catch the LXX lexical key that makes Peter’s proof airtight! Hebrew שַׁחַת (*shachat*) can mean either “pit” or “decay/corruption”; LXX Psalm 15:10 specifically rendered it διαφθορά (“physical decay/corruption”)! Because David’s bones lay right in his Jerusalem sepulchre, Psalm 16:10 could ONLY find literal fulfillment in the empty tomb of Jesus Christ!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "acts2_pentecost_trilogy"
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "This Jesus hath God raised up, whereof we all are witnesses.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Therefore being by the right hand of God exalted, and having received of the Father the promise of the Holy Ghost, he hath shed forth this, which ye now see and hear.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "For David is not ascended into the heavens: but he saith himself, The LORD said unto my Lord, Sit thou on my right hand,",
+      "highlights": [
+        {
+          "phrase": "The LORD said unto my Lord, Sit thou on my right hand,",
+          "type": "lxx_bridge",
+          "preview": "PSALM 110:1 [LXX 109:1] — THE MOST QUOTED OT VERSE IN THE ENTIRE NEW TESTAMENT! → Ascending bodily to the Father’s right hand (v. 33 → Heb 9:24!), Jesus fulfills YHWH’s enthronement oath to David’s Lord — proving both His deity and the inter-Advent waiting period (“UNTIL I make Thy foes Thy footstool,” v. 35 → Heb 10:12–13)!",
+          "hebrew": "נְאֻם יְהוָה לַאדֹנִי שֵׁב לִימִינִי עַד־אָשִׁית אֹיְבֶיךָ הֲדֹם לְרַגְלֶיךָ [LXX Ps 109:1: Εἶπεν ὁ κύριος τῷ κυρίῳ μου Κάθου ἐκ δεξιῶν μου] (“Declaration of YHWH to my Lord: Sit at My right hand until I make Your enemies a footstool for Your feet”)",
+          "lxx_greek": "Εἶπεν ὁ κύριος τῷ κυρίῳ μου· κάθου ἐκ δεξιῶν μου, ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποπόδιον τῶν ποδῶν σου (“The Lord said to my Lord, ‘Sit at My right hand, until I set Your enemies as a footstool for Your feet’”)",
+          "nt_key": "Psalm 110:1; Matthew 22:44; Hebrews 1:13; 10:12–13; 1 Corinthians 15:25",
+          "note": "Look at how v. 34–36 locks directly into the **Hebrews 9 Starting Gun**! Jesus has ALREADY ascended to sit at the Father’s right hand (v. 33) and poured out the promised Spirit as living proof that His sacrifice was accepted — yet He sits there **“UNTIL”** (`ἕως ἄν`, v. 35) His enemies are made His footstool at His Second Appearing!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "acts2_pentecost_trilogy"
+        }
+      ]
+    },
+    {
+      "verse": 35,
+      "text": "Until I make thy foes thy footstool.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Therefore let all the house of Israel know assuredly, that God hath made that same Jesus, whom ye have crucified, both Lord and Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Now when they heard this, they were pricked in their heart, and said unto Peter and to the rest of the apostles, Men and brethren, what shall we do?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "they were pricked in their heart,",
+          "greek": "κατενύγησαν τὴν καρδίαν",
+          "tag": "OT Echo",
+          "tip": "Greek κατανύσσομαι ('pierced deeply in heart' — same rare verb as LXX Psalm 108:16 [MT 109:16]!), firstfruits of Zechariah 12:10's mourning over the Pierced One!"
+        }
+      ]
+    },
+    {
+      "verse": 38,
+      "text": "Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost.",
+      "highlights": [
+        {
+          "phrase": "Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost.",
+          "type": "legal_covenant",
+          "preview": "THE FIRST GOSPEL ALTAR CALL & COVENANT PROMISE TO ISRAEL AND “ALL THAT ARE AFAR OFF” (vv. 38–39 → ISA 57:19; JOB 33:23–30)! → Pierced in heart (v. 37 → Zech 12:10!), the crowd hears Messiah’s ransom-proclamation (echoing Job 33:24’s “I have found a ransom!”) extending first to Israel and her children AND to “all that are afar off” (Gentiles, Eph 2:13, 17)!",
+          "hebrew": "שָׁלוֹם שָׁלוֹם לָרָחוֹק וְלַקָּרוֹב ... פְּדָעֵהוּ מֵרֶדֶת שַׁחַת מָצָאתִי כֹפֶר (“Peace, peace to the far and to the near [Isa 57:19] ... Deliver him from going down to the pit, I have found a ransom [Job 33:24]”)",
+          "lxx_greek": "Μετανοήσατε, καὶ βαπτισθήτω ἕκαστος ὑμῶν ἐπὶ τῷ ὀνόματι Ἰησοῦ Χριστοῦ εἰς ἄφεσιν τῶν ἁμαρτιῶν ὑμῶν, καὶ λήμψεσθε τὴν δωρεὰν τοῦ ἁγίου πνεύματος (“Repent, and let each one of you be baptized in the Name of Jesus Christ for the forgiveness of your sins, and you shall receive the gift of the Holy Spirit”)",
+          "nt_key": "Job 33:23–30; Isaiah 57:19; Zechariah 12:10; Ephesians 2:13–19; Titus 3:5–6",
+          "note": "Catch TWO rich threads in vv. 38–45! First, Peter’s “to you, and to your children, and to all that are afar off” (v. 39) explicitly lifts Isaiah 57:19 — the exact non-supersessionist verse Paul cites in Ephesians 2:17 to show Gentiles (“far off”) brought into Israel’s covenant commonwealth alongside believing Jews (“near”)! Second, in vv. 44–45 (“had all things common”), note your crucial stewardship distinction: the Jerusalem believers shared **voluntarily from joyful hearts** (as Peter explicitly confirms in Acts 5:4 — “While it remained, was it not thine own?” — never state confiscation, harmoniously aligned with Paul’s honest labor and cheerful giving in 2 Cor 9:7 & 2 Thess 3:10)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "acts2_pentecost_trilogy"
+        }
+      ]
+    },
+    {
+      "verse": 39,
+      "text": "For the promise is unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And with many other words did he testify and exhort, saying, Save yourselves from this untoward generation.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And they continued stedfastly in the apostles’ doctrine and fellowship, and in breaking of bread, and in prayers.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And fear came upon every soul: and many wonders and signs were done by the apostles.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And all that believed were together, and had all things common;",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And all that believed were together, and had all things common;",
+          "greek": "πάντες δὲ οἱ πιστεύοντες ἦσαν ἐπὶ τὸ αὐτὸ καὶ εἶχον ἅπαντα κοινά",
+          "tag": "Stewardship",
+          "tip": "Voluntary, love-driven hospitality among pilgrims gathered for Pentecost — NOT coerced redistribution (confirmed explicitly by Peter in Acts 5:4: 'While it remained, was it not thine own?')."
+        }
+      ]
+    },
+    {
+      "verse": 45,
+      "text": "And sold their possessions and goods, and parted them to all men, as every man had need.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart,",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "Praising God, and having favour with all the people. And the Lord added to the church daily such as should be saved.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Acts 2 is a masterclass in Apostolic Septuagint exegesis: Peter quotes LXX Joel 3:1–5 [MT/KJV Joel 2:28–32], LXX Psalm 15:8–11 [MT 16:8–11], and LXX Psalm 109:1 [MT 110:1] virtually word-for-word, shifting Joel’s “afterward” (μετὰ ταῦτα) to “in the last days” (ἐν ταῖς ἐσχάταις ἡμέραις, echoing Isa 2:2) to declare that the Messianic Age has dawned!",
+  "exhibits": [
+    {
+      "id": "acts2_pentecost_trilogy",
+      "type": "table",
+      "title": "Acts 2 — Peter’s Three-Pillar LXX Pentecost Sermon",
+      "subtitle": "How Peter’s inaugural Gospel message weaves Joel 3 [MT 2], Psalm 15 [MT 16], and Psalm 109 [MT 110] into one airtight proof of Messiah.",
+      "verses": [
+        4,
+        21,
+        31,
+        34,
+        38
+      ],
+      "columns": [
+        "Acts 2 Passage",
+        "OT / LXX Anchor",
+        "Apostolic Proclamation"
+      ],
+      "rows": [
+        [
+          "vv. 1–4, 41",
+          "Genesis 11 (Babel); Exodus 19 & 32:28 (Sinai); Isa 28:11; 59:21",
+          "Fire & tongues reverse Babel; 3,000 saved reverses Sinai’s 3,000 slain"
+        ],
+        [
+          "vv. 17–21",
+          "LXX Joel 3:1–5 (MT/KJV Joel 2:28–32)",
+          "Last-days Spirit outpouring; calling on YHWH’s Name = calling on Jesus"
+        ],
+        [
+          "vv. 25–32",
+          "LXX Psalm 15:8–11 (MT Psalm 16:8–11)",
+          "David’s tomb is occupied; Messiah’s flesh saw zero decay (διαφθορά)"
+        ],
+        [
+          "vv. 33–36",
+          "LXX Psalm 109:1 (MT Psalm 110:1)",
+          "Jesus ascended to YHWH’s right hand UNTIL foes become His footstool"
+        ],
+        [
+          "vv. 38–45",
+          "Isaiah 57:19; Job 33:24; Acts 5:4",
+          "Promise to Israel + “afar off” Gentiles; joyful voluntary fellowship"
+        ]
+      ]
+    }
+  ]
+}

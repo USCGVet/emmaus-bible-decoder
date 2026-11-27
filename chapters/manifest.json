@@ -309,6 +309,17 @@
       "subtitle": "The Only Direct NT Quotation of Job (v. 13 → 1 Cor 3:19!), Fatherly Chastening (“He Wounds &"
     },
     {
+      "id": "job_15",
+      "file": "chapters/job_15.json",
+      "book": "Job",
+      "chapter": 15,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 15",
+      "lxxLabel": "LXX 15",
+      "subtitle": "Eliphaz’s Second Speech — The Divine Council Rebuke (vv. 7–8, 15 → Job 4:18!) & the Chilling"
+    },
+    {
       "id": "job_30",
       "file": "chapters/job_30.json",
       "book": "Job",
@@ -353,6 +364,17 @@
       "subtitle": "The Cosmic Rescue of God’s Anointed — Birth-Pangs of Death Broken (Acts 2:24), Cherub-Mounte"
     },
     {
+      "id": "psalm_22",
+      "file": "chapters/psalm_22.json",
+      "book": "Psalm",
+      "chapter": 22,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 22",
+      "lxxLabel": "LXX 21",
+      "subtitle": "The Fifth Gospel of Calvary (LXX Psalm 21) — The Cry of Forsakenness (v. 1 → Matt 27:46!), “"
+    },
+    {
       "id": "psalm_69",
       "file": "chapters/psalm_69.json",
       "book": "Psalm",
@@ -395,6 +417,17 @@
       "label": "Psalm 102",
       "lxxLabel": "LXX 101",
       "subtitle": "A prophetic lament of the afflicted Messiah and exiled Zion: locking Zion’s restoration expl"
+    },
+    {
+      "id": "psalm_109",
+      "file": "chapters/psalm_109.json",
+      "book": "Psalm",
+      "chapter": 109,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 109",
+      "lxxLabel": "LXX 108",
+      "subtitle": "The Judas Iscariot Courtroom Psalm (LXX Psalm 108) — “Let the Devil [διάβολος] Stand at His "
     },
     {
       "id": "isaiah_1",
@@ -1211,6 +1244,17 @@
       "subtitle": "The New Covenant & The Sun-and-Moon Guarantee: Replacement Theology always stops reading at "
     },
     {
+      "id": "jeremiah_46",
+      "file": "chapters/jeremiah_46.json",
+      "book": "Jeremiah",
+      "chapter": 46,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 46",
+      "lxxLabel": "LXX 26",
+      "subtitle": "The Oracles Against the Nations Begin (LXX Jeremiah 26) — Carchemish on the Euphrates (605 B"
+    },
+    {
       "id": "jeremiah_50",
       "file": "chapters/jeremiah_50.json",
       "book": "Jeremiah",
@@ -1308,6 +1352,28 @@
       "label": "Ezekiel 21",
       "lxxLabel": "LXX 21",
       "subtitle": "The Song of the Unsheathed Sword: announcing a ‘third sword’ (v. 14) and a triple overturnin"
+    },
+    {
+      "id": "ezekiel_22",
+      "file": "chapters/ezekiel_22.json",
+      "book": "Ezekiel",
+      "chapter": 22,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 22",
+      "lxxLabel": "LXX 22",
+      "subtitle": "The Indictment of the “Bloody City,” the Smelting Furnace of Jerusalem (vv. 18–22 → Isa 48:1"
+    },
+    {
+      "id": "ezekiel_23",
+      "file": "chapters/ezekiel_23.json",
+      "book": "Ezekiel",
+      "chapter": 23,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 23",
+      "lxxLabel": "LXX 23",
+      "subtitle": "The Two Unfaithful Sisters — Oholah (“Her Own Tent” = Samaria) & Oholibah (“My Tent Is in He"
     },
     {
       "id": "ezekiel_34",
@@ -1541,6 +1607,17 @@
       "subtitle": "Follows Yahweh's withdrawal to His place (Hos 5:15) with Israel's repentance song: the dual-"
     },
     {
+      "id": "hosea_10",
+      "file": "chapters/hosea_10.json",
+      "book": "Hosea",
+      "chapter": 10,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 10",
+      "lxxLabel": "LXX 10",
+      "subtitle": "The Luxuriant Vine of Multiplied Altars (vv. 1–2), “We Have No King” & Broken Oaths (vv. 3–4"
+    },
+    {
       "id": "hosea_13",
       "file": "chapters/hosea_13.json",
       "book": "Hosea",
@@ -1616,6 +1693,17 @@
       "label": "Obadiah 1",
       "lxxLabel": "LXX 1",
       "subtitle": "The Judgment of Edom’s Eagle & The Two-House Flame: Yahweh drags down Edom’s proud eagle nes"
+    },
+    {
+      "id": "micah_7",
+      "file": "chapters/micah_7.json",
+      "book": "Micah",
+      "chapter": 7,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Micah 7",
+      "lxxLabel": "LXX 7",
+      "subtitle": "The Godly Vanished From the Earth (v. 2 → Isa 57:1; Rev 6:4!), Jesus’s Verbatim Quote of Hou"
     },
     {
       "id": "habakkuk_1",
@@ -1926,6 +2014,39 @@
       "subtitle": "NT Decoder Key — Mary’s Anointing, Palm Sunday (Ps 118:26; Zech 9:9), Seeking Greeks Trigger"
     },
     {
+      "id": "acts_2",
+      "file": "chapters/acts_2.json",
+      "book": "Acts",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Acts 2",
+      "lxxLabel": "GNT",
+      "subtitle": "Pentecost (Shavuot) & Reversing Babel — Tongues of Fire Fulfilling Isaiah 28:11 & 59:21 (v. "
+    },
+    {
+      "id": "acts_4",
+      "file": "chapters/acts_4.json",
+      "book": "Acts",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Acts 4",
+      "lxxLabel": "GNT",
+      "subtitle": "Before the Sanhedrin — The Rejected Cornerstone From Psalm 118:22 (v. 11 → Isa 28:16; 1 Pet "
+    },
+    {
+      "id": "acts_8",
+      "file": "chapters/acts_8.json",
+      "book": "Acts",
+      "chapter": 8,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Acts 8",
+      "lxxLabel": "GNT",
+      "subtitle": "Persecution Scatters the Seed to Samaria & Ethiopia — Saul’s Havoc Launching Acts 1:8 (vv. 1"
+    },
+    {
       "id": "acts_10",
       "file": "chapters/acts_10.json",
       "book": "Acts",
@@ -2047,6 +2168,17 @@
       "subtitle": "Paul’s constitutional blueprint of Gentile inclusion: rescued from the cosmic powers of the "
     },
     {
+      "id": "colossians_3",
+      "file": "chapters/colossians_3.json",
+      "book": "Colossians",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Colossians 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Risen With Christ at God’s Right Hand (vv. 1–4 → Ps 110:1!), Appearing With Him in Glory Bef"
+    },
+    {
       "id": "1_thessalonians_4",
       "file": "chapters/1_thessalonians_4.json",
       "book": "1 Thessalonians",
@@ -2078,6 +2210,17 @@
       "label": "2 Thessalonians 2",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — The Gathering Unto Christ, the Falling Away (Apostasia), the Man of Lawless"
+    },
+    {
+      "id": "hebrews_4",
+      "file": "chapters/hebrews_4.json",
+      "book": "Hebrews",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 4",
+      "lxxLabel": "GNT",
+      "subtitle": "The Remaining Sabbath-Rest (σαββατισμός) of God’s People — Hearing Mixed With Faith (vv. 1–3"
     },
     {
       "id": "hebrews_9",
@@ -2133,6 +2276,17 @@
       "label": "1 Peter 1",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Exiles of the Dispersion Guarded for Salvation’s Last-Time Unveiling, OT Pr"
+    },
+    {
+      "id": "1_peter_2",
+      "file": "chapters/1_peter_2.json",
+      "book": "1 Peter",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Peter 2",
+      "lxxLabel": "GNT",
+      "subtitle": "The Living-Stone Temple Trilogy (vv. 4–8 → LXX Isa 28:16 + Ps 118:22 + Isa 8:14!), “Chosen R"
     },
     {
       "id": "revelation_1",

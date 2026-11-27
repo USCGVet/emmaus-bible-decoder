@@ -1,0 +1,280 @@
+{
+  "book": "Ezekiel",
+  "chapter": 22,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Indictment of the “Bloody City,” the Smelting Furnace of Jerusalem (vv. 18–22 → Isa 48:10; Mal 3:3!), the Four-Pillar Institutional Collapse (Princes, Priests, Prophets & People, vv. 25–29), and God Seeking One Man to “Stand in the Breach” (v. 30 → Isa 59:16; 1 Tim 2:5!): Arraigning pre-exilic Jerusalem like a heavenly prosecutor, YHWH indicts shed blood, Leviticus 18 sexual desecration, murder-for-hire bribes, extortion, and oppression of orphans, widows, and foreigners (vv. 2–12 → Rom 1:21–32!). Because Israel became base-metal dross alloyed inside silver, God turns Jerusalem itself into a blazing smelting furnace (vv. 18–22) — yet look at the heartbreaking climax at v. 30: after surveying roaring princes, law-breaking priests, whitewashing prophets, and violent citizens, YHWH searches for ONE righteous intercessor to build up the wall and stand in the breach before Him, “but I found him not” — pointing straight across the centuries to the One Man who finally DID stand in the breach, Jesus Christ!",
+  "anchors": [
+    "job_ezekiel_shadows",
+    "politeia_commonwealth",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And thou, son of man, wilt thou judge the bloody city? yea, declare thou to her all her iniquities.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And thou shalt say, Thus saith the Lord God: O city that sheds blood in the midst of her, so that her time should come, and that forms devices against herself, to defile herself;",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "in their blood which thou hast shed, thou hast transgressed; and in thy devices which thou hast formed, thou hast polluted thyself; and thou hast brought nigh thy days, and hast brought on the time of thy years: therefore have I made thee a reproach to the Gentiles, and a mockery to all the countries,",
+      "highlights": [
+        {
+          "phrase": "in their blood which thou hast shed, thou hast transgressed; and in thy devices which thou hast formed, thou hast polluted thyself; and thou hast brought nigh thy days, and hast brought on the time of thy years:",
+          "type": "legal_covenant",
+          "preview": "COVENANT COURTROOM INDICTMENT OF THE “BLOODY CITY” (vv. 2–12 → LEVITICUS 18 & ROMANS 1:21–32)! → Your notes connect v. 4 directly to Romans 1:21–32, v. 11 to Leviticus 18, and v. 12 to mafia-like corruption (bribes to shed blood, extortion, usury) — proving covenant election NEVER grants immunity from God’s moral law (Rom 2:9–11)!",
+          "hebrew": "בְּדָמֵךְ אֲשֶׁר־שָׁפַכְתְּ אָשַׁמְתְּ וּבְגִלּוּלַיִךְ אֲשֶׁר־עָשִׂית טָמֵאת וַתַּקְרִיבִי יָמַיִךְ (“By the blood that you have shed you have become guilty, and by the idols [gillulim] you have made you have defiled yourself, and you have brought your days near”)",
+          "lxx_greek": "ἐν τοῖς αἵμασιν αὐτῶν, οἷς ἐξέχεας, παρέβης καὶ ἐν τοῖς ἐνθυμήμασίν σου, οἷς ἐποίεις, ἐμιαίνου καὶ ἤγγισας τὰς ἡμέρας σου (“In their blood which you poured out you transgressed, and in your devices which you made you defiled yourself, and you brought your days near”)",
+          "nt_key": "Leviticus 18:6–28; Romans 1:21–32; 2:9–11; Matthew 23:35–38; Revelation 18:24",
+          "note": "Notice the sobering honesty of Ezekiel 22 — a pillar of the Joseph Christian Charter! The prophets NEVER flattered national corruption: Jerusalem’s leaders violated every Torah safeguard (honoring parents, protecting orphans/widows/foreigners, sexual purity, Sabbath holiness, honest courts — vv. 7–12). As v. 4 warns, persistent bloodguilt actively accelerates “the time of thy years” (judgment!) — yet even scattering among the nations (v. 15) has a purifying end: “and ye shall know that I am the Lord” (v. 16)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek22_breach_indictment"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "to those near thee, and to those far distant from thee; and they shall mock thee, [thou that art] notoriously unclean, and abundant in iniquities.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Behold, the princes of the house of Israel have conspired in thee each one with his kindred, that they might shed blood.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "In thee they have reviled father and mother; and in thee they have behaved unjustly toward the stranger: they have oppressed the orphan and widow.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they have set at nought my holy things, and in thee they have profaned my sabbaths.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "[There are] robbers in thee, to shed blood in thee; and in thee they have eaten upon the mountains: they have wrought ungodliness in the midst of thee.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "In thee they have uncovered the father's shame; and in thee they have humbled her that was set apart for uncleanness.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "They have dealt unlawfully each one with his neighbour's wife; and each one in ungodliness has defiled his daughter-in-law: and in thee they have humbled each one his sister, the daughter of his father.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "In thee they have received gifts to shed blood; they have received in thee interest and usurious increase; and by oppression thou hast brought thy wickedness to the full, and hast forgotten me, saith the Lord.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "they have received gifts to shed blood; they have received in thee interest and usurious increase;",
+          "greek": "δῶρα ἐλάμβανον ἐν σοὶ ὅπως ἐκχέωσιν αἷμα· τόκον καὶ πλεονασμὸν ἐλάμβανον ἐν σοί",
+          "tag": "Torah Law",
+          "tip": "Direct breach of Exodus 22:25, Leviticus 25:36, and Deuteronomy 27:25 ('Cursed be he that taketh reward to slay an innocent person') — institutionalized bribery and predatory lending."
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And if I shall smite my hand at [thine iniquities] which thou hast accomplished, which thou hast wrought, and at thy blood that has been shed in the midst of thee,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "shall thy heart endure? shall thine hands be strong in the days which I bring upon thee? I the Lord have spoken, and will do [it].",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And I will scatter thee among the nations, and disperse thee in the countries, and thy uncleanness shall be removed out of thee.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And I will give heritages in thee in the sight of the nations, and ye shall know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Son of man, behold, the house of Israel are all become to me [as it were] mixed with brass, and iron, and tin, and lead; they are mixed up in the midst of silver.",
+      "highlights": [
+        {
+          "phrase": "Son of man, behold, the house of Israel are all become to me [as it were] mixed with brass, and iron, and tin, and lead; they are mixed up in the midst of silver.",
+          "type": "typology_clock",
+          "preview": "THE SMELTING FURNACE OF JERUSALEM (vv. 18–22 → ISAIAH 1:25; 48:10; ZECHARIAH 13:9; MALACHI 3:2–3)! → Instead of refined silver, Israel has become a base-metal alloy (copper, tin, iron, lead — dross!) — so YHWH gathers them into Jerusalem as a refiner’s furnace (כּוּר / κάμινος) to melt away counterfeit mixtures!",
+          "hebrew": "בֶּן־אָדָם הָיוּ־לִי בֵית־יִשְׂרָאֵל לְסִיג כֻּלָּם נְחֹשֶׁת וּבְדִיל וּבַרְזֶל וְעוֹפֶרֶת בְּתוֹךְ כּוּר סִגִים כֶּסֶף הָיוּ (“Son of man, the house of Israel has become dross [sig] to Me; all of them are bronze and tin and iron and lead in the furnace; they are the dross of silver”)",
+          "lxx_greek": "Υἱὲ ἀνθρώπου, ἰδοὺ γεγόνασίν μοι ὁ οἶκος Ισραηλ ἀναμεμειγμένοι πάντες χαλκῷ καὶ σιδήρῳ καὶ κασσιτέρῳ καὶ μολίβῳ, ἐν μέσῳ ἀργυρίου ἀναμεμειγμένοι εἰσίν (“Son of man, behold the house of Israel have all become to Me mixed with bronze, iron, tin, and lead; in the midst of silver they are mixed”)",
+          "nt_key": "Isaiah 1:25; 48:10; Zechariah 13:9; Malachi 3:2–3; 1 Peter 1:7; 4:17",
+          "note": "Catch the subtle mercy tucked inside Brenton LXX v. 18 (“mixed up IN THE MIDST OF SILVER”): pure silver has not vanished completely — it is alloyed with base metals! While Ezekiel 22’s furnace burns hot in judgment, the rest of the prophetic canon (Isa 1:25; Zech 13:9; Mal 3:3) reveals what God’s crucible ultimately yields: the dross burns off so the refined silver remnant shines with the Refiner’s own reflection!",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "ezek22_breach_indictment"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Therefore say, Thus saith the Lord God; Because ye have become one mixture, therefore I will gather you into the midst of Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "As silver, and brass, and iron, and tin, and lead, are gathered into the midst of the furnace, to blow fire into it, that they may be melted: so will I take [you] in my wrath, and I will gather and melt you.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And I will blow upon you in the fire of my wrath, and ye shall be melted in the midst thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "As silver is melted in the midst of a furnace, so shall ye be melted in the midst thereof; and ye shall know that I the Lord have poured out my wrath upon you.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Son of man, say to her, Thou art the land that is not rained upon, neither has rain come upon thee in the day of wrath:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "whose princes in the midst of her are as roaring lions seizing prey, devouring souls by oppression, and taking bribes; and thy widows are multiplied in the midst of thee.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Her priests also have set at nought my law, and profaned my holy things: they have not distinguished between the holy and profane, nor have they distinguished between the unclean and the clean, and have hid their eyes from my sabbaths, and I was profaned in the midst of them.",
+      "highlights": [
+        {
+          "phrase": "Her priests also have set at nought my law, and profaned my holy things: they have not distinguished between the holy and profane, nor have they distinguished between the unclean and the clean,",
+          "type": "legal_covenant",
+          "preview": "TOTAL FOUR-PILLAR COLLAPSE: PROPHETS, PRIESTS, PRINCES (“RAVENING WOLVES,” v. 27 → MATT 7:15) & PEOPLE (v. 29)! → Every safeguard of society fails together: princes devour souls like wolves (v. 27), priests erase the line between holy and profane (v. 26 → Lev 10:10!), prophets daub cracked walls with untempered whitewash (v. 28 → Ezek 13:10!), and the populace oppresses the poor and the stranger (v. 29)!",
+          "hebrew": "כֹּהֲנֶיהָ חָמְסוּ תוֹרָתִי וַיְחַלְּלוּ קָדָשַׁי בֵּין־קֹדֶשׁ לְחֹל לֹא הִבְדִּילוּ (“Her priests have done violence to My Torah and profaned My holy things; they have made no distinction between the holy and the common”)",
+          "lxx_greek": "καὶ οἱ ἱερεῖς αὐτῆς ἠθέτησαν νόμον μου καὶ ἐβεβήλουν τὰ ἅγιά μου· ἀνὰ μέσον ἁγίου καὶ βεβήλου οὐ διέστελλον (“And her priests set aside My law and profaned My holy things; between holy and profane they made no distinction”)",
+          "nt_key": "Leviticus 10:10; Matthew 7:15; 23:23–28; 2 Corinthians 6:14–17; 1 Peter 1:15–16",
+          "note": "Look at how Ezekiel 22:25–29 leaves ZERO room for blaming only one class: corrupt political rulers (vv. 25, 27), compromised clergy who blur holy vs. profane (v. 26), lying religious influencers who paint over rotting walls (v. 28), AND ordinary citizens who rob the needy and mistreat foreigners (v. 29 — echoing Lev 19:33–34!). When all four pillars rot simultaneously, only a divine Mediator can save the city!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek22_breach_indictment"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "Her princes in the midst of her are as wolves ravening to shed blood, that they may get dishonest gain.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "as wolves ravening to shed blood,",
+          "greek": "ὡς λύκοι ἁρπάζοντες ἁρπάγματα τοῦ ἐκχέαι αἷμα",
+          "tag": "NT Echo",
+          "tip": "Jesus echoes Ezekiel 22:27 verbatim in Matthew 7:15 ('inwardly they are ravening wolves' — λύκοι ἅρπαγες) and Paul in Acts 20:29!"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And her prophets that daub them shall fall, that see vanities, that prophesy falsehoods, saying, Thus saith the Lord, when the Lord has not spoken.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "That sorely oppress the people of the land with injustice, and commit robbery; oppressing the poor and needy, and not dealing justly with the stranger.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And I sought from among them a man behaving uprightly, and standing before me perfectly in the time of wrath, so that I should not utterly destroy her: but I found [him] not.",
+      "highlights": [
+        {
+          "phrase": "And I sought from among them a man behaving uprightly, and standing before me perfectly in the time of wrath, so that I should not utterly destroy her: but I found [him] not.",
+          "type": "typology_clock",
+          "preview": "“I SOUGHT FOR A MAN TO STAND IN THE BREACH — BUT I FOUND NONE” (→ ISAIAH 59:16; PSALM 106:23; 1 TIMOTHY 2:5)! → MT’s unforgettable phrase אִישׁ גֹּדֵר גָּדֵר וְעֹמֵד בַּפֶּרֶץ (“a man repairing the wall and standing in the breach”) proves political walls without righteous intercession cannot hold — setting the stage for the ONE Man who finally stood in the breach forever: Jesus Christ!",
+          "hebrew": "וָאֲבַקֵּשׁ מֵהֶם אִישׁ גֹּדֵר גָּדֵר וְעֹמֵד בַּפֶּרֶץ לְפָנַי בְּעַד הָאָרֶץ לְבִלְתִּי שַׁחֲתָהּ וְלֹא מָצָאתִי (“And I sought from among them a man who would build up the wall and stand in the breach before Me on behalf of the land, that I should not destroy it; but I found none”)",
+          "lxx_greek": "καὶ ἐζήτουν ἐξ αὐτῶν ἄνδρα ἀναστρεφόμενον ὀρθῶς καὶ ἑστῶτα πρὸ προσώπου μου ὁλοσχερῶς ἐν καιρῷ ὀργῆς τοῦ μὴ εἰς τέλος ἐξαλεῖψαι αὐτήν, καὶ οὐχ εὗρον (“And I sought from among them a man walking uprightly and standing before My face completely in the time of wrath, so as not to blot her out completely; and I found not”)",
+          "nt_key": "Psalm 106:23; Isaiah 59:16; 63:5; 1 Timothy 2:5; Hebrews 7:25",
+          "note": "Read Ezekiel 22:30 right beside Isaiah 59:16 (“He saw that there was no man, and wondered that there was no intercessor: therefore His own arm brought salvation unto Him”)! Like Moses standing in the breach after the golden calf (Ps 106:23), God actively LOOKED for one faithful intercessor so He would NOT have to destroy Jerusalem — and finding no mere mortal able to bear the breach, God sent His own Son to stand “before My face completely in the time of wrath” (Heb 7:25; 1 Tim 2:5)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ezek22_breach_indictment"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "So I have poured out my wrath upon her in the fury of mine anger, to accomplish [it]. I have recompensed their ways on their own heads, saith the Lord God.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 22,
+  "lxx_structural_note": "Brenton LXX Ezekiel 22 (31 verses) closely follows MT, sharpening v. 30’s famous “stand in the gap” phrase into “a man behaving uprightly, and standing before me perfectly in the time of wrath” (ἄνδρα ἀναστρεφόμενον ὀρθῶς καὶ ἑστῶτα πρὸ προσώπου μου ὁλοσχερῶς ἐν καιρῷ ὀργῆς).",
+  "exhibits": [
+    {
+      "id": "ezek22_breach_indictment",
+      "type": "table",
+      "title": "Ezekiel 22 — Four Collapsed Pillars & the One Man in the Breach",
+      "subtitle": "How Ezekiel 22 diagnoses total national rot and points beyond human politics to Messiah’s intercession.",
+      "verses": [
+        4,
+        18,
+        26,
+        30
+      ],
+      "columns": [
+        "Ezekiel 22 Section",
+        "Diagnosis",
+        "Canonical / NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "vv. 2–12 (Bloody City)",
+          "Idolatry, Lev 18 defilement, blood-bribes, usury, oppressing stranger",
+          "Leviticus 18; Romans 1:21–32; Matthew 23:35"
+        ],
+        [
+          "vv. 18–22 (Furnace)",
+          "Base metals alloyed inside silver → gathered into Jerusalem’s crucible",
+          "Isaiah 1:25; Zechariah 13:9; Malachi 3:2–3; 1 Peter 1:7"
+        ],
+        [
+          "vv. 25–29 (4 Pillars)",
+          "Princes (wolves), priests (no holy/profane line), lying prophets, violent people",
+          "Leviticus 10:10; Matthew 7:15 (λύκοι ἅρπαγες)"
+        ],
+        [
+          "v. 30 (The Breach)",
+          "YHWH seeks ONE man to stand in the breach → “I found him not”",
+          "Psalm 106:23; Isaiah 59:16; 1 Timothy 2:5; Hebrews 7:25"
+        ]
+      ]
+    }
+  ]
+}
