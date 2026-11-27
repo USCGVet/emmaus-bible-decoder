@@ -287,6 +287,50 @@
       "subtitle": "The Song of Moses (cf. Rev 15:3): a complete panoramic blueprint of world history from the D"
     },
     {
+      "id": "ruth_1",
+      "file": "chapters/ruth_1.json",
+      "book": "Ruth",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Ruth 1",
+      "lxxLabel": "",
+      "subtitle": "Famine in the House of Bread, Leaving Moab & Ruth’s Immortal Covenant Vow Grafting a Moabite"
+    },
+    {
+      "id": "ruth_2",
+      "file": "chapters/ruth_2.json",
+      "book": "Ruth",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Ruth 2",
+      "lxxLabel": "",
+      "subtitle": "Divine “Coincidence,” Leviticus 23:22’s Gleaning Grace, Shelter Under YHWH’s Wings & Meeting"
+    },
+    {
+      "id": "ruth_3",
+      "file": "chapters/ruth_3.json",
+      "book": "Ruth",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Ruth 3",
+      "lxxLabel": "",
+      "subtitle": "Midnight at the Threshing Floor — “Spread Your Wing Over Your Servant,” The Proverbs 31 Virt"
+    },
+    {
+      "id": "ruth_4",
+      "file": "chapters/ruth_4.json",
+      "book": "Ruth",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Ruth 4",
+      "lxxLabel": "",
+      "subtitle": "Redemption at Bethlehem’s City Gate, The Sandal Title-Deed, “Better to Thee Than Seven Sons”"
+    },
+    {
       "id": "1_samuel_9",
       "file": "chapters/1_samuel_9.json",
       "book": "1 Samuel",
@@ -1453,6 +1497,61 @@
       "subtitle": "The Master OT Blueprint of Revelation 17–18 — Babylon’s Golden Cup, Dwelling on Many Waters,"
     },
     {
+      "id": "lamentations_1",
+      "file": "chapters/lamentations_1.json",
+      "book": "Lamentations",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Lamentations 1",
+      "lxxLabel": "",
+      "subtitle": "The First Hebrew Alphabetical Funeral Dirge (`Aleph` → `Tav`) Over Fallen Jerusalem — “How D"
+    },
+    {
+      "id": "lamentations_2",
+      "file": "chapters/lamentations_2.json",
+      "book": "Lamentations",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Lamentations 2",
+      "lxxLabel": "",
+      "subtitle": "The Darkened Sanctuary, Fire in Jacob, False Prophets Who Hid Sin & Pouring Out the Heart Li"
+    },
+    {
+      "id": "lamentations_3",
+      "file": "chapters/lamentations_3.json",
+      "book": "Lamentations",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Lamentations 3",
+      "lxxLabel": "",
+      "subtitle": "The Triple-Acrostic Heart of Lamentations — The Man of Affliction Giving His Cheek to Smiter"
+    },
+    {
+      "id": "lamentations_4",
+      "file": "chapters/lamentations_4.json",
+      "book": "Lamentations",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Lamentations 4",
+      "lxxLabel": "",
+      "subtitle": "Tarnished Gold, Withered Princes, Blood-Stained Priests, “Christ the Lord” Captured (`LXX v."
+    },
+    {
+      "id": "lamentations_5",
+      "file": "chapters/lamentations_5.json",
+      "book": "Lamentations",
+      "chapter": 5,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Lamentations 5",
+      "lxxLabel": "",
+      "subtitle": "The Broken-Acrostic Cry of the Orphans, “The Crown Has Fallen From Our Head” & The Synagogue"
+    },
+    {
       "id": "ezekiel_1",
       "file": "chapters/ezekiel_1.json",
       "book": "Ezekiel",
@@ -1937,6 +2036,17 @@
       "subtitle": "The Judgment of Edom’s Eagle & The Two-House Flame: Yahweh drags down Edom’s proud eagle nes"
     },
     {
+      "id": "jonah_1",
+      "file": "chapters/jonah_1.json",
+      "book": "Jonah",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jonah 1",
+      "lxxLabel": "",
+      "subtitle": "Fleeing From the Presence of YHWH, Sleeping Through the Storm & Voluntary Sacrifice Calming "
+    },
+    {
       "id": "jonah_2",
       "file": "chapters/jonah_2.json",
       "book": "Jonah",
@@ -1946,6 +2056,94 @@
       "label": "Jonah 2",
       "lxxLabel": "",
       "subtitle": "The Sign of Jonah — Three Days & Three Nights in the Belly of the Great Fish (`LXX v. 1` = K"
+    },
+    {
+      "id": "jonah_3",
+      "file": "chapters/jonah_3.json",
+      "book": "Jonah",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jonah 3",
+      "lxxLabel": "",
+      "subtitle": "The God of the Second Chance, The Astonishing MT “40 Days” vs. LXX “3 Days” Delta & The Grea"
+    },
+    {
+      "id": "jonah_4",
+      "file": "chapters/jonah_4.json",
+      "book": "Jonah",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jonah 4",
+      "lxxLabel": "",
+      "subtitle": "The Prophet Angry at Grace, Exodus 34:6 Quoted as a Complaint & God’s Unforgettable Closing "
+    },
+    {
+      "id": "micah_1",
+      "file": "chapters/micah_1.json",
+      "book": "Micah",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Micah 1",
+      "lxxLabel": "",
+      "subtitle": "The Cosmic Theophany Melting Mountains, Samaria’s Fall & Sennacherib’s 701 BC Siege of Lachi"
+    },
+    {
+      "id": "micah_2",
+      "file": "chapters/micah_2.json",
+      "book": "Micah",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Micah 2",
+      "lxxLabel": "",
+      "subtitle": "Woe to Violent Land-Grabbers, False Prophets Silencing Truth & The Messianic Shepherd-Breake"
+    },
+    {
+      "id": "micah_3",
+      "file": "chapters/micah_3.json",
+      "book": "Micah",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Micah 3",
+      "lxxLabel": "",
+      "subtitle": "Cannibal Rulers, Hireling “Peace” Prophets & The Shocking Temple-Plowed Prophecy That Saved "
+    },
+    {
+      "id": "micah_4",
+      "file": "chapters/micah_4.json",
+      "book": "Micah",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Micah 4",
+      "lxxLabel": "",
+      "subtitle": "The Millennial Mountain Identical to Isaiah 2:2–4, The Tower of the Flock (`Migdal-Eder`), 1"
+    },
+    {
+      "id": "micah_5",
+      "file": "chapters/micah_5.json",
+      "book": "Micah",
+      "chapter": 5,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Micah 5",
+      "lxxLabel": "",
+      "subtitle": "Bethlehem Ephratah & The Pre-Existent Eternal Ruler (`Matt 2:6`), The Inter-Advent Gap of th"
+    },
+    {
+      "id": "micah_6",
+      "file": "chapters/micah_6.json",
+      "book": "Micah",
+      "chapter": 6,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Micah 6",
+      "lxxLabel": "",
+      "subtitle": "YHWH’s Heartbreaking Courtroom Plea (“O My People, What Have I Done to Thee?”), Remembering "
     },
     {
       "id": "micah_7",
@@ -1968,6 +2166,28 @@
       "label": "Nahum 1",
       "lxxLabel": "",
       "subtitle": "The Jealous Avenger & The Stronghold of the Trusting — Opening Acrostic Hymn on Nineveh’s Do"
+    },
+    {
+      "id": "nahum_2",
+      "file": "chapters/nahum_2.json",
+      "book": "Nahum",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Nahum 2",
+      "lxxLabel": "",
+      "subtitle": "The Mountain Herald of Peace (`LXX v. 1` = KJV `1:15`), Crimson Warriors Storming Nineveh, F"
+    },
+    {
+      "id": "nahum_3",
+      "file": "chapters/nahum_3.json",
+      "book": "Nahum",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Nahum 3",
+      "lxxLabel": "",
+      "subtitle": "Woe to the Bloody Harlot-City, Thebes’s Fallen Water-Walls, Shaken Ripe Figs & The Unhealabl"
     },
     {
       "id": "habakkuk_1",
@@ -2045,6 +2265,17 @@
       "label": "Haggai 1",
       "lxxLabel": "",
       "subtitle": "“Consider Your Ways!” — Zerubbabel & Joshua [LXX `Jesus`!], Wages in a Bag Full of Holes, Re"
+    },
+    {
+      "id": "haggai_2",
+      "file": "chapters/haggai_2.json",
+      "book": "Haggai",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Haggai 2",
+      "lxxLabel": "",
+      "subtitle": "The Latter Glory Surpassing Solomon, Shaking Heaven & Earth (`Heb 12:26`), Contagious Defile"
     },
     {
       "id": "zechariah_1",
@@ -2199,6 +2430,50 @@
       "label": "Zechariah 14",
       "lxxLabel": "LXX 14",
       "subtitle": "The Final Siege of Jerusalem (Armageddon!), Messiah’s Feet Splitting the Mount of Olives (v."
+    },
+    {
+      "id": "malachi_1",
+      "file": "chapters/malachi_1.json",
+      "book": "Malachi",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Malachi 1",
+      "lxxLabel": "",
+      "subtitle": "“I Have Loved You!” — Jacob & Esau (`Rom 9:13`), Edom’s Boast Thrown Down, Pure Worldwide Ge"
+    },
+    {
+      "id": "malachi_2",
+      "file": "chapters/malachi_2.json",
+      "book": "Malachi",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Malachi 2",
+      "lxxLabel": "",
+      "subtitle": "The Broken Covenant of Levi, Syncretistic Treachery & “The Wife of Thy Youth” — Priests Fail"
+    },
+    {
+      "id": "malachi_3",
+      "file": "chapters/malachi_3.json",
+      "book": "Malachi",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Malachi 3",
+      "lxxLabel": "LXX 3",
+      "subtitle": "The Sudden Temple Arrival of the Angel of the Covenant, The Refiner’s Fire, “I Change Not” &"
+    },
+    {
+      "id": "malachi_4",
+      "file": "chapters/malachi_4.json",
+      "book": "Malachi",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Malachi 4",
+      "lxxLabel": "LXX 3",
+      "subtitle": "The Oven-Burning Day, The Rising Sun of Righteousness With Healing in His Wings, Elijah the "
     },
     {
       "id": "matthew_2",

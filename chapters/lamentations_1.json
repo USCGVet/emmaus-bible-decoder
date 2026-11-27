@@ -1,0 +1,216 @@
+{
+  "book": "Lamentations",
+  "chapter": 1,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The First Hebrew Alphabetical Funeral Dirge (`Aleph` → `Tav`) Over Fallen Jerusalem — “How Does the City Sit Solitary as a Widow!” (`vv. 1–4` → Isa 47:8; Rev 18:7 contrast!), “Is There Any Sorrow Like Unto My Sorrow?” (`v. 12` → Calvary Passion Echo!), YHWH Treading the Winepress & Confessing “The Lord Is Righteous” (`vv. 15, 18` → Rev 14:20!), and First-Wave Discipline Upon Zion Before the Day of the Lord Turns Onto Mocking Nations (`vv. 21–22` → Obad 15; Lam 4:21–22!): Composed in the smoldering ashes of **586 BC Jerusalem** (`traditional Jewish & LXX attribution to Jeremiah`), Lamentations 1 pours bottomless grief into a disciplined **22-verse Hebrew `Aleph`-to-`Tav` acrostic** (`covering grief literally from A to Z!`)! Personified **Daughter Zion** sits weeping like a stripped widow betrayed by her political lovers (`vv. 1–2`), confesses openly that **YHWH is righteous in His discipline (`v. 18`)**, and cries out for the Day when God’s justice will also confront the gloating enemy empires (`vv. 21–22`)!",
+  "anchors": [
+    "legal_covenant",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[][]Aleph. How does the city that was filled with people sit solitary! she is become as a widow: she that was magnified among the nations, [and] princess among the provinces, has become tributary.",
+      "highlights": [
+        {
+          "phrase": "How does the city that was filled with people sit solitary! she is become as a widow: she that was magnified among the nations, [and] princess among the provinces, has become tributary.",
+          "type": "legal_covenant",
+          "preview": "“HOW (`EIKHAH`) DOES THE CITY SIT SOLITARY AS A WIDOW!” (`vv. 1–4` → ISAIAH 47:8; REVELATION 18:7)! → Opening with the classic Hebrew funeral cry **`אֵיכָה` (“How?!” — `2 Sam 1:19; Isa 1:21`)**, Lamentations 1 weeps over **586 BC Jerusalem** stripped of pilgrims, priests, and gates (`vv. 1–4`), betrayed by every political ally she courted (`v. 2`: *“all her lovers have dealt treacherously with her!”*)! Notice the piercing prophetic mirror with **Isaiah 47:8 & Revelation 18:7** (`and your v. 1 Open Study pondering proud global capitals like Rome, Washington, London, or New York`): where proud Mystery Babylon boasts *“I sit as a queen and am NO WIDOW”*, humbled Zion openly weeps **“she is become as a widow”** — proving pride blinds great capitals right before collapse, whereas broken confession opens the door to restoration!",
+          "hebrew": "אֵיכָה יָשְׁבָה בָדָד הָעִיר רַבָּתִי עָם הָיְתָה כְּאַלְמָנָה (“How lonely sits the city that was full of people! How like a widow has she become!”)",
+          "lxx_greek": "πῶς ἐκάθισεν μόνη ἡ πόλις ἡ πεπληθυμμένη λαῶν; ἐγενήθη ὡς χήρα, πεπληθυμμένη ἐν ἔθνεσιν (“How does the city full of peoples sit solitary? She has become like a widow, once great among the nations”)",
+          "nt_key": "Isaiah 1:21; 47:8; Luke 19:41–44; Revelation 18:7–8",
+          "note": "Notice **v. 5** right beneath vv. 1–4 directly fulfills **Deuteronomy 28:44** (`“Her adversaries have become the HEAD ... because YHWH has afflicted her for the multitude of her transgressions”`) — proving Jeremiah interprets 586 BC strictly through Moses’s covenant treaty (`Deut 28–30`), never as random fate!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "lam1_eikhah_sorrow"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Beth. She weeps sore in the night, and her tears are on her cheeks; and there is none of all her lovers to comfort her: all that were her friends have dealt deceitfully with her, they are become her enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Gimel. Judea is gone into captivity by reason of her affliction, and by reason of the abundance of her servitude: she dwells among the nations, she has not found rest: all her pursuers have overtaken her between her oppressors.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Daleth. The ways of Sion mourn, because there are none that come to the feast: all her gates are ruined: her priests groan, her virgins are led captive, and she is in bitterness in herself.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "He. Her oppressors are become the head, and her enemies have prospered; for the Lord has afflicted her because of the multitude of her sins: her young children are gone into captivity before the face of the oppressor.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Vau. And all her beauty has been taken away from the daughter of Sion: her princes were as rams finding no pasture, and are gone [away] in weakness before the face of the pursuer.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Zain. Jerusalem remembered the days of her affliction, and her rejection; [she thought on] all her desirable things which were from the days of old, when her people fell into the hands of the oppressor, and there was none to help her: when her enemies saw [it] they laughed at her habitation.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Heth. Jerusalem has sinned a [great] sin; therefore has she come into tribulation, all that used to honour her have afflicted her, for they have seen her shame: yea, she herself groaned, and turned backward.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Teth. Her uncleanness is before her feet; she remembered not her last end; she has lowered her boasting [tone], there is none to comfort her. Behold, O Lord, my affliction: for the enemy has magnified himself.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Jod. The oppressor has stretched out his hand on all her desirable things: for she has seen the Gentiles entering into her sanctuary, [concerning] whom thou didst command that they should not enter into thy congregation.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Chaph. All her people groan, seeking bread: they have given their desirable things for meat, to restore their soul: behold, Lord, and look; for she is become dishonoured.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Lamed. All ye that pass by the way, turn, and see if there is sorrow like to my sorrow, which has happened [to me]. The Lord who spoke by me has afflicted me in the day of his fierce anger.",
+      "highlights": [
+        {
+          "phrase": "All ye that pass by the way, turn, and see if there is sorrow like to my sorrow, which has happened [to me]. The Lord who spoke by me has afflicted me in the day of his fierce anger.",
+          "type": "hebrews_9_trigger",
+          "preview": "“BEHOLD AND SEE IF THERE BE ANY SORROW LIKE UNTO MY SORROW!” — CALVARY PASSION ECHO (`vv. 12–15` → ISAIAH 53:3–4; MATTHEW 27:39; REVELATION 14:20)! → Calling out to indifferent travelers walking past the smoking ruins of Jerusalem (`“Is it nothing to you, all ye that pass by?”`), Zion’s heartbreak became one of the most cherished **Good Friday scriptures** in Christian worship: **Jesus the Man of Sorrows (`Isa 53:3`)** hung on Golgotha right beside Jerusalem’s road as passers-by wagged their heads (`Matt 27:39`), drinking the **winepress of God’s fierce anger (`v. 15` → `Isa 63:3; Rev 14:19–20`)** in place of His people!",
+          "hebrew": "לוֹא אֲלֵיכֶם כָּל־עֹבְרֵי דֶרֶךְ הַבִּיטוּ וּרְאוּ אִם־יֵשׁ מַכְאוֹב כְּמַכְאֹבִי (“Is it nothing to you, all you who pass by? Look and see if there is any sorrow like my sorrow”)",
+          "lxx_greek": "οἱ πρὸς ὑμᾶς πάντες παραπορευόμενοι ὁδόν, ἐπιστρέψατε καὶ ἴδετε εἰ ἔστιν ἄλγος κατὰ τὸ ἄλγος μου ὃ ἐγενήθη (“All you who pass along the road, turn and see if there is any sorrow like my sorrow which has happened to me”)",
+          "nt_key": "Isaiah 53:3–4; 63:3; Matthew 27:39; Revelation 14:19–20",
+          "note": "Notice **v. 18**’s extraordinary spiritual maturity amid unimaginable agony: Zion NEVER calls God unfair — she bows in tears confessing **`“The LORD IS RIGHTEOUS (`צַדִּיק הוּא יְהוָה`), for I have rebelled against His word!”`** (echoed verbatim in `Dan 9:7, 14` & `Rev 16:7`)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "lam1_eikhah_sorrow"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Mem. He has sent fire from his lofty habitation, he has brought it into my bones: he has spread a net for my feet, he has turned me back: he has made me desolate [and] mourning all the day.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Nun. He has watched over my sins, they are twined about my hands, they have come up on my neck: my strength has failed; for the Lord has laid pains on my hands, I shall not be able to stand.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Samech. The Lord has cut off all my strong men from the midst of me: he has summoned against me a time for crushing my choice men: the Lord has trodden a wine-press for the virgin daughter of Juda: for these things I weep.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the Lord has trodden a wine-press for the virgin daughter of Juda:",
+          "greek": "ληνὸν ἐπάτησεν κύριος τῇ παρθένῳ θυγατρὶ Ἰούδα",
+          "tag": "Rev 14:20 Winepress",
+          "tip": "First judgment winepress falls on unfaithful Judah (586 BC), before Isaiah 63:3, Joel 3:13 & Revelation 14:19–20 turn the winepress onto the rebellious nations!"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Ain. Mine eye has poured out water, because he that should comfort me, that should restore my soul, has been removed far from me: my sons have been destroyed, because the enemy has prevailed.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Phe. Sion has spread out her hand, [and] there is none to comfort her: the Lord has commanded [concerning] Jacob, his oppressors are round about him: Jerusalem has become among them as a removed woman.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Tsade. The Lord is righteous; for I have provoked his mouth: hear, I pray you, all people, and behold my grief: my virgins and my young men are gone into captivity.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The Lord is righteous; for I have provoked his mouth:",
+          "greek": "δίκαιός ἐστιν κύριος, ὅτι τὸ στόμα αὐτοῦ παρεπίκρανα",
+          "tag": "Dan 9:7 Confession",
+          "tip": "Honest covenant repentance: vindicating God’s justice even in the ashes of total devastation — the exact prerequisite for restoration (Lev 26:40–42; Dan 9:7)!"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Koph. I called my lovers, but they deceived me: my priests and my elders failed in the city; for they sought meat that they might restore their souls, and found [it] not.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Rhechs. Behold, O Lord; for I am afflicted: my belly is troubled, and my heart is turned within me; for I have been grievously rebellious: abroad the sword has bereaved me, even as death at home.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Chsen. Hear, I pray you, for I groan: there is none to comfort me: all mine enemies have heard [of] mine afflictions, and rejoice because thou hast done [it]: thou hast brought on the day, thou hast called the time: they are become like to me.",
+      "highlights": [
+        {
+          "phrase": "all mine enemies have heard [of] mine afflictions, and rejoice because thou hast done [it]: thou hast brought on the day, thou hast called the time: they are become like to me.",
+          "type": "typology_clock",
+          "preview": "JUDGMENT BEGINS AT JERUSALEM BEFORE THE DAY OF THE LORD TURNS ONTO MOCKING NATIONS (`vv. 21–22` → JEREMIAH 25:29; OBADIAH 15; 1 PETER 4:17)! → Your v. 21 note spots a vital prophetic distinction straight from Scripture’s own sequence! What fell in 586 BC was **the first disciplinary stroke upon Jerusalem** (`“judgment begins at the house of God,” Jer 25:29; 1 Pet 4:17`) — NOT yet the ultimate global **Day of the Lord** against the gloating Gentile empires! So Zion appeals directly to the Righteous Judge (`vv. 21–22`): *“My enemies are laughing over my ruin — bring ON that announced Day when THEY drink the exact same cup (`Lam 4:21; Obad 15; Zech 1:15`)!”*",
+          "hebrew": "כָּל־אֹיְבַי שָׁמְעוּ רָעָתִי שָׂשׂוּ כִּי אַתָּה עָשִׂיתָ הֵבֵאתָ יוֹם־קָרָאתָ וְיִהְיוּ כָמוֹנִי (“All my enemies have heard of my trouble; they are glad that You have done it. Bring the day You have announced; let them be as I am!”)",
+          "lxx_greek": "πάντες οἱ ἐχθροί μου ἤκουσαν τὰ πονηρά μου καὶ ἐχάρησαν ὅτι σὺ ἐποίησας· ἐπήγαγες ἡμέραν, ἐκάλεσας καιρόν, ἐγένοντο ὅμοιοι ἐμοί (“All my enemies heard of my afflictions and rejoiced because You did it; You have brought on the day, You have called the time; let them become like me”)",
+          "nt_key": "Jeremiah 25:29; Lamentations 4:21–22; Obadiah 1:15; Zechariah 1:15; 1 Peter 4:17",
+          "note": "Look at the **Joseph Christian Charter** principle burning inside **v. 21**: God Himself may chasten Jerusalem (`“because THOU hast done it”`), YET nations that laugh and gloat over Judah’s fall (`Obad 12; Zech 1:15`) summon the exact same Day of reckoning down upon their own heads!",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "lam1_eikhah_sorrow"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "Thau. Let all their wickedness come before thy face; and strip them, as they have made a gleaning for all my sins: for my groans are many, and my heart is grieved.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX Lamentations 1 preserves all `22` verses AND famously preserves the **Hebrew alphabetical acrostic headings (`Aleph, Beth, Gimel ... Thau`)** right in the text, plus an ancient Septuagint prologue (`before v. 1` in Greek manuscripts: *“And it came to pass after Israel was taken captive and Jerusalem made desolate, that Jeremiah sat weeping and lamented with this lamentation over Jerusalem...”*)! Notice the sharp Hebrew grief cry opening v. 1: **`אֵיכָה` (*Eikhah*, “How!”)** — the Hebrew title of the entire Book of Lamentations!",
+  "exhibits": [
+    {
+      "id": "lam1_eikhah_sorrow",
+      "type": "table",
+      "title": "Lamentations 1 — A-to-Z Acrostic Grief & The Sequence of Judgment",
+      "subtitle": "How 586 BC Jerusalem’s honest confession contrasts with Babylon’s arrogance and foreshadows Calvary.",
+      "verses": [
+        1,
+        12,
+        21
+      ],
+      "columns": [
+        "Lamentations 1 Beat",
+        "586 BC Reality",
+        "Prophetic & Gospel Echo"
+      ],
+      "rows": [
+        [
+          "Solitary Widow (vv. 1–4)",
+          "Jerusalem humbled & betrayed by political allies",
+          "Contrasts Babylon’s boast 'I am no widow!' (Isa 47:8; Rev 18:7)"
+        ],
+        [
+          "Unmatched Sorrow (vv. 12–18)",
+          "Passers-by gazing at Zion’s winepress; 'The Lord is righteous!'",
+          "Good Friday Passion echo (Isa 53:3; Matt 27:39; Rev 14:20)"
+        ],
+        [
+          "Mocking Enemies (vv. 21–22)",
+          "First stroke falls on Jerusalem; foes gloat",
+          "Jer 25:29 & 1 Pet 4:17 — Day of the Lord turns next onto gloating nations"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "book": "Jonah",
+  "chapter": 3,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The God of the Second Chance, The Astonishing MT “40 Days” vs. LXX “3 Days” Delta & The Greatest Revival in Old Testament History — Recommissioned Out of Resurrection (`vv. 1–3`!), Three-Day Great City & The Shortest Five-Word Sermon in Scripture (`vv. 3–4` — MT `40 days` vs. LXX `3 DAYS`!), From Beggar to King in Sackcloth and Ashes (`vv. 5–9` → MATTHEW 12:41!), and YHWH Relenting From Judgment at True Repentance (`v. 10` → Jer 18:7–8!): Vomited alive onto dry shore after three days in the fish’s tomb (`2:11`), Jonah receives a breathtakingly tender second call (`v. 1`) and marches into Israel’s most terrifying enemy capital preaching **a blunt five-Hebrew-word doom sermon (`v. 4`) with zero mention of grace** — yet the entire Assyrian metropolis from street sweeper to throne drops into sackcloth, fasting, and moral turning (`vv. 5–8`), earning Jesus’s immortal verdict in **`Matthew 12:41`**: *“The men of Nineveh shall rise in judgment with this generation and condemn it — because they repented at the preaching of Jonah, and behold, a GREATER than Jonah is here!”*",
+  "anchors": [
+    "hebrews_9_trigger",
+    "legal_covenant",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the word of the Lord came to Jonas the second time, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Rise, go to Nineve, the great city, and preach in it according to the former preaching which I spoke to thee of.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Jonas arose, and went to Nineve, as the Lord had spoken. Now Nineve was an exceeding great city, of about three days' journey.",
+      "highlights": [
+        {
+          "phrase": "Now Nineve was an exceeding great city, of about three days' journey.",
+          "type": "typology_clock",
+          "preview": "“A GREAT CITY UNTO GOD (`לֵאלֹהִים`)” — THREE-DAY JOURNEY & RESURRECTION MISSION HORIZON (vv. 1–3 → MATTHEW 12:40–41; 2 PETER 3:8)! → Look at the hidden beauty of the Hebrew idiom in **v. 3** (`גְדוֹלָה לֵאלֹהִים` — literally **“a city great TO GOD!”** — God actually cared deeply about Nineveh’s 120,000+ inhabitants, `4:11`!): it took **three full days** to walk through the entire greater Nineveh administrative district (`spanning Calah, Rehoboth-Ir, Resen & Nineveh proper, Gen 10:11–12`). And as your v. 3 note wonders (`Open Study`, `1 Cor 13:12`), notice the rich typological echo after Jonah’s three-day resurrection (`2:1, 11`): risen Messiah launches the Gospel harvest to the Gentile nations (`Acts 1:8`) across the appointed days of grace until the full number of Gentiles comes in (`Rom 11:25`)!",
+          "hebrew": "וְנִינְוֵה הָיְתָה עִיר־גְּדוֹלָה לֵאלֹהִים מַהֲלַךְ שְׁלֹשֶׁת יָמִים (“Now Nineveh was an exceedingly great city — literally ‘great to God’ — three days’ journey in breadth”)",
+          "lxx_greek": "ἡ δὲ Νινευη ἦν πόλις μεγάλη τῷ θεῷ ὡσεὶ πορείας ὁδοῦ ἡμερῶν τριῶν (“Now Nineveh was a great city to God, about a journey of three days’ road”)",
+          "nt_key": "Genesis 10:11–12; Matthew 12:40–41; Luke 24:46–47; Romans 11:25; 2 Peter 3:8",
+          "note": "Notice **v. 1**’s quiet gospel miracle BEFORE Jonah even speaks: **“And the word of the Lord came to Jonah the SECOND TIME (`שֵׁנִית` / `ἐκ δευτέρου`)!”** God didn’t discard His runaway prophet — He restored him and trusted him with the mission a second time (`just as risen Jesus restored Peter in John 21:15–17!`)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "jonah3_nineveh_revival"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And Jonas began to enter into the city about a day's journey, and he proclaimed, and said, Yet three days, and Nineve shall be overthrown.",
+      "highlights": [
+        {
+          "phrase": "And Jonas began to enter into the city about a day's journey, and he proclaimed, and said, Yet three days, and Nineve shall be overthrown.",
+          "type": "lxx_bridge",
+          "preview": "FIVE HEBREW WORDS THAT SHOOK AN EMPIRE — & THE FAMOUS MT (`40 DAYS`) VS. LXX (`3 DAYS`) DELTA! → In Hebrew MT, Jonah’s entire sermon is just **FIVE terse words (`עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת`)** — and catch the genius double-meaning of the Hebrew verb **`נֶהְפָּכֶת` (`nehpacheth`, “overturned”)**: it means BOTH **“destroyed/overthrown like Sodom” (`Gen 19:25`)** AND **“TURNED OVER / TRANSFORMED in heart” (`1 Sam 10:6; Hos 11:8`)**! Nineveh WAS “overturned” — from violent idolatry into humble repentance (`vv. 5–8`)! Meanwhile **LXX reads “Yet THREE days (`ἔτι τρεῖς ἡμέραι`)”** (studied by Augustine in *City of God* 18.44 as prophetic symbolism pointing to Christ’s 3-day Resurrection overturning the Gentile world!)!",
+          "hebrew": "עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת [MT: 40 days! LXX: 3 days!] (“Yet forty days [LXX: three days], and Nineveh shall be overturned/overthrown!”)",
+          "lxx_greek": "καὶ ἐκήρυξεν καὶ εἶπεν· ἔτι τρεῖς ἡμέραι, καὶ Νινευη καταστραφήσεται (“And he proclaimed and said: ‘Yet three days, and Nineveh shall be overthrown’”)",
+          "nt_key": "Genesis 19:25; 1 Samuel 10:6; Matthew 12:41; Luke 11:30–32",
+          "note": "Look at **Luke 11:30**: *“For as Jonas was a SIGN unto the Ninevites, so shall also the Son of man be to this generation!”* Imagine this bleach-scarred Hebrew stranger walking into Nineveh after surviving three days inside a sea-monster (`Jonah 2:1, 11`), crying out an urgent countdown — **Jonah himself was a living Resurrection sign** explaining why the whole city believed immediately (`v. 5`)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "jonah3_nineveh_revival"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And the men of Nineve believed God, and proclaimed a fast, and put on sackcloths, from the greatest of them to the least of them.",
+      "highlights": [
+        {
+          "phrase": "And the men of Nineve believed God, and proclaimed a fast, and put on sackcloths, from the greatest of them to the least of them.",
+          "type": "legal_covenant",
+          "preview": "NINEVEH BELIEVED GOD — STANDING IN JUDGMENT OVER UNBELIEF (`vv. 5–10` → MATTHEW 12:41; JEREMIAH 18:7–8; JOEL 2:13–14)! → Notice WHO Nineveh believed in **v. 5**: NOT merely Jonah — **`“the men of Nineveh BELIEVED GOD (`וַיַּאֲמִינוּ ... בֵּאלֹהִים` — the exact faith verb of Abraham in Gen 15:6!)”`**! Even the King stepped down off his throne, stripped off his royal robe, put on coarse goat-hair sackcloth, sat in ashes (`v. 6`), and commanded real moral repentance (**v. 8: “turn every one from his evil way and from the VIOLENCE in his hands!”**) asking the exact **Joel 2:14** question (**“Who knows if God will turn and relent?”**, `v. 9`)! And God immediately relented (`v. 10` ← `Jer 18:7–8`), proving divine judgment warnings ALWAYS carry an implicit door of mercy!",
+          "hebrew": "וַיַּאֲמִינוּ אַנְשֵׁי נִינְוֵה בֵּאלֹהִים ... וַיַּרְא הָאֱלֹהִים אֶת־מַעֲשֵׂיהֶם כִּי־שָׁבוּ מִדַּרְכָּם הָרָעָה [vv. 5, 10] (“And the people of Nineveh believed God ... When God saw what they did, how they turned from their evil way, God relented”)",
+          "lxx_greek": "καὶ ἐνεπίστευσαν οἱ ἄνδρες Νινευη τῷ θεῷ ... καὶ μετενόησεν ὁ θεὸς ἐπὶ τῇ κακίᾳ ᾗ ἐλάλησεν τοῦ ποιῆσαι αὐτοῖς [vv. 5, 10] (“And the men of Nineveh believed God ... and God relented/repented of the disaster which He had spoken to do to them”)",
+          "nt_key": "Genesis 15:6; Jeremiah 18:7–8; Joel 2:13–14; Matthew 12:41; Luke 11:32",
+          "note": "Does **v. 10** (`“God repented/relented”`) contradict **Malachi 3:6** (`“I change not”`)? Not for a second! **Jeremiah 18:7–8** explains God’s unchanging moral law: God’s **character NEVER changes** — when a city changes from violence to repentance, God’s unchanging mercy moves from judgment to forgiveness!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "jonah3_nineveh_revival"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And the word reached the king of Nineve, and he arose from off his throne, and took off his raiment from him, and put on sackcloth, and sat on ashes.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and he arose from off his throne, and took off his raiment from him, and put on sackcloth, and sat on ashes.",
+          "greek": "καὶ ἐξανέστη ἀπὸ τοῦ θρόνου αὐτοῦ καὶ περιείλατο τὴν στολὴν αὐτοῦ ἀφ᾽ ἑαυτοῦ καὶ περιεβάλετο σάκκον καὶ ἐκάθισεν ἐπὶ σποδοῦ",
+          "tag": "Humbled Throne",
+          "tip": "Total contrast to Judah’s proud King Jehoiakim cutting up Jeremiah’s scroll and tossing it in the fire (Jer 36:23)! A pagan Assyrian monarch stepped straight off his throne into ashes at ONE five-word sermon!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And proclamation was made, and it was commanded in Nineve by the king and by his great men, saying, Let not men, or cattle, or oxen, or sheep, taste [any thing], nor feed, nor drink water.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "So men and cattle were clothed with sackcloths, and cried earnestly to God; and they turned every one from their evil way, and from the iniquity that was in their hands, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Who knows if God will repent, and turn from his fierce anger, and [so] we shall not perish?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Who knows if God will repent, and turn from his fierce anger, and [so] we shall not perish?",
+          "greek": "τίς οἶδεν εἰ μετανοήσει ὁ θεὸς καὶ ἀποστρέψει ἐξ ὀργῆς θυμοῦ αὐτοῦ καὶ οὐ μὴ ἀπολώμεθα;",
+          "tag": "Joel 2:14 Echo",
+          "tip": "Identical humble plea to Joel 2:14 ('Who knows whether He will turn and relent?') — never presuming on God’s mercy, yet throwing themselves utterly onto His grace!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And God saw their works, that they turned from their evil ways; and God repented of the evil which he had said he would do to them; and he did [it] not.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX Jonah 3 preserves all `10` verses and contains **ONE of the most famous single-number divergences between Hebrew MT and Greek LXX in the entire Old Testament (`v. 4`)**: where Hebrew MT reads **`עוֹד אַרְבָּעִים יוֹם` (“Yet FORTY days, and Nineveh shall be overthrown!”)**, the Septuagint reads **`ἔτι τρεῖς ἡμέραι` (“Yet THREE DAYS, and Nineveh shall be overthrown!”)**! Whether harmonizing with v. 3’s “three days’ journey” or reflecting an ancient scribal confusion (`40` vs. `3`), the LXX turns Nineveh’s deadline into a breathtaking **three-day mirror** of Jonah’s three days in the fish (`2:1`)!",
+  "exhibits": [
+    {
+      "id": "jonah3_nineveh_revival",
+      "type": "table",
+      "title": "Jonah 3 — MT 40 Days vs. LXX 3 Days & The Nineveh Turning",
+      "subtitle": "How five Hebrew words sparked an empire-wide revival that Jesus held up as a courtroom witness in Matthew 12:41.",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "columns": [
+        "Jonah 3 Beat",
+        "Hebrew MT / LXX Key",
+        "Biblical & Gospel Significance"
+      ],
+      "rows": [
+        [
+          "Second Call & 3-Day City (vv. 1–3)",
+          "גְּדוֹלָה לֵאלֹהִים ('great to God'); 3 days’ journey",
+          "God restores failed servants; cares deeply for Gentile cities"
+        ],
+        [
+          "Five-Word Sermon (v. 4)",
+          "MT: 40 days · LXX: 3 days (ἔτι τρεῖς ἡμέραι) · nehpacheth pun",
+          "Nineveh is 'overturned' in repentance instead of Sodom-destruction"
+        ],
+        [
+          "Sackcloth Revival (vv. 5–10)",
+          "Believed God (Gen 15:6 verb) + turned from violence (Jer 18:8)",
+          "Matthew 12:41 — Nineveh rises to witness against unbelief before Messiah"
+        ]
+      ]
+    }
+  ]
+}

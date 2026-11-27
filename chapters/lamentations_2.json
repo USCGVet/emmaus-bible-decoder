@@ -1,0 +1,215 @@
+{
+  "book": "Lamentations",
+  "chapter": 2,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Darkened Sanctuary, Fire in Jacob, False Prophets Who Hid Sin & Pouring Out the Heart Like Water — YHWH Casting Down His Temple Footstool & Kindling All-Consuming Fire (`vv. 1–7` → Ps 99:5; 2 Kgs 25:9!), Exposing Smooth False Prophets Who Never Confronted Sin (`v. 14` → Jer 6:14; 23:17!), Passers-By Hissing Over “the Joy of All the Earth” (`vv. 15–17` → Ps 48:2; Matt 27:39!), and Night-Watch Intercession Pouring Out the Heart Like Water (`vv. 18–22`!): Shifting from Zion’s widowed grief in chapter 1 to the shattering realization that **God Himself — NOT mere Babylonian gods — tore down the defiled Temple (`vv. 1–8`)**, Lamentations 2 walks through ruined sanctuaries, silenced feasts, starving infants (`vv. 11–12`), and unmasked lying prophets (`v. 14`), yet refuses fatalism — calling Zion to rise at the night watch and **pour out her heart like water before the Face of the Lord (`v. 19`)**!",
+  "anchors": [
+    "legal_covenant",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Aleph. How has the Lord darkened in his wrath the daughter of Sion! he has cast down the glory of Israel from heaven to earth, and has not remembered his footstool.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "he has cast down the glory of Israel from heaven to earth, and has not remembered his footstool.",
+          "greek": "κατέρριψεν ἐξ οὐρανοῦ εἰς γῆν δόξασμα Ἰσραὴλ καὶ οὐκ ἐμνήσθη ὑποποδίου ποδῶν αὐτοῦ",
+          "tag": "Ark / Footstool",
+          "tip": "'His footstool' (ὑποπόδιον ποδῶν αὐτοῦ) refers to the Ark of the Covenant and Temple (1 Chr 28:2; Ps 99:5; 132:7) — God refused to let His Temple act as a magic charm protecting unrepentant sin (Jer 7:4)!"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Beth. In the day of his wrath the Lord has overwhelmed [her] as in the sea, [and] not spared: he has brought down in his fury all the beautiful things of Jacob; he has brought down to the ground the strong-holds of the daughter of Juda: he has profaned her king and her princes.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Gimel. He has broken in his fierce anger all the horn of Israel: he has turned back his right hand from the face of the enemy, and has kindled a flame in Jacob as fire, and it has devoured all things round about.",
+      "highlights": [
+        {
+          "phrase": "He has broken in his fierce anger all the horn of Israel: he has turned back his right hand from the face of the enemy, and has kindled a flame in Jacob as fire, and it has devoured all things round about.",
+          "type": "typology_clock",
+          "preview": "THE FOOTSTOOL CAST DOWN & ALL-CONSUMING FIRE IN JACOB (`vv. 1–7` → PSALM 99:5; 2 KINGS 25:9; 2 PETER 3:10)! → Look at the chilling theology of **vv. 1–7**: Babylon didn’t overpower YHWH — **YHWH Himself pulled back His protecting right hand (`v. 3`)**, abandoned His earthly **“footstool” (`v. 1` — the Ark & Temple, `Ps 99:5; Isa 66:1`)**, and let covenant fire devour walls, gates, and palaces (`vv. 3–7`)! As your two v. 3 notes reflect (`Working Echo`), the 586 BC burning of unrepentant Jerusalem stands as a sober local preview of the **global Day-of-the-Lord fire (`Isa 66:15; 2 Pet 3:10`)** when God judges all rebellious human empires!",
+          "hebrew": "גָּדַע בָּחֳרִי־אַף כֹּל קֶרֶן יִשְׂרָאֵל ... וַיִּבְעַר בְּיַעֲקֹב כְּאֵשׁ לֶהָבָה אָכְלָה סָבִיב (“He has cut down in fierce anger all the might/horn of Israel ... He has burned like a flaming fire in Jacob, consuming all around”)",
+          "lxx_greek": "συνέκλασεν ἐν ὀργῇ θυμοῦ αὐτοῦ πᾶν κέρας Ἰσραήλ ... καὶ ἀνῆψεν ἐν Ἰακὼβ ὡς πῦρ φλόγα, καὶ κατέφαγεν πάντα τὰ κύκλῳ (“He shattered in the wrath of His fury every horn of Israel ... and kindled in Jacob a flame like fire, and it devoured everything round about”)",
+          "nt_key": "Psalm 99:5; 2 Kings 25:9; Isaiah 66:1, 15; Luke 1:69; 2 Peter 3:10",
+          "note": "Catch the breathtaking **Luke 1:69 reversal** of **v. 3**! Here sin shattered **`πᾶν κέρας Ἰσραήλ` (“every horn/strength of Israel”)** — and six centuries later Zechariah sings in **Luke 1:69**: **“God has raised up a HORN OF SALVATION (`κέρας σωτηρίας`) for us in the house of His servant David!”**",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "lam2_fire_watch"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Daleth. He has bent his bow as an opposing enemy: he has strengthened his right hand as an adversary, and has destroyed all the desirable things of my eyes in the tabernacle of the daughter of Sion: he has poured forth his anger as fire.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "He. The Lord is become as an enemy: he has overwhelmed Israel as in the sea, he has overwhelmed her palaces: he has destroyed his strong-holds, and has multiplied the afflicted and humbled ones to the daughter of Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Vau. And he has scattered his tabernacle as a vine, he has marred his feast: the Lord has forgotten the feast and the sabbath which he appointed in Sion, and in the fury of his wrath has vexed the king, and priest, and prince.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Zain. The Lord has rejected his altar, he has cast off his sanctuary, he has broken by the hand of the enemy the wall of her palaces; they have uttered their voice in the house of the Lord as on a feast day.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Heth. And he has turned to destroy the wall of the daughter of Zion: he has stretched out the measuring line, he has not turned back his hand from afflicting [her]: therefore the bulwark mourned, and the wall was weakened with it.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Teth. Her gates are sunk into the ground: he has destroyed and broken to pieces her bars, [and] her king and her prince among the Gentiles: there is no law, nay, her prophets have seen no vision from the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Jod. The elders of the daughter of Sion have sat upon the ground, they have kept silence: they have cast up dust upon their heads; they have girded themselves with sackcloths: they have brought down to the ground the chief virgins in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Chaph. Mine eyes have failed with tears, my heart is troubled, my glory is cast down to the ground, for the destruction of the daughter of my people; while the infant and suckling swoon in the streets of the city.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Lamed. They said to their mothers, Where is corn and wine? while they fainted like wounded men in the streets of the city, while their souls were poured out into their mother's bosom.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Mem. What shall I testify to thee, or what shall I compare to thee, O daughter of Jerusalem? who shall save and comfort thee, O virgin daughter of Sion? for the cup of thy destruction is enlarged: who shall heal thee?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Nun. Thy prophets have seen for thee vanities and folly: and they have not discovered thine iniquity, to turn back thy captivity; but they have seen for thee vain burdens, and worthless visions.",
+      "highlights": [
+        {
+          "phrase": "Thy prophets have seen for thee vanities and folly: and they have not discovered thine iniquity, to turn back thy captivity; but they have seen for thee vain burdens, and worthless visions.",
+          "type": "legal_covenant",
+          "preview": "WHY JERUSALEM FELL — FLATTERING PROPHETS WHO REFUSED TO EXPOSE SIN (`→ JEREMIAH 6:14; 23:17; EZEKIEL 13:10; 2 TIMOTHY 4:3`)! → Looking across starving children fainting in the streets (`vv. 11–12`), Lamentations puts its finger squarely on the single deadliest cancer that ruined Judah (`v. 14`): **smooth, whitewashing pulpits!** Had Judah’s prophets courageously **exposed her iniquity (`לֹא־גִלּוּ עַל־עֲוֺנֵךְ`)**, repentance could have **turned back her captivity**! Instead they fed her soothing lies (`“vain visions”`) right until the Babylonian battering rams hit the wall — a blazing warning to every preacher and church in the last days (`2 Tim 4:3–4`)!",
+          "hebrew": "נְבִיאַיִךְ חָזוּ לָךְ שָׁוְא וְתָפֵל וְלֹא־גִלּוּ עַל־עֲוֺנֵךְ לְהָשִׁיב שְׁבוּתֵךְ (“Your prophets have seen for you false and whitewashed visions; they have not exposed your iniquity to restore your fortunes”)",
+          "lxx_greek": "οἱ προφῆταί σου εἴδοσάν σοι μάταια καὶ ἀφροσύνην, καὶ οὐκ ἀπεκάλυψαν ἐπὶ τὴν ἀδικίαν σου τοῦ ἐπιστρέψαι αἰχμαλωσίαν σου (“Your prophets saw for you empty things and folly, and did not uncover your iniquity so as to turn back your captivity”)",
+          "nt_key": "Jeremiah 6:14; 23:16–17; Ezekiel 13:10; 2 Timothy 4:2–4; 2 Peter 2:1–3",
+          "note": "Notice **v. 17** right underneath v. 14: **“YHWH has done what He purposed; He has carried out His Word which He commanded from days of old (`Deut 28`!)”** — God’s prophetic Word NEVER fails, whether false prophets smooth it over or not!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "lam2_fire_watch"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Samech. All that go by the way have clapped their hands at thee; they have hissed and shaken their head at the daughter of Jerusalem. Is this the city, they say, the crown of joy of all the earth?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "they have hissed and shaken their head at the daughter of Jerusalem. Is this the city, they say, the crown of joy of all the earth?",
+          "greek": "ἐσύρισαν καὶ ἐκίνησαν τὴν κεφαλὴν αὐτῶν ἐπὶ τὴν θυγατέρα Ἰερουσαλήμ· αὕτη ἡ πόλις, ἐροῦσιν, στέφανος δόξης, εὐφροσύνη πάσης τῆς γῆς;",
+          "tag": "Ps 48:2 / Calvary",
+          "tip": "Wagging heads (ἐκίνησαν τὴν κεφαλήν, same Greek as Matt 27:39 & Ps 22:7!) mocking Psalm 48:2’s joyful title for Zion!"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Ain. All thine enemies have opened their mouth against thee: they have hissed and gnashed their teeth, and said, We have swallowed her up: moreover this is the day which we looked for; we have found it, we have seen it.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Phe. The Lord has done that which he purposed; he has accomplished his word, [even] the things which he commanded from the ancient days: he has thrown down, and has not spared: and he has caused the enemy to rejoice over thee, he has exalted the horn of him that afflicted thee.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Tsade. Their heart cried to the Lord, Ye walls of Sion, pour down tears like torrents day and night: give thyself no rest; let not the apple of thine eyes cease.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Koph. Arise, rejoice in the night at the beginning of thy watch: pour out thy heart as water before the face of the Lord: lift up thy hands to him for the life of thine infants, who faint for hunger at the top of all the streets.",
+      "highlights": [
+        {
+          "phrase": "Arise, rejoice in the night at the beginning of thy watch: pour out thy heart as water before the face of the Lord: lift up thy hands to him for the life of thine infants,",
+          "type": "hebrews_9_trigger",
+          "preview": "POURING OUT THE HEART LIKE WATER BEFORE GOD’S FACE (`vv. 18–20` → PSALM 62:8; 1 SAMUEL 1:15; MATTHEW 26:38–39)! → Even when God Himself feels like an enemy (`v. 5`) and passers-by hiss and wag their heads (`v. 15`, echoed verbatim on Calvary in `Matt 27:39; Mark 15:29`!), where does true biblical faith run? **Straight BACK TO GOD!** Calling Zion to cry out through every night watch (`v. 19`), Jeremiah teaches the posture of raw, unfiltered prayer (`echoing Ps 62:8 & Hannah in 1 Sam 1:15`): **“Pour out your heart LIKE WATER (`שִׁפְכִי כַמַּיִם לִבֵּךְ`) before the Face of the Lord!”** — withholding zero grief, zero honesty, and zero tears!",
+          "hebrew": "שִׁפְכִי כַמַּיִם לִבֵּךְ נֹכַח פְּנֵי אֲדֹנָי (“Pour out your heart like water before the presence/face of the Lord!”)",
+          "lxx_greek": "ἔκχεον ὡς ὕδωρ καρδίαν σου ἀπέναντι προσώπου κυρίου (“Pour out your heart like water before the face of the Lord”)",
+          "nt_key": "1 Samuel 1:15; Psalm 62:8; Matthew 26:38–39; 27:39; Hebrews 5:7",
+          "note": "Notice the heartbreaking contrast in **vv. 15–16**: enemies mock Jerusalem using Israel’s own joyous Psalm titles — **“Is this the perfection of beauty (`Ps 50:2`), the joy of all the earth (`Ps 48:2`)?”** — proving that sin turns even the brightest witness into a byword until repentance restores Zion (`Isa 62:7`)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "lam2_fire_watch"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Rhechs. Behold, O Lord, and see for whom thou hast gathered thus. Shall the women eat the fruit of their womb? the cook has made a gathering: shall the infants sucking at the breasts be slain? wilt thou slay the priest and prophet in the sanctuary of the Lord?",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Chsen. The child and old man have lain down in the street: my virgins and my young men are gone into captivity: thou hast slain [them] with the sword and with famine; in the day of thy wrath thou hast mangled [them], thou hast not spared.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Thau. He has called my sojourners round about to a solemn day, and there was not in the day of the wrath of the Lord any one that escaped or was left; whereas I have strengthened and multiplied all mine enemies.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX Lamentations 2 preserves all `22` Hebrew acrostic verses (`Aleph` → `Thau` — notice in **MT/LXX chapters 2, 3 & 4**, the letter **`Phe` precedes `Ain`** [`vv. 16–17`], preserving an ancient pre-standardized Hebrew alphabet order also attested on early Israelite inscriptions!). Notice also **v. 14**: LXX renders MT *tāfēl* (“whitewash/unseasoned folly,” same word as `Ezek 13:10`!) as **“vanities and folly (`μάταια καὶ ἀφροσύνην`)”**!",
+  "exhibits": [
+    {
+      "id": "lam2_fire_watch",
+      "type": "table",
+      "title": "Lamentations 2 — Fire in Jacob, Lying Prophets & Night-Watch Prayer",
+      "subtitle": "Understanding why 586 BC fell, how smooth pulpits crippled Judah, and how broken saints pray.",
+      "verses": [
+        3,
+        14,
+        19
+      ],
+      "columns": [
+        "Lamentations 2 Focus",
+        "Historical 586 BC Lesson",
+        "Canonical / NT Resonance"
+      ],
+      "rows": [
+        [
+          "Broken Horn & Fire (vv. 1–7)",
+          "YHWH withdraws hand; Temple footstool & walls burn",
+          "Reversed by Luke 1:69 ('Horn of Salvation'); foreshadows 2 Pet 3:10"
+        ],
+        [
+          "Whitewashing Prophets (v. 14)",
+          "Refused to uncover sin → forfeited chance to avert exile",
+          "Jer 6:14; Ezek 13:10; 2 Tim 4:3–4 warning against flattering teachers"
+        ],
+        [
+          "Heart Poured Like Water (vv. 18–19)",
+          "Night-watch tears crying directly to the Lord’s face",
+          "Ps 62:8; 1 Sam 1:15; Heb 5:7 (Christ’s Gethsemane cries)"
+        ]
+      ]
+    }
+  ]
+}
