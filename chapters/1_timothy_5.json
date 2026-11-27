@@ -1,0 +1,229 @@
+{
+  "book": "1 Timothy",
+  "chapter": 5,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The Church as Covenant Family, Honoring True Widows, Household Provision & Paul Quoting Luke 10:7 Beside Deuteronomy 25:4 as “Scripture” (`v. 18`)! — Treating Older & Younger Saints as Fathers, Mothers, Brothers & Sisters (vv. 1–2!), Caring for True Widows While Requiring Families to Provide for Their Own (vv. 3–16 → Exod 20:12; 2 Thess 3:8–12!), Double Honor for Teaching Elders & The Landmark Dual-Scripture Citation (`Deut 25:4` + `Luke 10:7` = `ἡ γραφή`, vv. 17–18!), and Protecting Elders With Two Witnesses While Rebuking Persistent Sin & Avoiding Hasty Ordination (vv. 19–25 → Deut 19:15!): Guiding young pastor Timothy in Ephesus, Paul builds a warm, unsentimental blueprint for healthy church family life — pairing tender compassion for destitute widows (`vv. 3–5, 9–10`) with ironclad family responsibility (`v. 8`: failing to provide for your own household denies the faith!), honoring faithful teaching elders (`vv. 17–18`), and enforcing transparent courtroom fairness (`vv. 19–22`)!",
+  "anchors": [
+    "legal_covenant",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Rebuke not an elder, but intreat him as a father; and the younger men as brethren;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "The elder women as mothers; the younger as sisters, with all purity.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Honour widows that are widows indeed.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But if any widow have children or nephews, let them learn first to shew piety at home, and to requite their parents: for that is good and acceptable before God.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Now she that is a widow indeed, and desolate, trusteth in God, and continueth in supplications and prayers night and day.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But she that liveth in pleasure is dead while she liveth.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "But she that liveth in pleasure is dead while she liveth.",
+          "greek": "ἡ δὲ σπαταλῶσα ζῶσα τέθνηκεν",
+          "tag": "Widow Contrast",
+          "tip": "Stark contrast to v. 5’s devout, prayerful 'widow indeed': σπαταλῶσα ('living luxuriously/self-indulgently', same word in Jas 5:5!) describes spiritual death hiding behind outward indulgence!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And these things give in charge, that they may be blameless.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.",
+      "highlights": [
+        {
+          "phrase": "But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.",
+          "type": "legal_covenant",
+          "preview": "HOUSEHOLD PROVISION & HONORING TRUE WIDOWS (vv. 3–16 → EXODUS 20:12; 2 THESSALONIANS 3:8–12; 2 CORINTHIANS 12:14)! → Your vv. 6 & 8 notes highlight Paul’s razor-sharp balance between **generous church mercy** and **personal family stewardship**! First, the church must tenderly support **“widows indeed”** (`vv. 3, 5, 9–10` — truly alone, prayerful women with proven godliness, NOT self-indulgent pleasure-seekers “dead while she lives,” `v. 6`!). Second, **vv. 4, 8 & 16** lay down an ironclad household rule (`linking straight into 2 Thess 3:8–12 & 2 Cor 12:14`!): children and grandchildren MUST care for their own aging parents (`repaying them under the 5th Commandment!`), because anyone who refuses to work and provide for his own household **“has denied the faith and is worse than an unbeliever” (`v. 8`)**!",
+          "hebrew": "כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ [Exod 20:12] ... שִׁפְטוּ יָתוֹם רִיבוּ אַלְמָנָה [Isa 1:17] (“Honor your father and your mother ... defend the fatherless, plead for the widow”)",
+          "lxx_greek": "εἰ δέ τις τῶν ἰδίων καὶ μάλιστα οἰκείων οὐ προνοεῖ, τὴν πίστιν ἤρνηται καὶ ἔστιν ἀπίστου χείρων (“But if anyone does not provide for his own, and especially for members of his own household, he has denied the faith and is worse than an unbeliever”)",
+          "nt_key": "Exodus 20:12; Isaiah 1:17; Mark 7:9–13; 2 Corinthians 12:14; 2 Thessalonians 3:8–12; James 1:27",
+          "note": "Look at WHY Paul says a neglectful family member is **“worse than an unbeliever (`ἀπίστου χείρων`)”** (`v. 8`): even pagan Greco-Roman morality recognized a child’s basic natural duty (`pietas`) to care for aging parents! Notice also how **v. 16** frees limited church mercy funds specifically for **destitute widows who have NO family**, keeping charity personal, voluntary, and responsible!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "1tim5_family_scripture"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Let not a widow be taken into the number under threescore years old, having been the wife of one man,",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Well reported of for good works; if she have brought up children, if she have lodged strangers, if she have washed the saints’ feet, if she have relieved the afflicted, if she have diligently followed every good work.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But the younger widows refuse: for when they have begun to wax wanton against Christ, they will marry;",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Having damnation, because they have cast off their first faith.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And withal they learn to be idle, wandering about from house to house; and not only idle, but tattlers also and busybodies, speaking things which they ought not.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "I will therefore that the younger women marry, bear children, guide the house, give none occasion to the adversary to speak reproachfully.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For some are already turned aside after Satan.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "If any man or woman that believeth have widows, let them relieve them, and let not the church be charged; that it may relieve them that are widows indeed.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Let the elders that rule well be counted worthy of double honour, especially they who labour in the word and doctrine.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For the scripture saith, Thou shalt not muzzle the ox that treadeth out the corn. And, The labourer is worthy of his reward.",
+      "highlights": [
+        {
+          "phrase": "For the scripture saith, Thou shalt not muzzle the ox that treadeth out the corn. And, The labourer is worthy of his reward.",
+          "type": "lxx_bridge",
+          "preview": "BLOCKBUSTER CANONICAL WITNESS — PAUL CITES LUKE 10:7 RIGHT BESIDE DEUTERONOMY 25:4 AS “THE SCRIPTURE” (`ἡ γραφή`)! → Stop and marvel at **v. 18**! Supporting “double honor” (respect + generous financial support, `v. 17`) for faithful teaching elders, Paul writes **`λέγει γὰρ ἡ γραφή` (“For THE SCRIPTURE says”)** and immediately quotes TWO sentences side-by-side: (1) **verbatim LXX Deuteronomy 25:4** (`“Thou shalt not muzzle the ox treading out the grain”` — cf. `1 Cor 9:9`) AND (2) **verbatim Luke 10:7** (`“The laborer is worthy of his wages”` — exact 6-word match `ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ`, NOT Matt 10:10’s *food*!)! Right in the mid-60s AD, Paul already places Luke’s Gospel on the EXACT same inspired level as the Five Books of Moses!",
+          "hebrew": "לֹא־תַחְסֹם שׁוֹר בְּדִישׁוֹ [Deut 25:4] (“You shall not muzzle an ox when it is treading out the grain”)",
+          "lxx_greek": "λέγει γὰρ ἡ γραφή· βοῦν ἀλοῶντα οὐ φιμώσεις, καί· ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ (“For the Scripture says: ‘You shall not muzzle a threshing ox,’ and: ‘The worker is worthy of his wages’”)",
+          "nt_key": "Deuteronomy 25:4; Luke 10:7; Matthew 10:10; 1 Corinthians 9:9–14; Galatians 6:6; 2 Peter 3:15–16",
+          "note": "This single verse (`1 Tim 5:18`, paired with `2 Pet 3:16` calling Paul’s letters “the other Scriptures”!) demolishes the myth that the early church waited until the 4th century to treat New Testament writings as **Scripture (`γραφή`)**! Paul’s traveling companion Luke (`Col 4:14`) had already written his Gospel, and Paul cites Jesus’s words from Luke 10:7 right beside Moses!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1tim5_family_scripture"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Against an elder receive not an accusation, but before two or three witnesses.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Them that sin rebuke before all, that others also may fear.",
+      "highlights": [
+        {
+          "phrase": "Them that sin rebuke before all, that others also may fear.",
+          "type": "legal_covenant",
+          "preview": "FAIR TRIAL & PUBLIC ACCOUNTABILITY FOR ELDERS — NO SLANDER, NO COVER-UPS, NO HASTY HANDS (vv. 19–25 → DEUTERONOMY 19:15; MATTHEW 18:16)! → Your vv. 20 & 22 notes catch the exact twin guardrails governing church leadership! First (`v. 19`), protect faithful elders from malicious gossip by enforcing **Deuteronomy 19:15**: NEVER entertain an accusation except on **two or three verified witnesses**! Second (`v. 20`), when an **elder** (`context of vv. 17–20`!) persists in proven sin (`ἁμαρτάνοντας`, present continuous participle!), NEVER cover it up — **rebuke him publicly** without favoritism (`v. 21`, in the sight of God, Christ, and the elect angels!) so healthy fear guards the flock! Third (`v. 22`), **“Lay hands suddenly on no man”** — neither rushing untested men into ordination nor jumping to rash, unverified verdicts (`vv. 24–25`), keeping yourself pure!",
+          "hebrew": "עַל־פִּי שְׁנֵי עֵדִים אוֹ עַל־פִּי שְׁלֹשָׁה־עֵדִים יָקוּם דָּבָר [Deut 19:15] (“Only on the evidence of two witnesses or of three witnesses shall a charge be established”)",
+          "lxx_greek": "κατὰ πρεσβυτέρου κατηγορίαν μὴ παραδέχου, ἐκτὸς εἰ μὴ ἐπὶ δύο ἢ τριῶν μαρτύρων. τοὺς ἁμαρτάνοντας ἐνώπιον πάντων ἔλεγχε, ἵνα καὶ οἱ λοιποὶ φόβον ἔχωσιν [vv. 19–20] (“Do not admit an accusation against an elder except on the evidence of two or three witnesses. Those who persist in sin rebuke in the presence of all, so that the rest also may stand in fear”)",
+          "nt_key": "Deuteronomy 19:15; 13:11; Matthew 18:15–17; Galatians 2:11–14; Titus 1:5–9",
+          "note": "Look at how **vv. 24–25** explain **v. 22’s** call for patient discernment: some people’s sins (and some people’s quiet good works!) are obvious immediately, while others only surface over time — so taking time to examine character prevents BOTH false condemnation AND putting wolves into pulpits!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "1tim5_family_scripture"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "I charge thee before God, and the Lord Jesus Christ, and the elect angels, that thou observe these things without preferring one before another, doing nothing by partiality.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Lay hands suddenly on no man, neither be partaker of other men’s sins: keep thyself pure.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Lay hands suddenly on no man, neither be partaker of other men’s sins: keep thyself pure.",
+          "greek": "χεῖρας ταχέως μηδενὶ ἐπιτίθει, μηδὲ κοινώνει ἁμαρτίαις ἀλλοτρίαις· σεαυτὸν ἁγνὸν τήρει",
+          "tag": "Patient Vetting",
+          "tip": "Applies both to ordaining elders (don’t rush untested leaders into office!) and restoring/judging accused members — take time to verify character cleanly (vv. 24–25)!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "Drink no longer water, but use a little wine for thy stomach’s sake and thine often infirmities.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Some men’s sins are open beforehand, going before to judgment; and some men they follow after.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Likewise also the good works of some are manifest beforehand; and they that are otherwise cannot be hid.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "1 Timothy 5 embeds **TWO cornerstone Torah courtroom & economic laws** directly into New Testament church order — AND drops ONE of the earliest canonical witnesses to the Gospels as inspired Scripture: (1) **v. 18** links **verbatim LXX Deuteronomy 25:4** (`οὐ φιμώσεις βοῦν ἀλοῶντα`, “You shall not muzzle a threshing ox”) AND **verbatim Luke 10:7** (`ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ`, “The laborer is worthy of his wages”) under ONE single subject **`λέγει γὰρ ἡ γραφή` (“For THE SCRIPTURE says”)**! (2) **v. 19** brings **Deuteronomy 19:15** (`ἐπὶ δύο ἢ τριῶν μαρτύρων`, two or three witnesses) straight into church discipline!",
+  "exhibits": [
+    {
+      "id": "1tim5_family_scripture",
+      "type": "table",
+      "title": "1 Timothy 5 — Family Stewardship, Inspired Gospel & Fair Eldership",
+      "subtitle": "How Paul applies Torah’s fairness and Luke’s Gospel directly to everyday church order in Ephesus.",
+      "verses": [
+        8,
+        18,
+        20
+      ],
+      "columns": [
+        "1 Tim 5 Principle",
+        "OT / NT Citation",
+        "Healthy Church Practice"
+      ],
+      "rows": [
+        [
+          "True Widows & Families (vv. 3–16)",
+          "Exod 20:12; Isa 1:17; 2 Thess 3:8–12",
+          "Families care for their own first (v. 8); church tenderly supports widows truly alone"
+        ],
+        [
+          "Supporting Elders (vv. 17–18)",
+          "Deut 25:4 + Verbatim Luke 10:7 called 'Scripture'",
+          "Double honor for teaching elders; early canonical proof of Luke’s Gospel!"
+        ],
+        [
+          "Elder Discipline & Vetting (vv. 19–25)",
+          "Deuteronomy 19:15 (2–3 witnesses)",
+          "Zero gossip, zero cover-ups of persistent sin, zero hasty ordination or judgment"
+        ]
+      ]
+    }
+  ]
+}

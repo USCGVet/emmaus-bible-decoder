@@ -16,10 +16,10 @@ A zero-dependency, text-driven Bible study reader and lexical decoder comparing 
 ---
 
 ## Current Codex Footprint
-- **270 Decoded Chapters** (**185 OT** in Brenton LXX · **85 NT** in KJV — **14 Complete Books: Isaiah `66/66`, Revelation `22/22`, Zechariah `14/14`, Daniel `12/12`, Ephesians `6/6`, 1 Thessalonians `5/5`, James `5/5`, 1 Peter `5/5`, Joel `4/4` [MT/LXX], Colossians `4/4`, Habakkuk `3/3`, Zephaniah `3/3`, 2 Thessalonians `3/3`, Obadiah `1/1`**)
-- **1,313 High-Signal Highlights** (**2,626** translated MT/LXX/GNT language boxes)
-- **626 Inline LXX / GNT Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
-- **1,958 Integrated Study Notes** (`1,307` / `66.8%` inside decoded chapters!) & **4-Color Personal Highlights** across the full 66-book canon
+- **305 Decoded Chapters** (**200 OT** in Brenton LXX · **105 NT** in KJV — **Over One Quarter of the Canon · 15 Complete Books: Isaiah `66/66`, Revelation `22/22`, Zechariah `14/14`, Daniel `12/12`, Ephesians `6/6`, 1 Thessalonians `5/5`, James `5/5`, 1 Peter `5/5`, Joel `4/4` [MT/LXX], Colossians `4/4`, Habakkuk `3/3`, Zephaniah `3/3`, 2 Thessalonians `3/3`, Obadiah `1/1`, Jude `1/1`**)
+- **1,449 High-Signal Highlights** (**2,898** translated MT/LXX/GNT language boxes)
+- **708 Inline LXX / GNT Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
+- **1,958 Integrated Study Notes** (`1,447` / `73.9%` inside decoded chapters — **100% of all 4+-note chapters complete!**) & **4-Color Personal Highlights** across the full 66-book canon
 - **Two Curated Reading Themes:** **Vigil** (dark candlelight) & **Parchment** (daylight manuscript)
 
 ---

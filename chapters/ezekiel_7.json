@@ -1,0 +1,261 @@
+{
+  "book": "Ezekiel",
+  "chapter": 7,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "“An End Is Come on the Four Corners of the Land!” — Day of the Lord Near, Silver & Gold Cast Into the Streets, Plunderers Taking Houses & “Seek Peace, and There Shall Be None”: Shattering Judah’s illusion that exile would blow over quickly, Ezekiel 7 rings like a funeral bell across 27 thunderous verses — announcing **“The END is come on the four corners of the land” (`v. 2`)** and **“Behold, the DAY of the Lord!” (`v. 10`)**! Commerce halts (`vv. 12–13`), the **sword outside and famine/pestilence inside** (`v. 15` → `Rev 6:8`) strike simultaneously, hoarded **silver and gold turn useless in the streets (`v. 19` → `Zeph 1:18; Jas 5:3`)**, ruthless invaders seize homes and profane the Sanctuary (`vv. 21–24` → `Hab 1:6; Isa 10:5–7`), and desperate survivors **“seek peace, and there shall be NONE” (`v. 25` → `Jer 6:14; 1 Thess 5:3`)**!",
+  "anchors": [
+    "nested_clocks",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Moreover the word of the Lord came to me, saying, Also, thou, son of man, say,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Thus saith the Lord; An end is come to the land of Israel, the end is come on the four corners of the land.",
+      "highlights": [
+        {
+          "phrase": "Thus saith the Lord; An end is come to the land of Israel, the end is come on the four corners of the land.",
+          "type": "typology_clock",
+          "preview": "“THE END IS COME ON THE FOUR CORNERS OF THE LAND!” (vv. 2, 7, 10 → AMOS 8:2; MATTHEW 24:14, 31; REVELATION 7:1)! → Echoing **Amos 8:2**’s famous Hebrew pun (`קֵץ`, *qets*, “end” / `קַיִץ`, *qayits*, “summer fruit”), Ezekiel hammers **“The END is come (`בָּא הַקֵּץ` / `ἥκει τὸ πέρας`)”** across the **four corners/wings (`אַרְבַּע כַּנְפוֹת`)** of the land (`v. 2`) right into **“the Day of the Lord” (`v. 10`)**! And as your v. 7 note observes, when the four-corners judgment strikes the earth (`Rev 7:1`), Jesus gathers His elect **from the four winds (`Matt 24:31`)** before the full storm breaks!",
+          "hebrew": "קֵץ בָּא הַקֵּץ עַל־אַרְבַּעַת כַּנְפוֹת הָאָרֶץ [v. 2] (“An end! The end has come upon the four corners of the land!”)",
+          "lxx_greek": "πέρας ἥκει, τὸ πέρας ἥκει ἐπὶ τὰς τέσσαρας πτέρυγας τῆς γῆς (“An end is come, the end is come upon the four wings/corners of the land”)",
+          "nt_key": "Amos 8:2; Matthew 24:14, 31; 1 Peter 4:7; Revelation 7:1",
+          "note": "Notice the exact dual-horizon telescope (`historical 586 BC` → `eschatological Day of the Lord`) built into **vv. 2–12**: Hebrew `אֶרֶץ` / Greek `γῆ` means BOTH **“the land [of Israel]”** AND **“the whole earth”**! First it fell on impenitent Jerusalem in 586 BC, and its exact vocabulary (`four corners`, `sword-famine-pestilence`, `worthless gold`, `no peace`) resurfaces globally in **Revelation 6–7**!",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezek7_day_of_end"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "The end is come",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "on thee, the inhabitant of the land: the time is come, the day has drawn nigh, not with tumult, nor with pangs.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Now I will pour out mine anger upon thee near at hand, and I will accomplish my wrath on thee: and I will judge thee for thy ways, and recompense upon thee all thine abominations.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Mine eye shall not spare, nor will I have any mercy: for I will recompense thy ways upon thee, and thine abominations shall be in the midst of thee; and thou shalt know that I am the Lord that smite [thee].",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Now the end [is come] to thee, and I will send [judgment] upon thee: and I will take vengeance on thy ways, and will recompense all thine abominations upon thee.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Mine eye shall not spare, nor will I have any mercy: for I will recompense thy way upon thee, and thine abominations shall be in the midst of thee; and thou shalt know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For thus saith the Lord; Behold, the end is come.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Behold, the day of the Lord! although the rod has blossomed,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "pride has sprung up, and will break the staff of the wicked one, and [that] not with tumult, nor with haste.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "The time is come, behold the day: let not the buyer rejoice, and let not the seller mourn.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The time is come, behold the day: let not the buyer rejoice, and let not the seller mourn.",
+          "greek": "ἥκει ὁ καιρός, ἰδοὺ ἡ ἡμέρα· ὁ κτώμενος μὴ χαιρέτω, καὶ ὁ πωλῶν μὴ θρηνείτω",
+          "tag": "1 Cor 7:30 Echo",
+          "tip": "Directly echoed by Paul in 1 Corinthians 7:30 ('those who buy, as though they possessed not; for the fashion of this world passes away!') — when God’s Day arrives, real-estate deals mean nothing!"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "For the buyer shall never again return to the seller, neither shall a man cleave with the eye [of hope] to his life.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Sound ye the trumpet, and pass sentence on all together.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "[There shall be] war with the sword without, and famine and pestilence within: he that is in the field shall die by the sword; and famine and pestilence shall destroy them that are in the city.",
+      "highlights": [
+        {
+          "phrase": "[There shall be] war with the sword without, and famine and pestilence within: he that is in the field shall die by the sword; and famine and pestilence shall destroy them that are in the city.",
+          "type": "typology_clock",
+          "preview": "SWORD WITHOUT, FAMINE & PESTILENCE WITHIN — & GOLD THROWN INTO THE STREETS (vv. 15–19 → DEUTERONOMY 32:25; ZEPHANIAH 1:18; REVELATION 6:8)! → Look at how **v. 15** (`sword + famine + pestilence`) mirrors **Deuteronomy 32:25** and feeds directly into **Revelation 6:8**’s Pale Horse! Then **v. 19** delivers one of Scripture’s most piercing rebukes of materialism: when God’s Day hits, **silver is hurled into the streets like filthy rags and gold becomes an unclean thing (`נִדָּה`)**, because hoarded wealth cannot buy a single loaf of bread or bribe the Judge (`Zeph 1:18; Prov 11:4; Jas 5:3`)!",
+          "hebrew": "הַחֶרֶב בַּחוּץ וְהַדֶּבֶר וְהָרָעָב מִבָּיִת [v. 15] ... כַּסְפָּם בַּחוּצוֹת יַשְׁלִיכוּ [v. 19] (“The sword is outside; pestilence and famine are inside ... They cast their silver into the streets”)",
+          "lxx_greek": "πόλεμος ἐν ῥομφαίᾳ ἔξωθεν, καὶ ὁ λιμὸς καὶ ὁ θάνατος ἔσωθεν ... τὸ ἀργύριον αὐτῶν ῥιφήσεται ἐν ταῖς πλατείαις [vv. 15, 19] (“War with the sword outside, and famine and pestilence/death inside ... Their silver shall be cast out in the streets”)",
+          "nt_key": "Deuteronomy 32:25; Proverbs 11:4; Zephaniah 1:18; James 5:1–3; Revelation 6:8",
+          "note": "Notice in **LXX v. 15** how Hebrew `דֶּבֶר` (“pestilence/plague”) is translated **`θάνατος` (“Death”)** — the EXACT Greek noun used for the 4th Horseman’s pestilence weapon in **Revelation 6:8** (`ἀποκτεῖναι ἐν ῥομφαίᾳ καὶ ἐν λιμῷ καὶ ἐν θανάτῳ` — “sword, famine, and Death/pestilence”!)!",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezek7_day_of_end"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "But they that escape of them shall be delivered, and shall be upon the mountains: and I will slay all [the rest], every one for his iniquities.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "All hands shall be completely weakened, and all thighs shall be defiled with moisture.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And they shall gird themselves with sackcloth, and amazement shall cover them; and shame shall be upon them, [even] upon every face, and baldness upon every head.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Their silver shall be cast forth in the streets, and their gold shall be despised: their souls shall not be satisfied, and their bellies shall not be filled: for it was the punishment of their iniquities.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Their silver shall be cast forth in the streets, and their gold shall be despised:",
+          "greek": "τὸ ἀργύριον αὐτῶν ῥιφήσεται ἐν ταῖς πλατείαις, καὶ τὸ χρυσίον αὐτῶν ὑπεροφθήσεται",
+          "tag": "Zeph 1:18 / Jas 5:3",
+          "tip": "Gold and silver cannot feed a starving belly or ransom a soul on the Day of Wrath — echoed in Zephaniah 1:18 & James 5:1–3!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "[As for] their choice ornaments, they employed them for pride, and they made of them images of their abominations: therefore have I made them uncleanness to them.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And I will deliver them into the hands of strangers to make them a prey, and to the pests of the earth for a spoil; and they shall profane them.",
+      "highlights": [
+        {
+          "phrase": "And I will deliver them into the hands of strangers to make them a prey, and to the pests of the earth for a spoil; and they shall profane them.",
+          "type": "legal_covenant",
+          "preview": "FOREIGN PLUNDERERS POSSESSING HOUSES & DEFILING THE SANCTUARY (vv. 21–24 → HABAKKUK 1:6; ISAIAH 10:5–7; LUKE 21:24)! → Your vv. 23–24 notes nail the exact prophetic cross-reference web: **MT v. 24** (*“I will bring the worst of the nations [`רָעֵי גוֹיִם`], and they shall possess their houses ... and their holy places shall be profaned”*, echoed here in **LXX vv. 21–24**) aligns straight with **Habakkuk 1:6** (Chaldeans marching across the earth “to possess dwellingplaces not theirs”) and **Isaiah 10:5–7** (Assyria as the rod of God’s anger sent to plunder a hypocritical nation)! Yet remember: when God turns His face away so His Temple is profaned (`v. 22`), He still preserves a faithful remnant (`v. 16`)!",
+          "hebrew": "וְהֵבֵאתִי רָעֵי גוֹיִם וְיָרְשׁוּ אֶת־בָּתֵּיהֶם ... וְנִחֲלוּ מְקַדְּשֵׁיהֶם [MT v. 24] (“I will bring the worst of the nations to take possession of their houses ... and their holy places shall be profaned”)",
+          "lxx_greek": "καὶ παραδώσω αὐτὰ εἰς χεῖρας ἀλλοτρίων τοῦ διαρπάσαι αὐτὰ καὶ τοῖς λοιμοῖς τῆς γῆς εἰς σκῦλα, καὶ βεβηλώσουσιν αὐτά [v. 21] (“And I will deliver them into the hands of strangers to plunder them, and to the pests of the earth for spoil, and they shall profane them”)",
+          "nt_key": "Isaiah 10:5–7; Habakkuk 1:6; Zephaniah 1:13; Luke 21:24; Hebrews 10:34",
+          "note": "Notice the chilling spiritual progression in **v. 20 → v. 22**: Judah first took the glorious gold of God’s Sanctuary and turned it into **prideful idols (`v. 20`)** — so God withdrew His protecting presence (`v. 22`) and let pagan armies profane what Judah had ALREADY profaned in secret!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "ezek7_day_of_end"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And I will turn away my face from them, and they shall defile my charge, and shall go in to them unguardedly, and profane them.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And they shall work uncleanness: because the land is full of strange nations, and the city is full of iniquity.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And I will turn back the boasting of their strength; and their holy things shall be defiled.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And [though] propitiation shall come, and [one] shall seek peace, yet there shall be none.",
+      "highlights": [
+        {
+          "phrase": "And [though] propitiation shall come, and [one] shall seek peace, yet there shall be none.",
+          "type": "typology_clock",
+          "preview": "“SEEK PEACE, AND THERE SHALL BE NONE!” — FALSE PEACE COLLAPSING INTO WOE UPON WOE (vv. 25–26 → JEREMIAH 6:14; 1 THESSALONIANS 5:3)! → Your v. 25 note links this razor-sharp line straight to **Jeremiah 6:14** (*“Peace, peace, when there is no peace!”*) and **1 Thessalonians 5:3** (*“When they say ‘Peace and safety,’ then sudden destruction cometh upon them!”*)! When anguish (`קְפָדָה`, MT “destruction/shuddering” — LXX *exilasmos*, desperate plea for appeasement!) strikes, frantic political treaties cannot manufacture peace (`v. 25`), prophetic vision goes silent, Torah vanishes from the priest, and elders lose all counsel (`v. 26`)!",
+          "hebrew": "קְפָדָה־בָא וּבִקְשׁוּ שָׁלוֹם וָאָיִן (“Anguish/destruction comes! They will seek peace, but there shall be none”)",
+          "lxx_greek": "καὶ ἐξιλασμὸς ἥξει, καὶ ζητήσει εἰρήνην, καὶ οὐκ ἔσται (“And a plea for propitiation shall come, and one shall seek peace, and there shall be none”)",
+          "nt_key": "Jeremiah 6:14; 8:11; Amos 8:11–12; 1 Thessalonians 5:3; Revelation 6:4",
+          "note": "Look at the institutional fourfold collapse in **vv. 26–27**: **Prophet** (no vision), **Priest** (no Torah), **Elders** (no counsel), **King/Prince** (clothed in despair)! When a nation silences God’s true voice during days of mercy, every human leadership pillar crumbles simultaneously on the Day of reckoning!",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezek7_day_of_end"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "There shall be woe upon woe, and there shall be message upon message; and a vision shall be sought from a prophet; but the law shall perish from the priest, and counsel from the elders.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "The prince shall clothe himself with desolation, and the hands of the people of the land shall be made feeble: I will do to them according to their ways, and according to their judgments will I punish them; and they shall know that I am the Lord.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX Ezekiel 7 preserves all `27` verses but displays a celebrated **verse-order transposition in vv. 3–9** compared to MT (in MT, `vv. 6–9` repeat `vv. 3–5` with the famous Hebrew *tsefîrah* / “doom/morning has come” refrain, whereas LXX compresses and reorders those clauses across `vv. 3–9` and omits the obscure word *tsefîrah*!). Also notice **v. 24**: where MT says “I will bring the **worst of the nations** (`רָעֵי גוֹיִם`), and they shall possess their houses”, LXX folds the invaders’ plunder into **v. 21** (“into the hands of strangers ... and to the **pests of the earth** [`λοιμοῖς τῆς γῆς`] for a spoil”)!",
+  "exhibits": [
+    {
+      "id": "ezek7_day_of_end",
+      "type": "table",
+      "title": "Ezekiel 7 — The Anatomy of the Day of the End",
+      "subtitle": "How Ezekiel 7’s 586 BC judgment vocabulary becomes the direct template of 1 Thessalonians 5 and Revelation 6.",
+      "verses": [
+        2,
+        15,
+        21,
+        25
+      ],
+      "columns": [
+        "Ezekiel 7 Warning",
+        "586 BC Crisis",
+        "NT Day-of-the-Lord Echo"
+      ],
+      "rows": [
+        [
+          "vv. 2, 10 (Four Corners)",
+          "End arriving on all four corners of the land",
+          "Matt 24:14, 31; Rev 7:1 (four winds/corners)"
+        ],
+        [
+          "vv. 15, 19 (Sword/Famine/Gold)",
+          "Sword outside, famine & pestilence inside; silver cast out",
+          "Rev 6:8 (sword/famine/Death) & Jas 5:3; Zeph 1:18"
+        ],
+        [
+          "vv. 21–24 (Plunderers)",
+          "Worst of nations seizing homes & defiling Temple",
+          "Hab 1:6; Isa 10:5–7; Luke 21:24"
+        ],
+        [
+          "vv. 25–26 (No Peace)",
+          "Seeking peace in vain; prophet, priest & king silenced",
+          "Jer 6:14; 1 Thess 5:3; Amos 8:11–12"
+        ]
+      ]
+    }
+  ]
+}

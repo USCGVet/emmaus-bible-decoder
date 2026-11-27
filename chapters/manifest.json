@@ -232,6 +232,17 @@
       "subtitle": "Plagues 5, 6, and 7 (livestock pestilence, furnace-ash boils, and fire-laced hail) reveal th"
     },
     {
+      "id": "leviticus_23",
+      "file": "chapters/leviticus_23.json",
+      "book": "Leviticus",
+      "chapter": 23,
+      "testament": "OT",
+      "section": "Law of Moses",
+      "label": "Leviticus 23",
+      "lxxLabel": "",
+      "subtitle": "The Seven Appointed Feasts (`מוֹעֲדִים`) of YHWH — God’s Prophetic Redemption Calendar From "
+    },
+    {
       "id": "numbers_24",
       "file": "chapters/numbers_24.json",
       "book": "Numbers",
@@ -252,6 +263,17 @@
       "label": "Deuteronomy 2",
       "lxxLabel": "LXX 2",
       "subtitle": "God’s Sovereign Borders for Edom, Moab & Ammon, the 40-Year Wilderness Testing (Jesus’s 40 D"
+    },
+    {
+      "id": "deuteronomy_30",
+      "file": "chapters/deuteronomy_30.json",
+      "book": "Deuteronomy",
+      "chapter": 30,
+      "testament": "OT",
+      "section": "Law of Moses",
+      "label": "Deuteronomy 30",
+      "lxxLabel": "",
+      "subtitle": "End-Time Worldwide Regathering, Heart Circumcision & Paul’s Incarnation/Resurrection Gospel "
     },
     {
       "id": "deuteronomy_32",
@@ -474,6 +496,17 @@
       "subtitle": "A prophetic lament of the afflicted Messiah and exiled Zion: locking Zion’s restoration expl"
     },
     {
+      "id": "psalm_107",
+      "file": "chapters/psalm_107.json",
+      "book": "Psalm",
+      "chapter": 107,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 107",
+      "lxxLabel": "LXX 106",
+      "subtitle": "Book V Opener — Fourfold Cry-and-Rescue Litany, The Storm-Stilling Deity Lock & Messiah’s He"
+    },
+    {
       "id": "psalm_109",
       "file": "chapters/psalm_109.json",
       "book": "Psalm",
@@ -483,6 +516,17 @@
       "label": "Psalm 109",
       "lxxLabel": "LXX 108",
       "subtitle": "The Judas Iscariot Courtroom Psalm (LXX Psalm 108) — “Let the Devil [διάβολος] Stand at His "
+    },
+    {
+      "id": "proverbs_8",
+      "file": "chapters/proverbs_8.json",
+      "book": "Proverbs",
+      "chapter": 8,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Proverbs 8",
+      "lxxLabel": "",
+      "subtitle": "Lady Wisdom’s Street-Corner Call, Sovereign Rule Over Kings & The Pre-Incarnate Christologic"
     },
     {
       "id": "isaiah_1",
@@ -1211,6 +1255,17 @@
       "subtitle": "The Grand Finale of Isaiah — Heaven Is My Throne (Acts 7:49!), the Man-Child & a Nation Born"
     },
     {
+      "id": "jeremiah_2",
+      "file": "chapters/jeremiah_2.json",
+      "book": "Jeremiah",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 2",
+      "lxxLabel": "",
+      "subtitle": "Israel’s Honeymoon Devotion, The Fountain of Living Water Forsaken & Broken Cisterns — Remem"
+    },
+    {
       "id": "jeremiah_3",
       "file": "chapters/jeremiah_3.json",
       "book": "Jeremiah",
@@ -1310,6 +1365,28 @@
       "subtitle": "The Celibate Prophet’s Living Sign (vv. 1–9), the Four Sore Judgments Mirroring Revelation 6"
     },
     {
+      "id": "jeremiah_17",
+      "file": "chapters/jeremiah_17.json",
+      "book": "Jeremiah",
+      "chapter": 17,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 17",
+      "lxxLabel": "",
+      "subtitle": "Two Trees (Desert Shrub vs. River-Rooted Oak), The Heart-Searching Lord, Written in the Dust"
+    },
+    {
+      "id": "jeremiah_23",
+      "file": "chapters/jeremiah_23.json",
+      "book": "Jeremiah",
+      "chapter": 23,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 23",
+      "lxxLabel": "",
+      "subtitle": "Woe to Scattering Shepherds, The Righteous Branch (`YHWH Our Righteousness`), False “Peace” "
+    },
+    {
       "id": "jeremiah_25",
       "file": "chapters/jeremiah_25.json",
       "book": "Jeremiah",
@@ -1398,6 +1475,17 @@
       "subtitle": "Eating the Honey-Sweet Scroll (Exact Blueprint of Revelation 10:8–10!), Sent to the Entire “"
     },
     {
+      "id": "ezekiel_4",
+      "file": "chapters/ezekiel_4.json",
+      "book": "Ezekiel",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 4",
+      "lxxLabel": "",
+      "subtitle": "The Clay-Brick Siege Model, The Blockbuster 430-vs.-190 Day MT/LXX Chronology Delta & The 3r"
+    },
+    {
       "id": "ezekiel_5",
       "file": "chapters/ezekiel_5.json",
       "book": "Ezekiel",
@@ -1407,6 +1495,17 @@
       "label": "Ezekiel 5",
       "lxxLabel": "LXX 5",
       "subtitle": "Ezekiel’s Shaved-Hair Sign-Act, the Stunning MT (Thirds) vs. LXX (Fourths!) Delta Mirroring "
+    },
+    {
+      "id": "ezekiel_7",
+      "file": "chapters/ezekiel_7.json",
+      "book": "Ezekiel",
+      "chapter": 7,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 7",
+      "lxxLabel": "",
+      "subtitle": "“An End Is Come on the Four Corners of the Land!” — Day of the Lord Near, Silver & Gold Cast"
     },
     {
       "id": "ezekiel_8",
@@ -1484,6 +1583,17 @@
       "label": "Ezekiel 23",
       "lxxLabel": "LXX 23",
       "subtitle": "The Two Unfaithful Sisters — Oholah (“Her Own Tent” = Samaria) & Oholibah (“My Tent Is in He"
+    },
+    {
+      "id": "ezekiel_26",
+      "file": "chapters/ezekiel_26.json",
+      "book": "Ezekiel",
+      "chapter": 26,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 26",
+      "lxxLabel": "",
+      "subtitle": "The Fall of Tyre (`Sor`) — Gloating Over Crushed Jerusalem, Multi-Wave History From Nebuchad"
     },
     {
       "id": "ezekiel_34",
@@ -1706,6 +1816,17 @@
       "subtitle": "Michael Arises, Old Greek vs. MT Resurrection Tiers, & The Final Nested Clocks: Great Tribul"
     },
     {
+      "id": "hosea_5",
+      "file": "chapters/hosea_5.json",
+      "book": "Hosea",
+      "chapter": 5,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 5",
+      "lxxLabel": "",
+      "subtitle": "The Withdrawn Presence, The Benjaminite Trumpet Alarm, False Alliance With Assyria & The Gre"
+    },
+    {
       "id": "hosea_6",
       "file": "chapters/hosea_6.json",
       "book": "Hosea",
@@ -1726,6 +1847,17 @@
       "label": "Hosea 10",
       "lxxLabel": "LXX 10",
       "subtitle": "The Luxuriant Vine of Multiplied Altars (vv. 1–2), “We Have No King” & Broken Oaths (vv. 3–4"
+    },
+    {
+      "id": "hosea_11",
+      "file": "chapters/hosea_11.json",
+      "book": "Hosea",
+      "chapter": 11,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 11",
+      "lxxLabel": "",
+      "subtitle": "The Heartbeat of God’s Irrevocable Love — “Out of Egypt I Called My Son” (`Matt 2:15` MT vs."
     },
     {
       "id": "hosea_13",
@@ -1805,6 +1937,17 @@
       "subtitle": "The Judgment of Edom’s Eagle & The Two-House Flame: Yahweh drags down Edom’s proud eagle nes"
     },
     {
+      "id": "jonah_2",
+      "file": "chapters/jonah_2.json",
+      "book": "Jonah",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jonah 2",
+      "lxxLabel": "",
+      "subtitle": "The Sign of Jonah — Three Days & Three Nights in the Belly of the Great Fish (`LXX v. 1` = K"
+    },
+    {
       "id": "micah_7",
       "file": "chapters/micah_7.json",
       "book": "Micah",
@@ -1814,6 +1957,17 @@
       "label": "Micah 7",
       "lxxLabel": "LXX 7",
       "subtitle": "The Godly Vanished From the Earth (v. 2 → Isa 57:1; Rev 6:4!), Jesus’s Verbatim Quote of Hou"
+    },
+    {
+      "id": "nahum_1",
+      "file": "chapters/nahum_1.json",
+      "book": "Nahum",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Nahum 1",
+      "lxxLabel": "",
+      "subtitle": "The Jealous Avenger & The Stronghold of the Trusting — Opening Acrostic Hymn on Nineveh’s Do"
     },
     {
       "id": "habakkuk_1",
@@ -1880,6 +2034,17 @@
       "label": "Zephaniah 3",
       "lxxLabel": "LXX 3",
       "subtitle": "The Book of Zephaniah Complete (3/3) — Woe to the Rebellious City (vv. 1–7 → Ezek 22:26–27!)"
+    },
+    {
+      "id": "haggai_1",
+      "file": "chapters/haggai_1.json",
+      "book": "Haggai",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Haggai 1",
+      "lxxLabel": "",
+      "subtitle": "“Consider Your Ways!” — Zerubbabel & Joshua [LXX `Jesus`!], Wages in a Bag Full of Holes, Re"
     },
     {
       "id": "zechariah_1",
@@ -2058,6 +2223,17 @@
       "subtitle": "NT Decoder Key — The Sermon on the Mount (Greater Moses on the Mountain!): Opening His Kingd"
     },
     {
+      "id": "matthew_11",
+      "file": "chapters/matthew_11.json",
+      "book": "Matthew",
+      "chapter": 11,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Matthew 11",
+      "lxxLabel": "GNT",
+      "subtitle": "Isaiah’s Messianic Credentials for Imprisoned John, Malachi’s Elijah Herald, The Deuteronomy"
+    },
+    {
       "id": "matthew_24",
       "file": "chapters/matthew_24.json",
       "book": "Matthew",
@@ -2067,6 +2243,50 @@
       "label": "Matthew 24",
       "lxxLabel": "GNT",
       "subtitle": "NT Master Key — The Olivet Discourse Blueprint: Sitting on the Mount of Olives (Ezek 11:23; "
+    },
+    {
+      "id": "matthew_27",
+      "file": "chapters/matthew_27.json",
+      "book": "Matthew",
+      "chapter": 27,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Matthew 27",
+      "lxxLabel": "GNT",
+      "subtitle": "Golgotha, The Thirty Pieces of Silver, The Psalm 22 Cross Cry (`Eli / Elijah`) & The Torn Te"
+    },
+    {
+      "id": "mark_1",
+      "file": "chapters/mark_1.json",
+      "book": "Mark",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 1",
+      "lxxLabel": "GNT",
+      "subtitle": "The Gospel’s Opening Trumpet — Malachi 3:1 + Isaiah 40:3 (“Prepare the Way of YHWH!”), Trans"
+    },
+    {
+      "id": "mark_14",
+      "file": "chapters/mark_14.json",
+      "book": "Mark",
+      "chapter": 14,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 14",
+      "lxxLabel": "GNT",
+      "subtitle": "Bethany Burial Anointing, The New Covenant Cup, Zechariah 13:7’s Struck Shepherd & The Supre"
+    },
+    {
+      "id": "luke_1",
+      "file": "chapters/luke_1.json",
+      "book": "Luke",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 1",
+      "lxxLabel": "GNT",
+      "subtitle": "The Historical Prologue to Theophilus, Gabriel’s Twin Annunciations, Mary’s Magnificat & Zec"
     },
     {
       "id": "luke_4",
@@ -2135,6 +2355,17 @@
       "subtitle": "Water (Work & Mosaic Law) Transformed Into Wine (Finished Work, Rest & New Covenant Joy): On"
     },
     {
+      "id": "john_3",
+      "file": "chapters/john_3.json",
+      "book": "John",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Born From Above (`ἄνωθεν`), Moses’s Bronze Serpent & God’s Only-Begotten Gift to the World —"
+    },
+    {
       "id": "john_4",
       "file": "chapters/john_4.json",
       "book": "John",
@@ -2166,6 +2397,17 @@
       "label": "John 6",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Feeding the 5,000, Walking on the Sea as YHWH Alone (Job 9:8; Ps 107:28–30!"
+    },
+    {
+      "id": "john_10",
+      "file": "chapters/john_10.json",
+      "book": "John",
+      "chapter": 10,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 10",
+      "lxxLabel": "GNT",
+      "subtitle": "The Good Shepherd of Ezekiel 34, “Other Sheep” Welded Into ONE Flock, Hanukkah’s “I and My F"
     },
     {
       "id": "john_12",
@@ -2267,6 +2509,17 @@
       "subtitle": "The Jerusalem Council — Salvation by Grace Alone Without Moses’s Yoke (vv. 10–11 → Ezek 20:2"
     },
     {
+      "id": "acts_26",
+      "file": "chapters/acts_26.json",
+      "book": "Acts",
+      "chapter": 26,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Acts 26",
+      "lxxLabel": "GNT",
+      "subtitle": "Paul’s Royal Defense Before King Agrippa — “Our Twelve Tribes,” Kicking Against the Ox-Goads"
+    },
+    {
       "id": "romans_2",
       "file": "chapters/romans_2.json",
       "book": "Romans",
@@ -2322,6 +2575,28 @@
       "subtitle": "The “Joseph Christian” Charter & Anti-Replacement Firewall: Paul slams the door on supersess"
     },
     {
+      "id": "romans_13",
+      "file": "chapters/romans_13.json",
+      "book": "Romans",
+      "chapter": 13,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 13",
+      "lxxLabel": "GNT",
+      "subtitle": "God-Ordained Civil Authority, The Debt of Love Fulfilling Torah & Putting On the Armor of Li"
+    },
+    {
+      "id": "romans_15",
+      "file": "chapters/romans_15.json",
+      "book": "Romans",
+      "chapter": 15,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 15",
+      "lxxLabel": "GNT",
+      "subtitle": "The Emmaus Charter for the Old Testament (`v. 4`), The Fourfold OT Symphony Uniting Jew & Ge"
+    },
+    {
       "id": "1_corinthians_3",
       "file": "chapters/1_corinthians_3.json",
       "book": "1 Corinthians",
@@ -2366,6 +2641,28 @@
       "subtitle": "NT Decoder Key — The Resurrection Manifesto: Earliest Apostolic Creed (“According to the Scr"
     },
     {
+      "id": "2_corinthians_6",
+      "file": "chapters/2_corinthians_6.json",
+      "book": "2 Corinthians",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 6",
+      "lxxLabel": "GNT",
+      "subtitle": "“Behold, Now Is the Day of Salvation!” — Verbatim LXX Isaiah 49:8, Apostolic Paradoxes & The"
+    },
+    {
+      "id": "2_corinthians_12",
+      "file": "chapters/2_corinthians_12.json",
+      "book": "2 Corinthians",
+      "chapter": 12,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 12",
+      "lxxLabel": "GNT",
+      "subtitle": "Caught Up (`Harpazo`) to the Third Heaven & Paradise, “My Grace Is Sufficient for Thee” & Pa"
+    },
+    {
       "id": "galatians_3",
       "file": "chapters/galatians_3.json",
       "book": "Galatians",
@@ -2375,6 +2672,17 @@
       "label": "Galatians 3",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Six Interlocking OT Quotations Proving Justification by Faith Alone: Gospel"
+    },
+    {
+      "id": "galatians_6",
+      "file": "chapters/galatians_6.json",
+      "book": "Galatians",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Galatians 6",
+      "lxxLabel": "GNT",
+      "subtitle": "The Law of Christ, Sowing & Reaping, Boasting Only in the Cross & “The Israel of God” — Gent"
     },
     {
       "id": "ephesians_1",
@@ -2575,6 +2883,39 @@
       "subtitle": "The Word Running Swiftly, Honest Labor Over Idleness & Paul’s Handwritten Signature Token — "
     },
     {
+      "id": "1_timothy_5",
+      "file": "chapters/1_timothy_5.json",
+      "book": "1 Timothy",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Timothy 5",
+      "lxxLabel": "GNT",
+      "subtitle": "The Church as Covenant Family, Honoring True Widows, Household Provision & Paul Quoting Luke"
+    },
+    {
+      "id": "hebrews_1",
+      "file": "chapters/hebrews_1.json",
+      "book": "Hebrews",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 1",
+      "lxxLabel": "GNT",
+      "subtitle": "The Supreme Seven-Quote Deity Catena — God Speaking in His Son, Angels Commanded to Worship "
+    },
+    {
+      "id": "hebrews_2",
+      "file": "chapters/hebrews_2.json",
+      "book": "Hebrews",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 2",
+      "lxxLabel": "GNT",
+      "subtitle": "The Incarnate Son Crowning Psalm 8, Singing Praise Inside His Church (`Ps 22:22`), Unashamed"
+    },
+    {
       "id": "hebrews_4",
       "file": "chapters/hebrews_4.json",
       "book": "Hebrews",
@@ -2617,6 +2958,17 @@
       "label": "Hebrews 11",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — The Hall of Faith Built Entirely on Septuagint Torah & Prophets: Defining f"
+    },
+    {
+      "id": "hebrews_13",
+      "file": "chapters/hebrews_13.json",
+      "book": "Hebrews",
+      "chapter": 13,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 13",
+      "lxxLabel": "GNT",
+      "subtitle": "Entertaining Angels Unawares, Jesus Suffering “Outside the Gate” (`Lev 16:27`), The Blood of"
     },
     {
       "id": "james_1",
@@ -2727,6 +3079,39 @@
       "label": "1 Peter 5",
       "lxxLabel": "GNT",
       "subtitle": "The Book of 1 Peter Complete (5/5) — Shepherding Without Domination Until the Chief Shepherd"
+    },
+    {
+      "id": "2_peter_2",
+      "file": "chapters/2_peter_2.json",
+      "book": "2 Peter",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Peter 2",
+      "lxxLabel": "GNT",
+      "subtitle": "False Teachers Denying the Master Who Bought Them, Genesis 6 Watchers in Tartarus, Righteous"
+    },
+    {
+      "id": "1_john_3",
+      "file": "chapters/1_john_3.json",
+      "book": "1 John",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 John 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Lavished Otherworldly Love, Seeing Christ Face-to-Face (`Job 19:25–27`), Destroying the Devi"
+    },
+    {
+      "id": "jude_1",
+      "file": "chapters/jude_1.json",
+      "book": "Jude",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Jude 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Contending for the Faith Once Delivered, Genesis 6 Watchers, Michael’s Zechariah 3:2 Rebuke,"
     },
     {
       "id": "revelation_1",
