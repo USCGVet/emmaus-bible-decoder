@@ -16,9 +16,9 @@ A zero-dependency, text-driven Bible study reader and lexical decoder comparing 
 ---
 
 ## Current Codex Footprint
-- **138 Decoded Chapters** (**125 OT** in Brenton LXX · **13 NT** in KJV — **ENTIRE BOOK OF ISAIAH COMPLETE: 66 / 66!**)
-- **759 High-Signal Highlights** (**1,518** translated MT/LXX/GNT language boxes)
-- **330 Inline LXX Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
+- **149 Decoded Chapters** (**136 OT** in Brenton LXX · **13 NT** in KJV — **Complete Books: Isaiah `66/66`, Zechariah `14/14`, Obadiah `1/1`**)
+- **803 High-Signal Highlights** (**1,606** translated MT/LXX/GNT language boxes)
+- **358 Inline LXX Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
 - **1,958 Integrated Study Notes** & **4-Color Personal Highlights** across the full 66-book canon
 - **Two Curated Reading Themes:** **Vigil** (dark candlelight) & **Parchment** (daylight manuscript)
 

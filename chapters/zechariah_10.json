@@ -1,0 +1,180 @@
+{
+  "book": "Zechariah",
+  "chapter": 10,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Asking for the Latter Rain (James 5:7!), Sheep Without a Shepherd (Matt 9:36!), Messiah as Cornerstone, Tent-Peg & Battle-Bow Out of Judah (MT v. 4!), Saving BOTH Judah and the House of Joseph (v. 6!) & the Second Exodus Through the Narrow Sea (v. 11!): Turning from lying idols and false diviners who left Israel wandering “like sheep afflicted because there was no shepherd” (vv. 1–2 → echoed directly by Jesus in Matthew 9:36!), God pledges to visit His flock Judah Himself—raising out of Judah the Cornerstone, the Tent-Peg, the Battle-Bow, and every Ruler (MT v. 4!), saving BOTH “the House of Judah” AND “the House of Joseph” as if He had never cast them off (v. 6 → Ezek 37:19; Rom 11:26!), whistling for His sown remnant across the nations until not even one is left behind (vv. 8–10), and smiting the sea’s waves into a Second Exodus highway (v. 11 → Isa 11:15)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Ask ye of the Lord rain in season, the early and the latter: the Lord has given bright signs, and will give them abundant rain, to every one grass in the field.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the early and the latter:",
+          "greek": "πρώιμον καὶ ὄψιμον",
+          "tag": "NT Link",
+          "tip": "Exact Greek pair echoed in James 5:7 ('waiting for the early and latter rain') and Hosea 6:3!"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "For the speakers have uttered grievous things, and the diviners [have ] [seen] false visions, and they have spoken false dreams, they have given vain comfort: therefore have they fallen away like sheep, and been afflicted, because there was no healing.",
+      "highlights": [
+        {
+          "phrase": "therefore have they fallen away like sheep, and been afflicted, because there was no healing.",
+          "type": "lxx_bridge",
+          "preview": "MT “TROUBLED BECAUSE THERE WAS NO SHEPHERD” → Direct OT source of Jesus’ compassion in Matthew 9:36 (“fainted, and were scattered abroad, as sheep having no shepherd”) — right before God punishes wicked shepherds in v. 3!",
+          "hebrew": "עַל־כֵּן נָסְעוּ כְמוֹ־צֹאן יַעֲנוּ כִּי־אֵין רֹעֶה (“Therefore the people wander like sheep; they are afflicted for lack of a shepherd”)",
+          "lxx_greek": "διὰ τοῦτο ἐξηράνθησαν ὡς πρόβατα καὶ ἐκακώθησαν, διότι οὐκ ἦν ἴασις (“Therefore they were withered/driven away like sheep and afflicted, because there was no healing”)",
+          "nt_key": "Matthew 9:36; Mark 6:34; Ezekiel 34:5–11; John 10:11",
+          "note": "Notice the tiny Hebrew letter-shift behind LXX: MT reads רֹעֶה (ro’eh, “shepherd,” directly echoed by Jesus in Matt 9:36 & Mark 6:34!), whereas LXX read a similar root as “healing” (ἴασις)—and in v. 3 God vows to judge false shepherds and personally visit His flock Judah!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "zech10_judah_joseph"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Mine anger was kindled against the shepherds, and I will visit the lambs; and the Lord God Almighty shall visit his flock, the house of Juda, and he shall make them as his goodly horse in war.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And from him he looked, and from him he set [the battle in order], and from him [came] the bow in anger, [and] from him shall come forth every oppressor together.",
+      "highlights": [
+        {
+          "phrase": "And from him he looked, and from him he set [the battle in order], and from him [came] the bow in anger,",
+          "type": "lxx_bridge",
+          "preview": "MT FOURFOLD MESSIANIC ORACLE OUT OF JUDAH! → “Out of him [Judah] comes the CORNERSTONE (Ps 118:22; Isa 28:16), the TENT-PEG (Isa 22:23), the BATTLE-BOW (Rev 6:2; 19:11) & every RULER!” — All four unite in Jesus, Lion of Judah!",
+          "hebrew": "מִמֶּנּוּ פִנָּה מִמֶּנּוּ יָתֵד מִמֶּנּוּ קֶשֶׁת מִלְחָמָה מִמֶּנּוּ יֵצֵא כָל־נוֹגֵשׂ יַחְדָּו (“From him shall come the cornerstone [pinnah], from him the tent peg [yated], from him the battle bow, from him every ruler—all of them together!”)",
+          "lxx_greek": "καὶ ἐξ αὐτοῦ ἐπέβλεψεν, καὶ ἐξ αὐτοῦ ἔταξεν, καὶ ἐξ αὐτοῦ τόξον ἐν θυμῷ (“And from him he looked, and from him he arranged, and from him came a bow in anger”)",
+          "nt_key": "Ephesians 2:20; 1 Peter 2:6–7; Isaiah 22:23; Isaiah 28:16; Genesis 49:10",
+          "note": "Check MT’s four dazzling titles emerging from Judah! (1) Cornerstone (פִנָּה — Ps 118:22; Eph 2:20!), (2) Sure Tent-Peg (יָתֵד — Eliakim’s Messianic peg in Isa 22:23!), (3) Battle-Bow (conquering King!), and (4) Supreme Ruler (Gen 49:10 Shiloh!). Every single one finds its complete fulfillment in Jesus of the tribe of Judah!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "zech10_judah_joseph"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "from him he set [the battle in order]",
+          "greek": "ἐξ αὐτοῦ ἔταξεν",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads four Messianic nouns out of Judah: 'Cornerstone, Tent-Peg, Battle-Bow, every Ruler' — all fulfilled in Christ!"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And they shall be as warriors treading clay in the ways in war; and they shall set the battle in array, because the Lord is with them, and the riders on horses shall be put to shame.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And I will strengthen the house of Juda, and save the house of Joseph, and I will settle them; because I have loved them: and they shall be as [if] I had not cast them off: for I am the Lord their God, and I will hear them.",
+      "highlights": [
+        {
+          "phrase": "And I will strengthen the house of Juda, and save the house of Joseph, and I will settle them; because I have loved them: and they shall be as [if] I had not cast them off:",
+          "type": "legal_covenant",
+          "preview": "BOTH JUDAH AND JOSEPH RESTORED “AS THOUGH I HAD NOT CAST THEM OFF”! → Ironclad Joseph-Charter pillar echoing Ezekiel 37:19 (Two Sticks reunited), Romans 11:1–2 (“Hath God cast away His people? God forbid!”) & Hosea 2:23!",
+          "hebrew": "וְגִבַּרְתִּי אֶת־בֵּית יְהוּדָה וְאֶת־בֵּית יוֹסֵף אוֹשִׁיעַ וְהוֹשְׁבוֹתִים כִּי רִחַמְתִּים וְהָיוּ כַּאֲשֶׁר לֹא־זְנַחְתִּים (“I will strengthen the house of Judah, and I will save the house of Joseph; I will bring them back because I have compassion on them, and they shall be as though I had not rejected them”)",
+          "lxx_greek": "καὶ κατισχύσω τὸν οἶκον Ιουδα καὶ τὸν οἶκον Ιωσηφ σώσω καὶ κατοικιῶ αὐτούς, ὅτι ἠγάπησα αὐτούς· καὶ ἔσονται ὃν τρόπον οὐκ ἀπεστρεψάμην αὐτούς (“And I will strengthen the house of Judah and save the house of Joseph and settle them, because I loved them; and they shall be as though I had not turned away from them”)",
+          "nt_key": "Romans 11:1–2, 26–29; Ezekiel 37:16–22; Hosea 1:11; Isaiah 11:13",
+          "note": "Notice the breathtaking breadth of God’s mercy across vv. 6–10! Not just Judah—the lost northern “House of Joseph” (Ephraim, v. 7) too is “sown among the peoples” (v. 9 — Hebrew אֶזְרָעֵם, literally planted like seed across the nations!) so that in far countries they remember the Lord and return home until “not even one of them is left behind” (LXX v. 10)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "zech10_judah_joseph"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And they shall be as the warriors of Ephraim, and their heart shall rejoice as with wine: and their children also shall see [it], and be glad; and their heart shall rejoice in the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "I will make a sign to them, and gather them in; for I will redeem them, and they shall be multiplied according to their number before.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And I will sow them among the people; and they that are afar off shall remember me: they shall nourish their children, and they shall return.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And I will bring them again from the land of Egypt, and I will gather them in from among the Assyrians; and I will bring them into the land of Galaad and to Libanus; and there shall not even one of them be left behind.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And they shall pass through a narrow sea, they shall smite the waves in the sea, and all the deep places of the rivers shall be dried up: and all the pride of the Assyrians shall be taken away, and the sceptre of Egypt shall be removed.",
+      "highlights": [
+        {
+          "phrase": "And they shall pass through a narrow sea, they shall smite the waves in the sea, and all the deep places of the rivers shall be dried up:",
+          "type": "typology_clock",
+          "preview": "SECOND EXODUS THROUGH THE SEA OF AFFLICTION & DRIED RIVERS! → Twin of Isaiah 11:15–16 & Revelation 16:12 — God splits the sea of trouble and humbles both Assyria and Egypt as His people walk home strong in His Name (v. 12)!",
+          "hebrew": "וְעָבַר בַּיָּם צָרָה וְהִכָּה בַיָּם גַּלִּים וְהֹבִישׁוּ כֹּל מְצוּלוֹת יְאֹר (“He shall pass through the sea of troubles and strike down the waves of the sea, and all the depths of the Nile shall be dried up”)",
+          "lxx_greek": "καὶ διελεύσονται ἐν θαλάσσῃ στενῇ καὶ πατάξουσιν ἐν θαλάσσῃ κύματα, καὶ ξηρανθήσεται πάντα τὰ βάθη ποταμῶν (“And they shall pass through a narrow sea and strike waves in the sea, and all the depths of the rivers shall be dried up”)",
+          "nt_key": "Isaiah 11:15–16; Exodus 14:21–22; Revelation 16:12",
+          "note": "In Hebrew, יָם צָרָה means both “the sea of distress/affliction” AND “a narrow strait of sea” (LXX)! Just as Israel passed through the Red Sea and Jordan dry-shod, God brings His whole reunited family through end-time tribulation safely home—walking in the strength of the Lord’s Name (v. 12)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "zech10_judah_joseph"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And I will strengthen them in the Lord their God; and they shall boast in his name, saith the Lord.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 10,
+  "lxx_structural_note": "MT 10 = LXX 10 (exact 12-verse alignment). Look closely at v. 4—a classic MT Messianic gem smoothed over in LXX! MT proclaims FOUR royal titles springing straight out of Judah: “From him shall come the CORNERSTONE [פִנָּה], from him the TENT-PEG [יָתֵד, Isa 22:23!], from him the BATTLE-BOW [קֶשֶׁת], from him every Ruler together!” LXX read the verbal roots differently (“from him he looked, from him he set in order...”), making MT/LXX comparison especially rewarding here!",
+  "exhibits": [
+    {
+      "id": "zech10_judah_joseph",
+      "type": "table",
+      "title": "Zechariah 10 — The Fourfold Messiah & Reunited Judah + Joseph",
+      "subtitle": "How Zechariah 10 connects Matthew 9:36, Isaiah 11 & 22, and Romans 11.",
+      "verses": [
+        2,
+        4,
+        6,
+        11
+      ],
+      "columns": [
+        "Verse",
+        "Promise",
+        "Canonical Fulfillment"
+      ],
+      "rows": [
+        [
+          "vv. 1–3",
+          "Latter rain; sheep afflicted with no shepherd → God visits Judah",
+          "James 5:7; Jesus’ compassion (Matt 9:36); Good Shepherd (John 10:11)"
+        ],
+        [
+          "v. 4 (MT)",
+          "Out of Judah: Cornerstone, Tent-Peg, Battle-Bow & Ruler",
+          "Christ (Eph 2:20; Isa 22:23; Gen 49:10; Rev 19:11)"
+        ],
+        [
+          "vv. 6–11",
+          "BOTH Judah & Joseph saved “as though never cast off” via 2nd Exodus",
+          "Ezekiel 37:19; Isaiah 11:15–16; Romans 11:1–2, 26"
+        ]
+      ]
+    }
+  ]
+}

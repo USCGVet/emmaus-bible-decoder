@@ -1,9 +1,10 @@
 # EMMAUS — Bible Decoder · Codex Build Tracker
 
-**Current Progress:** **138 / 1,189 Chapters Decoded** (OT: 125 / 929 in Brenton LXX · NT: 13 / 260 in KJV)  
+**Current Progress:** **149 / 1,189 Chapters Decoded** (OT: 136 / 929 in Brenton LXX · NT: 13 / 260 in KJV)  
 **Integrated Study Archive (`notes/my_notes.json` & `notes/my_highlights.json`):** **100% OF ALL 66 BOOKS / 1,189 CHAPTERS** — **1,958 Study Notes** & **13,380 Highlighted Verse-Versions / 46,606 Merged Color Segments** across 970 chapters.  
 **Milestones Completed:**
-- **FULL BOOK MILESTONE — THE ENTIRE BOOK OF ISAIAH (Isaiah 1–66 · 185+ Personal Notes Integrated):** **COMPLETE (66 / 66 — First Complete Major Prophet in EMMAUS!)**
+- **FULL BOOK MILESTONE — THE ENTIRE BOOK OF ISAIAH (Isaiah 1–66 · 185+ Personal Notes Integrated):** **COMPLETE (66 / 66)**
+- **FULL BOOK MILESTONE — THE ENTIRE BOOK OF ZECHARIAH (Zechariah 1–14 · 40+ Personal Notes Integrated):** **COMPLETE (14 / 14 — All 8 Night Visions, 30 Pieces of Silver, Pierced One & Mount of Olives!)**
 - **Milestone 1 (`lens.md` Core Anchor Spine — OT & NT):** **COMPLETE (25 / 25)** + **Annotated Chapters (+2: Ezekiel 34, John 1)**
 - **Wave 2 (Genesis Opening Arc — Primeval History, Creation → Babel):** **COMPLETE (11 / 11 — Genesis 1–11)**
 - **Wave 3 Core Pillars (Patriarchs & Covenant Mechanics):** **COMPLETE (6 / 6 — Genesis 12, 14, 15, 22, 28, 49)**
@@ -14,6 +15,23 @@
 - **Personal Notes Priority Wave 2 (Next Top 5 Heaviest-Noted Chapters — 73 Notes):** **COMPLETE (5 / 5 — Matthew 24, Revelation 18, Jeremiah 6, Isaiah 10, Revelation 6)**
 
 **Ethos:** Solo chapter-by-chapter analysis (no auto-generated filler, strict 4–10 high-signal cap, exact MT/LXX/DSS verification, mandatory English translations under every Hebrew & Greek Decoder box).
+
+---
+
+## Book of Zechariah Complete: Zechariah 1–14 (14 / 14 Chapters · 11 Newly Decoded + Zech 1, 12, 13)
+- [x] **Zechariah 1** (`chapters/zechariah_1.json`) — *Previously decoded* — 70-year indignation, *"a little angry, they combined for evil"* (`v. 15` Joseph Charter anchor)
+- [x] **Zechariah 2** (`chapters/zechariah_2.json`) — **LXX `+4` verse shift (17v)!** Four Horns & Smiths (`LXX vv. 1–4` = KJV `1:18–21`), Measuring Line & Wall of Fire (`LXX vv. 5–9`), **LXX `v. 10` *"I will GATHER you from the four winds"* (`Matt 24:31`)** & flee Babylon (`Rev 18:4`), *"apple of His eye"* & YHWH sending YHWH to tabernacle in Zion (`LXX vv. 12–16` → `Rev 21:3`; ONLY OT *"Holy Land"*)
+- [x] **Zechariah 3** (`chapters/zechariah_3.json`) — High Priest *"Jesus"* (`Ἰησοῦς`) accused by Satan → **`v. 2` verbatim `Jude 9, 23`**, imputed priestly robe (`ποδήρη`, `v. 4` → `Rev 1:13`), **LXX *"Dayspring [Ἀνατολή]"* (`v. 8` → `Luke 1:78`)**, **Seven-Eyed Stone (`v. 9` → `Rev 5:6`) removing iniquity IN ONE DAY**
+- [x] **Zechariah 4** (`chapters/zechariah_4.json`) — Golden Lampstand & Two Olive Trees, *"Not by might, nor by power, but by My Spirit"* (`v. 6`), Capstone of Grace (`v. 7`), **Seven Eyes roaming earth (`v. 10` → `Rev 5:6`)**, **Two Anointed Ones (`vv. 3, 14` → verbatim `Rev 11:4` Two Witnesses!)**
+- [x] **Zechariah 5** (`chapters/zechariah_5.json`) — **MT 30×15 ft Flying Scroll vs. LXX Flying Sickle (`vv. 1–4` → `Rev 14:14–19`)**, Woman *"Lawlessness"* (`ἡ ἀνομία`) sealed under lead in commercial Ephah & flown on unclean stork wings to build a house in Shinar/Babylon (`vv. 7–11` → `Rev 17–18`)
+- [x] **Zechariah 6** (`chapters/zechariah_6.json`) — **Four Colored Chariots & Four Winds (`vv. 1–8` → `Rev 6:1–8; 7:1`)**, crowning High Priest *"Jesus"* (`v. 11`), *"Behold the Man, The Branch"* (`v. 12` → `John 19:5`), **MT *"Priest upon His throne"* (`v. 13` → Melchizedek `Ps 110:4; Heb 7`)**, *"those far off"* building God’s House (`v. 15` → `Eph 2:13–22`)
+- [x] **Zechariah 7** (`chapters/zechariah_7.json`) — 70-year 5th & 7th month mourning fasts exposed (`vv. 5–6`), weightier matters (`vv. 9–10` → `Matt 23:23`), MT diamond-hard hearts resisting words sent *"by His Spirit"* (`v. 12` → `Acts 7:51; 2 Pet 1:21`)
+- [x] **Zechariah 8** (`chapters/zechariah_8.json`) — Shekinah returning to Zion (`v. 3`), East & West gathering (`vv. 7–8` → `Matt 8:11`), **verbatim LXX `v. 16` (`Eph 4:25`)**, all 4 exile fasts turned into feasts (`v. 19`), **10 Gentiles grabbing the *tzitzit* hem (`κρασπέδου`) of a Jew (`v. 23` → `Matt 9:20; John 4:22`)**
+- [x] **Zechariah 9** (`chapters/zechariah_9.json`) — Alexander’s 332 BC march sparing Jerusalem (`vv. 1–8`), **Palm Sunday Humble King on donkey’s colt (`v. 9` → `Matt 21:5; John 12:15`)** + 2nd Advent disarmament (`v. 10`), *"blood of thy covenant"* (`v. 11` → `Matt 26:28; Heb 13:20`), Maccabees vs. Greece (`v. 13`)
+- [x] **Zechariah 10** (`chapters/zechariah_10.json`) — Early & latter rain (`v. 1` → `Jas 5:7`), sheep without shepherd (`v. 2` → `Matt 9:36`), **MT `v. 4` Cornerstone / Tent-Peg / Battle-Bow / Ruler out of Judah**, BOTH Judah & Joseph saved *"as if never cast off"* (`v. 6` → `Rom 11:1–2`) via 2nd Exodus (`v. 11`)
+- [x] **Zechariah 11** (`chapters/zechariah_11.json`) — Lebanon/Temple doors fire (`v. 1`, Talmud *Yoma 39b* 70 AD omen!), **30 pieces of silver cast to the Potter [LXX: foundry] in God’s House (`vv. 12–13` → `Matt 26:15; 27:3–10`)**, broken Favor & Union staffs (`vv. 10, 14`), **Worthless Idol Shepherd / Antichrist struck in arm & right eye (`vv. 15–17` → `John 5:43; Ezek 34; Rev 13:12`)**
+- [x] **Zechariah 12–13** (`chapters/zechariah_12.json`, `chapters/zechariah_13.json`) — *Previously decoded* — *"Look on Me whom they pierced"* (`12:10`), Struck Shepherd & 1/3 refined remnant (`13:7–9`)
+- [x] **Zechariah 14** (`chapters/zechariah_14.json`) — Armageddon siege (`vv. 1–2`), **Messiah’s feet splitting Mount of Olives (`v. 4` → `Acts 1:11–12`)**, **verbatim `v. 5` *"YHWH my God comes with ALL THE SAINTS"* (`1 Thess 3:13; Jude 14`)**, living waters to both seas & no more curse (`vv. 8–11` → `Rev 22:1–3`), melting flesh (`v. 12`), **Millennial Feast of Tabernacles for surviving nations (`vv. 16–19`)**, *"Holiness to the Lord"* on horse bells & pots (`vv. 20–21` → `John 2:16`)
 
 ---
 

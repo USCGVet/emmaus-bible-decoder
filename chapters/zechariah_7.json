@@ -1,0 +1,176 @@
+{
+  "book": "Zechariah",
+  "chapter": 7,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The 70-Year Fast-Day Question, Self-Centered Rituals vs. Covenant Mercy & the Diamond-Hard Heart That Brought Exile: Two years after the night visions (518 BC), a delegation arrives at the rebuilding Temple asking whether Judah should keep weeping on the 5th-month anniversary of Solomon’s Temple burning (9th of Av, vv. 1–3). God cuts straight past calendar rituals to expose the heart: “When you fasted in the 5th and 7th months these seventy years, did you really fast UNTO ME?” (vv. 5–6 → Matt 6:16–18!). Echoing Isaiah 58 and Micah 6:8, God reminds them what the earlier prophets actually demanded—true justice, compassion, and defending widows, orphans, strangers, and the poor (vv. 9–10)—explaining that exile struck ONLY because their fathers shrugged their shoulders and turned their hearts “as hard as an adamant stone [diamond]” against the Spirit’s words (vv. 11–14)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass in the fourth year of Darius the king, [that] the word of the Lord came to Zacharias on the fourth [day] of the ninth month, which is Chaseleu.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Sarasar and Arbeseer the king and his men sent to Bæthel, and [that] to propitiate the Lord,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "speaking to the priests that were in the house of the Lord Almighty, and to the prophets, saying, The holy offering has come in hither in the fifth month, as it has done already many years.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the word of the Lord of hosts came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Speak to the whole people of the land, and to the priests, saying, Though ye fasted or lamented in the fifth or seventh [months] (yea, behold, these seventy years) have ye at all fasted to me?",
+      "highlights": [
+        {
+          "phrase": "Though ye fasted or lamented in the fifth or seventh [months] (yea, behold, these seventy years) have ye at all fasted to me?",
+          "type": "legal_covenant",
+          "preview": "SELF-CENTERED RELIGIOUS MOURNING EXPOSED (vv. 5–6) → After 70 years of grieving 586 BC’s 5th-month Temple fire & 7th-month Gedaliah tragedy, God asks: “Was your fasting for ME—or just self-pity?” (Isa 58:3–6; Matt 6:16)!",
+          "hebrew": "כִּי־צַמְתֶּם וְסָפוֹד בַּחֲמִישִׁי וּבַשְּׁבִיעִי וְזֶה שִׁבְעִים שָׁנָה הֲצוֹם צַמְתֻּנִי אָנִי (“When you fasted and mourned in the fifth month and in the seventh, for these seventy years, was it for Me that you fasted?”)",
+          "lxx_greek": "Ἐὰν νηστεύσητε ἢ κόψησθε ἐν ταῖς πέμπταις ἢ ἐν ταῖς ἑβδόμαις, καὶ ἰδοὺ ἑβδομήκοντα ἔτη μὴ νηστείαν νενηστεύκατέ μοι; (“When you fasted or mourned in the fifth or seventh months—behold, these seventy years—did you really fast a fast to Me?”)",
+          "nt_key": "Matthew 6:16–18; Isaiah 58:3–7; 2 Kings 25:8–9, 25; Zechariah 8:19",
+          "note": "Notice the exact 70-year calendar marker! Solomon’s Temple burned in the 5th month of 586 BC; here in late 518 BC (just two years before the Second Temple’s dedication in 516 BC = 70 full years!), God diagnoses why human ritual never substitutes for repentance: people wept over their lost buildings without weeping over the sins that burned them down!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "zech7_fast_vs_mercy"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And if ye eat or drink, do ye not eat and drink for yourselves?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Are not these the words which the Lord spoke by the former prophets, when Jerusalem was inhabited and in prosperity, and her cities round about her, and the hill country and the low country was inhabited?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the word of the Lord came to Zacharias, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Thus saith the Lord Almighty; Judge righteous judgment, and deal mercifully and compassionately every one with his brother:",
+      "highlights": [
+        {
+          "phrase": "Judge righteous judgment, and deal mercifully and compassionately every one with his brother:",
+          "type": "legal_covenant",
+          "preview": "THE WEIGHTIER MATTERS OF THE LAW (vv. 9–10 → MATT 23:23; MICAH 6:8; JAMES 1:27)! → Honest justice, mercy, and shielding widows, orphans, strangers, and the poor — not empty calendar fasts!",
+          "hebrew": "מִשְׁפַּט אֱמֶת שְׁפֹטוּ וְחֶסֶד וְרַחֲמִים עֲשׂוּ אִישׁ אֶת־אָחִיו (“Render true judgments, show kindness [chesed] and mercy to one another”)",
+          "lxx_greek": "Κρίμα δίκαιον κρίνατε καὶ ἔλεος καὶ οἰκτιρμὸν ποιεῖτε ἕκαστος πρὸς τὸν ἀδελφὸν αὐτοῦ (“Judge righteous judgment, and show mercy and compassion each toward his brother”)",
+          "nt_key": "Matthew 23:23; Micah 6:8; James 1:27; Isaiah 58:6–7",
+          "note": "Compare Zechariah 7:9–10 with Jesus’ famous rebuke in Matthew 23:23 (“weightier matters of the law: judgment, mercy, and faith”)! Even guarding our thoughts against plotting harm against a neighbor (v. 10b) reflects God’s heart far more than outward religious austerity!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "zech7_fast_vs_mercy"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "and oppress not the widow, or the fatherless, or the stranger, or the poor; and let not one of you remember in his heart the injury of his brother.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But they refused to attend, and madly turned their back, and made their ears heavy, so that they should not hear.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And they made their heart disobedient, so as not to hearken to my law, and the words which the Lord Almighty sent forth by his Spirit by the former prophets: so there was great wrath from the Lord Almighty.",
+      "highlights": [
+        {
+          "phrase": "And they made their heart disobedient, so as not to hearken to my law, and the words which the Lord Almighty sent forth by his Spirit by the former prophets:",
+          "type": "lxx_bridge",
+          "preview": "MT “MADE THEIR HEARTS AS AN ADAMANT STONE [DIAMOND]” + INSPIRATION BY THE HOLY SPIRIT! → Directly proves OT prophets spoke “by His Spirit” (2 Pet 1:21; Acts 7:51 “stiffnecked... ye do always resist the Holy Ghost”)!",
+          "hebrew": "וְלִבָּם שָׂמוּ שָׁמִיר מִשְּׁמוֹעַ אֶת־הַתּוֹרָה וְאֶת־הַדְּבָרִים אֲשֶׁר שָׁלַח יְהוָה צְבָאוֹת בְּרוּחוֹ בְּיַד הַנְּבִיאִים הָרִאשֹׁנִים (“They made their hearts diamond-hard [shamir] lest they should hear the law and the words that YHWH of hosts had sent by His Spirit through the former prophets”)",
+          "lxx_greek": "καὶ τὴν καρδίαν αὐτῶν ἔταξαν ἀπειθῆ τοῦ μὴ εἰσακούειν τοῦ νόμου μου καὶ τοὺς λόγους, οὓς ἐξαπέστειλεν κύριος παντοκράτωρ ἐν πνεύματι αὐτοῦ ἐν χερσὶν τῶν προφητῶν τῶν ἔμπροσθεν (“And they set their heart disobedient so as not to hear My law and the words which the Lord Almighty sent forth by His Spirit through the hands of the former prophets”)",
+          "nt_key": "Acts 7:51; 2 Peter 1:21; Ezekiel 11:19; Hebrews 3:7–8",
+          "note": "Look at TWO theological locks in this single verse: (1) Scripture explicitly teaches verbal Spirit-inspiration of the OT (“words sent by His Spirit through the prophets,” matching 2 Pet 1:21!); and (2) exile did NOT happen because God was harsh—it happened because people deliberately hardened their hearts into diamond-stone (explaining WHY Ezekiel 11:19 & 36:26 must replace “the heart of stone” with “a heart of flesh”)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "zech7_fast_vs_mercy"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "made their heart disobedient",
+          "greek": "τὴν καρδίαν αὐτῶν ἔταξαν ἀπειθῆ",
+          "tag": "Hebrew Root",
+          "tip": "MT uses shamir ('adamant/diamond-hard stone') — echoing Ezekiel 3:9 and explaining why God must swap out Israel's 'heart of stone' (Ezek 36:26)!"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And it shall come to pass, [that] as he spoke, and they hearkened not, so they shall cry, and I will not hearken, saith the Lord Almighty.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And I will cast them out among all the nations, whom they know not; and the land behind them shall be made utterly destitute of any going through or returning: yea they have made the choice land a desolation.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the choice land a desolation.",
+          "greek": "γῆν ἐκλεκτὴν εἰς ἀφανισμόν",
+          "tag": "Covenant",
+          "tip": "Hebrew eretz chemdah ('pleasant/desirable land') — yet right in the next chapter (8:1–19) God vows to reverse every fast of exile into feasts of joy!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 7,
+  "lxx_structural_note": "MT 7 = LXX 7 (exact 14-verse alignment). Look at v. 12: MT uses the striking mineral metaphor שָׁמִיר (shamir, “diamond / flint-hard adamant”)—“they made their heart like adamant stone”—which LXX interprets plainly as “a disobedient heart” (καρδίαν ἀπειθῆ); and note v. 5’s two commemorative fasts—the 5th month (Temple burned, 2 Kgs 25:8–9) and 7th month (Governor Gedaliah assassinated, 2 Kgs 25:25)—which God transforms into feasts of joy in Chapter 8:19!",
+  "exhibits": [
+    {
+      "id": "zech7_fast_vs_mercy",
+      "type": "table",
+      "title": "Zechariah 7 — Empty Calendar Fasts vs. Spirit-Led Obedience",
+      "subtitle": "How Zechariah 7 diagnoses the root cause of the 70-year exile before Chapter 8 unveils God’s reversal.",
+      "verses": [
+        5,
+        9,
+        12
+      ],
+      "columns": [
+        "Verse",
+        "God’s Diagnosis",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "vv. 5–6",
+          "70 years of 5th & 7th month mourning — “Did you fast to ME?”",
+          "Theatrical fasting rebuked (Matt 6:16–18; Isa 58:3–6)"
+        ],
+        [
+          "vv. 9–10",
+          "True justice, mercy, and shielding widows, orphans & strangers",
+          "Weightier matters of the Law (Matt 23:23; James 1:27)"
+        ],
+        [
+          "vv. 11–14",
+          "Adamant-hard hearts resisting words sent “by His Spirit” → exile",
+          "Resisting the Holy Spirit (Acts 7:51); OT inspiration (2 Pet 1:21)"
+        ]
+      ]
+    }
+  ]
+}
