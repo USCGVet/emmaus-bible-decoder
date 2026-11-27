@@ -1,0 +1,267 @@
+{
+  "book": "Jeremiah",
+  "chapter": 8,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Lying Pen of the Scribes, the Barren Fig & Vine, LXX Omission of MT vv. 10b–12, Warhorses Snorting From Dan (Irenaeus *Adv. Haer.* 5.30.2!), “The Harvest Is Past & We Are Not Saved” & “Is There No Balm in Gilead?”: Jeremiah exposes a nation locked in perpetual apostasy (v. 5 — your note links 2 Thess 2:3’s great falling away!), smarter migrating storks and swallows knowing their appointed seasons while Israel ignores YHWH’s judgments (v. 7 → Luke 19:44!), and religious experts boasting “the Law is with us” even while “the false pen of the scribes has made it into a lie” (v. 8 → Matt 23!). After LXX omits MT’s repeated Jer 6:13–15 “Peace, peace / could not blush” lines (vv. 11–12), judgment strikes the fruitless vine and fig tree (v. 13 → Matt 21:19!), warhorses thunder out of northern Dan followed by uncharmable serpents (vv. 16–17 — cited by Irenaeus linking Gen 49:17, 1 Thess 5:3 & Rev 7’s omission of Dan!), the agonizing cry rises “the harvest is past, and we are not saved” (v. 20), and Jeremiah weeps “Is there no balm in Gilead?” (v. 22) as LXX 8:23 (= KJV 9:1) opens his fountain of tears!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "At that time, saith the Lord, they shall bring out the bones of the kings of Juda, and the bones of his princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Jerusalem, out of their graves;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and they shall spread them out to the sun, and the moon, and to all the stars, and to all the host of heaven, which they have loved, and which they have served, and after which they have walked, and to which they have held, and which they have worshipped; they shall not be mourned for, neither shall they be buried; but they shall be for an example on the face of the earth,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "because they chose death rather than life, even to all the remnant that are left of that family, in every place whither I shall drive them out.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For thus saith the Lord, Shall not he that falls arise? or he that turns away, shall he not turn back again?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Wherefore has this my people turned away with a shameless revolting, and strengthened themselves in their wilfulness, and refused to return?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "turned away with a shameless revolting,",
+          "greek": "ἀπέστρεψεν ... ἀποστροφὴν ἀναιδῆ",
+          "tag": "NT Link",
+          "tip": "Perpetual apostasy/falling away — directly echoed in Paul's warning of the end-time apostasia (ἀποστασία, 2 Thess 2:3)!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Hearken, I pray you, and hear: will they not speak thus, There is no man that repents of his wickedness, saying, What have I done? the runner has failed from his course, as a tired horse in his neighing.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Yea, the stork in the heaven knows her time, [also] the turtle-dove and wild swallow; the sparrows observe the times of their coming in; but this my people knows not the judgments of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "How will ye say, We are wise, and the law of the Lord is with us? In vain have the scribes used a false pen.",
+      "highlights": [
+        {
+          "phrase": "How will ye say, We are wise, and the law of the Lord is with us? In vain have the scribes used a false pen.",
+          "type": "lxx_bridge",
+          "preview": "INDICTMENT OF CORRUPT SCRIBAL TRADITION — “THE LYING PEN OF THE SCRIBES”! → Possession of Scripture never substitutes for obedience to God’s Word (v. 9): just as Jesus later rebuked scribes who nullified God’s command by human tradition (Mark 7:8–13; Matt 23), Jeremiah exposes self-flattering legalists who twist Torah to justify sin!",
+          "hebrew": "אֵיכָה תֹאמְרוּ חֲכָמִים אֲנַחְנוּ וְתוֹרַת יְהוָה אִתָּנוּ אָכֵן הִנֵּה לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר סֹפְרִים (“How can you say, We are wise and the Torah of YHWH is with us? Surely behold, into falsehood has the lying pen of the scribes turned it”)",
+          "lxx_greek": "πῶς ἐρεῖτε ὅτι Σοφοί ἐσμεν ἡμεῖς, καὶ νόμος κυρίου μεθ᾽ ἡμῶν ἐστιν; εἰς μάτην ἐγενήθη σχοῖνος ψευδὴς γραμματεῦσιν (“How will you say, We are wise and the law of the Lord is with us? In vain has a false pen/line been made by scribes”)",
+          "nt_key": "Mark 7:7–13; Matthew 23:13–36; Romans 2:17–24; 2 Corinthians 3:6",
+          "note": "Notice Jeremiah does NOT claim God’s Law itself is corrupted—he denounces religious scribes who turn Torah into a self-serving cover for deceit and idolatry (v. 9: “they have rejected the word of the LORD; what wisdom is in them?”)! Compare v. 7 right above it: even migratory storks, doves, and swallows recognize God’s appointed seasons (מוֹעֲדֶיהָ), while proud scholars miss their day of visitation (Luke 12:56; 19:44)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "jer8_dan_harvest_gilead"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "The wise men are ashamed, and alarmed, and taken; because they have rejected the word of the Lord; what wisdom is there in them?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Therefore will I give their wives to others, and their fields to [new] inheritors; and they shall gather their fruits, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "There are no grapes on the vines, and there are no figs on the fig-trees, and the leaves have fallen off.",
+      "highlights": [
+        {
+          "phrase": "There are no grapes on the vines, and there are no figs on the fig-trees, and the leaves have fallen off.",
+          "type": "prophetic_link",
+          "preview": "BARREN VINE & FIG TREE — DIRECT OT BACKDROP FOR JESUS CURSING THE LEAFY FIG TREE (MATT 21:19; MARK 11:13)! → Notice MT adds an extra closing clause LXX omits (“and what I gave them shall pass away from them” — flagged in your study note as God withdrawing covenant blessings & spiritual gifts from persistent unrepentance)!",
+          "hebrew": "אֵין עֲנָבִים בַּגֶּפֶן וְאֵין תְּאֵנִים בַּתְּאֵנָה וְהֶעָלֶה נָבֵל וָאֶתֵּן לָהֶם יַעַבְרוּם (“There are no grapes on the vine and no figs on the fig-tree, and the leaf is withered; and what I gave them shall pass away from them”)",
+          "lxx_greek": "οὐκ ἔστιν σταφυλὴ ἐν ταῖς ἀμπέλοις, καὶ οὐκ ἔστιν σῦκα ἐν ταῖς συκαῖς, καὶ τὰ φύλλα κατερρύηκεν (“There are no grapes on the vines, and there are no figs on the fig-trees, and the leaves have fallen off”)",
+          "nt_key": "Matthew 21:19; Mark 11:13–14; Luke 13:6–9; Isaiah 5:2–7; Hosea 9:10",
+          "note": "When Jesus walked up to the barren fig tree outside Jerusalem right before cleansing the Temple (Mark 11:12–17 — quoting Jer 7:11 “den of robbers”!), He was visibly enacting Jeremiah 8:13! And notice MT’s closing phrase (וָאֶתֵּן לָהֶם יַעַבְרוּם — “the things I gave them shall pass away from them”): covenant privileges neglected are lifted until repentance returns (compare Rom 11:21–23)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer8_dan_harvest_gilead"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Why do we sit still? assemble yourselves, and let us enter into the strong cities, and let us be cast out there: for God has cast us out, and made us drink water of gall, because we have sinned before him.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "We assembled for peace, but there was no prosperity; for a time of healing, but behold anxiety.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "We shall hear the neighing of his swift horses out of Dan: the whole land quaked at the sound of the neighing of his horses; and he shall come, and devour the land and the fulness of it; the city, and them that dwell in it.",
+      "highlights": [
+        {
+          "phrase": "We shall hear the neighing of his swift horses out of Dan: the whole land quaked at the sound of the neighing of his horses; and he shall come, and devour the land and the fulness of it; the city, and them that dwell in it.",
+          "type": "prophetic_link",
+          "preview": "HORSES SNORTING FROM DAN + SERPENTS IN v. 17 — IRENAEUS’S FAMOUS ANTICHRIST-FROM-DAN WITNESS (*ADV. HAER.* 5.30.2)! → Historically, Babylon’s armies entered northern Israel through Dan (Jer 4:15); patristically, your notes preserve Irenaeus’s famous link joining Jer 8:16–17, Gen 49:17 [Dan the serpent], 1 Thess 5:3 [“Peace & safety”], and Dan’s omission from the 144,000 in Revelation 7!",
+          "hebrew": "מִדָּן נִשְׁמַע נַחְרַת סוּסָיו מִקּוֹל מִצְהֲלוֹת אַבִּירָיו רָעֲשָׁה כָּל־הָאָרֶץ (“From Dan is heard the snorting of his horses; at the sound of the neighing of his stallions the whole land quakes”)",
+          "lxx_greek": "ἐκ Δαν ἀκουσόμεθα φωνὴν ὀξύτητος ἵππων αὐτοῦ, ἀπὸ φωνῆς χρεμετισμοῦ ἱππασίας ἵππων αὐτοῦ ἐσείσθη πᾶσα ἡ γῆ (“From Dan we shall hear the sound of the swiftness of his horses; at the sound of the neighing of his galloping horses all the earth shook”)",
+          "nt_key": "Genesis 49:16–17; Deuteronomy 33:22; Jeremiah 4:15; Revelation 7:5–8; 9:1–11",
+          "note": "Your notes preserve the exact 2nd-century quotation from Irenaeus (*Against Heresies* 5.30.2), who read Jeremiah 8:16’s “out of Dan” (following Jer 6:14 / 8:11’s “Peace, peace!”) alongside Genesis 49:17’s viper-tribe and Revelation 7’s omission of Dan from the 144,000! We hold BOTH levels cleanly: historically Babylon swept south past Dan into Judah in 586 BC, while Irenaeus’s Dan-origin Antichrist reading stands as one of early Christianity’s oldest prophetic hypotheses (Open Study — remember Dan still receives a restored gate in Ezek 48:1, 32!).",
+          "confidence": "working_echo",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer8_dan_harvest_gilead"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "For, behold, I send forth against you deadly serpents, which cannot be charmed, and they shall bite you",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "deadly serpents, which cannot be charmed, and they shall bite you",
+          "greek": "ὄφεις θανατοῦντας, οἷς οὐκ ἔστιν ἐπᾷσαι, καὶ δήξονται ὑμᾶς",
+          "tag": "OT/NT Link",
+          "tip": "Paired directly with Dan in v. 16 (echoing Gen 49:17's viper-tribe!) and Num 21:6's fiery serpents — foreshadowing the untamable stinging torment of Rev 9:3–10!"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "mortally with the pain of your distressed heart.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Behold, [there is] a sound of the cry of the daughter of my people from a land afar off: Is not the Lord in Sion? is there not a king there? because they have provoked me with their graven [images], and with strange vanities.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "The summer is gone, the harvest is past, and we are not saved.",
+      "highlights": [
+        {
+          "phrase": "The summer is gone, the harvest is past, and we are not saved.",
+          "type": "prophetic_link",
+          "preview": "ONE OF THE MOST HAUNTING VERSES IN SCRIPTURE — MISSED SEASON OF RESCUE! → Judah waited for Egyptian allies all summer until harvest ended and Babylon closed the siege-ring; prophetically, your note connects this directly to those left behind after the harvest who realize too late that safety cannot be found in fortified human cities (v. 14)!",
+          "hebrew": "עָבַר קָצִיר כָּלָה קָיִץ וַאֲנַחְנוּ לוֹא נוֹשָׁעְנוּ (“Harvest has passed, summer has ended, and we have not been saved”)",
+          "lxx_greek": "διῆλθεν θέρος, παρῆλθεν ἄμητος, καὶ ἡμεῖς οὐ διεσώθημεν (“Summer has passed through, harvest has gone by, and we were not brought safely through”)",
+          "nt_key": "Matthew 13:39; 25:10–12; Luke 13:25; Revelation 14:15; 2 Corinthians 6:2",
+          "note": "Look at the devastating reversal in v. 20: the exact Hebrew verb נוֹשָׁעְנוּ (“saved / delivered” — root *yasha* / *Yeshua*!) returns empty because Judah rejected the day of grace until the harvest door closed (compare Matt 25:10–12’s shut wedding door and 2 Cor 6:2’s “Now is the day of salvation”)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer8_dan_harvest_gilead"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "For the breach of the daughter of my people I have been saddened: in my perplexity pangs have seized upon me as of a woman in travail.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And is there no balm in Galaad, or is there no physician there? why has not the healing of the daughter of my people taken place?",
+      "highlights": [
+        {
+          "phrase": "And is there no balm in Galaad, or is there no physician there? why has not the healing of the daughter of my people taken place?",
+          "type": "lxx_bridge",
+          "preview": "“IS THERE NO BALM IN GILEAD? NO PHYSICIAN THERE?” — POINTING STRAIGHT TO CHRIST THE GREAT PHYSICIAN! → Gilead’s famous medicinal resin (Gen 37:25) abounded right across the Jordan, so Israel’s fatal wound was NEVER a shortage of healing grace—only refusal to come to the Physician (Mark 2:17; Isa 53:5; Mal 4:2)!",
+          "hebrew": "הַצֳרִי אֵין בְּגִלְעָד אִם־רֹפֵא אֵין שָׁם כִּי מַדּוּעַ לֹא עָלְתָה אֲרֻכַת בַּת־עַמִּי (“Is there no balm in Gilead? Is there no physician there? Why then has the healing of the daughter of My people not come up?”)",
+          "lxx_greek": "μὴ ῥητίνη οὐκ ἔστιν ἐν Γαλααδ, ἢ ἰατρὸς οὐκ ἔστιν ἐκεῖ; διὰ τί οὐκ ἀνέβη ἴασις θυγατρὸς λαοῦ μου (“Is there no resin/balm in Gilead, or is there no physician there? Why has healing not risen up for the daughter of my people?”)",
+          "nt_key": "Genesis 37:25; Exodus 15:26; Isaiah 53:5; Mark 2:17; 1 Peter 2:24",
+          "note": "Jeremiah’s heartbreak explodes straight into v. 23 (= KJV 9:1): “Who will give water to my head, and a fountain of tears to my eyes?” Notice the Joseph Christian posture of the true prophet: Jeremiah NEVER gloats over Judah’s coming disaster—he weeps day and night for his people while pointing to YHWH-Rapha (Exod 15:26), the Physician whose stripes alone heal the breach (Isa 53:5; Mark 2:17)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "jer8_dan_harvest_gilead"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "Who will give water to my head, and a fountain of tears to my eyes? then would I weep for this my people day and night, [even] for the slain of the daughter of my people.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Who will give water to my head, and a fountain of tears to my eyes?",
+          "greek": "Τίς δώσει τῇ κεφαλῇ μου ὕδωρ καὶ τοῖς ὀφθαλμοῖς μου πηγὴν δακρύων",
+          "tag": "LXX ⇄ KJV",
+          "tip": "Both MT and LXX close chapter 8 here (8:23), whereas KJV prints this famous 'Weeping Prophet' cry as Jeremiah 9:1 (compare Jesus weeping over Jerusalem in Luke 19:41)!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 8,
+  "lxx_structural_note": "TWO MAJOR STRUCTURAL DELTAS IN JEREMIAH 8: (1) Brenton’s Septuagint omits MT 8:10b–12 (“Peace, peace... could they blush?” — Hebrew idiom linking Adam/adom) because those exact verses already appear in Jeremiah 6:13–15 (matching DSS 4QJer^b’s shorter Hebrew text!). (2) Both MT and LXX place “Who will give water to my head, and a fountain of tears” at Jeremiah 8:23 (whereas KJV shifts it to Jeremiah 9:1, causing a -1 verse offset throughout chapter 9!).",
+  "exhibits": [
+    {
+      "id": "jer8_dan_harvest_gilead",
+      "type": "table",
+      "title": "Jeremiah 8 — Scribal Deceit, Dan’s Warhorses & The Missed Harvest",
+      "subtitle": "Key textual deltas (MT/LXX/4QJer^b), patristic witness (Irenaeus), and Gospel links across Jeremiah 8.",
+      "verses": [
+        8,
+        13,
+        16,
+        20,
+        22
+      ],
+      "columns": [
+        "Jeremiah 8 Passage",
+        "Core Warning / Textual Feature",
+        "NT / Patristic Bridge"
+      ],
+      "rows": [
+        [
+          "vv. 7–9",
+          "Migrating birds know seasons; “false pen of scribes”",
+          "Mark 7:8–13; Matthew 23; Luke 19:44"
+        ],
+        [
+          "vv. 11–12 [LXX omits]",
+          "MT repeats Jer 6:13–15 (“Peace, peace” / blush idiom)",
+          "Matches shorter DSS 4QJer^b; 1 Thess 5:3"
+        ],
+        [
+          "v. 13",
+          "No grapes on vine, no figs on fig-tree (MT: gifts pass)",
+          "Matthew 21:19; Mark 11:13 barren fig tree"
+        ],
+        [
+          "vv. 16–17",
+          "Warhorses snorting from Dan + uncharmable serpents",
+          "Irenaeus *Adv. Haer.* 5.30.2; Gen 49:17; Rev 7"
+        ],
+        [
+          "vv. 20, 22–23",
+          "“Harvest is past”; “Balm in Gilead?”; fountain of tears",
+          "Mark 2:17; Luke 19:41; 2 Cor 6:2"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "book": "Acts",
+  "chapter": 13,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "NT Decoder Key — Paul’s First Missionary Launch & Monumental Synagogue Sermon at Pisidian Antioch: Opening the Gentile mission, the Holy Spirit speaks directly in the first person (“Separate ME Barnabas and Saul for the work whereunto I have called them,” v. 2 — airtight proof of the Spirit’s Personhood and Deity!). After striking sorcerer Bar-Jesus blind on Cyprus (vv. 6–12), Paul steps up in Pisidian Antioch’s synagogue to trace Israel’s Exodus, Judges, and David straight to Jesus (vv. 16–25), proving Messiah’s Resurrection through THREE interlocking LXX Scriptures: Psalm 2:7 (“This day have I begotten Thee,” v. 33!), verbatim LXX Isaiah 55:3 (“the sure mercies of David,” v. 34!), and LXX Psalm 15:10 [16:10] (“not see corruption,” v. 35!). Paul then delivers his first recorded proclamation of total justification by faith (“justified from ALL things, from which ye could not be justified by the Law of Moses,” v. 39!), warns unbelieving scoffers with smoking-gun LXX Habakkuk 1:5 (“Behold, ye DESPISERS, and wonder, and perish!” v. 41!), and cites verbatim LXX Isaiah 49:6 (“I have set thee to be a light of the Gentiles”) as the joyful Gentile harvest erupts (vv. 46–48)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "As they ministered to the Lord, and fasted, the Holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them.",
+      "highlights": [
+        {
+          "phrase": "the Holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them.",
+          "type": "lxx_bridge",
+          "preview": "FIRST-PERSON PROOF OF THE HOLY SPIRIT’S PERSONHOOD & DEITY (“SEPARATE FOR ME... I HAVE CALLED THEM”)! → Your Trinitarian note pairs Acts 13:2 right alongside Acts 5:3–4 (lying to the Holy Spirit = lying to God), John 8:58 & 20:28, Isaiah 44:6, and Revelation 1:8 / 22:13: the Holy Spirit is NOT an impersonal force, but the sovereign divine Person commissioning missionaries!",
+          "hebrew": "εἶπεν τὸ πνεῦμα τὸ ἅγιον, Ἀφορίσατε δή μοι τὸν Βαρναβᾶν καὶ Σαῦλον εἰς τὸ ἔργον ὃ προσκέκλημαι αὐτούς (“The Holy Spirit said, Set apart now for Me Barnabas and Saul for the work to which I have called them”)",
+          "lxx_greek": "LXX Isa 48:16; Isa 6:8–9; Num 8:14: καὶ νῦν κύριος ἀπέστειλέν με καὶ τὸ πνεῦμα αὐτοῦ · ἀφοριεῖς τοὺς Λευίτας ... καὶ ἔσονται ἐμοί (“And now the Lord has sent Me, and His Spirit” · “you shall set apart the Levites and they shall be Mine”)",
+          "nt_key": "Acts 5:3–4; 20:28; Isaiah 48:16; 61:1; 2 Corinthians 13:14; Revelation 22:13",
+          "note": "Look at the Greek verb ἀφορίσατε μοι (“set apart FOR ME”) — echoing Numbers 8:14 where YHWH set apart the Levites FOR HIMSELF! And in v. 4 Luke immediately writes “being sent forth by the Holy Ghost”: the Father, Son, and Spirit act together in perfect unity as one God launching the Gospel to the ends of the earth!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "acts13_pauls_four_lxx_keys"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And when they had fasted and prayed, and laid their hands on them, they sent them away.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "So they, being sent forth by the Holy Ghost, departed unto Seleucia; and from thence they sailed to Cyprus.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And when they were at Salamis, they preached the word of God in the synagogues of the Jews: and they had also John to their minister.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And when they had gone through the isle unto Paphos, they found a certain sorcerer, a false prophet, a Jew, whose name was Bar-jesus:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Which was with the deputy of the country, Sergius Paulus, a prudent man; who called for Barnabas and Saul, and desired to hear the word of God.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But Elymas the sorcerer (for so is his name by interpretation) withstood them, seeking to turn away the deputy from the faith.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Then Saul, (who also is called Paul,) filled with the Holy Ghost, set his eyes on him,",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And said, O full of all subtilty and all mischief, thou child of the devil, thou enemy of all righteousness, wilt thou not cease to pervert the right ways of the Lord?",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And now, behold, the hand of the Lord is upon thee, and thou shalt be blind, not seeing the sun for a season. And immediately there fell on him a mist and a darkness; and he went about seeking some to lead him by the hand.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Then the deputy, when he saw what was done, believed, being astonished at the doctrine of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Now when Paul and his company loosed from Paphos, they came to Perga in Pamphylia: and John departing from them returned to Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But when they departed from Perga, they came to Antioch in Pisidia, and went into the synagogue on the sabbath day, and sat down.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And after the reading of the law and the prophets the rulers of the synagogue sent unto them, saying, Ye men and brethren, if ye have any word of exhortation for the people, say on.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Then Paul stood up, and beckoning with his hand said, Men of Israel, and ye that fear God, give audience.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The God of this people of Israel chose our fathers, and exalted the people when they dwelt as strangers in the land of Egypt, and with an high arm brought he them out of it.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And about the time of forty years suffered he their manners in the wilderness.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And when he had destroyed seven nations in the land of Chanaan, he divided their land to them by lot.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And after that he gave unto them judges about the space of four hundred and fifty years, until Samuel the prophet.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And afterward they desired a king: and God gave unto them Saul the son of Cis, a man of the tribe of Benjamin, by the space of forty years.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And when he had removed him, he raised up unto them David to be their king; to whom also he gave testimony, and said, I have found David the son of Jesse, a man after mine own heart, which shall fulfil all my will.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Of this man’s seed hath God according to his promise raised unto Israel a Saviour, Jesus:",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "When John had first preached before his coming the baptism of repentance to all the people of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And as John fulfilled his course, he said, Whom think ye that I am? I am not he. But, behold, there cometh one after me, whose shoes of his feet I am not worthy to loose.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Men and brethren, children of the stock of Abraham, and whosoever among you feareth God, to you is the word of this salvation sent.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For they that dwell at Jerusalem, and their rulers, because they knew him not, nor yet the voices of the prophets which are read every sabbath day, they have fulfilled them in condemning him.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "nor yet the voices of the prophets which are read every sabbath day, they have fulfilled them in condemning him.",
+          "greek": "καὶ τὰς φωνὰς τῶν προφητῶν τὰς κατὰ πᾶν σάββατον ἀναγινωσκομένας κρίναντες ἐπλήρωσαν",
+          "tag": "OT Link",
+          "tip": "Stunning ironical fulfillment of Isaiah 53:3, Psalm 118:22, and Zechariah 11:12–13 — hearing the Prophets every Sabbath yet unwittingly fulfilling them at the Cross!"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And though they found no cause of death in him, yet desired they Pilate that he should be slain.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And when they had fulfilled all that was written of him, they took him down from the tree, and laid him in a sepulchre.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "But God raised him from the dead:",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And he was seen many days of them which came up with him from Galilee to Jerusalem, who are his witnesses unto the people.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And we declare unto you glad tidings, how that the promise which was made unto the fathers,",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "God hath fulfilled the same unto us their children, in that he hath raised up Jesus again; as it is also written in the second psalm, Thou art my Son, this day have I begotten thee.",
+      "highlights": [
+        {
+          "phrase": "God hath fulfilled the same unto us their children, in that he hath raised up Jesus again; as it is also written in the second psalm, Thou art my Son, this day have I begotten thee.",
+          "type": "lxx_bridge",
+          "preview": "PAUL’S TRIPLE RESURRECTION PROOF (vv. 33–35): PSALM 2:7 + VERBATIM LXX ISAIAH 55:3 (“SURE MERCIES OF DAVID”) + LXX PSALM 15:10 [16:10]! → Your notes catch Paul’s stunning apostolic exegesis: “this day have I begotten Thee” is NOT Christ’s creation (He is eternal, John 1:18!), but His Resurrection-enthronement as immortal Davidic King & High Priest (Rom 1:4; Heb 5:5), sealing Isaiah 55:3’s everlasting covenant forever!",
+          "hebrew": "ἀναστήσας Ἰησοῦν ὡς καὶ ἐν τῷ ψαλμῷ γέγραπται τῷ δευτέρῳ, Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε (“Having raised up Jesus, as also it is written in the second psalm: You are My Son, today I have begotten You”)",
+          "lxx_greek": "LXX Ps 2:7; Isa 55:3; Ps 15:10 [MT 16:10]: Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε · διαθήσομαι ὑμῖν διαθήκην αἰώνιον, τὰ ὅσια Δαυιδ τὰ πιστά · οὐδὲ δώσεις τὸν ὅσιόν σου ἰδεῖν διαφθοράν (“You are My Son, today I have begotten You” · “the faithful holy mercies of David” · “nor give Your Holy One to see decay”)",
+          "nt_key": "Psalm 2:7; 16:10; Isaiah 55:3; Romans 1:4; Hebrews 1:5; 5:5; John 1:18",
+          "note": "Watch the brilliant LXX verbal glue Paul uses to weld Isaiah 55:3 and Psalm 16:10 together! In Greek LXX, BOTH passages share the exact same root word ὅσιος (“holy / faithful mercy”): Isaiah 55:3 promises τὰ ὅσια Δαυιδ τὰ πιστά (“the faithful holy blessings of David”) and Psalm 15:10 promises τὸν ὅσιόν σου (“Your Holy One”) will NEVER see corruption! Because David’s own body decayed (v. 36), ONLY the risen Jesus fulfills both promises!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "acts13_pauls_four_lxx_keys"
+        }
+      ]
+    },
+    {
+      "verse": 34,
+      "text": "And as concerning that he raised him up from the dead, now no more to return to corruption, he said on this wise, I will give you the sure mercies of David.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "I will give you the sure mercies of David.",
+          "greek": "Δώσω ὑμῖν τὰ ὅσια Δαυὶδ τὰ πιστά",
+          "tag": "LXX ⇄ MT",
+          "tip": "Verbatim LXX Isaiah 55:3! Greek ὅσια ('holy faithful mercies') lexically links directly to τὸν ὅσιόν σου ('Your Holy One') in v. 35 (LXX Ps 15:10)!"
+        }
+      ]
+    },
+    {
+      "verse": 35,
+      "text": "Wherefore he saith also in another psalm, Thou shalt not suffer thine Holy One to see corruption.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "For David, after he had served his own generation by the will of God, fell on sleep, and was laid unto his fathers, and saw corruption:",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "But he, whom God raised again, saw no corruption.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Be it known unto you therefore, men and brethren, that through this man is preached unto you the forgiveness of sins:",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And by him all that believe are justified from all things, from which ye could not be justified by the law of Moses.",
+      "highlights": [
+        {
+          "phrase": "And by him all that believe are justified from all things, from which ye could not be justified by the law of Moses.",
+          "type": "lxx_bridge",
+          "preview": "PAUL’S FIRST RECORDED PROCLAMATION OF JUSTIFICATION BY FAITH — “FROM ALL THINGS!” → Directly tied to your James 2:10 note: Moses’s Law could expose sin and shadow forgiveness through repeated animal blood (Heb 10:1–4), yet could NEVER clear a sinner of “ALL things” — ONLY faith in the risen Messiah justifies completely (Rom 3:24–28; Gal 2:16)!",
+          "hebrew": "καὶ ἀπὸ πάντων ὧν οὐκ ἠδυνήθητε ἐν νόμῳ Μωϋσέως δικαιωθῆναι, ἐν τούτῳ πᾶς ὁ πιστεύων δικαιοῦται (“And from all things from which you could not be justified in the Law of Moses, in this One everyone who believes is justified”)",
+          "lxx_greek": "LXX Isa 53:11; Hab 2:4: δικαιῶσαι δίκαιον εὖ δουλεύοντα πολλοῖς, καὶ τὰς ἁμαρτίας αὐτῶν αὐτὸς ἀνοίσει · ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται (“Justify the righteous Servant serving many, and He shall bear their sins” · “the righteous shall live by faith”)",
+          "nt_key": "Romans 3:20–28; 8:3; Galatians 2:16; 3:11; Hebrews 10:1–14; James 2:10",
+          "note": "Here in one electric synagogue sentence is the entire theology of Romans and Galatians in embryo! Notice the sweeping contrast: Moses’s Law had NO sacrifice for high-handed sins (Num 15:30; Ps 51:16), whereas “IN HIM [ἐν τούτῳ] EVERYONE who believes is declared righteous from ALL things”!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "acts13_pauls_four_lxx_keys"
+        }
+      ]
+    },
+    {
+      "verse": 40,
+      "text": "Beware therefore, lest that come upon you, which is spoken of in the prophets;",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "Behold, ye despisers, and wonder, and perish: for I work a work in your days, a work which ye shall in no wise believe, though a man declare it unto you.",
+      "highlights": [
+        {
+          "phrase": "Behold, ye despisers, and wonder, and perish: for I work a work in your days, a work which ye shall in no wise believe, though a man declare it unto you.",
+          "type": "lxx_bridge",
+          "preview": "SMOKING-GUN LXX QUOTATION OF HABAKKUK 1:5! → Where MT reads “Look among the NATIONS [בַּגּוֹיִם] and be amazed,” LXX reads “Look, you DESPISERS [οἱ καταφρονηταί], and marvel, and PERISH [ἀφανίσθητε]” — and Paul quotes LXX Habakkuk 1:5 WORD FOR WORD as a sober warning strictly to unbelieving scoffers (echoing your note on Hab 1:5, 12 & Isa 29:14)!",
+          "hebrew": "Ἴδετε, οἱ καταφρονηταί, καὶ θαυμάσατε καὶ ἀφανίσθητε, ὅτι ἔργον ἐργάζομαι ἐγὼ ἐν ταῖς ἡμέραις ὑμῶν, ἔργον ὃ οὐ μὴ πιστεύσητε ἐάν τις ἐκδιηγῆται ὑμῖν (“Behold, you despisers, and marvel and vanish/perish, for a work I am working in your days, a work which you will by no means believe even if someone declares it to you”)",
+          "lxx_greek": "LXX Hab 1:5 [MT: בַּגּוֹיִם “among nations”]: Ἴδετε, οἱ καταφρονηταί, καὶ ἐπιβλέψατε καὶ θαυμάσατε θαυμάσια καὶ ἀφανίσθητε, διότι ἔργον ἐγὼ ἐργάζομαι ἐν ταῖς ἡμέραις ὑμῶν, ὃ οὐ μὴ πιστεύσητε ἐάν τις ἐκδιηγῆται (“Behold, you despisers, and look and marvel marvelously and vanish, for a work I am working in your days which you will never believe even if someone tells it”)",
+          "nt_key": "Habakkuk 1:5–12; Isaiah 28:14; 29:14; Luke 19:44; 1 Thessalonians 5:9",
+          "note": "Look at why MT and LXX diverged in Habakkuk 1:5: Hebrew consonants בגוים (“among the nations”) look almost identical to בוגדים (“treacherous ones / despisers”) — and BOTH the Septuagint AND the Dead Sea Scrolls Pesher Habakkuk (`1QpHab`!) read “treacherous ones / despisers” (`οἱ καταφρονηταί`), which Paul quotes straight from LXX! As your insightful note observes, Paul aims this prophetic warning directly at unbelieving scoffers—never at those who trust in Christ!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "acts13_pauls_four_lxx_keys"
+        }
+      ]
+    },
+    {
+      "verse": 42,
+      "text": "And when the Jews were gone out of the synagogue, the Gentiles besought that these words might be preached to them the next sabbath.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "Now when the congregation was broken up, many of the Jews and religious proselytes followed Paul and Barnabas: who, speaking to them, persuaded them to continue in the grace of God.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And the next sabbath day came almost the whole city together to hear the word of God.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "But when the Jews saw the multitudes, they were filled with envy, and spake against those things which were spoken by Paul, contradicting and blaspheming.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "For so hath the Lord commanded us, saying, I have set thee to be a light of the Gentiles, that thou shouldest be for salvation unto the ends of the earth.",
+      "highlights": [
+        {
+          "phrase": "For so hath the Lord commanded us, saying, I have set thee to be a light of the Gentiles, that thou shouldest be for salvation unto the ends of the earth.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX ISAIAH 49:6 — GENTILE INCLUSION WAS NEVER PLAN B, BUT GOD’S ANCIENT COMMAND FROM ISAIAH! → First preached to Israel as required (v. 46 → Rom 1:16), then turning to the joyful Gentiles (v. 48) directly obeying Isaiah 42:6 & 49:6’s Servant commission!",
+          "hebrew": "οὕτως γὰρ ἐντέταλται ἡμῖν ὁ κύριος, Τέθεικά σε εἰς φῶς ἐθνῶν τοῦ εἶναί σε εἰς σωτηρίαν ἕως ἐσχάτου τῆς γῆς (“For thus the Lord has commanded us: I have set you for a light of the Gentiles, that you should be for salvation to the end of the earth”)",
+          "lxx_greek": "LXX Isa 49:6; Isa 42:6: ἰδοὺ τέθεικά σε εἰς διαθήκην γένους, εἰς φῶς ἐθνῶν τοῦ εἶναί σε εἰς σωτηρίαν ἕως ἐσχάτου τῆς γῆς (“Behold I have set you as a covenant of a people, as a light of the Gentiles, that you may be for salvation to the end of the earth”)",
+          "nt_key": "Isaiah 42:6; 49:6; Luke 2:32; Acts 1:8; 26:23; Romans 1:16",
+          "note": "Look at Paul’s staggering bold step in v. 47: Isaiah 49:6 was originally spoken by the Father to Messiah the Servant—and Paul applies it directly to HIS OWN apostolic mission (“hath commanded US”), because the Church united to Messiah carries His light to the ends of the earth (Acts 1:8; Matt 5:14) while NEVER cancelling Isaiah 49:6a’s twin promise to “raise up the tribes of Jacob”!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "acts13_pauls_four_lxx_keys"
+        }
+      ]
+    },
+    {
+      "verse": 48,
+      "text": "And when the Gentiles heard this, they were glad, and glorified the word of the Lord: and as many as were ordained to eternal life believed.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "And the word of the Lord was published throughout all the region.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "But the Jews stirred up the devout and honourable women, and the chief men of the city, and raised persecution against Paul and Barnabas, and expelled them out of their coasts.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "But they shook off the dust of their feet against them, and came unto Iconium.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "And the disciples were filled with joy, and with the Holy Ghost.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "acts13_pauls_four_lxx_keys",
+      "type": "table",
+      "title": "Acts 13 — Paul’s Pisidian Antioch Sermon: Five Septuagint Pillars",
+      "subtitle": "How Paul proved Christ’s Resurrection, Justification by Faith, and the Gentile Mission straight from LXX Scripture.",
+      "verses": [
+        2,
+        33,
+        39,
+        41,
+        47
+      ],
+      "columns": [
+        "Acts 13 Verse",
+        "OT Source (LXX)",
+        "Apostolic Proof Built"
+      ],
+      "rows": [
+        [
+          "v. 2",
+          "Numbers 8:14; Isaiah 48:16",
+          "Holy Spirit speaks as divine Person (“Separate for ME”)"
+        ],
+        [
+          "v. 33",
+          "Psalm 2:7 (“Today I have begotten You”)",
+          "Resurrection enthrones Jesus as Davidic Son-King"
+        ],
+        [
+          "vv. 34–35",
+          "LXX Isa 55:3 + LXX Ps 15:10 [16:10]",
+          "Shared Greek root ὅσιος proves Christ never decayed"
+        ],
+        [
+          "v. 41",
+          "LXX Habakkuk 1:5 (+ 1QpHab DSS!)",
+          "“Behold, ye despisers!” — solemn warning to scoffers"
+        ],
+        [
+          "v. 47",
+          "Verbatim LXX Isaiah 49:6",
+          "Gentile harvest fulfills Isaiah’s Servant commission"
+        ]
+      ]
+    }
+  ]
+}

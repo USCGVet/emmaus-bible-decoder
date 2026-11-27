@@ -1,0 +1,382 @@
+{
+  "book": "Acts",
+  "chapter": 10,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "NT Decoder Key — The Gentile Pentecost at Cornelius’s House: A God-Fearing Roman Centurion Who Loved Israel (v. 4 → Luke 7:5!), Peter’s Four-Cornered Sheet Vision Echoing Noah’s Ark (vv. 11–15 → Gen 6:19–21!), “God Is No Respecter of Persons” (v. 34 → Deut 10:17; Jas 2:1!), the Exact 1 Corinthians 15 Gospel Preached by Peter (vv. 39–43!) & the Holy Spirit Falling Directly on Uncircumcised Gentiles (vv. 44–48!): Acts 10 is the hinge turning Israel’s Messiah into the Savior of ALL nations without erasing Israel! Devout centurion Cornelius—who feared God and gave generous alms to the Jewish people (v. 2, mirroring the synagogue-building centurion of Luke 7:5!)—is visited by an angel at the 9th-hour evening sacrifice (v. 3). Simultaneously on Joppa’s rooftop, Peter sees heaven opened and a four-cornered sheet packed with clean and unclean creatures (echoing Noah’s Ark in Gen 6:19–21!), learning “What God hath cleansed, call not thou common” (v. 15 → explicitly decoded in v. 28: “not call ANY MAN common or unclean!”). Entering Cornelius’s home, Peter proclaims “God is no respecter of persons” (v. 34) and delivers the EXACT five-point Gospel Paul later summarizes in 1 Corinthians 15:3–8—Cross, 3rd-day Resurrection, chosen eyewitnesses, coming Judge, and remission of sins witnessed by ALL the Prophets (vv. 39–43 → Luke 24:27!)—until the Spirit interrupts his sermon and falls on the Gentiles just as at Pentecost (vv. 44–47 → Joel 3:1)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "There was a certain man in Caesarea called Cornelius, a centurion of the band called the Italian band,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "A devout man, and one that feared God with all his house, which gave much alms to the people, and prayed to God alway.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "He saw in a vision evidently about the ninth hour of the day an angel of God coming in to him, and saying unto him, Cornelius.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And when he looked on him, he was afraid, and said, What is it, Lord? And he said unto him, Thy prayers and thine alms are come up for a memorial before God.",
+      "highlights": [
+        {
+          "phrase": "Thy prayers and thine alms are come up for a memorial before God.",
+          "type": "lxx_bridge",
+          "preview": "CORNELIUS — THE JOSEPH-CHRISTIAN GENTILE PROTOTYPE (PAIRED WITH LUKE 7:5’S CENTURION)! → Your note connects Cornelius directly to Luke 7:2–5 (“he loveth our nation, and hath built us a synagogue”): God honors a Roman officer whose prayers and generous alms to the Jewish people rise like Leviticus 2:2’s incense “memorial” (μνημόσυνον) — YET even this devout man still needs the Gospel of Jesus to be saved (Acts 11:14)!",
+          "hebrew": "Αἱ προσευχαί σου καὶ αἱ ἐλεημοσύναι σου ἀνέβησαν εἰς μνημόσυνον ἔμπροσθεν τοῦ θεοῦ (“Your prayers and your acts of mercy have ascended for a memorial-offering before God”)",
+          "lxx_greek": "LXX Lev 2:2; Ps 140:2 [MT 141:2]: τὸ μνημόσυνον αὐτῆς ἐπὶ τὸ θυσιαστήριον · κατευθυνθήτω ἡ προσευχή μου ὡς θυμίαμα ἐνώπιόν σου (“Its memorial-portion upon the altar” · “let my prayer rise like incense before You”)",
+          "nt_key": "Luke 7:2–5; Leviticus 2:2; Psalm 141:2; Acts 11:14; Romans 11:17–18",
+          "note": "Look at the priestly Temple noun μνημόσυνον (“memorial offering” — Lev 2:2, 9!) applied to an uncircumcised Roman soldier’s prayers and alms for Israel (v. 2, 22)! Yet notice two vital balances together: (1) blessing Israel genuinely pleases God (Gen 12:3; Luke 7:5), AND (2) good works alone save no one—God STILL sends Peter from Joppa so Cornelius can hear the Cross and Resurrection of Jesus (Acts 11:14)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "acts10_gentile_pentecost"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And now send men to Joppa, and call for one Simon, whose surname is Peter:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "He lodgeth with one Simon a tanner, whose house is by the sea side: he shall tell thee what thou oughtest to do.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And when the angel which spake unto Cornelius was departed, he called two of his household servants, and a devout soldier of them that waited on him continually;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And when he had declared all these things unto them, he sent them to Joppa.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "On the morrow, as they went on their journey, and drew nigh unto the city, Peter went up upon the housetop to pray about the sixth hour:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And he became very hungry, and would have eaten: but while they made ready, he fell into a trance,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And saw heaven opened, and a certain vessel descending unto him, as it had been a great sheet knit at the four corners, and let down to the earth:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Wherein were all manner of fourfooted beasts of the earth, and wild beasts, and creeping things, and fowls of the air.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And there came a voice to him, Rise, Peter; kill, and eat.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But Peter said, Not so, Lord; for I have never eaten any thing that is common or unclean.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the voice spake unto him again the second time, What God hath cleansed, that call not thou common.",
+      "highlights": [
+        {
+          "phrase": "What God hath cleansed, that call not thou common.",
+          "type": "lxx_bridge",
+          "preview": "THE FOUR-CORNERED SHEET (ECHOING NOAH’S ARK IN GEN 6:19–21!) — DECODED EXPLICITLY BY PETER HIMSELF IN v. 28! → Your notes catch the Genesis 6 Ark echo (every fourfooted beast, creeping thing & bird gathered together in one vessel from heaven’s four corners!) — and Peter himself explains its primary target in v. 28: “God hath shewed me that I should not call ANY MAN common or unclean”!",
+          "hebrew": "Ἃ ὁ θεὸς ἐκαθάρισεν σὺ μὴ κοίνου (“What God has cleansed, stop calling common/defiled”)",
+          "lxx_greek": "LXX Lev 11:47; Ezek 4:14; Gen 6:19–20: διαστεῖλαι ἀνὰ μέσον τῶν ἀκαθάρτων καὶ ἀνὰ μέσον τῶν καθαρῶν · ἀπὸ πάντων τῶν κτηνῶν καὶ ἀπὸ πάντων τῶν ἑρπετῶν (“Distinguish between the unclean and the clean” · “of all beasts and all creeping things”)",
+          "nt_key": "Genesis 6:19–21; Leviticus 11:44–47; Mark 7:19; Acts 10:28; 11:9; Ephesians 2:14–19",
+          "note": "Notice the surgical divine timing! While Peter is still puzzling over the sheet vision (repeated 3×, v. 16 — matching Peter’s 3 denials & 3 restorations!), THREE Gentile messengers knock at the front gate (v. 17–19)! The clean/unclean animal boundary of Leviticus 11 had functioned as a temporary pedagogical wall guarding Israel from pagan idolatry until Messiah came (Gal 3:24; Eph 2:14); now Christ’s blood cleanses Gentile hearts by faith (Acts 15:9)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "acts10_gentile_pentecost"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "This was done thrice: and the vessel was received up again into heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Now while Peter doubted in himself what this vision which he had seen should mean, behold, the men which were sent from Cornelius had made enquiry for Simon’s house, and stood before the gate,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And called, and asked whether Simon, which was surnamed Peter, were lodged there.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "While Peter thought on the vision, the Spirit said unto him, Behold, three men seek thee.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Arise therefore, and get thee down, and go with them, doubting nothing: for I have sent them.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Then Peter went down to the men which were sent unto him from Cornelius; and said, Behold, I am he whom ye seek: what is the cause wherefore ye are come?",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And they said, Cornelius the centurion, a just man, and one that feareth God, and of good report among all the nation of the Jews, was warned from God by an holy angel to send for thee into his house, and to hear words of thee.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Then called he them in, and lodged them. And on the morrow Peter went away with them, and certain brethren from Joppa accompanied him.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the morrow after they entered into Caesarea. And Cornelius waited for them, and had called together his kinsmen and near friends.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And as Peter was coming in, Cornelius met him, and fell down at his feet, and worshipped him.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "But Peter took him up, saying, Stand up; I myself also am a man.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And as he talked with him, he went in, and found many that were come together.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And he said unto them, Ye know how that it is an unlawful thing for a man that is a Jew to keep company, or come unto one of another nation; but God hath shewed me that I should not call any man common or unclean.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Therefore came I unto you without gainsaying, as soon as I was sent for: I ask therefore for what intent ye have sent for me?",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And Cornelius said, Four days ago I was fasting until this hour; and at the ninth hour I prayed in my house, and, behold, a man stood before me in bright clothing,",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And said, Cornelius, thy prayer is heard, and thine alms are had in remembrance in the sight of God.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "Send therefore to Joppa, and call hither Simon, whose surname is Peter; he is lodged in the house of one Simon a tanner by the sea side: who, when he cometh, shall speak unto thee.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Immediately therefore I sent to thee; and thou hast well done that thou art come. Now therefore are we all here present before God, to hear all things that are commanded thee of God.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Then Peter opened his mouth, and said, Of a truth I perceive that God is no respecter of persons:",
+      "highlights": [
+        {
+          "phrase": "Of a truth I perceive that God is no respecter of persons:",
+          "type": "lxx_bridge",
+          "preview": "DEUTERONOMY 10:17 & 2 CHRONICLES 19:7 — ECHOED BY PETER (ACTS 10:34; 1 PET 1:17), PAUL (ROM 2:11; EPH 6:9) & JAMES (JAS 2:1, 9)! → Paired with v. 36’s Isaiah 52:7 & 57:19 summary (“The word God sent unto the children of Israel, preaching peace by Jesus Christ: He is Lord of all!”), God’s impartiality opens Israel’s Messiah to every nation without erasing Israel’s foundational calling!",
+          "hebrew": "Ἐπ᾽ ἀληθείας καταλαμβάνομαι ὅτι οὐκ ἔστιν προσωπολήμπτης ὁ θεός (“In truth I comprehend that God is not a receiver-of-faces / show-er of partiality”)",
+          "lxx_greek": "LXX Deut 10:17; 2 Chr 19:7; Isa 52:7: ὃς οὐ θαυμάζει πρόσωπον · οὐκ ἔστιν μετὰ κυρίου ... θαυμάσαι πρόσωπον · εὐαγγελιζομένου ἀκοὴν εἰρήνης (“Who does not admire a face” · “there is no partiality with the Lord” · “preaching glad tidings of peace”)",
+          "nt_key": "Deuteronomy 10:17; 2 Chronicles 19:7; Romans 2:11; James 2:1, 9; 1 Peter 1:17",
+          "note": "Check the Greek compound word προσωπολήμπτης (literally “face-receiver” — straight translation of Hebrew נָשָׂא פָנִים, lifting someone’s face in court favoritism!) — your cross-reference chain in James 2 traces this exact rule across Moses, Solomon, Peter, Paul, and James! And notice v. 36’s careful salvation-history order your note flagged: the Word was sent FIRST to Israel (Isa 49:6; Rom 1:16), precisely so Israel’s Messiah would become “Lord of all”!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "acts10_gentile_pentecost"
+        }
+      ]
+    },
+    {
+      "verse": 35,
+      "text": "But in every nation he that feareth him, and worketh righteousness, is accepted with him.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "The word which God sent unto the children of Israel, preaching peace by Jesus Christ: (he is Lord of all:)",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "That word, I say, ye know, which was published throughout all Judaea, and began from Galilee, after the baptism which John preached;",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "How God anointed Jesus of Nazareth with the Holy Ghost and with power: who went about doing good, and healing all that were oppressed of the devil; for God was with him.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "How God anointed Jesus of Nazareth with the Holy Ghost and with power:",
+          "greek": "ὡς ἔχρισεν αὐτὸν ὁ θεὸς πνεύματι ἁγίῳ καὶ δυνάμει",
+          "tag": "OT Link",
+          "tip": "Direct echo of Isaiah 61:1 ('The Spirit of the Lord is upon Me, because He hath anointed [ἔχρισεν] Me') — explaining the very title Christ/Messiah ('Anointed One') to Roman Gentiles!"
+        }
+      ]
+    },
+    {
+      "verse": 39,
+      "text": "And we are witnesses of all things which he did both in the land of the Jews, and in Jerusalem; whom they slew and hanged on a tree:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "whom they slew and hanged on a tree:",
+          "greek": "ὃν καὶ ἀνεῖλαν κρεμάσαντες ἐπὶ ξύλου",
+          "tag": "OT Link",
+          "tip": "Exact LXX wording of Deuteronomy 21:23 (κρεμάμενος ἐπὶ ξύλου — 'cursed is everyone hanged on a tree' → Gal 3:13; 1 Pet 2:24)!"
+        }
+      ]
+    },
+    {
+      "verse": 40,
+      "text": "Him God raised up the third day, and shewed him openly;",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "Not to all the people, but unto witnesses chosen before of God, even to us, who did eat and drink with him after he rose from the dead.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And he commanded us to preach unto the people, and to testify that it is he which was ordained of God to be the Judge of quick and dead.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins.",
+      "highlights": [
+        {
+          "phrase": "To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins.",
+          "type": "lxx_bridge",
+          "preview": "PETER PREACHES THE EXACT SAME GOSPEL PAUL DEFINES IN 1 CORINTHIANS 15:3–8 — AND SUMS UP THE ENTIRE EMMAUS LENS! → Your 5 notes on vv. 39–43 map every single plank side-by-side: (1) slain on a tree (Deut 21:23, v. 39), (2) raised the 3rd day (v. 40), (3) seen by chosen eyewitnesses (v. 41), (4) preached globally (v. 42), (5) witnessed by ALL the OT Prophets for forgiveness through faith in His Name (v. 43)!",
+          "hebrew": "τούτῳ πάντες οἱ προφῆται μαρτυροῦσιν, ἄφεσιν ἁμαρτιῶν λαβεῖν διὰ τοῦ ὀνόματος αὐτοῦ πάντα τὸν πιστεύοντα εἰς αὐτόν (“To this One all the prophets bear witness, that everyone believing in Him receives forgiveness of sins through His Name”)",
+          "lxx_greek": "LXX Isa 53:11; Jer 31:34; Joel 3:5: δικαιῶσαι δίκαιον ... καὶ τὰς ἁμαρτίας αὐτῶν αὐτὸς ἀνοίσει · τῶν ἁμαρτιῶν αὐτῶν οὐ μὴ μνησθῶ ἔτι · πᾶς ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται (“He shall bear their sins” · “their sins I will remember no more” · “everyone calling on the Lord’s Name shall be saved”)",
+          "nt_key": "1 Corinthians 15:3–11; Luke 24:27, 44–47; Isaiah 53:5–12; Jeremiah 31:34; Joel 3:5",
+          "note": "This verse alone destroys the myth that Peter preached one “Jewish gospel” and Paul invented a different “Gentile gospel”! Compare vv. 39–43 straight against 1 Corinthians 15:3–11: Peter preaches the Cross, 3rd-day Resurrection, eyewitness appearances, and remission of sins purely by FAITH in Jesus’s Name (“whosoever believeth in Him”) — witnessed by ALL the Prophets — and the Holy Spirit seals it on the spot BEFORE anyone even touches water baptism (vv. 44–47)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "acts10_gentile_pentecost"
+        }
+      ]
+    },
+    {
+      "verse": 44,
+      "text": "While Peter yet spake these words, the Holy Ghost fell on all them which heard the word.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "And they of the circumcision which believed were astonished, as many as came with Peter, because that on the Gentiles also was poured out the gift of the Holy Ghost.",
+      "highlights": [
+        {
+          "phrase": "because that on the Gentiles also was poured out the gift of the Holy Ghost.",
+          "type": "lxx_bridge",
+          "preview": "THE GENTILE PENTECOST — JOEL 3:1 (“POUR OUT MY SPIRIT UPON ALL FLESH”) UNLOCKED TO THE NATIONS! → Notice the exact LXX Joel 3:1 verb ἐκκέχυται (“poured out”) interrupts Peter mid-sentence (v. 44) with zero circumcision required — proving faith in Christ alone grafts Gentiles directly into Israel’s Spirit-filled Commonwealth (Acts 15:8–9; Eph 2:19)!",
+          "hebrew": "ὅτι καὶ ἐπὶ τὰ ἔθνη ἡ δωρεὰ τοῦ ἁγίου πνεύματος ἐκκέχυται (“Because upon the Gentiles also the gift of the Holy Spirit has been poured out”)",
+          "lxx_greek": "LXX Joel 3:1 [KJV 2:28]; Isa 44:3: ἐκχεῶ ἀπὸ τοῦ πνεύματός μου ἐπὶ πᾶσαν σάρκα (“I will pour out of My Spirit upon all flesh”)",
+          "nt_key": "Joel 3:1; Acts 2:4, 17, 38; 11:15–18; 15:8–9; Galatians 3:2, 14",
+          "note": "Watch the stunning reversal of order in vv. 44–48! At Jewish Pentecost (Acts 2:38) it was repent → be baptized → receive the Spirit; here the Spirit falls FIRST upon hearing the Gospel in faith (v. 44) BEFORE baptism (v. 47) — specifically so the six Jewish witnesses from Joppa (v. 45; 11:12) could NEVER demand circumcision or law-works before admitting Gentiles into the Church!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "acts10_gentile_pentecost"
+        }
+      ]
+    },
+    {
+      "verse": 46,
+      "text": "For they heard them speak with tongues, and magnify God. Then answered Peter,",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "And he commanded them to be baptized in the name of the Lord. Then prayed they him to tarry certain days.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "acts10_gentile_pentecost",
+      "type": "table",
+      "title": "Acts 10 — Peter’s Gospel & Paul’s 1 Corinthians 15 Side-by-Side",
+      "subtitle": "How Cornelius’s household proves Peter and Paul preached the exact same prophetic Gospel to Jew and Gentile alike.",
+      "verses": [
+        4,
+        15,
+        34,
+        43,
+        45
+      ],
+      "columns": [
+        "Acts 10 Milestone",
+        "Key OT / Gospel Root",
+        "1 Cor 15 / Apostolic Match"
+      ],
+      "rows": [
+        [
+          "Cornelius’s alms & prayers (vv. 2–4)",
+          "Leviticus 2:2 memorial; Luke 7:5 centurion",
+          "Honors Israel, yet still needs Gospel (Acts 11:14)"
+        ],
+        [
+          "Four-cornered sheet (vv. 11–16, 28)",
+          "Genesis 6:19–21 Ark; Leviticus 11 boundary lifted",
+          "No human called common/unclean (Eph 2:14–19)"
+        ],
+        [
+          "Hanged on tree → 3rd day raised (vv. 39–41)",
+          "Deuteronomy 21:23; Hosea 6:2; Psalm 16:10",
+          "Exact match to 1 Corinthians 15:3–8!"
+        ],
+        [
+          "All Prophets witness remission by faith (v. 43)",
+          "Isaiah 53:11; Jeremiah 31:34; Joel 3:5",
+          "“According to the Scriptures” (1 Cor 15:3; Luke 24:27)"
+        ],
+        [
+          "Spirit poured out on Gentiles (vv. 44–48)",
+          "Joel 3:1 [KJV 2:28] (“upon all flesh”)",
+          "Gentile Pentecost sealing justification by faith alone"
+        ]
+      ]
+    }
+  ]
+}

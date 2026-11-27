@@ -1,0 +1,274 @@
+{
+  "book": "Romans",
+  "chapter": 10,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "NT Decoder Key — Ten Verbatim OT Quotes Building the Bridge Into Romans 11: Christ the Goal of Torah (v. 4), Moses’s Near Word in Mouth & Heart Decoded as Incarnation & Resurrection (Deut 30:12–14!), LXX Isaiah 28:16 (“Never Put to Shame!”), Verbatim LXX Joel 3:5 Calling on YHWH → Jesus (v. 13!), LXX Isaiah 53:1 & LXX Psalm 19:4, and God’s Arms Still Outstretched to Israel (Isa 65:1–2!): Romans 10 is one of the densest Septuagint mosaics in the entire New Testament—packing TEN Old Testament quotations into 21 verses! After praying passionately for Israel’s salvation (v. 1) and declaring Christ the τέλος (goal/fulfillment) of the Law for righteousness (v. 4), Paul contrasts Leviticus 18:5’s law-doing (v. 5) with Moses’s own faith-righteousness in Deuteronomy 9:4 & 30:12–14 (vv. 6–8 — your notes unpack BOTH Deuteronomy passages!), decoding “Who shall ascend to heaven / descend to the abyss?” as Christ’s Incarnation and Resurrection (vv. 6–10)! Then two massive LXX proofs lock together: LXX Isaiah 28:16 (“shall not be ashamed,” v. 11) and verbatim LXX Joel 3:5 (“whosoever calls on YHWH [→ Jesus!] shall be saved,” v. 13), followed by Isaiah 52:7, LXX Isaiah 53:1, LXX Psalm 18:5 [19:4], Deuteronomy 32:21, and LXX Isaiah 65:1–2 (“all day long I stretched forth My hands,” v. 21) — launching Romans 11’s Olive Tree rescue!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Brethren, my heart’s desire and prayer to God for Israel is, that they might be saved.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For I bear them record that they have a zeal of God, but not according to knowledge.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For they being ignorant of God’s righteousness, and going about to establish their own righteousness, have not submitted themselves unto the righteousness of God.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For Christ is the end of the law for righteousness to every one that believeth.",
+      "highlights": [
+        {
+          "phrase": "For Christ is the end of the law for righteousness to every one that believeth.",
+          "type": "lxx_bridge",
+          "preview": "CHRIST IS THE TELOS (τέλος — BOTH GOAL/CULMINATION AND END OF SELF-EARNING!) OF THE LAW! → Contrasted right beside Leviticus 18:5 in v. 5 (“the man who DOES them shall live by them,” your note!): Sinai’s Law was never meant as a ladder to boast of self-righteousness (v. 3), but a road map leading straight to Messiah’s finished righteousness!",
+          "hebrew": "τέλος γὰρ νόμου Χριστὸς εἰς δικαιοσύνην παντὶ τῷ πιστεύοντι (“For the goal/end of the Law is Messiah for righteousness to everyone who believes”)",
+          "lxx_greek": "LXX Lev 18:5; Deut 9:4–5: ἃ ποιήσας ἄνθρωπος ζήσεται ἐν αὐτοῖς · Μὴ εἴπῃς ἐν τῇ καρδίᾳ σου ... Διὰ τὰς δικαιοσύνας μου (“Which doing, a person shall live in them” · “Do not say in your heart, Because of my righteousness”)",
+          "nt_key": "Leviticus 18:5; Deuteronomy 9:4–6; Galatians 3:12, 24; Matthew 5:17; Philippians 3:9",
+          "note": "Watch how Greek τέλος carries a rich double meaning here: Messiah is BOTH the intended destination/goal to which Torah always pointed (Luke 24:44; Gal 3:24) AND the termination of trying to establish “our own righteousness” (v. 3) by law-performance! Your Deuteronomy 9:4–6 note proves Moses HIMSELF taught Israel not to boast “for my righteousness the LORD brought me in”!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom10_ten_ot_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "For Moses describeth the righteousness which is of the law, That the man which doeth those things shall live by them.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But the righteousness which is of faith speaketh on this wise, Say not in thine heart, Who shall ascend into heaven? (that is, to bring Christ down from above:)",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Or, Who shall descend into the deep? (that is, to bring up Christ again from the dead.)",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Who shall descend into the deep?",
+          "greek": "Τίς καταβήσεται εἰς τὴν ἄβυσσον;",
+          "tag": "LXX ⇄ MT",
+          "tip": "Deut 30:13 asks 'Who will cross the sea?'; Paul replaces 'sea' with 'the Abyss' (ἄβυσσος — realm of the dead, Ps 107:26) to point straight to Christ's Resurrection!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "But what saith it? The word is nigh thee, even in thy mouth, and in thy heart: that is, the word of faith, which we preach;",
+      "highlights": [
+        {
+          "phrase": "The word is nigh thee, even in thy mouth, and in thy heart: that is, the word of faith, which we preach;",
+          "type": "lxx_bridge",
+          "preview": "PAUL DECODES DEUTERONOMY 30:12–14 AS CHRIST’S INCARNATION (“ASCEND TO HEAVEN”) & RESURRECTION (“DESCEND TO THE ABYSS”)! → Your 6 notes on vv. 6–8 highlight BOTH Deut 9:4 and Deut 30:11–14: you don’t have to climb to heaven to bring Messiah down (He ALREADY came!) or dive into the abyss (ἄβυσσον, v. 7!) to raise Him (He ALREADY rose!) — simply confess “Jesus is Lord” and believe in your heart (vv. 9–10)!",
+          "hebrew": "Ἐγγύς σου τὸ ῥῆμά ἐστιν, ἐν τῷ στόματί σου καὶ ἐν τῇ καρδίᾳ σου· τοῦτ᾽ ἔστιν τὸ ῥῆμα τῆς πίστεως ὃ κηρύσσομεν (“Near you is the word, in your mouth and in your heart; that is, the word of faith which we proclaim”)",
+          "lxx_greek": "LXX Deut 30:12–14: Τίς ἀναβήσεται ἡμῖν εἰς τὸν οὐρανόν ... ἐγγύς σου ἐστὶν τὸ ῥῆμα σφόδρα ἐν τῷ στόματί σου καὶ ἐν τῇ καρδίᾳ σου (“Who shall ascend for us into heaven ... very near you is the word, in your mouth and in your heart”)",
+          "nt_key": "Deuteronomy 30:11–14; 9:4–6; Romans 10:6–10; 1 Corinthians 12:3; Philippians 2:11",
+          "note": "Marvel at Paul’s Spirit-inspired midrash on Deuteronomy 30:12–14! Moses had just prophesied Israel’s future heart-circumcision (Deut 30:6) and declared God’s word wasn’t locked out of reach in heaven or across the sea; Paul substitutes “the Abyss” (τὴν ἄβυσσον — the realm of the dead, Ps 107:26) for “the sea” to reveal that Moses’s accessible Word of grace is fulfilled in the incarnate, crucified, and risen Jesus (v. 9)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom10_ten_ot_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For with the heart man believeth unto righteousness; and with the mouth confession is made unto salvation.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For the scripture saith, Whosoever believeth on him shall not be ashamed.",
+      "highlights": [
+        {
+          "phrase": "For the scripture saith, Whosoever believeth on him shall not be ashamed.",
+          "type": "lxx_bridge",
+          "preview": "LXX ISAIAH 28:16 (“SHALL NOT BE PUT TO SHAME” — οὐ καταισχυνθήσεται)! → Your study note nails the exact MT vs. LXX bridge: MT reads “shall not make haste” [לֹא יָחִישׁ — panic/flee in shame], LXX translates “shall not be put to shame,” and Paul adds “EVERYONE [πᾶς]” to unite Jew and Greek on Zion’s Cornerstone (v. 12)!",
+          "hebrew": "λέγει γὰρ ἡ γραφή, Πᾶς ὁ πιστεύων ἐπ᾽ αὐτῷ οὐ καταισχυνθήσεται (“For the Scripture says, Everyone who believes on Him shall not be put to shame”)",
+          "lxx_greek": "LXX Isa 28:16; Joel 2:26–27: καὶ ὁ πιστεύων ἐπ᾽ αὐτῷ οὐ μὴ καταισχυνθῇ (“And the one believing on it/Him shall never be put to shame”)",
+          "nt_key": "Isaiah 28:16; Romans 9:33; 1 Peter 2:6; Joel 2:26–27",
+          "note": "Notice Paul quoted this EXACT same LXX Isaiah 28:16 verse just 12 verses earlier in Romans 9:33—and here adds the sweeping word πᾶς (“EVERYONE / whosoever”), launching v. 12’s “there is NO difference between the Jew and the Greek: for the same Lord over all is rich unto all that call upon Him”!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "rom10_ten_ot_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "For there is no difference between the Jew and the Greek: for the same Lord over all is rich unto all that call upon him.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For whosoever shall call upon the name of the Lord shall be saved.",
+      "highlights": [
+        {
+          "phrase": "For whosoever shall call upon the name of the Lord shall be saved.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX JOEL 3:5 [KJV 2:32] — APPLYING THE TETRAGRAMMATON YHWH DIRECTLY TO JESUS! → Right after v. 9’s confession “Jesus is Lord [Κύριος],” Paul cites Joel’s promise about calling on YHWH (יְהוָה) and applies it straight to Jesus (joining Acts 2:21 & your Psalm 86:5 note!) — an unshakable apostolic proof of Christ’s full Deity!",
+          "hebrew": "πᾶς γὰρ ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται (“For everyone who calls upon the Name of the Lord shall be saved”)",
+          "lxx_greek": "LXX Joel 3:5 [KJV 2:32]; Ps 85:5 [MT 86:5]: καὶ ἔσται πᾶς ὃς ἂν ἐπικαλέσηται τὸ ὄνομα κυρίου σωθήσεται (“And it shall be that everyone who calls upon the Name of the Lord shall be saved”)",
+          "nt_key": "Joel 3:5; Acts 2:21; Psalm 86:5; 1 Corinthians 1:2; Romans 10:9–14",
+          "note": "Read v. 9, v. 12, v. 13, and v. 14 in one breath: “confess Jesus as LORD” (v. 9) → “the same LORD is rich to all who call on Him” (v. 12) → “whosoever calls on the Name of the LORD [Hebrew: YHWH!] shall be saved” (v. 13) → “how shall they call on HIM in whom they have not believed?” (v. 14)! Calling on Jesus IS calling on YHWH!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom10_ten_ot_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher?",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!",
+      "highlights": [
+        {
+          "phrase": "How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!",
+          "type": "lxx_bridge",
+          "preview": "ISAIAH 52:7 & NAHUM 1:15 + VERBATIM LXX ISAIAH 53:1 (“LORD, WHO HATH BELIEVED OUR REPORT?” v. 16)! → Your note links Isaiah 52:7 & Nahum 1:15 straight into v. 17 (“faith cometh by hearing, and hearing by the word of Christ”) — and notice in v. 16 Paul quotes LXX Isaiah 53:1’s added word “LORD” [Κύριε], which is absent from MT!",
+          "hebrew": "Ὡς ὡραῖοι οἱ πόδες τῶν εὐαγγελιζομένων ἀγαθά (“How timely/beautiful are the feet of those preaching glad tidings of good things”)",
+          "lxx_greek": "LXX Isa 52:7; Isa 53:1; Nah 1:15 [LXX 2:1]: ὡς ὥρα ἐπὶ τῶν ὀρέων, ὡς πόδες εὐαγγελιζομένου ἀκοὴν εἰρήνης · Κύριε, τίς ἐπίστευσεν τῇ ἀκοῇ ἡμῶν; (“Like feet of one preaching glad tidings of peace” · “Lord, who has believed our report?”)",
+          "nt_key": "Isaiah 52:7; 53:1; Nahum 1:15; John 12:38; Romans 10:16–17",
+          "note": "Check the golden chain of vv. 14–17: Sent → Preach → Hear → Believe → Call → Saved! And notice Paul’s stunning LXX fingerprint in v. 18 right afterward: quoting Psalm 19:4 [LXX 18:5], MT says “their measuring line [קַוָּם] went out,” whereas LXX says “their voice/sound [ὁ φθόγγος αὐτῶν] went out into all the earth” — and Paul quotes the LXX “voice/sound” word for word!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom10_ten_ot_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "But they have not all obeyed the gospel. For Esaias saith, Lord, who hath believed our report?",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "So then faith cometh by hearing, and hearing by the word of God.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "But I say, Have they not heard? Yes verily, their sound went into all the earth, and their words unto the ends of the world.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "their sound went into all the earth,",
+          "greek": "Εἰς πᾶσαν τὴν γῆν ἐξῆλθεν ὁ φθόγγος αὐτῶν",
+          "tag": "LXX ⇄ MT",
+          "tip": "Direct quote of LXX Psalm 18:5 [MT 19:4]! MT reads 'their measuring line' (קַוָּם), whereas LXX reads 'their sound/voice' (ὁ φθόγγος αὐτῶν) — quoted verbatim by Paul!"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "But I say, Did not Israel know? First Moses saith, I will provoke you to jealousy by them that are no people, and by a foolish nation I will anger you.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "I will provoke you to jealousy by them that are no people,",
+          "greek": "Ἐγὼ παραζηλώσω ὑμᾶς ἐπ᾽ οὐκ ἔθνει",
+          "tag": "OT Link",
+          "tip": "Verbatim LXX Deuteronomy 32:21 (Song of Moses!) — the exact hinge Paul expands into the Olive Tree jealousy-and-restoration blueprint of Romans 11:11–14!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "But Esaias is very bold, and saith, I was found of them that sought me not; I was made manifest unto them that asked not after me.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people.",
+      "highlights": [
+        {
+          "phrase": "All day long I have stretched forth my hands unto a disobedient and gainsaying people.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX ISAIAH 65:1–2 (vv. 20–21) + DEUTERONOMY 32:21 (v. 19) — GOD’S ARMS STILL OUTSTRETCHED TO ISRAEL! → Even at Israel’s stubbornest moment, YHWH does NOT fold His arms or walk away—He stands ALL DAY LONG with outstretched hands pleading for Israel’s return, launching Romans 11:1’s thunderous “Hath God cast away His people? God forbid!”",
+          "hebrew": "Ὅλην τὴν ἡμέραν ἐξεπέτασα τὰς χεῖράς μου πρὸς λαὸν ἀπειθοῦντα καὶ ἀντιλέγοντα (“All day long I stretched out My hands to a disobedient and contradicting people”)",
+          "lxx_greek": "LXX Isa 65:1–2; Deut 32:21: ἐμφανὴς ἐγενήθην τοῖς ἐμὲ μὴ ζητοῦσιν ... ἐξεπέτασα τὰς χεῖράς μου ὅλην τὴν ἡμέραν πρὸς λαὸν ἀπειθοῦντα καὶ ἀντιλέγοντα (“I became manifest to those not seeking Me ... I stretched out My hands all day long to a disobedient and contradicting people”)",
+          "nt_key": "Isaiah 65:1–2; Deuteronomy 32:21; Romans 11:1–2, 11, 26",
+          "note": "Notice TWO subtle LXX proofs inside vv. 20–21: in Isaiah 65:2, MT has only ONE adjective (“rebellious people”), whereas LXX expands it into TWO (“disobedient AND contradicting” — ἀπειθοῦντα καὶ ἀντιλέγοντα), and Paul quotes BOTH LXX words verbatim! And NEVER miss the tender Joseph-Charter heartbreak of v. 21: God’s Gentile harvest (v. 19–20) is explicitly designed to provoke Israel to holy jealousy so they run back into His still-outstretched arms (Rom 11:11–14, 26)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "rom10_ten_ot_quotes"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "rom10_ten_ot_quotes",
+      "type": "table",
+      "title": "Romans 10 — Ten Direct OT Quotations Paving the Highway Into Romans 11",
+      "subtitle": "Every major step of Paul’s Gospel argument in Romans 10 is built straight from Septuagint Torah, Psalms, and Prophets.",
+      "verses": [
+        4,
+        8,
+        11,
+        13,
+        15,
+        21
+      ],
+      "columns": [
+        "Romans 10 Verse",
+        "OT Source Quoted",
+        "LXX Fingerprint & Gospel Point"
+      ],
+      "rows": [
+        [
+          "v. 5",
+          "Leviticus 18:5",
+          "Law-righteousness requires flawless doing"
+        ],
+        [
+          "vv. 6–8",
+          "Deuteronomy 9:4 + 30:12–14",
+          "Word in mouth & heart = Christ incarnate & risen (ἄβυσσος)"
+        ],
+        [
+          "v. 11",
+          "LXX Isaiah 28:16",
+          "“Shall not be ashamed” (LXX) + “whosoever” unites Jew & Greek"
+        ],
+        [
+          "v. 13",
+          "LXX Joel 3:5 [KJV 2:32]",
+          "Calling on YHWH applied verbatim to Jesus as Lord!"
+        ],
+        [
+          "vv. 15–16, 18",
+          "Isa 52:7 + LXX Isa 53:1 + LXX Ps 18:5",
+          "LXX adds “Lord” (53:1) & “sound/voice” (19:4)"
+        ],
+        [
+          "vv. 19–21",
+          "Deut 32:21 + LXX Isa 65:1–2",
+          "Gentiles found; God’s hands STILL stretched out to Israel → Rom 11!"
+        ]
+      ]
+    }
+  ]
+}

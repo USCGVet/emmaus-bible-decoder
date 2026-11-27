@@ -1,0 +1,404 @@
+{
+  "book": "Matthew",
+  "chapter": 5,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "NT Decoder Key — The Sermon on the Mount (Greater Moses on the Mountain!): Opening His Kingdom Manifesto, Jesus ascends a mountain like Moses at Sinai (v. 1) to deliver eight Beatitudes rooted straight in Isaiah 61 & Psalm 37:11 (“the meek shall inherit the earth,” v. 5!), declaring His disciples salt and a hilltop light (vv. 13–16). He settles forever His relationship to the Hebrew Scriptures: He came NOT to abolish a single yod or stroke of the Law and Prophets, but to FULFILL them (vv. 17–18)! Then in six blazing “You have heard... but I say to you” contrasts, Jesus peels off shallow scribal externals to expose Torah’s true heart-standard: anger equals murder and reconciliation precedes altar gifts (vv. 21–24), lustful gazing equals heart-adultery (v. 28 → Job 31:1; Prov 23:7!), truthful “Yea, yea / Nay, nay” replaces evasive oaths by God’s throne and Jerusalem (vv. 33–37 → Isa 66:1; Ps 48:2; Jas 5:12!), and loving even enemies mirrors the Father’s sun and rain—culminating in Leviticus 19:2’s impossible standard “Be ye therefore perfect, even as your Father is perfect” (v. 48 → Job 9:20; 1 Pet 1:15–16!), which simultaneously defines Kingdom holiness AND drives every honest sinner straight to Christ’s imputed righteousness!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And seeing the multitudes, he went up into a mountain: and when he was set, his disciples came unto him:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he opened his mouth, and taught them, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Blessed are the poor in spirit: for theirs is the kingdom of heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Blessed are they that mourn: for they shall be comforted.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Blessed are the meek: for they shall inherit the earth.",
+      "highlights": [
+        {
+          "phrase": "Blessed are the meek: for they shall inherit the earth.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM QUOTATION OF LXX PSALM 36:11 (MT PSALM 37:11)! → Your note nails the exact Psalm source: Jesus lifts LXX Psalm 36:11 word for word (οἱ δὲ πραεῖς κληρονομήσουσιν γῆν) — proving the Beatitudes are NOT detached moral slogans, but direct Messiah-fulfillments of Isaiah 61:1–2 & Psalm 37’s earthly Kingdom inheritance!",
+          "hebrew": "Μακάριοι οἱ πραεῖς, ὅτι αὐτοὶ κληρονομήσουσιν τὴν γῆν (“Blessed are the meek/humble, for they shall inherit the earth/land”)",
+          "lxx_greek": "LXX Ps 36:11 [MT 37:11]; Isa 61:1–2: οἱ δὲ πραεῖς κληρονομήσουσιν γῆν · εὐαγγελίσασθαι πτωχοῖς ... παρακαλέσαι πάντας τοὺς πενθοῦντας (“And the meek shall inherit the earth” · “bring good news to the poor ... comfort all who mourn”)",
+          "nt_key": "Psalm 37:11; Isaiah 61:1–2; Zephaniah 2:3; Revelation 5:10; 21:7",
+          "note": "Look at how the first three Beatitudes lock straight into Isaiah 61:1–2 & Psalm 37:11: “poor in spirit” (Isa 61:1), “those who mourn comforted” (Isa 61:2), and “the meek shall inherit the earth” (verbatim LXX Ps 36:11!). Notice also that “inherit the earth” (τὴν γῆν) confirms the redeemed inherit a real, renewed physical earth—never a disembodied cloud-existence (Rev 5:10; 21:1–3)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "matt5_torah_fulfilled"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Blessed are they which do hunger and thirst after righteousness: for they shall be filled.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Blessed are the merciful: for they shall obtain mercy.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Blessed are the pure in heart: for they shall see God.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Blessed are the peacemakers: for they shall be called the children of God.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Blessed are they which are persecuted for righteousness sake: for theirs is the kingdom of heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Blessed are ye, when men shall revile you, and persecute you, and shall say all manner of evil against you falsely, for my sake.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Rejoice, and be exceeding glad: for great is your reward in heaven: for so persecuted they the prophets which were before you.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Ye are the salt of the earth: but if the salt have lost his savour, wherewith shall it be salted? it is thenceforth good for nothing, but to be cast out, and to be trodden under foot of men.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Ye are the light of the world. A city that is set on an hill cannot be hid.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Neither do men light a candle, and put it under a bushel, but on a candlestick; and it giveth light unto all that are in the house.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.",
+      "highlights": [
+        {
+          "phrase": "Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.",
+          "type": "lxx_bridge",
+          "preview": "THE ROAD TO EMMAUS RULE IN ONE VERSE — NOT ABOLISH (καταλῦσαι), BUT FULFILL (πληρῶσαι) TO THE LAST YOD & STROKE (v. 18)! → Jesus rejects every Marcionite split between Old and New Testaments: He fulfills Torah by living it sinlessly, bearing its curse on the Cross (Gal 3:13), and writing its spirit on believers’ hearts (Jer 31:33; Rom 8:4)!",
+          "hebrew": "Μὴ νομίσητε ὅτι ἦλθον καταλῦσαι τὸν νόμον ἢ τοὺς προφήτας· οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι (“Do not think that I came to abolish the Law or the Prophets; I came not to abolish, but to fulfill”)",
+          "lxx_greek": "LXX Isa 42:21; Ps 40:7–8; Jer 31:33: κύριος ὁ θεὸς ἐβούλετο ... μεγαλῦναι αἴνεσιν [MT: יַגְדִּיל תּוֹרָה וְיַאְדִּיר] · τοῦ ποιῆσαι τὸ θέλημά σου, ὁ θεός μου, ἐβουλήθην (“Magnify the Torah and make it glorious” · “I desired to do Your will, O my God”)",
+          "nt_key": "Luke 24:44; Romans 3:31; 8:3–4; 10:4; Galatians 3:13, 24",
+          "note": "Notice v. 18’s exquisite Hebrew scribal detail: “one jot” (ἰῶτα = Hebrew letter *yod* י, the tiniest character in the Hebrew alphabet!) and “one tittle” (κεραία = the tiny ornamental horn/stroke distinguishing Hebrew letters like *dalet* ד from *resh* ר)! Even before Calvary fulfilled the Temple altar system (compare your v. 23 note on bringing gifts to the altar while Mosaic sacrifice still stood!), Jesus declared every syllable of OT revelation unbreakable!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "matt5_torah_fulfilled"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "For verily I say unto you, Till heaven and earth pass, one jot or one tittle shall in no wise pass from the law, till all be fulfilled.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "one jot or one tittle shall in no wise pass from the law,",
+          "greek": "ἰῶτα ἓν ἢ μία κεραία οὐ μὴ παρέλθῃ ἀπὸ τοῦ νόμου",
+          "tag": "Hebrew/Greek",
+          "tip": "Hebrew yod (י — smallest letter) and decorative horn-stroke (κεραία) — Jesus affirms total verbal inspiration of the Old Testament down to its tiniest ink stroke!"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven: but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For I say unto you, That except your righteousness shall exceed the righteousness of the scribes and Pharisees, ye shall in no case enter into the kingdom of heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Ye have heard that it was said by them of old time, Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment:",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "But I say unto you, That whosoever is angry with his brother without a cause shall be in danger of the judgment: and whosoever shall say to his brother, Raca, shall be in danger of the council: but whosoever shall say, Thou fool, shall be in danger of hell fire.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "shall be in danger of hell fire.",
+          "greek": "ἔνοχος ἔσται εἰς τὴν γέενναν τοῦ πυρός",
+          "tag": "OT Link",
+          "tip": "Greek γέεννα (Gehenna) = Hebrew Gei-Hinnom (Valley of Hinnom outside Jerusalem — Jer 7:31; Isa 66:24), Jesus's regular name for final fiery judgment!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "Therefore if thou bring thy gift to the altar, and there rememberest that thy brother hath ought against thee;",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother,",
+          "greek": "ἄφες ἐκεῖ τὸ δῶρόν σου ἔμπροσθεν τοῦ θυσιαστηρίου καὶ ὕπαγε πρῶτον διαλλάγηθι τῷ ἀδελφῷ σου",
+          "tag": "OT Link",
+          "tip": "Spoken while the Jerusalem Temple altar still stood before Calvary — echoing Hosea 6:6 ('mercy and not sacrifice') and 1 Sam 15:22!"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "Agree with thine adversary quickly, whiles thou art in the way with him; lest at any time the adversary deliver thee to the judge, and the judge deliver thee to the officer, and thou be cast into prison.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Verily I say unto thee, Thou shalt by no means come out thence, till thou hast paid the uttermost farthing.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Ye have heard that it was said by them of old time, Thou shalt not commit adultery:",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "But I say unto you, That whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart.",
+      "highlights": [
+        {
+          "phrase": "That whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart.",
+          "type": "lxx_bridge",
+          "preview": "TORAH APPLIED TO THE HIDDEN HEART — DIRECT ECHO OF JOB 31:1–7 & PROVERBS 23:7! → Your study notes link Job 31:1 (“I made a covenant with mine eyes”) and Proverbs 23:7 (“as he thinketh in his heart, so is he”): external Pharisee scorekeeping (v. 20) misses the Tenth Commandment (“thou shalt not covet,” Exod 20:17), exposing EVERY heart’s desperate need for a Savior!",
+          "hebrew": "πᾶς ὁ βλέπων γυναῖκα πρὸς τὸ ἐπιθυμῆσαι αὐτὴν ἤδη ἐμοίχευσεν αὐτὴν ἐν τῇ καρδίᾳ αὐτοῦ (“Everyone looking at a woman in order to lust after her has already committed adultery with her in his heart”)",
+          "lxx_greek": "LXX Job 31:1; Exod 20:17; Prov 6:25: Διαθήκην ἐθέμην τοῖς ὀφθαλμοῖς μου · οὐκ ἐπιθυμήσεις τὴν γυναῖκα τοῦ πλησίον σου (“I cut a covenant with my eyes” · “you shall not covet your neighbor’s wife”)",
+          "nt_key": "Job 31:1–8; Exodus 20:14, 17; Proverbs 23:7; Mark 7:21–23; James 2:10–11",
+          "note": "Notice how Greek ἐπιθυμέω (“lust / covet”) is the EXACT LXX verb of Exodus 20:17 (“thou shalt not covet thy neighbor’s wife”)! Jesus is NOT inventing harsher new laws—He is smashing superficial loopholes by showing that God’s original Law ALWAYS searched the unseen heart (1 Sam 16:7; Job 31:1; Prov 23:7)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "matt5_torah_fulfilled"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "And if thy right eye offend thee, pluck it out, and cast it from thee: for it is profitable for thee that one of thy members should perish, and not that thy whole body should be cast into hell.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And if thy right hand offend thee, cut if off, and cast it from thee: for it is profitable for thee that one of thy members should perish, and not that thy whole body should be cast into hell.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "It hath been said, Whosoever shall put away his wife, let him give her a writing of divorcement:",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "But I say unto you, That whosoever shall put away his wife, saving for the cause of fornication, causeth her to commit adultery: and whosoever shall marry her that is divorced committeth adultery.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Again, ye have heard that it hath been said by them of old time, Thou shalt not forswear thyself, but shalt perform unto the Lord thine oaths:",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "But I say unto you, Swear not at all; neither by heaven; for it is God’s throne:",
+      "highlights": [
+        {
+          "phrase": "Swear not at all; neither by heaven; for it is God’s throne:",
+          "type": "lxx_bridge",
+          "preview": "ISAIAH 66:1 + PSALM 48:2 + QUOTED DIRECTLY BY JAMES 5:12 (“LET YOUR YEA BE YEA, AND YOUR NAY, NAY”)! → Your 4 notes on vv. 33–37 trace Jesus’s exact teaching straight into James 5:12: clever legalistic oath-tiers (“swear by Jerusalem, not by God!”) vanish when a disciple’s simple word is completely trustworthy!",
+          "hebrew": "μὴ ὀμόσαι ὅλως· μήτε ἐν τῷ οὐρανῷ, ὅτι θρόνος ἐστὶν τοῦ θεοῦ (“Do not swear at all: neither by heaven, because it is the throne of God”)",
+          "lxx_greek": "LXX Isa 66:1; Ps 47:3 [MT 48:2]: Ὁ οὐρανός μοι θρόνος, ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου · πόλις τοῦ βασιλέως τοῦ μεγάλου (“Heaven is My throne, and the earth is the footstool of My feet” · “city of the great King”)",
+          "nt_key": "Isaiah 66:1; Psalm 48:2; James 5:12; Matthew 23:16–22; Leviticus 19:12",
+          "note": "Look at TWO verbatim OT citations nested inside vv. 34–35: Isaiah 66:1 (“heaven is My throne, earth is My footstool”) AND Psalm 48:2 [LXX 47:3] (“Jerusalem... city of the great King” — affirming Jerusalem’s unique royal identity!). Because ALL creation belongs to God, there is no “safe” non-binding oath—integrity needs no verbal props (Jas 5:12)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "matt5_torah_fulfilled"
+        }
+      ]
+    },
+    {
+      "verse": 35,
+      "text": "Nor by the earth; for it is his footstool: neither by Jerusalem; for it is the city of the great King.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Neither shalt thou swear by thy head, because thou canst not make one hair white or black.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "But let your communication be, Yea, yea; Nay, nay: for whatsoever is more than these cometh of evil.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Ye have heard that it hath been said, An eye for an eye, and a tooth for a tooth:",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "But I say unto you, That ye resist not evil: but whosoever shall smite thee on thy right cheek, turn to him the other also.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And if any man will sue thee at the law, and take away thy coat, let him have thy cloke also.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And whosoever shall compel thee to go a mile, go with him twain.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "Give to him that asketh thee, and from him that would borrow of thee turn not thou away.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "Ye have heard that it hath been said, Thou shalt love thy neighbour, and hate thine enemy.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;",
+      "highlights": [
+        {
+          "phrase": "Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;",
+          "type": "lxx_bridge",
+          "preview": "DEMOLISHING THE RABBINIC ADD-ON “HATE THINE ENEMY” (v. 43) — FULFILLING LEVITICUS 19:18 & PROVERBS 10:12 / 25:21! → Torah commanded “love thy neighbor” (Lev 19:18 — James 2:8’s “royal law”!) and NEVER said “hate thine enemy” (which Qumran’s 1QS 1:10 explicitly taught!); Jesus restores God’s own sun-and-rain generosity toward the unjust (v. 45)!",
+          "hebrew": "ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς (“Love your enemies and pray for those who persecute you”)",
+          "lxx_greek": "LXX Lev 19:18; Exod 23:4–5; Prov 25:21: ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν · ἐὰν πεινᾷ ὁ ἐχθρός σου, τρέφε αὐτόν (“You shall love your neighbor as yourself” · “if your enemy hungers, feed him”)",
+          "nt_key": "Leviticus 19:18; Exodus 23:4–5; Proverbs 10:12; 25:21; James 2:8; Romans 12:20",
+          "note": "Dead Sea Scrolls discovery bonus! The phrase “hate thine enemy” NEVER appears in the Old Testament—yet Qumran’s Community Rule (1QS 1:9–10) explicitly commanded members to “love all the sons of light and hate all the sons of darkness”! Jesus directly refutes that sectarian distortion, summoning His followers to reflect the Father’s own mercy—the exact heart He lived out on the Cross (“Father, forgive them,” Luke 23:34)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "matt5_torah_fulfilled"
+        }
+      ]
+    },
+    {
+      "verse": 45,
+      "text": "That ye may be the children of your Father which is in heaven: for he maketh his sun to rise on the evil and on the good, and sendeth rain on the just and on the unjust.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "For if ye love them which love you, what reward have ye? do not even the publicans the same?",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "And if ye salute your brethren only, what do ye more than others? do not even the publicans so?",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "Be ye therefore perfect, even as your Father which is in heaven is perfect.",
+      "highlights": [
+        {
+          "phrase": "Be ye therefore perfect, even as your Father which is in heaven is perfect.",
+          "type": "lxx_bridge",
+          "preview": "LEVITICUS 19:2 & DEUTERONOMY 18:13 (“BE HOLY / BLAMELESS”) — BOTH THE CALL TO WHOLE-HEARTED LOVE AND THE PROOF WE NEED CHRIST’S RIGHTEOUSNESS! → Your notes tie v. 48 straight across Leviticus 11:44–45, Leviticus 19:2, 1 Peter 1:15–16, AND Job 9:20 (“if I say I am perfect, my own mouth condemns me”)!",
+          "hebrew": "Ἔσεσθε οὖν ὑμεῖς τέλειοι ὡς ὁ πατὴρ ὑμῶν ὁ οὐράνιος τέλειός ἐστιν (“You therefore shall be complete/perfect, just as your heavenly Father is perfect”)",
+          "lxx_greek": "LXX Deut 18:13; Lev 19:2: Τέλειος ἔσῃ ἐναντίον κυρίου τοῦ θεοῦ σου · Ἅγιοι ἔσεσθε, ὅτι ἐγὼ ἅγιος (“You shall be complete/blameless before the Lord your God” · “You shall be holy, for I am holy”)",
+          "nt_key": "Leviticus 11:44–45; 19:2; Deuteronomy 18:13; Job 9:20; 1 Peter 1:15–16; Luke 6:36",
+          "note": "Look at how Greek τέλειος (“whole / complete / undivided,” matching Hebrew תָּמִים in Deut 18:13 and parallel to Luke 6:36 “Be merciful as your Father is merciful”!) works on TWO vital levels simultaneously: (1) it commands wholehearted, undivided love toward friend and enemy alike (1 Pet 1:15–16), and (2) as your Job 9:20 note observes, it crushes every ounce of Pharisee self-justification (v. 20), driving us to receive the righteousness of Christ by faith (Phil 3:9)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "matt5_torah_fulfilled"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "matt5_torah_fulfilled",
+      "type": "table",
+      "title": "Matthew 5 — How Jesus Fulfills the Old Testament From the Inside Out",
+      "subtitle": "Every centerpiece of the Sermon on the Mount anchors directly into Torah, Psalms, Wisdom, and Prophets.",
+      "verses": [
+        5,
+        17,
+        28,
+        34,
+        44,
+        48
+      ],
+      "columns": [
+        "Matthew 5 Teaching",
+        "Direct OT Root",
+        "Heart-Level Fulfillment"
+      ],
+      "rows": [
+        [
+          "Beatitudes: meek inherit earth (vv. 3–5)",
+          "Verbatim LXX Psalm 36:11 [37:11] & Isaiah 61:1–2",
+          "Messiah inaugurates the promised Kingdom on earth"
+        ],
+        [
+          "Fulfill every jot & tittle (vv. 17–20)",
+          "Isaiah 42:21; Jeremiah 31:33",
+          "Law brought to completion in Christ, never discarded"
+        ],
+        [
+          "Lust as heart-adultery (v. 28)",
+          "Exodus 20:17; Job 31:1; Proverbs 23:7",
+          "Exposes hidden root of sin; shatters Pharisee pride"
+        ],
+        [
+          "Swear not by throne/Jerusalem (vv. 33–37)",
+          "Isaiah 66:1; Psalm 48:2; Leviticus 19:12",
+          "Echoed verbatim in James 5:12 (“Yea, yea / Nay, nay”)"
+        ],
+        [
+          "Love enemies & be perfect (vv. 43–48)",
+          "Leviticus 19:2, 18; Deut 18:13; Job 9:20",
+          "Overturns sectarian hatred; points to Christ’s grace"
+        ]
+      ]
+    }
+  ]
+}

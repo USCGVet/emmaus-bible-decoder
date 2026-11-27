@@ -1,0 +1,361 @@
+{
+  "book": "Psalm",
+  "chapter": 69,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Top Messianic Crucifixion Psalm — Quoted Verbatim Seven Times Across All Four Gospels, Acts & Romans (Directly From LXX Psalm 68!): Second only to Psalm 22 in Passion prophecies, David’s lament in deep waters (note +1 LXX verse offset: KJV 69:n = LXX 68:n+1!) maps Jesus’s entire ministry and Cross with razor precision: “hated without a cause” while restoring what He never stole (LXX v. 5 / KJV v. 4 → quoted verbatim in John 15:25!), “the zeal of Thine house has eaten Me up” AND “reproaches fell upon Me” (LXX v. 10 / KJV v. 9 → BOTH halves quoted in John 2:17 & Rom 15:3!), deserted with no comforter (LXX v. 21 → Mark 14:50; Hippolytus!), fed gall and given vinegar to drink on the Cross (LXX v. 22 / KJV v. 21 → all four Gospels!), “table become a snare” and LXX-ONLY “bow down their back continually” (LXX vv. 23–24 / KJV vv. 22–23 → smoking-gun LXX proof quoted verbatim by Paul in Romans 11:9–10!), Judas’s desolate estate (LXX v. 26 / KJV v. 25 → Acts 1:20!), and the Book of the Living (LXX v. 29 → Rev 3:5) — closing NOT in permanent rejection, but in the triumphant Joseph-Charter finale: “For God will save Zion, and the cities of Judea shall be built!” (LXX vv. 36–37)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "For the end, [a Psalm] of David, for alternate [strains].",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Save me, O God; for the waters have come in to my soul.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "I am stuck fast in deep mire, and there is no standing: I am come in to the depths of the sea, and a storm has overwhelmed me.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "I am weary [of] crying, my throat has become hoarse; mine eyes have failed by my waiting on my God.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "They that hate me without a cause are more than the hairs of my head: my enemies that persecute me unrighteously are strengthened: then I restored that which I took not away.",
+      "highlights": [
+        {
+          "phrase": "They that hate me without a cause are more than the hairs of my head: my enemies that persecute me unrighteously are strengthened: then I restored that which I took not away.",
+          "type": "lxx_bridge",
+          "preview": "QUOTED VERBATIM BY JESUS IN JOHN 15:25 (“THEY HATED ME WITHOUT A CAUSE” — ἐμίσησάν με δωρεάν) + PURE SUBSTITUTIONARY ATONEMENT (“I RESTORED THAT WHICH I TOOK NOT AWAY”)! → In LXX v. 5 (KJV 69:4), Jesus calls the Psalms “their Law” and applies David’s causeless hatred directly to Himself—while paying back a sin-debt He NEVER incurred (2 Cor 5:21)!",
+          "hebrew": "רַבּוּ מִשַּׂעֲרוֹת רֹאשִׁי שֹׂנְאַי חִנָּם ... אֲשֶׁר לֹא־גָזַלְתִּי אָז אָשִׁיב (“More than the hairs of my head are those who hate me without cause [chinnam] ... what I did not steal, then I must restore”)",
+          "lxx_greek": "ἐπληθύνθησαν ὑπὲρ τὰς τρίχας τῆς κεφαλῆς μου οἱ μισοῦντές με δωρεάν ... ἃ οὐχ ἥρπασα, τότε ἀπετίννυον (“Multiplied beyond the hairs of my head are those hating me without cause [dorean] ... what I did not seize, then I paid back”)",
+          "nt_key": "John 15:25; Psalm 35:19; 2 Corinthians 5:21; Romans 3:24; Revelation 21:6",
+          "note": "Look at the astonishing Greek word δωρεάν (“without a cause / freely” — matching Hebrew חִנָּם) linking John 15:25, Romans 3:24, and Revelation 21:6: Jesus was hated δωρεάν (for nothing!) and paid back a debt He never stole so that sinners might be justified δωρεάν (freely!) and drink the Water of Life δωρεάν forever! And note your Hippolytus comment on the very next verse (LXX v. 6 / KJV v. 5): the sinless Christ speaks David’s confession not for personal guilt, but as the Sin-Bearer identifying completely with our foolishness and transgressions (2 Cor 5:21)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ps69_seven_nt_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "O God, thou knowest my foolishness; and my transgressions are not hidden from thee.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Let not them that wait on thee, O Lord of hosts, be ashamed on my account: let not them that seek thee, be ashamed on my account, O God of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For I have suffered reproach for thy sake; shame has covered my face.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "I became strange to my brethren, and a stranger to my mother's children.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For the zeal of thine house has eaten me up; and the reproaches of them that reproached thee are fallen upon me.",
+      "highlights": [
+        {
+          "phrase": "For the zeal of thine house has eaten me up; and the reproaches of them that reproached thee are fallen upon me.",
+          "type": "lxx_bridge",
+          "preview": "BOTH HALVES QUOTED VERBATIM IN THE NEW TESTAMENT — JOHN 2:17 (TEMPLE CLEANSING) & ROMANS 15:3 (CHRIST BEARING OUR REPROACH)! → Rarely does a single OT verse split cleanly across two separate NT authors, yet John quotes line 10a at the start of Jesus’s ministry while Paul quotes line 10b to show why Messiah refused to please Himself!",
+          "hebrew": "כִּי־קִנְאַת בֵּיתְךָ אֲכָלָתְנִי וְחֶרְפּוֹת חוֹרְפֶיךָ נָפְלוּ עָלָי (“For zeal for Your house has consumed me, and the insults of those who insult You have fallen upon me”)",
+          "lxx_greek": "ὅτι ὁ ζῆλος τοῦ οἴκου σου κατέφαγέν με, καὶ οἱ ὀνειδισμοὶ τῶν ὀνειδιζόντων σε ἐπέπεσαν ἐπ᾽ ἐμέ (“Because the zeal of Your house devoured me, and the reproaches of those reproaching You fell upon me”)",
+          "nt_key": "John 2:17; Romans 15:3; Hebrews 11:26; 13:13",
+          "note": "Notice one subtle tense tweak in John 2:17! LXX Psalm 68:10 uses past aorist κατέφαγεν (“consumed me”), whereas John’s disciples remember it in future tense καταφάγεταί με (“will consume me”) — pointing prophetically forward from the Temple cleansing straight to the Cross where Jesus’s consuming zeal for His Father’s House would literally cost Him His life!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ps69_seven_nt_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And I bowed down my soul with fasting, and that was made my reproach.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And I put on sackcloth for my covering; and I became a proverb to them.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "They that sit in the gate talked against me, and they that drank wine sang against me.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But I [will cry] to thee, O Lord, in my prayer; O God, it is a propitious time: in the multitude of thy mercy hear me, in the truth of thy salvation.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "O God, it is a propitious time:",
+          "greek": "καιρὸς εὐδοκίας, ὁ θεός",
+          "tag": "NT Link",
+          "tip": "KJV 69:13 ('an acceptable time') — exact counterpart to Isaiah 49:8 ('accepted time / day of salvation' → 2 Cor 6:2), cited by Hippolytus for Christ's cross-prayer 'Father, forgive them'!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Save me from the mire, that I stick not [in it]: let me be delivered from them that hate me, and from the deep waters.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Let not the waterflood drown me, nor let the deep swallow me up; neither let the well shut its mouth upon me.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Hear me, O Lord; for thy mercy is good: according to the multitude of thy compassions look upon me.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And turn not away thy face from thy servant; for I am afflicted: hear me speedily.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Draw nigh to my soul and redeem it: deliver me because of mine enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For thou knowest my reproach, and my shame, and my confusion; all that afflict me are before thee.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "My soul has waited for reproach and misery; and I waited for one to grieve with me, but there was none; and for one to comfort me, but I found none.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "They gave [me] also gall for my food, and made me drink vinegar for my thirst.",
+      "highlights": [
+        {
+          "phrase": "They gave [me] also gall for my food, and made me drink vinegar for my thirst.",
+          "type": "lxx_bridge",
+          "preview": "FULFILLED TO THE LETTER ON GOLGOTHA IN ALL FOUR GOSPELS (MATT 27:34, 48; MARK 15:23, 36; LUKE 23:36; JOHN 19:28–30)! → Right after LXX v. 21’s heartbreaking loneliness (“I waited for a comforter, and found none” — Hippolytus notes all the disciples fled in Mark 14:50!), Jesus cries “I thirst” specifically so this exact verse (LXX v. 22 / KJV v. 21) would be fulfilled!",
+          "hebrew": "וַיִּתְּנוּ בְּבָרוּתִי רֹאשׁ וְלִצְמָאִי יַשְׁקוּנִי חֹמֶץ (“And they put gall/poison in my food, and for my thirst they gave me sour vinegar to drink”)",
+          "lxx_greek": "καὶ ἔδωκαν εἰς τὸ βρῶμά μου χολὴν καὶ εἰς τὴν δίψαν μου ἐπότισάν με ὄξος (“And they gave gall for my food, and for my thirst they made me drink vinegar”)",
+          "nt_key": "Matthew 27:34, 48; Mark 15:23, 36; Luke 23:36; John 19:28–30",
+          "note": "Compare Greek χολήν (“gall”) and ὄξος (“sour wine / vinegar”) word-for-word with Matthew 27:34 (οἶνον μετὰ χολῆς — “wine mingled with gall”) and John 19:28–29 (“knowing that all things were now accomplished, that the scripture might be fulfilled, saith, I thirst... they filled a sponge with vinegar [ὄξους]”)! Even the exact liquids offered at Calvary were scripted 1,000 years earlier in LXX Psalm 68:22!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ps69_seven_nt_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "Let their table before them be for a snare, and for a recompence, and for a stumbling-block.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Let their table before them be for a snare, and for a recompence, and for a stumbling-block.",
+          "greek": "γενηθήτω ἡ τράπεζα αὐτῶν ἐνώπιον αὐτῶν εἰς παγίδα καὶ εἰς ἀνταπόδοσιν καὶ εἰς σκάνδαλον",
+          "tag": "LXX ⇄ MT",
+          "tip": "KJV 69:22 — MT reads 'for their peace/welfare' (לִשְׁלוֹמִים), whereas LXX reads 'for a recompence' (εἰς ἀνταπόδοσιν) — AND PAUL QUOTES LXX 'RECOMPENCE' VERBATIM IN ROMANS 11:9!"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "Let their eyes be darkened that they should not see; and bow down their back continually.",
+      "highlights": [
+        {
+          "phrase": "Let their eyes be darkened that they should not see; and bow down their back continually.",
+          "type": "lxx_bridge",
+          "preview": "SMOKING-GUN LXX PROOF QUOTED VERBATIM BY PAUL IN ROMANS 11:9–10! → Look at the unmistakable MT vs. LXX delta your study note nailed: MT reads “make their LOINS continually SHAKE” [מָתְנֵיהֶם הַמְעַד], whereas LXX reads “BOW DOWN THEIR BACK continually” [τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον] — and Paul quotes the LXX word for word in Romans 11:10!",
+          "hebrew": "תֶּחְשַׁכְנָה עֵינֵיהֶם מֵרְאוֹת וּמָתְנֵיהֶם תָּמִיד הַמְעַד (“Let their eyes grow dark from seeing, and make their loins continually totter/shake”)",
+          "lxx_greek": "σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ βλέπειν, καὶ τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον (“Let their eyes be darkened so as not to see, and bow down their back continually”)",
+          "nt_key": "Romans 11:9–11, 25–29; Isaiah 6:9–10; 29:10; Deuteronomy 29:4",
+          "note": "Here is both an airtight Septuagint lock AND a vital Joseph-Christian safeguard! First, Paul in Romans 11:9–10 quotes BOTH LXX v. 23 (“table a snare, recompence, stumbling-block”) and LXX v. 24 (“bow down their back continually” — NEVER in MT!). Second, whereas Hippolytus (cited in your note) took “always” to mean unending servitude, Paul himself IMMEDIATELY refutes permanent replacement in the VERY NEXT VERSE (Rom 11:11, 25–26): “Have they stumbled that they should fall? God forbid! Blindness IN PART has happened to Israel UNTIL the fullness of the Gentiles comes in, and so all Israel shall be saved!” — confirmed by this very Psalm’s own closing verses (LXX vv. 36–37)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps69_seven_nt_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "Pour out thy wrath upon them, and let the fury of thine anger take hold on them.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Let their habitation be made desolate; and let there be no inhabitant in their tents:",
+      "highlights": [
+        {
+          "phrase": "Let their habitation be made desolate; and let there be no inhabitant in their tents:",
+          "type": "lxx_bridge",
+          "preview": "QUOTED BY PETER ABOUT JUDAS ISCARIOT IN ACTS 1:20 (PAIRED WITH PSALM 109:8)! → Notice how Peter adapts LXX Psalm 68:26’s plural “their habitation” (ἡ ἔπαυλις αὐτῶν) to singular “HIS habitation” (ἡ ἔπαυλις αὐτοῦ) for Judas’s Field of Blood (*Akeldama*), while v. 29 (“blotted out of the book of the living”) directly echoes Exodus 32:32 & Revelation 3:5!",
+          "hebrew": "תְּהִי־טִירָתָם נְשַׁמָּה בְּאָהֳלֵיהֶם אַל־יְהִי יֹשֵׁב (“Let their encampment be desolate; in their tents let there be no dweller”)",
+          "lxx_greek": "γενηθήτω ἡ ἔπαυλις αὐτῶν ἠρημωμένη, καὶ ἐν τοῖς σκηνώμασιν αὐτῶν μὴ ἔστω ὁ κατοικῶν (“Let their homestead become desolated, and in their tents let there be no one dwelling”)",
+          "nt_key": "Acts 1:16–20; Matthew 23:38; Psalm 109:8; Revelation 3:5; 20:12",
+          "note": "Compare Peter’s exact Greek in Acts 1:20 (Γενηθήτω ἡ ἔπαυλις αὐτοῦ ἔρημος καὶ μὴ ἔστω ὁ κατοικῶν ἐν αὐτῇ) straight against LXX Psalm 68:26! Together with Jesus’s lament in Matthew 23:38 (“Behold, your house is left unto you desolate”), this verse spans both Judas’s personal field and Jerusalem’s 70 AD desolation — yet NEVER erases the final promise waiting ten verses later in vv. 36–37!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ps69_seven_nt_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "because they persecuted him whom thou hast smitten; and they have added to the grief of my wounds.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Add iniquity to their iniquity; and let them not come into thy righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Let them be blotted out of the book of the living, and let them not be written with the righteous.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Let them be blotted out of the book of the living,",
+          "greek": "ἐξαλειφθήτωσαν ἐκ βίβλου ζώντων",
+          "tag": "NT Link",
+          "tip": "KJV 69:28 — exact Greek verb ἐξαλείφω ('blot out') mirrored in Jesus's Sardis promise 'I will NOT blot out his name out of the book of life' (Rev 3:5)!"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "text": "I am poor and sorrowful; but the salvation of thy countenance has helped me.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "I will praise the name of my God with a song, I will magnify him with praise;",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "and [this] shall please God more than a young calf having horns and hoofs.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Let the poor see and rejoice; seek the Lord diligently, and ye shall live.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "For the Lord hears the poor, and does not set at nought his fettered ones.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Let the heavens and the earth praise him, the sea, and all things moving in them.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "For God will save Sion, and the cities of Judea shall be built; and [men] shall dwell there, and inherit it.",
+      "highlights": [
+        {
+          "phrase": "For God will save Sion, and the cities of Judea shall be built; and [men] shall dwell there, and inherit it.",
+          "type": "prophetic_link",
+          "preview": "THE JOSEPH-CHARTER FINALE THAT REFUTES PERMANENT DESOLATION! → After every dark imprecation of vv. 23–29, David’s own Psalm refuses to end in judgment—closing instead with God saving Zion, rebuilding the cities of Judah, and settling the seed of His servants in the land forever (v. 37 → matching Romans 11:26–29 & Ezekiel 36:33–38)!",
+          "hebrew": "כִּי אֱלֹהִים יוֹשִׁיעַ צִיּוֹן וְיִבְנֶה עָרֵי יְהוּדָה וְיָשְׁבוּ שָׁם וִירֵשׁוּהָ (“For God will save Zion and rebuild the cities of Judah, and they shall dwell there and possess it”)",
+          "lxx_greek": "ὅτι ὁ θεὸς σώσει τὴν Σιων, καὶ οἰκοδομηθήσονται αἱ πόλεις τῆς Ιουδαίας, καὶ κατοικήσουσιν ἐκεῖ καὶ κληρονομήσουσιν αὐτήν (“For God will save Zion, and the cities of Judea shall be built, and they shall dwell there and inherit it”)",
+          "nt_key": "Romans 11:26–29; Ezekiel 36:33–36; Psalm 102:13–16; Isaiah 61:4",
+          "note": "ALWAYS read Psalm 69 all the way to its final two verses! Anyone who stops at v. 28 [LXX v. 29] misses the heart of God: the exact same Psalm that pronounces temporary judicial blindness (vv. 23–24 → Rom 11:9–10) climaxes in God saving Zion and rebuilding Judah’s cities (vv. 36–37 → Rom 11:26)! Judgment clears the way for mercy—never replaces it!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps69_seven_nt_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 37,
+      "text": "And the seed of his servants shall possess it, and they that love his name shall dwell therein.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 68,
+  "lxx_structural_note": "EXACT +1 LXX VERSE OFFSET: Because Brenton’s Septuagint numbers the superscription (“For the end, of David...”) as v. 1, EVERY verse in LXX Psalm 68 is 1 number higher than KJV Psalm 69 (KJV 69:4 = LXX 68:5; KJV 69:9 = LXX 68:10; KJV 69:21 = LXX 68:22; KJV 69:22–23 = LXX 68:23–24; KJV 69:25 = LXX 68:26; KJV 69:35–36 = LXX 68:36–37)!",
+  "exhibits": [
+    {
+      "id": "ps69_seven_nt_quotes",
+      "type": "table",
+      "title": "Psalm 69 (LXX 68) — Seven Verbatim New Testament Fulfillments",
+      "subtitle": "How Jesus, John, Peter, and Paul quoted LXX Psalm 68 directly from start to finish.",
+      "verses": [
+        5,
+        10,
+        22,
+        24,
+        26,
+        36
+      ],
+      "columns": [
+        "LXX 68 (KJV 69)",
+        "Psalm Line & LXX Signature",
+        "Direct NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "v. 5 (69:4)",
+          "“Hated me without a cause [δωρεάν]”",
+          "John 15:25 (Jesus quoting Psalm as “their Law”)"
+        ],
+        [
+          "v. 10a (69:9a)",
+          "“Zeal of Thine house has eaten me up”",
+          "John 2:17 (Temple cleansing)"
+        ],
+        [
+          "v. 10b (69:9b)",
+          "“Reproaches of them that reproached Thee fell on me”",
+          "Romans 15:3 (Christ bearing our reproach)"
+        ],
+        [
+          "v. 22 (69:21)",
+          "“Gave me gall [χολήν] & vinegar [ὄξος]”",
+          "Matt 27:34, 48; John 19:28–30 (Calvary)"
+        ],
+        [
+          "vv. 23–24 (69:22–23)",
+          "LXX-only “recompence” & “bow down their back”",
+          "Romans 11:9–10 (quoted verbatim from LXX!)"
+        ],
+        [
+          "v. 26 (69:25)",
+          "“Let their habitation [ἔπαυλις] be desolate”",
+          "Acts 1:20 (Judas’s Field of Blood)"
+        ],
+        [
+          "vv. 36–37 (69:35–36)",
+          "“God will save Zion & rebuild cities of Judea”",
+          "Romans 11:26–29 (temporary blindness → full rescue!)"
+        ]
+      ]
+    }
+  ]
+}

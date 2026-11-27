@@ -232,6 +232,17 @@
       "subtitle": "Balaam’s “Last Days” Torah Oracle & The Hidden LXX Gog Bombshell: In v. 7, the Septuagint an"
     },
     {
+      "id": "deuteronomy_2",
+      "file": "chapters/deuteronomy_2.json",
+      "book": "Deuteronomy",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "Law of Moses",
+      "label": "Deuteronomy 2",
+      "lxxLabel": "LXX 2",
+      "subtitle": "God’s Sovereign Borders for Edom, Moab & Ammon, the 40-Year Wilderness Testing (Jesus’s 40 D"
+    },
+    {
       "id": "deuteronomy_32",
       "file": "chapters/deuteronomy_32.json",
       "book": "Deuteronomy",
@@ -265,6 +276,17 @@
       "subtitle": "Job’s opening lament from the ash-heap: a forensic shadow of mortal agony in flesh, unmaking"
     },
     {
+      "id": "job_30",
+      "file": "chapters/job_30.json",
+      "book": "Job",
+      "chapter": 30,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 30",
+      "lxxLabel": "LXX 30",
+      "subtitle": "The Innocent Sufferer Scorned, Spat Upon & Stripped of His Garment (LXX v. 13!) — Job’s Agon"
+    },
+    {
       "id": "job_38",
       "file": "chapters/job_38.json",
       "book": "Job",
@@ -296,6 +318,17 @@
       "label": "Psalm 18",
       "lxxLabel": "LXX 17",
       "subtitle": "The Cosmic Rescue of God’s Anointed — Birth-Pangs of Death Broken (Acts 2:24), Cherub-Mounte"
+    },
+    {
+      "id": "psalm_69",
+      "file": "chapters/psalm_69.json",
+      "book": "Psalm",
+      "chapter": 69,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 69",
+      "lxxLabel": "LXX 68",
+      "subtitle": "Top Messianic Crucifixion Psalm — Quoted Verbatim Seven Times Across All Four Gospels, Acts "
     },
     {
       "id": "psalm_90",
@@ -1079,6 +1112,28 @@
       "subtitle": "The Complete OT Prototype of 1 Thessalonians 5:3, “Old Paths” Rest for Souls (Matt 11:29), U"
     },
     {
+      "id": "jeremiah_8",
+      "file": "chapters/jeremiah_8.json",
+      "book": "Jeremiah",
+      "chapter": 8,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 8",
+      "lxxLabel": "LXX 8",
+      "subtitle": "The Lying Pen of the Scribes, the Barren Fig & Vine, LXX Omission of MT vv. 10b–12, Warhorse"
+    },
+    {
+      "id": "jeremiah_9",
+      "file": "chapters/jeremiah_9.json",
+      "book": "Jeremiah",
+      "chapter": 9,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 9",
+      "lxxLabel": "LXX 9",
+      "subtitle": "Deceitful Peace & Family Betrayal (Red Horse & Luke 21:16!), Jerusalem Made a Ruin, Wormwood"
+    },
+    {
       "id": "jeremiah_28",
       "file": "chapters/jeremiah_28.json",
       "book": "Jeremiah",
@@ -1121,6 +1176,17 @@
       "label": "Ezekiel 1",
       "lxxLabel": "LXX 1",
       "subtitle": "Ezekiel’s priestly inauguration at age 30 beside a river as the heavens open—beholding a hig"
+    },
+    {
+      "id": "ezekiel_5",
+      "file": "chapters/ezekiel_5.json",
+      "book": "Ezekiel",
+      "chapter": 5,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 5",
+      "lxxLabel": "LXX 5",
+      "subtitle": "Ezekiel’s Shaved-Hair Sign-Act, the Stunning MT (Thirds) vs. LXX (Fourths!) Delta Mirroring "
     },
     {
       "id": "ezekiel_8",
@@ -1464,6 +1530,17 @@
       "subtitle": "The Judgment of Edom’s Eagle & The Two-House Flame: Yahweh drags down Edom’s proud eagle nes"
     },
     {
+      "id": "zephaniah_2",
+      "file": "chapters/zephaniah_2.json",
+      "book": "Zephaniah",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Zephaniah 2",
+      "lxxLabel": "LXX 2",
+      "subtitle": "Gather Before the Decree & “Be Hid in the Day of Wrath” (vv. 1–3 → 1 Thess 5:3; Isa 26:20; Z"
+    },
+    {
       "id": "zechariah_1",
       "file": "chapters/zechariah_1.json",
       "book": "Zechariah",
@@ -1618,6 +1695,17 @@
       "subtitle": "The Final Siege of Jerusalem (Armageddon!), Messiah’s Feet Splitting the Mount of Olives (v."
     },
     {
+      "id": "matthew_5",
+      "file": "chapters/matthew_5.json",
+      "book": "Matthew",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Matthew 5",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Sermon on the Mount (Greater Moses on the Mountain!): Opening His Kingd"
+    },
+    {
       "id": "matthew_24",
       "file": "chapters/matthew_24.json",
       "book": "Matthew",
@@ -1627,6 +1715,28 @@
       "label": "Matthew 24",
       "lxxLabel": "GNT",
       "subtitle": "NT Master Key — The Olivet Discourse Blueprint: Sitting on the Mount of Olives (Ezek 11:23; "
+    },
+    {
+      "id": "luke_19",
+      "file": "chapters/luke_19.json",
+      "book": "Luke",
+      "chapter": 19,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 19",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Zacchaeus’s Fourfold Restoration, the Parable of the Nobleman Departing for"
+    },
+    {
+      "id": "luke_21",
+      "file": "chapters/luke_21.json",
+      "book": "Luke",
+      "chapter": 21,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 21",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Luke’s Olivet Discourse: Temple Stones, “Fearful Sights” (φόβητρα), Fleeing"
     },
     {
       "id": "luke_24",
@@ -1662,6 +1772,39 @@
       "subtitle": "Water (Work & Mosaic Law) Transformed Into Wine (Finished Work, Rest & New Covenant Joy): On"
     },
     {
+      "id": "acts_10",
+      "file": "chapters/acts_10.json",
+      "book": "Acts",
+      "chapter": 10,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Acts 10",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Gentile Pentecost at Cornelius’s House: A God-Fearing Roman Centurion W"
+    },
+    {
+      "id": "acts_13",
+      "file": "chapters/acts_13.json",
+      "book": "Acts",
+      "chapter": 13,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Acts 13",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Paul’s First Missionary Launch & Monumental Synagogue Sermon at Pisidian An"
+    },
+    {
+      "id": "romans_10",
+      "file": "chapters/romans_10.json",
+      "book": "Romans",
+      "chapter": 10,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 10",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Ten Verbatim OT Quotes Building the Bridge Into Romans 11: Christ the Goal "
+    },
+    {
       "id": "romans_11",
       "file": "chapters/romans_11.json",
       "book": "Romans",
@@ -1695,6 +1838,17 @@
       "subtitle": "Paul’s constitutional blueprint of Gentile inclusion: rescued from the cosmic powers of the "
     },
     {
+      "id": "2_thessalonians_2",
+      "file": "chapters/2_thessalonians_2.json",
+      "book": "2 Thessalonians",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Thessalonians 2",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Gathering Unto Christ, the Falling Away (Apostasia), the Man of Lawless"
+    },
+    {
       "id": "hebrews_9",
       "file": "chapters/hebrews_9.json",
       "book": "Hebrews",
@@ -1715,6 +1869,28 @@
       "label": "Hebrews 10",
       "lxxLabel": "GNT",
       "subtitle": "Completes Hebrews 9’s Starting Gun argument: decoding the Law as a shadow of Christ’s once-f"
+    },
+    {
+      "id": "james_2",
+      "file": "chapters/james_2.json",
+      "book": "James",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "James 2",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Zero Partiality in Christ’s Assembly, the Royal Law of Leviticus 19:18, One"
+    },
+    {
+      "id": "1_peter_1",
+      "file": "chapters/1_peter_1.json",
+      "book": "1 Peter",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Peter 1",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Exiles of the Dispersion Guarded for Salvation’s Last-Time Unveiling, OT Pr"
     },
     {
       "id": "revelation_1",
