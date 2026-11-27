@@ -302,6 +302,10 @@ def write_chapter_from_spec(spec: dict) -> Path:
     if spec.get("exhibits"):
         out["exhibits"] = spec["exhibits"]
 
+    serialized = json.dumps(out, ensure_ascii=False)
+    if re.search(r"80\s*%|80\s+percent", serialized, re.I):
+        raise ValueError(f"{book} {chapter} contains internal '80% Rule' jargon — rewrite in plain public language.")
+
     slug = slug_for(book, chapter)
     target = CHAPTERS_DIR / f"{slug}.json"
     target.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -318,10 +322,13 @@ def validate_all() -> int:
         if p.name == "manifest.json":
             continue
         ch_count += 1
-        d = json.loads(p.read_text(encoding="utf-8"))
+        raw_text = p.read_text(encoding="utf-8")
+        d = json.loads(raw_text)
         hl_c = 0
         gl_c = 0
         bad = []
+        if re.search(r"80\s*%|80\s+percent", raw_text, re.I):
+            bad.append(("internal_jargon", 0, "80% Rule"))
         for v in d["verses"]:
             for h in v.get("highlights", []):
                 hl_c += 1

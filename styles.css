@@ -887,7 +887,7 @@ body.has-trail {
   border-bottom-style: solid;
 }
 
-/* Epistemic 80% Rule encoded right into the underline texture! */
+/* Textual confidence levels encoded right into the underline texture */
 .hl.conf-locked { border-bottom-style: solid; }
 .hl.conf-strong_echo, .hl.conf-high { border-bottom-style: dashed; }
 .hl.conf-inconclusive { border-bottom-style: dotted; }

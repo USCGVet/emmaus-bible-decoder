@@ -43,7 +43,7 @@
     },
     strong_echo: {
       label: 'Strong Echo',
-      desc: 'High-signal structural or typological blueprint held as working theory (80% Rule).'
+      desc: 'High-signal structural or typological blueprint held carefully as a working echo.'
     },
     high: {
       label: 'High Confidence',
@@ -51,7 +51,7 @@
     },
     inconclusive: {
       label: 'Inconclusive',
-      desc: 'Genuinely open timeline or overlap in the Greek/Hebrew—left unforced per the 80% Rule.'
+      desc: 'Genuinely open timeline or overlap in the Greek/Hebrew—left unforced (1 Cor 13:12).'
     }
   };
 
