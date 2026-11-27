@@ -1,0 +1,172 @@
+{
+  "book": "1 Thessalonians",
+  "chapter": 3,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Ordinary Tribulation vs. Divine Wrath, Real Perseverance Warnings & Verbatim LXX Zechariah 14:5 (“With All His Saints”!) — Appointed for Earthly Affliction Not God’s Wrath (vv. 3–4 → John 16:33; 1 Thess 5:9!), Sober Apostolic Concern Against the Tempter (vv. 5, 8 → Heb 3:12–14; Jude 24!), and Hearts Established Blameless in Holiness at Christ’s Coming With ALL His Saints (vv. 11–13 → VERBATIM LXX ZECHARIAH 14:5!): Torn away from Thessalonica too soon, Paul sends Timothy back from Athens to steady the young church under fierce persecution (`vv. 1–5`). When Timothy returns with radiant news of their steadfast faith and love (`vv. 6–8`), Paul erupts into one of the highest Christological prayers in Scripture (`vv. 11–13`) — joining God the Father and the Lord Jesus under a SINGLE singular verb (`v. 11`) and closing by quoting LXX Zechariah 14:5 verbatim, showing Messiah returning **with ALL His saints** (`v. 13`)!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Wherefore when we could no longer forbear, we thought it good to be left at Athens alone;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And sent Timotheus, our brother, and minister of God, and our fellowlabourer in the gospel of Christ, to establish you, and to comfort you concerning your faith:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "That no man should be moved by these afflictions: for yourselves know that we are appointed thereunto.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For verily, when we were with you, we told you before that we should suffer tribulation; even as it came to pass, and ye know.",
+      "highlights": [
+        {
+          "phrase": "For verily, when we were with you, we told you before that we should suffer tribulation; even as it came to pass, and ye know.",
+          "type": "typology_clock",
+          "preview": "EARTHLY TRIBULATION (`θλῖψις`) ≠ GOD’S WRATH (`ὀργή`)! → Your v. 4 note catches one of the most essential distinctions in biblical prophecy! Believers ARE “appointed” (`κείμεθα`, v. 3) to suffer ordinary worldly **tribulation (`θλῖψις`, v. 4; cf. John 16:33; Acts 14:22)** — “even as it already came to pass” right there in first-century Macedonia! — whereas believers are explicitly **NOT appointed to God’s eschatological WRATH (`ὀργή`, 1 Thess 1:10; 5:9)**!",
+          "hebrew": "צָרוֹת רַבּוֹת לַצַּדִּיק וּמִכֻּלָּם יַצִּילֶנּוּ יְהוָה [Ps 34:19] (“Many are the afflictions of the righteous, but YHWH delivers him out of them all”)",
+          "lxx_greek": "ὅτι μέλλομεν θλίβεσθαι, καθὼς καὶ ἐγένετο καὶ οἴδατε (“That we are about to suffer affliction/tribulation [thlibesthai], just as indeed it came to pass and you know”)",
+          "nt_key": "Psalm 34:19; John 16:33; Acts 14:22; 1 Thessalonians 1:10; 5:9",
+          "note": "Never confuse man’s persecution (`θλῖψις`, squeezing pressure from a fallen world) with God’s judicial **wrath (`ὀργή`, Day-of-the-Lord judgment)**! Paul uses the exact same Greek verb `τίθημι / κεῖμαι` (“appointed”) across both halves of this letter: in `3:3` believers ARE appointed (`κείμεθα`) for earthly afflictions, yet in `5:9` **“God hath NOT appointed (`ἔθετο`) us to wrath (`ὀργή`)”**!",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "1thess3_zech14_saints"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "For this cause, when I could no longer forbear, I sent to know your faith, lest by some means the tempter have tempted you, and our labour be in vain.",
+      "highlights": [
+        {
+          "phrase": "For this cause, when I could no longer forbear, I sent to know your faith, lest by some means the tempter have tempted you, and our labour be in vain.",
+          "type": "legal_covenant",
+          "preview": "REAL PERSEVERANCE WARNINGS & DIVINE KEEPING POWER (vv. 5, 8, 13 → HEBREWS 3:12–14; JOHN 10:28; 1 PETER 1:5)! → Your vv. 5 & 8 notes ask one of theology’s deepest, most honest questions: why does Paul fear “lest the tempter have tempted you and our labor be in vain” (`v. 5`), and write “now we live, **IF (`ἐάν`)** ye stand fast in the Lord” (`v. 8`)? Scripture refuses cheap presumption! God’s warnings against apostasy are REAL instruments through which He keeps genuine believers clinging to Christ (`Heb 3:12–14; Col 1:23`) — while v. 13 immediately pairs that warning with God’s sovereign grace: **“to the end HE may establish (`στηρίξαι`) your hearts unblameable”**!",
+          "hebrew": "הִשָּׁמֶר לְךָ פֶּן־תִּשְׁכַּח אֶת־יְהוָה [Deut 6:12] ... יְהוָה יִשְׁמָרְךָ מִכָּל־רָע [Ps 121:7] (“Take care lest you forget YHWH ... YHWH will keep you from all evil”)",
+          "lxx_greek": "ἔπεμψα εἰς τὸ γνῶναι τὴν πίστιν ὑμῶν, μή πως ἐπείρασεν ὑμᾶς ὁ πειράζων καὶ εἰς κενὸν γένηται ὁ κόπος ἡμῶν [v. 5] ... ὅτι νῦν ζῶμεν ἐὰν ὑμεῖς στήκετε ἐν κυρίῳ [v. 8] (“I sent to learn about your faith, lest somehow the tempter had tempted you and our labor become in vain ... for now we live, if you stand firm in the Lord”)",
+          "nt_key": "Matthew 13:20–21; John 10:27–29; Colossians 1:22–23; Hebrews 3:12–14; 1 Peter 1:5; Jude 24",
+          "note": "Hold BOTH halves of biblical tension honestly (`1 Cor 13:12` Open Study on eternal security vs. conditional perseverance)! On the human side, Jesus’ parable of the rocky soil (`Matt 13:20–21`) and Paul’s anxiety here (`vv. 5, 8`) prove shallow, unrooted profession can wither under persecution — no one can coast on a past prayer while abandoning Christ! On the divine side, **1 Peter 1:5** reveals how God preserves His elect: **“kept by the power of God THROUGH FAITH”** — and Paul’s very next prayer (`v. 13`, echoed in `5:23–24`) asks **God Himself** to establish their hearts blameless until Jesus returns!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "1thess3_zech14_saints"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "But now when Timotheus came from you unto us, and brought us good tidings of your faith and charity, and that ye have good remembrance of us always, desiring greatly to see us, as we also to see you:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Therefore, brethren, we were comforted over you in all our affliction and distress by your faith:",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For now we live, if ye stand fast in the Lord.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "For now we live, if ye stand fast in the Lord.",
+          "greek": "ὅτι νῦν ζῶμεν ἐὰν ὑμεῖς στήκετε ἐν κυρίῳ",
+          "tag": "Stand Fast",
+          "tip": "στήκετε ('stand firm' like soldiers holding a battle line) is followed by a vivid real condition ('if you keep standing') — true faith proves itself by perseverance in Christ!"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "For what thanks can we render to God again for you, for all the joy wherewith we joy for your sakes before our God;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Night and day praying exceedingly that we might see your face, and might perfect that which is lacking in your faith?",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Now God himself and our Father, and our Lord Jesus Christ, direct our way unto you.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Now God himself and our Father, and our Lord Jesus Christ, direct our way unto you.",
+          "greek": "αὐτὸς δὲ ὁ θεὸς καὶ πατὴρ ἡμῶν καὶ ὁ κύριος ἡμῶν Ἰησοῦς κατευθύναι τὴν ὁδὸν ἡμῶν πρὸς ὑμᾶς",
+          "tag": "Singular Verb Deity",
+          "tip": "STUNNING CHRISTOLOGY: TWO divine subjects — 'our God and Father' AND 'our Lord Jesus' — govern ONE SINGULAR verb κατευθύναι ('may He direct')! Father and Son act as ONE sovereign God!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And the Lord make you to increase and abound in love one toward another, and toward all men, even as we do toward you:",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "To the end he may stablish your hearts unblameable in holiness before God, even our Father, at the coming of our Lord Jesus Christ with all his saints.",
+      "highlights": [
+        {
+          "phrase": "To the end he may stablish your hearts unblameable in holiness before God, even our Father, at the coming of our Lord Jesus Christ with all his saints.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX ZECHARIAH 14:5 — “AT THE COMING OF OUR LORD JESUS CHRIST WITH ALL HIS SAINTS”! → Your v. 13 note locks onto one of the greatest Day-of-the-Lord anchors in the entire Bible (`1 Thess 2:19; 3:13; 4:14; 5:9; Matt 24:29–31`)! Quoting LXX **Zechariah 14:5** word-for-word (`μετὰ πάντων τῶν ἁγίων αὐτοῦ`), Paul transfers YHWH’s Mount-of-Olives descent directly onto Jesus AND shows His redeemed saints ALREADY with Him when He descends in glory!",
+          "hebrew": "וּבָא יְהוָה אֱלֹהַי כָּל־קְדֹשִׁים עִמָּךְ [Zech 14:5; LXX: καὶ ἥξει κύριος ὁ θεός μου καὶ πάντες οἱ ἅγιοι μετ᾽ αὐτοῦ] (“And YHWH my God shall come, and all the holy ones with You [LXX: with Him]”)",
+          "lxx_greek": "εἰς τὸ στηρίξαι ὑμῶν τὰς καρδίας ἀμέμπτους ἐν ἁγιωσύνῃ ἔμπροσθεν τοῦ θεοῦ καὶ πατρὸς ἡμῶν ἐν τῇ παρουσίᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ μετὰ πάντων τῶν ἁγίων αὐτοῦ (“So as to establish your hearts blameless in holiness before our God and Father at the coming [parousia] of our Lord Jesus with all His holy ones/saints”)",
+          "nt_key": "Zechariah 14:5; Matthew 24:29–31; 1 Thessalonians 2:19; 4:14–17; 5:9; Jude 14; Revelation 19:14",
+          "note": "Look at the stunning convergence of **Zechariah 14:5 + 1 Thessalonians 3:13 + 1 Thessalonians 4:14 + Revelation 19:14**! First, **full YHWH-deity**: Zechariah says “YHWH my God shall come with all the holy ones”; Paul seamlessly substitutes **“our Lord Jesus”**! Second, **who are “all His holy ones” (`πάντων τῶν ἁγίων αὐτοῦ`)**? In Zechariah 14:5 and Deut 33:2 the phrase encompasses heavenly angelic armies (`cf. 2 Thess 1:7`), AND Paul’s very next chapter (`1 Thess 4:14`: *“them also which sleep in Jesus will God bring WITH Him”*, echoed in `Rev 19:14`) proves **the redeemed saints themselves** are gathered into His presence BEFORE He descends to earth — confirming our escape from divine wrath (`1 Thess 5:9`) while keeping exact pre-trib vs. pre-wrath sequence an open, reverent **Open Study** (`1 Cor 13:12`)!",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "1thess3_zech14_saints"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "1 Thessalonians 3 climaxes with a thunderous Septuagint transfer in v. 13: Paul takes **LXX Zechariah 14:5** (`καὶ ἥξει κύριος ὁ θεός μου καὶ πάντες οἱ ἅγιοι μετ᾽ αὐτοῦ`, “And the Lord my God shall come, and ALL the holy ones with Him”) and applies it directly to **“the coming (`παρουσία`) of our Lord Jesus Christ with ALL His saints (`μετὰ πάντων τῶν ἁγίων αὐτοῦ`)”** — proving both the full YHWH-deity of Jesus and the saints’ presence with Him at His return!",
+  "exhibits": [
+    {
+      "id": "1thess3_zech14_saints",
+      "type": "table",
+      "title": "1 Thessalonians 3 — Earthly Tribulation, Perseverance & Zechariah 14:5",
+      "subtitle": "Distinguishing worldly affliction from God’s wrath and tracing Paul’s verbatim LXX Zechariah 14:5 transfer.",
+      "verses": [
+        4,
+        5,
+        13
+      ],
+      "columns": [
+        "1 Thess 3 Anchor",
+        "Greek / LXX Key",
+        "Prophetic & Pastoral Truth"
+      ],
+      "rows": [
+        [
+          "vv. 3–4 (Earthly Tribulation)",
+          "θλίβεσθαι (ordinary affliction) ≠ ὀργή (God’s wrath)",
+          "Saints endure worldly pressure (John 16:33) yet are delivered from divine wrath (1 Thess 5:9)"
+        ],
+        [
+          "vv. 5, 8 (Perseverance)",
+          "ἐὰν ὑμεῖς στήκετε ἐν κυρίῳ (if you stand firm)",
+          "Real warnings guard living faith while God establishes blameless hearts (v. 13; 1 Pet 1:5)"
+        ],
+        [
+          "v. 13 (Zechariah 14:5)",
+          "μετὰ πάντων τῶν ἁγίων αὐτοῦ (verbatim LXX Zech 14:5)",
+          "YHWH’s descent transferred to Jesus; saints ALREADY with Him at His coming (1 Thess 4:14; Rev 19:14)"
+        ]
+      ]
+    }
+  ]
+}

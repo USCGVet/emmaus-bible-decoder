@@ -1871,6 +1871,17 @@
       "subtitle": "Gather Before the Decree & “Be Hid in the Day of Wrath” (vv. 1–3 → 1 Thess 5:3; Isa 26:20; Z"
     },
     {
+      "id": "zephaniah_3",
+      "file": "chapters/zephaniah_3.json",
+      "book": "Zephaniah",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Zephaniah 3",
+      "lxxLabel": "LXX 3",
+      "subtitle": "The Book of Zephaniah Complete (3/3) — Woe to the Rebellious City (vv. 1–7 → Ezek 22:26–27!)"
+    },
+    {
       "id": "zechariah_1",
       "file": "chapters/zechariah_1.json",
       "book": "Zechariah",
@@ -2366,6 +2377,17 @@
       "subtitle": "NT Decoder Key — Six Interlocking OT Quotations Proving Justification by Faith Alone: Gospel"
     },
     {
+      "id": "ephesians_1",
+      "file": "chapters/ephesians_1.json",
+      "book": "Ephesians",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Ephesians 1",
+      "lxxLabel": "GNT",
+      "subtitle": "A 202-Word Trinitarian Symphony, Summing Up All Things in Christ at the Fulness of Times & P"
+    },
+    {
       "id": "ephesians_2",
       "file": "chapters/ephesians_2.json",
       "book": "Ephesians",
@@ -2375,6 +2397,17 @@
       "label": "Ephesians 2",
       "lxxLabel": "GNT",
       "subtitle": "Paul’s constitutional blueprint of Gentile inclusion: rescued from the cosmic powers of the "
+    },
+    {
+      "id": "ephesians_3",
+      "file": "chapters/ephesians_3.json",
+      "book": "Ephesians",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Ephesians 3",
+      "lxxLabel": "GNT",
+      "subtitle": "The Revealed Mystery Refuting Hyper-Dispensationalism, Triple-Joint Gentile Fellow-Heirs of "
     },
     {
       "id": "ephesians_4",
@@ -2388,6 +2421,28 @@
       "subtitle": "Walking Worthy in Sevenfold Unity (vv. 1–6 → Deut 6:4!), Unlocking the Famous Psalm 68:18 “R"
     },
     {
+      "id": "ephesians_5",
+      "file": "chapters/ephesians_5.json",
+      "book": "Ephesians",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Ephesians 5",
+      "lxxLabel": "GNT",
+      "subtitle": "Walking as Children of Light, The Isaiah 60 Resurrection-Hymn & The Great Mystery of Christ "
+    },
+    {
+      "id": "ephesians_6",
+      "file": "chapters/ephesians_6.json",
+      "book": "Ephesians",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Ephesians 6",
+      "lxxLabel": "GNT",
+      "subtitle": "The Fifth Commandment, Impartial Heavenly Master & The Whole Armor of God Lifted Straight Fr"
+    },
+    {
       "id": "colossians_1",
       "file": "chapters/colossians_1.json",
       "book": "Colossians",
@@ -2399,6 +2454,17 @@
       "subtitle": "The Supreme Cosmic Christ-Hymn — Rescued From Darkness Into the Beloved Son’s Kingdom (vv. 1"
     },
     {
+      "id": "colossians_2",
+      "file": "chapters/colossians_2.json",
+      "book": "Colossians",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Colossians 2",
+      "lxxLabel": "GNT",
+      "subtitle": "All Treasures of Wisdom & Fullness of Deity Bodily in Christ (vv. 2–3, 9!), Heart Circumcisi"
+    },
+    {
       "id": "colossians_3",
       "file": "chapters/colossians_3.json",
       "book": "Colossians",
@@ -2408,6 +2474,50 @@
       "label": "Colossians 3",
       "lxxLabel": "GNT",
       "subtitle": "Risen With Christ at God’s Right Hand (vv. 1–4 → Ps 110:1!), Appearing With Him in Glory Bef"
+    },
+    {
+      "id": "colossians_4",
+      "file": "chapters/colossians_4.json",
+      "book": "Colossians",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Colossians 4",
+      "lxxLabel": "GNT",
+      "subtitle": "The Book of Colossians Complete (4/4) — Earthly Masters Answering to a Master in Heaven (v. "
+    },
+    {
+      "id": "1_thessalonians_1",
+      "file": "chapters/1_thessalonians_1.json",
+      "book": "1 Thessalonians",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Thessalonians 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Faith, Love & Steadfast Hope Waiting for the Risen Son From Heaven — The First Pauline Triad"
+    },
+    {
+      "id": "1_thessalonians_2",
+      "file": "chapters/1_thessalonians_2.json",
+      "book": "1 Thessalonians",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Thessalonians 2",
+      "lxxLabel": "GNT",
+      "subtitle": "A Nursing Mother, A Charging Father & Our Crown of Rejoicing at Christ’s Coming — Authentic "
+    },
+    {
+      "id": "1_thessalonians_3",
+      "file": "chapters/1_thessalonians_3.json",
+      "book": "1 Thessalonians",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Thessalonians 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Ordinary Tribulation vs. Divine Wrath, Real Perseverance Warnings & Verbatim LXX Zechariah 1"
     },
     {
       "id": "1_thessalonians_4",
@@ -2432,6 +2542,17 @@
       "subtitle": "NT Decoder Key — The Thief in the Night, Jeremiah 6’s Exact 3-Part “Peace and Safety / Birth"
     },
     {
+      "id": "2_thessalonians_1",
+      "file": "chapters/2_thessalonians_1.json",
+      "book": "2 Thessalonians",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Thessalonians 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Righteous Recompense at Christ’s Flaming-Fire Appearing — Rest for the Afflicted & Vengeance"
+    },
+    {
       "id": "2_thessalonians_2",
       "file": "chapters/2_thessalonians_2.json",
       "book": "2 Thessalonians",
@@ -2441,6 +2562,17 @@
       "label": "2 Thessalonians 2",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — The Gathering Unto Christ, the Falling Away (Apostasia), the Man of Lawless"
+    },
+    {
+      "id": "2_thessalonians_3",
+      "file": "chapters/2_thessalonians_3.json",
+      "book": "2 Thessalonians",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Thessalonians 3",
+      "lxxLabel": "GNT",
+      "subtitle": "The Word Running Swiftly, Honest Labor Over Idleness & Paul’s Handwritten Signature Token — "
     },
     {
       "id": "hebrews_4",
@@ -2487,6 +2619,17 @@
       "subtitle": "NT Decoder Key — The Hall of Faith Built Entirely on Septuagint Torah & Prophets: Defining f"
     },
     {
+      "id": "james_1",
+      "file": "chapters/james_1.json",
+      "book": "James",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "James 1",
+      "lxxLabel": "GNT",
+      "subtitle": "To the Twelve Tribes in the Dispersion — Joy Under Testing, Verbatim LXX Isaiah 40:6–8, The "
+    },
+    {
       "id": "james_2",
       "file": "chapters/james_2.json",
       "book": "James",
@@ -2496,6 +2639,28 @@
       "label": "James 2",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Zero Partiality in Christ’s Assembly, the Royal Law of Leviticus 19:18, One"
+    },
+    {
+      "id": "james_3",
+      "file": "chapters/james_3.json",
+      "book": "James",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "James 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Stricter Judgment for Teachers, The Hell-Kindled Tongue, Humanity in God’s Image & Wisdom Fr"
+    },
+    {
+      "id": "james_4",
+      "file": "chapters/james_4.json",
+      "book": "James",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "James 4",
+      "lxxLabel": "GNT",
+      "subtitle": "Spiritual Adultery vs. God’s Jealous Grace, Verbatim LXX Proverbs 3:34 & Life as Morning Vap"
     },
     {
       "id": "james_5",
@@ -2540,6 +2705,28 @@
       "label": "1 Peter 3",
       "lxxLabel": "GNT",
       "subtitle": "Covenant Marriage as “Heirs Together of the Grace of Life” (vv. 1–7 → Gen 18:12; Ps 128:3; M"
+    },
+    {
+      "id": "1_peter_4",
+      "file": "chapters/1_peter_4.json",
+      "book": "1 Peter",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Peter 4",
+      "lxxLabel": "GNT",
+      "subtitle": "Arming With Christ’s Suffering Mind (vv. 1–6), “Love Covers a Multitude of Sins” From Prover"
+    },
+    {
+      "id": "1_peter_5",
+      "file": "chapters/1_peter_5.json",
+      "book": "1 Peter",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Peter 5",
+      "lxxLabel": "GNT",
+      "subtitle": "The Book of 1 Peter Complete (5/5) — Shepherding Without Domination Until the Chief Shepherd"
     },
     {
       "id": "revelation_1",

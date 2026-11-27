@@ -1,0 +1,194 @@
+{
+  "book": "1 Peter",
+  "chapter": 5,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The Book of 1 Peter Complete (5/5) — Shepherding Without Domination Until the Chief Shepherd Appears (vv. 1–4 → Ezek 34; John 21:15–17!), Verbatim LXX Proverbs 3:34 & Psalm 55:22 (“God Resisteth the Proud... Cast All Your Care Upon Him,” vv. 5–7!), Watching Against the Roaring Lion Devil (vv. 8–9 → Job 1:7; Ps 22:13; 91:13!), and Peter’s Famous Closing Salutation “The Church That Is at Babylon” (v. 13 → Eusebius & Rome Code-Name Bridging to Rev 17–18!): Addressing elders humbly as a “fellow elder” (never a domineering monarch!), Peter echoes Jesus’s Galilean commission (“Feed My sheep!”) and warns against greed and lording over God’s flock until the Chief Shepherd brings the unfading crown of glory (vv. 1–4). Quoting LXX Proverbs 3:34 and Psalm 55:22 (vv. 5–7), he warns believers to stay alert against Satan prowling like a roaring lion (vv. 8–9) — and signs off alongside Silvanus and Mark from “Babylon” (v. 13, early Christian witness for imperial Rome!), sealing all five chapters in “the true grace of God wherein ye stand”!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "second_temple"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The elders which are among you I exhort, who am also an elder, and a witness of the sufferings of Christ, and also a partaker of the glory that shall be revealed:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind;",
+      "highlights": [
+        {
+          "phrase": "Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind;",
+          "type": "legal_covenant",
+          "preview": "FELLOW ELDER (συμπρεσβύτερος) ECHOING EZEKIEL 34 & JOHN 21:16 UNTIL THE CHIEF SHEPHERD APPEARS (vv. 1–4)! → Notice Peter refuses any autocratic title — calling himself simply a “fellow elder” (`v. 1`), reversing Ezekiel 34:2–4’s greedy, domineering shepherds (“not for dishonest gain, not lording over God’s allotted flock,” vv. 2–3), and pointing all shepherds to **“the Chief Shepherd (`ἀρχιποίμην`)”** returning with the unfading victor’s wreath (`v. 4`)!",
+          "hebrew": "הוֹי רֹעֵי יִשְׂרָאֵל אֲשֶׁר הָיוּ רֹעִים אוֹתָם ... וּבְחָזְקָה רְדִיתֶם אֹתָם [Ezek 34:2, 4] (“Woe to the shepherds of Israel who have been feeding themselves ... with force and harshness you have ruled them”)",
+          "lxx_greek": "ποιμάνατε τὸ ἐν ὑμῖν ποίμνιον τοῦ θεοῦ, ἐπισκοποῦντες μὴ ἀναγκαστῶς ἀλλὰ ἑκουσίως ... μηδ᾽ ὡς κατακυριεύοντες τῶν κλήρων (“Shepherd the flock of God among you, exercising oversight not under compulsion but willingly ... nor lording it over those allotted to your charge”)",
+          "nt_key": "Ezekiel 34:2–16; John 21:15–17; Acts 20:28–30; Hebrews 13:20; 1 Peter 2:25",
+          "note": "Look at how Peter models the exact opposite of clerical empire-building in vv. 1–4! First, he introduces himself as a humble **fellow elder** (`συμπρεσβύτερος`), NOT a supreme earthly prince. Second, he repeats the exact verb Jesus spoke to him by the charcoal fire (`ποιμάνατε`, “shepherd!” — John 21:16) and forbids BOTH financial profiteering and heavy-handed control (`κατακυριεύοντες` — echoing Jesus in Mark 10:42!)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1pet5_shepherd_lion_babylon"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Neither as being lords over God’s heritage, but being ensamples to the flock.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And when the chief Shepherd shall appear, ye shall receive a crown of glory that fadeth not away.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Likewise, ye younger, submit yourselves unto the elder. Yea, all of you be subject one to another, and be clothed with humility: for God resisteth the proud, and giveth grace to the humble.",
+      "highlights": [
+        {
+          "phrase": "Yea, all of you be subject one to another, and be clothed with humility: for God resisteth the proud, and giveth grace to the humble.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX PROVERBS 3:34 (IDENTICAL TO JAMES 4:6!) + JOHN 13’S SLAVE-APRON OF HUMILITY & PSALM 55:22 (v. 7)! → Peter uses the ultra-rare verb **ἐγκομβώσασθε** (“tie on a slave’s work-apron” — remembering Jesus tying the towel around His waist to wash Peter’s feet in John 13:4–5!), then quotes **LXX Proverbs 3:34 verbatim** (v. 5) and **Psalm 55:22** (v. 7: “casting ALL your anxiety upon Him, because He cares for you”)!",
+          "hebrew": "אִם־לַלֵּצִים הוּא־יָלִיץ וְלַעֲנָוִים יִתֶּן־חֵן [LXX Prov 3:34: κύριος ὑπερηφάνοις ἀντιτάσσεται, ταπεινοῖς δὲ δίδωσιν χάριν] (“Toward scorners He is scornful, but to the humble He gives grace”)",
+          "lxx_greek": "πάντες δὲ ἀλλήλοις τὴν ταπεινοφροσύνην ἐγκομβώσασθε, ὅτι ὁ θεὸς ὑπερηφάνοις ἀντιτάσσεται, ταπεινοῖς δὲ δίδωσιν χάριν (“All of you tie on humility like an apron toward one another, because God opposes the proud, yet gives grace to the humble”)",
+          "nt_key": "Proverbs 3:34; Psalm 55:22; John 13:4–15; James 4:6; Matthew 11:29",
+          "note": "Catch the military force of **`ἀντιτάσσεται`** (“God draws up in battle array against the proud”!) paired with the intimate tenderness of **v. 7 (`Ps 55:22`: “casting all your care upon Him, for He careth for you”)**! Humility is never weak self-loathing — it is rolling every crushing anxiety onto the “mighty hand of God” (`v. 6` — the exact Exodus phrase for YHWH’s rescuing arm, Exod 3:19; Deut 9:26)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1pet5_shepherd_lion_babylon"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Casting all your care upon him; for he careth for you.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Casting all your care upon him; for he careth for you.",
+          "greek": "πᾶσαν τὴν μέριμναν ὑμῶν ἐπιρίψαντες ἐπ᾽ αὐτόν, ὅτι αὐτῷ μέλει περὶ ὑμῶν",
+          "tag": "LXX Ps 55:22",
+          "tip": "Direct echo of LXX Psalm 54:23 [MT 55:22] ('Cast your care upon the Lord, and He shall sustain you') — using ἐπιρίπτω ('hurl/throw cleanly off yourself onto Him')!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:",
+      "highlights": [
+        {
+          "phrase": "Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:",
+          "type": "lxx_bridge",
+          "preview": "COURTROOM ADVERSARY & ROARING LION — FUSING JOB 1:7, PSALM 22:13 & PSALM 91:13! → Combining courtroom prosecution (`ἀντίδικος`, legal opponent at law + `διάβολος`, slanderer!) with Job 1:7’s earth-roaming prowler (`περιπατεῖ`) and Psalm 22:13’s roaring lion, Peter calls believers NOT to flee in terror, but to **stand steadfast in faith** (`v. 9` — knowing the Dragon/Lion is already trampled under Messiah’s feet in Ps 91:13)!",
+          "hebrew": "מִשּׁוּט בָּאָרֶץ [Job 1:7] ... אַרְיֵה טֹרֵף וְשֹׁאֵג [Ps 22:13] (“From roaming to and fro on the earth ... a ravening and roaring lion”)",
+          "lxx_greek": "Νήψατε, γρηγορήσατε. ὁ ἀντίδικος ὑμῶν διάβολος ὡς λέων ὠρυόμενος περιπατεῖ ζητῶν τινα καταπιεῖν (“Be sober, stay awake! Your legal adversary the devil walks about like a roaring lion seeking someone to swallow down”)",
+          "nt_key": "Job 1:7; Psalm 22:13; 91:13; Zechariah 3:1; James 4:7; Ephesians 6:11–16",
+          "note": "Notice the twin antidotes Peter gives in vv. 8–10! First, **solidarity** (`v. 9`): you are NEVER isolated — the exact same sufferings are shared by your brothers worldwide. Second, **temporary suffering vs. eternal glory** (`v. 10`): after “a little while” (`ὀλίγον`), the God of ALL grace will personally restore, establish, strengthen, and ground you forever!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1pet5_shepherd_lion_babylon"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Whom resist stedfast in the faith, knowing that the same afflictions are accomplished in your brethren that are in the world.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "But the God of all grace, who hath called us unto his eternal glory by Christ Jesus, after that ye have suffered a while, make you perfect, stablish, strengthen, settle you.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "To him be glory and dominion for ever and ever. Amen.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "By Silvanus, a faithful brother unto you, as I suppose, I have written briefly, exhorting, and testifying that this is the true grace of God wherein ye stand.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "By Silvanus, a faithful brother unto you,",
+          "greek": "Διὰ Σιλουανοῦ ὑμῖν τοῦ πιστοῦ ἀδελφοῦ",
+          "tag": "Pauline Bridge",
+          "tip": "Silvanus = Silas, Paul's missionary partner in Acts 15–18 and co-author of 1–2 Thessalonians! Proves complete brotherhood between Peter and Paul's churches!"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "The church that is at Babylon, elected together with you, saluteth you; and so doth Marcus my son.",
+      "highlights": [
+        {
+          "phrase": "The church that is at Babylon, elected together with you, saluteth you; and so doth Marcus my son.",
+          "type": "second_temple",
+          "preview": "“BABYLON” AS EARLY APOSTOLIC CODE-NAME FOR IMPERIAL ROME (→ EUSEBIUS CHURCH HISTORY 2.15 & REVELATION 17–18)! → Your v. 13 note hits one of the strongest historical anchors linking 1 Peter to Revelation: just as Second Temple Jewish texts (`4 Ezra 3`, `2 Baruch 11`, `Sibylline Oracles 5`) nicknamed Rome “Babylon” because Rome destroyed Jerusalem’s Second Temple like Babylon destroyed the First, **Papias & Eusebius (*Hist. Eccl.* 2.15)** unanimously confirm Peter wrote from Rome alongside Mark (author of Mark’s Gospel!)!",
+          "hebrew": "נָפְלָה נָפְלָה בָּבֶל [Isa 21:9] (“Fallen, fallen is Babylon”)",
+          "lxx_greek": "Ἀσπάζεται ὑμᾶς ἡ ἐν Βαβυλῶνι συνεκλεκτὴ καὶ Μᾶρκος ὁ υἱός μου (“She who is co-elected with you in Babylon greets you, and so does Mark my son”)",
+          "nt_key": "Revelation 14:8; 17:5, 9; 18:2; Acts 12:12; 2 Timothy 4:11",
+          "note": "What a crucial bridge straight into **Revelation 17–18**! Writing to dispersed believers (`1 Pet 1:1`, “strangers and exiles”) right under Nero’s looming persecution, Peter calls the sister church in Rome **“she who is co-elected in Babylon” (`ἡ ἐν Βαβυλῶνι συνεκλεκτή`)** — simultaneously protecting Roman believers under a well-understood Jewish prophetic cipher AND affirming that God’s elect stand faithfully RIGHT INSIDE the heart of Babylon itself!",
+          "confidence": "locked",
+          "anchor": "second_temple",
+          "exhibit_id": "1pet5_shepherd_lion_babylon"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Greet ye one another with a kiss of charity. Peace be with you all that are in Christ Jesus. Amen.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "1 Peter 5 closes the epistle with THREE classic Septuagint echoes: Ezekiel 34’s warning against greedy shepherds (vv. 2–4), verbatim LXX Proverbs 3:34 (“God resists the proud, but gives grace to the humble,” v. 5 — identical to James 4:6!), and LXX Psalm 54:23 [MT 55:22] (“cast your care upon the Lord,” v. 7), followed by the pivotal Babylon/Rome code-name at v. 13!",
+  "exhibits": [
+    {
+      "id": "1pet5_shepherd_lion_babylon",
+      "type": "table",
+      "title": "1 Peter 5 (Complete Book 5/5) — Chief Shepherd, Roaring Lion & Co-Elect in Babylon",
+      "subtitle": "How Peter closes his epistle with Ezekiel 34, Proverbs 3:34, Psalm 55:22, and the historic Rome-Babylon bridge.",
+      "verses": [
+        2,
+        5,
+        8,
+        13
+      ],
+      "columns": [
+        "1 Peter 5 Passage",
+        "OT / Historical Key",
+        "Closing Charge"
+      ],
+      "rows": [
+        [
+          "vv. 1–4 (Elders)",
+          "Ezekiel 34:2–16; John 21:16",
+          "Fellow-elder humility; feed willingly until Chief Shepherd brings unfading crown"
+        ],
+        [
+          "vv. 5–7 (Humility)",
+          "John 13 towel; verbatim LXX Prov 3:34; LXX Ps 55:22",
+          "Tie on humility’s apron; cast every anxiety onto God’s mighty hand"
+        ],
+        [
+          "vv. 8–10 (Lion)",
+          "Job 1:7; Psalm 22:13; 91:13",
+          "Stay awake; resist the roaring devil steadfast in faith"
+        ],
+        [
+          "vv. 12–14 (Babylon)",
+          "Silvanus (Silas), Mark & Eusebius (Hist. Eccl. 2.15)",
+          "Rome nicknamed “Babylon” (bridging to Rev 17–18); stand in true grace!"
+        ]
+      ]
+    }
+  ]
+}

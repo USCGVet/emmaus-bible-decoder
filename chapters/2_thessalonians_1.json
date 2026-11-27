@@ -1,0 +1,166 @@
+{
+  "book": "2 Thessalonians",
+  "chapter": 1,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Righteous Recompense at Christ’s Flaming-Fire Appearing — Rest for the Afflicted & Vengeance on Persecutors in ONE Unveiling (vv. 6–8 → Isa 66:15; Ps 79:6; Matt 24:29–31!), Verbatim LXX Isaiah 2:10, 19, 21 (“From the Presence of the Lord and From the Glory of His Power,” v. 9!), and Messiah Glorified & Marveled At Inside His Saints (vv. 10–12 → Ps 89:7; Isa 49:3!): Writing to a young Macedonian church hammered by relentless persecution, Paul anchors their endurance in the absolute justice of God’s coming Day! On the EXACT day Jesus is revealed (`ἀποκάλυψις`) from heaven with His mighty angels in flaming fire (vv. 7–8 → Isa 66:15), He delivers TWO simultaneous verdicts: eternal relief (“rest with us,” v. 7) for afflicted believers AND righteous retribution upon persecutors who refuse the Gospel — quoting LXX Isaiah 2:19 word-for-word (v. 9) before climaxing in Messiah shining with breathtaking glory IN His redeemed saints (v. 10)!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians in God our Father and the Lord Jesus Christ:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Grace unto you, and peace, from God our Father and the Lord Jesus Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "We are bound to thank God always for you, brethren, as it is meet, because that your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth;",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "So that we ourselves glory in you in the churches of God for your patience and faith in all your persecutions and tribulations that ye endure:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Which is a manifest token of the righteous judgment of God, that ye may be counted worthy of the kingdom of God, for which ye also suffer:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And to you who are troubled rest with us, when the Lord Jesus shall be revealed from heaven with his mighty angels,",
+      "highlights": [
+        {
+          "phrase": "And to you who are troubled rest with us, when the Lord Jesus shall be revealed from heaven with his mighty angels,",
+          "type": "typology_clock",
+          "preview": "ONE REVELATION — RELIEF FOR SAINTS & FLAMING FIRE FOR PERSECUTORS (vv. 6–8 → ISAIAH 66:15; MATTHEW 24:29–31; REVELATION 19:11–16)! → Your vv. 6–8 notes link this thunderous unveiling straight across the entire Day-of-the-Lord canon (Isa 13, 34; Jer 25, 46, 50–51; Ps 18; Hab 3; Joel 2; Matt 24:29–31): the exact moment Jesus is revealed (`ἀποκάλυψις`) from heaven with His mighty angels in Isaiah 66:15’s flaming fire, the afflicted receive eternal **relief (`ἄνεσις`)** while unrepentant oppressors face righteous recompense!",
+          "hebrew": "כִּי־הִנֵּה יְהוָה בָּאֵשׁ יָבוֹא ... לְהָשִׁיב בְּחֵמָה אַפּוֹ ... בְּלַהֲבֵי־אֵשׁ [Isa 66:15] (“For behold, YHWH will come in fire ... to render His anger in fury and His rebuke with flames of fire”)",
+          "lxx_greek": "καὶ ὑμῖν τοῖς θλιβομένοις ἄνεσιν μεθ᾽ ἡμῶν ἐν τῇ ἀποκαλύψει τοῦ κυρίου Ἰησοῦ ἀπ᾽ οὐρανοῦ μετ᾽ ἀγγέλων δυνάμεως αὐτοῦ ἐν πυρὶ φλογός (“And to you who are afflicted, relief [anesis] with us at the revelation [apokalypse] of the Lord Jesus from heaven with the angels of His power in flaming fire”)",
+          "nt_key": "Isaiah 66:15; Psalm 79:6; Jeremiah 10:25; Matthew 24:29–31; Revelation 19:11–16",
+          "note": "Look at the breathtaking deity transfer happening in vv. 7–8! Isaiah 66:15 says **YHWH** comes in flaming fire to render vengeance; Psalm 79:6 and Jeremiah 10:25 pour out wrath on **“the nations that do not know YHWH”** — and Paul transfers BOTH verbatim onto **“the Lord Jesus”** (`v. 7`) taking vengeance on those who **“know not God, and obey not the gospel of our Lord Jesus Christ”** (`v. 8`)! Notice also the Greek word for “rest” (`ἄνεσις`, v. 7): literally **loosening a stretched bowstring** — total release from every tension of persecution!",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "2thess1_flaming_revelation"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "In flaming fire taking vengeance on them that know not God, and that obey not the gospel of our Lord Jesus Christ:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "In flaming fire taking vengeance on them that know not God, and that obey not the gospel of our Lord Jesus Christ:",
+          "greek": "ἐν πυρὶ φλογός, διδόντος ἐκδίκησιν τοῖς μὴ εἰδόσιν θεὸν καὶ τοῖς μὴ ὑπακούουσιν τῷ εὐαγγελίῳ τοῦ κυρίου ἡμῶν Ἰησοῦ",
+          "tag": "Isa 66 / Ps 79",
+          "tip": "Fuses Isaiah 66:15 ('in flames of fire... vengeance') with Psalm 79:6 & Jeremiah 10:25 ('those who do not know God') — proving rejecting the Gospel of Jesus IS refusing God Himself!"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power;",
+      "highlights": [
+        {
+          "phrase": "Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power;",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX ISAIAH 2:10, 19, 21 — “FROM THE PRESENCE OF THE LORD, AND FROM THE GLORY OF HIS POWER”! → Paul lifts Isaiah 2’s triple Day-of-the-Lord refrain (`ἀπὸ προσώπου τοῦ κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ` — the exact passage where terrified rebels crawl into rocks and caves in Rev 6:15!) word-for-word to describe eternal separation from the life-giving Face of Messiah!",
+          "hebrew": "מִפְּנֵי פַּחַד יְהוָה וּמֵהֲדַר גְּאוֹנוֹ [LXX Isa 2:19: ἀπὸ προσώπου τοῦ φόβου κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ] (“From before the terror of YHWH, and from the splendor of His majesty”)",
+          "lxx_greek": "οἵτινες δίκην τίσουσιν ὄλεθρον αἰώνιον ἀπὸ προσώπου τοῦ κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ (“Who shall pay the penalty of eternal destruction away from the face/presence of the Lord and from the glory of His might”)",
+          "nt_key": "Isaiah 2:10, 19, 21; Matthew 25:41, 46; Revelation 6:15–17; 20:11–15",
+          "note": "Catch the exact solemn terror of v. 9: the ultimate horror of **eternal ruin (`ὄλεθρος αἰώνιος`)** is exile **“away from the Face of the Lord” (`ἀπὸ προσώπου τοῦ κυρίου`)** — the exact opposite of Aaron’s blessing (“YHWH make His face shine upon you,” Num 6:25) and Revelation 22:4 (“and they shall see His face”)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "2thess1_flaming_revelation"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "When he shall come to be glorified in his saints, and to be admired in all them that believe (because our testimony among you was believed) in that day.",
+      "highlights": [
+        {
+          "phrase": "When he shall come to be glorified in his saints, and to be admired in all them that believe (because our testimony among you was believed) in that day.",
+          "type": "lxx_bridge",
+          "preview": "GLORIFIED IN HIS SAINTS & MARVELED AT IN ALL WHO BELIEVE (→ LXX PSALM 88:8 [89:7]; 67:36 [68:35]; ISAIAH 49:3)! → On the exact day rebels flee His presence (v. 9), the universe gasps in awe at Christ shining THROUGH His redeemed people (`ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ`) — echoing LXX Psalm 88:8 (“God glorified in the council of the holy ones”) and Colossians 3:4 (“appear with Him in glory”)!",
+          "hebrew": "אֵל נַעֲרָץ בְּסוֹד־קְדֹשִׁים [LXX Ps 88:8: ὁ θεὸς ἐνδοξαζόμενος ἐν βουλῇ ἁγίων] ... אֲשֶׁר־בְּךָ אֶתְפָּאָר [Isa 49:3] (“God greatly feared/glorified in the council of the holy ones ... in whom I will be glorified”)",
+          "lxx_greek": "ὅταν ἔλθῃ ἐνδοξασθῆναι ἐν τοῖς ἁγίοις αὐτοῦ καὶ θαυμασθῆναι ἐν πᾶσιν τοῖς πιστεύσασιν (“When He comes to be glorified in His holy ones and to be marveled at in all who have believed”)",
+          "nt_key": "Psalm 68:35; 89:7; Isaiah 49:3; Colossians 3:4; John 17:22; 1 Thessalonians 3:13",
+          "note": "Look at the jaw-dropping promise of **vv. 10 & 12**: Jesus does not merely come to be glorified *by* His saints — He comes to be glorified **IN** them (`ἐν τοῖς ἁγίοις αὐτοῦ`), like sunlight blazing through millions of cut diamonds so every watching angel marvels at what His grace made out of redeemed sinners!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "2thess1_flaming_revelation"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Wherefore also we pray always for you, that our God would count you worthy of this calling, and fulfil all the good pleasure of his goodness, and the work of faith with power:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "That the name of our Lord Jesus Christ may be glorified in you, and ye in him, according to the grace of our God and the Lord Jesus Christ.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "according to the grace of our God and the Lord Jesus Christ.",
+          "greek": "κατὰ τὴν χάριν τοῦ θεοῦ ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ",
+          "tag": "Granville Sharp",
+          "tip": "Single Greek article τοῦ governing BOTH 'God' and 'Lord Jesus Christ' (classic Granville Sharp construction, matching Titus 2:13 & 2 Peter 1:1!) — 'our God and Lord, Jesus Christ'!"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "2 Thessalonians 1 is woven straight from the Septuagint Prophets and Psalms: Isaiah 66:15 (“in flaming fire rendering vengeance,” v. 8), Psalm 78:6 [MT 79:6] & Jeremiah 10:25 (“those who do not know God,” v. 8), verbatim LXX Isaiah 2:10, 19, 21 (“from the face of the Lord and from the glory of His might,” v. 9), and Psalm 88:8 [MT 89:7] / 67:36 [68:35] (“marveled at in His holy ones,” v. 10)!",
+  "exhibits": [
+    {
+      "id": "2thess1_flaming_revelation",
+      "type": "table",
+      "title": "2 Thessalonians 1 — One Unveiling, Two Eternal Outcomes",
+      "subtitle": "How Isaiah 66:15, Psalm 79:6, Isaiah 2:19, and Psalm 89:7 converge at Christ’s fiery appearing.",
+      "verses": [
+        7,
+        9,
+        10
+      ],
+      "columns": [
+        "2 Thess 1 Verse",
+        "OT / LXX Source",
+        "Day of the Lord Outcome"
+      ],
+      "rows": [
+        [
+          "vv. 5–8 (Unveiling)",
+          "Isaiah 66:15; Psalm 79:6; Jeremiah 10:25; Matthew 24:29–31",
+          "Relief (ἄνεσις) for afflicted saints; flaming-fire justice on Gospel-rejectors"
+        ],
+        [
+          "v. 9 (Exile)",
+          "Verbatim LXX Isaiah 2:10, 19, 21",
+          "Eternal ruin away from the Face of the Lord and glory of His power"
+        ],
+        [
+          "vv. 10–12 (Glory)",
+          "LXX Psalm 88:8 [89:7]; Isaiah 49:3",
+          "Christ glorified IN His saints & marveled at in all who believed"
+        ]
+      ]
+    }
+  ]
+}
