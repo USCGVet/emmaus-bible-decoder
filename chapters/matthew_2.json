@@ -1,0 +1,258 @@
+{
+  "book": "Matthew",
+  "chapter": 2,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Four Old Testament Prophecies Converging on the Infant King — Gentile Magi Drawn by His Star (vv. 1–2, 11 → Num 24:17; Isa 60:1–6!), Bethlehem’s Ruler From Micah 5:2 (v. 6!), “Out of Egypt Have I Called My Son” Recapitulating Israel’s Exodus (v. 15 → Hos 11:1; Exod 4:22!), Rachel Weeping at Ramah in Dual Fulfillment (v. 18 → Jer 31:15!), and the Hebrew Netzer Branch Wordplay “He Shall Be Called a Nazarene” (v. 23 → Isa 11:1!): Matthew 2 weaves Jesus’s earliest years into a blazing geographical map of Israel’s entire story — born in David’s Bethlehem (Mic 5:2), worshiped by eastern sages bearing Isaiah 60’s gold and frankincense (vv. 2, 11), hunted by a Pharaoh-like Herod who slaughters baby boys (vv. 13–18 → Exod 1:22; Jer 31:15), called back out of Egypt as God’s Faithful Son (v. 15 → Hos 11:1), and raised in despised Galilee as Isaiah 11:1’s humble Netzer (“Branch” — Nazarene, v. 23)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "second_temple"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to Jerusalem,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him.",
+      "highlights": [
+        {
+          "phrase": "Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him.",
+          "type": "lxx_bridge",
+          "preview": "BALAAM’S STAR (NUM 24:17) + GENTILE KINGS STREAMING TO ZION’S LIGHT WITH GOLD & FRANKINCENSE (ISAIAH 60:1–6; PSALM 72:10–11)! → Your v. 2 note links the Magi’s arrival straight to Isaiah 60:1–6 (“the Gentiles shall come to thy light... they shall bring gold and incense”) — and notice the added third gift in v. 11: **myrrh**, burial spice already whispering Calvary’s cross beside the cradle!",
+          "hebrew": "דָּרַךְ כּוֹכָב מִיַּעֲקֹב [Num 24:17] ... זָהָב וּלְבוֹנָה יִשָּׂאוּ [Isa 60:6] (“A Star shall march forth out of Jacob ... they shall bring gold and frankincense”)",
+          "lxx_greek": "ποῦ ἐστιν ὁ τεχθεὶς βασιλεὺς τῶν Ἰουδαίων; εἴδομεν γὰρ αὐτοῦ τὸν ἀστέρα ἐν τῇ ἀνατολῇ καὶ ἤλθομεν προσκυνῆσαι αὐτῷ (“Where is He who has been born King of the Jews? For we saw His star at its rising/in the east and have come to worship Him”)",
+          "nt_key": "Numbers 24:17; Psalm 72:10–15; Isaiah 60:1–6; Revelation 22:16",
+          "note": "Notice the breathtaking irony of Matthew 2:1–11! Eastern Gentile sages (likely heirs of Daniel’s Babylonian court archives!) travel hundreds of miles to bow before the “King of the Jews” (`προσκυνῆσαι`, full divine worship!), while Jerusalem’s own chief priests can quote Micah 5:2 from memory in five seconds (vv. 4–6) yet never walk five miles south to Bethlehem to see Him!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "matt2_four_prophecies"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "When Herod the king had heard these things, he was troubled, and all Jerusalem with him.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And when he had gathered all the chief priests and scribes of the people together, he demanded of them where Christ should be born.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And they said unto him, In Bethlehem of Judaea: for thus it is written by the prophet,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And thou Bethlehem, in the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel.",
+      "highlights": [
+        {
+          "phrase": "And thou Bethlehem, in the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel.",
+          "type": "lxx_bridge",
+          "preview": "MICAH 5:2 FUSED WITH 2 SAMUEL 5:2 — THE ETERNAL SHEPHERD-KING BORN IN TINY BETHLEHEM! → Answering Herod’s panicked inquiry, the Sanhedrin scribes point directly to Micah 5:2 (“whose goings forth have been from of old, from everlasting”!) — and Matthew weaves 2 Samuel 5:2 right into the final line (“who shall SHEPHERD [ποιμανεῖ] My people Israel”)!",
+          "hebrew": "וְאַתָּה בֵּית־לֶחֶם אֶפְרָתָה צָעִיר לִהְיוֹת בְּאַלְפֵי יְהוּדָה מִמְּךָ לִי יֵצֵא לִהְיוֹת מוֹשֵׁל בְּיִשְׂרָאֵל (“But you, Bethlehem Ephrathah, though small among the clans of Judah, from you shall come forth for Me One to be ruler in Israel”)",
+          "lxx_greek": "Καὶ σύ, Βηθλέεμ γῆ Ἰούδα, οὐδαμῶς ἐλαχίστη εἶ ἐν τοῖς ἡγεμόσιν Ἰούδα· ἐκ σοῦ γὰρ ἐξελεύσεται ἡγούμενος, ὅστις ποιμανεῖ τὸν λαόν μου τὸν Ἰσραήλ (“And you, Bethlehem land of Judah, are by no means least among the rulers of Judah; for out of you shall come forth a Ruler who shall shepherd My people Israel”)",
+          "nt_key": "Micah 5:2; 2 Samuel 5:2; John 7:42; 10:11; Revelation 2:27",
+          "note": "Catch why Matthew turned Micah’s “little” into **“by no means least”** (`οὐδαμῶς ἐλαχίστη`)! Once the Eternal One (“whose goings forth are from everlasting,” Mic 5:2b!) is born in your manger, tiny “House of Bread” (`Beit-Lechem`) becomes the most famous town on earth — and the verb **`ποιμανεῖ`** (“shall shepherd”) binds David’s shepherd-crown (2 Sam 5:2) straight to the Good Shepherd of John 10:11!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "matt2_four_prophecies"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Then Herod, when he had privily called the wise men, enquired of them diligently what time the star appeared.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And he sent them to Bethlehem, and said, Go and search diligently for the young child; and when ye have found him, bring me word again, that I may come and worship him also.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "When they saw the star, they rejoiced with exceeding great joy.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "gold, and frankincense, and myrrh.",
+          "greek": "χρυσὸν καὶ λίβανον καὶ σμύρναν",
+          "tag": "Prophetic Gifts",
+          "tip": "Gold for a King (Ps 72:15), frankincense for a Priest/God (Isa 60:6; Lev 2:1), and myrrh — burial spice (John 19:39) — prophetically foreshadowing His atoning death!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And being warned of God in a dream that they should not return to Herod, they departed into their own country another way.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And when they were departed, behold, the angel of the Lord appeareth to Joseph in a dream, saying, Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word: for Herod will seek the young child to destroy him.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "When he arose, he took the young child and his mother by night, and departed into Egypt:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And was there until the death of Herod: that it might be fulfilled which was spoken of the Lord by the prophet, saying, Out of Egypt have I called my son.",
+      "highlights": [
+        {
+          "phrase": "And was there until the death of Herod: that it might be fulfilled which was spoken of the Lord by the prophet, saying, Out of Egypt have I called my son.",
+          "type": "typology_clock",
+          "preview": "HOSEA 11:1 & EXODUS 4:22 — JESUS RECAPITULATING ISRAEL’S ENTIRE EXODUS AS GOD’S FAITHFUL SON! → Your v. 15 note catches Matthew’s profound typological lens: in Exodus 4:22 and Hosea 11:1, YHWH called Israel “My firstborn son” out of Egypt; here Jesus literally relives Israel’s history — escaping a baby-slaying tyrant into Egypt, passing through Jordan’s waters (ch. 3), and triumphing over 40 days in the wilderness (ch. 4) where ancient Israel stumbled!",
+          "hebrew": "כִּי נַעַר יִשְׂרָאֵל וָאֹהֲבֵהוּ וּמִמִּצְרַיִם קָרָאתִי לִבְנִי [Hos 11:1] (“When Israel was a child I loved him, and out of Egypt I called My son”)",
+          "lxx_greek": "ἵνα πληρωθῇ τὸ ῥηθὲν ὑπὸ κυρίου διὰ τοῦ προφήτου λέγοντος· ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου (“In order that what was spoken by the Lord through the prophet might be fulfilled, saying, ‘Out of Egypt I called My Son’”)",
+          "nt_key": "Exodus 4:22; Hosea 11:1; Isaiah 49:3; Galatians 6:16; Romans 11:26",
+          "note": "Notice the exact Hebrew-vs.-LXX proof right here! LXX Hosea 11:1 reads plural “His children” (`τὰ τέκνα αὐτοῦ`), whereas Matthew quotes the **Hebrew singular** (`לִבְנִי` → `τὸν υἱόν μου`, “My Son”)! And keep Anchor A crystal-clear: Jesus embodies Israel’s faithful calling as Israel’s Representative Messiah (Isa 49:3) to **redeem** Israel (Isa 49:5–6; Rom 11:26), NEVER to cancel God’s covenant with ethnic Israel!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "matt2_four_prophecies"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Then was fulfilled that which was spoken by Jeremy the prophet, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "In Rama was there a voice heard, lamentation, and weeping, and great mourning, Rachel weeping for her children, and would not be comforted, because they are not.",
+      "highlights": [
+        {
+          "phrase": "In Rama was there a voice heard, lamentation, and weeping, and great mourning, Rachel weeping for her children, and would not be comforted, because they are not.",
+          "type": "lxx_bridge",
+          "preview": "DUAL FULFILLMENT OF JEREMIAH 31:15 — WEEPING AT RAMAH OPENING THE DOOR TO JEREMIAH 31’S NEW COVENANT HOPE! → Your v. 18 note spotlights a crucial principle of biblical prophecy (dual fulfillment!): Jeremiah 31:15 first wept over Judah’s children marched past Rachel’s tomb into Babylonian exile (586 BC), yet Matthew sees Rachel’s tears overflowing again in Bethlehem’s slaughter — pointing readers directly to the very next verse (Jer 31:16–17): “Refrain thy voice from weeping... there is hope in thine end!”",
+          "hebrew": "קוֹל בְּרָמָה נִשְׁמָע נְהִי בְּכִי תַמְרוּרִים רָחֵל מְבַכָּה עַל־בָּנֶיהָ [Jer 31:15] (“A voice is heard in Ramah, lamentation and bitter weeping; Rachel is weeping for her children”)",
+          "lxx_greek": "Φωνὴ ἐν Ῥαμὰ ἠκούσθη, κλαυθμὸς καὶ ὀδυρμὸς πολύς· Ῥαχὴλ κλαίουσα τὰ τέκνα αὐτῆς, καὶ οὐκ ἤθελεν παρακληθῆναι, ὅτι οὐκ εἰσίν (“A voice was heard in Ramah, weeping and great mourning; Rachel weeping for her children, and would not be comforted, because they are not”)",
+          "nt_key": "Genesis 35:19; Jeremiah 31:15–17, 31–34; Exodus 1:22; Revelation 12:4–5",
+          "note": "Catch why Matthew chose Jeremiah 31:15! Rachel was buried right on the road to Bethlehem (Gen 35:19), and in Jeremiah 31, Rachel’s heartbreak is immediately answered by YHWH’s promise of returning exiles (`vv. 16–17`) and the **New Covenant** (`Jer 31:31–34`)! Herod’s murderous rage (echoing Pharaoh in Exod 1:22 and the Dragon waiting to devour the Man-Child in Rev 12:4!) could NOT stop the Rescuer from growing up to dry every tear!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "matt2_four_prophecies"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "But when Herod was dead, behold, an angel of the Lord appeareth in a dream to Joseph in Egypt,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Saying, Arise, and take the young child and his mother, and go into the land of Israel: for they are dead which sought the young child’s life.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And he arose, and took the young child and his mother, and came into the land of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "But when he heard that Archelaus did reign in Judaea in the room of his father Herod, he was afraid to go thither: notwithstanding, being warned of God in a dream, he turned aside into the parts of Galilee:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "turned aside into the parts of Galilee:",
+          "greek": "ἀνεχώρησεν εἰς τὰ μέρη τῆς Γαλιλαίας",
+          "tag": "Isa 9 Link",
+          "tip": "Prepares the fulfillment of Isaiah 9:1–2 ('Galilee of the Gentiles... the people sitting in darkness saw a great light' — Matt 4:15–16)!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And he came and dwelt in a city called Nazareth: that it might be fulfilled which was spoken by the prophets, He shall be called a Nazarene.",
+      "highlights": [
+        {
+          "phrase": "And he came and dwelt in a city called Nazareth: that it might be fulfilled which was spoken by the prophets, He shall be called a Nazarene.",
+          "type": "lxx_bridge",
+          "preview": "HEBREW WORDPLAY ON ISAIAH 11:1’S “NETZER” (נֵצֶר = BRANCH/SHOOT) + DESPISED HUMILITY! → Your v. 23 note unlocks one of Matthew’s most brilliant Semitic bridges: no single OT verse contains the literal town name “Nazareth,” which is WHY Matthew writes “spoken by the prophetS” (plural!) — punning on Isaiah 11:1’s Messianic Branch (**נֵצֶר / *Netzer***, root of the village name *Natzeret*!) AND the prophets’ united witness that Messiah would grow up despised in obscurity (Isa 53:2–3; John 1:46)!",
+          "hebrew": "וְיָצָא חֹטֶר מִגֵּזַע יִשָׁי וְנֵצֶר מִשָּׁרָשָׁיו יִפְרֶה [Isa 11:1] (“There shall come forth a shoot from the stump of Jesse, and a Branch [Netzer] from his roots shall bear fruit”)",
+          "lxx_greek": "ὅπως πληρωθῇ τὸ ῥηθὲν διὰ τῶν προφητῶν ὅτι Ναζωραῖος κληθήσεται (“In order that what was spoken through the prophets might be fulfilled: ‘He shall be called a Nazorean/Nazarene’”)",
+          "nt_key": "Isaiah 11:1; 53:2–3; Jeremiah 23:5; Zechariah 6:12; John 1:45–46",
+          "note": "Notice how every detail of v. 23 clicks into place! In Hebrew, Nazareth (`נָצְרַת`) shares its exact three-consonant root (`נ-צ-ר`) with Isaiah 11:1’s Messianic shoot **`נֵצֶר` (*Netzer*)**! Yet to first-century Judeans, “Nazarene” was also a sneer (“Can any good thing come out of Nazareth?” John 1:46) — so living in Nazareth fulfilled BOTH His royal Branch lineage AND Isaiah 53:3’s despised humility in one stroke!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "matt2_four_prophecies"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Matthew 2 cites four separate Old Testament books across 23 verses (Micah 5:2 + 2 Sam 5:2 at v. 6, Hosea 11:1 at v. 15, Jeremiah 31:15 [LXX 38:15] at v. 18, and the prophetic Branch motif of Isaiah 11:1 at v. 23) — showing Matthew moving effortlessly between Hebrew text, Septuagint, and typological fulfillment!",
+  "exhibits": [
+    {
+      "id": "matt2_four_prophecies",
+      "type": "table",
+      "title": "Matthew 2 — Four Prophetic Landmarks Around the Infant Messiah",
+      "subtitle": "How Bethlehem, Egypt, Ramah, and Nazareth trace Israel’s entire Scripture story onto Jesus’s childhood.",
+      "verses": [
+        2,
+        6,
+        15,
+        18,
+        23
+      ],
+      "columns": [
+        "Matthew 2 Verse",
+        "OT Source",
+        "Messianic Fulfillment"
+      ],
+      "rows": [
+        [
+          "vv. 2, 11 (Star & Gifts)",
+          "Numbers 24:17; Isaiah 60:1–6; Psalm 72:10–15",
+          "Gentile Magi worship the King with gold, frankincense & burial myrrh"
+        ],
+        [
+          "v. 6 (Bethlehem)",
+          "Micah 5:2 + 2 Samuel 5:2",
+          "Eternal Ruler born in David’s town to shepherd Israel"
+        ],
+        [
+          "v. 15 (Egypt)",
+          "Hosea 11:1 (MT singular “My Son”); Exodus 4:22",
+          "Jesus relives Israel’s Exodus as God’s Faithful Son"
+        ],
+        [
+          "v. 18 (Ramah)",
+          "Jeremiah 31:15 (dual fulfillment!)",
+          "Rachel’s tears over slaughtered boys → New Covenant consolation"
+        ],
+        [
+          "v. 23 (Nazareth)",
+          "Isaiah 11:1 (נֵצֶר Netzer = Branch) + Isaiah 53:2–3",
+          "Royal Shoot of Jesse growing up in despised humility"
+        ]
+      ]
+    }
+  ]
+}

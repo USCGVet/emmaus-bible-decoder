@@ -265,6 +265,17 @@
       "subtitle": "The Song of Moses (cf. Rev 15:3): a complete panoramic blueprint of world history from the D"
     },
     {
+      "id": "1_samuel_9",
+      "file": "chapters/1_samuel_9.json",
+      "book": "1 Samuel",
+      "chapter": 9,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "1 Samuel 9",
+      "lxxLabel": "LXX 9",
+      "subtitle": "The Seer Meets the Hidden King — Three Days of Lost Donkeys (v. 20), God Uncovering Samuel’s"
+    },
+    {
       "id": "1_samuel_10",
       "file": "chapters/1_samuel_10.json",
       "book": "1 Samuel",
@@ -331,6 +342,28 @@
       "subtitle": "The Innocent Sufferer Scorned, Spat Upon & Stripped of His Garment (LXX v. 13!) — Job’s Agon"
     },
     {
+      "id": "job_31",
+      "file": "chapters/job_31.json",
+      "book": "Job",
+      "chapter": 31,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 31",
+      "lxxLabel": "LXX 31",
+      "subtitle": "Job’s Grand Oath of Integrity — “I Made a Covenant With Mine Eyes” (v. 1 → Matt 5:28!), Just"
+    },
+    {
+      "id": "job_34",
+      "file": "chapters/job_34.json",
+      "book": "Job",
+      "chapter": 34,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 34",
+      "lxxLabel": "LXX 34",
+      "subtitle": "Elihu’s Courtroom Defense of God’s Justice — Drinking Scorning Like Water (v. 7), Refuting t"
+    },
+    {
       "id": "job_38",
       "file": "chapters/job_38.json",
       "book": "Job",
@@ -375,6 +408,17 @@
       "subtitle": "The Fifth Gospel of Calvary (LXX Psalm 21) — The Cry of Forsakenness (v. 1 → Matt 27:46!), “"
     },
     {
+      "id": "psalm_40",
+      "file": "chapters/psalm_40.json",
+      "book": "Psalm",
+      "chapter": 40,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 40",
+      "lxxLabel": "LXX 39",
+      "subtitle": "One of the Greatest Septuagint Smoking Guns in All Scripture (LXX Psalm 39) — Raised Out of "
+    },
+    {
       "id": "psalm_69",
       "file": "chapters/psalm_69.json",
       "book": "Psalm",
@@ -395,6 +439,17 @@
       "label": "Psalm 90",
       "lxxLabel": "LXX 89",
       "subtitle": "Moses’ prayer contrasting mortal frailty under Adam’s curse with God’s eternal time-scale—su"
+    },
+    {
+      "id": "psalm_91",
+      "file": "chapters/psalm_91.json",
+      "book": "Psalm",
+      "chapter": 91,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 91",
+      "lxxLabel": "LXX 90",
+      "subtitle": "The Secret Place of the Most High (LXX Psalm 90) — Sheltered Under His Wings (vv. 1–4 → Job "
     },
     {
       "id": "psalm_94",
@@ -1178,6 +1233,17 @@
       "subtitle": "Creation Unwound (Tohu va-Vohu), False-Peace Deception, Dan & Ephraim’s Alarm, Torn Tabernac"
     },
     {
+      "id": "jeremiah_5",
+      "file": "chapters/jeremiah_5.json",
+      "book": "Jeremiah",
+      "chapter": 5,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 5",
+      "lxxLabel": "LXX 5",
+      "subtitle": "Seeking One Righteous Man in Jerusalem (v. 1 → Gen 18:32; Ezek 22:30!), Lion, Wolf & Leopard"
+    },
+    {
       "id": "jeremiah_6",
       "file": "chapters/jeremiah_6.json",
       "book": "Jeremiah",
@@ -1220,6 +1286,39 @@
       "label": "Jeremiah 9",
       "lxxLabel": "LXX 9",
       "subtitle": "Deceitful Peace & Family Betrayal (Red Horse & Luke 21:16!), Jerusalem Made a Ruin, Wormwood"
+    },
+    {
+      "id": "jeremiah_15",
+      "file": "chapters/jeremiah_15.json",
+      "book": "Jeremiah",
+      "chapter": 15,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 15",
+      "lxxLabel": "LXX 15",
+      "subtitle": "Past the Intercession Threshold (“Though Moses and Samuel Stood Before Me,” v. 1!), the Verb"
+    },
+    {
+      "id": "jeremiah_16",
+      "file": "chapters/jeremiah_16.json",
+      "book": "Jeremiah",
+      "chapter": 16,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 16",
+      "lxxLabel": "LXX 16",
+      "subtitle": "The Celibate Prophet’s Living Sign (vv. 1–9), the Four Sore Judgments Mirroring Revelation 6"
+    },
+    {
+      "id": "jeremiah_25",
+      "file": "chapters/jeremiah_25.json",
+      "book": "Jeremiah",
+      "chapter": 25,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 25",
+      "lxxLabel": "LXX 25 & 32",
+      "subtitle": "The Pivot of the Entire Book of Jeremiah — The Famous 70-Year Babylonian Captivity Clock (vv"
     },
     {
       "id": "jeremiah_28",
@@ -1341,6 +1440,17 @@
       "label": "Ezekiel 13",
       "lxxLabel": "LXX 13",
       "subtitle": "False Prophets, “Peace; and There Is No Peace,” and the Plastered Wall Laid Bare to Its Foun"
+    },
+    {
+      "id": "ezekiel_16",
+      "file": "chapters/ezekiel_16.json",
+      "book": "Ezekiel",
+      "chapter": 16,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 16",
+      "lxxLabel": "LXX 16",
+      "subtitle": "The Abandoned Foundling Made Queen — Rescued in Blood (“Live!” vv. 6–8 → Ruth 3:9; Eph 5:26!"
     },
     {
       "id": "ezekiel_21",
@@ -1739,6 +1849,17 @@
       "subtitle": "The Warrior-Theophany March From Teman/Paran, the Famous Early-Church LXX Reading “Known Bet"
     },
     {
+      "id": "zephaniah_1",
+      "file": "chapters/zephaniah_1.json",
+      "book": "Zephaniah",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Zephaniah 1",
+      "lxxLabel": "LXX 1",
+      "subtitle": "The Great Day of the Lord — Uncreation Reversing Genesis 1 (vv. 2–3!), Judgment Beginning at"
+    },
+    {
       "id": "zephaniah_2",
       "file": "chapters/zephaniah_2.json",
       "book": "Zephaniah",
@@ -1904,6 +2025,17 @@
       "subtitle": "The Final Siege of Jerusalem (Armageddon!), Messiah’s Feet Splitting the Mount of Olives (v."
     },
     {
+      "id": "matthew_2",
+      "file": "chapters/matthew_2.json",
+      "book": "Matthew",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Matthew 2",
+      "lxxLabel": "GNT",
+      "subtitle": "Four Old Testament Prophecies Converging on the Infant King — Gentile Magi Drawn by His Star"
+    },
+    {
       "id": "matthew_5",
       "file": "chapters/matthew_5.json",
       "book": "Matthew",
@@ -1924,6 +2056,17 @@
       "label": "Matthew 24",
       "lxxLabel": "GNT",
       "subtitle": "NT Master Key — The Olivet Discourse Blueprint: Sitting on the Mount of Olives (Ezek 11:23; "
+    },
+    {
+      "id": "luke_4",
+      "file": "chapters/luke_4.json",
+      "book": "Luke",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 4",
+      "lxxLabel": "GNT",
+      "subtitle": "The Second Adam’s Wilderness Victory With Deuteronomy (vv. 1–13 → Deut 8:3; 6:13, 16; Ps 91:"
     },
     {
       "id": "luke_19",
@@ -1992,6 +2135,17 @@
       "subtitle": "NT Decoder Key — Jacob’s Well at Sychar (Joseph’s Parcel!), Jesus as the Fountain of Living "
     },
     {
+      "id": "john_5",
+      "file": "chapters/john_5.json",
+      "book": "John",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 5",
+      "lxxLabel": "GNT",
+      "subtitle": "The 38-Year Healing at Bethesda & Jesus’s Supreme Claim to Full Deity (vv. 1–29), Verbatim R"
+    },
+    {
       "id": "john_6",
       "file": "chapters/john_6.json",
       "book": "John",
@@ -2012,6 +2166,17 @@
       "label": "John 12",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Mary’s Anointing, Palm Sunday (Ps 118:26; Zech 9:9), Seeking Greeks Trigger"
+    },
+    {
+      "id": "acts_1",
+      "file": "chapters/acts_1.json",
+      "book": "Acts",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Acts 1",
+      "lxxLabel": "GNT",
+      "subtitle": "The 40-Day Kingdom Briefing, the Ascension Cloud Over Mount Olivet & Restoring the Twelve — "
     },
     {
       "id": "acts_2",
@@ -2047,6 +2212,17 @@
       "subtitle": "Persecution Scatters the Seed to Samaria & Ethiopia — Saul’s Havoc Launching Acts 1:8 (vv. 1"
     },
     {
+      "id": "acts_9",
+      "file": "chapters/acts_9.json",
+      "book": "Acts",
+      "chapter": 9,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Acts 9",
+      "lxxLabel": "GNT",
+      "subtitle": "The Damascus Road Ambush — Christ’s Union With His Suffering Church (“Why Persecutest Thou M"
+    },
+    {
       "id": "acts_10",
       "file": "chapters/acts_10.json",
       "book": "Acts",
@@ -2069,6 +2245,17 @@
       "subtitle": "NT Decoder Key — Paul’s First Missionary Launch & Monumental Synagogue Sermon at Pisidian An"
     },
     {
+      "id": "acts_15",
+      "file": "chapters/acts_15.json",
+      "book": "Acts",
+      "chapter": 15,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Acts 15",
+      "lxxLabel": "GNT",
+      "subtitle": "The Jerusalem Council — Salvation by Grace Alone Without Moses’s Yoke (vv. 10–11 → Ezek 20:2"
+    },
+    {
       "id": "romans_2",
       "file": "chapters/romans_2.json",
       "book": "Romans",
@@ -2089,6 +2276,17 @@
       "label": "Romans 8",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — The Summit of Assurance: “No Condemnation” (Isa 43:25; 44:22!), Christ as L"
+    },
+    {
+      "id": "romans_9",
+      "file": "chapters/romans_9.json",
+      "book": "Romans",
+      "chapter": 9,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 9",
+      "lxxLabel": "GNT",
+      "subtitle": "The Heartbreak & Ten-Citation Septuagint Masterpiece Opening Romans 9–11 — Israel’s Present-"
     },
     {
       "id": "romans_10",
@@ -2135,6 +2333,17 @@
       "subtitle": "NT Decoder Key — Marriage, Singleness, Christ’s Contagious Holiness Over Mixed Households (v"
     },
     {
+      "id": "1_corinthians_10",
+      "file": "chapters/1_corinthians_10.json",
+      "book": "1 Corinthians",
+      "chapter": 10,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 10",
+      "lxxLabel": "GNT",
+      "subtitle": "The Exodus as Christological Blueprint — “That Spiritual Rock Was Christ” (v. 4 → Exod 17:6;"
+    },
+    {
       "id": "1_corinthians_15",
       "file": "chapters/1_corinthians_15.json",
       "book": "1 Corinthians",
@@ -2166,6 +2375,28 @@
       "label": "Ephesians 2",
       "lxxLabel": "GNT",
       "subtitle": "Paul’s constitutional blueprint of Gentile inclusion: rescued from the cosmic powers of the "
+    },
+    {
+      "id": "ephesians_4",
+      "file": "chapters/ephesians_4.json",
+      "book": "Ephesians",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Ephesians 4",
+      "lxxLabel": "GNT",
+      "subtitle": "Walking Worthy in Sevenfold Unity (vv. 1–6 → Deut 6:4!), Unlocking the Famous Psalm 68:18 “R"
+    },
+    {
+      "id": "colossians_1",
+      "file": "chapters/colossians_1.json",
+      "book": "Colossians",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Colossians 1",
+      "lxxLabel": "GNT",
+      "subtitle": "The Supreme Cosmic Christ-Hymn — Rescued From Darkness Into the Beloved Son’s Kingdom (vv. 1"
     },
     {
       "id": "colossians_3",
@@ -2267,6 +2498,17 @@
       "subtitle": "NT Decoder Key — Zero Partiality in Christ’s Assembly, the Royal Law of Leviticus 19:18, One"
     },
     {
+      "id": "james_5",
+      "file": "chapters/james_5.json",
+      "book": "James",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "James 5",
+      "lxxLabel": "GNT",
+      "subtitle": "Last-Days Reckoning on Hoarded Wealth & Unpaid Wages Before the “Lord of Sabaoth” (vv. 1–6 →"
+    },
+    {
       "id": "1_peter_1",
       "file": "chapters/1_peter_1.json",
       "book": "1 Peter",
@@ -2287,6 +2529,17 @@
       "label": "1 Peter 2",
       "lxxLabel": "GNT",
       "subtitle": "The Living-Stone Temple Trilogy (vv. 4–8 → LXX Isa 28:16 + Ps 118:22 + Isa 8:14!), “Chosen R"
+    },
+    {
+      "id": "1_peter_3",
+      "file": "chapters/1_peter_3.json",
+      "book": "1 Peter",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Peter 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Covenant Marriage as “Heirs Together of the Grace of Life” (vv. 1–7 → Gen 18:12; Ps 128:3; M"
     },
     {
       "id": "revelation_1",

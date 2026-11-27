@@ -1,0 +1,329 @@
+{
+  "book": "Acts",
+  "chapter": 15,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The Jerusalem Council — Salvation by Grace Alone Without Moses’s Yoke (vv. 10–11 → Ezek 20:25; Matt 11:29!), “Out of the Gentiles a People [λαός!] for His Name” (v. 14!), James’s Blockbuster Verbatim LXX Quotation of Amos 9:11–12 (“After This I Will Return and Rebuild David’s Fallen Tabernacle So All Gentiles May Seek the Lord,” vv. 15–18!), and the Four Leviticus 17–18 Table-Fellowship Guidelines (vv. 20, 28–29!): Facing the defining crisis of early Christianity — Pharisaic believers demanding Gentile converts be circumcised to be saved (vv. 1, 5) — the Jerusalem apostles render a permanent Gospel charter! Peter declares that even Jews are saved solely by Christ’s grace “even as Gentiles” without laying an unbearable yoke on disciples (vv. 10–11). Then James seals the verdict straight from **LXX Amos 9:11–12** — proving the prophets ALREADY foretold Gentiles bearing YHWH’s Name AS Gentiles alongside Israel’s restored Davidic house — and asks only four Leviticus 17–18 moral/dietary abstentions so Jewish and Gentile believers can share one joyful table!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And certain men which came down from Judaea taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "When therefore Paul and Barnabas had no small dissension and disputation with them, they determined that Paul and Barnabas, and certain other of them, should go up to Jerusalem unto the apostles and elders about this question.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And being brought on their way by the church, they passed through Phenice and Samaria, declaring the conversion of the Gentiles: and they caused great joy unto all the brethren.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And when they were come to Jerusalem, they were received of the church, and of the apostles and elders, and they declared all things that God had done with them.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "But there rose up certain of the sect of the Pharisees which believed, saying, That it was needful to circumcise them, and to command them to keep the law of Moses.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the apostles and elders came together for to consider of this matter.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And when there had been much disputing, Peter rose up, and said unto them, Men and brethren, ye know how that a good while ago God made choice among us, that the Gentiles by my mouth should hear the word of the gospel, and believe.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And God, which knoweth the hearts, bare them witness, giving them the Holy Ghost, even as he did unto us;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And put no difference between us and them, purifying their hearts by faith.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now therefore why tempt ye God, to put a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear?",
+      "highlights": [
+        {
+          "phrase": "Now therefore why tempt ye God, to put a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear?",
+          "type": "legal_covenant",
+          "preview": "GRACE ALONE FOR BOTH JEW AND GENTILE (vv. 10–11 → EZEKIEL 20:25; MATTHEW 11:29–30; GALATIANS 5:1)! → Look at Peter’s breathtaking reversal in v. 11: he does NOT say Gentiles are saved like Jews — he says **“WE [Jews] believe that through the grace of the Lord Jesus Christ we shall be saved, EVEN AS THEY [Gentiles]!”** Refusing to fasten Sinai’s crushing ceremonial yoke (cf. Ezek 20:25; Jer 28:13!) onto hearts already purified by faith (v. 9)!",
+          "hebrew": "גַּם־אֲנִי נָתַתִּי לָהֶם חֻקִּים לֹא טוֹבִים [Ezek 20:25] ... וְעָבְדוּ [Jer 28:14] (“I also gave them statutes that were not good ... yoke of bondage”)",
+          "lxx_greek": "νῦν οὖν τί πειράζετε τὸν θεόν, ἐπιθεῖναι ζυγὸν ἐπὶ τὸν τράχηλον τῶν μαθητῶν ὃν οὔτε οἱ πατέρες ἡμῶν οὔτε ἡμεῖς ἰσχύσαμεν βαστάσαι; ἀλλὰ διὰ τῆς χάριτος τοῦ κυρίου Ἰησοῦ πιστεύομεν σωθῆναι καθ᾽ ὃν τρόπον κἀκεῖνοι (“Now therefore why do you test God by placing a yoke upon the neck of the disciples which neither our fathers nor we were able to bear? Rather, through the grace of the Lord Jesus we believe to be saved in the exact same way as they”)",
+          "nt_key": "Ezekiel 20:25; Matthew 11:28–30; Galatians 2:15–16; 5:1; Ephesians 2:8–9",
+          "note": "Savor the complete unity between Peter and Paul right here! Years before Galatians or Romans were widely circulated, Peter stood up in Jerusalem and declared that God purified Gentile hearts **“by faith”** (`τῇ πίστει`, v. 9), put **zero difference** between Jew and Gentile, and saves Jews **solely by the grace of the Lord Jesus** — replacing the unbearable yoke (`ζυγός`, v. 10) with Christ’s easy yoke (Matt 11:29–30)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "acts15_amos9_and_council"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "But we believe that through the grace of the Lord Jesus Christ we shall be saved, even as they.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "through the grace of the Lord Jesus Christ we shall be saved, even as they.",
+          "greek": "διὰ τῆς χάριτος τοῦ κυρίου Ἰησοῦ πιστεύομεν σωθῆναι καθ᾽ ὃν τρόπον κἀκεῖνοι",
+          "tag": "Grace Alone",
+          "tip": "Stunning reversal by Peter: Jewish believers are saved the exact same way Gentile believers are — solely through the grace of the Lord Jesus Christ, never by ceremonial works!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Then all the multitude kept silence, and gave audience to Barnabas and Paul, declaring what miracles and wonders God had wrought among the Gentiles by them.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And after they had held their peace, James answered, saying, Men and brethren, hearken unto me:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Simeon hath declared how God at the first did visit the Gentiles, to take out of them a people for his name.",
+      "highlights": [
+        {
+          "phrase": "Simeon hath declared how God at the first did visit the Gentiles, to take out of them a people for his name.",
+          "type": "legal_covenant",
+          "preview": "ANCHOR A BOMBSHELL — “OUT OF THE GENTILES [ἐξ ἐθνῶν] A COVENANT PEOPLE [λαός!] FOR HIS NAME!” → In Old Testament Greek, ἔθνη (“Gentiles/nations”) and λαός (“God’s Covenant People Israel”) were strict opposites! Here James coins an astonishing paradox: God visits the Gentiles to take out of them a **λαός** (“people for His Name” — Exod 19:5; Deut 14:2!), bringing Gentiles into Israel’s covenant fellowship AS Gentiles without erasing Israel!",
+          "hebrew": "לִהְיוֹת לוֹ לְעַם סְגֻלָּה [Deut 14:2 — LXX: λαὸν περιούσιον] (“To be to Him a treasured people [laos]”)",
+          "lxx_greek": "Συμεὼν ἐξηγήσατο καθὼς πρῶτον ὁ θεὸς ἐπεσκέψατο λαβεῖν ἐξ ἐθνῶν λαὸν τῷ ὀνόματι αὐτοῦ (“Simeon has related how God first visited to take out of the Gentiles [ethnon] a people [laon] for His Name”)",
+          "nt_key": "Exodus 19:5; Deuteronomy 14:2; Ephesians 2:12–19; Titus 2:14; 1 Peter 2:9–10",
+          "note": "Notice TWO huge details in v. 14! First, James calls Peter by his Hebrew name **Simeon (`Συμεών`)** — underlining how thoroughly Jewish this Jerusalem Council was! Second, notice the chronological word **`πρῶτον` (“at the first”)** paired immediately with **`μετὰ ταῦτα` (“After this I will return,” v. 16)** — mapping God’s two-stage timetable: FIRST taking out a Gentile people for His Name, and THEN returning to rebuild David’s fallen house!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "acts15_amos9_and_council"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And to this agree the words of the prophets; as it is written,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "After this I will return, and will build again the tabernacle of David, which is fallen down; and I will build again the ruins thereof, and I will set it up:",
+      "highlights": [
+        {
+          "phrase": "After this I will return, and will build again the tabernacle of David, which is fallen down; and I will build again the ruins thereof, and I will set it up:",
+          "type": "lxx_bridge",
+          "preview": "SMOKING-GUN VERBATIM LXX AMOS 9:11–12 + JAMES’S “AFTER THIS I WILL RETURN” (vv. 16–17 → ISAIAH 11:10–12; JEREMIAH 12:15)! → Your vv. 16–17 notes catch BOTH extraordinary textual details: (1) James follows **LXX Amos 9:12** (“that the remnant of MEN may seek the Lord, and all the Gentiles upon whom My Name is called” — vs. MT “possess Edom”!), AND (2) instead of Amos’s “In that day,” James opens with **“After this I will return”** (echoing Jer 12:15 / Hos 3:5 & Christ’s Second Coming)!",
+          "hebrew": "בַּיּוֹם הַהוּא אָקִים אֶת־סֻכַּת דָּוִיד הַנֹּפֶלֶת ... לְמַעַן יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם [LXX Amos 9:12: ὅπως ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων] (“In that day I will raise up the fallen booth of David ... that they may possess the remnant of Edom [LXX: that the remnant of men may seek the Lord]”)",
+          "lxx_greek": "Μετὰ ταῦτα ἀναστρέψω καὶ ἀνοικοδομήσω τὴν σκηνὴν Δαυὶδ τὴν πεπτωκυῖαν ... ὅπως ἂν ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων τὸν κύριον καὶ πάντα τὰ ἔθνη ἐφ᾽ οὓς ἐπικέκληται τὸ ὄνομά μου ἐπ᾽ αὐτούς (“After these things I will return and rebuild the fallen tent of David ... so that the remnant of mankind may seek out the Lord, and all the Gentiles upon whom My Name has been called”)",
+          "nt_key": "Amos 9:11–12; Jeremiah 12:15; Isaiah 11:10–12; Romans 11:25–26; Revelation 21:3",
+          "note": "Pause and admire this dual-horizon masterpiece (1 Cor 13:12)! Notice HOW James’s quotation of **LXX Amos 9:11–12** proves Gentiles enter God’s family WITHOUT circumcision: Amos calls them **“all the GENTILES (`πάντα τὰ ἔθνη`) upon whom My Name is called”** — they bear YHWH’s Name *still as Gentiles*! Meanwhile, your observation on James’s opening **“After this I will return”** (`Μετὰ ταῦτα ἀναστρέψω`, echoing Jer 12:15 & Isa 11:11’s “second time” recovery!) preserves the full Second-Coming horizon when Messiah returns to restore David’s literal royal house and reign over both Israel and the nations!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "acts15_amos9_and_council"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "That the residue of men might seek after the Lord, and all the Gentiles, upon whom my name is called, saith the Lord, who doeth all these things.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Known unto God are all his works from the beginning of the world.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Wherefore my sentence is, that we trouble not them, which from among the Gentiles are turned to God:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "But that we write unto them, that they abstain from pollutions of idols, and from fornication, and from things strangled, and from blood.",
+      "highlights": [
+        {
+          "phrase": "But that we write unto them, that they abstain from pollutions of idols, and from fornication, and from things strangled, and from blood.",
+          "type": "legal_covenant",
+          "preview": "THE EXACT FOUR TORAH STATUTES FOR RESIDENT ALIENS IN LEVITICUS 17–18! → Your v. 20 note nails the Torah source: James did NOT invent four random rules! Leviticus 17–18 lists these EXACT four laws — in nearly the EXACT same order! — as the only binding stipulations for non-Israelite sojourners (`גֵּרִים` / `πάροικοι`) dwelling peacefully among Israel: no idol-sacrifices (Lev 17:8–9), no blood (Lev 17:10–12), no strangled/unbled meat (Lev 17:13–15), and no sexual immorality (Lev 18:6–26)!",
+          "hebrew": "וְכָל־אִישׁ מִבֵּית יִשְׂרָאֵל וּמִן־הַגֵּר הַגָּר בְּתוֹכָם [Lev 17:8–18:26] (“Every man of the house of Israel and of the stranger/sojourner who sojourns among them”)",
+          "lxx_greek": "ἀλλὰ ἐπιστεῖλαι αὐτοῖς τοῦ ἀπέχεσθαι τῶν ἀλισγημάτων τῶν εἰδώλων καὶ τῆς πορνείας καὶ τοῦ πνικτοῦ καὶ τοῦ αἵματος (“But to write to them to abstain from the pollutions of idols, and from sexual immorality, and from what is strangled, and from blood”)",
+          "nt_key": "Leviticus 17:8–16; 18:6–26; Genesis 9:4; 1 Corinthians 10:14–21; Revelation 2:14, 20",
+          "note": "Look at why James adds v. 21 right afterward (“For Moses of old time hath in every city them that preach him, being read in the synagogues every sabbath day”)! By asking Gentile believers to honor the exact four Leviticus 17–18 resident-alien standards (NOT for earning salvation — v. 11 settled grace alone! — but for holiness and loving table-fellowship), Jewish and Gentile believers could break bread together in every city without stumbling consciences!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "acts15_amos9_and_council"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "For Moses of old time hath in every city them that preach him, being read in the synagogues every sabbath day.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Then pleased it the apostles and elders, with the whole church, to send chosen men of their own company to Antioch with Paul and Barnabas; namely, Judas surnamed Barsabas, and Silas, chief men among the brethren:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And they wrote letters by them after this manner; The apostles and elders and brethren send greeting unto the brethren which are of the Gentiles in Antioch and Syria and Cilicia:",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Forasmuch as we have heard, that certain which went out from us have troubled you with words, subverting your souls, saying, Ye must be circumcised, and keep the law: to whom we gave no such commandment:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "It seemed good unto us, being assembled with one accord, to send chosen men unto you with our beloved Barnabas and Paul,",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Men that have hazarded their lives for the name of our Lord Jesus Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "We have sent therefore Judas and Silas, who shall also tell you the same things by mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "For it seemed good to the Holy Ghost, and to us, to lay upon you no greater burden than these necessary things;",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "it seemed good to the Holy Ghost, and to us,",
+          "greek": "ἔδοξεν γὰρ τῷ πνεύματι τῷ ἁγίῳ καὶ ἡμῖν",
+          "tag": "Council",
+          "tip": "The Spirit Himself ratifies the apostolic decree — liberating Gentile believers from legalism while guarding moral purity and Jewish-Gentile fellowship!"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "That ye abstain from meats offered to idols, and from blood, and from things strangled, and from fornication: from which if ye keep yourselves, ye shall do well. Fare ye well.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "So when they were dismissed, they came to Antioch: and when they had gathered the multitude together, they delivered the epistle:",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Which when they had read, they rejoiced for the consolation.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And Judas and Silas, being prophets also themselves, exhorted the brethren with many words, and confirmed them.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And after they had tarried there a space, they were let go in peace from the brethren unto the apostles.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Notwithstanding it pleased Silas to abide there still.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Paul also and Barnabas continued in Antioch, teaching and preaching the word of the Lord, with many others also.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And some days after Paul said unto Barnabas, Let us go again and visit our brethren in every city where we have preached the word of the Lord, and see how they do.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And Barnabas determined to take with them John, whose surname was Mark.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "But Paul thought not good to take him with them, who departed from them from Pamphylia, and went not with them to the work.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And the contention was so sharp between them, that they departed asunder one from the other: and so Barnabas took Mark, and sailed unto Cyprus;",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And Paul chose Silas, and departed, being recommended by the brethren unto the grace of God.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And he went through Syria and Cilicia, confirming the churches.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Acts 15:16–17 is one of the most decisive Septuagint proofs in the entire New Testament! Where MT Amos 9:12 reads “that they may possess the remnant of Edom” (אֱדוֹם), LXX Amos 9:12 read the identical unpointed consonants אדם as “mankind” (אָדָם) and דרש as “seek” → “that the remnant of MEN may SEEK the Lord, and all the Gentiles upon whom My Name is called” — quoted verbatim by James in Jerusalem to unlock Gentile salvation!",
+  "exhibits": [
+    {
+      "id": "acts15_amos9_and_council",
+      "type": "table",
+      "title": "Acts 15 — The Jerusalem Decree & LXX Amos 9:11–12",
+      "subtitle": "How the apostles anchored Gentile inclusion without circumcision straight in the Septuagint Prophets and Leviticus 17–18.",
+      "verses": [
+        10,
+        14,
+        16,
+        20
+      ],
+      "columns": [
+        "Acts 15 Pillar",
+        "OT / LXX Source",
+        "Permanent Covenant Ruling"
+      ],
+      "rows": [
+        [
+          "vv. 7–11 (Peter)",
+          "Ezekiel 20:25; Matthew 11:29–30 (yoke)",
+          "Hearts purified by faith; Jews & Gentiles alike saved by grace alone"
+        ],
+        [
+          "v. 14 (Simeon)",
+          "Exodus 19:5; Deuteronomy 14:2 (λαός)",
+          "God takes out of the Gentiles (ἐξ ἐθνῶν) a covenant people (λαός)"
+        ],
+        [
+          "vv. 15–18 (James)",
+          "Verbatim LXX Amos 9:11–12 + Jeremiah 12:15",
+          "“After this I will return” + rebuild David’s tent → Gentiles bear His Name"
+        ],
+        [
+          "vv. 19–29 (Decree)",
+          "Leviticus 17–18 (4 resident-alien laws)",
+          "No circumcision; abstain from idols, porneia, strangled & blood for fellowship"
+        ]
+      ]
+    }
+  ]
+}

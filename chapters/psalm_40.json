@@ -1,0 +1,240 @@
+{
+  "book": "Psalm",
+  "chapter": 40,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "One of the Greatest Septuagint Smoking Guns in All Scripture (LXX Psalm 39) — Raised Out of the Miry Pit to Sing a “New Song” (vv. 1–3 → Rev 5:9!), Works Too Many to Number (v. 5 → John 21:25!), VERBATIM LXX “A Body Hast Thou Prepared Me” + “In the Volume of the Book It Is Written Concerning Me” (vv. 6–8 → Hebrews 10:5–7; Luke 24:27, 44; John 5:39!), and the Sinless Messiah Bearing “Innumerable Transgressions” (v. 12 → 2 Cor 5:21!): Opening with resurrection rescue out of the pit of death onto solid Rock (vv. 1–3), Psalm 40 erupts into the supreme Old Testament manifesto of the Incarnation! Where Hebrew reads “ears You have pierced for me,” Brenton LXX v. 6 reads “but a BODY hast Thou prepared Me” (σῶμα δὲ κατηρτίσω μοι) — lifted WORD-FOR-WORD by Hebrews 10:5–7 as Messiah’s very words entering the world to abolish animal shadows and fulfill everything written of Him in “the volume of the book” (the entire Emmaus Road charter of Luke 24:44)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "I waited patiently for the Lord; and he attended to me, and hearkened to my supplication.",
+      "highlights": [],
+      "lxx_verse": 2
+    },
+    {
+      "verse": 2,
+      "text": "And he brought me up out of a pit of misery, and from miry clay: and he set my feet on a rock, and ordered my goings aright.",
+      "highlights": [
+        {
+          "phrase": "And he brought me up out of a pit of misery, and from miry clay: and he set my feet on a rock, and ordered my goings aright.",
+          "type": "typology_clock",
+          "preview": "LIFTED FROM THE PIT ONTO THE ROCK → SINGING A “NEW SONG” THAT DRAWS MANY TO TRUST THE LORD (vv. 2–3 → REV 5:9)! → Your vv. 2–3 notes connect this resurrection-rescue and “new song” (ᾆσμα καινόν, v. 3) straight to Revelation 5:9’s redeemed multitude singing the New Song before the Slain Lamb — watching God’s mighty deliverance turn onlookers to holy fear and faith!",
+          "hebrew": "וַיַּעֲלֵנִי מִבּוֹר שָׁאוֹן מִטִּיט הַיָּוֵן וַיָּקֶם עַל־סֶלַע רַגְלַי ... וַיִּתֵּן בְּפִי שִׁיר חָדָשׁ (“He brought me up out of the pit of destruction, out of the miry bog, and set my feet upon a rock ... He put a new song in my mouth”)",
+          "lxx_greek": "καὶ ἀνήγαγέν με ἐκ λάκκου ταλαιπωρίας καὶ ἀπὸ πηλοῦ ἰλύος καὶ ἔστησεν ἐπὶ πέτραν τοὺς πόδας μου ... καὶ ἐνέβαλεν εἰς τὸ στόμα μου ᾆσμα καινόν (“And He brought me up out of a pit of misery and miry clay and set my feet upon a rock ... and put a new song into my mouth”)",
+          "nt_key": "Psalm 69:2; Isaiah 42:10; 1 Corinthians 10:4; Revelation 5:9; 14:3",
+          "note": "Trace the movement from vv. 1–3! Patient waiting (v. 1) → lifted out of the pit of Sheol/despair onto immovable Rock (v. 2 → 1 Cor 10:4!) → bursting into a **“New Song”** (`שִׁיר חָדָשׁ` / `ᾆσμα καινόν`, v. 3 — the exact Greek phrase of Revelation 5:9 & 14:3!), whose public witness causes “many to see it, and fear, and hope in the Lord” (whether historically in Christ’s Resurrection or prophetically at the gathering of the saints, held cleanly as a Working Echo under 1 Cor 13:12)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "psa40_body_and_scroll"
+        }
+      ],
+      "lxx_verse": 3
+    },
+    {
+      "verse": 3,
+      "text": "And he put a new song into my mouth, [even] a hymn to our God: many shall see [it], and fear, and shall hope in the Lord.",
+      "highlights": [],
+      "lxx_verse": 4,
+      "glosses": [
+        {
+          "phrase": "he put a new song into my mouth,",
+          "greek": "ἐνέβαλεν εἰς τὸ στόμα μου ᾆσμα καινόν",
+          "tag": "Rev 5 Link",
+          "tip": "Exact phrase of Revelation 5:9 ('they sung a new song') — celebrating redemption from death and the Lamb's victory!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Blessed [is] the man whose hope is the name of the Lord, and [who] has not regarded vanities and false frenzies.",
+      "highlights": [],
+      "lxx_verse": 5
+    },
+    {
+      "verse": 5,
+      "text": "O Lord my God, thou hast multiplied thy wonderful works, and in thy thoughts there is none who shall be likened to thee: I declared and spoke [of them]: they exceeded number.",
+      "highlights": [],
+      "lxx_verse": 6,
+      "glosses": [
+        {
+          "phrase": "thou hast multiplied thy wonderful works,",
+          "greek": "ἐπλήθυνας σὺ τὰ θαυμάσιά σου ... ἐπληθύνθησαν ὑπὲρ ἀριθμόν",
+          "tag": "Gospel Echo",
+          "tip": "Echoed at the close of John's Gospel (John 21:25: 'many other things which Jesus did... the world itself could not contain the books')!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Sacrifice and offering thou wouldest not; but a body hast thou prepared me: whole-burnt-offering and [sacrifice] for sin thou didst not require.",
+      "highlights": [
+        {
+          "phrase": "Sacrifice and offering thou wouldest not; but a body hast thou prepared me: whole-burnt-offering and [sacrifice] for sin thou didst not require.",
+          "type": "lxx_bridge",
+          "preview": "BLOCKBUSTER VERBATIM LXX SMOKING GUN QUOTED IN HEBREWS 10:5–7 (“A BODY HAST THOU PREPARED ME” — σῶμα δὲ κατηρτίσω μοι)! → Where MT reads “ears You have dug/pierced for me” (אָזְנַיִם כָּרִיתָ לִּי — invoking Exodus 21:6’s willing pierced-ear bondservant!), the Septuagint translated the whole-person consecration as “a BODY hast Thou prepared Me” — and Hebrews 10:5 lifts LXX verbatim to prove the Incarnation abolished animal sacrifices forever!",
+          "hebrew": "זֶבַח וּמִנְחָה לֹא־חָפַצְתָּ אָזְנַיִם כָּרִיתָ לִּי עוֹלָה וַחֲטָאָה לֹא שָׁאָלְתָּ (“Sacrifice and offering You did not delight in; ears You have dug/pierced for me; burnt offering and sin offering You did not require”)",
+          "lxx_greek": "θυσίαν καὶ προσφορὰν οὐκ ἠθέλησας, σῶμα δὲ κατηρτίσω μοι· ὁλοκαύτωμα καὶ περὶ ἁμαρτίας οὐκ ᾔτησας (“Sacrifice and offering You did not desire, but a body You prepared for Me; burnt offering and sin offering You did not require”)",
+          "nt_key": "Hebrews 10:5–10; Exodus 21:6; 1 Samuel 15:22; John 1:14; Philippians 2:6–8",
+          "note": "Stand in awe of how MT and LXX fit together like lock and key! In MT, “ears You have dug/pierced for me” evokes the **Exodus 21:6 bondservant** whose ear is pierced at the doorpost out of love to serve his master forever (mirroring Philippians 2:7 — Christ “took upon Him the form of a servant”!). The Septuagint widened that synecdoche (part for whole) into **“a BODY You prepared for Me”** (`σῶμα δὲ κατηρτίσω μοι`) — and the Holy Spirit via Hebrews 10:5–10 adopts that exact LXX line to unveil why the eternal Son took flesh: *“by which will we are sanctified through the offering of the BODY of Jesus Christ once for all!”*",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "psa40_body_and_scroll"
+        }
+      ],
+      "lxx_verse": 7
+    },
+    {
+      "verse": 7,
+      "text": "Then I said, Behold, I come: in the volume of the book it is written concerning me,",
+      "highlights": [
+        {
+          "phrase": "Then I said, Behold, I come: in the volume of the book it is written concerning me,",
+          "type": "lxx_bridge",
+          "preview": "THE EMMAUS ROAD CHARTER OF THE OLD TESTAMENT (“IN THE VOLUME OF THE BOOK IT IS WRITTEN CONCERNING ME” → LUKE 24:27, 44; JOHN 5:39; HEB 10:7)! → Your v. 7 note locks the exact four-verse master key of this entire Bible Decoder: Psalm 40:7 → Hebrews 10:7 → John 5:39 (“they are they which testify of Me”) → Luke 24:27, 44 (“written in the law of Moses, and in the prophets, and in the psalms, concerning Me”)!",
+          "hebrew": "אָז אָמַרְתִּי הִנֵּה־בָאתִי בִּמְגִלַּת־סֵפֶר כָּתוּב עָלָי (“Then I said, ‘Behold, I have come; in the scroll of the book it is written about me’”)",
+          "lxx_greek": "τότε εἶπον Ἰδοὺ ἥκω, ἐν κεφαλίδι βιβλίου γέγραπται περὶ ἐμοῦ (“Then I said, ‘Behold, I come; in the heading/scroll of the book it is written concerning Me’”)",
+          "nt_key": "Hebrews 10:7; Luke 24:27, 44–45; John 5:39, 46; Deuteronomy 17:18–20",
+          "note": "Look at the Greek phrase ἐν κεφαλίδι βιβλίου (“in the roll/heading of the book” — MT בִּמְגִלַּת־סֵפֶר, literally the rolled Torah scroll required of every Israelite king in Deuteronomy 17:18–19!). Yet Messiah steps beyond every human king: the ENTIRE Old Testament scroll is not merely written *for* Him to read — **it is written CONCERNING HIM** (`γέγραπται περὶ ἐμοῦ`), and He came with God’s Torah written inside His own heart (v. 8 → Jer 31:33) to fulfill every syllable!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "psa40_body_and_scroll"
+        }
+      ],
+      "lxx_verse": 8
+    },
+    {
+      "verse": 8,
+      "text": "I desired to do thy will, O my God, and thy law in the midst of mine heart.",
+      "highlights": [],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 9,
+      "text": "I have preached righteousness in the great congregation; lo! I will not refrain my lips; O Lord, thou knowest my righteousness.",
+      "highlights": [],
+      "lxx_verse": 10
+    },
+    {
+      "verse": 10,
+      "text": "I have not hid thy truth within my heart, and I have declared thy salvation; I have not hid thy mercy and thy truth from the great congregation.",
+      "highlights": [],
+      "lxx_verse": 11
+    },
+    {
+      "verse": 11,
+      "text": "But thou, Lord, remove not thy compassion far from me; thy mercy and thy truth have helped me continually.",
+      "highlights": [],
+      "lxx_verse": 12
+    },
+    {
+      "verse": 12,
+      "text": "For innumerable evils have encompassed me; my transgressions have taken hold of me, and I could not see; they are multiplied more than the hairs of my head; and my heart has failed me.",
+      "highlights": [
+        {
+          "phrase": "For innumerable evils have encompassed me; my transgressions have taken hold of me, and I could not see; they are multiplied more than the hairs of my head; and my heart has failed me.",
+          "type": "lxx_bridge",
+          "preview": "HOW CAN THE SINLESS MESSIAH OF vv. 6–8 CALL TRANSGRESSIONS “MY TRANSGRESSIONS” IN v. 12? → JUST LIKE PSALM 22:1 & PSALM 69:5 — IMPUTED SIN-BEARING AT CALVARY (ISA 53:6; 2 COR 5:21)! → While David personally knew real guilt, when Messiah prays Psalm 40 in His prepared body (v. 6), He voluntarily owns our innumerable sins as His own so His righteousness (vv. 9–10) can become ours!",
+          "hebrew": "כִּי אָפְפוּ־עָלַי רָעוֹת עַד־אֵין מִסְפָּר הִשִּׂיגוּנִי עֲוֺנֹתַי וְלֹא־יָכֹלְתִּי לִרְאוֹת (“For evils beyond number have surrounded me; my iniquities have overtaken me, and I cannot see”)",
+          "lxx_greek": "ὅτι περιέσχον με κακά, ὧν οὐκ ἔστιν ἀριθμός, κατέλαβόν με αἱ ἀνομίαι μου, καὶ οὐκ ἠδυνήθην τοῦ βλέπειν (“For evils of which there is no number have surrounded me; my lawless deeds have overtaken me, and I could not see”)",
+          "nt_key": "Isaiah 53:6, 11–12; 2 Corinthians 5:21; Galatians 3:13; 1 Peter 2:24",
+          "note": "Notice the breathtaking contrast with v. 5! In v. 5, God’s wonderful works and thoughts toward us **“exceeded number”** (`John 21:25` — the world itself could not contain the books!); in v. 12, our sins heaped upon our Surety ALSO exceed the hairs of His head — yet “where sin abounded, grace did much more abound” (Rom 5:20), ending with the exact Messianic title of Psalm 109:22 in v. 17: **“I am poor and needy; the Lord will take care of me”**!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "psa40_body_and_scroll"
+        }
+      ],
+      "lxx_verse": 13
+    },
+    {
+      "verse": 13,
+      "text": "Be pleased, O Lord, to deliver me; O Lord, draw nigh to help me.",
+      "highlights": [],
+      "lxx_verse": 14
+    },
+    {
+      "verse": 14,
+      "text": "Let those that seek my soul, to destroy it, be ashamed and confounded together; let those that wish me evil be turned backward and put to shame.",
+      "highlights": [],
+      "lxx_verse": 15
+    },
+    {
+      "verse": 15,
+      "text": "Let those that say to me, Aha, aha, quickly receive shame for their reward.",
+      "highlights": [],
+      "lxx_verse": 16
+    },
+    {
+      "verse": 16,
+      "text": "Let all those that seek thee, O Lord, exult and rejoice in thee; and let them that love thy salvation say continually, The Lord be magnified.",
+      "highlights": [],
+      "lxx_verse": 17
+    },
+    {
+      "verse": 17,
+      "text": "But I am poor and needy; the Lord will take care of me; thou art my helper, and my defender, O my God, delay not.",
+      "highlights": [],
+      "lxx_verse": 18,
+      "glosses": [
+        {
+          "phrase": "But I am poor and needy; the Lord will take care of me;",
+          "greek": "ἐγὼ δὲ πτωχός εἰμι καὶ πένης, κύριος φροντιεῖ μου",
+          "tag": "Messianic",
+          "tip": "Same Davidic-Messianic title as Psalm 109:22 ('poor and needy' — 2 Cor 8:9: 'though He was rich, yet for your sakes He became poor')!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 39,
+  "lxx_structural_note": "MT Psalm 40 maps to Brenton LXX Psalm 39 (verse numbers shifted +1 in LXX because the superscription “For the end, a Psalm of David” is LXX v. 1; aligned here to MT verses 1–17). At MT v. 6 (LXX v. 7), LXX’s famous reading “a body hast Thou prepared me” (σῶμα δὲ κατηρτίσω μοι, vs. MT “ears You have dug/pierced for me”) is quoted verbatim in Hebrews 10:5–7!",
+  "exhibits": [
+    {
+      "id": "psa40_body_and_scroll",
+      "type": "table",
+      "title": "Psalm 40 (LXX 39) — Prepared Body, Written Scroll & Hebrews 10",
+      "subtitle": "Why Psalm 40 is the cornerstone bridge uniting the Old Testament scroll (Luke 24:44) with Christ’s Incarnation.",
+      "verses": [
+        2,
+        6,
+        7,
+        12
+      ],
+      "columns": [
+        "MT / LXX Verse",
+        "Psalm 40 (LXX 39) Witness",
+        "New Testament Anchor"
+      ],
+      "rows": [
+        [
+          "vv. 1–3 (LXX 2–4)",
+          "Lifted from pit onto Rock; “new song” (ᾆσμα καινόν)",
+          "1 Corinthians 10:4; Revelation 5:9; 14:3"
+        ],
+        [
+          "v. 5 (LXX 6)",
+          "Wonderful works multiplied beyond number",
+          "John 21:25 (uncountable signs of Jesus)"
+        ],
+        [
+          "v. 6 (LXX 7)",
+          "MT “pierced ears” (Exod 21:6) → LXX “a BODY prepared Me”",
+          "Hebrews 10:5–10 (verbatim LXX abolishing animal shadows!)"
+        ],
+        [
+          "vv. 7–8 (LXX 8–9)",
+          "“In the volume of the book it is written concerning Me”",
+          "Hebrews 10:7; Luke 24:27, 44; John 5:39, 46 (Emmaus Key!)"
+        ],
+        [
+          "vv. 12, 17 (LXX 13, 18)",
+          "Bearing innumerable sins as the “poor and needy” Servant",
+          "Isaiah 53:6; 2 Corinthians 5:21; 8:9"
+        ]
+      ]
+    }
+  ]
+}

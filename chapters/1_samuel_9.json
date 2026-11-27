@@ -1,0 +1,261 @@
+{
+  "book": "1 Samuel",
+  "chapter": 9,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Seer Meets the Hidden King — Three Days of Lost Donkeys (v. 20), God Uncovering Samuel’s Ear (vv. 15–17), the High-Place Banquet With “About Seventy Men” in LXX vs. Thirty in MT (v. 22!), the Reserved Priestly Shoulder Portion (v. 24 → Lev 7:32–33!), and Dawn Dismissal to Hear the Word of God (vv. 26–27!): What looks like an ordinary farm errand — Saul and his servant wandering three days through Benjamin searching for Kish’s lost donkeys — turns out to be heaven’s sovereign choreography! A full day earlier, YHWH had “uncovered Samuel’s ear” (v. 15) that the deliverer-king would arrive at the exact gate. Inviting Saul and his servant up to the high-place feast (“Bama”) and seating them at the head of the table, Samuel serves Saul the reserved priestly shoulder portion (v. 24 → Lev 7:32–33) before calling him at dawn to hear the secret word of God (v. 27 → 1 Sam 10:1)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "nested_clocks",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And [there was] a man of the sons of Benjamin, and his name [was] Kis, the son of Abiel, the son of Jared, the son of Bachir, the son of Aphec, the son of a Benjamite, a man of might.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And this man [had] a son, and his name was Saul, of great stature, a goodly man; and there was not among the sons of Israel a goodlier than he, high above all the people from his shoulders and upward.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the asses of Kis the father of Saul were lost; and Kis said to Saul his son, Take with thee one of the young men, and arise ye, and go and seek the asses.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And they went through mount Ephraim, and they went through the land of Selcha, and found them not: and they passed through the land of Segalim, and they were not there: and they passed through the land of Jamin, and found them not.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And when they came to Siph, then Saul said to his young man that was with him, Come and let us return, lest my father leave the asses, and take care for us.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the young man said to him, Behold now, [there is] a man of God in this city, and the man [is] of high repute; all that he shall speak will surely come to pass: now then let us go, that he may tell us our way on which we have set out.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And Saul said to his young man that was with him, Lo, then, we will go; but what shall we bring the man of God? for the loaves are spent out of our vessels, and we have nothing more with us that belongs to us to bring to the man of God.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the young man answered Saul again, and said, Behold, there is found in my hand a fourth part of a shekel of silver; and thou shalt give it to the man of God, and he shall tell us our way.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Now beforetime in Israel every one in going to enquire of God said, Come and let us go to the seer; for the people beforetime called the prophet, the seer.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "for the people beforetime called the prophet, the seer.",
+          "greek": "ὅτι τὸν προφήτην ἐκάλει ὁ λαὸς ἔμπροσθεν ὁ βλέπων",
+          "tag": "Hebrew Note",
+          "tip": "MT רֹאֶה (ro'eh, 'seer' — one who sees God's visions) shifted over time to נָבִיא (navi, 'prophet' — one who speaks forth God's word). Samuel bridged both eras!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And Saul said to his servant, Well said, come and let us go: and they went to the city where the man of God was.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "As they went up the ascent to the city, they find damsels come out to draw water, and they say to them, Is the seer here?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the virgins answered them, and they say to them, He is: behold, [he is] before you: now he is coming to the city, because of the day, for to-day [there is] a sacrifice for the people in Bama.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "As soon as ye shall enter into the city, so shall ye find him in the city, before he goes up to Bama to eat; for the people will not eat until he comes in, for he blesses the sacrifice, and afterwards the guests eat; now then go up, for ye shall find him because of the holiday.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And they go up to the city; and as they were entering into the midst of the city, behold, Samuel came out to meet them, to go up to Bama.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the Lord uncovered the ear of Samuel one day before Saul came to him, saying,",
+      "highlights": [
+        {
+          "phrase": "And the Lord uncovered the ear of Samuel one day before Saul came to him, saying,",
+          "type": "lxx_bridge",
+          "preview": "“UNCOVERED THE EAR” (גָּלָה אֶת־אֹזֶן / ἀπεκάλυψεν τὸ ὠτίον) — PROVIDENCE TURNING A FARM ERRAND INTO CORONATION! → Behind seemingly random delays (three days hunting lost donkeys!), YHWH reveals His plan privately to His prophet (Amos 3:7) — looking down in compassion on Israel’s cry under Philistine oppression (v. 16 → Exod 3:7–9)!",
+          "hebrew": "וַיהוָה גָּלָה אֶת־אֹזֶן שְׁמוּאֵל יוֹם אֶחָד לִפְנֵי בוֹא־שָׁאוּל (“And YHWH uncovered the ear of Samuel one day before Saul came”)",
+          "lxx_greek": "Καὶ κύριος ἀπεκάλυψεν τὸ ὠτίον Σαμουηλ ἡμέρᾳ μιᾷ ἔμπροσθεν τοῦ ἐλθεῖν τὸν Σαουλ (“And the Lord uncovered/revealed [apekalypsen] the ear of Samuel one day before Saul came”)",
+          "nt_key": "Exodus 3:7–9; Amos 3:7; Luke 1:76; John 1:29–34; Romans 8:28",
+          "note": "Catch the exact Septuagint verb ἀπεκάλυψεν (*apekalypsen* — root of *Apocalypse* / Revelation!) rendering the intimate Hebrew idiom “uncovered the ear” (whispering a secret by brushing hair aside)! Just as God revealed the hidden Messiah to John the Baptist before Jesus ever stepped up to the Jordan (John 1:33 — echoing your v. 26 Samuel/John the Baptist parallel!), God whispered Saul’s arrival into Samuel’s ear 24 hours in advance!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1sam9_hidden_king_banquet"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "At this time to-morrow I will send to thee a man out of the land of Benjamin, and thou shalt anoint him to be ruler over my people Israel, and he shall save my people out of the hand of the Philistines; for I have looked upon the humiliation of my people, for their cry is come unto me.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Samuel looked upon Saul, and the Lord answered him, Behold the man of whom I spoke to thee, This one shall rule over my people.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Saul drew near to Samuel into the midst of the city, and said, Tell me now which [is] the house of the seer?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Samuel answered Saul, and said, I am he: go up before me to Bama, and eat with me to-day, and I will send thee away in the morning, and I will tell thee all that is in thine heart.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And concerning thine asses that have been lost now these three days, care not for them, for they are found. And to whom does the excellency of Israel belong? does it not to thee and to thy father's house?",
+      "highlights": [
+        {
+          "phrase": "And concerning thine asses that have been lost now these three days, care not for them, for they are found. And to whom does the excellency of Israel belong? does it not to thee and to thy father's house?",
+          "type": "typology_clock",
+          "preview": "LOST THREE DAYS, NOW FOUND + “THE DESIRE / EXCELLENCY OF ISRAEL” (MT חֶמְדַּת יִשְׂרָאֵל → HAGGAI 2:7)! → Notice BOTH rich echoes: (1) the three-day search resolved in sudden restoration (vv. 19–20; Hos 6:2), and (2) Hebrew כָּל־חֶמְדַּת יִשְׂרָאֵל (“all the desire/preciousness of Israel”) — the exact root Haggai 2:7 uses for “the Desire of all nations” (Messiah!) — which Saul modestly protests as coming from “the least tribe of Israel” (v. 21 → Phil 3:5, where another Benjamite named Saul reflects on the same tribe)!",
+          "hebrew": "וְלָאֲתֹנוֹת הָאֹבְדוֹת לְךָ הַיּוֹם שְׁלֹשֶׁת הַיָּמִים ... וּלְמִי כָּל־חֶמְדַּת יִשְׂרָאֵל (“As for your donkeys that were lost three days ago ... And for whom is all the desire [chemdat] of Israel?”)",
+          "lxx_greek": "καὶ περὶ τῶν ὄνων σου τῶν ἀπολωλυιῶν σήμερον τριταίων ... καὶ τίνι τὰ ὡραῖα τοῦ Ισραηλ; (“And concerning your donkeys lost today three days ... and to whom belong the choicest/fair things of Israel?”)",
+          "nt_key": "Hosea 6:2; Haggai 2:7; Luke 19:10; Philippians 3:5; 1 Corinthians 1:27",
+          "note": "Read v. 20 with an ear for how Scripture layers history and shadow (1 Cor 13:12)! Historically, Samuel relieves Saul’s mind about his father’s donkeys lost three days and stuns this humble Benjamite with the kingdom’s crown; typologically, your v. 20 note observes how the 3-day arc and Israel’s long dispersion echo Hosea 6:2’s 2-day/3rd-day restoration timeline (a Working Echo pointing to the Greater King who actually seeks and saves the lost, Luke 19:10)!",
+          "confidence": "strong_echo",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "1sam9_hidden_king_banquet"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And Saul answered and said, Am not I the son of a Benjamite, the least tribe of the people of Israel? and of the least family of the whole tribe of Benjamin? and why hast thou spoken to me according to this word?",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Samuel took Saul and his servant, and brought them to the inn, and set them there a place among the chief of those that were called, about seventy men.",
+      "highlights": [
+        {
+          "phrase": "And Samuel took Saul and his servant, and brought them to the inn, and set them there a place among the chief of those that were called, about seventy men.",
+          "type": "lxx_bridge",
+          "preview": "HEAD OF THE TABLE WITH HIS SERVANT (→ JOHN 12:26!) + LXX “SEVENTY MEN” VS. MT “THIRTY MEN”! → Notice TWO extraordinary details: (1) BOTH Saul AND his faithful servant are seated in the place of highest honor at the sacrificial feast (echoing Jesus’s promise in John 12:26: “where I am, there shall also My servant be: him will My Father honor”!), and (2) LXX counts 70 guests (Israel’s Sinai elders, Exod 24:9) where MT counts 30!",
+          "hebrew": "וַיִּקַּח שְׁמוּאֵל אֶת־שָׁאוּל וְאֶת־נַעֲרוֹ וַיְבִיאֵם לִשְׁכָּתָה וַיִּתֵּן לָהֶם מָקוֹם בְּרֹאשׁ הַקְּרוּאִים וְהֵמָּה כִּשְׁלֹשִׁים אִישׁ (“And Samuel took Saul and his servant and brought them into the hall, and gave them a place at the head of those invited, who were about thirty men”)",
+          "lxx_greek": "Καὶ ἔλαβεν Σαμουηλ τὸν Σαουλ καὶ τὸ παιδάριον αὐτοῦ καὶ εἰσήγαγεν αὐτοὺς εἰς τὸ κατάλυμα καὶ ἔθετο αὐτοῖς τόπον ἐν πρώτοις τῶν κεκλημένων ὡς ἑβδομήκοντα ἄνδρες (“And Samuel took Saul and his servant and brought them into the dining-hall and set them a place among the foremost of those invited, about seventy men”)",
+          "nt_key": "Exodus 24:9–11; Luke 14:10; 22:28–30; John 12:26; Revelation 4:4; 19:9",
+          "note": "Look at the unmistakable Messianic banquet shadow your v. 22 note spotted! In Exodus 24:9–11, 70 elders ascended the mountain to eat and drink in God’s presence; here Saul and his servant ascend to the high place (*Bama*) and sit at the very head of the invited guests (`τῶν κεκλημένων`, the exact Greek word for wedding guests in Matt 22:3 & Rev 19:9!) — foreshadowing the heavenly throne banquet where Christ’s faithful servants sit beside Him (John 12:26; Rev 4:4, holding the 30-vs-24 elder count cleanly as an Open Study echo)!",
+          "confidence": "strong_echo",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1sam9_hidden_king_banquet"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And Samuel said to the cook, Give me the portion which I gave thee, which I told thee to set by thee.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Now the cook [had] boiled the shoulder, and he set it before Saul; and Samuel said to Saul, Behold that which is left: set it before thee, and eat; for it is set thee for a testimony in preference to the others; take [of it]: and Saul ate with Samuel on that day.",
+      "highlights": [
+        {
+          "phrase": "Now the cook [had] boiled the shoulder, and he set it before Saul; and Samuel said to Saul, Behold that which is left: set it before thee, and eat; for it is set thee for a testimony in preference to the others;",
+          "type": "legal_covenant",
+          "preview": "THE PRIESTLY SHOULDER PORTION (MT שׁוֹק / LXX κωλέαν → LEVITICUS 7:32–33)! → Your v. 24 note catches the exact Torah signal: the right thigh/shoulder of the peace offering belonged EXCLUSIVELY to the officiating priest under Leviticus 7:32–33! By reserving that royal-priestly portion specifically for Saul, Samuel honors him ahead of his anointing (1 Sam 10:1) — prefiguring the True King-Priest who wears government upon His shoulder (Isa 9:6; Ps 110:4)!",
+          "hebrew": "וַיָּרֶם הַטַּבָּח אֶת־הַשּׁוֹק וְהֶעָלֶיהָ וַיָּשֶׂם לִפְנֵי שָׁאוּל (“And the cook lifted up the thigh/shoulder and what was on it and set it before Saul”)",
+          "lxx_greek": "καὶ ἥψησεν ὁ μάγειρος τὴν κωλέαν καὶ παρέθηκεν αὐτὴν ἐνώπιον Σαουλ (“And the cook boiled the shoulder/haunch and set it before Saul”)",
+          "nt_key": "Leviticus 7:32–34; Exodus 29:22–28; Isaiah 9:6; Psalm 110:4; Hebrews 7:1–3",
+          "note": "Catch why this meal matters so much! Under Leviticus 7:32–33, giving the priestly shoulder/thigh (`שׁוֹק`) to an invited guest was the highest covenant honor possible. Yet tragical irony looms ahead: Saul will later seize priestly sacrifice unlawfully at Gilgal (1 Sam 13:9–13) and lose the throne — proving only ONE King in history rightfully unites Crown and Priesthood forever: Jesus Christ after the order of Melchizedek (Ps 110:4; Zech 6:13)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1sam9_hidden_king_banquet"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And he went down from Bama into the city; and they prepared a lodging for Saul on the roof, and he lay down.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And it came to pass when the morning dawned, that Samuel called Saul on the roof, saying, Rise up, and I will dismiss thee. And Saul arose, and he and Samuel went out.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "As they went down to a part of the city, Samuel said to Saul, Speak to the young man, and let him pass on before us; and do thou stand as to-day, and hearken to the word of God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "do thou stand as to-day, and hearken to the word of God.",
+          "greek": "στῆθι ὡς σήμερον καὶ ἄκουσον ῥῆμα θεοῦ",
+          "tag": "Anointing",
+          "tip": "Direct hinge into 1 Samuel 10:1, where Samuel privately pours the flask of oil over Saul's head and kisses him as Israel's first anointed nagid ('prince/ruler')!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 9,
+  "lxx_structural_note": "Brenton LXX 1 Samuel 9 (1 Kingdoms 9, 27 verses) preserves a notable numerical variant at v. 22: where MT counts “about thirty men” (כִּשְׁלֹשִׁים אִישׁ) at Samuel’s high-place banquet, LXX reads “about seventy men” (ὡς ἑβδομήκοντα ἄνδρες — evoking Israel’s 70 elders in Exodus 24:1, 9 and Numbers 11:16!).",
+  "exhibits": [
+    {
+      "id": "1sam9_hidden_king_banquet",
+      "type": "table",
+      "title": "1 Samuel 9 — Providence, the Priestly Portion & the Hidden King",
+      "subtitle": "How YHWH’s sovereign hand turns a 3-day search for lost donkeys into a royal-priestly banquet foreshadowing the True King.",
+      "verses": [
+        15,
+        20,
+        22,
+        24
+      ],
+      "columns": [
+        "1 Samuel 9 Moment",
+        "MT / LXX Detail",
+        "Canonical / NT Resonance"
+      ],
+      "rows": [
+        [
+          "vv. 15–17 (Revelation)",
+          "YHWH “uncovered Samuel’s ear” (ἀπεκάλυψεν)",
+          "Amos 3:7; John 1:33 (John the Baptist recognizing Messiah)"
+        ],
+        [
+          "vv. 20–21 (3 Days)",
+          "Lost 3 days, now found; “all the desire [חֶמְדַּת] of Israel”",
+          "Hosea 6:2; Haggai 2:7; Luke 19:10; Philippians 3:5"
+        ],
+        [
+          "v. 22 (Banquet)",
+          "Saul & servant seated foremost; LXX “70 men” vs. MT “30”",
+          "Exodus 24:9–11; John 12:26; Revelation 4:4; 19:9"
+        ],
+        [
+          "vv. 24–27 (Shoulder)",
+          "Reserved priestly shoulder (שׁוֹק → Lev 7:32); dawn word",
+          "Leviticus 7:32–33; Isaiah 9:6; Zechariah 6:13 (King-Priest)"
+        ]
+      ]
+    }
+  ]
+}

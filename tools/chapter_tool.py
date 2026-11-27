@@ -248,9 +248,24 @@ def write_chapter_from_spec(spec: dict) -> Path:
     lxx_ch = spec.get("lxx_chapter")
     lxx_offset = int(spec.get("lxx_verse_offset") or 0)
     mt_count = spec.get("mt_verse_count")
-    translation, verses_base = fetch_chapter_verses(
-        book, chapter, lxx_chapter=lxx_ch, lxx_verse_offset=lxx_offset, mt_verse_count=mt_count
-    )
+    lxx_segments = spec.get("lxx_segments")
+    if lxx_segments:
+        translation = "LXX (Brenton)"
+        code = BRENTON_BOOK_CODE[book]
+        bidx = load_brenton_index()
+        verses_base = []
+        for seg in lxx_segments:
+            if "omit" in seg:
+                verses_base.append({"verse": int(seg["omit"]), "text": "[Omitted in the Septuagint]"})
+            else:
+                bv = bidx.get((code, int(seg["lxx_chapter"])), {})
+                for vnum in range(int(seg["start"]), int(seg["end"]) + 1):
+                    txt = bv.get(vnum, "[Omitted in the Septuagint]")
+                    verses_base.append({"verse": vnum, "text": txt})
+    else:
+        translation, verses_base = fetch_chapter_verses(
+            book, chapter, lxx_chapter=lxx_ch, lxx_verse_offset=lxx_offset, mt_verse_count=mt_count
+        )
 
     hl_by_verse = {int(k): v for k, v in spec.get("highlights_by_verse", {}).items()}
     gloss_by_verse = {int(k): v for k, v in spec.get("glosses_by_verse", {}).items()}
