@@ -331,6 +331,17 @@
       "subtitle": "A prophetic lament of the afflicted Messiah and exiled Zion: locking Zion’s restoration expl"
     },
     {
+      "id": "isaiah_10",
+      "file": "chapters/isaiah_10.json",
+      "book": "Isaiah",
+      "chapter": 10,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Isaiah 10",
+      "lxxLabel": "LXX 10",
+      "subtitle": "The Proud Rod Judged After Zion’s Refining, Border-Erasing Hubris & Paul’s Verbatim LXX Remn"
+    },
+    {
       "id": "isaiah_24",
       "file": "chapters/isaiah_24.json",
       "book": "Isaiah",
@@ -406,6 +417,17 @@
       "label": "Jeremiah 4",
       "lxxLabel": "LXX 4",
       "subtitle": "Creation Unwound (Tohu va-Vohu), False-Peace Deception, Dan & Ephraim’s Alarm, Torn Tabernac"
+    },
+    {
+      "id": "jeremiah_6",
+      "file": "chapters/jeremiah_6.json",
+      "book": "Jeremiah",
+      "chapter": 6,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 6",
+      "lxxLabel": "LXX 6",
+      "subtitle": "The Complete OT Prototype of 1 Thessalonians 5:3, “Old Paths” Rest for Souls (Matt 11:29), U"
     },
     {
       "id": "jeremiah_28",
@@ -694,6 +716,17 @@
       "subtitle": "The Opened Fountain, The Struck Shepherd, & The 2/3–1/3 Crucible: Immediately after Judah be"
     },
     {
+      "id": "matthew_24",
+      "file": "chapters/matthew_24.json",
+      "book": "Matthew",
+      "chapter": 24,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Matthew 24",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Master Key — The Olivet Discourse Blueprint: Sitting on the Mount of Olives (Ezek 11:23; "
+    },
+    {
       "id": "luke_24",
       "file": "chapters/luke_24.json",
       "book": "Luke",
@@ -782,6 +815,17 @@
       "subtitle": "Completes Hebrews 9’s Starting Gun argument: decoding the Law as a shadow of Christ’s once-f"
     },
     {
+      "id": "revelation_6",
+      "file": "chapters/revelation_6.json",
+      "book": "Revelation",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 6",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Six Seals Mirroring Matthew 24 & Ezekiel’s Four Sore Judgments: The Lam"
+    },
+    {
       "id": "revelation_7",
       "file": "chapters/revelation_7.json",
       "book": "Revelation",
@@ -813,6 +857,17 @@
       "label": "Revelation 17",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Mystery Babylon & the Scarlet Abyss-Beast: John fuses Jeremiah 51 (“many wa"
+    },
+    {
+      "id": "revelation_18",
+      "file": "chapters/revelation_18.json",
+      "book": "Revelation",
+      "chapter": 18,
+      "testament": "NT",
+      "section": "NT · Revelation",
+      "label": "Revelation 18",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Babylon’s One-Hour Fall (Complete OT Quotation Mosaic): Almost every verse "
     }
   ]
 }

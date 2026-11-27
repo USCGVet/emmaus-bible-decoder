@@ -1,0 +1,340 @@
+{
+  "book": "Jeremiah",
+  "chapter": 6,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Complete OT Prototype of 1 Thessalonians 5:3, “Old Paths” Rest for Souls (Matt 11:29), Uncircumcised Ears & Rejected Silver: Benjamin is summoned by trumpet to flee out of the midst of Jerusalem before northern judgment tears down her foundations (vv. 1–5); uncircumcised ears refuse God’s word (v. 10 → Acts 7:51); false healers cry “Peace, peace; and where is peace?” (v. 14) right before birth-pangs (v. 24) and sudden misery strike (v. 26 → verbatim triad of 1 Thess 5:3!); Israel rejects the “old paths” (v. 16 → Matt 11:29); and the crucible exposes unrepentant dross as “reprobate silver” (vv. 29–30)!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Strengthen yourselves, ye children of Benjamin, [to flee] out of the midst of Jerusalem, and sound an alarm with the trumpet in Thecue, and set up a signal over Bæthacharma: for evil threatens from the north, and a great destruction is coming.",
+      "highlights": [
+        {
+          "phrase": "Strengthen yourselves, ye children of Benjamin, [to flee] out of the midst of Jerusalem, and sound an alarm with the trumpet in Thecue,",
+          "type": "typology_clock",
+          "preview": "TRUMPET ALARM & FLEEING “OUT OF THE MIDST” (ἐκ μέσου) → Parallels Luke 21:21 (“depart out of the midst of it”) & echoes 1 Thess 4:16 / 2 Thess 2:1–7’s gathering out of the midst!",
+          "hebrew": "הָעִזוּ בְּנֵי בִנְיָמִן מִקֶּרֶב יְרוּשָׁלִַם וּבִתְקוֹעַ תִּקְעוּ שׁוֹפָר (“Flee for safety, O sons of Benjamin, from the midst of Jerusalem, and blow the trumpet in Tekoa”)",
+          "lxx_greek": "Ἐνισχύσατε, υἱοὶ Βενιαμιν, ἐκ μέσου τῆς Ιερουσαλημ, καὶ ἐν Θεκουε σημάνατε σάλπιγγι (“Strengthen yourselves, sons of Benjamin, [to flee] out of the midst of Jerusalem, and sound an alarm with a trumpet in Tekoa”)",
+          "nt_key": "Luke 21:20–21; 1 Thessalonians 4:16; 2 Thessalonians 2:1, 7; Hosea 5:8; Philippians 3:5",
+          "note": "Jeremiah addresses his own territory—Benjamin (also the tribe of the Apostle Paul, Phil 3:5!)—urging them at the trumpet blast to escape “out of the midst” (ἐκ μέσου) before the northern invader strikes and tears down the city’s foundations (v. 5). Jesus echoes this exact escape warning in Luke 21:21 (“let not them that are in the midst of it stay”), and students also note the striking vocabulary overlap across Jeremiah 6 (trumpet + “out of the midst” + “peace, peace” + “birth-pangs” + “sudden destruction”) with 1 Thessalonians 4–5 and 2 Thessalonians 2!",
+          "confidence": "echo",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer6_1thess5_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And [thy] pride, O daughter of Sion, shall be taken away.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "The shepherds and their flocks shall come to her; and they shall pitch [their] tents against her round about, and shall feed [their flocks] each with his hand.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Prepare yourselves for war against her; rise up, and let us go up against her at noon. Woe to us! for the day has gone down, for the shadows of the day fail.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Rise, and let us go up against her by night, and destroy her foundations.",
+      "highlights": [
+        {
+          "phrase": "Rise, and let us go up against her by night, and destroy her foundations.",
+          "type": "lxx_bridge",
+          "preview": "LXX “DESTROY HER FOUNDATIONS” (τὰ θεμέλια αὐτῆς) → Connects straight into the Septuagint’s recurring Jerusalem-foundations watch (Amos 2:5 LXX; Ezek 13:14; Luke 19:44)!",
+          "hebrew": "קוּמוּ וְנַעֲלֶה בַלַּיְלָה וְנַשְׁחִיתָה אַרְמְנוֹתֶיהָ (“Arise, and let us go up by night and destroy her palaces/citadels”)",
+          "lxx_greek": "Ἀνάστητε καὶ ἀναβῶμεν ἐπ᾽ αὐτὴν νυκτὸς καὶ διαφθείρωμεν τὰ θεμέλια αὐτῆς (“Arise, and let us go up against her by night, and let us destroy her foundations”)",
+          "nt_key": "Amos 2:5; Ezekiel 13:14; Isaiah 24:23; Luke 19:44; 1 Thessalonians 5:2",
+          "note": "Just as in Amos 2:5, where MT reads “palaces/citadels” (אַרְמְנוֹתֶיהָ) the Greek Septuagint specifically translates “her FOUNDATIONS” (τὰ θεμέλια αὐτῆς)—adding another striking link to the LXX falling-wall / exposed-foundations chain (Ezek 13:14; Isa 24:23; Luke 19:44), executed in a sudden night assault (“by night,” cf. 1 Thess 5:2).",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "destroy her foundations",
+          "greek": "διαφθείρωμεν τὰ θεμέλια αὐτῆς",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'destroy her palaces/citadels' (armenoteha); LXX reads 'her foundations' (themelia), matching LXX Amos 2:5 and Ezek 13:14."
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "For thus saith the Lord, Hew down her trees, array a numerous force against Jerusalem. O false city; [there is] all oppression in her.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "As a cistern cools water, so her wickedness cools her, ungodliness and misery shall be heard in her, [as] continually before her.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Thou shalt be chastened, O Jerusalem, with pain and the scourge, lest my soul depart from thee; lest I make thee a desert land, which shall not be inhabited.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For thus saith the Lord, Glean, glean thoroughly as a vine the remnant of Israel: turn back [your hands] as a grape-gatherer to his basket.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "To whom shall I speak, and testify, that he may hearken? behold, thine ears are uncircumcised, and they shall not be able to hear: behold, the word of the Lord is become to them a reproach, they will not at all desire it.",
+      "highlights": [
+        {
+          "phrase": "behold, thine ears are uncircumcised, and they shall not be able to hear:",
+          "type": "lxx_bridge",
+          "preview": "“UNCIRCUMCISED EARS” (ἀπερίτμητα τὰ ὦτα) → Quoted directly by Stephen before the Sanhedrin in Acts 7:51 (“uncircumcised in heart and ears”)!",
+          "hebrew": "הִנֵּה עֲרֵלָה אָזְנָם וְלֹא יוּכְלוּ לְהַקְשִׁיב (“Behold, their ear is uncircumcised, and they cannot listen”)",
+          "lxx_greek": "ἰδοὺ ἀπερίτμητα τὰ ὦτα αὐτῶν καὶ οὐ δύνανται ἀκούειν (“Behold, their ears are uncircumcised, and they cannot hear”)",
+          "nt_key": "Acts 7:51; Jeremiah 4:4; Ezekiel 44:9; Romans 2:29",
+          "note": "Stephen’s courtroom indictment in Acts 7:51 (“Ye stiffnecked and uncircumcised in heart and ears, ye do always resist the Holy Ghost”) fuses Jeremiah 4:4 (heart) with Jeremiah 6:10 (ears)—showing that rejecting God’s word turns even covenant revelation into a “reproach” (v. 10) for hearts closed to repentance.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And I allowed my wrath to come to the full, yet I kept [it] in, and did not utterly destroy them: I will pour it out on the children without, and on the assembly of young men together: for man and woman shall be taken together, the old man with him that is full of days.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And their houses shall be turned to others, [with] their fields and their wives together: for I will stretch out my hand upon the inhabitants of this land, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For from the least of them even to the greatest they have all committed iniquity; from the priest even to the false prophet they have all wrought falsely.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And they healed the breach of my people [imperfectly], making light [of it], and saying, Peace, peace: and where is peace?",
+      "highlights": [
+        {
+          "phrase": "And they healed the breach of my people [imperfectly], making light [of it], and saying, Peace, peace: and where is peace?",
+          "type": "lxx_bridge",
+          "preview": "“PEACE, PEACE: AND WHERE IS PEACE?” → First leg of Jeremiah 6’s exact 3-part blueprint behind 1 Thessalonians 5:3 (“Peace and safety” → birth-pangs [v. 24] → sudden destruction [v. 26])!",
+          "hebrew": "וַיְרַפְּאוּ אֶת־שֶׁבֶר עַמִּי עַל־נְקַלָּה לֵאמֹר שָׁלוֹם שָׁלוֹם וְאֵין שָׁלוֹם (“They have healed the wound of My people lightly, saying, ‘Peace, peace,’ when there is no peace”)",
+          "lxx_greek": "καὶ ἰῶντο τὸ σύντριμμα τοῦ λαοῦ μου ἐξουθενοῦντες καὶ λέγοντες Εἰρήνη εἰρήνη· καὶ ποῦ ἐστιν εἰρήνη; (“And they healed the fracture of My people carelessly, saying, ‘Peace, peace’; and where is peace?”)",
+          "nt_key": "1 Thessalonians 5:3; Ezekiel 13:10; Jeremiah 8:11; Ezekiel 7:25",
+          "note": "Read Jeremiah 6:14, 24, and 26 together and watch 1 Thessalonians 5:3 come off the page verbatim: (1) False assurance of “Peace, peace” (v. 14); (2) “pangs as of a woman in travail” (v. 24); (3) “misery/destruction will come SUDDENLY upon you” (v. 26)! Paul was reading the Prophets straight out of the Septuagint when he warned the Thessalonians against end-times false peace!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer6_1thess5_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Peace, peace: and where is peace?",
+          "greek": "Εἰρήνη εἰρήνη· καὶ ποῦ ἐστιν εἰρήνη;",
+          "tag": "NT Link",
+          "tip": "Paired with v. 24 ('pangs of a woman in travail') and v. 26 ('suddenly misery will come') — the exact 3-part source behind 1 Thess 5:3!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "They were ashamed because they failed; yet they were not ashamed as those who are [truly] ashamed, and they knew not their own disgrace: therefore shall they [utterly] fall when they do fall, and in the time of visitation shall they perish, said the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Thus saith the Lord, Stand ye in the ways, and see, and ask for the old paths of the Lord; and see what is the good way, and walk in it, and ye shall find purification for your souls. But they said, We will not walk [in them].",
+      "highlights": [
+        {
+          "phrase": "Stand ye in the ways, and see, and ask for the old paths of the Lord; and see what is the good way, and walk in it, and ye shall find purification for your souls.",
+          "type": "lxx_bridge",
+          "preview": "MT “REST FOR YOUR SOULS” vs. LXX “PURIFICATION FOR YOUR SOULS” → Jesus lifts MT Jer 6:16 verbatim in Matthew 11:29 (“Take My yoke... and ye shall find rest unto your souls”)!",
+          "hebrew": "עִמְדוּ עַל־דְּרָכִים וּרְאוּ וְשַׁאֲלוּ לִנְתִבוֹת עוֹלָם אֵי־זֶה דֶרֶךְ הַטּוֹב וּלְכוּ־בָהּ וּמִצְאוּ מַרְגּוֹעַ לְנַפְשְׁכֶם (“Stand by the roads and look, and ask for the ancient paths, where the good way is, and walk in it, and find rest for your souls”)",
+          "lxx_greek": "Στῆτε ἐπὶ ταῖς ὁδοῖς καὶ ἴδετε καὶ ἐρωτήσατε τρίβους κυρίου αἰωνίους καὶ ἴδετε ποία ἐστὶν ἡ ὁδὸς ἡ ἀγαθή, καὶ βαδίζετε ἐν αὐτῇ, καὶ εὑρήσετε ἁγνισμὸν ταῖς ψυχαῖς ὑμῶν (“Stand in the ways and see, and ask for the eternal paths of the Lord, and see which is the good way, and walk in it, and you shall find purification for your souls”)",
+          "nt_key": "Matthew 11:28–30; John 14:6; Hebrews 4:9–11; Jeremiah 28:13",
+          "note": "A gorgeous MT ⇄ LXX convergence: Hebrew reads מַרְגּוֹעַ לְנַפְשְׁכֶם (“REST for your souls”), which Jesus quotes directly in Matthew 11:29 right beside His “easy yoke” (“ye shall find rest unto your souls”)—revealing HIMSELF as the ancient good Way (John 14:6)! Meanwhile, the Septuagint translates the same line as ἁγνισμὸν ταῖς ψυχαῖς ὑμῶν (“PURIFICATION for your souls”)—showing that true soul-rest comes only through Christ’s cleansing.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "jer6_1thess5_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "purification for your souls",
+          "greek": "ἁγνισμὸν ταῖς ψυχαῖς ὑμῶν",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'rest for your souls' (margoa le-nafshekhem) — quoted directly by Jesus in Matthew 11:29; LXX interprets that rest as 'purification.'"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "I have set watchmen over you, [saying], Hear ye the sound of the trumpet. But they said, We will not hear [it].",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Therefore have the nations heard, and they that feed their flocks.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Hear, O earth: behold, I will bring evils upon this people, [even] the fruit of their rebellions; for they have not heeded my words, and they have rejected my law.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Wherefore do ye bring me frankincense from Saba, and cinnamon from a land afar off? your whole-burnt-offerings are not acceptable, and your sacrifices have not been pleasant to me.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Therefore thus saith the Lord, Behold, I [will] bring weakness upon this people, and the fathers and sons shall be weak together; the neighbour and his friend shall perish.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Thus saith the Lord, Behold, a people comes from the north, and nations shall be stirred up from the end of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "They shall lay hold on bow and spear; [the people] is fierce, and will have no mercy; their voice is as the roaring sea; they shall array themselves for war against thee as fire on horses and chariots, O daughter of Sion.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "We have heard the report of them: our hands are weakened: anguish has seized us, the pangs as of a woman in travail.",
+      "highlights": [
+        {
+          "phrase": "anguish has seized us, the pangs as of a woman in travail.",
+          "type": "lxx_bridge",
+          "preview": "ὠδῖνες ὡς τικτούσης (“PANGS AS OF A WOMAN IN TRAVAIL”) → Second & third legs of 1 Thessalonians 5:3 (paired with v. 26’s “misery will come suddenly upon you”)!",
+          "hebrew": "צָרָה הֶחֱזִיקַתְנוּ חִיל כַּיּוֹלֵדָה ... v. 26: כִּי פִתְאֹם יָבֹא הַשֹּׁדֵד עָלֵינוּ (“anguish has taken hold of us, pain as of a woman in labor” ... v. 26: “for suddenly the destroyer will come upon us”)",
+          "lxx_greek": "θλῖψις κατέσχεν ἡμᾶς, ὠδῖνες ὡς τικτούσης ... v. 26: ὅτι ἐξαίφνης ἥξει ταλαιπωρία ἐφ᾽ ὑμᾶς (“tribulation has laid hold of us, birth-pangs as of a woman giving birth” ... v. 26: “for suddenly misery shall come upon you”)",
+          "nt_key": "1 Thessalonians 5:3; Isaiah 26:17; Matthew 24:8; Jeremiah 4:31",
+          "note": "Watch the exact Greek vocabulary Paul lifts into 1 Thessalonians 5:3: ὠδῖνες (“birth-pangs,” v. 24) + ἐξαίφνης (“suddenly,” v. 26), right after the false-peace lullaby of v. 14—proving the Day of the Lord’s arrival follows the exact prophetic cadence laid down in Jeremiah 6!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "jer6_1thess5_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "Go not forth into the field, and walk not in the ways; for the sword of the enemy lingers round about.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "O daughter of my people, gird thyself with sackcloth: sprinkle [thyself] with ashes; make for thyself pitiable lamentation, [as] the mourning for a beloved [son]: for misery will come suddenly upon you.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the mourning for a beloved [son]",
+          "greek": "πένθος ἀγαπητοῦ",
+          "tag": "NT Link",
+          "tip": "MT reads 'mourning for an only son' (yachid) — exact mourning idiom later used in Zechariah 12:10 when Israel beholds the Pierced One!"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "I have caused thee to be tried among tried nations, and thou shalt know me when I have tried their way.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "[They are] all disobedient, walking perversely: [they are] brass and iron; they are all corrupted.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "The bellows have failed from the fire, the lead has failed: the silversmith works at his trade in vain; their wickedness is not consumed.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Call ye them reprobate silver, because the Lord has rejected them.",
+      "highlights": [
+        {
+          "phrase": "Call ye them reprobate silver, because the Lord has rejected them.",
+          "type": "legal_covenant",
+          "preview": "ἀργύριον ἀποδεδοκιμασμένον (“REPROBATE / REJECTED SILVER”) → Crucible test fails when wickedness refuses to separate (vv. 29–30)—contrasted with Zechariah 13:9’s refined silver remnant & 2 Cor 13:5!",
+          "hebrew": "כֶּסֶף נִמְאָס קָרְאוּ לָהֶם כִּי־מָאַס יְהוָה בָּהֶם (“Rejected silver they are called, for YHWH has rejected them”)",
+          "lxx_greek": "ἀργύριον ἀποδεδοκιμασμένον καλέσατε αὐτούς, ὅτι ἀπεδοκίμασεν αὐτοὺς κύριος (“Call them rejected/disapproved silver, because the Lord has rejected them”)",
+          "nt_key": "Zechariah 13:9; Malachi 3:3; 2 Corinthians 13:5–7; 1 Corinthians 3:13–15; Zechariah 3:2",
+          "note": "In ancient metallurgy, lead was added to silver ore in the furnace to draw out slag—yet here the bellows burn up and the lead melts away in vain (v. 29) because the dross clings inseparably to the ore! Notice the crucial covenant distinction: unrepentant chaff in Jerusalem is declared “reprobate/disapproved silver” (same Greek root as 2 Cor 13:5 ἀδόκιμος), YET God never casts off Israel forever (Jer 31:35–37; Rom 11:1–2)—He refines the surviving third like pure silver in Zechariah 13:9 and plucks His own as a brand from the fire (Zech 3:2)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "reprobate silver",
+          "greek": "ἀργύριον ἀποδεδοκιμασμένον",
+          "tag": "Greek Nuance",
+          "tip": "Lit. 'silver that failed the assay/fire test' (root dokimazō — cf. 1 Cor 3:13; 2 Cor 13:5 'reprobates' vs. Zech 13:9 refined silver)."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 6,
+  "lxx_structural_note": "MT 6 = LXX 6 (exact 30-verse alignment). Notice two notable LXX nuances: v. 5 reads “destroy her foundations” (θεμέλια αὐτῆς, vs. MT “palaces”); and v. 16 reads “ye shall find purification (ἁγνισμόν) for your souls” where MT reads “rest (מַרְגּוֹעַ) for your souls”—the exact Hebrew reading Jesus echoes in Matthew 11:29!",
+  "exhibits": [
+    {
+      "id": "jer6_1thess5_matrix",
+      "type": "table",
+      "title": "Jeremiah 6 → 1 Thessalonians 5:3 & Matthew 11:29 Parallel Blueprint",
+      "subtitle": "How Jeremiah 6’s exact trumpet, false-peace, birth-pang, and sudden-misery chain powers Paul’s Day-of-the-Lord warning.",
+      "verses": [
+        1,
+        14,
+        16,
+        24
+      ],
+      "columns": [
+        "Jeremiah 6 (LXX)",
+        "Exact Greek Signal",
+        "New Testament Unlock"
+      ],
+      "rows": [
+        [
+          "v. 1: Flee out of the midst + sound the trumpet",
+          "ἐκ μέσου ... σημάνατε σάλπιγγι",
+          "Luke 21:21 (“depart out of the midst”); 1 Thess 4:16; 2 Thess 2:7"
+        ],
+        [
+          "v. 14: “Peace, peace: and where is peace?”",
+          "Εἰρήνη εἰρήνη· καὶ ποῦ ἐστιν εἰρήνη;",
+          "1 Thess 5:3a (“When they shall say, Peace and safety”)"
+        ],
+        [
+          "v. 24: “Pangs as of a woman in travail”",
+          "ὠδῖνες ὡς τικτούσης",
+          "1 Thess 5:3c (“as travail upon a woman with child”)"
+        ],
+        [
+          "v. 26: “Misery will come suddenly upon you”",
+          "ἐξαίφνης ἥξει ταλαιπωρία ἐφ᾽ ὑμᾶς",
+          "1 Thess 5:3b (“then sudden destruction cometh upon them”)"
+        ],
+        [
+          "v. 16: “Ask for the old paths... rest/purification”",
+          "MT מַרְגּוֹעַ (“rest”) · LXX ἁγνισμόν (“purification”)",
+          "Matt 11:29 (“ye shall find rest unto your souls”)"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "book": "Matthew",
+  "chapter": 24,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "NT Master Key — The Olivet Discourse Blueprint: Sitting on the Mount of Olives (Ezek 11:23; Zech 14:4), Jesus answers the disciples’ twin questions about the Temple’s destruction (AD 70, v. 2) and His Parousia / end of the age (v. 3), mapping out the exact sequence of Revelation 6’s seals—deception, wars, famines, birth-pangs (vv. 4–8), Daniel 9:27’s Abomination of Desolation launching Great Tribulation (vv. 15–22 → Dan 12:1), cosmic darkening (v. 29 → Isa 34:4; Joel 2:31), the Son of Man on the clouds gathering His elect from the four winds (vv. 30–31 → Dan 7:13; Zech 12:10; Deut 30:4), the Fig Tree & Days of Noah (vv. 32–39)!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And Jesus went out, and departed from the temple: and his disciples came to him for to shew him the buildings of the temple.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Jesus said unto them, See ye not all these things? verily I say unto you, There shall not be left here one stone upon another, that shall not be thrown down.",
+      "highlights": [
+        {
+          "phrase": "There shall not be left here one stone upon another, that shall not be thrown down.",
+          "type": "typology_clock",
+          "preview": "NOT ONE STONE LEFT UPON ANOTHER → Fulfilled on Herod’s Temple in AD 70 (Mic 3:12; Dan 9:26; Luke 19:44)—launching the disciples’ twin question separating AD 70 from the End of the Age (v. 3)!",
+          "hebrew": "οὐ μὴ ἀφεθῇ ὧδε λίθος ἐπὶ λίθον ὃς οὐ καταλυθήσεται (Lit. “There shall by no means be left here a stone upon a stone which shall not be thrown down”)",
+          "lxx_greek": "LXX Mic 3:12; Dan 9:26: Σιων ὡς ἀγρὸς ἀροτριαθήσεται · τὴν πόλιν καὶ τὸ ἅγιον διαφθερεῖ (“Zion shall be plowed as a field” · “shall destroy the city and the sanctuary”)",
+          "nt_key": "Luke 19:44; Luke 21:20–24; Daniel 9:26; Micah 3:12; Isaiah 24:23",
+          "note": "Notice the exact geographical stage of vv. 1–3: Jesus departs the Temple and sits down on the MOUNT OF OLIVES—the exact path taken by YHWH’s departing Shekinah Glory in Ezekiel 11:23! From that mountain, the disciples ask TWO distinct questions: (1) “When shall these things be?” [Temple fall, AD 70], and (2) “What shall be the sign of Thy coming [παρουσία] and of the end [συντέλεια] of the age?”—explaining why Matthew 24 weaves both AD 70’s foreshadowing and the final Day of the Lord together.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And as he sat upon the mount of Olives, the disciples came unto him privately, saying, Tell us, when shall these things be? and what shall be the sign of thy coming, and of the end of the world?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Jesus answered and said unto them, Take heed that no man deceive you.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For many shall come in my name, saying, I am Christ; and shall deceive many.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "All these are the beginning of sorrows.",
+      "highlights": [
+        {
+          "phrase": "All these are the beginning of sorrows.",
+          "type": "lxx_bridge",
+          "preview": "ἀρχὴ ὠδίνων (“BEGINNING OF BIRTH-PANGS”) → Exact LXX noun ὠδῖνες from Isa 26:17, Jer 4:31, Jer 6:24 & 1 Thess 5:3—matching Seals 1–4 of Revelation 6 (deception, war, famine, betrayal vv. 5–10)!",
+          "hebrew": "πάντα δὲ ταῦτα ἀρχὴ ὠδίνων (Lit. “But all these things are the beginning of birth-pangs”)",
+          "lxx_greek": "LXX Isa 26:17; Jer 6:24: ὠδῖνες ὡς τικτούσης · Mic 7:6 (“birth-pangs as of a woman in labor” · family betrayal echoing vv. 9–10 & Rev 6:4)",
+          "nt_key": "Revelation 6:2–8; 1 Thessalonians 5:3; Isaiah 26:17; Jeremiah 6:24; Micah 7:6",
+          "note": "KJV’s “sorrows” is literally Greek ὠδίνων (“labor/birth-pangs”)—the exact prophetic image of Isaiah 26:17, Jeremiah 6:24, and 1 Thessalonians 5:3! Compare vv. 5–10 directly with Revelation 6: false Christs/conquest (v. 5 ↔ 1st Seal), wars/betrayal (vv. 6–7, 10 ↔ 2nd Seal), famines (v. 7 ↔ 3rd Seal), pestilences (v. 7 ↔ 4th Seal), and martyrdom (v. 9 ↔ 5th Seal)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "matt24_rev6_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And then shall many be offended, and shall betray one another, and shall hate one another.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And many false prophets shall rise, and shall deceive many.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And because iniquity shall abound, the love of many shall wax cold.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "But he that shall endure unto the end, the same shall be saved.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And this gospel of the kingdom shall be preached in all the world for a witness unto all nations; and then shall the end come.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)",
+      "highlights": [
+        {
+          "phrase": "When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)",
+          "type": "lxx_bridge",
+          "preview": "τὸ βδέλυγμα τῆς ἐρημώσεως (VERBATIM DANIEL 9:27 / 12:11) → The exact midpoint trigger launching the Great Tribulation (v. 21 = verbatim Daniel 12:1!) & shortened days (v. 22)!",
+          "hebrew": "ὅταν οὖν ἴδητε τὸ βδέλυγμα τῆς ἐρημώσεως τὸ ῥηθὲν διὰ Δανιὴλ τοῦ προφήτου ἑστὸς ἐν τόπῳ ἁγίῳ (Lit. “Therefore when you see the abomination of desolation spoken of through Daniel the prophet standing in the holy place”)",
+          "lxx_greek": "LXX / Th. Dan 9:27; 12:11: βδέλυγμα ἐρημώσεως · 1 Macc 1:54 (“abomination of desolation” · previewed historically by Antiochus IV’s altar in 167 BC)",
+          "second_temple_bridge": "1 Maccabees 1:54 uses the exact Greek phrase βδέλυγμα ἐρημώσεως for Antiochus IV Epiphanes erecting Zeus’s altar inside Jerusalem’s Temple in 167 BC—yet Jesus speaks ~200 years AFTER Antiochus and declares Daniel’s Abomination is STILL FUTURE!",
+          "nt_key": "Daniel 9:27; Daniel 12:1, 11; 2 Thessalonians 2:3–4; Revelation 13:14–15",
+          "note": "Jesus explicitly commands every reader to open the Book of Daniel (“whoso readeth, let him understand!”)—quoting Daniel 9:27 / 12:11’s exact Greek title βδέλυγμα τῆς ἐρημώσεως and immediately following it in v. 21 with a verbatim quote of Daniel 12:1 (“great tribulation, such as was not since the beginning of the world”)! Paul unlocks this very scene in 2 Thessalonians 2:4 (the Man of Lawlessness seating himself in the sanctuary) and John pairs it with the talking Image of the Beast in Revelation 13:14–15.",
+          "confidence": "locked",
+          "clock": "crisis_3_5",
+          "anchor": "nested_clocks",
+          "exhibit_id": "matt24_rev6_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Then let them which be in Judaea flee into the mountains:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Let him which is on the housetop not come down to take any thing out of his house:",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Neither let him which is in the field return back to take his clothes.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And woe unto them that are with child, and to them that give suck in those days!",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "But pray ye that your flight be not in the winter, neither on the sabbath day:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For then shall be great tribulation, such as was not since the beginning of the world to this time, no, nor ever shall be.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And except those days should be shortened, there should no flesh be saved: but for the elect’s sake those days shall be shortened.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Then if any man shall say unto you, Lo, here is Christ, or there; believe it not.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Behold, I have told you before.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Wherefore if they shall say unto you, Behold, he is in the desert; go not forth: behold, he is in the secret chambers; believe it not.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For as the lightning cometh out of the east, and shineth even unto the west; so shall also the coming of the Son of man be.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "For wheresoever the carcase is, there will the eagles be gathered together.",
+      "highlights": [
+        {
+          "phrase": "For wheresoever the carcase is, there will the eagles be gathered together.",
+          "type": "typology_clock",
+          "preview": "LIGHTNING RETURN (v. 27) & EAGLES/VULTURES AT THE CARCASS → Unmistakable public judgment echoing Job 39:30, Ezekiel 39:17 & Revelation 19:17–21’s Supper of the Great God!",
+          "hebrew": "ὅπου ἐὰν ᾖ τὸ πτῶμα, ἐκεῖ συναχθήσονται οἱ ἀετοί (Lit. “Wherever the corpse/carcass may be, there the eagles/vultures will be gathered together”)",
+          "lxx_greek": "LXX Job 39:30; Ezek 39:17: οὗ δ᾽ ἂν ὦσι τεθνεῶτες, παραχρῆμα εὑρίσκονται (“wherever the slain are, there they are immediately found” · birds summoned to feast on slain armies)",
+          "nt_key": "Revelation 19:17–21; Ezekiel 39:17–20; Job 39:30; Luke 17:37",
+          "note": "Right after warning against secret desert/inner-room false Christs (v. 26)—because His true Parousia flashes across the entire sky like lightning from east to west (v. 27)—Jesus cites the proverb of vultures/eagles circling over a battlefield corpse (Job 39:30), directly foreshadowing the Birds’ Supper over the Beast’s fallen armies in Ezekiel 39:17 and Revelation 19:17–21!",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:",
+      "highlights": [
+        {
+          "phrase": "Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:",
+          "type": "lxx_bridge",
+          "preview": "COSMIC BLACKOUT IMMEDIATELY AFTER TRIBULATION → Verbatim composite of Isaiah 13:10, Isaiah 34:4 & Joel 2:31—aligning word-for-word with the 6th Seal of Revelation 6:12–14!",
+          "hebrew": "Εὐθέως δὲ μετὰ τὴν θλῖψιν τῶν ἡμερῶν ἐκείνων ὁ ἥλιος σκοτισθήσεται, καὶ ἡ σελήνη οὐ δώσει τὸ φέγγος αὐτῆς, καὶ οἱ ἀστέρες πεσοῦνται ἀπὸ τοῦ οὐρανοῦ (Lit. “And immediately after the tribulation of those days the sun shall be darkened, and the moon shall not give its light, and the stars shall fall from heaven”)",
+          "lxx_greek": "LXX Isa 13:10; Isa 34:4; Joel 2:31: ὁ ἥλιος μεταστραφήσεται εἰς σκότος · πάντα τὰ ἄστρα πεσεῖται (“the sun shall be turned into darkness” · “all the stars shall fall”)",
+          "nt_key": "Revelation 6:12–14; Joel 2:31; Isaiah 13:10; Isaiah 34:4; Jeremiah 4:23",
+          "note": "Watch the exact chronological hinge word Εὐθέως (“IMMEDIATELY after the tribulation of those days”): Jesus quotes Joel 2:31 (cosmic blackout BEFORE the great and terrible Day of the Lord!) and Isaiah 34:4 (falling stars & shaken heavens)—locking Matthew 24:29 directly onto the 6th Seal of Revelation 6:12–14!",
+          "confidence": "locked",
+          "clock": "wrath_1yr",
+          "anchor": "nested_clocks",
+          "exhibit_id": "matt24_rev6_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "text": "And then shall appear the sign of the Son of man in heaven: and then shall all the tribes of the earth mourn, and they shall see the Son of man coming in the clouds of heaven with power and great glory.",
+      "highlights": [
+        {
+          "phrase": "and then shall all the tribes of the earth mourn, and they shall see the Son of man coming in the clouds of heaven with power and great glory.",
+          "type": "lxx_bridge",
+          "preview": "FOUR OT TEXTS FUSED IN vv. 30–31 → Zechariah 12:10–12 (tribes mourning) + Daniel 7:13 (Son of Man on clouds) + Isaiah 27:13 (great trumpet) + Deut 30:4 / Zech 2:6 (gathering from the four winds)!",
+          "hebrew": "καὶ τότε κόψονται πᾶσαι αἱ φυλαὶ τῆς γῆς, καὶ ὄψονται τὸν υἱὸν τοῦ ἀνθρώπου ἐρχόμενον ἐπὶ τῶν νεφελῶν τοῦ οὐρανοῦ · v. 31: μετὰ σάλπιγγος μεγάλης, καὶ ἐπισυνάξουσιν τοὺς ἐκλεκτοὺς αὐτοῦ ἐκ τῶν τεσσάρων ἀνέμων (Lit. “and then all the tribes of the land/earth shall mourn, and they shall see the Son of Man coming on the clouds of heaven” · v. 31: “with a great trumpet, and they shall gather together His elect from the four winds”)",
+          "lxx_greek": "LXX Zech 12:12; Dan 7:13; Isa 27:13; Deut 30:4; Zech 2:6: κόψεται ἡ γῆ κατὰ φυλάς · μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ ὡς υἱὸς ἀνθρώπου · σαλπιοῦσιν τῇ σάλπιγγι τῇ μεγάλῃ · ἐκ τῶν τεσσάρων ἀνέμων (“the land shall mourn by tribes” · “with the clouds of heaven like a Son of Man” · “they shall blow the great trumpet” · “from the four winds”)",
+          "nt_key": "Zechariah 12:10–12; Daniel 7:13; Isaiah 27:13; Deuteronomy 30:4; Zechariah 2:6; Revelation 1:7; Revelation 7:1–4",
+          "note": "In just two verses, Jesus fuses FOUR monumental OT promises into one climactic unveiling: (1) Zechariah 12:10–12’s mourning of all tribes (also fused with Dan 7:13 in Rev 1:7!); (2) Daniel 7:13’s Cloud-Rider coming in power and glory; (3) Isaiah 27:13’s “great trumpet” (σάλπιγγι μεγάλῃ, echoed in 1 Thess 4:16 & 1 Cor 15:52!); and (4) Deuteronomy 30:4 / Zechariah 2:6’s gathering of the elect from the “four winds” (compare the four winds held back in Rev 7:1!).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "matt24_rev6_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "Now learn a parable of the fig tree; When his branch is yet tender, and putteth forth leaves, ye know that summer is nigh:",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "So likewise ye, when ye shall see all these things, know that it is near, even at the doors.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Verily I say unto you, This generation shall not pass, till all these things be fulfilled.",
+      "highlights": [
+        {
+          "phrase": "Verily I say unto you, This generation shall not pass, till all these things be fulfilled.",
+          "type": "typology_clock",
+          "preview": "FIG TREE & “THIS GENERATION” (vv. 32–34) → Open study question (1 Cor 13:12): weighs AD 70’s first-horizon fulfillment vs. the final generation witnessing “all these things” (v. 33) & Israel’s fig-tree budding!",
+          "hebrew": "ἀμὴν λέγω ὑμῖν ὅτι οὐ μὴ παρέλθῃ ἡ γενεὰ αὕτη ἕως ἂν πάντα ταῦτα γένηται (Lit. “Truly I say to you that this generation shall by no means pass away until all these things take place”)",
+          "lxx_greek": "Jer 24:1–7; Hos 9:10; Luke 21:29: Ἴδετε τὴν συκῆν καὶ πάντα τὰ δένδρα (“Good and bad figs of Judah” · “I saw your fathers as the firstfruit on the fig tree” · “Behold the fig tree, and all the trees”)",
+          "nt_key": "Luke 21:29–32; Jeremiah 24:5; Hosea 9:10; Habakkuk 3:17; 2 Peter 3:10–12",
+          "note": "Open Study Note: Because Jesus paired AD 70’s Temple ruin (v. 2) with the final Parousia (vv. 29–31), serious readers weigh two primary ways “this generation” (ἡ γενεὰ αὕτη) works: (1) The 1st-century generation saw the Temple’s destruction within ~40 years (AD 30 → AD 70) as a historical down payment; (2) On the final horizon, the generation that witnesses “all these things” begin (v. 33)—and some note the fig tree budding as Israel’s national restoration alongside Luke 21:29’s “and all the trees”—will not pass away before the climax completes. Notice also vv. 35–36 immediately pair “heaven and earth shall pass away” (cf. 2 Pet 3:12 “day of God”) with “of that day and hour knoweth no man,” forbidding date-setting!",
+          "confidence": "inconclusive",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 35,
+      "text": "Heaven and earth shall pass away, but my words shall not pass away.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "But of that day and hour knoweth no man, no, not the angels of heaven, but my Father only.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "But as the days of Noe were, so shall also the coming of the Son of man be.",
+      "highlights": [
+        {
+          "phrase": "But as the days of Noe were, so shall also the coming of the Son of man be.",
+          "type": "typology_clock",
+          "preview": "“AS THE DAYS OF NOAH” (GEN 6–7) → Sudden separation of the sheltering remnant from an unsuspecting world (compare Luke 17:26–30’s “days” of Noah [Gen 7:4 7-day ark window] vs. “same day” of Lot)!",
+          "hebrew": "ὥσπερ γὰρ αἱ ἡμέραι τοῦ Νῶε, οὕτως ἔσται ἡ παρουσία τοῦ υἱοῦ τοῦ ἀνθρώπου (Lit. “For just as the days of Noah were, so shall be the coming/presence of the Son of Man”)",
+          "lxx_greek": "LXX Gen 7:4, 16: ἔτι γὰρ ἡμερῶν ἑπτὰ ἐγὼ ἐπάγω ὑετόν · καὶ ἔκλεισεν κύριος τὴν κιβωτόν (“For yet seven days, and I bring rain” · “And the Lord shut the ark”)",
+          "nt_key": "Genesis 7:1–16; Luke 17:26–30; 2 Peter 3:5–7; Isaiah 26:20",
+          "note": "Jesus anchors the exact rhythm of His return directly in Genesis 6–7: ordinary life (“eating, drinking, marrying”) rolls right up to the day Noah enters the Ark and the Flood sweeps the wicked away (vv. 38–39). Notice the crisp contrast in Luke 17:26–30 too: Noah’s plural “days” (Gen 7:4’s 7-day shelter window before the waters broke) paired with Lot’s singular “same day” fire fell on Sodom—calling believers to vigilant readiness (vv. 42–46) rather than complacent slumber!",
+          "confidence": "locked",
+          "clock": "wrath_1yr",
+          "anchor": "nested_clocks",
+          "exhibit_id": "matt24_rev6_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 38,
+      "text": "For as in the days that were before the flood they were eating and drinking, marrying and giving in marriage, until the day that Noe entered into the ark,",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And knew not until the flood came, and took them all away; so shall also the coming of the Son of man be.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "Then shall two be in the field; the one shall be taken, and the other left.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "Two women shall be grinding at the mill; the one shall be taken, and the other left.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "Watch therefore: for ye know not what hour your Lord doth come.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "But know this, that if the goodman of the house had known in what watch the thief would come, he would have watched, and would not have suffered his house to be broken up.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "Therefore be ye also ready: for in such an hour as ye think not the Son of man cometh.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "Who then is a faithful and wise servant, whom his lord hath made ruler over his household, to give them meat in due season?",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "Blessed is that servant, whom his lord when he cometh shall find so doing.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "Verily I say unto you, That he shall make him ruler over all his goods.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "But and if that evil servant shall say in his heart, My lord delayeth his coming;",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "And shall begin to smite his fellowservants, and to eat and drink with the drunken;",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "The lord of that servant shall come in a day when he looketh not for him, and in an hour that he is not aware of,",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "And shall cut him asunder, and appoint him his portion with the hypocrites: there shall be weeping and gnashing of teeth.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "matt24_rev6_matrix",
+      "type": "table",
+      "title": "Olivet Discourse (Matthew 24) ↔ Six Seals (Revelation 6) ↔ OT Blueprint",
+      "subtitle": "How Jesus’ sermon on the Mount of Olives establishes the exact sequence John later watches unfold as the Lamb opens the Seals.",
+      "verses": [
+        8,
+        15,
+        29,
+        30,
+        37
+      ],
+      "columns": [
+        "Matthew 24 Sequence",
+        "Revelation 6 Parallel",
+        "Locked OT / LXX Source"
+      ],
+      "rows": [
+        [
+          "False Christs & deception (vv. 4–5)",
+          "1st Seal: White Horse conquering (v. 2)",
+          "Jeremiah 4:7; Zechariah 1:8; 6:3"
+        ],
+        [
+          "Wars, betrayal & peace lost (vv. 6–7, 10)",
+          "2nd Seal: Red Horse taking peace (v. 4)",
+          "Micah 7:6; Jeremiah 9:4–8"
+        ],
+        [
+          "Famines & pestilences (v. 7)",
+          "3rd & 4th Seals: Black & Pale Horses (vv. 5–8)",
+          "Ezekiel 4:16; Ezekiel 14:21 (Four Sore Judgments)"
+        ],
+        [
+          "Hated, killed for His Name + Abomination (vv. 9, 15–21)",
+          "5th Seal: Slain souls crying “How long?” (vv. 9–11)",
+          "Daniel 9:27; Daniel 12:1; Psalm 90:13; 94:3"
+        ],
+        [
+          "Sun darkened, moon no light, stars fall (v. 29)",
+          "6th Seal: Quake, black sun, blood moon, scroll sky (vv. 12–17)",
+          "Joel 2:31; Isaiah 34:4; Hosea 10:8"
+        ],
+        [
+          "Cloud-Rider + Great Trumpet gathering (vv. 30–31)",
+          "Rev 7:1–9: Four winds held, 144,000 sealed & multitude in heaven",
+          "Daniel 7:13; Zechariah 12:10; Isaiah 27:13; Deut 30:4"
+        ]
+      ]
+    }
+  ]
+}

@@ -16,9 +16,9 @@ A zero-dependency, text-driven Bible study reader and lexical decoder comparing 
 ---
 
 ## Current Codex Footprint
-- **74 Decoded Chapters** (**64 OT** in Brenton LXX · **10 NT** in KJV)
-- **460 High-Signal Highlights** (**920** translated MT/LXX/GNT language boxes)
-- **159 Inline LXX Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
+- **79 Decoded Chapters** (**66 OT** in Brenton LXX · **13 NT** in KJV)
+- **496 High-Signal Highlights** (**992** translated MT/LXX/GNT language boxes)
+- **169 Inline LXX Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
 - **1,958 Integrated Study Notes** & **4-Color Personal Highlights** across the full 66-book canon
 - **Two Curated Reading Themes:** **Vigil** (dark candlelight) & **Parchment** (daylight manuscript)
 

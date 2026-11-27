@@ -1,6 +1,6 @@
 # EMMAUS — Bible Decoder · Codex Build Tracker
 
-**Current Progress:** **74 / 1,189 Chapters Decoded** (OT: 64 / 929 in Brenton LXX · NT: 10 / 260 in KJV)  
+**Current Progress:** **79 / 1,189 Chapters Decoded** (OT: 66 / 929 in Brenton LXX · NT: 13 / 260 in KJV)  
 **Integrated Study Archive (`notes/my_notes.json` & `notes/my_highlights.json`):** **100% OF ALL 66 BOOKS / 1,189 CHAPTERS** — **1,958 Study Notes** & **13,380 Highlighted Verse-Versions / 46,606 Merged Color Segments** across 970 chapters.  
 **Milestones Completed:**
 - **Milestone 1 (`lens.md` Core Anchor Spine — OT & NT):** **COMPLETE (25 / 25)** + **Annotated Chapters (+2: Ezekiel 34, John 1)**
@@ -9,9 +9,19 @@
 - **End-Times Joseph / Judah / Edom / Pierced-One Cluster:** **COMPLETE (9 / 9 — Genesis 45 & 48, Isaiah 28, Ezekiel 35–36, Obadiah 1, Amos 9, Zechariah 12–13)**
 - **End-Times Gog / 3rd Sword / Shame vs. Honor / Millennium Cluster:** **COMPLETE (7 / 7 — Numbers 24, 2 Kings 25, Daniel 12, Isaiah 65, Ezekiel 44 & 47, Romans 11 + Ezekiel 39:26 update)**
 - **Joseph Charter, Remnant & LXX Falling-Wall / Little Sanctuary Cluster:** **COMPLETE (10 / 10 — Psalm 94, Zechariah 1, Isaiah 24 & 47, Jeremiah 31, Ezekiel 11 & 13, 1 Corinthians 3, John 2, Revelation 7)**
-- **Personal Notes Priority Wave 1 (Top 5 Heaviest-Noted Chapters — 90 Personal Notes):** **COMPLETE (5 / 5 — Jeremiah 4, Psalm 18, Daniel 7, Jeremiah 51, Revelation 17)**
+- **Personal Notes Priority Wave 1 (Top 5 Heaviest-Noted Chapters — 90 Notes):** **COMPLETE (5 / 5 — Jeremiah 4, Psalm 18, Daniel 7, Jeremiah 51, Revelation 17)**
+- **Personal Notes Priority Wave 2 (Next Top 5 Heaviest-Noted Chapters — 73 Notes):** **COMPLETE (5 / 5 — Matthew 24, Revelation 18, Jeremiah 6, Isaiah 10, Revelation 6)**
 
 **Ethos:** Solo chapter-by-chapter analysis (no auto-generated filler, strict 4–10 high-signal cap, exact MT/LXX/DSS verification, mandatory English translations under every Hebrew & Greek Decoder box).
+
+---
+
+## Personal Notes Priority Wave 2 (Next Top 5 Heaviest-Noted Chapters · 73 Notes Unlocked)
+- [x] **Matthew 24** (`chapters/matthew_24.json` — 16 notes) — NT Master Key: Temple stones (`v. 2`), `ἀρχὴ ὠδίνων` birth-pangs (`v. 8`), **verbatim Daniel 9:27 Abomination & Daniel 12:1 Great Tribulation (`vv. 15–22`)**, lightning return & Birds’ Supper (`vv. 27–28`), **cosmic blackout (`v. 29` ← `Joel 2:31; Isa 34:4`)**, **4-text fusion of Cloud-Rider, Mourning Tribes, Great Trumpet & 4-Wind Gathering (`vv. 30–31`)**, Fig Tree & Days of Noah (`vv. 32–39`)
+- [x] **Revelation 18** (`chapters/revelation_18.json` — 16 notes) — NT Key: Complete OT quotation mosaic — `Isa 21:9 & 34:14` demons (`v. 2`), `Jer 51:6–9, 45` escape (`vv. 4–5`), **verbatim LXX `Isa 47:8–9` queen boast & single-day plagues (`vv. 7–8`)**, **LXX `Ezek 27:13` maritime cargo & *"souls of men"* (`v. 13`)**, unique `Ezek 27:32` *"What city is like...!"* (`v. 18`), `Jer 51:63–64` hurled millstone (`v. 21`), LXX `Isa 47:9` `φαρμακείᾳ` (`v. 23`) & `Jer 51:49` global blood-guilt (`v. 24`)
+- [x] **Jeremiah 6** (`chapters/jeremiah_6.json` — 15 notes) — Benjamin trumpet flee *"out of the midst"* (`v. 1`), **LXX `v. 5` *"destroy her foundations"*** (`θεμέλια`), uncircumcised ears (`v. 10` → `Acts 7:51`), **complete 3-part `1 Thess 5:3` prototype (`v. 14` *"Peace, peace"* + `v. 24` birth-pangs + `v. 26` sudden misery!)**, MT *"rest"* vs. LXX *"purification"* for souls (`v. 16` → `Matt 11:29`), reprobate silver (`v. 30`)
+- [x] **Isaiah 10** (`chapters/isaiah_10.json` — 13 notes) — Borrowed Assyrian rod under woe (`v. 5`), two-stage judgment Zion first then proud Empire (`v. 12`), border-erasing hubris (`v. 13`), **verbatim LXX quote in `Romans 9:27–28` (`vv. 22–23` *"remnant shall be saved... concise word cut short"* + Irenaeus *Demonstration* §87!)**, yoke broken (`v. 27`, MT *"anointing oil"*)
+- [x] **Revelation 6** (`chapters/revelation_6.json` — 13 notes) — NT Key: Four Horsemen (`Zech 1 & 6`, `Matt 24`), weighed rations (`v. 6` ← `Ezek 4:16`), **verbatim `Ezek 14:21` Four Sore Judgments on 4th Seal (`v. 8`)**, 5th Seal martyrs' `Ἕως πότε` (`v. 10` ← `Ps 90:13; 94:3; Zech 1:12`), **6th Seal cosmic blackout & scroll sky (`vv. 12–14` ← `Joel 2:31; Isa 34:4`)**, `Hos 10:8` / `Luke 23:30` *"Fall on us!"* & `Joel 2:11` (`vv. 16–17`)
 
 ---
 
