@@ -1,6 +1,6 @@
 # EMMAUS — Bible Decoder · Codex Build Tracker
 
-**Current Progress:** **79 / 1,189 Chapters Decoded** (OT: 66 / 929 in Brenton LXX · NT: 13 / 260 in KJV)  
+**Current Progress:** **104 / 1,189 Chapters Decoded** (OT: 91 / 929 in Brenton LXX · NT: 13 / 260 in KJV)  
 **Integrated Study Archive (`notes/my_notes.json` & `notes/my_highlights.json`):** **100% OF ALL 66 BOOKS / 1,189 CHAPTERS** — **1,958 Study Notes** & **13,380 Highlighted Verse-Versions / 46,606 Merged Color Segments** across 970 chapters.  
 **Milestones Completed:**
 - **Milestone 1 (`lens.md` Core Anchor Spine — OT & NT):** **COMPLETE (25 / 25)** + **Annotated Chapters (+2: Ezekiel 34, John 1)**
@@ -11,8 +11,40 @@
 - **Joseph Charter, Remnant & LXX Falling-Wall / Little Sanctuary Cluster:** **COMPLETE (10 / 10 — Psalm 94, Zechariah 1, Isaiah 24 & 47, Jeremiah 31, Ezekiel 11 & 13, 1 Corinthians 3, John 2, Revelation 7)**
 - **Personal Notes Priority Wave 1 (Top 5 Heaviest-Noted Chapters — 90 Notes):** **COMPLETE (5 / 5 — Jeremiah 4, Psalm 18, Daniel 7, Jeremiah 51, Revelation 17)**
 - **Personal Notes Priority Wave 2 (Next Top 5 Heaviest-Noted Chapters — 73 Notes):** **COMPLETE (5 / 5 — Matthew 24, Revelation 18, Jeremiah 6, Isaiah 10, Revelation 6)**
+- **Latter Isaiah Complete (Isaiah 40–66 — The Book of Comfort, Suffering Servant & New Creation · 101+ Notes):** **COMPLETE (27 / 27 — Isaiah 40–66, adding 25 chapters alongside Isa 47 & 65)**
 
 **Ethos:** Solo chapter-by-chapter analysis (no auto-generated filler, strict 4–10 high-signal cap, exact MT/LXX/DSS verification, mandatory English translations under every Hebrew & Greek Decoder box).
+
+---
+
+## Latter Isaiah Complete: Isaiah 40–66 (27 / 27 Chapters · 25 Newly Decoded + Isa 47 & 65)
+- [x] **Isaiah 40** (`chapters/isaiah_40.json`) — *"Comfort ye"* (`v. 1`), **verbatim LXX `v. 3` highway (`Mark 1:3`; `Luke 3:4–6`)**, grass/word (`vv. 6–8` → `1 Pet 1:24–25`), ***"Circle of the earth"*** (`v. 22`), eagles' wings (`v. 31`)
+- [x] **Isaiah 41** (`chapters/isaiah_41.json`) — ***"First and Last"*** (`v. 4` → `Rev 1:17`), *"Abraham My friend"* (`v. 8` → `Jas 2:23`), *"Fear not, I will help thee"* (`v. 10`), courtroom challenge to idols (`vv. 21–24`)
+- [x] **Isaiah 42** (`chapters/isaiah_42.json`) — **First Servant Song (`vv. 1–4` → `Matt 12:18–21`)**, ***"Covenant of the people & Light to the Gentiles"*** (`v. 6` → `Luke 2:32`; `Acts 13:47`), *"My glory I will not give to another"* (`v. 8`), new song (`v. 10`)
+- [x] **Isaiah 43** (`chapters/isaiah_43.json`) — *"Through the waters and fire"* (`v. 2`), *"I AM He"* (`Ἐγώ εἰμι`, `v. 10` → `John 8:24`), *"Beside Me there is no Saviour"* (`v. 11`), *"New thing"* (`v. 19`), blotted transgressions (`v. 25`)
+- [x] **Isaiah 44** (`chapters/isaiah_44.json`) — Spirit poured like water (`v. 3` → `John 7:38`), ***"First and Last"*** (`v. 6` → `Rev 1:17; 22:13`), idol-carpenter satire (`vv. 12–20`), **Cyrus named 150+ years early (`v. 28`)**
+- [x] **Isaiah 45** (`chapters/isaiah_45.json`) — **Cyrus called *"My Anointed [Christ]"*** (`v. 1`), Creator of light & calamity (`v. 7`), Potter & clay (`v. 9` → `Rom 9:20`), **verbatim LXX `v. 23` *"Every knee shall bow"*** (`Phil 2:10–11`; `Rom 14:11`)
+- [x] **Isaiah 46** (`chapters/isaiah_46.json`) — Bel & Nebo collapsing on pack-animals vs. YHWH carrying Israel to gray hairs (`vv. 1–4`), ***"Declaring the end from the beginning"*** (`v. 10`), swift bird of prey from the east (`v. 11`)
+- [x] **Isaiah 47** (`chapters/isaiah_47.json`) — *Previously decoded* — Virgin daughter of Babylon, showing *"no mercy"* (`v. 6`), **verbatim LXX `vv. 8–9` → `Rev 18:7–8, 23`**
+- [x] **Isaiah 48** (`chapters/isaiah_48.json`) — Furnace of affliction (`v. 10`), ***"First and Last"*** (`v. 12`), **Triune Send (`v. 16` — *"the Lord God, and His Spirit, hath sent Me"*)**, *"Go ye forth of Babylon"* (`v. 20`), closing refrain (`v. 22`)
+- [x] **Isaiah 49** (`chapters/isaiah_49.json`) — Second Servant Song: mouth like sharp sword (`v. 2` → `Rev 1:16`), ***"Light to the Gentiles"*** (`v. 6` → `Acts 13:47`), **verbatim `2 Cor 6:2` *"day of salvation"*** (`v. 8`), Zion engraved on God’s palms (`vv. 15–16`)
+- [x] **Isaiah 50** (`chapters/isaiah_50.json`) — *"Where is your mother's bill of divorcement?"* (`v. 1`), Third Servant Song: **back to smiters, beard plucked, face spat upon (`v. 6` → `Matt 26:67; 27:26–30`)**, face set like flint (`v. 7` → `Luke 9:51`)
+- [x] **Isaiah 51** (`chapters/isaiah_51.json`) — Zion’s desert turned back into Eden (`v. 3` → `Ezek 36:35`), sky/earth wearing out like a garment (`v. 6` → `Heb 1:11`), **MT `v. 9` pierced Sea-Dragon Rahab**, sorrow fleeing (`v. 11` → `Rev 21:4`), Cup of Fury lifted from Jerusalem to her tormentors (`vv. 22–23`)
+- [x] **Isaiah 52** (`chapters/isaiah_52.json`) — Verbatim `Rom 2:24` blasphemed Name (`v. 5`), ***"How beautiful the feet"*** (`v. 7` → `Rom 10:15`), *"Depart, touch no unclean thing"* (`v. 11` → `2 Cor 6:17`), **Fourth Servant Song opening (`vv. 13–15` → `Rom 15:21`)**
+- [x] **Isaiah 53** (`chapters/isaiah_53.json`) — **The Holy of Holies of Prophecy:** `v. 1` (`John 12:38`; `Rom 10:16`), `v. 4` (`Matt 8:17`), pierced/wounded for our transgressions (`v. 5` → `1 Pet 2:24`), silent Lamb (`v. 7` → `Acts 8:32–33`), grave with rich (`v. 9`), **DSS `1QIsa^a` + LXX `v. 11` *"see LIGHT"***, numbered with transgressors (`v. 12` → `Luke 22:37`)
+- [x] **Isaiah 54** (`chapters/isaiah_54.json`) — **Verbatim LXX `v. 1` *"Rejoice, O barren"*** (`Gal 4:27`), Noahic-oath mercy (`vv. 7–10`), **jeweled foundations (`vv. 11–12` → `Rev 21:19–21`)**, `v. 13` (`John 6:45`), *"No weapon formed against thee"* (`v. 17`)
+- [x] **Isaiah 55** (`chapters/isaiah_55.json`) — Free Living Water (`v. 1` → `Rev 22:17`), **verbatim `Acts 13:34` *"sure mercies of David"*** (`v. 3`), thoughts higher than heavens (`vv. 8–9`), God’s Word never returning void (`vv. 10–11`)
+- [x] **Isaiah 56** (`chapters/isaiah_56.json`) — Eunuchs & foreigners given *"a monument and everlasting name"* (`vv. 3–5` → `Acts 8:27–39`), **verbatim LXX `v. 7` *"house of prayer for all nations"*** (`Mark 11:17`), ***"other sheep"*** (`v. 8` → `John 10:16`), blind watchmen (`vv. 10–11` → `Ezek 34`; `Zech 11`; LXX omits MT `v. 12`)
+- [x] **Isaiah 57** (`chapters/isaiah_57.json`) — Righteous harvested away from coming evil (`vv. 1–2` + Justin Martyr *Trypho* ch. 16!), Most High dwelling with the broken-hearted (`v. 15`), **verbatim `Eph 2:17` *"peace to far and near"*** (`v. 19`), restless sea & 2nd refrain (`vv. 20–21`)
+- [x] **Isaiah 58** (`chapters/isaiah_58.json`) — **True Fast (`vv. 6–7` → `Job 31` & `Matt 25:35–40`), with LXX `v. 6` *"set the bruised free"* spliced verbatim by Jesus into `Luke 4:18`!**, Repairer of Breaches (`v. 12`), Sabbath as delight (`vv. 13–14`)
+- [x] **Isaiah 59** (`chapters/isaiah_59.json`) — Wall of iniquity (`v. 2`), **verbatim LXX `vv. 7–8` (`Rom 3:15–17`)**, **God’s own Breastplate & Helmet (`v. 17` → `Eph 6:14, 17`)**, **verbatim `Rom 11:26–27` Deliverer turning ungodliness from Jacob (`vv. 20–21`)**
+- [x] **Isaiah 60** (`chapters/isaiah_60.json`) — Rising Light over gross darkness (`vv. 1–3` → `2 Pet 1:19`; `Rev 22:16`; `1 Enoch 50:1`), **Gold & frankincense of the Magi (`v. 6` → `Matt 2:11`)**, **gates never shut & Lord as Everlasting Light (`vv. 11, 19–20` → `Rev 21:23–26; 22:5`)**
+- [x] **Isaiah 61** (`chapters/isaiah_61.json`) — **Jesus’ Nazareth Manifesto (`vv. 1–2` → `Luke 4:18–21`)** with LXX *"recovery of sight to the blind"*, Triune anointing, **2,000-Year Comma before *"day of recompence"***, royal priesthood (`v. 6`), robe of righteousness (`v. 10`)
+- [x] **Isaiah 62** (`chapters/isaiah_62.json`) — New Name (`v. 2` → `Acts 11:26`; `Rev 2:17`), *Hephzibah & Beulah* (`vv. 4–5`), sleepless watchmen on Jerusalem’s walls (`vv. 6–7`), clear stumbling stones (`v. 10` → `Job 30`; `Luke 3:4`), ***"Say to daughter of Sion, Behold thy Saviour comes!"*** (`v. 11` → `Matt 21:5`; `Rev 22:12`)
+- [x] **Isaiah 63** (`chapters/isaiah_63.json`) — **Blood-stained Warrior from Bozrah/Edom (`vv. 1–6` → `Rev 19:13–15` & unread `Isa 61:2`!)**, **LXX `v. 9` *"not an angel, but Himself saved them"***, grieving the Holy Spirit (`v. 10` → `Eph 4:30`), Gentile adoption (`vv. 16, 19`), **LXX `v. 19b` (= MT `64:1`) *"rend the heavens"*** (`Mark 1:10`)
+- [x] **Isaiah 64** (`chapters/isaiah_64.json`) — **LXX `-1` verse offset (11v)!** *"Eye hath not seen"* (`LXX v. 3 / MT v. 4` → `1 Cor 2:9`), filthy rags (`LXX v. 5 / MT v. 6`), Potter & clay (`LXX v. 7 / MT v. 8` → `Rom 9:21`), burnt Sanctuary (`LXX vv. 9–10 / MT vv. 10–11` → `586 BC` & `70 AD`)
+- [x] **Isaiah 65** (`chapters/isaiah_65.json`) — *Previously decoded* — `Rom 10:20–21` (`vv. 1–2`), Millennial Mortality Proof (`v. 20`), LXX *"days of the Tree of Life"* (`v. 22`)
+- [x] **Isaiah 66** (`chapters/isaiah_66.json`) — **Verbatim LXX `vv. 1–2` (`Acts 7:49–50`)**, **Man-Child & nation born in a day (`vv. 7–8` → `Rev 12:5`; `Micah 5:3`)**, flaming fire (`v. 15` → `2 Thess 1:7–8`), Gentile priests (`v. 21`), eternal New Heavens & Israel’s name (`v. 22`), **undying worm & unquenched fire (`v. 24` → `Mark 9:44–48` & `Dan 12:2` `דֵּרָאוֹן`)**
 
 ---
 

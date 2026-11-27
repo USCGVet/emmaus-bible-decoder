@@ -1,0 +1,308 @@
+{
+  "book": "Isaiah",
+  "chapter": 41,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Courtroom Trial of the Idols — “I AM the First and the Last” (Rev 1:17; 22:13), Cyrus Stirred From the East, Abraham’s Chosen Seed & MT’s “Worm Jacob” (Ps 22:6): God summons the nations into His courtroom, raises up a conqueror from the east/north (vv. 2, 25 — Cyrus, prefiguring Messiah!), declares “I God, the First, and to all futurity, I AM” (v. 4 → claimed verbatim by Jesus in Rev 1:17; 22:13!), reassures Israel “the seed of Abraham whom I loved” (vv. 8–10), turns humbled “worm Jacob” (MT v. 14 → Ps 22:6!) into a mountain-threshing sledge (v. 15), and exposes mute idols that cannot declare the future (vv. 21–29)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Hold a feast to me, ye islands: for the princes shall renew [their] strength: let them draw nigh and speak together: then let them declare judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Who raised up righteousness from the east, [and] called it to his feet, so that it should go? shall appoint [it] an adversary of Gentiles, and shall dismay kings, and bury their swords in the earth, and cast forth their bows and arrows as sticks?",
+      "highlights": [
+        {
+          "phrase": "Who raised up righteousness from the east, [and] called it to his feet, so that it should go?",
+          "type": "typology_clock",
+          "preview": "CONQUEROR FROM THE EAST (v. 2) & NORTH (v. 25) → Preview of Cyrus the Great (named 150 yrs early in Isa 44:28–45:1) dismantling Babylon, and a higher shadow of Christ the Righteous One!",
+          "hebrew": "מִי הֵעִיר מִמִּזְרָח צֶדֶק יִקְרָאֵהוּ לְרַגְלוֹ (“Who stirred up one from the east whom victory/righteousness meets at every step?”)",
+          "lxx_greek": "Τίς ἐξήγειρεν ἀπὸ ἀνατολῶν δικαιοσύνην, ἐκάλεσεν αὐτὴν κατὰ πόδας αὐτοῦ, καὶ πορεύσεται; (“Who raised up righteousness from the east, called it to his feet, and it shall go?”)",
+          "nt_key": "Isaiah 44:28; Isaiah 45:1; Isaiah 41:25; Matthew 24:27",
+          "note": "In historical horizon, vv. 2 and 25 point directly to Cyrus the Great—sweeping in from Persia (east) and Media (north) to shatter Babylon’s idol coalition (vv. 5–7) and free Judah. Yet notice how LXX renders “Righteousness” (δικαιοσύνην) personified rising from the east (ἀνατολῶν, same Greek word as Luke 1:78’s “Dayspring from on high”!)—pointing beyond Cyrus to the true Anointed Deliverer!",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And he shall pursue them; the way of his feet shall proceed in peace.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Who has wrought and done these things? he has called it who called it from the generations of old; I God, the first and to [all] futurity, I AM.",
+      "highlights": [
+        {
+          "phrase": "I God, the first and to [all] futurity, I AM.",
+          "type": "lxx_bridge",
+          "preview": "FIRST OF ISAIAH’S THREE “FIRST AND LAST” DEITY CLAIMS (41:4 · 44:6 · 48:12) → Claimed VERBATIM by the crucified and risen Jesus in Revelation 1:17–18, 2:8 & 22:13!",
+          "hebrew": "אֲנִי יְהוָה רִאשׁוֹן וְאֶת־אַחֲרֹנִים אֲנִי־הוּא (ani YHWH rishon ... ani-hu — “I, YHWH, the first, and with the last; I am He”)",
+          "lxx_greek": "ἐγὼ θεὸς πρῶτος, καὶ εἰς τὰ ἐπερχόμενα ἐγώ εἰμι (egō theos prōtos ... egō eimi — “I am God the first, and to the things to come, I AM”)",
+          "nt_key": "Revelation 1:17–18; Revelation 2:8; Revelation 22:13; Isaiah 44:6; Isaiah 48:12; John 8:58",
+          "note": "Lock this ironclad Trinitarian chain across Isaiah and Revelation: ONLY YHWH holds the exclusive title “the First and the Last” (Isa 41:4; 44:6; 48:12) and the divine “I AM” (אֲנִי־הוּא / ἐγώ εἰμι). Yet in Revelation 1:17–18, 2:8, and 22:13, the One who says “I am the First and the Last” immediately adds: “I am He that liveth, and WAS DEAD; and, behold, I am alive for evermore!”—proving Jesus Christ is YHWH Himself!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa41_first_last_chain"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the first and to [all] futurity, I AM",
+          "greek": "πρῶτος, καὶ εἰς τὰ ἐπερχόμενα ἐγώ εἰμι",
+          "tag": "NT Link",
+          "tip": "MT reads 'the first, and with the last; I am He' — claimed verbatim by the risen Jesus in Rev 1:17–18, 2:8, and 22:13!"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "The nations saw, and feared; the ends of the earth drew nigh, and came together,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "every one judging for his neighbour and [that] to assist his brother: and one will say,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The artificer has become strong, and the coppersmith that smites with the hammer, [and] forges also: sometimes he will say, It is a piece well joined: they have fastened them with nails; they will fix them, and they shall not be moved.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But thou, Israel, art my servant Jacob, and he whom I have chosen, the seed of Abraam, whom I have loved:",
+      "highlights": [
+        {
+          "phrase": "But thou, Israel, art my servant Jacob, and he whom I have chosen, the seed of Abraam, whom I have loved:",
+          "type": "legal_covenant",
+          "preview": "“SEED OF ABRAHAM” & “MY FRIEND” (MT אֹהֲבִי → JAS 2:23) → Unbreakable covenant election of Israel (vv. 9–10 “I have not forsaken thee!”) fulfilled supremely in Christ the singular Seed (Gal 3:16)!",
+          "hebrew": "וְאַתָּה יִשְׂרָאֵל עַבְדִּי יַעֲקֹב אֲשֶׁר בְּחַרְתִּיךָ זֶרַע אַבְרָהָם אֹהֲבִי (“But you, Israel, My servant, Jacob whom I have chosen, the seed of Abraham My friend”)",
+          "lxx_greek": "Σὺ δέ, Ισραηλ, παῖς μου Ιακωβ, ὃν ἐξελεξάμην, σπέρμα Αβρααμ, ὃν ἠγάπησα (“But you, Israel, My servant Jacob, whom I have chosen, the seed of Abraham whom I loved”)",
+          "nt_key": "James 2:23; Galatians 3:16; Romans 11:1–2, 28–29; 2 Chronicles 20:7",
+          "note": "Here is the covenant backbone behind Romans 11:28–29 (“beloved for the fathers’ sakes; for the gifts and calling of God are without repentance”): Israel is called “the seed of Abraham My friend” (MT אֹהֲבִי, cited in James 2:23)—chosen and NEVER forsaken (v. 9)—while singular σπέρμα (“seed”) simultaneously points forward to Israel’s ultimate Representative Servant, Jesus Christ (Gal 3:16)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa41_first_last_chain"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "whom I have loved",
+          "greek": "ὃν ἠγάπησα",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT calls Abraham 'My friend / one who loves Me' (ohavi) — the exact title James quotes in James 2:23 ('Abraham was called the Friend of God')!"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "whom I have taken hold of from the ends of the earth, and from the high places of it I have called thee, and said to thee, Thou art my servant; I have chosen thee, and I have not forsaken thee.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Fear not; for I am with thee: wander not; for I am thy God, who have strengthened thee; and I have helped thee, and have established thee with my just right hand.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Behold, all thine adversaries shall be ashamed and confounded; for they shall be as if they were not: and all thine opponents shall perish.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Thou shalt seek them, and thou shalt not find the men who shall insolently rage against thee: for they shall be as if they were not, and they that war against thee shall not be.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For I am thy God, who holdeth thy right hand, who saith to thee,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Fear not, Jacob, [and thou] Israel few in number; I have helped thee, saith thy God, he that redeems thee, O Israel.",
+      "highlights": [
+        {
+          "phrase": "Fear not, Jacob, [and thou] Israel few in number; I have helped thee, saith thy God, he that redeems thee, O Israel.",
+          "type": "lxx_bridge",
+          "preview": "MT “FEAR NOT, THOU WORM (תּוֹלַעַת) JACOB” → Exact rare crimson-worm noun of Psalm 22:6 (“I am a worm, and no man!”)—showing Messiah identifying completely with humiliated Jacob to become Israel’s Go’el (Redeemer)!",
+          "hebrew": "אַל־תִּירְאִי תּוֹלַעַת יַעֲקֹב מְתֵי יִשְׂרָאֵל אֲנִי עֲזַרְתִּיךְ נְאֻם־יְהוָה וְגֹאֲלֵךְ קְדוֹשׁ יִשְׂרָאֵל (tola’at Ya’aqov — “Fear not, you worm Jacob, you men of Israel! I help you, declares YHWH; your Redeemer is the Holy One of Israel”)",
+          "lxx_greek": "μὴ φοβοῦ, Ιακωβ, ὀλιγοστὸς Ισραηλ· ἐγὼ ἐβοήθησά σοι, λέγει ὁ θεὸς ὁ λυτρούμενός σε Ισραηλ (“Fear not, Jacob, small-in-number Israel; I have helped you, says God who redeems you, O Israel”)",
+          "nt_key": "Psalm 22:6; Job 25:6; Isaiah 53:3; Titus 2:14",
+          "note": "What a breathtaking MT ⇄ LXX contrast! Hebrew calls crushed, exiled Jacob תּוֹלַעַת (tola’at—the crimson scarlet-dye worm!)—the EXACT word Messiah speaks from the Cross in Psalm 22:6 (“But I am a worm [tola’at], and no man”)! Christ stepped all the way down into Jacob’s humiliated worm-status so that the Holy One of Israel might become Israel’s Kinsman-Redeemer (Go’el, ὁ λυτρούμενος) and lift the lowly into victory (v. 15)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa41_first_last_chain"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "few in number",
+          "greek": "ὀλιγοστός",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'thou WORM (tola'at) Jacob' — the exact scarlet-worm noun Messiah speaks from the Cross in Psalm 22:6!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Behold, I have made thee as new saw-shaped threshing wheels of a waggon; and thou shalt thresh the mountains, and beat the hills to powder, and make [them] as chaff:",
+      "highlights": [
+        {
+          "phrase": "Behold, I have made thee as new saw-shaped threshing wheels of a waggon; and thou shalt thresh the mountains, and beat the hills to powder, and make [them] as chaff:",
+          "type": "typology_clock",
+          "preview": "THRESHING THE MOUNTAINS TO CHAFF → Reverses Israel’s weakness into mountain-crushing triumph—echoing Daniel 2:35 (kingdom-mountains turned to summer chaff) & Micah 4:13!",
+          "hebrew": "הִנֵּה שַׂמְתִּיךְ לְמוֹרַג חָרוּץ חָדָשׁ בַּעַל פִּיפִיּוֹת תָּדוּשׁ הָרִים וְתָדֹק (“Behold, I make you a new sharp threshing sledge with double-edged teeth; you shall thresh the mountains and crush them”)",
+          "lxx_greek": "ἰδοὺ ἐποίησά σε ὡς τροχοὺς ἁμάξης ἀλοῶντας καινοὺς πριστηροειδεῖς, καὶ ἀλοήσεις ὄρη καὶ λεπτυνεῖς βουνοὺς καὶ ὡς χνοῦν θήσεις (“Behold, I have made you like new saw-toothed threshing wheels of a wagon; and you shall thresh mountains and grind hills fine and make them like chaff”)",
+          "nt_key": "Daniel 2:35; Micah 4:13; Matthew 3:12; Revelation 19:14–15",
+          "note": "Immediately after calling Jacob a helpless “worm” (MT v. 14), God turns the table completely: empowered by the Redeemer, His people become a razor-toothed threshing sledge grinding hostile empire-“mountains” (cf. Jer 51:25; Dan 2:35) into wind-blown chaff (v. 16)—matching Micah 4:13 (“Arise and thresh, O daughter of Zion!”) and John the Baptist’s winnowing-floor Messiah (Matt 3:12)!",
+          "confidence": "echo",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "and thou shalt winnow [them], and the wind shall carry them away, and a tempest shall scatter them: but thou shalt rejoice in the holy ones of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the poor and the needy shall exult; for [when] they shall seek water, and there shall be none, [and] their tongue is parched with thirst, I the Lord God, I the God of Israel will hear, and will not forsake them:",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "but I will open rivers on the mountains, and fountains in the midst of plains: I will make the desert pools of water, and a thirsty land watercourses.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "I will plant in the dry land the cedar and box, the myrtle and cypress, and white poplar:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "that they may see, and know, and perceive, and understand together, that the hand of the Lord has wrought these [works], and the Holy One of Israel has displayed [them].",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Your judgment draws nigh, saith the Lord God; your counsels have drawn nigh, saith the King of Jacob.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Let them draw nigh, and declare to you what things shall come to pass; or tell [us] what things were of old, and we will apply [our] understanding, and we shall know what are the last and the future things:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "tell us, declare ye to us the things that are coming on at the last [time], and we shall know that ye are gods: do good, and do evil, and we shall wonder, and see at the same time",
+      "highlights": [
+        {
+          "phrase": "tell us, declare ye to us the things that are coming on at the last [time], and we shall know that ye are gods:",
+          "type": "legal_covenant",
+          "preview": "PROPHECY AS GOD’S EXCLUSIVE COURTROOM PROOF (vv. 21–26) → YHWH challenges every false god to predict the future before it happens—proving biblical prophecy is real literal history written in advance!",
+          "hebrew": "הַגִּידוּ הָאֹתִיּוֹת לְאָחוֹר וְנֵדְעָה כִּי אֱלֹהִים אַתֶּם (“Tell us what is to come hereafter, that we may know that you are gods”)",
+          "lxx_greek": "ἀναγγείλατε ἡμῖν τὰ ἐπερχόμενα ἐπ᾽ ἐσχάτου, καὶ γνωσόμεθα ὅτι θεοί ἐστε (“Declare to us the things coming at the last time, and we shall know that you are gods”)",
+          "nt_key": "John 13:19; John 14:29; Isaiah 46:10; Isaiah 48:3–5",
+          "note": "In YHWH’s courtroom, fulfilled predictive prophecy is the ultimate empirical test separating the Living God from every mute idol on earth (vv. 22–28)—the exact test Jesus repeats to His disciples in John 13:19 & 14:29 (“Now I tell you BEFORE it comes to pass, that when it comes to pass, ye may believe that I AM!”).",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "whence ye are, and whence is your work: they have chosen you an abomination out of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "But I have raised up him that [comes] from the north, and him that [comes] from the rising of the sun: they shall be called by my name: let the princes come, and as potter's clay, and as a potter treading clay, so shall ye be trodden down.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "from the north, and him that [comes] from the rising of the sun",
+          "greek": "ἀπὸ βορρᾶ καὶ τὸν ἀφ᾽ ἡλίου ἀνατολῶν",
+          "tag": "MT Context",
+          "tip": "Cyrus uniting Media (north) and Persia (east) — named explicitly 150 years in advance at Isaiah 44:28 & 45:1!"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "For who will declare the things from the beginning, that we may know also the former things, and we will say that they are true? there is no one that speaks beforehand, nor any one that hears your words.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "I will give dominion to Sion, and will comfort Jerusalem by the way.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "For from among the nations, behold, [there was] no one; and of their idols there was none to declare [anything]: and if I should ask them, Whence are ye? they could not answer me.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "For [these] are your makers, [as ye think], and they that cause you to err in vain.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 41,
+  "lxx_structural_note": "MT 41 = LXX 41 (exact 29-verse alignment). Notice two notable MT ⇄ LXX deltas: in v. 14, MT reads “Fear not, thou WORM [תּוֹלַעַת] Jacob” (linking straight to Psalm 22:6’s Messianic scarlet worm!), whereas LXX paraphrases “Israel few in number” (ὀλιγοστὸς Ισραηλ); and in v. 8, MT calls Abraham “My friend” (אֹהֲבִי, echoed in James 2:23!), while LXX renders “whom I have loved” (ὃν ἠγάπησα).",
+  "exhibits": [
+    {
+      "id": "isa41_first_last_chain",
+      "type": "table",
+      "title": "Isaiah’s “First & Last” / “I AM” Chain → Claimed by Jesus in Revelation",
+      "subtitle": "How Isaiah 41, 44, and 48 forge the exclusive divine titles Jesus claims in Revelation 1, 2, and 22.",
+      "verses": [
+        4,
+        8,
+        14
+      ],
+      "columns": [
+        "Isaiah Declaration",
+        "Exclusive Divine Claim",
+        "Jesus’ Claim in Revelation / Gospels"
+      ],
+      "rows": [
+        [
+          "Isaiah 41:4",
+          "“I God, the First, and to all futurity [MT: with the Last], I AM”",
+          "Rev 1:17–18 (“I am the First and the Last... I was dead, and am alive”)"
+        ],
+        [
+          "Isaiah 44:6",
+          "“I am the First, and I am the Last; beside Me there is no God”",
+          "Rev 2:8 (“These things saith the First and the Last, which was dead”)"
+        ],
+        [
+          "Isaiah 48:12",
+          "“I am He; I am the First, I also am the Last”",
+          "Rev 22:13 (“I am Alpha and Omega, the Beginning and the End, the First and the Last”)"
+        ],
+        [
+          "Isaiah 41:14 (MT)",
+          "“Worm (tola’at) Jacob” redeemed by the Holy One of Israel",
+          "Psalm 22:6 (“I am a worm [tola’at], and no man”) — Christ’s Calvary identification"
+        ]
+      ]
+    }
+  ]
+}

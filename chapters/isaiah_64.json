@@ -1,0 +1,193 @@
+{
+  "book": "Isaiah",
+  "chapter": 64,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "“Eye Hath Not Seen” (1 Cor 2:9!), All Our Righteousness as Filthy Rags, the Potter & the Clay (Rom 9:21) & the Burnt Sanctuary: Continuing Israel’s urgent lament begun in 63:15, Isaiah 64 declares that since the beginning of time no ear has heard nor eye seen what God prepares for those who wait for Him (LXX v. 3 / MT v. 4 → Paul’s exact quotation in 1 Corinthians 2:9!), strips away every shred of human self-righteousness (“all our righteousness as a filthy rag,” LXX v. 5 / MT v. 6), throws the whole people on the mercy of the Father-Potter shaping His clay (LXX v. 7 / MT v. 8 → Romans 9:21!), and weeps over Zion’s desolate city and “the house, our sanctuary... burnt with fire” (LXX vv. 9–10 / MT vv. 10–11 — fulfilled first by Babylon in 586 BC, again by Titus & Rome in 70 AD, and echoing forward into the final temple crisis)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "as wax melts before the fire; and fire shall burn up the enemies, and thy name shall be manifest among the adversaries: at thy presence the nations shall be troubled,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "whenever thou shalt work gloriously; trembling from thee shall take hold upon the mountains.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "From of old we have not heard, neither have our eyes seen a God beside thee, and thy works which thou wilt perform to them that wait for mercy.",
+      "highlights": [
+        {
+          "phrase": "From of old we have not heard, neither have our eyes seen a God beside thee, and thy works which thou wilt perform to them that wait for mercy.",
+          "type": "lxx_bridge",
+          "preview": "SOURCE OF PAUL’S “EYE HATH NOT SEEN, NOR EAR HEARD” (1 COR 2:9)! → LXX v. 3 (= MT v. 4) promises unimaginable glory prepared specifically for those who “wait for Him / wait for mercy”!",
+          "hebrew": "וּמֵעוֹלָם לֹא־שָׁמְעוּ לֹא הֶאֱזִינוּ עַיִן לֹא־רָאָתָה אֱלֹהִים זוּלָתְךָ יַעֲשֶׂה לִמְחַכֵּה־לוֹ (“From of old no one has heard or perceived by the ear, no eye has seen a God besides You, who acts for those who wait for Him” — MT 64:4)",
+          "lxx_greek": "ἀπὸ τοῦ αἰῶνος οὐκ ἠκούσαμεν οὐδὲ οἱ ὀφθαλμοὶ ἡμῶν εἶδον θεὸν πλὴν σοῦ καὶ τὰ ἔργα σου, ἃ ποιήσεις τοῖς ὑπομένουσιν ἔλεον (“From of old we have not heard, nor have our eyes seen a God besides You, and Your works which You will perform for those who wait for mercy”)",
+          "nt_key": "1 Corinthians 2:9–10; Romans 8:18–25; Isaiah 52:15",
+          "note": "Paul’s soaring declaration in 1 Corinthians 2:9 (“Eye hath not seen, nor ear heard, neither have entered into the heart of man, the things which God hath prepared for them that love Him”) flows straight from Isaiah 64:4 MT / 64:3 LXX—and Paul immediately adds in v. 10, “But God hath revealed them unto us by His Spirit”! Look also at the believer’s posture your note treasured: we are those who WAIT for Him (לִמְחַכֵּה־לוֹ / τοῖς ὑπομένουσιν, “enduring in hope”)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa64_potter_sanctuary"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "neither have our eyes seen a God beside thee",
+          "greek": "οὐδὲ οἱ ὀφθαλμοὶ ἡμῶν εἶδον θεὸν πλὴν σοῦ",
+          "tag": "NT Link",
+          "tip": "MT 64:4 (LXX is shifted -1 verse throughout ch. 64!) — direct OT source of Paul's 'Eye hath not seen, nor ear heard' in 1 Corinthians 2:9!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "For [these blessings] shall happen to them that work righteousness, and they shall remember thy ways: behold, thou wast angry and we have sinned; therefore we have erred,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "and we are all become as unclean, and all our righteousness as a filthy rag: and we have fallen as leaves because of our iniquities; thus the wind shall carry us [away].",
+      "highlights": [
+        {
+          "phrase": "and we are all become as unclean, and all our righteousness as a filthy rag: and we have fallen as leaves because of our iniquities; thus the wind shall carry us [away].",
+          "type": "legal_covenant",
+          "preview": "“ALL OUR RIGHTEOUSNESS AS A FILTHY RAG” (LXX v. 5 = MT v. 6) → Even humanity’s BEST religious resumes are ritually defiled (בֶּגֶד עִדִּים) apart from Christ’s imputed robe of Isaiah 61:10!",
+          "hebrew": "וַנְּהִי כַטָּמֵא כֻּלָּנוּ וּכְבֶגֶד עִדִּים כָּל־צִדְקֹתֵינוּ וַנָּבֶל כֶּעָלֶה כֻּלָּנוּ וַעֲוֺנֵנוּ כָּרוּחַ יִשָּׂאֻנוּ (“We have all become like one who is unclean, and all our righteous deeds are like a polluted garment; we all fade like a leaf, and our iniquities, like the wind, take us away” — MT 64:6)",
+          "lxx_greek": "καὶ ἐγενήθημεν ὡς ἀκάθαρτοι πάντες ἡμεῖς, ὡς ῥάκος ἀποκαθημένης πᾶσα ἡ δικαιοσύνη ἡμῶν· καὶ ἐξερρύημεν ὡς φύλλα διὰ τὰς ἀνομίας ἡμῶν, οὕτως ἄνεμος οἴσει ἡμᾶς (“And we all became like unclean persons, and all our righteousness like a menstruous rag; and we fell off like leaves because of our iniquities; thus the wind shall carry us away”)",
+          "nt_key": "Philippians 3:7–9; Romans 3:20–24; Isaiah 61:10; Zechariah 3:3–4",
+          "note": "Notice the surgical precision of Isaiah’s diagnosis: he doesn’t say “our SINS are filthy rags”—he says “all our RIGHTEOUSNESSES” (צִדְקֹתֵינוּ)! Humanity’s proudest moral achievements cannot cover a single stain before a Holy God—driving us straight back to the “robe of righteousness” God Himself supplies in Isaiah 61:10 and Philippians 3:9!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa64_potter_sanctuary"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "all our righteousness as a filthy rag",
+          "greek": "ὡς ῥάκος ἀποκαθημένης πᾶσα ἡ δικαιοσύνη ἡμῶν",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT 64:6 — literally a ritually unclean menstrual cloth (beged iddim), showing why even our best self-efforts require Christ's robe of righteousness (Isa 61:10; Phil 3:9)."
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And there is none that calls upon thy name, or that remembers to take hold on thee: for thou hast turned thy face away from us, and hast delivered us up because of our sins.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And now, O Lord, thou art our Father, and we are clay, all [of us] the work of thine hands.",
+      "highlights": [
+        {
+          "phrase": "And now, O Lord, thou art our Father, and we are clay, all [of us] the work of thine hands.",
+          "type": "lxx_bridge",
+          "preview": "THE POTTER & THE CLAY (LXX v. 7 = MT v. 8 → ROMANS 9:21!) → MT explicitly reads “we are the clay, and Thou our Potter [יֹצְרֵנוּ]” — direct foundation of Paul’s vessels of mercy in Romans 9:21–24!",
+          "hebrew": "וְעַתָּה יְהוָה אָבִינוּ אָתָּה אֲנַחְנוּ הַחֹמֶר וְאַתָּה יֹצְרֵנוּ וּמַעֲשֵׂה יָדְךָ כֻּלָּנוּ (“But now, O YHWH, You are our Father; we are the clay, and You are our Potter; we are all the work of Your hand” — MT 64:8)",
+          "lxx_greek": "καὶ νῦν, κύριε, πατὴρ ἡμῶν σύ, ἡμεῖς δὲ πηλός, ἔργα τῶν χειρῶν σου πάντες (“And now, O Lord, You are our Father, and we are clay, all of us works of Your hands” — LXX omits MT’s explicit “and You our Potter”)",
+          "nt_key": "Romans 9:20–24; Jeremiah 18:1–6; Isaiah 29:16; Isaiah 45:9",
+          "note": "Look at how Paul weaves Isaiah 29:16, 45:9, Jeremiah 18:6, and Isaiah 64:8 (MT!) together in Romans 9:20–24! Notice too the tender nuance right inside Isaiah 64:7–8: the Potter is not a cold tyrant—He is “our Father” (אָבִינוּ), shaping “vessels of mercy... not of the Jews only, but also of the Gentiles” (Rom 9:23–24)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa64_potter_sanctuary"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "we are clay, all [of us] the work of thine hands.",
+          "greek": "ἡμεῖς δὲ πηλός, ἔργα τῶν χειρῶν σου πάντες",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT 64:8 adds 'and Thou our Potter' (yotzerenu), which Paul draws on directly in Romans 9:21 ('Hath not the potter power over the clay?')."
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Be not very wroth with us, and remember not our sins for ever; but now look on [us], for we are all thy people.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "The city of thy holiness has become desolate, Sion has become as a wilderness, Jerusalem a curse.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "The house, our sanctuary, and the glory which our fathers blessed, has been burnt with fire: and all our glorious things have gone to ruin.",
+      "highlights": [
+        {
+          "phrase": "The house, our sanctuary, and the glory which our fathers blessed, has been burnt with fire: and all our glorious things have gone to ruin.",
+          "type": "typology_clock",
+          "preview": "THE BURNT SANCTUARY ACROSS HISTORY (LXX vv. 9–10 = MT vv. 10–11) → Written before 586 BC, fulfilled in Babylon’s fire, replayed by Titus & Rome in 70 AD, and echoing the repeated pattern of Temple judgment!",
+          "hebrew": "בֵּית קָדְשֵׁנוּ וְתִפְאַרְתֵּנוּ אֲשֶׁר הִלְלוּךָ אֲבֹתֵינוּ הָיָה לִשְׂרֵפַת אֵשׁ וְכָל־מַחֲמַדֵּינוּ הָיָה לְחָרְבָּה (“Our holy and beautiful house, where our fathers praised You, has been burned by fire, and all our pleasant places have become ruins” — MT 64:11)",
+          "lxx_greek": "ὁ οἶκος, τὸ ἅγιον ἡμῶν, καὶ ἡ δόξα, ἣν ηὐλόγησαν οἱ πατέρες ἡμῶν, ἐγενήθη πυρίκαυστος, καὶ πάντα τὰ ἔνδοξα συνέπεσεν (“The house, our sanctuary, and the glory which our fathers blessed, has become burnt with fire, and all the glorious things have collapsed”)",
+          "nt_key": "Matthew 24:1–2; Luke 19:41–44; 2 Kings 25:9; Daniel 9:26–27",
+          "note": "Notice the prophetic depth your notes identify: Isaiah wrote this lament over a century BEFORE Nebuchadnezzar burned Solomon’s Temple in 586 BC—and history tragically replayed the exact scene on the exact same calendar date (9th of Av!) in 70 AD when Titus and the Roman legions set Herod’s Temple ablaze (Matt 24:2; Dan 9:26)! As an open-study prophetic pattern, many watch whether a future rebuilt temple (2 Thess 2:4; Rev 11:1–2) faces one last crisis before the Messiah’s eternal dwelling arrives—answered immediately by God’s thunderous reply in Isaiah 65 & 66:1–2!",
+          "confidence": "working",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa64_potter_sanctuary"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And for all these things thou, O Lord, hast withholden thyself, and been silent, and hast brought us very low.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 64,
+  "lxx_structural_note": "CRITICAL -1 VERSE OFFSET IN ISAIAH 64! Because Brenton LXX attached MT 64:1 (“Oh that thou wouldest rend the heavens...”) to the end of Isaiah 63:19, EVERY verse in LXX Isaiah 64 (11 verses total) is numbered ONE LESS than MT/KJV Isaiah 64 (12 verses): LXX 64:3 = MT 64:4 (“eye hath not seen”); LXX 64:5 = MT 64:6 (“filthy rags”); LXX 64:7 = MT 64:8 (“we are clay”—note LXX omits MT’s explicit word “and Thou our potter,” יֹצְרֵנוּ!); LXX 64:10 = MT 64:11 (“burnt with fire”)!",
+  "exhibits": [
+    {
+      "id": "isa64_potter_sanctuary",
+      "type": "table",
+      "title": "Isaiah 64 — LXX (-1) Verse Map & Major New Testament Anchors",
+      "subtitle": "How LXX Isaiah 64 aligns with MT/KJV (because MT 64:1 sits at LXX 63:19) and feeds 1 Corinthians 2, Philippians 3 & Romans 9.",
+      "verses": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "columns": [
+        "LXX Verse",
+        "MT / KJV Verse",
+        "Key Theme & NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "63:19b",
+          "64:1",
+          "“Rend the heavens & come down!” → Mark 1:10 (Jesus’ baptism) & Rev 19:11"
+        ],
+        [
+          "64:3",
+          "64:4",
+          "“Eye hath not seen” for those who wait → 1 Corinthians 2:9–10"
+        ],
+        [
+          "64:5",
+          "64:6",
+          "“All our righteousness as a filthy rag” → Philippians 3:8–9; Isa 61:10"
+        ],
+        [
+          "64:7",
+          "64:8",
+          "Father, Potter (MT) & clay → Romans 9:20–24 (vessels of mercy, Jew & Gentile)"
+        ],
+        [
+          "64:9–10",
+          "64:10–11",
+          "Zion desolate & Sanctuary burnt with fire → 586 BC Babylon, 70 AD Rome (Matt 24:2)"
+        ]
+      ]
+    }
+  ]
+}

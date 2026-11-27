@@ -1,0 +1,276 @@
+{
+  "book": "Isaiah",
+  "chapter": 42,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The First Servant Song (Quoted Verbatim in Matthew 12:18–21!) — Spirit-Anointed Servant, “In His Name Shall the Gentiles Trust” (LXX v. 4), Covenant & Light to the Nations, Opening Blind Eyes & Releasing Prisoners: God introduces His Spirit-endowed Servant (vv. 1–4 → Matthew 12:18–21 quoting LXX v. 4’s “in His NAME shall the Gentiles trust!”), appoints Him as “a covenant of a race, a light of the Gentiles” to open blind eyes and free captives from darkness (vv. 6–7 → Luke 2:32; 4:18; Acts 26:18), refuses to share His glory with idols (v. 8), heralds a New Song from the ends of the earth (vv. 9–12), and contrasts the Faithful Servant with blind, deaf national Israel handed over to discipline (vv. 18–25)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Jacob is my servant, I will help him: Israel is my chosen, my soul has accepted him; I have put my Spirit upon him; he shall bring forth judgment to the Gentiles.",
+      "highlights": [
+        {
+          "phrase": "Jacob is my servant, I will help him: Israel is my chosen, my soul has accepted him; I have put my Spirit upon him; he shall bring forth judgment to the Gentiles.",
+          "type": "lxx_bridge",
+          "preview": "FIRST SERVANT SONG (vv. 1–4) → Quoted directly in Matthew 12:18–21 & echoed by the Father’s voice at Jesus’ Baptism (Matt 3:17 “in whom I am well pleased” + Spirit descending)!",
+          "hebrew": "הֵן עַבְדִּי אֶתְמָךְ־בּוֹ בְּחִירִי רָצְתָה נַפְשִׁי נָתַתִּי רוּחִי עָלָיו מִשְׁפָּט לַגּוֹיִם יוֹצִיא (“Behold My Servant, whom I uphold, My chosen, in whom My soul delights; I have put My Spirit upon him; he will bring forth justice to the nations”)",
+          "lxx_greek": "Ιακωβ ὁ παῖς μου, ἀντιλήμψομαι αὐτοῦ· Ισραηλ ὁ ἐκλεκτός μου, προσεδέξατο αὐτὸν ἡ ψυχή μου· ἔδωκα τὸ πνεῦμά μου ἐπ᾽ αὐτόν, κρίσιν τοῖς ἔθνεσιν ἐξοίσει (“Jacob is My servant, I will uphold him; Israel is My chosen, My soul has accepted him; I have put My Spirit upon him; he shall bring forth judgment to the Gentiles”)",
+          "nt_key": "Matthew 12:18–21; Matthew 3:16–17; Luke 9:35; Acts 10:38",
+          "note": "Look at the stunning tension resolved ONLY in Christ: vv. 18–19 complain that national Israel as “My servant” is blind and deaf—yet HERE in vv. 1–4, God’s Spirit-anointed Servant (identified as ideal “Israel” in LXX v. 1 & Isa 49:3) does everything national Israel failed to do! Matthew 12:17–21 quotes all four verses directly of Jesus’ gentle healing ministry, and the Father’s voice at the Jordan (Matt 3:17) echoes v. 1 as the Spirit descends like a dove!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa42_servant_mt_lxx"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Jacob is my servant",
+          "greek": "Ιακωβ ὁ παῖς μου",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX adds 'Jacob' and 'Israel' (absent in MT v. 1) — highlighting how Messiah fulfills the calling of faithful Israel (cf. Isa 49:3) while national Israel stands blind in v. 19."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "He shall not cry, nor lift up [his voice], nor shall his voice be heard without.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "A bruised reed shall he not break, and smoking flax shall he not quench; but he shall bring forth judgment to truth.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "He shall shine out, and shall not be discouraged, until he have set judgment on the earth: and in his name shall the Gentiles trust.",
+      "highlights": [
+        {
+          "phrase": "and in his name shall the Gentiles trust.",
+          "type": "lxx_bridge",
+          "preview": "FAMOUS LXX-ONLY VERBATIM QUOTE IN MATTHEW 12:21! → Where MT reads “the coastlands wait for His Torah/law,” LXX reads “in His NAME shall the Gentiles trust” (ἐπὶ τῷ ὀνόματι αὐτοῦ)—quoted verbatim by Matthew!",
+          "hebrew": "וּלְתוֹרָתוֹ אִיִּים יְיַחֵלוּ (u-le-torato iyyim yeyachelu — “and the coastlands wait for His law/Torah”)",
+          "lxx_greek": "καὶ ἐπὶ τῷ ὀνόματι αὐτοῦ ἔθνη ἐλπιοῦσιν (“and in His name shall the Gentiles hope/trust”)",
+          "nt_key": "Matthew 12:21; Romans 15:12; Acts 4:12",
+          "note": "One of the crown jewels proving how the New Testament uses the Greek Septuagint: MT says “the islands wait for His Torah [law],” while the Septuagint says “in His NAME shall the Gentiles trust [ἐλπιοῦσιν]!” Matthew 12:21 lifts the EXACT Septuagint line word-for-word—declaring that the Person and Name of Jesus Christ IS the living Torah in whom the nations put their hope!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa42_servant_mt_lxx"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "in his name shall the Gentiles trust",
+          "greek": "ἐπὶ τῷ ὀνόματι αὐτοῦ ἔθνη ἐλπιοῦσιν",
+          "tag": "LXX ⇄ MT",
+          "tip": "Quoted verbatim in Matthew 12:21! MT reads 'the coastlands wait for His law (Torah).'"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Thus saith the Lord God, who made the heaven, and established it; who settled the earth, and the things in it, and gives breath to the people on it, and spirit to them that tread on it:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "I the Lord God have called thee in righteousness, and will hold thine hand, and will strengthen thee: and I have given thee for the covenant of a race, for a light of the Gentiles;",
+      "highlights": [
+        {
+          "phrase": "and I have given thee for the covenant of a race, for a light of the Gentiles;",
+          "type": "lxx_bridge",
+          "preview": "COVENANT OF THE PEOPLE & LIGHT OF THE GENTILES (vv. 6–7) → Quoted by Simeon holding baby Jesus (Luke 2:32), Jesus at Nazareth (Luke 4:18), and Paul’s commission (Acts 26:18)!",
+          "hebrew": "וְאֶתֶּנְךָ לִבְרִית עָם לְאוֹר גּוֹיִם לִפְקֹחַ עֵינַיִם עִוְרוֹת לְהוֹצִיא מִמַּסְגֵּר אַסִּיר (“and I will give You as a covenant for the people, a light for the nations, to open the eyes that are blind, to bring out the prisoners from the dungeon”)",
+          "lxx_greek": "καὶ ἔδωκά σε εἰς διαθήκην γένους, εἰς φῶς ἐθνῶν, ἀνοῖξαι ὀφθαλμοὺς τυφλῶν, ἐξαγαγεῖν ἐκ δεσμῶν πεπεδημένους (“and I have given You for a covenant of a race, for a light of the Gentiles, to open eyes of the blind, to bring out from bonds those bound in prison”)",
+          "nt_key": "Luke 2:32; Luke 4:18; Acts 13:47; Acts 26:18; Hebrews 9:15",
+          "note": "Notice the breathtaking grammar: the Servant does not merely *deliver* a covenant—He Himself IS GIVEN AS THE COVENANT (εἰς διαθήκην, Anchor B!) for Israel (“the people/race”) AND as the Light of the Gentiles (φῶς ἐθνῶν, Luke 2:32), liberating both blind eyes and prisoners locked in spiritual and literal dungeons (Luke 4:18; Acts 26:18)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa42_servant_mt_lxx"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "for the covenant of a race, for a light of the Gentiles",
+          "greek": "εἰς διαθήκην γένους, εἰς φῶς ἐθνῶν",
+          "tag": "NT Link",
+          "tip": "The Servant Himself is given as the Covenant (diathēkē) for Israel and the Light of the Gentiles (Luke 2:32; Acts 13:47)."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "to open the eyes of the blind, to bring the bound and them that sit in darkness out of bonds and the prison-house.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "I am the Lord God: that is my name: I will not give my glory to another, nor my praises to graven images.",
+      "highlights": [
+        {
+          "phrase": "I am the Lord God: that is my name: I will not give my glory to another, nor my praises to graven images.",
+          "type": "legal_covenant",
+          "preview": "“I WILL NOT GIVE MY GLORY TO ANOTHER” → Directly paired with John 17:5 (“glorify Thou Me with the glory which I had with Thee before the world was”)—proving the Son shares YHWH’s own divine essence!",
+          "hebrew": "אֲנִי יְהוָה הוּא שְׁמִי וּכְבוֹדִי לְאַחֵר לֹא־אֶתֵּן (“I am YHWH; that is My name; My glory I will not give to another”)",
+          "lxx_greek": "ἐγὼ κύριος ὁ θεός, τοῦτό μού ἐστιν τὸ ὄνομα· τὴν δόξαν μου ἑτέρῳ οὐ δώσω (“I am the Lord God; this is My name; My glory I will not give to another”)",
+          "nt_key": "John 17:5; John 12:41; Philippians 2:9–11; Hebrews 1:3",
+          "note": "YHWH swears He NEVER shares His divine glory with any rival creature or idol—yet John 12:41 says Isaiah “saw HIS [Jesus’] glory” and Jesus prays in John 17:5 to share the Father’s eternal glory, because the Son is not “another” god outside YHWH, but one with the Father!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Behold, the ancient things have come to pass, and [so will] the new things which I tell you: yea, before I tell [them] they are made known to you.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Sing a new hymn to the Lord: ye [who are] his dominion, glorify his name from the end of the earth: ye that go down to the sea, and sail upon it; the islands, and they that dwell in them.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Sing a new hymn to the Lord",
+          "greek": "Ὑμνήσατε τῷ κυρίῳ ὕμνον καινόν",
+          "tag": "NT Link",
+          "tip": "Echoed directly in Revelation 5:9 & 14:3 — the 'new song' of the redeemed from every nation, tribe, and island!"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Rejoice, thou wilderness, and the villages thereof, the hamlets, and the dwellers in Kedar: the inhabitants of the rock shall rejoice, they shall shout from the top of the mountains.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "They shall give glory to God, [and] shall proclaim his praises in the islands.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The Lord God of hosts shall go forth, and crush the war: he shall stir up jealousy, and shall shout mightily against his enemies.",
+      "highlights": [
+        {
+          "phrase": "The Lord God of hosts shall go forth, and crush the war: he shall stir up jealousy, and shall shout mightily against his enemies.",
+          "type": "typology_clock",
+          "preview": "FROM SILENT PATIENCE (v. 14) TO DIVINE WARRIOR → After holding His peace “like a travailing woman” (v. 14), the Lord rises as Warrior to crush war itself and lead the blind home (v. 16)!",
+          "hebrew": "יְהוָה כַּגִּבּוֹר יֵצֵא כְּאִישׁ מִלְחָמוֹת יָעִיר קִנְאָה ... v. 14: הֶחֱשֵׁיתִי מֵעוֹלָם (“YHWH goes out like a mighty man, like a man of war He stirs up His zeal” ... v. 14: “For a long time I have held My peace”)",
+          "lxx_greek": "κύριος ὁ θεὸς τῶν δυνάμεων ἐξελεύσεται καὶ συντρίψει πόλεμον, ἐπεγερεῖ ζῆλον καὶ βοήσεται ἐπὶ τοὺς ἐχθροὺς αὐτοῦ μετὰ ἰσχύος (“The Lord God of hosts shall go forth and crush war; He shall stir up jealousy and shout against His enemies with might”)",
+          "nt_key": "Revelation 19:11–16; Isaiah 59:17; Isaiah 63:1–6; 2 Peter 3:9–10",
+          "note": "Compare the Servant’s gentle First Coming (vv. 2–3 “shall not cry nor break a bruised reed”) with the Warrior’s fiery Second Coming right here in vv. 13–15: after long silent patience (v. 14), the Lord of hosts marches out to “crush war” itself (LXX συντρίψει πόλεμον!) and lay waste proud obstacles before guiding the blind into light (v. 16)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "I have been silent: shall I also always be silent and forbear? I have endured like a travailing [woman]: I will [now] amaze and wither at once.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "I will make desolate mountains and hills, and will dry up all their grass; and I will make the rivers islands, and dry up the pools.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And I will bring the blind by a way that they knew not, and I will cause them to tread paths which they have not known: I will turn darkness into light for them, and crooked things into straight. These things will I do, and will not forsake them.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But they are turned back: be ye utterly ashamed that trust in graven [images], who say to the molten [images], Ye are our gods.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Hear, ye deaf, and look up, ye blind, to see.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And who is blind, but my servants? and deaf, but they that rule over them? yea, the servants of God have been made blind.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Ye have often seen, and have not taken heed; [your] ears have been opened, and ye have not heard.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "The Lord God has taken counsel that he might be justified, and might magnify [his] praise.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And I beheld, and the people were spoiled and plundered: for [there is] a snare in the secret chambers everywhere, and in the houses also, where they have hidden them: they became a spoil, and there was no one that delivered the prey, and there was none who said, Restore.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Who [is there] among you that will give ear to these things? hearken ye to the things which are coming to pass.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "For what did he give Jacob up to spoil, and Israel to them that plundered him? Did not God [do it] against whom they sinned? [and] they would not walk in his ways, nor hearken to his law.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "So he brought upon them the fury of his wrath; and the war, and those that burnt round about them, prevailed against them; yet no one of them knew [it], neither did they lay [it] to heart.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 42,
+  "lxx_structural_note": "MT 42 = LXX 42 (exact 25-verse alignment). Two blockbuster Septuagint features stand out: (1) In v. 1, LXX adds the names “Jacob” and “Israel” (“Jacob is My servant... Israel is My chosen”), revealing how the Servant embodies faithful Israel; and (2) in v. 4, Matthew 12:21 quotes LXX’s exact wording “and in His NAME shall the Gentiles trust” (καὶ ἐπὶ τῷ ὀνόματι αὐτοῦ ἔθνη ἐλπιοῦσιν), where MT reads “the coastlands wait for His law [Torah]”!",
+  "exhibits": [
+    {
+      "id": "isa42_servant_mt_lxx",
+      "type": "table",
+      "title": "Isaiah 42:1–7 — First Servant Song (MT vs. LXX → Gospels)",
+      "subtitle": "How the First Servant Song unlocks Matthew 12:18–21, Luke 2:32, and Luke 4:18.",
+      "verses": [
+        1,
+        4,
+        6
+      ],
+      "columns": [
+        "Isaiah 42 Verse",
+        "MT Hebrew vs. LXX Greek",
+        "New Testament Fulfillment"
+      ],
+      "rows": [
+        [
+          "v. 1: Chosen Servant + Spirit upon Him",
+          "LXX adds “Jacob / Israel” (Christ embodies faithful Israel)",
+          "Matt 3:16–17 (Baptism); Matt 12:18"
+        ],
+        [
+          "vv. 2–3: Quiet ministry; bruised reed not broken",
+          "Gentle First Coming vs. Warrior Second Coming (v. 13)",
+          "Matt 12:19–20"
+        ],
+        [
+          "v. 4: Gentiles trust in His Name",
+          "MT “coastlands wait for His law” → LXX “in His NAME Gentiles trust”",
+          "Matt 12:21 (verbatim LXX!)"
+        ],
+        [
+          "vv. 6–7: Covenant of people, light of Gentiles, blind eyes",
+          "εἰς διαθήκην γένους, εἰς φῶς ἐθνῶν",
+          "Luke 2:32 (Simeon); Luke 4:18 (Nazareth); Acts 26:18"
+        ]
+      ]
+    }
+  ]
+}

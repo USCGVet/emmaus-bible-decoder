@@ -1,0 +1,261 @@
+{
+  "book": "Isaiah",
+  "chapter": 63,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Blood-Stained Warrior From Bozrah/Edom (Rev 19:13–15!), the Day of Vengeance Left Unread at Nazareth (v. 4), “Himself Saved Them” (LXX v. 9), Grieving the Holy Spirit (v. 10 → Eph 4:30) & Gentiles Crying “Thou Art Our Father!” (vv. 16, 19): Isaiah 63 opens with the most electrifying Second-Coming combat scene in the Old Testament—a lone Warrior striding up from Edom/Bozrah in crimson-splattered robes from treading the winepress of the nations alone because “the day of recompence has come” (vv. 1–6 → directly fulfilling the unread second half of Isaiah 61:2 and quoted straight into Revelation 19:13–15!). Then Israel’s great prayer of repentance begins: recalling how God Himself—not a mere angel (LXX v. 9!)—saved them at the Red Sea, confessing how rebellion grieved His Holy Spirit (v. 10 → Eph 4:30!), pleading “Thou art our Father, though Abraham knew us not” (v. 16 → Gentile adoption!), and crying out in LXX v. 19 (= MT 64:1) for God to tear open the heavens!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Who is this that is come from Edom, [with] red garments from Bosor? thus fair in his apparel, with mighty strength? I speak of righteousness and saving judgment.",
+      "highlights": [
+        {
+          "phrase": "Who is this that is come from Edom, [with] red garments from Bosor? thus fair in his apparel, with mighty strength? I speak of righteousness and saving judgment.",
+          "type": "lxx_bridge",
+          "preview": "THE CRIMSON-ROBED WARRIOR OF REVELATION 19:13–15! → Striding from Edom/Bozrah (modern southern Jordan / Petra region, Mic 2:12!) treading the winepress of God’s wrath alone (vv. 1–6)!",
+          "hebrew": "מִי־זֶה בָּא מֵאֱדוֹם חֲמוּץ בְּגָדִים מִבָּצְרָה זֶה הָדוּר בִּלְבוּשׁוֹ צֹעֶה בְּרֹב כֹּחוֹ אֲנִי מְדַבֵּר בִּצְדָקָה רַב לְהוֹשִׁיעַ (“Who is this who comes from Edom, in crimsoned garments from Bozrah, He who is splendid in His apparel, marching in the greatness of His strength? ‘It is I, speaking in righteousness, mighty to save’”)",
+          "lxx_greek": "Τίς οὗτος ὁ παραγινόμενος ἐξ Εδωμ, ἐρύθημα ἱματίων ἐκ Βοσορ, οὕτως ὡραῖος ἐν στολῇ, βίᾳ μετὰ ἰσχύος; ἐγὼ διαλέγομαι δικαιοσύνην καὶ κρίσιν σωτηρίου (“Who is this coming from Edom, crimson of garments from Bosor, so splendid in apparel, with mighty strength? ‘I speak righteousness and saving judgment’”)",
+          "nt_key": "Revelation 19:13–15; Revelation 14:19–20; Isaiah 34:5–6; Micah 2:12; Job 40:9–14",
+          "note": "Look at the wordplay in Hebrew! Edom (אֱדוֹם) means “Red,” Bozrah (בָּצְרָה) sounds like “grape-vintage,” and His garments aren’t stained with His own cross-blood here—v. 3 explicitly explains it is the lifeblood of hostile nations crushed in the winepress of His wrath! John lifts this exact scene verbatim into Revelation 19:13–15 (“clothed with a vesture dipped in blood... and He treadeth the winepress of the fierceness and wrath of Almighty God”)—matching God’s challenge to Job in Job 40:9–14 that ONLY God’s own right arm can tread down the proud!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa63_bozrah_spirit"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "from Edom, [with] red garments from Bosor",
+          "greek": "ἐξ Εδωμ, ἐρύθημα ἱματίων ἐκ Βοσορ",
+          "tag": "NT Link",
+          "tip": "Direct source of the blood-dipped robe & winepress of Revelation 19:13–15! Edom ('Red') and Bozrah ('vintage') carry a solemn Hebrew wordplay."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Wherefore are thy garments red, and thy raiment as [if fresh] from a trodden wine-press?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "I am full of trodden [grape], and of the nations there is not a man with me; and I trampled them in my fury, and dashed them to pieces as earth, and brought down their blood to the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For the day of recompence has come upon them, and the year of redemption is at hand.",
+      "highlights": [
+        {
+          "phrase": "For the day of recompence has come upon them, and the year of redemption is at hand.",
+          "type": "typology_clock",
+          "preview": "THE EXACT UNREAD CLAUSE OF ISAIAH 61:2 FINALLY FULFILLED! → At Nazareth (Luke 4:19) Jesus stopped before “the day of recompence/vengeance”; here at Bozrah the clock finally strikes that Day!",
+          "hebrew": "כִּי יוֹם נָקָם בְּלִבִּי וּשְׁנַת גְּאוּלַי בָּאָה (“For the day of vengeance was in My heart, and the year of My redeemed has come”)",
+          "lxx_greek": "ἡμέρα γὰρ ἀνταποδόσεως ἐπῆλθεν αὐτοῖς, καὶ ἐνιαυτὸς λυτρώσεως πάρεστιν (“For the day of recompense has come upon them, and the year of redemption is present”)",
+          "nt_key": "Isaiah 61:2; Luke 4:19–21; Luke 21:22; Revelation 19:15; Job 40:11–14",
+          "note": "Check the exact identical Greek phrase across both chapters! Isaiah 61:2 LXX says ἡμέραν ἀνταποδόσεως (“the day of recompense”)—the exact clause Jesus refused to read in Nazareth! Here in Isaiah 63:4 LXX, the exact same phrase returns: ἡμέρα γὰρ ἀνταποδόσεως ἐπῆλθεν αὐτοῖς (“For the day of recompense has come upon them”)—paired simultaneously with “the year of redemption” (ἐνιαυτὸς λυτρώσεως) for Israel’s remnant!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa63_bozrah_spirit"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And I looked, and there was no helper; and I observed, and none upheld: therefore my arm delivered them, and mine anger drew nigh.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And I trampled them in mine anger, and brought down their blood to the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "I remembered the mercy of the Lord, the praises of the Lord in all things wherein he recompenses us. The Lord is a good judge to the house of Israel; he deals with us according to his mercy, and according to the abundance of his righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And he said, Is it not my people? the children surely will not be rebellious: and he became to them deliverance",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "out of all their affliction: not an ambassador, nor a messenger, but himself saved them, because he loved them and spared them: he himself redeemed them, and took them up, and lifted them up all the days of old.",
+      "highlights": [
+        {
+          "phrase": "not an ambassador, nor a messenger, but himself saved them, because he loved them and spared them: he himself redeemed them,",
+          "type": "lxx_bridge",
+          "preview": "BREATHTAKING LXX INCARNATION WITNESS! → MT: “the angel of His presence saved them”; LXX: “not an ambassador, nor an angel/messenger, but HIMSELF saved them”!",
+          "hebrew": "בְּכָל־צָרָתָם לֹא צָר וּמַלְאַךְ פָּנָיו הוֹשִׁיעָם בְּאַהֲבָתוֹ וּבְחֶמְלָתוֹ הוּא גְאָלָם (“In all their affliction He was afflicted, and the Angel of His Presence saved them; in His love and in His pity He redeemed them”)",
+          "lxx_greek": "οὐ πρέσβυς οὐδὲ ἄγγελος, ἀλλ᾽ αὐτὸς ἔσωσεν αὐτοὺς διὰ τὸ ἀγαπᾶν αὐτοὺς καὶ φείδεσθαι αὐτῶν· αὐτὸς ἐλυτρώσατο αὐτοὺς (“Not an ambassador nor an angel, but Himself saved them because He loved them and spared them; He Himself redeemed them”)",
+          "nt_key": "Exodus 23:20–21; John 1:14; Hebrews 1:1–4; Hebrews 2:14–16",
+          "note": "Put MT and LXX side by side—together they solve the entire mystery of the “Angel of the Lord”! MT calls Israel’s Rescuer “the Angel/Messenger of His Presence” (מַלְאַךְ פָּנָיו); LXX prevents anyone from mistaking Him for a mere created angel by rendering “Not an ambassador nor a messenger, but HIMSELF saved them”—because the Angel of YHWH’s Face IS the pre-incarnate Son, YHWH Himself stepping personally into Israel’s affliction!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa63_bozrah_spirit"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "not an ambassador, nor a messenger, but himself saved them",
+          "greek": "οὐ πρέσβυς οὐδὲ ἄγγελος, ἀλλ᾽ αὐτὸς ἔσωσεν αὐτοὺς",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'the Angel of His Presence saved them'; LXX guards against reducing Him to a created angel — YHWH Himself saved Israel!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "But they disobeyed, and provoked his Holy Spirit: so he turned to be an enemy, he himself contended against them.",
+      "highlights": [
+        {
+          "phrase": "But they disobeyed, and provoked his Holy Spirit: so he turned to be an enemy, he himself contended against them.",
+          "type": "lxx_bridge",
+          "preview": "DIRECT OT SOURCE OF EPHESIANS 4:30! → “And grieve not the Holy Spirit of God” — proves the Holy Spirit is a living Person who can be grieved, not an impersonal force (Acts 7:51)!",
+          "hebrew": "וְהֵמָּה מָרוּ וְעִצְּבוּ אֶת־רוּחַ קָדְשׁוֹ וַיֵּהָפֵךְ לָהֶם לְאוֹיֵב הוּא נִלְחַם־בָּם (“But they rebelled and grieved His Holy Spirit; therefore He turned to be their enemy, and Himself fought against them”)",
+          "lxx_greek": "αὐτοὶ δὲ ἠπείθησαν καὶ παρώξυναν τὸ πνεῦμα τὸ ἅγιον αὐτοῦ· καὶ ἐστράφη αὐτοῖς εἰς ἔχθραν, καὶ αὐτὸς ἐπολέμησεν αὐτούς (“But they disobeyed and provoked His Holy Spirit; and He turned to enmity against them, and He Himself warred against them”)",
+          "nt_key": "Ephesians 4:30; Acts 7:51; Psalm 78:40; Hebrews 3:7–11",
+          "note": "Your note nails Paul’s exact echo! Isaiah 63:10–11 is one of only three places in the entire Old Testament to use the exact title “His Holy Spirit” (רוּחַ קָדְשׁוֹ / τὸ πνεῦμα τὸ ἅγιον αὐτοῦ, alongside Ps 51:11)—and Paul lifts the Hebrew verb עִצְּבוּ (“grieved”) straight into Ephesians 4:30 (“And grieve not the Holy Spirit of God, whereby ye are sealed unto the day of redemption”—echoing v. 4’s redemption too)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa63_bozrah_spirit"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Then he remembered the ancient days, [saying], Where is he that brought up from the sea the shepherd of the sheep? where is he that put his Holy Spirit in them?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "who led Moses with his right hand, the arm of his glory? he forced the water [to separate] from before him, to make himself an everlasting name.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "He led them through the deep, as a horse through the wilderness, and they fainted not,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "and as cattle through a plain: the Spirit came down from the Lord, and guided them: thus thou leddest thy people, to make thyself a glorious name.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Turn from heaven, and look from thy holy habitation and [from] thy glory: where is thy zeal and thy strength? where is the abundance of thy mercy and of thy compassions, that thou hast withholden thyself from us?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For thou art our Father; for [though] Abraham knew us not, and Israel did not acknowledge us, yet do thou, O Lord, our Father, deliver us: thy name has been upon us from the beginning.",
+      "highlights": [
+        {
+          "phrase": "For thou art our Father; for [though] Abraham knew us not, and Israel did not acknowledge us, yet do thou, O Lord, our Father, deliver us: thy name has been upon us from the beginning.",
+          "type": "legal_covenant",
+          "preview": "ADOPTION BEYOND ABRAHAM’S BLOODLINE (vv. 16 & 19) → Even where physical Abraham & Jacob do not acknowledge us, believers—including grafted-in Gentiles!—cry “Abba, Father!” (Rom 8:15; Gal 3:29; Eph 2:12–19)!",
+          "hebrew": "כִּי־אַתָּה אָבִינוּ כִּי אַבְרָהָם לֹא יְדָעָנוּ וְיִשְׂרָאֵל לֹא יַכִּירָנוּ אַתָּה יְהוָה אָבִינוּ גֹּאֲלֵנוּ מֵעוֹלָם שְׁמֶךָ (“For You are our Father, though Abraham does not know us, and Israel does not acknowledge us; You, O YHWH, are our Father, our Redeemer from of old is Your name”)",
+          "lxx_greek": "σὺ γὰρ εἶ πατὴρ ἡμῶν, ὅτι Αβρααμ οὐκ ἔγνω ἡμᾶς, καὶ Ισραηλ οὐκ ἐπέγνω ἡμᾶς· ἀλλὰ σύ, κύριε, πατὴρ ἡμῶν, ῥῦσαι ἡμᾶς, ἀπ᾽ ἀρχῆς τὸ ὄνομά σου ἐφ᾽ ἡμᾶς ἐστιν (“For You are our Father, because Abraham did not know us, and Israel did not acknowledge us; yet You, O Lord, our Father, deliver us; from the beginning Your name has been upon us”)",
+          "nt_key": "Romans 8:15; Galatians 3:26–29; Ephesians 2:12–19; Matthew 3:9; Matthew 6:9",
+          "note": "Read v. 16 together with v. 19 (“as those over whom Thou didst not rule, and Thy name was not called upon us”)! Historically, exiled Israel cries out when even the patriarchs seem distant—AND prophetically, as your notes spotlight, this becomes the exact cry of Gentile believers in Christ: physical Abraham and Israel never knew us, yet God Himself is our Father and Redeemer!",
+          "confidence": "working",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa63_bozrah_spirit"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "Why hast thou caused us to err, O Lord, from thy way? [and] hast hardened our hearts, that we should not fear thee? Return for thy servants' sake, for the sake of the tribes of thine inheritance,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "that we may inherit a small part of thy holy mountain.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "We are become as at the beginning, when thou didst not rule over us, and thy name was not called upon us. If thou wouldest open the heaven, trembling will take hold upon the mountains from thee, and they shall melt,",
+      "highlights": [
+        {
+          "phrase": "If thou wouldest open the heaven, trembling will take hold upon the mountains from thee, and they shall melt,",
+          "type": "lxx_bridge",
+          "preview": "MT ISAIAH 64:1 MERGED INTO LXX 63:19! → “Oh that Thou wouldest REND THE HEAVENS and come down!” — Answered at Jesus’ Baptism (Mark 1:10 σχιζομένους τοὺς οὐρανούς) & the Second Coming!",
+          "hebrew": "לוּא־קָרַעְתָּ שָׁמַיִם יָרַדְתָּ מִפָּנֶיךָ הָרִים נָזֹלּוּ (“Oh that You would rend [qara] the heavens and come down, that the mountains might quake at Your presence!” — MT 64:1)",
+          "lxx_greek": "ἐὰν ἀνοίξῃς τὸν οὐρανόν, τρόμος λήμψεται ἀπὸ σοῦ ὄρη, καὶ τακήσονται (“If You open the heaven, trembling shall seize the mountains from You, and they shall melt”)",
+          "nt_key": "Mark 1:10; Revelation 19:11; Psalm 18:9; Micah 1:3–4",
+          "note": "Watch the chapter boundary! In MT/KJV this cry is Isaiah 64:1; in Brenton LXX it closes Isaiah 63:19 (shifting all of LXX Isaiah 64 by -1 verse). And look at Mark’s Gospel: when Jesus rises from the Jordan, Mark 1:10 deliberately chooses the violent verb σχιζομένους (“being torn/rent apart,” matching MT’s קָרַעְתָּ “rend the heavens!” rather than Luke’s gentler “opened”)—declaring that Isaiah’s centuries-old cry for God to rip open the sky and come down was answered when the Son stepped into the Jordan, and will be answered in full glory at Revelation 19:11!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa63_bozrah_spirit"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "If thou wouldest open the heaven",
+          "greek": "ἐὰν ἀνοίξῃς τὸν οὐρανόν",
+          "tag": "LXX ⇄ MT",
+          "tip": "This clause is Isaiah 64:1 in MT/KJV ('Oh that thou wouldest rend the heavens'), echoed violently in Mark 1:10 at Jesus' baptism — shifting LXX Isaiah 64 by -1 verse!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 63,
+  "lxx_structural_note": "MT 63 = LXX 63 (19 verses), EXCEPT look at the very end of v. 19! Brenton LXX attaches MT 64:1 (“Oh that thou wouldest rend the heavens...”) straight onto the end of Isaiah 63:19 (“If thou wouldest open the heaven, trembling will take hold upon the mountains from thee, and they shall melt”), shifting all of LXX Isaiah 64 by -1 verse relative to MT/KJV! Also note LXX’s breathtaking Christological reading in v. 9: “not an ambassador, nor a messenger, but Himself saved them” (MT: “the angel of His presence saved them”)!",
+  "exhibits": [
+    {
+      "id": "isa63_bozrah_spirit",
+      "type": "table",
+      "title": "Isaiah 63 — Bozrah’s Warrior, the Grieved Spirit & Torn Heavens",
+      "subtitle": "How Isaiah 63 links the unread Day of Vengeance (Isa 61:2), Revelation 19, Ephesians 4:30, and Mark 1:10.",
+      "verses": [
+        1,
+        4,
+        9,
+        10,
+        16,
+        19
+      ],
+      "columns": [
+        "Isaiah 63 Verse",
+        "Key Textual Anchor",
+        "New Testament Fulfillment"
+      ],
+      "rows": [
+        [
+          "vv. 1–6",
+          "Blood-stained Warrior treading winepress alone; “day of recompence” arrives",
+          "Fulfills unread half of Isa 61:2; Revelation 19:13–15 & Job 40:9–14"
+        ],
+        [
+          "v. 9",
+          "LXX: “Not an angel, but Himself saved them” (MT: Angel of His Presence)",
+          "Pre-incarnate Christ saving Israel personally (John 1:14; Heb 1–2)"
+        ],
+        [
+          "v. 10",
+          "Rebelling against & grieving “His Holy Spirit”",
+          "Direct OT source of Ephesians 4:30 (“grieve not the Holy Spirit of God”)"
+        ],
+        [
+          "vv. 16, 19a",
+          "“Thou art our Father, though Abraham knew us not”",
+          "Grafted-in Gentiles & repentant remnant crying “Abba, Father” (Rom 8:15)"
+        ],
+        [
+          "v. 19b [= MT 64:1]",
+          "“Oh that Thou wouldest rend/open the heavens and come down!”",
+          "Heavens torn apart at Jesus’ baptism (Mark 1:10) & Second Coming (Rev 19:11)"
+        ]
+      ]
+    }
+  ]
+}

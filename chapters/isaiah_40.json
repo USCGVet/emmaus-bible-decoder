@@ -1,0 +1,330 @@
+{
+  "book": "Isaiah",
+  "chapter": 40,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Opening Overture of Isaiah’s “Fifth Gospel” — Comfort for Jerusalem, John the Baptist’s Wilderness Highway (All 4 Gospels), Eternal Word (1 Pet 1:24–25), “Behold Your God!” & Paul’s “Mind of the Lord” (Rom 11:34): Opening the great Consolation Book (Isa 40–66), God proclaims Jerusalem’s double chastisement finished (vv. 1–2), sends the forerunner crying in the wilderness so “all flesh shall see the salvation of God” (vv. 3–5 → Luke 3:4–6 LXX), contrasts withering human flesh with God’s eternal Word (vv. 6–8 → 1 Pet 1:24–25), heralds “Behold your God!” as the Good Shepherd (vv. 9–11), and asks “Who has known the mind of the Lord?” (v. 13 → verbatim Rom 11:34 & 1 Cor 2:16)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Comfort ye, comfort ye my people, saith God.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Speak, ye priests, to the heart of Jerusalem; comfort her, for her humiliation is accomplished, her sin is put away: for she has received of the Lord's hand double [the amount of] her sins.",
+      "highlights": [
+        {
+          "phrase": "her humiliation is accomplished, her sin is put away: for she has received of the Lord's hand double [the amount of] her sins.",
+          "type": "legal_covenant",
+          "preview": "JERUSALEM’S DOUBLE PENALTY PAID IN FULL → Reverses Jeremiah 16:18 (“recompense double”) and contrasts with Babylon’s unpardoned double cup in Revelation 18:6!",
+          "hebrew": "כִּי מָלְאָה צְבָאָהּ כִּי נִרְצָה עֲוֺנָהּ כִּי לָקְחָה מִיַּד יְהוָה כִּפְלַיִם בְּכָל־חַטֹּאתֶיהָ (“that her warfare/hard service is ended, that her iniquity is pardoned, that she has received from YHWH’s hand double for all her sins”)",
+          "lxx_greek": "ὅτι ἐπλήσθη ἡ ταπείνωσις αὐτῆς, λέλυται αὐτῆς ἡ ἁμαρτία, ὅτι ἐδέξατο ἐκ χειρὸς κυρίου διπλᾶ τὰ ἁμαρτήματα αὐτῆς (“for her humiliation is fulfilled, her sin is loosed/forgiven, for she has received from the Lord’s hand double for her sins”)",
+          "nt_key": "Jeremiah 16:18; Revelation 18:6; Romans 11:26–27; Luke 2:25",
+          "note": "Isaiah 40–66 opens with a courtroom acquittal—the exact “Consolation of Israel” devout Simeon awaited in Luke 2:25 (παράκλησιν, from v. 1 Παρακαλεῖτε!). Unlike Babylon—which receives unpardoned double wrath in Revelation 18:6—disciplined Jerusalem’s double recompense (Jer 16:18) ends in forgiveness (“her sin is loosed,” λέλυται), launching the entire 27-chapter Messianic consolation spine!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa40_nt_quotes"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "her humiliation is accomplished",
+          "greek": "ἐπλήσθη ἡ ταπείνωσις αὐτῆς",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'her hard service/warfare (tsava) is completed'; LXX interprets it as 'her humiliation is fulfilled' and 'her sin is loosed.'"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "The voice of one crying in the wilderness, Prepare ye the way of the Lord, make straight the paths of our God.",
+      "highlights": [
+        {
+          "phrase": "The voice of one crying in the wilderness, Prepare ye the way of the Lord, make straight the paths of our God.",
+          "type": "lxx_bridge",
+          "preview": "QUOTED IN ALL FOUR GOSPELS FOR JOHN THE BAPTIST + LXX v. 5 “SALVATION OF GOD” (LUKE 3:4–6)! → Proves Jesus arriving on John’s prepared highway IS YHWH Himself returning to Zion!",
+          "hebrew": "קוֹל קוֹרֵא בַּמִּדְבָּר פַּנּוּ דֶּרֶךְ יְהוָה יַשְּׁרוּ בָּעֲרָבָה מְסִלָּה לֵאלֹהֵינוּ (“A voice crying: ‘In the wilderness prepare the way of YHWH; make straight in the desert a highway for our God’”)",
+          "lxx_greek": "Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ Ἑτοιμάσατε τὴν ὁδὸν κυρίου, εὐθείας ποιεῖτε τὰς τρίβους τοῦ θεοῦ ἡμῶν · v. 5: καὶ ὄψεται πᾶσα σὰρξ τὸ σωτήριον τοῦ θεοῦ (“A voice of one crying in the wilderness, ‘Prepare the way of the Lord, make straight the paths of our God’” · v. 5: “and all flesh shall see the salvation of God”)",
+          "nt_key": "Matthew 3:3; Mark 1:3; Luke 3:4–6; John 1:23",
+          "note": "Watch TWO earth-shattering Septuagint proofs: (1) All four Gospels follow LXX’s punctuation placing “in the wilderness” with the crying voice (John the Baptist) and apply YHWH’s own divine Name (“way of YHWH / our God”) directly to JESUS walking toward the Jordan! (2) Luke 3:6 extends the quote straight through LXX v. 5—“and all flesh shall see the SALVATION OF GOD” (τὸ σωτήριον τοῦ θεοῦ)—a phrase present in LXX Isaiah 40:5 (and omitted in MT)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa40_nt_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Every valley shall be filled, and every mountain and hill shall be brought low: and all the crooked [ways] shall become straight, and the rough [places] plains.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the glory of the Lord shall appear, and all flesh shall see the salvation of God: for the Lord has spoken [it].",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the salvation of God",
+          "greek": "τὸ σωτήριον τοῦ θεοῦ",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX-only phrase quoted verbatim by Luke in Luke 3:6! MT stops at 'all flesh shall see it together.'"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "The voice of one saying, Cry; and I said, What shall I cry? All flesh is grass, and all the glory of man as the flower of grass.",
+      "highlights": [
+        {
+          "phrase": "All flesh is grass, and all the glory of man as the flower of grass.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX QUOTE IN 1 PETER 1:24–25 (vv. 6–8) → Peter explicitly identifies “the Word of our God that abides forever” (v. 8) as the Gospel preached to believers!",
+          "hebrew": "כָּל־הַבָּשָׂר חָצִיר וְכָל־חַסְדּוֹ כְּצִיץ הַשָּׂדֶה ... v. 8: וּדְבַר־אֱלֹהֵינוּ יָקוּם לְעוֹלָם (“All flesh is grass, and all its beauty/loyalty is like the flower of the field” ... v. 8: “but the word of our God will stand forever”)",
+          "lxx_greek": "Πᾶσα σὰρξ χόρτος, καὶ πᾶσα δόξα ἀνθρώπου ὡς ἄνθος χόρτου ... v. 8: τὸ δὲ ῥῆμα τοῦ θεοῦ ἡμῶν μένει εἰς τὸν αἰῶνα (“All flesh is grass, and all the glory of man as the flower of grass” ... v. 8: “but the word of our God abides forever”)",
+          "nt_key": "1 Peter 1:24–25; James 1:10–11; Matthew 24:35",
+          "note": "Notice how 1 Peter 1:24–25 follows LXX Isaiah 40:6–8 word for word—including LXX’s shorter v. 7 and “glory of man” (δόξα ἀνθρώπου vs. MT chesed) + “abides forever” (μένει εἰς τὸν αἰῶνα)—to anchor newborn believers in the imperishable Word of God while mortal empires fade like spring grass.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa40_nt_quotes"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "The grass withers, and the flower fades:",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "but the word of our God abides for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "O thou that bringest glad tidings to Zion, go up on the high mountain; lift up thy voice with strength, thou that bringest glad tidings to Jerusalem; lift it up, fear not; say unto the cities of Juda, Behold your God!",
+      "highlights": [
+        {
+          "phrase": "O thou that bringest glad tidings to Zion, go up on the high mountain; lift up thy voice with strength, thou that bringest glad tidings to Jerusalem; lift it up, fear not; say unto the cities of Juda, Behold your God!",
+          "type": "lxx_bridge",
+          "preview": "εὐαγγελιζόμενος (“GOSPEL-HERALD”): “BEHOLD YOUR GOD!” + GOOD SHEPHERD (v. 11) → Origin of NT euangelion (“Gospel”!) announcing YHWH Himself coming as Shepherd with His reward (Rev 22:12)!",
+          "hebrew": "עַל הַר־גָּבֹהַ עֲלִי־לָךְ מְבַשֶּׂרֶת צִיּוֹן ... אִמְרִי לְעָרֵי יְהוּדָה הִנֵּה אֱלֹהֵיכֶם (“Go up on a high mountain, O herald of good tidings to Zion ... say to the cities of Judah, ‘Behold your God!’”)",
+          "lxx_greek": "Ἐπ᾽ ὄρος ὑψηλὸν ἀνάβηθι, ὁ εὐαγγελιζόμενος Σιων ... εἴπατε ταῖς πόλεσιν Ιουδα Ἰδοὺ ὁ θεὸς ὑμῶν (“Go up on a high mountain, O you who preach the Gospel to Zion ... say to the cities of Judah, ‘Behold your God!’”)",
+          "nt_key": "Mark 1:1; John 10:11; Revelation 22:12; Isaiah 52:7; Acts 13:41",
+          "note": "Here is the exact Septuagint birthplace of the New Testament word “Gospel” (εὐαγγελίζομαι, “bring glad tidings”)! And WHAT is the content of the Gospel heralded to the cities of Judah? “BEHOLD YOUR GOD!”—who arrives with His reward (v. 10 → quoted verbatim by Jesus in Rev 22:12 “Behold, I come quickly; and My reward is with Me!”) and tenderly carries the lambs in His arms as the Good Shepherd (v. 11 → John 10:11)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa40_nt_quotes"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "bringest glad tidings",
+          "greek": "ὁ εὐαγγελιζόμενος",
+          "tag": "NT Link",
+          "tip": "Source of NT euangelion ('Gospel') — preaching the good news to Zion: 'Behold your God!'"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Behold the Lord! The Lord is coming with strength, and [his] arm is with power: behold, his reward is with him, and [his] work before him.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "He shall tend his flock as a shepherd, and he shall gather the lambs with his arm, and shall soothe them that are with young.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Who has measured the water in his hand, and the heaven with a span, and all the earth in a handful? Who has weighed the mountains in scales, and the forests in a balance?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Who has known the mind of the Lord? and who has been his counsellor, to instruct him?",
+      "highlights": [
+        {
+          "phrase": "Who has known the mind of the Lord? and who has been his counsellor, to instruct him?",
+          "type": "lxx_bridge",
+          "preview": "Τίς ἔγνω νοῦν κυρίου; (“WHO HAS KNOWN THE MIND OF THE LORD?”) → Quoted VERBATIM from LXX by Paul TWICE—closing Romans 11:34 AND climaxing 1 Cor 2:16 (“but we have the mind of Christ!”)!",
+          "hebrew": "מִי־תִכֵּן אֶת־רוּחַ יְהוָה וְאִישׁ עֲצָתוֹ יוֹדִיעֶנּוּ (“Who has measured/directed the Spirit of YHWH, or as His counselor has instructed Him?”)",
+          "lxx_greek": "τίς ἔγνω νοῦν κυρίου, καὶ τίς αὐτοῦ σύμβουλος ἐγένετο, ὃς συμβιβᾷ αὐτόν; (“Who has known the mind of the Lord, and who has become His counselor to instruct Him?”)",
+          "nt_key": "Romans 11:34; 1 Corinthians 2:16; Job 38:4",
+          "note": "Look at Paul’s unmistakable Septuagint fingerprint: Hebrew reads “measured the SPIRIT [ruach] of YHWH,” whereas LXX reads “known the MIND [νοῦν] of the Lord.” Paul quotes that EXACT LXX wording word-for-word at the doxology of Romans 11:34 (marveling at God’s plan to save both Gentiles and Israel!) AND in 1 Corinthians 2:16—where he boldly flips the rhetorical question: “For who hath known the mind of the Lord? ... But WE have the mind of CHRIST!”",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa40_nt_quotes"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the mind of the Lord",
+          "greek": "νοῦν κυρίου",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'Spirit (ruach) of YHWH'; LXX translates 'mind (nous) of the Lord' — quoted verbatim by Paul in Rom 11:34 and 1 Cor 2:16!"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Or with whom has he taken counsel, and he has instructed him? or who has taught him judgment, or who has taught him the way of understanding;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "since all the nations are counted as a drop from a bucket, and as the turning of a balance, [and] shall be counted as spittle?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Libanus is not enough to burn, nor all beasts enough for a whole-burnt offering:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "and all the nations are as nothing, and counted as nothing.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "To whom have ye compared the Lord? and with what likeness have ye compared him?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Has not the artificer made an image, or the goldsmith having melted gold, gilt it over, [and] made it a similitude?",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For the artificer chooses out a wood that will not rot, and will wisely enquire how he shall set up his image, and [that so] that it should not be moved.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Will ye not know? will ye not hear? has it not been told you of old? Have ye not known the foundations of the earth?",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "[It is] he that comprehends the circle of the earth, and the inhabitants in it are as grasshoppers; he that set up the heaven as a chamber, and stretched [it] out as a tent to dwell in:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the circle of the earth",
+          "greek": "τὸν γῦρον τῆς γῆς",
+          "tag": "Greek Nuance",
+          "tip": "Heb. chug ha-arets ('vault/circle/horizon of the earth') — stressing God enthroned effortlessly above the entire cosmos."
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "he that appoints princes to rule as nothing, and has made the earth as nothing.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "For they shall not plant, neither shall they sow, neither shall their root be fixed in the ground: he has blown upon them, and they are withered, and a storm shall carry them away like sticks.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Now then to whom have ye compared me, that I may be exalted? saith the Holy One.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Lift up your eyes on high, and see, who has displayed all these things? [even] he that brings forth his host by number: he shall call them all by name by [means of his] great glory, and by the power of his might: nothing has escaped thee.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For say not thou, O Jacob, and why hast thou spoken, Israel, [saying], My way is hid from God, and my God has taken away [my] judgment, and has departed?",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And now, hast thou not known? hast thou not heard? the eternal God, the God that formed the ends of the earth, shall not hunger, nor be weary, and there is no searching of his understanding.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "He gives strength to the hungry, and sorrow to them that are not suffering.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "For the young [men] shall hunger, and the youths shall be weary, and the choice [men] shall be powerless:",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "but they that wait on God shall renew [their] strength; they shall put forth new feathers like eagles; they shall run, and not be weary; they shall walk, and not hunger.",
+      "highlights": [
+        {
+          "phrase": "but they that wait on God shall renew [their] strength; they shall put forth new feathers like eagles; they shall run, and not be weary; they shall walk, and not hunger.",
+          "type": "typology_clock",
+          "preview": "“PUT FORTH NEW FEATHERS LIKE EAGLES” (πτεροφυήσουσιν ὡς ἀετοί) → Answers Jacob’s despair (v. 27 “My way is hid from God”) with resurrection-like renewal (cf. Ps 103:5; Rev 12:14)!",
+          "hebrew": "וְקוֹיֵ יְהוָה יַחֲלִיפוּ כֹחַ יַעֲלוּ אֵבֶר כַּנְּשָׁרִים (“But those who wait for YHWH shall exchange/renew their strength; they shall mount up with wings like eagles”)",
+          "lxx_greek": "οἱ δὲ ὑπομένοντες τὸν θεὸν ἀλλάξουσιν ἰσχύν, πτεροφυήσουσιν ὡς ἀετοί, δραμοῦνται καὶ οὐ κοπιάσουσιν (“But those who endure/wait on God shall exchange strength; they shall grow new feathers like eagles, run and not grow weary”)",
+          "nt_key": "Psalm 103:5; 2 Corinthians 4:16; Revelation 12:14; Hebrews 12:1",
+          "note": "Notice the verb ὑπομένοντες (“patiently enduring/waiting on God”) and ἀλλάξουσιν (“exchange” human weakness for divine strength—literally molting and sprouting fresh eagle wings, πτεροφυήσουσιν, echoing Exod 19:4 & Rev 12:14’s eagles’ wings carrying Israel to shelter!).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 40,
+  "lxx_structural_note": "MT 40 = LXX 40 (exact 31-verse alignment). Isaiah 40 is one of the highest-frequency Septuagint bridges in the entire New Testament: Luke 3:6 quotes LXX v. 5’s unique “salvation of God” (τὸ σωτήριον τοῦ θεοῦ, absent in MT), 1 Peter 1:24–25 quotes LXX vv. 6–8 verbatim, and Paul twice quotes LXX v. 13’s “mind of the Lord” (νοῦν κυρίου, where MT reads “Spirit of YHWH”) in Rom 11:34 and 1 Cor 2:16!",
+  "exhibits": [
+    {
+      "id": "isa40_nt_quotes",
+      "type": "table",
+      "title": "Isaiah 40 — Five Verbatim Septuagint Locks in the New Testament",
+      "subtitle": "How the opening chapter of Isaiah 40–66 proves the Apostles read and quoted the Greek Septuagint as Christological Scripture.",
+      "verses": [
+        2,
+        3,
+        6,
+        9,
+        13
+      ],
+      "columns": [
+        "Isaiah 40 (LXX)",
+        "Exact LXX Fingerprint",
+        "New Testament Citation"
+      ],
+      "rows": [
+        [
+          "vv. 3–5: Wilderness voice + “salvation of God”",
+          "Φωνὴ βοῶντος ἐν τῇ ἐρήμῳ + τὸ σωτήριον τοῦ θεοῦ (LXX-only!)",
+          "Matt 3:3; Mark 1:3; Luke 3:4–6 (verbatim!); John 1:23"
+        ],
+        [
+          "vv. 6–8: All flesh is grass; Word abides forever",
+          "πᾶσα δόξα ἀνθρώπου + τὸ δὲ ῥῆμα ... μένει εἰς τὸν αἰῶνα",
+          "1 Peter 1:24–25 (verbatim LXX!)"
+        ],
+        [
+          "v. 9: Gospel-herald “Behold your God!”",
+          "ὁ εὐαγγελιζόμενος Σιων",
+          "Mark 1:1; John 10:11 (v. 11 Good Shepherd); Rev 22:12 (v. 10 reward)"
+        ],
+        [
+          "v. 13: “Who has known the mind of the Lord?”",
+          "Τίς ἔγνω νοῦν κυρίου; (LXX “mind” vs. MT “Spirit”)",
+          "Romans 11:34 & 1 Corinthians 2:16 (verbatim LXX!)"
+        ]
+      ]
+    }
+  ]
+}

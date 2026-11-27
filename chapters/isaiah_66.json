@@ -1,0 +1,287 @@
+{
+  "book": "Isaiah",
+  "chapter": 66,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Grand Finale of Isaiah — Heaven Is My Throne (Acts 7:49!), the Man-Child & a Nation Born in One Day (vv. 7–8 → Rev 12:5 & Mic 5:3!), Coming in Flaming Fire (2 Thess 1:7–8), Gentile Priests, the New Heavens & Earth & the Undying Worm (Mark 9:44–48!): Answering Isaiah 64’s burnt temple, God declares “Heaven is My throne and earth My footstool”—valuing the trembling, contrite heart far above hypocritical stone altars (vv. 1–4 → quoted verbatim by Stephen in Acts 7:49–50!). Then, before travail-pain strikes, Zion delivers a Male Child (v. 7 → Revelation 12:5 & Micah 5:3!) and brings forth an entire nation in a single day (v. 8)! The Lord rides in with flaming fire and storm-chariots to judge all flesh (vv. 15–16 → 2 Thess 1:7–8!), dispatches escaped survivors to the farthest nations to gather Israel’s brethren as an offering and even appoints Gentile priests and Levites (vv. 18–21!), seals the New Heavens and New Earth (vv. 22–23), and closes the entire Book of Isaiah with the solemn eternal warning quoted three times by Jesus in Mark 9:44–48 (“their worm shall not die, and their fire shall not be quenched,” v. 24)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Thus saith the Lord, Heaven is my throne, and the earth is my footstool: what kind of a house will ye build me? and of what kind [is to be] the place of my rest?",
+      "highlights": [
+        {
+          "phrase": "Thus saith the Lord, Heaven is my throne, and the earth is my footstool: what kind of a house will ye build me? and of what kind [is to be] the place of my rest?",
+          "type": "lxx_bridge",
+          "preview": "QUOTED VERBATIM BY STEPHEN IN ACTS 7:49–50! → Answers Isaiah 64:10’s burnt temple: God cannot be trapped in stone walls; He looks to “the humble and meek, who trembles at My words” (v. 2)!",
+          "hebrew": "כֹּה אָמַר יְהוָה הַשָּׁמַיִם כִּסְאִי וְהָאָרֶץ הֲדֹם רַגְלָי אֵי־זֶה בַיִת אֲשֶׁר תִּבְנוּ־לִי וְאֵי־זֶה מָקוֹם מְנוּחָתִי (“Thus says YHWH: ‘Heaven is My throne, and the earth is My footstool; what is the house that you would build for Me, and what is the place of My rest?’”)",
+          "lxx_greek": "Οὕτως λέγει κύριος Ὁ οὐρανός μοι θρόνος, ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου· ποῖον οἶκον οἰκοδομήσετέ μοι; ἢ ποῖος τόπος τῆς καταπαύσεώς μου; (“Thus says the Lord: ‘Heaven is My throne, and the earth is a footstool for My feet; what sort of house will you build for Me? Or what sort of place of My rest?’”)",
+          "nt_key": "Acts 7:48–50; Matthew 5:34–35; John 4:21–24; Isaiah 57:15",
+          "note": "In Acts 7:48–50, Stephen was put on trial for supposedly speaking against “this holy place” (the Jerusalem Temple)—and he answered the Sanhedrin by quoting LXX Isaiah 66:1–2 verbatim! God’s warning in v. 3 is razor-sharp: without a broken, trembling heart (v. 2), even kosher sacrifices offered in a physical temple become as repulsive to God as offering a dog or swine’s blood!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa66_finale_map"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Heaven is my throne, and the earth is my footstool",
+          "greek": "Ὁ οὐρανός μοι θρόνος, ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου",
+          "tag": "NT Link",
+          "tip": "Quoted verbatim from LXX by Stephen before the Sanhedrin in Acts 7:49 — proving God dwells with the contrite heart (v. 2), not trapped in stone temples."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "For all these things are mine, saith the Lord: and to whom will I have respect, but to the humble and meek, and the [man] that trembles [at] my words?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "But the transgressor that sacrifices a calf to me, is as he that kills a dog; and he that offers fine flour, as [one that offers] swine's blood; he that gives frankincense for a memorial, is as a blasphemer. Yet they have chosen their own ways, and their soul has delighted in their abominations.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "I also will choose their mockeries, and will recompense their sins upon them; because I called them, and they did not hearken to me; I spoke, and they heard not: and they did evil before me, and chose the things wherein I delighted not.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Hear the words of the Lord, ye that tremble at his word; speak ye, our brethren, to them that hate you and abominate you, that the name of the Lord may be glorified, and may appear their joy; but they shall be ashamed.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "A voice of a cry from the city, a voice from the temple, a voice of the Lord rendering recompence to [his] adversaries.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Before she that travailed brought forth, before the travail-pain came on, she escaped [it] and brought forth a male.",
+      "highlights": [
+        {
+          "phrase": "Before she that travailed brought forth, before the travail-pain came on, she escaped [it] and brought forth a male.",
+          "type": "typology_clock",
+          "preview": "THE MAN-CHILD BORN BEFORE TRAVAIL (vv. 7–8) → Direct OT root of Revelation 12:5 (the Male Child = Christ!) & Micah 5:2–3 (“until she which travaileth hath brought forth”) — followed by a whole nation born in one day!",
+          "hebrew": "בְּטֶרֶם תָּחִיל יָלָדָה בְּטֶרֶם יָבוֹא חֵבֶל לָהּ וְהִמְלִיטָה זָכָר (“Before she was in labor she gave birth; before her pain came upon her she delivered a male child”)",
+          "lxx_greek": "πρὶν ἢ τὴν ὠδίνουσαν τεκεῖν, πρὶν ἐλθεῖν τὸν πόνον τῶν ὠδίνων, ἐξέφυγεν καὶ ἔτεκεν ἄρσεν (“Before she who was in labor gave birth, before the pain of labor pains came, she escaped and brought forth a male”)",
+          "nt_key": "Revelation 12:2–5; Micah 5:2–3; Galatians 4:26; Jeremiah 30:6–7",
+          "note": "Look at the two-stage miracle in vv. 7–8 that your notes connect straight to Revelation 12 and Micah 5:3! First (v. 7, SINGULAR!), Zion delivers “a male” (זָכָר / ἄρσεν — the exact Greek neuter ἄρσεν echoed in Revelation 12:5’s υἱὸν ἄρσεν, the Messiah!) BEFORE the great travail-pangs hit; THEN (v. 8, PLURAL!), “as soon as Zion travailed, she brought forth her children”—a whole nation born in a single day! Historically many saw a dramatic shadow in Israel’s sudden rebirth on May 14, 1948, yet the ultimate spiritual birth happens when the travailing remnant turns in faith to the Man-Child Messiah during the final birth-pangs (Micah 5:3; Zech 12:10; Rom 11:26)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa66_finale_map"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "brought forth a male.",
+          "greek": "ἔτεκεν ἄρσεν",
+          "tag": "NT Link",
+          "tip": "Exact Greek neuter arsen ('a male child') echoed in Revelation 12:5 (the Messiah born of Zion) and Micah 5:3!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Who has heard such a thing? and who has seen after this manner? Has the earth travailed in one day? or has even a nation been born at once, that Sion has travailed, and brought forth her children?",
+      "highlights": [
+        {
+          "phrase": "Has the earth travailed in one day? or has even a nation been born at once, that Sion has travailed, and brought forth her children?",
+          "type": "typology_clock",
+          "preview": "“SHALL A NATION BE BORN AT ONCE?” → Links Zion’s sudden national/spiritual rebirth to the prophetic birth-pangs of Micah 5:3, Matthew 24:8 & Zechariah 12:10!",
+          "hebrew": "הֲיוּחַל אֶרֶץ בְּיוֹם אֶחָד אִם־יִוָּלֵד גּוֹי פַּעַם אֶחָת כִּי־חָלָה גַּם־יָלְדָה צִיּוֹן אֶת־בָּנֶיהָ (“Shall a land be born in one day? Shall a nation be brought forth in one moment? For as soon as Zion was in labor she brought forth her children”)",
+          "lxx_greek": "εἰ ὤδινεν γῆ ἐν μιᾷ ἡμέρᾳ, ἢ καὶ ἐτέχθη ἔθνος εἰς ἅπαξ; ὅτι ὤδινεν καὶ ἔτεκεν Σιων τὰ παιδία αὐτῆς (“Has a land travailed in one day, or has a nation even been born at once? Because Zion travailed and brought forth her children”)",
+          "nt_key": "Zechariah 3:9; Zechariah 12:10; Micah 5:3; Romans 11:26; Matthew 24:8",
+          "note": "Notice the two layers held cleanly together: political sovereignty in 1948 stunned the world as a land reborn in a single day, yet Isaiah 66:8–14 points even higher—to the day when Zion’s birth-pangs (in the crucible of end-time tribulation, Jer 30:6–7; Rev 6–7) bring forth a spiritually reborn, weeping, believing remnant comforted directly by the Lord in Jerusalem (v. 13)!",
+          "confidence": "working",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa66_finale_map"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "But I have raised this expectation, yet thou hast not remembered me, saith the Lord: behold, have not I made the bearing and barren woman? saith thy God.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Rejoice, O Jerusalem, and all ye that love her hold in her a general assembly: rejoice greatly with her, all that [now] mourn over her:",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "that ye may suck, and be satisfied with the breast of her consolation; that ye may milk out, and delight yourselves with the influx of her glory.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For thus saith the Lord, Behold, I turn toward them as a river of peace, and as a torrent bringing upon them in a flood the glory of the Gentiles: their children shall be borne upon the shoulders, and comforted on the knees.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "As if his mother should comfort one, so will I also comfort you; and ye shall be comforted in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And ye shall see, and your heart shall rejoice, and your bones shall thrive like grass: and the hand of the Lord shall be known to them that fear him, and he shall threaten the disobedient.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For, behold, the Lord will come as fire, and his chariots as a storm, to render his vengeance with wrath, and his rebuke with a flame of fire.",
+      "highlights": [
+        {
+          "phrase": "For, behold, the Lord will come as fire, and his chariots as a storm, to render his vengeance with wrath, and his rebuke with a flame of fire.",
+          "type": "lxx_bridge",
+          "preview": "DIRECT OT SOURCE OF 2 THESSALONIANS 1:7–8! → “The Lord Jesus shall be revealed from heaven with His mighty angels, in flaming fire taking vengeance”!",
+          "hebrew": "כִּי־הִנֵּה יְהוָה בָּאֵשׁ יָבוֹא וְכַסּוּפָה מַרְכְּבֹתָיו לְהָשִׁיב בְּחֵמָה אַפּוֹ וְגַעֲרָתוֹ בְּלַהֲבֵי־אֵשׁ (“For behold, YHWH will come in fire, and His chariots like the whirlwind, to render His anger in fury, and His rebuke with flames of fire”)",
+          "lxx_greek": "ἰδοὺ γὰρ κύριος ὡς πῦρ ἥξει καὶ ὡς καταιγὶς τὰ ἅρματα αὐτοῦ ἀποδοῦναι ἐν θυμῷ ἐκδίκησιν καὶ ἀποσκορακισμὸν ἐν φλογὶ πυρός (“For behold, the Lord will come as fire, and His chariots as a whirlwind, to render vengeance in wrath and rebuke in a flame of fire”)",
+          "nt_key": "2 Thessalonians 1:7–8; 2 Peter 3:7–10; Revelation 19:11–16; Psalm 50:3",
+          "note": "Look at Paul’s exact Greek in 2 Thessalonians 1:8: ἐν πυρὶ φλογός, διδόντος ἐκδίκησιν (“in flaming fire, rendering vengeance”)—lifted straight from LXX Isaiah 66:15’s ἀποδοῦναι... ἐκδίκησιν... ἐν φλογὶ πυρός! And notice right afterward in vv. 19–21: from the survivors of that fiery judgment, God dispatches missionaries to the farthest Gentile coasts (Tarshish, Lud, Meshech, Tubal, Greece!) and even selects “priests and Levites” from among the redeemed Gentiles (v. 21 → Rev 5:9–10)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa66_finale_map"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "For with the fire of the Lord all the earth shall be judged, and all flesh with his sword: many shall be slain by the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "They that sanctify themselves and purify themselves in the gardens, and eat swine's flesh in the porches, and the abominations, and the mouse, shall be consumed together, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And I [know] their works and their imagination. I am going to gather all nations and tongues; and they shall come, and see my glory.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And I will leave a sign upon them, and I will send forth them that have escaped of them to the nations, to Tharsis, and Phud, and Lud, and Mosoch, and to Thobel, and to Greece, and to the isles afar off, to those who have not heard my name, nor seen my glory; and they shall declare my glory among the Gentiles.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And they shall bring your brethren out of all nations for a gift to the Lord with horses, and chariots, in litters [drawn by] mules with awnings, to the holy city Jerusalem, said the Lord, as though the children of Israel should bring their sacrifices to me with psalms into the house of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And I will take of them priests and Levites, saith the Lord.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "I will take of them priests and Levites",
+          "greek": "ἀπ᾽ αὐτῶν λήμψομαι ἐμοὶ ἱερεῖς καὶ Λευίτας",
+          "tag": "Covenant",
+          "tip": "Shocking covenant expansion! God appoints redeemed Gentiles from the nations (v. 19–20) to serve alongside Israel as priests and Levites (1 Pet 2:9; Rev 5:10)."
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "For as the new heaven and the new earth, which I make, remain before me, saith the Lord, so shall your seed and your name continue.",
+      "highlights": [
+        {
+          "phrase": "For as the new heaven and the new earth, which I make, remain before me, saith the Lord, so shall your seed and your name continue.",
+          "type": "legal_covenant",
+          "preview": "ISRAEL’S NAME AS PERMANENT AS THE NEW HEAVENS & NEW EARTH! → Echoes Jeremiah 31:35–37 & Revelation 21:1, 12 (the Twelve Tribes’ names carved permanently onto New Jerusalem’s gates)!",
+          "hebrew": "כִּי כַאֲשֶׁר הַשָּׁמַיִם הַחֲדָשִׁים וְהָאָרֶץ הַחֲדָשָׁה אֲשֶׁר אֲנִי עֹשֶׂה עֹמְדִים לְפָנַי נְאֻם־יְהוָה כֵּן יַעֲמֹד זַרְעֲכֶם וְשִׁמְכֶם (“For as the new heavens and the new earth that I make shall remain before Me, says YHWH, so shall your offspring and your name remain”)",
+          "lxx_greek": "ὃν τρόπον γὰρ ὁ οὐρανὸς καινὸς καὶ ἡ γῆ καινή, ἃ ἐγὼ ποιῶ, μένει ἐνώπιόν μου, λέγει κύριος, οὕτως στήσεται τὸ σπέρμα ὑμῶν καὶ τὸ ὄνομα ὑμῶν (“For just as the new heaven and the new earth, which I make, remain before Me, says the Lord, so shall your seed and your name stand”)",
+          "nt_key": "Revelation 21:1–12; 2 Peter 3:13; Isaiah 65:17; Jeremiah 31:35–37",
+          "note": "Here is the final ironclad seal of the Joseph Christian Charter! God ties the permanence of Israel’s seed and name to the permanence of the New Heavens and New Earth themselves—confirmed in Revelation 21:12 when the names of the twelve tribes of Israel stand forever on New Jerusalem’s twelve pearly gates while all flesh worships together from Sabbath to Sabbath (v. 23)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And it shall come to pass from month to month, and from sabbath to sabbath, [that] all flesh shall come to worship before me in Jerusalem, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And they shall go forth, and see the carcases of the men that have transgressed against me: for their worm shall not die, and their fire shall not be quenched; and they shall be a spectacle to all flesh.",
+      "highlights": [
+        {
+          "phrase": "for their worm shall not die, and their fire shall not be quenched; and they shall be a spectacle to all flesh.",
+          "type": "lxx_bridge",
+          "preview": "QUOTED VERBATIM THREE TIMES BY JESUS IN MARK 9:44, 46, 48! → PLUS MT’s rare word דֵּרָאוֹן (“abhorring”) occurs ONLY here and in Daniel 12:2 (“everlasting contempt”), sealing Isaiah’s closing verse directly to the Final Resurrection!",
+          "hebrew": "כִּי תוֹלַעְתָּם לֹא תָמוּת וְאִשָּׁם לֹא תִכְבֶּה וְהָיוּ דֵרָאוֹן לְכָל־בָּשָׂר (“For their worm shall not die, their fire shall not be quenched, and they shall be an abhorrence [dera’on] to all flesh”)",
+          "lxx_greek": "ὁ γὰρ σκώληξ αὐτῶν οὐ τελευτήσει, καὶ τὸ πῦρ αὐτῶν οὐ σβεσθήσεται, καὶ ἔσονται εἰς ὅρασιν πάσῃ σαρκί (“For their worm shall not die, and their fire shall not be quenched, and they shall be a spectacle to all flesh”)",
+          "nt_key": "Mark 9:44–48; Daniel 12:2; Revelation 14:10–11; Revelation 20:10–15",
+          "note": "The entire 66-chapter Book of Isaiah closes on the exact words Jesus Himself quoted verbatim from LXX in Mark 9:44, 46, 48 (ὁ σκώληξ αὐτῶν οὐ τελευτᾷ καὶ τὸ πῦρ οὐ σβέννυται) when warning about Gehenna! Even more stunning: Hebrew דֵּרָאוֹן (dera’on, “abhorrence/loathing”) occurs ONLY TWICE in the entire Hebrew Bible—here in Isaiah 66:24 and in Daniel 12:2 (“some to everlasting life, and some to shame and everlasting contempt [dera’on]”)—proving beyond doubt that Isaiah’s final verse looks past mere earthly battlefields straight into eternal judgment!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa66_finale_map"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "their worm shall not die, and their fire shall not be quenched",
+          "greek": "ὁ γὰρ σκώληξ αὐτῶν οὐ τελευτήσει, καὶ τὸ πῦρ αὐτῶν οὐ σβεσθήσεται",
+          "tag": "NT Link",
+          "tip": "Quoted verbatim by Jesus in Mark 9:44, 46, 48! MT's rare word dera'on ('abhorrence') links this closing verse exclusively to Daniel 12:2's resurrection!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 66,
+  "lxx_structural_note": "MT 66 = LXX 66 (exact 24-verse alignment). Look at two towering canonical bridges here: (1) Stephen’s martyrdom speech in Acts 7:49–50 quotes LXX Isaiah 66:1–2 word-for-word; and (2) MT v. 24’s rare word דֵּרָאוֹן (“abhorring/spectacle”) appears in ONLY TWO VERSES in the entire Hebrew Bible—Isaiah 66:24 and Daniel 12:2 (“everlasting contempt”), tying Isaiah’s closing verse directly to the final Resurrection!",
+  "exhibits": [
+    {
+      "id": "isa66_finale_map",
+      "type": "table",
+      "title": "Isaiah 66 — The Four New Testament Pillars Closing the Book of Isaiah",
+      "subtitle": "How Isaiah’s final chapter anchors Acts 7, Revelation 12, 2 Thessalonians 1, and Mark 9.",
+      "verses": [
+        1,
+        7,
+        8,
+        15,
+        24
+      ],
+      "columns": [
+        "Isaiah 66 Verse",
+        "Prophetic Proclamation",
+        "Direct NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "vv. 1–2",
+          "Heaven is My throne, earth My footstool; God regards the humble & trembling",
+          "Quoted verbatim from LXX by Stephen in Acts 7:49–50"
+        ],
+        [
+          "vv. 7–8",
+          "Zion delivers a Male Child before travail, then births a whole nation in one day",
+          "Man-Child = Christ (Rev 12:5) & travailing remnant reborn (Micah 5:3; Rom 11:26)"
+        ],
+        [
+          "vv. 15–16, 21",
+          "Lord comes in flaming fire for vengeance; Gentile survivors serve as priests",
+          "Quoted in 2 Thessalonians 1:7–8; Gentile royal priesthood (Rev 5:9–10)"
+        ],
+        [
+          "vv. 22–24",
+          "New Heavens & Earth endure with Israel’s name; undying worm & unquenched fire",
+          "Revelation 21:1, 12; quoted 3× by Jesus in Mark 9:44–48; Daniel 12:2 (dera’on)"
+        ]
+      ]
+    }
+  ]
+}

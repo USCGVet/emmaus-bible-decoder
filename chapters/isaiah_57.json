@@ -1,0 +1,249 @@
+{
+  "book": "Isaiah",
+  "chapter": 57,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Righteous Man Taken Away Before Evil, Indictment of Apostate Child-Sacrifice, the High & Holy One Dwelling With the Contrite & “Peace to Far and Near” (Eph 2:17): Isaiah opens with a haunting lament—the righteous man vanishes/is harvested out of the path of coming evil while nobody notices (vv. 1–2, famously applied by Justin Martyr to the slain Just One!)—contrasts the hidden remnant with brazen idolaters mocking God under green trees (vv. 3–13), unveils God’s astonishing dual throne (“Holy in the holies” AND dwelling with the broken-hearted, v. 15), and declares “peace upon peace to them that are far off, and to them that are nigh” (v. 19 → quoted directly by Paul in Ephesians 2:17!), while warning that the unrepentant wicked churn endlessly like a restless sea (vv. 20–21)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "See how the just man has perished, and no one lays [it] to heart: and righteous men are taken away, and no one considers: for the righteous has been removed out of the way of injustice.",
+      "highlights": [
+        {
+          "phrase": "See how the just man has perished, and no one lays [it] to heart: and righteous men are taken away, and no one considers: for the righteous has been removed out of the way of injustice.",
+          "type": "lxx_bridge",
+          "preview": "“TAKEN AWAY / HARVESTED” BEFORE COMING EVIL (vv. 1–2) → Hebrew אָסַף (asaf, “gather in as a harvest”) + Justin Martyr (Dialogue with Trypho ch. 16) quoting LXX Isa 57:1–4 verbatim on the slain Just One!",
+          "hebrew": "הַצַּדִּיק אָבָד וְאֵין אִישׁ שָׂם עַל־לֵב וְאַנְשֵׁי־חֶסֶד נֶאֱסָפִים בְּאֵין מֵבִין כִּי־מִפְּנֵי הָרָעָה נֶאֱסַף הַצַּדִּיק (“The righteous man perishes/vanishes, and no one lays it to heart; and men of steadfast love are gathered/harvested away, with none understanding that the righteous man is gathered away from before calamity”)",
+          "lxx_greek": "Ἴδετε ὡς ὁ δίκαιος ἀπώλετο, καὶ οὐδεὶς ἐκδέχεται τῇ καρδίᾳ, καὶ ἄνδρες δίκαιοι αἴρονται, καὶ οὐδεὶς κατανοεῖ· ἀπὸ γὰρ προσώπου ἀδικίας ἦρται ὁ δίκαιος (“See how the righteous man has perished, and no one lays it to heart, and righteous men are taken away, and no one considers; for from before injustice the righteous man has been taken away”)",
+          "nt_key": "Acts 3:14; Acts 7:52; James 5:6; Revelation 14:13; 1 Thessalonians 4:17",
+          "note": "Look at both Hebrew verbs your note highlights! אָבָד (avad) can mean “vanish/disappear from sight” as well as perish, and נֶאֱסָפִים (ne’esafim, from אָסַף asaf) literally means “gathered in like a harvest”! God often mercifully harvests His faithful saints into peaceful rest before a storm of wrath breaks (vv. 1–2). Meanwhile, early Christian apologist Justin Martyr (Dialogue with Trypho ch. 16, c. 155 AD) quoted LXX vv. 1–4 verbatim—linking “the Just One” (ὁ δίκαιος, Acts 3:14; 7:52) removed from injustice directly to Christ’s rejection by apostate leaders!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa57_two_seeds"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "righteous men are taken away",
+          "greek": "ἄνδρες δίκαιοι αἴρονται",
+          "tag": "LXX ⇄ MT",
+          "tip": "Hebrew ne'esafim (from asaf, 'gather in as a harvest') — God often gathers His faithful out of the path of coming judgment before it falls."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "His burial shall be in peace: he has been removed out of the way.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "But draw ye near hither, ye lawless children, the seed of adulterers and the harlot.",
+      "highlights": [
+        {
+          "phrase": "But draw ye near hither, ye lawless children, the seed of adulterers and the harlot.",
+          "type": "legal_covenant",
+          "preview": "COVENANT ADULTERY EXPOSED (vv. 3–5) → Spiritual whoredom & child sacrifice under green trees; echoed in Jesus’ “evil and adulterous generation” (Matt 12:39) & “synagogue of Satan” (Rev 2:9)!",
+          "hebrew": "וְאַתֶּם קִרְבוּ־הֵנָּה בְּנֵי עֹנְנָה זֶרַע מְנָאֵף וַתִּזְנֶה (“But you, draw near here, sons of a sorceress, offspring of an adulterer and a harlot”)",
+          "lxx_greek": "ὑμεῖς δὲ προσαγάγετε ὧδε, υἱοὶ ἄνομοι, σπέρμα μοιχῶν καὶ πόρνης (“But you, draw near here, lawless sons, seed of adulterers and of a harlot”)",
+          "nt_key": "Matthew 12:39; John 8:41–44; Revelation 2:9; Revelation 17:1–5",
+          "note": "In biblical law, idolatry is covenant adultery—claiming Abraham’s name while bowing to demonic powers (v. 5: slaying children to Molech in the valleys). Note the sober precision of Scripture: God never attacks ethnic ancestry here; He separates “righteous men” (v. 1) and “they that cleave to Me” (v. 13) from “lawless children” who counterfeit His name while practicing abominations (Rev 2:9)!",
+          "confidence": "working",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa57_two_seeds"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Wherein have ye been rioting? and against whom have ye opened your mouth, and against whom have ye loosed your tongue? are ye not children of perdition? a lawless seed?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "who call upon idols under the leafy trees, slaying your children in the valleys among the rocks?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "That is thy portion, this is thy lot: and to them hast thou poured forth drink-offerings, and to these hast thou offered meat-offerings. Shall I not therefore be angry for these things?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "On a lofty and high mountain, there is thy bed, and thither thou carriedst up thy meat-offerings:",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "and behind the posts of thy door thou didst place thy memorials. Didst thou think that if thou shouldest depart from me, thou wouldest gain? thou hast loved those that lay with thee;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and thou hast multiplied thy whoredom with them, and thou hast increased the number of them that are far from thee, and hast sent ambassadors beyond thy borders, and hast been debased even to hell.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Thou hast wearied thyself with thy many ways; yet thou saidst not, I will cease to strengthen myself: for thou hast done these things; therefore thou hast not supplicated me.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Through dread of whom hast thou feared, and lied against me, and hast not remembered, nor considered me, nor regarded me, yea, though when I see thee I pass thee by, yet thou hast not feared me.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And I will declare thy righteousness, and thy sins, which shall not profit thee.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "When thou criest out, let them deliver thee in thine affliction: for all these the wind shall take, and the tempest shall carry [them] away: but they that cleave to me shall possess the land, and shall inherit my holy mountain.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And they shall say, Clear the ways before him, and take up the stumbling-blocks out of the way of my people.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Thus saith the Most High, who dwells on high for ever, Holy in the holies, is his name, the Most High resting in the holies, and giving patience to the faint-hearted, and giving life to the broken-hearted:",
+      "highlights": [
+        {
+          "phrase": "the Most High, who dwells on high for ever, Holy in the holies, is his name, the Most High resting in the holies, and giving patience to the faint-hearted, and giving life to the broken-hearted:",
+          "type": "legal_covenant",
+          "preview": "GOD’S TWO DWELLING PLACES → Both “the high and holy place” (Heaven’s sanctuary) AND “with him who is of a contrite and humble spirit” (Isa 66:1–2; 2 Cor 6:16; Matt 5:3)!",
+          "hebrew": "כִּי כֹה אָמַר רָם וְנִשָּׂא שֹׁכֵן עַד וְקָדוֹשׁ שְׁמוֹ מָרוֹם וְקָדוֹשׁ אֶשְׁכּוֹן וְאֶת־דַּכָּא וּשְׁפַל־רוּחַ (“For thus says the One who is high and lifted up, who inhabits eternity, whose name is Holy: ‘I dwell in the high and holy place, and also with him who is of a contrite and lowly spirit’”)",
+          "lxx_greek": "Τάδε λέγει κύριος ὁ ὕψιστος ὁ ἐν ὑψηλοῖς κατοικῶν τὸν αἰῶνα, Ἅγιος ἐν ἁγίοις ὄνομα αὐτῷ, κύριος ὕψιστος ἐν ἁγίοις ἀναπαυόμενος καὶ ὀλιγοψύχοις διδοὺς μακροθυμίαν καὶ διδοὺς ζωὴν τοῖς συντετριμμένοις τὴν καρδίαν (“Thus says the Lord, the Most High who dwells on high forever, ‘Holy in the holies’ is His name, the Most High Lord resting in the holies, and giving patience to the faint-hearted and giving life to the broken-hearted”)",
+          "nt_key": "Isaiah 66:1–2; Matthew 5:3; 1 Corinthians 3:16; Psalm 34:18",
+          "note": "One of the most breathtaking verses in the entire Old Testament! The Infinite Creator who “inhabits eternity” (שֹׁכֵן עַד) refuses to dwell with proud hypocrites—instead, His second throne is inside the broken and contrite human heart, reviving the crushed (v. 15) and promising not to stay angry forever (v. 16)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "I will not take vengeance on you for ever, neither will I be always angry with you: for my Spirit shall go forth from me, and I have created all breath.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "On account of sin for a little while I grieved him, and smote him, and turned away my face from him; and he was grieved, and he went on sorrowful in his ways.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "I have seen his ways, and healed him, and comforted him, and given him true comfort;",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "peace upon peace to them that are far off, and to them that are nigh: and the Lord has said, I will heal them.",
+      "highlights": [
+        {
+          "phrase": "peace upon peace to them that are far off, and to them that are nigh: and the Lord has said, I will heal them.",
+          "type": "lxx_bridge",
+          "preview": "QUOTED DIRECTLY BY PAUL IN EPHESIANS 2:17! → Christ came preaching “peace to you which were afar off [Gentiles], and to them that were nigh [Israel]” — dismantling the dividing wall in His flesh!",
+          "hebrew": "שָׁלוֹם שָׁלוֹם לָרָחוֹק וְלַקָּרוֹב אָמַר יְהוָה וּרְפָאתִיו (“Peace, peace, to the far and to the near, says YHWH, and I will heal him”)",
+          "lxx_greek": "εἰρήνην ἐπ᾽ εἰρήνην τοῖς μακρὰν καὶ τοῖς ἐγγὺς οὖσιν· καὶ εἶπεν κύριος Ἰάσομαι αὐτούς (“Peace upon peace to those who are far off and to those who are near; and the Lord said, ‘I will heal them’”)",
+          "nt_key": "Ephesians 2:13–17; Acts 2:39; Isaiah 52:7",
+          "note": "Paul’s entire blueprint of the Commonwealth of Israel in Ephesians 2:13–17 quotes Isaiah 57:19’s exact Greek pairing: τοῖς μακρὰν (“those far off” — uncircumcised Gentiles outside the covenants) and τοῖς ἐγγύς (“those near” — Israel under the covenants)! Both need the exact same healing peace purchased at the Cross (v. 19 → Eph 2:16–17)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa57_two_seeds"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "to them that are far off, and to them that are nigh",
+          "greek": "τοῖς μακρὰν καὶ τοῖς ἐγγὺς οὖσιν",
+          "tag": "NT Link",
+          "tip": "Paul quotes this exact Greek pair in Ephesians 2:17 to describe Christ preaching one peace to both Gentiles ('far off') and Israel ('near')."
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "But the unrighteous shall be tossed as troubled waves, and shall not be able to rest.",
+      "highlights": [
+        {
+          "phrase": "But the unrighteous shall be tossed as troubled waves, and shall not be able to rest.",
+          "type": "typology_clock",
+          "preview": "RESTLESS WAVES OF THE WICKED (vv. 20–21) → Direct OT source of Jude 13 (“raging waves of the sea, foaming out their own shame”) & Revelation 17:15’s turbulent waters!",
+          "hebrew": "וְהָרְשָׁעִים כַּיָּם נִגְרָשׁ כִּי הַשְׁקֵט לֹא יוּכָל וַיִּגְרְשׁוּ מֵימָיו רֶפֶשׁ וָטִיט (“But the wicked are like the tossing sea; for it cannot be quiet, and its waters toss up mire and dirt”)",
+          "lxx_greek": "οἱ δὲ ἄδικοι ὡς κλύδων θαλάσσης κλυδωνισθήσονται καὶ ἀναπαύσασθαι οὐ δυνήσονται (“But the unrighteous shall be tossed like surging waves of the sea, and shall not be able to rest”)",
+          "nt_key": "Jude 1:13; Isaiah 48:22; Matthew 11:28–29; Revelation 21:1",
+          "note": "Notice the structural refrain dividing Isaiah 40–66 into three exact nine-chapter movements! Isaiah 48:22 (“There is no peace/joy to the ungodly”) closes chapters 40–48, and Isaiah 57:21 repeats the exact refrain to close chapters 49–57—leaving chapters 58–66 as the grand finale leading to the New Heavens and New Earth (where “there was no more sea,” Rev 21:1)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "There is no joy to the ungodly, said God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "There is no joy to the ungodly",
+          "greek": "οὐκ ἔστιν χαίρειν τοῖς ἀσεβέσιν",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'no peace' (shalom), matching 48:22; LXX renders shalom as chairein ('rejoicing/joy'), sealing the second major refrain of Isaiah 40–66."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 57,
+  "lxx_structural_note": "MT 57 = LXX 57 (exact 21-verse alignment). Notice two standout LXX nuances: in v. 21 MT reads “There is no peace [שָׁלוֹם] for the wicked,” whereas LXX translates “There is no joy [χαίρειν] to the ungodly”; and in vv. 1–4 Justin Martyr (Dialogue with Trypho, ch. 16) quotes this exact LXX text word-for-word as a witness to the slain Just One!",
+  "exhibits": [
+    {
+      "id": "isa57_two_seeds",
+      "type": "table",
+      "title": "Isaiah 57 — The Harvested Righteous & Peace to Far and Near",
+      "subtitle": "How Isaiah 57 contrasts apostate lawlessness with the contrite remnant and unites Gentiles and Israel in one peace.",
+      "verses": [
+        1,
+        3,
+        15,
+        19
+      ],
+      "columns": [
+        "Verse",
+        "Isaiah 57 Witness",
+        "NT / Early Church Echo"
+      ],
+      "rows": [
+        [
+          "vv. 1–2",
+          "The Just One vanishes / righteous harvested away from coming evil",
+          "Justin Martyr (Trypho ch. 16) cites LXX verbatim on the slain Just One; Saints resting before wrath (Rev 14:13)"
+        ],
+        [
+          "vv. 3–5",
+          "Lawless seed of adulterers & harlot practicing child-sacrifice",
+          "Apostate religious hypocrisy exposed (Matt 12:39; Rev 2:9)"
+        ],
+        [
+          "v. 15",
+          "Most High dwells in eternity AND with the contrite, broken-hearted",
+          "Poor in spirit inherit the kingdom (Matt 5:3); believers as God’s temple (1 Cor 3:16)"
+        ],
+        [
+          "v. 19",
+          "“Peace upon peace to them that are far off, and to them that are nigh”",
+          "Quoted verbatim by Paul in Ephesians 2:17 (Gentiles + Israel reconciled in Christ)"
+        ]
+      ]
+    }
+  ]
+}

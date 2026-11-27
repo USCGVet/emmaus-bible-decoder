@@ -1,0 +1,292 @@
+{
+  "book": "Isaiah",
+  "chapter": 44,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Spirit Poured on Thirsty Ground, “I Am the First and the Last” (Rev 1:17; 2:8), Idolatry’s Absurdity & Cyrus Named 150 Years Before Birth: God promises living water and His Spirit upon Jacob’s seed so outsiders gladly claim Israel’s Name (vv. 3–5 → John 7:38; Eph 2:19), declares “I am the First and the Last; beside Me there is no God” (v. 6 → Rev 1:17–18), dismantles idol-making with razor satire of a carpenter burning half a log for dinner and worshiping the other half (vv. 12–20), blots out Israel’s sins like a vanishing cloud (v. 22), affirms He stretched out the heavens ALONE (v. 24), and stuns history by naming CYRUS ~150 years in advance to rebuild Jerusalem and the Temple (v. 28)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "But now hear, Jacob my servant; and Israel, whom I have chosen.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Thus saith the Lord God that made thee, and he that formed thee from the womb; Thou shalt yet be helped: fear not, my servant Jacob; and beloved Israel, whom I have chosen.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For I will give water to the thirsty that walk in a dry land: I will put my Spirit upon thy seed, and my blessings upon thy children:",
+      "highlights": [
+        {
+          "phrase": "For I will give water to the thirsty that walk in a dry land: I will put my Spirit upon thy seed, and my blessings upon thy children:",
+          "type": "typology_clock",
+          "preview": "LIVING WATER = THE HOLY SPIRIT (vv. 3–5) → Direct OT source of Jesus’ Feast of Tabernacles cry (John 7:37–39) + Gentiles writing “I am God’s” & joining Israel’s Commonwealth (v. 5 → Eph 2:19)!",
+          "hebrew": "כִּי אֶצָּק־מַיִם עַל־צָמֵא ... אֶצֹּק רוּחִי עַל־זַרְעֶךָ (“For I will pour water on the thirsty land ... I will pour My Spirit upon your offspring”)",
+          "lxx_greek": "ὅτι ἐγὼ δώσω ὕδωρ ἐν δίψει τοῖς πορευομένοις ἐν ἀνύδρῳ, ἐπιθήσω τὸ πνεῦμά μου ἐπὶ τὸ σπέρμα σου (“For I will give water in thirst to those walking in dry land; I will put My Spirit upon your seed”)",
+          "nt_key": "John 7:37–39; Acts 2:17; Joel 2:28; Ephesians 2:19; Revelation 14:1",
+          "note": "Watch how v. 3 explicitly defines Scripture’s “water on thirsty ground” metaphor: “I will put My SPIRIT upon thy seed” (unlocking John 7:38–39’s rivers of living water!). Then look at the glorious Commonwealth effect in v. 5: drawn by that Spirit outpouring, individuals gladly say “I am the Lord’s,” write His Name on their hand (in striking contrast to the Beast’s mark in Rev 13:16!), and adopt the name of Jacob/Israel (Anchor A — Eph 2:19)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "I will put my Spirit upon thy seed",
+          "greek": "ἐπιθήσω τὸ πνεῦμά μου ἐπὶ τὸ σπέρμα σου",
+          "tag": "NT Link",
+          "tip": "Paired with 'water to the thirsty' — directly explains Jesus' Feast of Tabernacles promise in John 7:37–39 ('rivers of living water... He spake of the Spirit')."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "and they shall spring up as grass between brooks, and as willows on [the banks of] running water.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "One shall say, I am God's; and another shall call himself by the name of Jacob; and another shall write with his hand, I am God's, and shall call himself by the name of Israel.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "write with his hand, I am God's",
+          "greek": "ἐπιγράψει χειρὶ αὐτοῦ Τοῦ θεοῦ εἰμι",
+          "tag": "NT Link",
+          "tip": "Voluntary covenant belonging written on the hand — directly parodied by the Beast's forced mark on the right hand in Revelation 13:16!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Thus saith God the King of Israel, and the God of hosts that delivered him; I am the first, and I am hereafter: beside me there is no God.",
+      "highlights": [
+        {
+          "phrase": "Thus saith God the King of Israel, and the God of hosts that delivered him; I am the first, and I am hereafter: beside me there is no God.",
+          "type": "lxx_bridge",
+          "preview": "“I AM THE FIRST, AND I AM THE LAST” → Claimed VERBATIM by the risen Jesus (“which was dead, and is alive”) in Revelation 1:17–18, 2:8 & 22:13—proving the Redeemer is YHWH Himself!",
+          "hebrew": "כֹּה־אָמַר יְהוָה מֶלֶךְ־יִשְׂרָאֵל וְגֹאֲלוֹ יְהוָה צְבָאוֹת אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן וּמִבַּלְעָדַי אֵין אֱלֹהִים (“Thus says YHWH, the King of Israel and his Redeemer, YHWH of hosts: ‘I am the first and I am the last; besides Me there is no god’”)",
+          "lxx_greek": "Οὕτως λέγει ὁ θεὸς ὁ βασιλεὺς τοῦ Ισραηλ καὶ ὁ ῥυσάμενος αὐτὸν θεὸς σαβαωθ Ἐγὼ πρῶτος καὶ ἐγὼ μετὰ ταῦτα, πλὴν ἐμοῦ οὐκ ἔστιν θεός (“Thus says God the King of Israel and the God of hosts who delivered him: ‘I am first and I am after these things; beside Me there is no God’”)",
+          "nt_key": "Revelation 1:17–18; Revelation 2:8; Revelation 22:13; Isaiah 41:4; Isaiah 48:12",
+          "note": "Notice TWO remarkable features in v. 6: (1) MT speaks of BOTH “YHWH, the King of Israel” AND “His Redeemer, YHWH of hosts”—two speakers/titles united in ONE singular “I am the First and I am the Last; beside Me there is no God”; (2) In Revelation 1:17–18 & 2:8, Jesus lifts this exact exclusive title (“the First and the Last”) straight onto Himself as the One who died and lives forevermore!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa44_cyrus_proof"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Who is like me? let him stand, and call, and declare, and prepare for me from the time that I made man for ever; and let them tell you the things that are coming before they arrive.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Hide not yourselves, nor go astray: have ye not heard from the beginning, and [have not] I told you? ye are witnesses if there is a God beside me.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "But they that framed [false gods] did not then hearken; and they that graved [images] are all vain, performing their own desires, which shall not profit them, but they shall be ashamed",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "that form a god, and all that grave worthless things:",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "and all by whom they were made are withered: yea, let all the deaf be gathered from [among] men, and let them stand together; and let them be ashamed and confounded together:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For the artificer sharpens the iron; he fashions [the idol] with an axe, and fixes it with an awl, and fashions it with the strength of his arm: and he will be hungry and weak, and will drink no water.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The artificer having chosen a piece of wood, marks it out with a rule, and fits it with glue, and makes it as the form of a man, and as the beauty of a man, to set it up in the house.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "He cuts wood out of the forest, which the Lord planted, [even] a pine tree, and the rain made it grow,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "that it might be for men to burn: and having taken part of it he warms himself; yea, they burn part of it, and bake loaves thereon; and [of] the rest they make for themselves gods, and they worship them.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Half thereof he burns in the fire, and with half of it he bakes loaves on the coals; and having roasted flesh on it he eats, and is satisfied, and having warmed himself he says, I am comfortable, for I have warmed myself, and have seen the fire.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the rest he makes a graven god, and worships, and prays, saying, Deliver me; for thou art my God.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "They have no understanding to perceive; for they have been blinded so that they should not see with their eyes, nor perceive with their heart.",
+      "highlights": [
+        {
+          "phrase": "They have no understanding to perceive; for they have been blinded so that they should not see with their eyes, nor perceive with their heart.",
+          "type": "lxx_bridge",
+          "preview": "MT “EYES PLASTERED OVER” (טַח — SAME PLASTER VERB AS EZEK 13:10!) → Judicial blindness of idolatry (vv. 15–20) reversed when scales fall from Saul’s eyes in Acts 9:18!",
+          "hebrew": "לֹא יָדְעוּ וְלֹא יָבִינוּ כִּי טַח מֵרְאוֹת עֵינֵיהֶם מֵהַשְׂכִּיל לִבֹּתָם (“They know not nor discern, for He has plastered shut their eyes from seeing and their hearts from understanding”)",
+          "lxx_greek": "οὐκ ἔγνωσαν φρονῆσαι, ὅτι ἀπημαυρώθησαν τοῦ βλέπειν τοῖς ὀφθαλμοῖς αὐτῶν καὶ τοῦ νοῆσαι τῇ καρδίᾳ αὐτῶν (“They did not know to understand, because they were blinded/darkened from seeing with their eyes and perceiving with their heart”)",
+          "nt_key": "Acts 9:18; Romans 1:21–25; 2 Corinthians 4:4; Isaiah 6:9–10",
+          "note": "After the Bible’s sharpest parody of idolatry (vv. 15–17: chopping one tree, cooking bread and roast meat on half of it, then kneeling to the leftover log crying “Deliver me, for thou art my god!”), v. 18 explains the spiritual mechanics: their eyes are literally “plastered shut” (טַח)—holding “a lie in my right hand” (v. 20) until God strips the scales off (Acts 9:18; Rom 11:25)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And one has not considered in his mind, nor known in his understanding, that he has burnt up half of it in the fire, and baked loaves on the coals thereof and has roasted and eaten flesh, and of the rest of it he has made an abomination, and they worship it.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Know thou that their heart is ashes, and they err, and no one is able to deliver his soul: see, ye will not say, [There is] a lie in my right hand.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Remember these things, O Jacob and Israel; for thou art my servant; I have formed thee [to be] my servant: and do thou, Israel, not forget me.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "For behold, I have blotted out as a cloud thy transgressions, and thy sin as darkness: turn to me, and I will redeem thee.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Rejoice, ye heavens; for God has had mercy upon Israel: sound the trumpet, ye foundations of the earth: ye mountains, shout [with] joy, ye hills, and all the trees therein: for God has redeemed Jacob, and Israel shall be glorified.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Thus saith the Lord that redeems thee, and who formed thee from the womb, I am the Lord that performs all things: I stretched out the heaven alone, and established the earth.",
+      "highlights": [
+        {
+          "phrase": "I am the Lord that performs all things: I stretched out the heaven alone, and established the earth.",
+          "type": "legal_covenant",
+          "preview": "“I STRETCHED OUT THE HEAVEN ALONE” → Paired with John 1:3, Colossians 1:16 & Hebrews 1:10 (“all things were made by Christ”)—shattering every theory that Jesus is a created lesser agent!",
+          "hebrew": "אָנֹכִי יְהוָה עֹשֶׂה כֹּל נֹטֶה שָׁמַיִם לְבַדִּי רֹקַע הָאָרֶץ מֵאִתִּי (“I am YHWH, who made all things, who alone stretched out the heavens, who spread out the earth by Myself”)",
+          "lxx_greek": "ἐγὼ κύριος ὁ συντελῶν πάντα, ἐξέτεινα τὸν οὐρανὸν μόνος καὶ ἐστερέωσα τὴν γῆν (“I am the Lord who accomplishes all things; I stretched out the heaven alone and established the earth”)",
+          "nt_key": "John 1:3; Colossians 1:16; Hebrews 1:10; Isaiah 45:12",
+          "note": "Put Isaiah 44:24 (“YHWH stretched out the heavens ALONE, by Myself”) right next to John 1:3 (“all things were made by the Word”) and Hebrews 1:10 (the Father saying to the Son, “Thou, Lord, in the beginning hast laid the foundation of the earth, and the heavens are the works of Thine hands”): because YHWH used NO created assistant, the Son who made all things IS eternally God!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa44_cyrus_proof"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "Who else will frustrate the tokens of those that have divining spirits, and prophecies from the heart [of man]? turning the wise back, and making their counsel foolishness;",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "and confirming the word of his servant, and verifying the counsel of his messengers: who says to Jerusalem, Thou shalt be inhabited; and to the cities of Idumea, Ye shall be built, and her desert places shall spring forth.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "to the cities of Idumea",
+          "greek": "ταῖς πόλεσιν τῆς Ιδουμαίας",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'cities of Judah' (Yehudah); LXX misread one letter (d/h) as 'Idumea' (Edom) — a classic visible scribal delta."
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "Who says to the deep, Thou shalt be dried up, and I will dry up the rivers.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Who bids Cyrus be wise, and he shall perform all my will: who says to Jerusalem, Thou shalt be built, and I will lay the foundation of my holy house.",
+      "highlights": [
+        {
+          "phrase": "Who bids Cyrus be wise, and he shall perform all my will: who says to Jerusalem, Thou shalt be built, and I will lay the foundation of my holy house.",
+          "type": "typology_clock",
+          "preview": "CYRUS NAMED ~150 YEARS BEFORE BIRTH! → Isaiah (~700 BC) names Persia’s king CYRUS (Κύρῳ) and predicts BOTH Jerusalem’s rebuilding AND the 2nd Temple’s foundation (fulfilled in Ezra 1:1–4, 538 BC; Josephus Ant. 11.1.2)!",
+          "hebrew": "הָאֹמֵר לְכוֹרֶשׁ רֹעִי וְכָל־חֶפְצִי יַשְׁלִם וְלֵאמֹר לִירוּשָׁלִַם תִּבָּנֶה וְהֵיכָל תִּוָּסֵד (“who says of Cyrus, ‘He is My shepherd, and he shall fulfill all My purpose,’ saying of Jerusalem, ‘She shall be built,’ and of the temple, ‘Your foundation shall be laid’”)",
+          "lxx_greek": "ὁ λέγων Κύρῳ φρονεῖν, καὶ πάντα τὰ θελήματά μου ποιήσει· ὁ λέγων Ιερουσαλημ Οἰκοδομηθήσῃ, καὶ τὸν οἶκον τὸν ἅγιόν μου θεμελιώσω (“who bids Cyrus be wise, and he shall perform all My wills; who says to Jerusalem, ‘You shall be built,’ and ‘I will lay the foundation of My holy house’”)",
+          "second_temple_bridge": "Josephus (Antiquities 11.1.2) records that when Cyrus conquered Babylon in 539 BC, he was shown Isaiah’s 150-year-old scroll bearing his own name—and was so awestruck that he immediately issued the decree of Ezra 1:1–4 to rebuild the Temple!",
+          "nt_key": "Ezra 1:1–4; 2 Chronicles 36:22–23; Isaiah 45:1; Daniel 9:25",
+          "note": "Right after declaring that only the true God predicts history in advance (v. 7) and frustrates false diviners (v. 25), Isaiah drops the ultimate empirical proof: ~150 years before Cyrus II of Persia was born—and while Solomon’s Temple was STILL STANDING—God names “Cyrus” (כּוֹרֶשׁ / Κύρῳ), foretells the drying of Babylon’s river (v. 27, how Cyrus literally diverted the Euphrates in 539 BC!), and decrees the rebuilding of Jerusalem and the Temple!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa44_cyrus_proof"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "bids Cyrus be wise",
+          "greek": "λέγων Κύρῳ φρονεῖν",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT calls Cyrus 'My shepherd' (ro'i — Heb. r-'-y); LXX read the same consonants as 'be wise/act with understanding.'"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 44,
+  "lxx_structural_note": "MT 44 = LXX 44 (exact 28-verse alignment). Notice v. 28’s subtle nuance: MT calls Cyrus “My shepherd” (רֹעִי, ro’i), whereas LXX renders “bids Cyrus be wise” (φρονεῖν)—while both explicitly name Cyrus (Κύρῳ / כּוֹרֶשׁ) ~150 years before his 538 BC decree in Ezra 1:1–4!",
+  "exhibits": [
+    {
+      "id": "isa44_cyrus_proof",
+      "type": "table",
+      "title": "Isaiah 44 — Deity Proofs & The 150-Year Cyrus Prophecy",
+      "subtitle": "How Isaiah 44 locks both Christ’s full Deity and the literal historical precision of OT prophecy.",
+      "verses": [
+        6,
+        24,
+        28
+      ],
+      "columns": [
+        "Isaiah 44 Anchor",
+        "Exact Textual Claim",
+        "Historical / NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "v. 6: First & Last; no other God",
+          "King of Israel & His Redeemer = ONE “First & Last”",
+          "Rev 1:17–18; 2:8; 22:13 (claimed verbatim by the risen Jesus!)"
+        ],
+        [
+          "v. 24: Stretched out heaven ALONE",
+          "YHWH created all things with no created helper",
+          "John 1:3; Col 1:16; Heb 1:10 (Christ the Creator = YHWH)"
+        ],
+        [
+          "v. 27: “To the deep, Be dry; I will dry up rivers”",
+          "Prophecy of Babylon’s water defenses dried",
+          "Herodotus 1.191: Cyrus diverted the Euphrates in 539 BC to march under Babylon’s gates!"
+        ],
+        [
+          "v. 28: Cyrus named ~150 years early",
+          "Cyrus named to rebuild Jerusalem & lay Temple foundation",
+          "Ezra 1:1–4 (538 BC decree); Josephus Antiquities 11.1.2"
+        ]
+      ]
+    }
+  ]
+}

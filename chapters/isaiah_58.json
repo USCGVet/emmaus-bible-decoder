@@ -1,0 +1,188 @@
+{
+  "book": "Isaiah",
+  "chapter": 58,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Fast God Actually Chooses, Jesus’ Verbatim Nazareth Splice (v. 6 → Luke 4:18!), Repairers of the Breach & Delighting in the Sabbath: God commands the prophet to lift up his voice like a trumpet against theatrical fasting paired with cruelty and exploitation (vv. 1–5), defines true fasting as loosing chains of injustice, setting the bruised free, and feeding the hungry and homeless (vv. 6–7 — matching Job 31’s oath of mercy and providing the exact LXX clause Jesus spliced into Isaiah 61:1 at Nazareth in Luke 4:18!), vows that healing light and a “well-watered garden” will spring up for those who live this way (vv. 8–12), and closes with the blessing of honoring the Sabbath as a holy delight rather than a chore (vv. 13–14)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Cry aloud, and spare not; lift up thy voice as with a trumpet, and declare to my people their sins, and to the house of Jacob their iniquities.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "They seek me day by day, and desire to know my ways, as a people that had done righteousness, and had not forsaken the judgment of their God: they now ask of me righteous judgment, and desire to draw nigh to God,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "saying, Why have we fasted, and thou regardest not? [why] have we afflicted our souls, and thou didst not know it? Nay, in the days of your fasts ye find your pleasures, and all them that are under your power ye wound.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "If ye fast for quarrels and strifes, and smite the lowly with [your] fists, wherefore do ye fast to me as [ye do] this day, so that your voice may be heard in crying?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "I have not chosen this fast, nor [such] a day for a man to afflict his soul; neither though thou shouldest bend down thy neck as a ring, and spread under thee sackcloth and ashes, neither thus shall ye call a fast acceptable.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "I have not chosen such a fast, saith the Lord; but do thou loose every burden of iniquity, do thou untie the knots of hard bargains, set the bruised free, and cancel every unjust account.",
+      "highlights": [
+        {
+          "phrase": "loose every burden of iniquity, do thou untie the knots of hard bargains, set the bruised free, and cancel every unjust account.",
+          "type": "lxx_bridge",
+          "preview": "SPLICED VERBATIM BY JESUS INTO HIS LUKE 4:18 NAZARETH SERMON! → LXX ἀπόστειλον τεθραυσμένους ἐν ἀφέσει (“set the bruised free”) is fused straight into Isaiah 61:1 as Messiah’s Jubilee manifesto!",
+          "hebrew": "הֲלוֹא זֶה צוֹם אֶבְחָרֵהוּ פַּתֵּחַ חַרְצֻבּוֹת רֶשַׁע הַתֵּר אֲגֻדּוֹת מוֹטָה וְשַׁלַּח רְצוּצִים חָפְשִׁים (“Is not this the fast that I choose: to loose the bonds of wickedness, to undo the straps of the yoke, to let the oppressed/crushed go free?”)",
+          "lxx_greek": "ἀλλὰ λῦε πάντα σύνδεσμον ἀδικίας, διάλυε στραγγαλιὰς βιαίων συναλλαγμάτων, ἀπόστειλον τεθραυσμένους ἐν ἀφέσει καὶ πᾶσαν συγγραφὴν ἄδικον διάσπα (“But loose every bond of injustice, untie the knots of coercive contracts, send away the crushed in release, and tear up every unjust document”)",
+          "nt_key": "Luke 4:18; Matthew 6:16–18; Job 31:16–22; James 1:27",
+          "note": "Read Luke 4:18 side-by-side with Isaiah 61:1 and Isaiah 58:6! Isaiah 61:1 does NOT contain the clause “to set at liberty them that are bruised” (ἀποστεῖλαι τεθραυσμένους ἐν ἀφέσει)—Jesus deliberately fused Isaiah 58:6 LXX straight into Isaiah 61:1 using the rabbinic gezerah shavah rule (linking both texts via ἄφεσις, “Jubilee release”)! And as your note observes, Isaiah 58:6–7 mirrors Job 31’s covenant ethic: God rejects hungry stomachs coupled with clenched fists, choosing instead sacrificial mercy that breaks oppression!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa58_true_fast"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "set the bruised free",
+          "greek": "ἀπόστειλον τεθραυσμένους ἐν ἀφέσει",
+          "tag": "NT Link",
+          "tip": "Exact LXX phrase Jesus inserted into His Nazareth reading of Isaiah 61:1 (Luke 4:18), fusing both Jubilee passages via aphesis ('release')!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Break thy bread to the hungry, and lead the unsheltered poor to thy house: if thou seest one naked, clothe [him], and thou shalt not disregard the relations of thine own seed.",
+      "highlights": [
+        {
+          "phrase": "Break thy bread to the hungry, and lead the unsheltered poor to thy house: if thou seest one naked, clothe [him], and thou shalt not disregard the relations of thine own seed.",
+          "type": "legal_covenant",
+          "preview": "THE SHEEP & GOATS RUBRIC OF MATTHEW 25:35–40! → Hungry fed, homeless welcomed, naked clothed — exact criteria of Messiah’s judgment of the nations AND Job 31:16–20!",
+          "hebrew": "הֲלוֹא פָרֹס לָרָעֵב לַחְמֶךָ וַעֲנִיִּים מְרוּדִים תָּבִיא בָיִת כִּי־תִרְאֶה עָרֹם וְכִסִּיתוֹ וּמִבְּשָׂרְךָ לֹא תִתְעַלָּם (“Is it not to share your bread with the hungry and bring the homeless poor into your house; when you see the naked, to cover him, and not to hide yourself from your own flesh?”)",
+          "lxx_greek": "διάθρυπτε πεινῶντι τὸν ἄρτον σου καὶ πτωχοὺς ἀστέγους εἴσαγε εἰς τὸν οἶκόν σου· ἐὰν ἴδῃς γυμνόν, περίβαλε, καὶ ἀπὸ τῶν οἰκείων τοῦ σπέρματός σου οὐχ ὑπερόψῃ (“Break your bread to the hungry, and bring unsheltered poor into your house; if you see someone naked, clothe him, and you shall not disregard those of your own kin”)",
+          "nt_key": "Matthew 25:35–40; Job 31:16–20; 1 John 3:17–18; James 2:15–16",
+          "note": "Compare Isaiah 58:7 item-by-item with Matthew 25:35–36: hungry → bread, unsheltered stranger → brought into your house, naked → clothed! True fasting is never starving yourself to impress heaven while ignoring suffering neighbors—it is redirecting what you withhold from yourself into rescue for the vulnerable!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa58_true_fast"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Then shall thy light break forth as the morning, and thy health shall speedily spring forth: and thy righteousness shall go before thee, and the glory of God shall compass thee.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Then shalt thou cry, and God shall hearken to thee; while thou art yet speaking he will say, Behold, I am here. If thou remove from thee the band, and the stretching forth of the hands, and murmuring speech;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "and [if] thou give bread to the hungry from thy heart, and satisfy the afflicted soul; then shall thy light spring up in darkness, and thy darkness [shall be] as noon-day:",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "and thy God shall be with thee continually, and thou shalt be satisfied according as thy soul desires; and thy bones shall be made fat, and shall be as a well-watered garden, and as a fountain [from] which the water has not failed.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And thy old waste desert [places] shall be built up, and thy foundations shall last through all generations; and thou shalt be called a repairer of breaches, and thou shalt cause thy paths between to be in peace.",
+      "highlights": [
+        {
+          "phrase": "And thy old waste desert [places] shall be built up, and thy foundations shall last through all generations; and thou shalt be called a repairer of breaches,",
+          "type": "typology_clock",
+          "preview": "“REPAIRER OF BREACHES” (גֹּדֵר פֶּרֶץ) → Reverses Ezekiel 13:5 & 22:30 (false prophets who refused to stand in the gap/breach) — restored Zion rebuilds ancient foundations!",
+          "hebrew": "וּבָנוּ מִמְּךָ חָרְבוֹת עוֹלָם מוֹסְדֵי דוֹר־וָדוֹר תְּקוֹמֵם וְקֹרָא לְךָ גֹּדֵר פֶּרֶץ מְשֹׁבֵב נְתִיבוֹת לָשָׁבֶת (“And those from among you shall rebuild the ancient ruins; you shall raise up the foundations of many generations; and you shall be called the repairer of the breach, the restorer of streets to dwell in”)",
+          "lxx_greek": "καὶ οἰκοδομηθήσονταί σου αἱ ἔρημοι αἰώνιοι, καὶ ἔσται σου τὰ θεμέλια αἰώνια γενεῶν γενεαῖς, καὶ κληθήσῃ Οἰκοδόμος φραγμῶν (“And your ancient deserts shall be built up, and your foundations shall last for generations of generations, and you shall be called Builder of fences/breaches”)",
+          "nt_key": "Ezekiel 13:5; Ezekiel 22:30; Isaiah 61:4; Amos 9:11",
+          "note": "Remember Ezekiel 13:5 & 22:30 where God searched in vain for someone to “repair the wall and stand in the breach” before judgment fell? Here in Isaiah 58:12, the faithful, merciful remnant becomes the exact opposite—the “Repairer of the Breach” who raises up the ancient ruins for generations to come!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa58_true_fast"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "a repairer of breaches",
+          "greek": "Οἰκοδόμος φραγμῶν",
+          "tag": "Hebrew Root",
+          "tip": "Hebrew goder peretz ('waller-up of the breach'), directly reversing the faithless prophets of Ezekiel 13:5 who never repaired the wall."
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "If thou turn away thy foot from the sabbath, so as not to do thy pleasure on the holy days, and shalt call the sabbaths delightful, holy to God; [if] thou shalt not lift up thy foot to work, nor speak a word in anger out of thy mouth,",
+      "highlights": [
+        {
+          "phrase": "If thou turn away thy foot from the sabbath, so as not to do thy pleasure on the holy days, and shalt call the sabbaths delightful, holy to God;",
+          "type": "legal_covenant",
+          "preview": "THE SABBATH AS DELIGHT, NOT BURDEN → Points ahead to Christ as Lord of the Sabbath (Mark 2:27–28) & the eternal Sabbatismos rest remaining for God’s people (Hebrews 4:9)!",
+          "hebrew": "אִם־תָּשִׁיב מִשַּׁבָּת רַגְלֶךָ עֲשׂוֹת חֲפָצֶיךָ בְּיוֹם קָדְשִׁי וְקָרָאתָ לַשַּׁבָּת עֹנֶג לִקְדוֹשׁ יְהוָה מְכֻבָּד (“If you turn back your foot from the Sabbath, from doing your pleasure on My holy day, and call the Sabbath a delight and the holy day of YHWH honorable”)",
+          "lxx_greek": "ἐὰν ἀποστρέψῃς τὸν πόδα σου ἀπὸ τῶν σαββάτων τοῦ μὴ ποιεῖν τὰ θελήματά σου ἐν τῇ ἡμέρᾳ τῇ ἁγίᾳ καὶ καλέσεις τὰ σάββατα τρυφερά, ἅγια τῷ θεῷ σου (“If you turn away your foot from the Sabbaths so as not to do your own wishes on the holy day, and call the Sabbaths delightful, holy to your God”)",
+          "nt_key": "Mark 2:27–28; Hebrews 4:9–11; Isaiah 66:23",
+          "note": "God never invented the Sabbath as a gloomy legalistic straitjacket—He calls it עֹנֶג (oneg, “exquisite delight,” the exact root of Edenic pleasure!). Ceasing from self-serving commerce to delight in God anticipates the eternal Sabbath-rest (σαββατισμός) Christ secures for His people in Hebrews 4:9 and Isaiah 66:23!",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "then shalt thou trust on the Lord; and he shall bring thee up to the good places of the land, and feed thee with the heritage of Jacob thy father: for the mouth of the Lord has spoken this.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 58,
+  "lxx_structural_note": "MT 58 = LXX 58 (exact 14-verse alignment). Verse 6 contains one of the most famous LXX-to-Gospel fingerprints in the entire New Testament: LXX’s exact clause ἀπόστειλον τεθραυσμένους ἐν ἀφέσει (“set the bruised free”) is lifted word-for-word by Jesus in Luke 4:18 and woven directly into His quotation of Isaiah 61:1!",
+  "exhibits": [
+    {
+      "id": "isa58_true_fast",
+      "type": "table",
+      "title": "Isaiah 58 — Ritual Theater vs. The Fast God Chooses",
+      "subtitle": "How Isaiah 58 bridges Job 31, Jesus’ Nazareth Manifesto (Luke 4:18), and the Judgment of the Nations (Matt 25:35–40).",
+      "verses": [
+        6,
+        7,
+        12
+      ],
+      "columns": [
+        "False Religious Fast (vv. 3–5)",
+        "God’s Chosen Fast (vv. 6–7)",
+        "Promise & NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "Bowing head like a reed in sackcloth while exploiting workers",
+          "Loose bonds of wickedness; set the bruised free (v. 6)",
+          "Spliced verbatim into Jesus’ Nazareth Jubilee manifesto (Luke 4:18)"
+        ],
+        [
+          "Fasting for quarrels, strife, and striking with wicked fists",
+          "Break bread to hungry, shelter homeless, clothe naked (v. 7)",
+          "Job 31 mercy ethic & exact Sheep-and-Goats standard (Matt 25:35–40)"
+        ],
+        [
+          "Crying out in vain while darkness lingers",
+          "Light breaks like dawn; called “Repairer of Breaches” (vv. 8–12)",
+          "Ancient foundations rebuilt; reverses Ezekiel 13:5’s unmended wall"
+        ]
+      ]
+    }
+  ]
+}
