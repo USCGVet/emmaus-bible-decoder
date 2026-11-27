@@ -1,0 +1,354 @@
+{
+  "book": "Luke",
+  "chapter": 24,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The Road to Emmaus and the Upper Room commissioning: the risen Christ personally decodes (διερμηνεύω) Moses, the Prophets, and the Psalms as concealed architecture of His suffering, third-day resurrection, and coming glory—opening blinded eyes to read the Old Testament anew.",
+  "anchors": [
+    "hebrews_9_trigger",
+    "jeremiah_28_blueprint",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now upon the first day of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain others with them.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And they found the stone rolled away from the sepulchre.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And they entered in, and found not the body of the Lord Jesus.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And it came to pass, as they were much perplexed thereabout, behold, two men stood by them in shining garments:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And as they were afraid, and bowed down their faces to the earth, they said unto them, Why seek ye the living among the dead?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "He is not here, but is risen: remember how he spake unto you when he was yet in Galilee,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Saying, The Son of man must be delivered into the hands of sinful men, and be crucified, and the third day rise again.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they remembered his words,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And returned from the sepulchre, and told all these things unto the eleven, and to all the rest.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "It was Mary Magdalene, and Joanna, and Mary the mother of James, and other women that were with them, which told these things unto the apostles.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And their words seemed to them as idle tales, and they believed them not.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Then arose Peter, and ran unto the sepulchre; and stooping down, he beheld the linen clothes laid by themselves, and departed, wondering in himself at that which was come to pass.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And, behold, two of them went that same day to a village called Emmaus, which was from Jerusalem about threescore furlongs.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And they talked together of all these things which had happened.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And it came to pass, that, while they communed together and reasoned, Jesus himself drew near, and went with them.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "But their eyes were holden that they should not know him.",
+      "highlights": [
+        {
+          "phrase": "But their eyes were holden that they should not know him.",
+          "type": "typology_clock",
+          "preview": "Hidden by Design (Matt 13:10–17; Dan 12:9) → Concealed until Christ opens their eyes at the table (v. 31)",
+          "hebrew": "οἱ δὲ ὀφθαλμοὶ αὐτῶν ἐκρατοῦντο τοῦ μὴ ἐπιγνῶναι αὐτόν (Lit. “But their eyes were held back so as not to recognize Him”)",
+          "lxx_greek": "LXX Dan 12:9: πεφραγμένοι καὶ ἐσφραγισμένοι οἱ λόγοι (“The words are closed up and sealed until the appointed time”)",
+          "nt_key": "Matthew 13:10–17; 2 Corinthians 3:14–16; Daniel 9:24",
+          "note": "God intentionally conceals prophetic mechanics inside historical scenes (lens.md §1). Even while walking face-to-face with the risen Messiah, the disciples’ eyes remain veiled until He first unlocks the Old Testament Scriptures (v. 27) and breaks the bread (v. 31).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And he said unto them, What manner of communications are these that ye have one to another, as ye walk, and are sad?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the one of them, whose name was Cleopas, answering said unto him, Art thou only a stranger in Jerusalem, and hast not known the things which are come to pass there in these days?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And he said unto them, What things? And they said unto him, Concerning Jesus of Nazareth, which was a prophet mighty in deed and word before God and all the people:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And how the chief priests and our rulers delivered him to be condemned to death, and have crucified him.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "But we trusted that it had been he which should have redeemed Israel: and beside all this, to day is the third day since these things were done.",
+      "highlights": [
+        {
+          "phrase": "to day is the third day since these things were done.",
+          "type": "typology_clock",
+          "preview": "τρίτην ταύτην ἡμέραν → Unwitting echo of Hosea 6:2 (‘on the third day He will raise us up’)",
+          "hebrew": "τρίτην ταύτην ἡμέραν ἄγει ἀφ᾽ οὗ ταῦτα ἐγένετο (Lit. “It is now this third day since these things happened”)",
+          "lxx_greek": "LXX Hos 6:2: ἐν τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστησόμεθα (“On the third day we shall arise and live before Him”)",
+          "nt_key": "Hosea 6:2; 1 Corinthians 15:4; Jeremiah 28:3",
+          "note": "Cleopas speaks the exact prophetic timestamp (‘the third day’) in despair without realizing Hosea 6:2 has just been fulfilled beside him—the literal firstfruits of the larger two-day / third-day macro-clock.",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "Yea, and certain women also of our company made us astonished, which were early at the sepulchre;",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And when they found not his body, they came, saying, that they had also seen a vision of angels, which said that he was alive.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And certain of them which were with us went to the sepulchre, and found it even so as the women had said: but him they saw not.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken:",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Ought not Christ to have suffered these things, and to enter into his glory?",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself.",
+      "highlights": [
+        {
+          "phrase": "And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself.",
+          "type": "lxx_bridge",
+          "preview": "διερμήνευσεν (diermēneusen — ‘decoded / interpreted’) → The foundational Luke 24 hermeneutic lens",
+          "hebrew": "ἀρξάμενος ἀπὸ Μωϋσέως καὶ ἀπὸ πάντων τῶν προφητῶν διερμήνευσεν αὐτοῖς (Lit. “Beginning from Moses and from all the prophets, He interpreted/decoded for them”)",
+          "lxx_greek": "Greek root ἑρμηνεύω / διερμηνεύω (“Hermeneutics — thoroughly interpreting & unlocking concealed meaning across every OT scroll”)",
+          "nt_key": "Deuteronomy 32:43; Genesis 7:1; Exodus 9:16; Isaiah 26:19",
+          "note": "Luke uses the compound verb διερμηνεύω (‘thoroughly translate/decode’) to describe Jesus walking chronologically from Moses through all the Prophets—proving the Old Testament is not a collection of disconnected moral stories, but one unified, high-context blueprint of Christ.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And they drew nigh unto the village, whither they went: and he made as though he would have gone further.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "But they constrained him, saying, Abide with us: for it is toward evening, and the day is far spent. And he went in to tarry with them.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And their eyes were opened, and they knew him; and he vanished out of their sight.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And they rose up the same hour, and returned to Jerusalem, and found the eleven gathered together, and them that were with them,",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Saying, The Lord is risen indeed, and hath appeared to Simon.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And they told what things were done in the way, and how he was known of them in breaking of bread.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And as they thus spake, Jesus himself stood in the midst of them, and saith unto them, Peace be unto you.",
+      "highlights": [
+        {
+          "phrase": "Peace be unto you",
+          "type": "lxx_bridge",
+          "preview": "Εἰρήνη ὑμῖν → The risen Peace-Prophet of Jeremiah 28:9 (εἰς εἰρήνην) & Ephesians 2:14–17",
+          "hebrew": "Εἰρήνη ὑμῖν (Lit. “Peace to you” — Greek equivalent of Hebrew Shalom aleikhem)",
+          "lxx_greek": "LXX Jer 35:9 / MT 28:9: ὁ προφήτης ὁ προφητεύσας εἰς εἰρήνην (“The prophet who prophesied for peace — validated when the word comes to pass”)",
+          "nt_key": "Jeremiah 28:9; Ephesians 2:14; Ezekiel 37:26",
+          "note": "Christ’s first greeting to the gathered apostles echoes the Peace-Prophet signature of Jeremiah 28:9 and inaugurates Ezekiel 37:26’s everlasting covenant of peace (διαθήκη εἰρήνης).",
+          "confidence": "strong_echo",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 37,
+      "text": "But they were terrified and affrighted, and supposed that they had seen a spirit.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And he said unto them, Why are ye troubled? and why do thoughts arise in your hearts?",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "Behold my hands and my feet, that it is I myself: handle me, and see; for a spirit hath not flesh and bones, as ye see me have.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And when he had thus spoken, he shewed them his hands and his feet.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And while they yet believed not for joy, and wondered, he said unto them, Have ye here any meat?",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And they gave him a piece of a broiled fish, and of an honeycomb.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And he took it, and did eat before them.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And he said unto them, These are the words which I spake unto you, while I was yet with you, that all things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me.",
+      "highlights": [
+        {
+          "phrase": "all things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me.",
+          "type": "legal_covenant",
+          "preview": "Torah + Prophets + Psalms → Explicitly names all three divisions of the Hebrew canon as binding blueprints",
+          "hebrew": "ἐν τῷ νόμῳ Μωϋσέως καὶ τοῖς προφήταις καὶ ψαλμοῖς περὶ ἐμοῦ (Lit. “In the Law of Moses and the Prophets and Psalms concerning Me”)",
+          "lxx_greek": "Tripartite Hebrew Tanakh: Torah, Nevi’im, Ketuvim (“Law, Prophets, and Writings/Psalms — the exact 3-part architecture of EMMAUS”)",
+          "nt_key": "Psalm 2:7; Psalm 102:25; Deuteronomy 32:39; Job 38:4",
+          "note": "Jesus locks in the exact scope of the Luke 24 Decoder: the Law of Moses, the Prophets, and the Psalms all carry binding (δεῖ — ‘must be fulfilled’) Christological architecture that requires an opened mind (v. 45, διήνοιξεν αὐτῶν τὸν νοῦν) to perceive.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 45,
+      "text": "Then opened he their understanding, that they might understand the scriptures,",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And said unto them, Thus it is written, and thus it behoved Christ to suffer, and to rise from the dead the third day:",
+      "highlights": [
+        {
+          "phrase": "it behoved Christ to suffer, and to rise from the dead the third day",
+          "type": "lxx_bridge",
+          "preview": "ἀναστῆναι ἐκ νεκρῶν τῇ τρίτῃ ἡμέρᾳ → Direct Apostolic unlock of Hosea 6:2 & Isaiah 26:19",
+          "hebrew": "παθεῖν τὸν χριστὸν καὶ ἀναστῆναι ἐκ νεκρῶν τῇ τρίτῃ ἡμέρᾳ (Lit. “For the Christ to suffer and to rise from the dead on the third day”)",
+          "lxx_greek": "LXX Hos 6:2: ἐν τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστησόμεθα · LXX Isa 26:19 (“On the third day we shall arise” + “the dead shall rise”)",
+          "nt_key": "Hosea 6:2; Isaiah 26:19; 1 Corinthians 15:4",
+          "note": "Notice the exact verb ἀνίστημι (‘rise’) combined with ‘the third day’—directly unlocking Hosea 6:2 as a Christological resurrection prophecy first, before its wider national fulfillment.",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 47,
+      "text": "And that repentance and remission of sins should be preached in his name among all nations, beginning at Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "And ye are witnesses of these things.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "And, behold, I send the promise of my Father upon you: but tarry ye in the city of Jerusalem, until ye be endued with power from on high.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "And he led them out as far as to Bethany, and he lifted up his hands, and blessed them.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "And it came to pass, while he blessed them, he was parted from them, and carried up into heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "And they worshipped him, and returned to Jerusalem with great joy:",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "And were continually in the temple, praising and blessing God. Amen.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "NT Decoder Charter Chapter: Luke 24:27 and 24:44 establish the master hermeneutic of this entire Codex—reading the Law of Moses, the Prophets, and the Psalms as concealed blueprints of Christ and the end times."
+}

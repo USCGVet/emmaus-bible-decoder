@@ -1,0 +1,266 @@
+{
+  "book": "Psalm",
+  "chapter": 102,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "A prophetic lament of the afflicted Messiah and exiled Zion: locking Zion’s restoration explicitly to God’s fixed Feast calendar (מוֹעֵד / καιρός, v. 13), announcing a newly created commonwealth (v. 18), and climaxing in the Father’s eternal coronation of the Son who laid earth’s foundations and will roll up the heavens like a cloak (Heb 1:10–12).",
+  "anchors": [
+    "nested_clocks",
+    "politeia_commonwealth",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Hear my prayer, O Lord, and let my cry come to thee.",
+      "highlights": [],
+      "lxx_verse": 2
+    },
+    {
+      "verse": 2,
+      "text": "Turn not away thy face from me: in the day [when] I am afflicted, incline thine ear to me: in the day [when] I shall call upon thee, speedily hear me.",
+      "highlights": [],
+      "lxx_verse": 3
+    },
+    {
+      "verse": 3,
+      "text": "For my days have vanished like smoke, and my bones have been parched like a stick.",
+      "highlights": [],
+      "lxx_verse": 4
+    },
+    {
+      "verse": 4,
+      "text": "I am blighted like grass, and my heart is dried up; for I have forgotten to eat my bread.",
+      "highlights": [],
+      "lxx_verse": 5
+    },
+    {
+      "verse": 5,
+      "text": "By reason of the voice of my groaning, my bone has cleaved to my flesh.",
+      "highlights": [],
+      "lxx_verse": 6
+    },
+    {
+      "verse": 6,
+      "text": "I have become like a pelican of the wilderness;",
+      "highlights": [],
+      "lxx_verse": 7
+    },
+    {
+      "verse": 7,
+      "text": "I have become like an owl in a ruined house. I have watched, and am become as a sparrow dwelling alone on a roof.",
+      "highlights": [],
+      "lxx_verse": 8
+    },
+    {
+      "verse": 8,
+      "text": "All the day long mine enemies have reproached me; and they that praised me have sworn against me.",
+      "highlights": [],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 9,
+      "text": "For I have eaten ashes as it were bread, and mingled my drink with weeping;",
+      "highlights": [],
+      "lxx_verse": 10
+    },
+    {
+      "verse": 10,
+      "text": "because of thine anger and thy wrath: for thou hast lifted me up, and dashed me down.",
+      "highlights": [],
+      "lxx_verse": 11
+    },
+    {
+      "verse": 11,
+      "text": "My days have declined like a shadow; and I am withered like grass.",
+      "highlights": [],
+      "lxx_verse": 12
+    },
+    {
+      "verse": 12,
+      "text": "But thou, Lord, endurest for ever, and thy memorial to generation and generation.",
+      "highlights": [],
+      "lxx_verse": 13
+    },
+    {
+      "verse": 13,
+      "text": "Thou shalt arise, and have mercy upon Sion: for [it is] time to have mercy upon her, for the set time is come.",
+      "highlights": [
+        {
+          "phrase": "Thou shalt arise, and have mercy upon Sion: for [it is] time to have mercy upon her, for the set time is come.",
+          "type": "typology_clock",
+          "preview": "כִּי־בָא מוֹעֵד / ὅτι ἥκει καιρός → Anchor E lock: Zion’s restoration is bound to the fixed Feast calendar (Mo’edim)",
+          "hebrew": "כִּי־עֵת לְחֶנְנָהּ כִּי־בָא מוֹעֵד (ki-va mo’ed — ‘the appointed feast-time has come’)",
+          "lxx_greek": "σὺ ἀναστὰς οἰκτειρήσεις τὴν Σιών, ὅτι καιρὸς τοῦ οἰκτειρῆσαι αὐτήν, ὅτι ἥκει καιρός (hēkei kairos — “You shall arise and have mercy upon Zion, for it is time to have mercy on her, for the appointed season has come”)",
+          "nt_key": "Luke 21:24; Romans 11:25; Jeremiah 28:17; Exodus 9:5",
+          "note": "The Hebrew noun מוֹעֵד (mo’ed) is the technical Torah term for God’s appointed Feasts (Lev 23). Translated καιρός (‘fixed appointed season’) in the LXX, v. 13 locks Zion’s restoration to God’s prophetic feast calendar—specifically pointing toward the unfulfilled 7th-month Fall Mo’edim (Trumpets → Atonement → Tabernacles).",
+          "confidence": "locked",
+          "clock": "moedim",
+          "anchor": "nested_clocks"
+        }
+      ],
+      "lxx_verse": 14,
+      "glosses": [
+        {
+          "phrase": "set time",
+          "greek": "καιρός",
+          "tag": "Greek Nuance",
+          "tip": "Greek kairos ('appointed prophetic moment', Heb. mo'ed) — same root as Gen 1:14 & Dan 7:22."
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "For thy servants have taken pleasure in her stones, and they shall pity her dust.",
+      "highlights": [],
+      "lxx_verse": 15
+    },
+    {
+      "verse": 15,
+      "text": "So the nations shall fear thy name, O Lord, and all kings thy glory.",
+      "highlights": [],
+      "lxx_verse": 16
+    },
+    {
+      "verse": 16,
+      "text": "For the Lord shall build up Sion, and shall appear in his glory.",
+      "highlights": [
+        {
+          "phrase": "For the Lord shall build up Sion, and shall appear in his glory.",
+          "type": "lxx_bridge",
+          "preview": "ὀφθήσεται ἐν τῇ δόξῃ αὐτοῦ → Exact Parousia verb ὀφθήσεται (‘shall appear’) lifted in Hebrews 9:28",
+          "hebrew": "כִּי־בָנָה יְהוָה צִיּוֹן נִרְאָה בִּכְבוֹדוֹ (nir’ah bi-khvodo — “For YHWH has built up Zion; He has appeared in His glory”)",
+          "lxx_greek": "ὅτι οἰκοδομήσει κύριος τὴν Σιών καὶ ὀφθήσεται ἐν τῇ δόξῃ αὐτοῦ (ophthēsetai — “For the Lord shall build up Zion, and He shall be seen in His glory”)",
+          "nt_key": "Hebrews 9:28 (ὀφθήσεται); Matthew 24:30; Isaiah 26:1",
+          "note": "Notice the tense and verb in the LXX: future passive ὀφθήσεται (‘He will appear in His glory’)—the identical verb Hebrews 9:28 uses when the High Priest emerges a second time from behind the heavenly veil, linking Zion’s rebuilding directly to the Second Coming.",
+          "confidence": "locked",
+          "clock": "moedim",
+          "anchor": "hebrews_9_trigger"
+        }
+      ],
+      "lxx_verse": 17
+    },
+    {
+      "verse": 17,
+      "text": "He has had regard to the prayer of the lowly, and has not despised their petition.",
+      "highlights": [],
+      "lxx_verse": 18
+    },
+    {
+      "verse": 18,
+      "text": "Let this be written for another generation; and the people that shall be created shall praise the Lord.",
+      "highlights": [
+        {
+          "phrase": "and the people that shall be created shall praise the Lord.",
+          "type": "legal_covenant",
+          "preview": "עַם נִבְרָא / λαὸς ὁ κτιζόμενος → ‘A people being created’ anticipates Paul’s ‘one new man’ in Ephesians 2:15",
+          "hebrew": "וְעַם נִבְרָא יְהַלֶּל־יָהּ (ve-am nivra — “and a people yet to be created shall praise Yah”)",
+          "lxx_greek": "καὶ λαὸς ὁ κτιζόμενος αἰνέσει τὸν κύριον (laos ho ktizomenos — “and the people that is being created shall praise the Lord”)",
+          "nt_key": "Ephesians 2:15; Ephesians 2:19; 2 Corinthians 5:17",
+          "note": "Hebrew bara (used exclusively for divine creation, Gen 1:1) and LXX κτίζω (‘create’) announce a newly created covenant people alongside Zion’s rebuilding—anticipating Ephesians 2:10–19 where Christ creates (κτίσῃ) Jew and Gentile into one new humanity within Israel’s commonwealth (πολιτεία).",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "lxx_verse": 19
+    },
+    {
+      "verse": 19,
+      "text": "For he has looked out from the height of his sanctuary; the Lord looked upon the earth from heaven;",
+      "highlights": [],
+      "lxx_verse": 20
+    },
+    {
+      "verse": 20,
+      "text": "to hear the groaning of the fettered ones, to loosen the sons of the slain;",
+      "highlights": [
+        {
+          "phrase": "to hear the groaning of the fettered ones, to loosen the sons of the slain",
+          "type": "lxx_bridge",
+          "preview": "υἱοὺς τῶν τεθανατωμένων → Literally ‘to release the sons of the slain’ — resurrection of the dead remnant (Isa 26:19)",
+          "hebrew": "לִשְׁמֹעַ אֶנְקַת אָסִיר לְפַתֵּחַ בְּנֵי תְמוּתָה (benei temutah — “to hear the groaning of the prisoner, to release those doomed to death”)",
+          "lxx_greek": "τοῦ ἀκοῦσαι τοῦ στεναγμοῦ τῶν πεπεδημένων, τοῦ λῦσαι τοὺς υἱοὺς τῶν τεθανατωμένων (“to hear the groaning of the fettered, to loose the sons of the slain”)",
+          "nt_key": "Hebrews 2:15; Isaiah 26:19; John 5:28",
+          "note": "Right after looking down from His heavenly sanctuary (v. 19), Yahweh acts to unbind ‘the sons of those put to death’ (LXX τεθανατωμένων)—connecting directly to the physical liberation of the slain remnant in Isaiah 26:19, Ezekiel 37, and Christ freeing those held in lifelong slavery to death (Heb 2:15).",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "lxx_verse": 21
+    },
+    {
+      "verse": 21,
+      "text": "to proclaim the name of the Lord in Sion, and his praise in Jerusalem;",
+      "highlights": [],
+      "lxx_verse": 22
+    },
+    {
+      "verse": 22,
+      "text": "when the people are gathered together, and the kings, to serve the Lord.",
+      "highlights": [],
+      "lxx_verse": 23
+    },
+    {
+      "verse": 23,
+      "text": "He answered him in the way of his strength: tell me the fewness of my days.",
+      "highlights": [],
+      "lxx_verse": 24
+    },
+    {
+      "verse": 24,
+      "text": "Take me not away in the midst of my days: thy years [are] through all generations.",
+      "highlights": [],
+      "lxx_verse": 25
+    },
+    {
+      "verse": 25,
+      "text": "In the beginning thou, O Lord, didst lay the foundation of the earth; and the heavens are the works of thine hands.",
+      "highlights": [
+        {
+          "phrase": "In the beginning thou, O Lord, didst lay the foundation of the earth; and the heavens are the works of thine hands.",
+          "type": "lxx_bridge",
+          "preview": "κατ᾽ ἀρχάς σύ, κύριε, τὴν γῆν ἐθεμελίωσας → Quoted verbatim in Hebrews 1:10 as the Father addressing Jesus!",
+          "hebrew": "לְפָנִים הָאָרֶץ יָסַדְתָּ וּמַעֲשֵׂה יָדֶיךָ שָׁמָיִם (“Of old You laid the foundation of the earth, and the heavens are the work of Your hands”)",
+          "lxx_greek": "κατ᾽ ἀρχὰς σύ, κύριε, τὴν γῆν ἐθεμελίωσας, καὶ ἔργα τῶν χειρῶν σού εἰσιν οἱ οὐρανοί (“In the beginning You, Lord, laid the foundation of the earth, and the heavens are the works of Your hands”)",
+          "nt_key": "Hebrews 1:10; Job 38:4; John 1:1",
+          "note": "In the LXX (101:24–28), after the afflicted Messiah cries out over His days being cut short in mid-life (vv. 23–24), the Father answers Him with vv. 25–27. The author of Hebrews lifts these exact three verses verbatim in Hebrews 1:10–12—proving the suffering Servant whose life was cut off in His prime is the eternal Creator who laid earth’s foundations (answering Job 38:4).",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ],
+      "lxx_verse": 26
+    },
+    {
+      "verse": 26,
+      "text": "They shall perish, but thou remainest: and [they all] shall wax old as a garment; and as a vesture shalt thou fold them, and they shall be changed.",
+      "highlights": [
+        {
+          "phrase": "and as a vesture shalt thou fold them, and they shall be changed.",
+          "type": "lxx_bridge",
+          "preview": "ὡσεὶ περιβόλαιον ἑλίξεις αὐτούς → LXX adds ‘roll them up’ (ἑλίξεις), quoted verbatim in Heb 1:12 & echoed in Rev 6:14 / Isa 34:4",
+          "hebrew": "כַּלְּבוּשׁ תַּחֲלִיפֵם וְיַחֲלֹפוּ (ka-levush tachalifem — “like a garment You will change them, and they will pass away”)",
+          "lxx_greek": "καὶ ὡσεὶ περιβόλαιον ἑλίξεις αὐτούς, καὶ ἀλλαγήσονται (helixeis — “and as a mantle You shall roll them up, and they shall be changed”)",
+          "nt_key": "Hebrews 1:12; Revelation 6:14; 2 Peter 3:10",
+          "note": "Notice the LXX verb ἑλίξεις (‘you will roll them up like a mantle’) lifted verbatim in Hebrews 1:12 and echoing Isaiah 34:4 / Revelation 6:14 (the sky rolled up like a scroll). Verse 27 immediately adds ‘but You are the same (σὺ δὲ ὁ αὐτὸς εἶ),’ directly inspiring Hebrews 13:8 (‘Jesus Christ is the same yesterday, today, and forever’).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ],
+      "lxx_verse": 27
+    },
+    {
+      "verse": 27,
+      "text": "But thou art the same, and thy years shall not fail.",
+      "highlights": [],
+      "lxx_verse": 28
+    },
+    {
+      "verse": 28,
+      "text": "The children of thy servants shall dwell [securely], and their seed shall prosper for ever.",
+      "highlights": [],
+      "lxx_verse": 29
+    }
+  ],
+  "lxx_chapter": 101,
+  "lxx_structural_note": "MT Psalm 102 maps to LXX Psalm 101 (with +1 verse offset because the superscription is v. 1 in LXX). Crucially, the Septuagint reads vv. 23–27 (LXX 24–28) as a dialogue between the suffering Messiah whose days are cut short and God the Father answering Him—explaining why Hebrews 1:10–12 quotes vv. 25–27 verbatim as the Father addressing Jesus."
+}

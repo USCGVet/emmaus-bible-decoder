@@ -1,0 +1,236 @@
+{
+  "book": "Genesis",
+  "chapter": 12,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Counter-Babel Covenant Charter: God answers Babel’s self-made “name” by calling Abram out of Haran (Acts 7:3), preaching the Gospel beforehand to the nations through Israel (LXX v. 3 → Gal 3:8), locking the land promise to ONE singular Seed—Christ (LXX v. 7 → Gal 3:16), and rehearsing the entire Exodus in miniature inside Egypt (vv. 10–20).",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Lord said to Abram, Go forth out of thy land and out of thy kindred, and out of the house of thy father, and come into the land which I shall shew thee.",
+      "highlights": [
+        {
+          "phrase": "Go forth out of thy land and out of thy kindred, and out of the house of thy father, and come into the land which I shall shew thee.",
+          "type": "lxx_bridge",
+          "preview": "לֶךְ־לְךָ (only here & Gen 22:2!) + LXX Ἔξελθε ἐκ τῆς γῆς σου → Quoted verbatim by Stephen (Acts 7:3; Heb 11:8)",
+          "hebrew": "לֶךְ־לְךָ מֵאַרְצְךָ וּמִמּוֹלַדְתְּךָ וּמִבֵּית אָבִיךָ (lekh-lekha — “go for yourself”)",
+          "lxx_greek": "Ἔξελθε ἐκ τῆς γῆς σου καὶ ἐκ τῆς συγγενείας σου καὶ ἐκ τοῦ οἴκου τοῦ πατρός σου (“Go forth out of your land, and out of your kindred, and out of your father’s house”)",
+          "nt_key": "Acts 7:3; Hebrews 11:8–10; Genesis 22:2",
+          "note": "The striking Hebrew command לֶךְ־לְךָ (lekh-lekha, “go forth for yourself”) occurs ONLY TWICE in the entire Hebrew Bible—forming the exact bookends of Abraham’s faith: here (Gen 12:1, surrendering his past in Ur/Haran) and Genesis 22:2 (surrendering his future on Mount Moriah). Stephen quotes LXX Genesis 12:1 word-for-word before the Sanhedrin in Acts 7:3, and Hebrews 11:8–10 notes Abram obeyed looking forward to the heavenly city whose architect is God.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And I will make thee a great nation, and I will bless thee and magnify thy name, and thou shalt be blessed.",
+      "highlights": [
+        {
+          "phrase": "And I will make thee a great nation, and I will bless thee and magnify thy name, and thou shalt be blessed.",
+          "type": "legal_covenant",
+          "preview": "Direct Counter-Strike to Babel (Gen 11:4) → Humanity tried to build its own “Name” (שֵׁם); God bestows a great Name by grace",
+          "hebrew": "וַאֲבָרֶכְךָ וַאֲגַדְּלָה שְׁמֶךָ (va-agaddelah shemekha — “and I will bless you and make your name great”)",
+          "lxx_greek": "καὶ εὐλογήσω σε καὶ μεγαλυνῶ τὸ ὄνομά σου (megalynō to onoma sou — “and I will bless you and magnify your name”)",
+          "nt_key": "Genesis 11:4; Philippians 2:9; Romans 4:16–18",
+          "note": "Read Genesis 12:2 directly after Genesis 11:4: Babel’s builders declared “let us make a NAME (שֵׁם / ὄνομα) for ourselves” and were scattered under a fivefold curse across Gen 3–11. Immediately God counters with a fivefold blessing upon one childless couple, promising “I will make YOUR name great”—launching the counter-Babel commonwealth that culminates in Christ receiving “the Name above every name” (Phil 2:9).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And I will bless those that bless thee, and curse those that curse thee, and in thee shall all the tribes of the earth be blessed.",
+      "highlights": [
+        {
+          "phrase": "And I will bless those that bless thee, and curse those that curse thee, and in thee shall all the tribes of the earth be blessed.",
+          "type": "lxx_bridge",
+          "preview": "LXX ἐνευλογηθήσονται ἐν σοὶ → Explicitly called “THE GOSPEL PREACHED BEFOREHAND TO ABRAHAM” (Gal 3:8; Acts 3:25)",
+          "hebrew": "וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה (ve-nivrekhu vekha — “and in you all the families of the ground/earth shall be blessed”)",
+          "lxx_greek": "καὶ ἐνευλογηθήσονται ἐν σοὶ πᾶσαι αἱ φυλαὶ τῆς γῆς (eneulogēthēsontai en soi — “and in you all the tribes of the earth shall be blessed”)",
+          "nt_key": "Galatians 3:8; Acts 3:25; Ephesians 2:12–19; Romans 11:11–15",
+          "note": "Paul literally identifies this exact LXX verse as the earliest proclamation of the Gospel: “Scripture, foreseeing that God would justify the Gentiles by faith, preached the Gospel beforehand to Abraham, saying, ‘In you shall all the nations be blessed’” (Gal 3:8, lifting LXX’s compound verb ἐνευλογηθήσονται!). Crucially for Anchor A (Non-Supersessionism), the disinherited Babel nations of Gen 10–11 are NOT blessed by replacing Abraham’s line, but THROUGH (ἐν σοί) Abraham’s covenant household!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen12_mini_exodus_table"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And Abram went as the Lord spoke to him, and Lot departed with him, and Abram was seventy-five years old, when he went out of Charrhan.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And Abram took Sara his wife, and Lot the son of his brother, and all their possessions, as many as they had got, and every soul which they had got in Charrhan, and they went forth to go into the land of Chanaan.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Abram traversed the land lengthwise as far as the place Sychem, to the high oak, and the Chananites then inhabited the land.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the Lord appeared to Abram, and said to him, I will give this land to thy seed. And Abram built an altar there to the Lord, who appeared to him.",
+      "highlights": [
+        {
+          "phrase": "And the Lord appeared to Abram, and said to him, I will give this land to thy seed.",
+          "type": "lxx_bridge",
+          "preview": "LXX τῷ σπέρματί σου (singular!) → Quoted verbatim by Paul in Galatians 3:16 to prove the ultimate Heir is Christ",
+          "hebrew": "לְזַרְעֲךָ אֶתֵּן אֶת־הָאָרֶץ הַזֹּאת (le-zar’akha — collective singular “to your seed”)",
+          "lxx_greek": "Τῷ σπέρματί σου δώσω τὴν γῆν ταύτην (Tō spermati sou — “To your seed [singular] I will give this land”)",
+          "nt_key": "Galatians 3:16 (οὐ λέγει· Καὶ τοῖς σπέρμασιν ... ἀλλ᾽ ὡς ἐφ᾽ ἑνός· Καὶ τῷ σπέρματί σου, ὅς ἐστιν Χριστός); Romans 4:13",
+          "note": "In Galatians 3:16, Paul lifts LXX Genesis 12:7’s exact singular dative τῷ σπέρματί σου (“to your seed”)—continuing the Genesis 3:15 LXX singular-male-seed thread (αὐτός)—to reveal the Luke 24 key: the ultimate legal Heir of Abraham’s land and world-inheritance promise (Rom 4:13) is ONE individual Seed, Jesus Christ, and all who belong to Christ share His inheritance as co-heirs (Gal 3:29). Notice also the location (v. 6): Shechem—where Jacob buries pagan gods (Gen 35:4), Joshua renews the covenant (Josh 24), and Jesus reveals Himself as Messiah to the Samaritan woman (John 4).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And he departed thence to the mountain eastward of Bæthel, and there he pitched his tent in Bæthel near the sea, and Aggai toward the east, and there he built an altar to the Lord, and called on the name of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Abram departed and went and encamped in the wilderness.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And there was a famine in the land, and Abram went down to Egypt to sojourn there, because the famine prevailed in the land.",
+      "highlights": [
+        {
+          "phrase": "And there was a famine in the land, and Abram went down to Egypt to sojourn there,",
+          "type": "lxx_bridge",
+          "preview": "LXX παροικῆσαι (resident alien) → Exact civic root behind Ephesians 2:19 (πάροικοι) & Hebrews 11:9",
+          "hebrew": "וַיֵּרֶד אַבְרָם מִצְרַיְמָה לָגוּר שָׁם (la-gur sham — “And Abram went down to Egypt to sojourn there” as a resident alien)",
+          "lxx_greek": "καὶ κατέβη Αβραμ εἰς Αἴγυπτον παροικῆσαι ἐκεῖ (paroikēsai — “And Abram went down to Egypt to sojourn there”)",
+          "nt_key": "Ephesians 2:19 (πάροικοι → συμπολῖται); Hebrews 11:9 (παρῴκησεν); 1 Peter 2:11",
+          "note": "LXX consistently renders Hebrew גּוּר (gur, “sojourn”) with παροικέω—the civic legal root Paul unlocks in Ephesians 2:19 (Anchor A: Gentiles moving from πάροικοι, resident aliens without citizenship, to συμπολῖται, fellow citizens of Israel’s commonwealth) and Hebrews 11:9 applies to Abraham dwelling in tents as a sojourner awaiting the unshakable city.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen12_mini_exodus_table"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And it came to pass when Abram drew nigh to enter into Egypt, Abram said to Sara his wife, I know that thou art a fair woman.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "It shall come to pass then that when the Egyptians shall see thee, they shall say, This is his wife, and they shall slay me, but they shall save thee alive.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Say, therefore, I am his sister, that it may be well with me on account of thee, and my soul shall live because of thee.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And it came to pass when Abram entered into Egypt—the Egyptians having seen his wife that she was very beautiful—",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "that the princes of Pharao saw her, and praised her to Pharao and brought her into the house of Pharao.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And they treated Abram well on her account, and he had sheep, and calves, and asses, and men-servants, and women-servants, and mules, and camels.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And God afflicted Pharao with great and severe afflictions, and his house, because of Sara, Abram's wife.",
+      "highlights": [
+        {
+          "phrase": "And God afflicted Pharao with great and severe afflictions, and his house, because of Sara, Abram's wife.",
+          "type": "typology_clock",
+          "preview": "Prophetic Mini-Exodus Blueprint → Famine → Egypt → Pharaoh’s bondage → “Great Plagues” (נְגָעִים, Ex 11:1!) → Expulsion with great wealth",
+          "hebrew": "וַיְנַגַּע יְהוָה אֶת־פַּרְעֹה נְגָעִים גְּדֹלִים (nega’im gedolim — “And YHWH afflicted Pharaoh with great plagues”; exact plague noun of Ex 11:1)",
+          "lxx_greek": "καὶ ἤτασεν ὁ θεὸς τὸν Φαραω ἐτασμοῖς μεγάλοις καὶ πονηροῖς (“And God afflicted Pharaoh with great and grievous plagues”)",
+          "nt_key": "Exodus 11:1 (נֶגַע); Exodus 12:35–36; Genesis 15:13–14",
+          "note": "Genesis 12:10–20 is not a random detour—it is a prophetic dress rehearsal of the entire Book of Exodus enacted 400 years in advance! Every beat matches step-for-step: (1) severe famine drives Abram down to Egypt (12:10 ↔ Gen 46); (2) Pharaoh takes Sarai into his house (12:15 ↔ Israel enslaved); (3) Yahweh strikes Pharaoh and his house with נְגָעִים גְּדֹלִים (“great plagues”—exact Hebrew noun נֶגַע of Exodus 11:1’s final plague!); (4) Pharaoh commands them to leave (12:19–20 ↔ Ex 12:31); and (5) Abram exits Egypt laden with livestock and silver/gold (12:16; 13:2 ↔ Ex 12:35–36, plundering Egypt)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen12_mini_exodus_table"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And Pharao having called Abram, said, What is this thou hast done to me, that thou didst not tell me that she was thy wife?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Wherefore didst thou say, She is my sister? and I took her for a wife to myself; and now, behold, thy wife is before thee, take her and go quickly away.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Pharao gave charge to men concerning Abram, to join in sending him forward, and his wife, and all that he had.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 12,
+  "lxx_structural_note": "Three exact Septuagint phrases from Genesis 12 are lifted directly into the New Testament: (1) v. 1 (Ἔξελθε ἐκ τῆς γῆς σου...) is quoted verbatim by Stephen in Acts 7:3; (2) v. 3 (ἐνευλογηθήσονται ἐν σοὶ...) is cited by Paul in Galatians 3:8 as “the Gospel preached beforehand to Abraham”; and (3) v. 7’s singular dative τῷ σπέρματί σου (“to your seed”) forms the exact grammatical foundation of Paul’s Christological proof in Galatians 3:16.",
+  "exhibits": [
+    {
+      "id": "gen12_mini_exodus_table",
+      "type": "table",
+      "title": "Genesis 12:10–20 as the Prophetic Mini-Exodus Blueprint",
+      "subtitle": "How Abraham’s descent into and deliverance from Egypt previews Israel’s national Exodus beat for beat.",
+      "verses": [
+        3,
+        10,
+        17
+      ],
+      "columns": [
+        "Narrative Beat",
+        "Abram in Genesis 12",
+        "Israel in Genesis 46 – Exodus 12"
+      ],
+      "rows": [
+        [
+          "1. Severe famine in Canaan",
+          "“There was a famine in the land” (12:10)",
+          "7-year famine drives Jacob’s family to Egypt (Gen 41–46)"
+        ],
+        [
+          "2. Descent as πάροικοι",
+          "Abram goes down to sojourn (παροικῆσαι, 12:10)",
+          "Israel sojourns in Goshen (Gen 47:4; Acts 7:6)"
+        ],
+        [
+          "3. Pharaoh’s seizure & threat",
+          "Sarai taken into Pharaoh’s house; fear of male slaughter (12:12, 15)",
+          "Pharaoh enslaves Israel and orders Hebrew boys killed (Ex 1)"
+        ],
+        [
+          "4. Yahweh strikes with Plagues",
+          "Great plagues (נְגָעִים גְּדֹלִים) on Pharaoh’s house (12:17)",
+          "Ten plagues culminating in נֶגַע on Pharaoh’s house (Ex 7–12; 11:1)"
+        ],
+        [
+          "5. Expelled with great wealth",
+          "Pharaoh sends Abram away with livestock, silver & gold (12:16, 20; 13:2)",
+          "Pharaoh thrusts Israel out plundering Egypt’s silver & gold (Ex 12:31–36)"
+        ]
+      ]
+    }
+  ]
+}

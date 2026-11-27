@@ -1,0 +1,210 @@
+{
+  "book": "Hosea",
+  "chapter": 6,
+  "lxx_chapter": 6,
+  "translation": "LXX (Brenton)",
+  "lxx_structural_note": "MT Hosea 6 = LXX Hosea 6, yet the Septuagint sharpens three critical NT bridges: v. 2 uses ἀναστησόμεθα ('we shall rise' — resurrection vocabulary), v. 3 preserves both πρώιμος καὶ ὄψιμος ('early and latter' rain, lifted verbatim in James 5:7), and v. 11 specifies τρυγᾶν ('gather grapes / vintage harvest,' the exact verb of Revelation 14:18).",
+  "chapter_summary": "Follows Yahweh's withdrawal to His place (Hos 5:15) with Israel's repentance song: the dual-scale 'two days / third day' resurrection blueprint, the early-and-latter rain coming of the Lord, Jesus' verbatim mercy-over-sacrifice key, Adam's broken covenant, and the Fall grape-harvest return from captivity.",
+  "anchors": [
+    "nested_clocks",
+    "jeremiah_28_blueprint",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Let us go, and return to the Lord our God; for he has torn, and will heal us; he will smite, and bind us up.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "After two days he will heal us: in the third day we shall arise, and live before him, and shall know [him]:",
+      "highlights": [
+        {
+          "phrase": "After two days he will heal us: in the third day we shall arise",
+          "type": "typology_clock",
+          "preview": "μετὰ δύο ἡμέρας … τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστησόμεθα → Dual-scale blueprint: Christ's 3rd-day rising (1 Cor 15:4) & Israel's 2,000-year macro-gap",
+          "hebrew": "יְחַיֵּנוּ מִיֹּמָיִם בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ (yechayenu mi-yomayim — “After two days He will revive us; on the third day He will raise us up”)",
+          "lxx_greek": "ὑγιάσει ἡμᾶς μετὰ δύο ἡμέρας, ἐν τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστησόμεθα (anastēsometha — “After two days He will heal us; on the third day we shall rise again”)",
+          "nt_key": "1 Corinthians 15:4; Luke 24:46; 2 Peter 3:8; Jeremiah 28:3; Isaiah 26:19",
+          "note": "Read right after Hosea 5:15 ('I will return to my place until they seek my face' — mirroring Hebrews 9:24–28). On the personal scale, this is the primary OT text behind Paul's 'raised on the third day according to the Scriptures' (1 Cor 15:4; Luke 24:46). On the national scale (paired with Ps 90:4 + Jer 28:3 'two years of days'), the two 'days' form the working 2,000-year macro-gap before Israel's third-day resurrection (Ezek 37; Isa 26:19).",
+          "confidence": "strong_echo",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "hosea6_two_scales"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "heal us",
+          "greek": "ὑγιάσει ἡμᾶς",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX reads 'heal us' (MT: 'revive us'), still paired with 'in the third day we shall arise' (1 Cor 15:4)."
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "let us follow on to know the Lord: we shall find him ready as the morning, and he will come to us as the early and latter rain to the earth.",
+      "highlights": [
+        {
+          "phrase": "he will come to us as the early and latter rain to the earth.",
+          "type": "lxx_bridge",
+          "preview": "πρώιμος καὶ ὄψιμος → Exact LXX 'early and latter rain' adjectives lifted by James 5:7 for the Parousia",
+          "hebrew": "כַּגֶּשֶׁם כְּמַלְקוֹשׁ יוֹרֶה אָרֶץ (ka-geshem ke-malqosh — “like the rain, like the spring/latter rain that waters the earth”)",
+          "lxx_greek": "καὶ ἥξει ὡς ὑετὸς ἡμῖν πρώιμος καὶ ὄψιμος τῇ γῇ (prōimos kai opsimos — “and He shall come to us as the early and the latter rain to the earth”)",
+          "nt_key": "James 5:7 (ἕως λάβῃ πρώιμον καὶ ὄψιμον); Hebrews 10:37; Isaiah 26:19",
+          "note": "Where Hebrew pairs malqosh (spring/latter rain) and yoreh (autumn/former rain, also a pun on 'teaching/watering'), the LXX preserves the exact adjective pair πρώιμος καὶ ὄψιμος. James lifts those exact two Greek words in James 5:7 to instruct believers waiting for the coming (παρουσία) of the Lord—binding His Second Coming directly to Hosea 6's third-day dawn.",
+          "confidence": "locked",
+          "clock": "moedim",
+          "anchor": "nested_clocks",
+          "exhibit_id": "hosea6_two_scales"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "What shall I do unto thee, Ephraim? What shall I do to thee, Juda? whereas your mercy is as a morning cloud, and as the early dew that goes away.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Therefore have I mown down your prophets; I have slain them with the word of my mouth: and my judgment shall go forth as the light.",
+      "highlights": [
+        {
+          "phrase": "I have slain them with the word of my mouth",
+          "type": "lxx_bridge",
+          "preview": "ἐν ῥήματι στόματός μου → Judicial Word-sword of Christ's mouth (Rev 19:15; 2 Thess 2:8; Heb 4:12)",
+          "hebrew": "הֲרַגְתִּים בְּאִמְרֵי־פִי (haragtim be-imrei-fi — “I have slain them by the words of My mouth”)",
+          "lxx_greek": "ἀπέκτεινα αὐτοὺς ἐν ῥήματι στόματός μου (en rhēmati stomatos mou — “I have slain them by the word of My mouth”)",
+          "nt_key": "Revelation 19:15; 2 Thessalonians 2:8; Hebrews 4:12; Psalm 2:9",
+          "note": "Prophetic speech is forensic execution, not mere commentary. The LXX's 'by the word (ῥῆμα) of my mouth' feeds directly into the NT portrait of the returning Christ slaying the lawless one with the breath/word of His mouth (2 Thess 2:8) and striking the nations with the sharp sword from His mouth (Rev 19:15).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "For I will [have] mercy rather than sacrifice, and the knowledge of God rather than whole-burnt-offerings.",
+      "highlights": [
+        {
+          "phrase": "For I will [have] mercy rather than sacrifice",
+          "type": "lxx_bridge",
+          "preview": "ἔλεος θέλω καὶ οὐ θυσίαν → Quoted verbatim twice by Jesus (Matt 9:13; 12:7) to decode Torah intent",
+          "hebrew": "כִּי חֶסֶד חָפַצְתִּי וְלֹא־זָבַח (ki chesed chafatzti ve-lo-zevach — “For I desire steadfast love/mercy, and not sacrifice”)",
+          "lxx_greek": "διότι ἔλεος θέλω καὶ οὐ θυσίαν (eleos thelō kai ou thysian — “Because I desire mercy and not sacrifice”)",
+          "nt_key": "Matthew 9:13; Matthew 12:7; Romans 9:23 (σκεύη ἐλέους)",
+          "note": "Jesus quotes this exact LXX clause word-for-word on two separate courtroom confrontations with the Pharisees (Matt 9:13; 12:7), telling them 'go and learn what this means.' Hebrew chesed (covenant loyalty) becomes Greek ἔλεος ('mercy')—the same term Paul attaches to the 'vessels of mercy' in Romans 9:23.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "But they are as a man transgressing a covenant:",
+      "highlights": [
+        {
+          "phrase": "as a man transgressing a covenant",
+          "type": "legal_covenant",
+          "preview": "כְּאָדָם עָבְרוּ בְרִית / παραβαίνων διαθήκην → Explicitly frames Eden as a broken covenant (Rom 5:14)",
+          "hebrew": "וְהֵמָּה כְּאָדָם עָבְרוּ בְרִית (ke-Adam avru verit — “But like Adam they transgressed the covenant”)",
+          "lxx_greek": "αὐτοὶ δέ εἰσιν ὡς ἄνθρωπος παραβαίνων διαθήκην (parabainōn diathēkēn — “But they are like a man transgressing a covenant”)",
+          "nt_key": "Romans 5:14 (παραβάσεως Ἀδάμ); Hebrews 9:15–17 (διαθήκη)",
+          "note": "While the LXX translates כְּאָדָם generically as 'like a man' (ἄνθρωπος), the Hebrew explicitly names Adam—making Hosea 6:7 a crucial legal anchor proving Eden operated under a formal covenant (berit / diathēkē). Paul lifts the exact LXX verb root παραβαίνω ('transgress') in Romans 5:14 ('the transgression of Adam'): Israel's exile reenacts Adam's expulsion, requiring an Edenic resurrection (Ezek 36:35; 37).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "as a man",
+          "greek": "ὡς ἄνθρωπος",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX renders Heb. Adam generically as 'a man'; MT can mean either 'like Adam' or 'at Adam (the town).'"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "there the city Galaad despised me, working vanity, troubling water.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And thy strength [is that] of a robber: the priests have hid the way, they have murdered [the people of] Sicima; for they have wrought iniquity in the house of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "I have seen horrible [things] there, [even] the fornication of Ephraim: Israel and Juda are defiled;",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "begin to gather grapes for thyself, when I turn the captivity of my people.",
+      "highlights": [
+        {
+          "phrase": "begin to gather grapes for thyself, when I turn the captivity of my people.",
+          "type": "typology_clock",
+          "preview": "ἄρχου τρυγᾶν … αἰχμαλωσίαν → LXX specifies 'vintage/grape harvest' (Rev 14:18) tied to ending captivity",
+          "hebrew": "שָׁת קָצִיר לָךְ בְּשׁוּבִי שְׁבוּת עַמִּי (shat qatzir lakh — “A harvest is appointed for you, when I restore the captivity of My people”)",
+          "lxx_greek": "ἄρχου τρυγᾶν σεαυτῷ ἐν τῷ ἐπιστρέφειν με τὴν αἰχμαλωσίαν τοῦ λαοῦ μου (trygan — “Begin to gather grapes for yourself, when I turn back the captivity of My people”)",
+          "nt_key": "Revelation 14:18–19 (τρύγησον); Jeremiah 28:6; Isaiah 26:21",
+          "note": "Where Hebrew uses general 'harvest' (qatzir), the Septuagint specifically translates it τρυγᾶν ('to gather the grape vintage')—which in Israel's agricultural calendar falls in the 7th month (Tishri, Feast of Tabernacles / Ingathering). Revelation 14:18 lifts this exact Greek verb (τρύγησον) for the final winepress judgment right as God turns back the captivity (αἰχμαλωσία) of His people.",
+          "confidence": "strong_echo",
+          "clock": "moedim",
+          "anchor": "nested_clocks",
+          "exhibit_id": "hosea6_two_scales"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "hosea6_two_scales",
+      "type": "table",
+      "title": "Dual-Scale Blueprint of Hosea 6:2–3, 11",
+      "subtitle": "How the same prophetic wording operates literally at Christ's First Coming and macro-typologically across Israel's 2,000-year waiting interval.",
+      "verses": [
+        2,
+        3,
+        11
+      ],
+      "columns": [
+        "Textual Element",
+        "First-Coming Scale (Christ)",
+        "Macro-Prophetic Scale (Israel)"
+      ],
+      "rows": [
+        [
+          "Hos 5:15 Withdrawal",
+          "Son ascends behind the heavenly veil (Heb 9:24)",
+          "Israel scattered while awaiting His return"
+        ],
+        [
+          "“After two days” (v. 2)",
+          "Two days in the tomb before dawn",
+          "~2,000-year gap (Ps 90:4; 2 Pet 3:8; Jer 28:3)"
+        ],
+        [
+          "“On the third day rise” (v. 2)",
+          "Christ raised literally on Day 3 (1 Cor 15:4; Luke 24:46)",
+          "Slain remnant resurrected in the 3rd millennium (Ezek 37; Isa 26:19)"
+        ],
+        [
+          "Early & Latter Rain (v. 3)",
+          "Pentecost outpouring (former rain, Acts 2)",
+          "Final Parousia refreshment (James 5:7 πρώιμον καὶ ὄψιμον)"
+        ],
+        [
+          "Grape Vintage (v. 11 LXX)",
+          "Firstfruits sheaf (Spring Feasts)",
+          "7th-month Fall Ingathering & winepress (Rev 14:18 τρύγησον)"
+        ]
+      ]
+    }
+  ]
+}

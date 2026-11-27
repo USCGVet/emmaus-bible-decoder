@@ -1,0 +1,387 @@
+{
+  "book": "Genesis",
+  "chapter": 1,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Creation Blueprint: God speaks order out of the Abyss (ἄβυσσος), installs the liturgical Feast calendar (מוֹעֲדִים / καιροί) into the heavens on Day 4, demotes the chaos dragon (κῆτος) on Day 5, and commissions humanity as His living temple-image (εἰκών)—with key MT vs. LXX divergences on vv. 2, 8, and 9.",
+  "anchors": [
+    "job_ezekiel_shadows",
+    "nested_clocks",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In the beginning God made the heaven and the earth.",
+      "highlights": [
+        {
+          "phrase": "In the beginning God made the heaven and the earth.",
+          "type": "lxx_bridge",
+          "preview": "Ἐν ἀρχῇ → Verbatim opening two words lifted into John 1:1 (switching ἐποίησεν to eternal ἦν)",
+          "hebrew": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ (be-reshit bara Elohim — “In the beginning God created the heavens and the earth”)",
+          "lxx_greek": "Ἐν ἀρχῇ ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν (En archē epoiēsen ho theos — “In the beginning God made the heaven and the earth”)",
+          "second_temple_bridge": "Proverbs 8:22 LXX (κύριος ἔκτισέν με ἀρχὴν ὁδῶν αὐτοῦ) and Wisdom of Solomon 9:9 frame Creation as executed through divine Wisdom/Word.",
+          "nt_key": "John 1:1–3; Colossians 1:16–18; Hebrews 1:10; Revelation 3:14",
+          "note": "John’s Gospel opens by lifting LXX Genesis 1:1’s exact opening phrase—Ἐν ἀρχῇ (“In the beginning”)—while deliberately switching Genesis’s aorist action verb ἐποίησεν (“made”) to the continuous imperfect ἦν (“was already existing”) to prove the Logos stands prior to and outside Creation. Note also an immediate MT/LXX nuance: Hebrew הַשָּׁמַיִם is plural/dual (“heavens”), while LXX renders singular τὸν οὐρανόν (“the heaven”).",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "gen1_mt_lxx_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "But the earth was unsightly and unfurnished, and darkness was over the deep, and the Spirit of God moved over the water.",
+      "highlights": [
+        {
+          "phrase": "But the earth was unsightly and unfurnished, and darkness was over the deep, and the Spirit of God moved over the water.",
+          "type": "lxx_bridge",
+          "preview": "tohu va-vohu → LXX ἀόρατος καὶ ἀκατασκεύαστος (“invisible & unfurnished”) + tehom → ἄβυσσος (the Abyss)",
+          "hebrew": "תֹהוּ וָבֹהוּ ... תְהוֹם ... וְרוּחַ אֱלֹהִים מְרַחֶפֶת (tohu va-vohu; tehom; merachefet — “formless and void ... the deep ... and the Spirit of God was hovering”)",
+          "lxx_greek": "ἀόρατος καὶ ἀκατασκεύαστος ... ἐπάνω τῆς ἀβύσσου ... πνεῦμα θεοῦ ἐπεφέρετο (abyssou — “invisible and unfurnished ... over the abyss ... the Spirit of God was borne upon”)",
+          "second_temple_bridge": "Wisdom of Solomon 11:17 speaks of God creating the world “out of formless matter” (ἐξ ἀμόρφου ὕλης); 1 Enoch 18–21 frames the Abyss (ἄβυσσος) as the primal prison-deep.",
+          "nt_key": "Hebrews 11:3; 2 Peter 3:5; Jeremiah 4:23; Isaiah 34:11; Revelation 9:1–2; Revelation 20:1–3",
+          "note": "Three foundational pillars converge here: (1) Hebrew תֹהוּ וָבֹהוּ (tohu va-vohu, “waste and void”) recurs ONLY in judgment-unmaking oracles (Jer 4:23; Isa 34:11), while the ~200 BC LXX renders it ἀόρατος καὶ ἀκατασκεύαστος (“invisible and unfurnished”), bridging directly to Hebrews 11:3 (“not made out of visible things”). (2) Hebrew תְהוֹם (tehom) becomes ἡ ἄβυσσος (“the Abyss”), the exact Greek term carried across Genesis 7:11, Job 38:16, Luke 8:31, and Revelation 9–20. (3) The verb מְרַחֶפֶת (“hovering/fluttering”) appears in only one other Torah verse—Deuteronomy 32:11 (God hovering like an eagle over Israel)—linking Creation directly to Israel’s birth.",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen1_mt_lxx_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "unsightly and unfurnished",
+          "greek": "ἀόρατος καὶ ἀκατασκεύαστος",
+          "tag": "Greek Nuance",
+          "tip": "Lit. 'invisible and unready' — the exact root behind Heb 11:3 ('things not seen'); MT reads tohu wa-bohu ('formless and void')."
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And God said, Let there be light, and there was light.",
+      "highlights": [
+        {
+          "phrase": "And God said, Let there be light, and there was light.",
+          "type": "lxx_bridge",
+          "preview": "Γενηθήτω φῶς → Decoded by Paul as New Creation illumination in Christ’s face (2 Cor 4:6; John 1:4–5)",
+          "hebrew": "וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר וַיְהִי־אוֹר (yehi or va-yehi or — “And God said, ‘Let there be light,’ and there was light”)",
+          "lxx_greek": "Γενηθήτω φῶς. καὶ ἐγένετο φῶς (Genēthētō phōs — “Let there be light; and there was light”)",
+          "nt_key": "2 Corinthians 4:6; John 1:4–5, 9; Job 3:4; Revelation 21:23",
+          "note": "Day 1 light exists three full days before the sun and stars appear on Day 4. Paul unlocks this exact fiat in 2 Corinthians 4:6 (“God, who said, ‘Let light shine out of darkness,’ has shone in our hearts... in the face of Jesus Christ”), proving Day 1 light is the blueprint of New Creation illumination—and the reason New Jerusalem needs no sun because the Lamb is its lamp (Rev 21:23). In Job 3:4, Job’s Gethsemane-like agony deliberately inverts this fiat (“Let that day be darkness”).",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And God saw the light that it was good, and God divided between the light and the darkness.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And God called the light Day, and the darkness he called Night, and there was evening and there was morning, the first day.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And God said, Let there be a firmament in the midst of the water, and let it be a division between water and water, and it was so.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And God made the firmament, and God divided between the water which was under the firmament and the water which was above the firmament.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And God called the firmament Heaven, and God saw that it was good, and there was evening and there was morning, the second day.",
+      "highlights": [
+        {
+          "phrase": "And God called the firmament Heaven, and God saw that it was good, and there was evening and there was morning, the second day.",
+          "type": "lxx_bridge",
+          "preview": "Major MT vs. LXX Delta → MT omits “it was good” on Day 2; LXX explicitly adds καὶ εἶδεν ὁ θεὸς ὅτι καλόν",
+          "hebrew": "וַיִּקְרָא אֱלֹהִים לָרָקִיעַ שָׁמָיִם ... יוֹם שֵׁנִי (raqia — omits “good” in MT)",
+          "lxx_greek": "καὶ ἐκάλεσεν ὁ θεὸς τὸ στερέωμα Οὐρανόν. καὶ εἶδεν ὁ θεὸς ὅτι καλόν. ... ἡμέρα δευτέρα (“And God called the firmament Heaven; and God saw that it was good ... the second day”)",
+          "nt_key": "Ezekiel 1:22; Revelation 4:6; 2 Peter 3:5; Hebrews 10:25",
+          "note": "In the Masoretic Hebrew, Day 2 is famously the ONLY creation day without “and God saw that it was good”—because the lower waters remain ungathered until Day 3 (which then gets a double “it was good” in vv. 10 and 12). In the Septuagint, however, v. 8 explicitly inserts καὶ εἶδεν ὁ θεὸς ὅτι καλόν (“and God saw that it was good”), and v. 9 LXX further expands the gathering of the seas using the noun συναγωγή (“gathering/assembly”). Meanwhile, Hebrew רָקִיעַ / LXX στερέωμα (“expanse/firmament”) is the exact throne-platform noun Ezekiel sees beneath Yahweh’s chariot (Ezek 1:22; cf. Rev 4:6’s sea of glass).",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "gen1_mt_lxx_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "God saw that it was good",
+          "greek": "εἶδεν ὁ θεὸς ὅτι καλόν",
+          "tag": "LXX ⇄ MT",
+          "tip": "Present in LXX on Day 2 (absent from MT Day 2, where 'good' is skipped until Day 3)."
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And God said, Let the water which is under the heaven be collected into one place, and let the dry land appear, and it was so. And the water which was under the heaven was collected into its places, and the dry land appeared.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And God called the dry land Earth, and the gatherings of the waters he called Seas, and God saw that it was good.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And God said, Let the earth bring forth the herb of grass bearing seed according to its kind and according to its likeness, and the fruit-tree bearing fruit whose seed is in it, according to its kind on the earth, and it was so.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the earth brought forth the herb of grass bearing seed according to its kind and according to its likeness, and the fruit tree bearing fruit whose seed is in it, according to its kind on the earth, and God saw that it was good.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And there was evening and there was morning, the third day.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And God said, Let there be lights in the firmament of the heaven to give light upon the earth, to divide between day and night, and let them be for signs and for seasons and for days and for years.",
+      "highlights": [
+        {
+          "phrase": "let them be for signs and for seasons and for days and for years",
+          "type": "typology_clock",
+          "preview": "מוֹעֲדִים (Mo’edim) / καιρούς → Appointed liturgical Feast clocks built into the sky before man existed",
+          "hebrew": "וְהָיוּ לְאֹתֹת וּלְמוֹעֲדִים וּלְיָמִים וְשָׁנִים (le-otot u-le-mo’adim — “And let them be for signs and for appointed times/seasons, and for days and years”)",
+          "lxx_greek": "καὶ ἔστωσαν εἰς σημεῖα καὶ εἰς καιροὺς καὶ εἰς ἡμέρας καὶ εἰς ἐνιαυτούς (eis sēmeia kai eis kairous — “And let them be for signs and for seasons and for days and for years”)",
+          "second_temple_bridge": "Sirach 43:6–7 (“from the moon comes the sign for feast days”) and Jubilees 2:9 explicitly decode Gen 1:14 as the sacred Sabbath and Feast calendar.",
+          "nt_key": "Leviticus 23:2, 4; Psalm 102:13 (LXX 101:14); Luke 21:25; Acts 1:7; 1 Thessalonians 5:1",
+          "note": "English “seasons” hides the prophetic architecture of Day 4. Hebrew מוֹעֲדִים (mo’adim) does not primarily mean weather quarters—it is the technical Torah noun for God’s appointed Feast meetings (Lev 23:2, 4: Passover, Firstfruits, Pentecost, Trumpets, Atonement, Tabernacles) and the exact trigger of Zion’s restoration in Psalm 102:13. The LXX translates mo’adim as καιρούς (appointed prophetic times), pairing σημεῖα (“signs”) and καιροί verbatim as Jesus and Paul do in Luke 21:25, Acts 1:7, and 1 Thessalonians 5:1.",
+          "confidence": "locked",
+          "clock": "moedim",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen1_mt_lxx_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "seasons",
+          "greek": "καιρούς",
+          "tag": "Greek Nuance",
+          "tip": "Appointed times / sacred festivals (Heb. mo'edim), not merely weather seasons."
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And let them be for light in the firmament of the heaven, so as to shine upon the earth, and it was so.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And God made the two great lights, the greater light for regulating the day and the lesser light for regulating the night, the stars also.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And God placed them in the firmament of the heaven, so as to shine upon the earth,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and to regulate day and night, and to divide between the light and the darkness. And God saw that it was good.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And there was evening and there was morning, the fourth day.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And God said, Let the waters bring forth reptiles having life, and winged creatures flying above the earth in the firmament of heaven, and it was so.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And God made great whales, and every living reptile, which the waters brought forth according to their kinds, and every creature that flies with wings according to its kind, and God saw that they were good.",
+      "highlights": [
+        {
+          "phrase": "And God made great whales",
+          "type": "lxx_bridge",
+          "preview": "הַתַּנִּינִם / τὰ κήτη τὰ μεγάλα → Chaos sea-dragons demoted to creatures; exact noun κῆτος in Job 3:8 & Matt 12:40",
+          "hebrew": "וַיִּבְרָא אֱלֹהִים אֶת־הַתַּנִּינִם הַגְּדֹלִים (ha-tanninim ha-gedolim — “And God created the great sea-monsters/dragons”)",
+          "lxx_greek": "καὶ ἐποίησεν ὁ θεὸς τὰ κήτη τὰ μεγάλα (ta kētē ta megala — “And God made the great sea-monsters/whales”)",
+          "second_temple_bridge": "1 Enoch 60:7–9 and 4 Ezra 6:49–52 preserve ancient Jewish tradition linking Day 5’s great sea creatures to Leviathan, reserved under God’s absolute sovereignty.",
+          "nt_key": "Matthew 12:40; Job 3:8 (LXX); Isaiah 27:1; Revelation 12:3, 9",
+          "note": "In the entire Creation account, the strictly divine creation verb בָּרָא (bara) is used only three times: cosmos (v. 1), mankind (v. 27), and—strikingly—the great sea-dragons (הַתַּנִּינִם, tanninim) in v. 21. Across Canaanite and Babylonian myth, the sea-dragon was a rival chaos deity; Genesis demotes it to a creature made on Day 5. LXX translates tanninim as κήτη (singular κῆτος)—the exact Greek word linking Job 3:8 LXX (Leviathan), Jonah 2:1, and Jesus’ own Sign of Jonah (Matt 12:40).",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "gen1_mt_lxx_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "great whales",
+          "greek": "κήτη τὰ μεγάλα",
+          "tag": "Greek Nuance",
+          "tip": "Massive sea-monsters / Leviathan-class beasts (Heb. tanninim), not strictly modern whales."
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And God blessed them, saying, Increase and multiply and fill the waters in the seas, and let the creatures that fly be multiplied on the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And there was evening and there was morning, the fifth day.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And God said, Let the earth bring forth the living creature according to its kind, quadrupeds and reptiles and wild beasts of the earth according to their kind, and it was so.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And God made the wild beasts of the earth according to their kind, and cattle according to their kind, and all the reptiles of the earth according to their kind, and God saw that they were good.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And God said, Let us make man according to our image and likeness, and let them have dominion over the fish of the sea, and over the flying creatures of heaven, and over the cattle and all the earth, and over all the reptiles that creep on the earth.",
+      "highlights": [
+        {
+          "phrase": "Let us make man according to our image and likeness, and let them have dominion",
+          "type": "legal_covenant",
+          "preview": "κατ᾽ εἰκόνα ἡμετέραν → Royal temple-image mandate reclaimed by Christ, the exact εἰκών of God (Col 1:15; Heb 2:5–9)",
+          "hebrew": "נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ כִּדְמוּתֵנוּ וְיִרְדּוּ (na’aseh adam be-tsalmenu — “Let Us make man in Our image, according to Our likeness, and let them have dominion”)",
+          "lxx_greek": "Ποιήσωμεν ἄνθρωπον κατ᾽ εἰκόνα ἡμετέραν καὶ καθ᾽ ὁμοίωσιν, καὶ ἀρχέτωσαν (kat’ eikona — “Let Us make man according to Our image and likeness, and let them rule”)",
+          "second_temple_bridge": "Wisdom of Solomon 2:23 (“God created man for incorruption, and made him an image [εἰκόνα] of his own eternity”) and Sirach 17:3.",
+          "nt_key": "Colossians 1:15; 2 Corinthians 4:4; Hebrews 1:3; Hebrews 2:5–9; James 3:9",
+          "note": "In ancient Near Eastern temples, a king placed a carved image (צֶלֶם / εἰκών) inside the sanctuary to represent his rule; Genesis reveals that humanity itself is God’s living temple-image exercising delegated royal dominion (ἀρχέτωσαν). The plural deliberation (“Let us make”, נַעֲשֶׂה) frames heavenly plurality (whether Divine Council assembly or intra-divine Word/Spirit). Hebrews 2:5–9 and Colossians 1:15 supply the Luke 24 key: Adam forfeited the dominion, and Jesus—the true εἰκών of the invisible God—reclaims humanity’s royal reign over the world to come.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen1_mt_lxx_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "And God made man, according to the image of God he made him, male and female he made them.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And God blessed them, saying, Increase and multiply, and fill the earth and subdue it, and have dominion over the fish of the seas and flying creatures of heaven, and all the cattle and all the earth, and all the reptiles that creep on the earth.",
+      "highlights": [
+        {
+          "phrase": "Increase and multiply, and fill the earth and subdue it,",
+          "type": "lxx_bridge",
+          "preview": "מִלְאוּ / πληρώσατε → Strictly “fill” (not “re-fill”); verbs lifted by Paul for the Gospel spreading across nations (Col 1:6)",
+          "hebrew": "פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ וְכִבְשֻׁהָ (u-mil’u et-ha-arets — “Be fruitful and multiply and fill the earth and subdue it”)",
+          "lxx_greek": "Αὐξάνεσθε καὶ πληθύνεσθε καὶ πληρώσατε τὴν γῆν καὶ κατακυριεύσατε αὐτῆς (plērōsate — “Increase and multiply and fill the earth and have dominion over it”)",
+          "nt_key": "Genesis 9:1; Matthew 28:18–20; Colossians 1:6; Acts 6:7",
+          "note": "Important lexical check against the KJV word “replenish”: in 1611 English, “replenish” meant simply “fill completely” (from Latin re-plere). Neither Hebrew מִלְאוּ (mil’u) nor LXX Greek πληρώσατε (plērōsate) contains any prefix meaning “fill again after a previous race.” While Gen 1:2’s tohu va-vohu leaves pre-Adamic questions genuinely open per the 80% Rule, v. 28 itself strictly commands “fill.” Remarkably, Paul lifts LXX Gen 1:28’s exact verb pair (αὐξάνω + fruitfulness) in Colossians 1:6 to show the Gospel fulfilling the Edenic expansion across all nations.",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "And God said, Behold I have given to you every seed-bearing herb sowing seed which is upon all the earth, and every tree which has in itself the fruit of seed that is sown, to you it shall be for food.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And to all the wild beasts of the earth, and to all the flying creatures of heaven, and to every reptile creeping on the earth, which has in itself the breath of life, even every green plant for food; and it was so.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And God saw all the things that he had made, and, behold, they were very good. And there was evening and there was morning, the sixth day.",
+      "highlights": [
+        {
+          "phrase": "And God saw all the things that he had made, and, behold, they were very good. And there was evening and there was morning, the sixth day.",
+          "type": "typology_clock",
+          "preview": "יוֹם הַשִּׁשִּׁי (“THE sixth day”) → First definite article on any creation day; 6+1 macro-blueprint of the 6,000-yr + Millennial week",
+          "hebrew": "הִנֵּה־טוֹב מְאֹד ... יוֹם הַשִּׁשִּׁי (yom ha-shishi — “behold, it was very good ... the sixth day”, with definite article)",
+          "lxx_greek": "καλὰ λίαν ... ἡμέρα ἕκτη (kala lian; hēmera hektē — “exceedingly good ... the sixth day”)",
+          "second_temple_bridge": "Jubilees 2:15–16 and Epistle of Barnabas 15:4 link the six days of Creation + seventh-day rest to Psalm 90:4 (“one day = 1,000 years”), reading the week as a 6,000-year labor span followed by the 7th-millennium Sabbath.",
+          "nt_key": "Psalm 90:4; 2 Peter 3:8; Hebrews 4:4, 9; Revelation 20:4–6",
+          "note": "Hebrew grammar marks a subtle structural shift here: Days 1–5 have NO definite article (“day one,” “a second day”... “a fifth day”), while Day 6 suddenly takes the definite article—יוֹם הַשִּׁשִּׁי (“THE sixth day,” paired with “THE seventh day” in 2:2–3). Read alongside Psalm 90:4 and 2 Peter 3:8, ancient Jewish and apostolic writers treated the 6+1 Creation Week as a macro-shadow of 6,000 years of earthly labor crowned by Christ’s 1,000-year Sabbath rest (σαββατισμός, Heb 4:9)—held carefully as a strong typological echo rather than rigid date-setting.",
+          "confidence": "strong_echo",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen1_mt_lxx_matrix"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 1,
+  "lxx_structural_note": "Genesis 1 contains several celebrated MT vs. LXX differences: (1) v. 2 renders Hebrew tohu va-vohu (“formless and void”) as ἀόρατος καὶ ἀκατασκεύαστος (“invisible and unfurnished”), laying the vocabulary behind Hebrews 11:3; (2) v. 8 LXX inserts “and God saw that it was good” (καὶ εἶδεν ὁ θεὸς ὅτι καλόν) at the end of Day 2, where MT famously omits it; (3) v. 9 LXX expands “and it was so” into a full narrative of the waters gathering into their “synagogues/assemblies” (συναγωγάς); and (4) v. 14 translates Hebrew mo’adim (appointed Feast times) as καιρούς, the exact prophetic-time word lifted into Luke 21 and Acts 1:7.",
+  "exhibits": [
+    {
+      "id": "gen1_mt_lxx_matrix",
+      "type": "table",
+      "title": "Genesis 1: Key MT Hebrew vs. LXX Greek Deltas",
+      "subtitle": "Where the ~200 BC Septuagint subtly diverges from or unlocks the Masoretic Hebrew—and where NT authors lifted the exact Greek.",
+      "verses": [
+        1,
+        2,
+        8,
+        14,
+        21,
+        26,
+        31
+      ],
+      "columns": [
+        "Verse",
+        "Hebrew (MT)",
+        "Septuagint (LXX ~200 BC)",
+        "NT / Structural Payoff"
+      ],
+      "rows": [
+        [
+          "1:1",
+          "בְּרֵאשִׁית ... הַשָּׁמַיִם (“in beginning ... heavens” [pl.])",
+          "Ἐν ἀρχῇ ... τὸν οὐρανόν (“In the beginning ... heaven” [sg.])",
+          "John 1:1 lifts Ἐν ἀρχῇ verbatim, swapping ἐποίησεν for eternal ἦν."
+        ],
+        [
+          "1:2",
+          "תֹהוּ וָבֹהוּ (“waste & void”); תְהוֹם (“deep”)",
+          "ἀόρατος καὶ ἀκατασκεύαστος (“invisible & unfurnished”); ἄβυσσος",
+          "Bridges to Heb 11:3 (unseen origin) & establishes ἄβυσσος (the Abyss) for Rev 9–20."
+        ],
+        [
+          "1:8",
+          "Omits “and God saw that it was good” on Day 2",
+          "Explicitly adds καὶ εἶδεν ὁ θεὸς ὅτι καλόν (“and God saw that it was good”)",
+          "Harmonizes Day 2’s stereōma; v. 9 LXX adds waters gathered into συναγωγάς."
+        ],
+        [
+          "1:14",
+          "לְאֹתֹת וּלְמוֹעֲדִים (“for signs and appointed Feasts”)",
+          "εἰς σημεῖα καὶ εἰς καιρούς (“for signs and prophetic times”)",
+          "Locks cosmic lights to Lev 23 Feasts, Ps 102:13, Luke 21:25 & Acts 1:7."
+        ],
+        [
+          "1:21",
+          "הַתַּנִּינִם הַגְּדֹלִים (“great sea-dragons”, with verb בָּרָא)",
+          "τὰ κήτη τὰ μεγάλα (“great sea-monsters”)",
+          "Exact noun κῆτος connects Job 3:8 LXX, Jonah 2:1 & Jesus’ Sign of Jonah (Matt 12:40)."
+        ],
+        [
+          "1:26",
+          "בְּצַלְמֵנוּ כִּדְמוּתֵנוּ (“in our image, after our likeness”)",
+          "κατ᾽ εἰκόνα ἡμετέραν καὶ καθ᾽ ὁμοίωσιν",
+          "Paul unlocks Christ as the exact εἰκών of God (Col 1:15) reclaiming Heb 2 dominion."
+        ]
+      ]
+    }
+  ]
+}

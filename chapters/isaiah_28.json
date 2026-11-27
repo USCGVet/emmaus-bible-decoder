@@ -1,0 +1,306 @@
+{
+  "book": "Isaiah",
+  "chapter": 28,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Covenant with Death & The Tested Cornerstone: After warning drunken Ephraim (vv. 1–13, foreign-tongue judgment sign quoted in 1 Cor 14:21), Yahweh indicts Jerusalem’s scoffers for cutting a “covenant with Death and Hades” (LXX διαθήκην μετὰ τοῦ ᾅδου, vv. 15, 18), lays Zion’s Cornerstone whose LXX promise (“will not be put to shame,” v. 16) is quoted verbatim 3× in the NT, and announces Daniel 9:27’s exact “decreed destruction” (v. 22).",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Woe to the crown of pride, the hirelings of Ephraim, the flower that has fallen from the glory of the top of the fertile mountain, they that are drunken without wine.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Behold, the anger of the Lord is strong and severe, as descending hail where there is no shelter, violently descending; as a great body of water sweeping away the soil, he shall make rest for the land.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "The crown of pride, the hirelings of Ephraim, shall be beaten down with the hands and with the feet.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the fading flower of the glorious hope on the top of the high mountain shall be as the early fig; he that sees it, before he takes it into his hand, will desire to swallow it down.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "In that day the Lord of hosts shall be the crown of hope, the woven [crown] of glory, to the remnant of the people.",
+      "highlights": [
+        {
+          "phrase": "In that day the Lord of hosts shall be the crown of hope, the woven [crown] of glory, to the remnant of the people.",
+          "type": "lxx_bridge",
+          "preview": "Remnant Pivot (שְׁאָר / LXX τῷ καταλειφθέντι) → After drunken Ephraim’s proud crown is trampled (vv. 1–4), Yahweh Himself crowns the faithful remnant",
+          "hebrew": "יִהְיֶה יְהוָה צְבָאוֹת לַעֲטֶרֶת צְבִי ... לִשְׁאָר עַמּוֹ (li-she’ar ammo — “YHWH of hosts will be a crown of glory ... to the remnant of His people”)",
+          "lxx_greek": "ἔσται κύριος σαβαωθ ὁ στέφανος τῆς ἐλπίδος ... τῷ καταλειφθέντι μου λαῷ (tō kataleiphthenti — “the Lord of hosts shall be the crown of hope ... to the remnant of My people”)",
+          "nt_key": "Romans 11:5; Romans 9:27; Zechariah 13:8–9",
+          "note": "Notice the two-house structure of Isaiah 28: vv. 1–4 judge the “crown of pride” of northern Ephraim/Samaria right before vv. 14–22 indict the scoffers ruling southern Jerusalem/Judah. Yet sandwiched in v. 5 is God’s unshakable Remnant pledge—LXX renders “crown of glory” as ὁ στέφανος τῆς ἐλπίδος (“crown of HOPE”) for “my remnant people” (τῷ καταλειφθέντι, same remnant root as Rom 11:5).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "They shall be left in the spirit of judgment for judgment, and for the strength of them that hinder slaying.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For these have trespassed through wine; they have erred through strong drink: the priest and the prophet are mad through strong drink, they are swallowed up by reason of wine, they have staggered through drunkenness; they have erred: this is [their] vision.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "A curse shall devour this counsel, for this [is their] counsel for the sake of covetousness.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "To whom have we reported evils? and to whom have we reported a message? [even to those] that are weaned from the milk, who are drawn from the breast.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Expect thou affliction on affliction, hope upon hope: yet a little, [and] yet a little,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "by reason of the contemptuous [words] of the lips, by means of another language: for they shall speak to this people, saying to them,",
+      "highlights": [
+        {
+          "phrase": "by reason of the contemptuous [words] of the lips, by means of another language: for they shall speak to this people",
+          "type": "lxx_bridge",
+          "preview": "Quoted by Paul in 1 Corinthians 14:21 → Foreign tongues at Pentecost serve as a judicial covenant sign to unbelieving Israel refusing God’s rest (v. 12; Acts 13:40–41)",
+          "hebrew": "בְּלַעֲגֵי שָׂפָה וּבְלָשׁוֹן אַחֶרֶת יְדַבֵּר אֶל־הָעָם הַזֶּה (be-lashon acheret — “by stammering lips and with another tongue He will speak to this people”)",
+          "lxx_greek": "διὰ φαυλισμὸν χειλέων διὰ γλώσσης ἑτέρας ὅτι λαλήσουσιν τῷ λαῷ τούτῳ (dia glōssēs heteras — “because of contemptuous lips, through another tongue they shall speak to this people”)",
+          "nt_key": "1 Corinthians 14:21–22; Acts 2:4–11; Acts 13:40–41; Matthew 11:28–29",
+          "note": "Paul directly cites Isaiah 28:11–12 in 1 Corinthians 14:21–22 to decode the biblical purpose of tongues: “Thus tongues are a sign not for believers but for unbelievers!” When Israel mocked God’s plain message and refused His offered “rest” (v. 12, echoed by Jesus in Matt 11:28–29), God spoke to them in foreign Gentile tongues—first through Assyria/Babylon and then as an urgent sign-warning at Pentecost (Acts 2) and Antioch (Acts 13:40–41’s LXX Habakkuk 1:5 warning to scoffers!).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "This is the rest to him that is hungry, and this is the calamity: but they would not hear.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Therefore the oracle of God shall be to them affliction on affliction, hope on hope, yet a little, [and] yet a little, that they may go and fall backward; and they shall be crushed and shall be in danger, and shall be taken.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Therefore hear ye the word of the Lord, ye afflicted men, and ye princes of this people that is in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Because ye have said, We have made a covenant with Hades, and agreements with death; if the rushing storm should pass, it shall not come upon us: we have made falsehood our hope, and by falsehood shall we be protected:",
+      "highlights": [
+        {
+          "phrase": "Because ye have said, We have made a covenant with Hades, and agreements with death; if the rushing storm should pass, it shall not come upon us:",
+          "type": "legal_covenant",
+          "preview": "LXX διαθήκην μετὰ τοῦ ᾅδου (“a covenant with HADES!”) → Unbelieving Jerusalem leaders sign a fatal security pact against the “overflowing scourge” (Dan 9:27; Rev 6:8)",
+          "hebrew": "כָּרַתְנוּ בְרִית אֶת־מָוֶת וְעִם־שְׁאוֹל עָשִׂינוּ חֹזֶה ... שׁוֹט שׁוֹטֵף (berit et-mavet; shot shotef — “We have cut a covenant with death, and with Sheol we have made an agreement ... the overflowing scourge”)",
+          "lxx_greek": "Ἐποιήσαμεν διαθήκην μετὰ τοῦ ᾅδου καὶ μετὰ τοῦ θανάτου συνθήκας (diathēkēn meta tou hadou — “We have made a covenant with Hades, and agreements with death”)",
+          "nt_key": "Daniel 9:26–27 (covenant confirmed & overflowing flood); Revelation 6:8 (Death & Hades); 2 Thessalonians 2:9–11",
+          "note": "Here is the exact prophetic indictment behind Jerusalem’s final crisis (Anchor A): unbelieving political rulers (“scoffers that rule this people in Jerusalem,” v. 14) cut a counterfeit security covenant (בְּרִית / διαθήκη) with Death and Hades (LXX τοῦ ᾅδου—the exact pair riding the Pale Horse in Rev 6:8!), believing diplomacy and falsehood will shield them from the “overflowing scourge” (שׁוֹט שׁוֹטֵף, matching Daniel 9:26’s overflowing flood and 9:27’s broken 7-year treaty!).",
+          "confidence": "locked",
+          "clock": "outer_7",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa28_two_covenants_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Hades",
+          "greek": "ᾅδην",
+          "tag": "Greek Nuance",
+          "tip": "Greek Hadēs (realm of the dead) for MT 'Sheol'; notice LXX swaps the order of Hades and death compared to MT."
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "therefore thus saith the Lord, [even] the Lord, Behold, I lay for the foundations of Sion a costly stone, a choice, a corner-stone, a precious [stone], for its foundations; and he that believes [on him] shall by no means be ashamed.",
+      "highlights": [
+        {
+          "phrase": "Behold, I lay for the foundations of Sion a costly stone, a choice, a corner-stone, a precious [stone], for its foundations; and he that believes [on him] shall by no means be ashamed.",
+          "type": "lxx_bridge",
+          "preview": "MAJOR MT vs. LXX BOMBSHELL → MT “shall not make haste” vs. LXX “believes ON HIM shall NOT BE PUT TO SHAME” (quoted verbatim in Rom 9:33, Rom 10:11 & 1 Pet 2:6!)",
+          "hebrew": "הִנְנִי יִסַּד בְּצִיּוֹן אָבֶן אֶבֶן בֹּחַן פִּנַּת יִקְרַת ... הַמַּאֲמִין לֹא יָחִישׁ (lo yachish — “will not make haste”)",
+          "lxx_greek": "Ἰδοὺ ἐγὼ ἐμβαλῶ εἰς τὰ θεμέλια Σιων λίθον πολυτελῆ ἐκλεκτὸν ἀκρογωνιαῖον ἔντιμον ... καὶ ὁ πιστεύων ἐπ᾽ αὐτῷ οὐ μὴ καταισχυνθῇ (ou mē kataischynthē — “Behold, I lay for the foundations of Zion a costly, chosen, precious cornerstone ... and he who believes on Him shall by no means be put to shame”)",
+          "second_temple_bridge": "Dead Sea Scroll 1QS (Community Rule) 8:7–8 explicitly applies Isaiah 28:16’s tested cornerstone directly to the purified eschatological remnant of Zion.",
+          "nt_key": "Romans 9:33; Romans 10:11; 1 Peter 2:6; Ephesians 2:20 (ἀκρογωνιαίου)",
+          "note": "One of the clearest proofs of New Testament reliance on the Septuagint: MT Isaiah 28:16 ends “he who believes will not make haste/panic” (לֹא יָחִישׁ), whereas the ~200 BC LXX explicitly reads “he who believes ON HIM (ἐπ᾽ αὐτῷ—making the Stone a PERSON!) shall by no means be PUT TO SHAME (οὐ μὴ καταισχυνθῇ)!” Paul (Rom 9:33; 10:11) and Peter (1 Pet 2:6) quote the LXX wording verbatim, and Paul lifts LXX’s exact architectural noun ἀκρογωνιαῖος (“cornerstone”) in Ephesians 2:20 for Christ anchoring the commonwealth of Israel!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa28_two_covenants_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "shall by no means be ashamed",
+          "greek": "οὐ μὴ καταισχυνθῇ",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX reads 'be put to shame' where MT reads 'make haste / panic' — quoted verbatim in Rom 9:33, 10:11 & 1 Pet 2:6."
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And I will cause judgment [to be] for hope, and my compassion shall be for [just] measures, and ye that trust vainly in falsehood [shall fall]: for the storm shall by no means pass by you,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "except it also take away your covenant of death, and your trust in Hades shall by no means stand: if the rushing storm should come upon you, ye shall be beaten down by it.",
+      "highlights": [
+        {
+          "phrase": "take away your covenant of death, and your trust in Hades shall by no means stand: if the rushing storm should come upon you, ye shall be beaten down by it.",
+          "type": "legal_covenant",
+          "preview": "Hebrew irony: וְכֻפַּר (root כָּפַר / Yom Kippur!) → God “blots out / cancels” the counterfeit death-pact as the scourge tramples Jerusalem",
+          "hebrew": "וְכֻפַּר בְּרִיתְכֶם אֶת־מָוֶת (ve-khuppar beritkhem — root kafar, “wiped out / atoned away”!)",
+          "lxx_greek": "μὴ καὶ ἀφέλῃ ὑμῶν τὴν διαθήκην τοῦ θανάτου, καὶ ἡ ἐλπὶς ὑμῶν ἡ πρὸς τὸν ᾅδην οὐ μὴ ἐμμείνῃ (“lest it also take away your covenant of death, and your hope toward Hades shall by no means stand”)",
+          "nt_key": "Daniel 9:27; Luke 21:24 (“Jerusalem trampled underfoot”); Zechariah 13:8–9; Ezekiel 21:27",
+          "note": "Watch the devastating Hebrew wordplay: the verb translated “annulled” is וְכֻפַּר (root כָּפַר, kafar—the exact verb of Yom Kippur atonement!). Because Jerusalem’s rulers rejected God’s true Cornerstone (v. 16) for a counterfeit pact with Death/Hades, God legally cancels their false treaty and allows the overflowing scourge to trample them (cf. Dan 9:27; Ezek 21:27’s third strike) so that human self-reliance is shattered before restoration (Deut 32:36).",
+          "confidence": "locked",
+          "clock": "core_3_5",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa28_two_covenants_table"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Whenever it shall pass by, it shall take you; morning by morning it shall pass by in the day, and in the night there shall be an evil hope. Learn to hear,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "ye that are distressed; we cannot fight, but we are ourselves too weak for you to be gathered.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "The Lord shall rise up as a mountain of ungodly [men], and shall be in the valley of Gabaon; he shall perform his works with wrath, [even] a work of bitterness, and his wrath shall deal strangely, and his destruction shall be strange.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Therefore do not ye rejoice, neither let your bands be made strong; for I have heard of works finished and cut short by the Lord of hosts, which he will execute upon all the earth.",
+      "highlights": [
+        {
+          "phrase": "for I have heard of works finished and cut short by the Lord of hosts, which he will execute upon all the earth.",
+          "type": "typology_clock",
+          "preview": "כָּלָה וְנֶחֱרָצָה (“decreed full end”) → Exact two-word Hebrew legal verdict lifted verbatim in Daniel 9:27 & Romans 9:28!",
+          "hebrew": "כִּי־כָלָה וְנֶחֱרָצָה שָׁמַעְתִּי מֵאֵת אֲדֹנָי יְהוִה צְבָאוֹת עַל־כָּל־הָאָרֶץ (kalah ve-necheratsah — “for a decree of full destruction I have heard from the Lord YHWH of hosts upon the whole earth”)",
+          "lxx_greek": "διότι συντετελεσμένα καὶ συντετμημένα πράγματα ἤκουσα παρὰ κυρίου σαβαωθ ... ἐπὶ πᾶσαν τὴν γῆν (“because I have heard finished and cut-short things from the Lord of hosts ... upon all the earth”)",
+          "nt_key": "Daniel 9:27 (כָּלָה וְנֶחֱרָצָה); Isaiah 10:22–23; Romans 9:28 (λόγον γὰρ συντελῶν καὶ συντέμνων)",
+          "note": "A razor-sharp canonical lock linking Isaiah 28 straight to Daniel’s 70th Week and Romans 9: the exact Hebrew legal pair כָּלָה וְנֶחֱרָצָה (“a full end and that which is decreed”) recurs verbatim in Daniel 9:27 (“until the decreed end is poured out on the desolator”) and Isaiah 10:22–23 (whose LXX wording συντελῶν καὶ συντέμνων Paul quotes in Romans 9:28 right after promising Israel’s remnant will be saved!). Notice also vv. 23–29 immediately soften judgment with the Farmer parable: God threshes grain precisely—never crushing it endlessly—to separate wheat from chaff.",
+          "confidence": "locked",
+          "clock": "outer_7",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa28_two_covenants_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "finished and cut short",
+          "greek": "συντετελεσμένα καὶ συντετμημένα",
+          "tag": "LXX ⇄ MT",
+          "tip": "Exact LXX wording quoted by Paul in Rom 9:28 for God's swift, decisive end-time reckoning."
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "Hearken, and hear my voice; attend, and hear my words.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Will the ploughman plough all the day? or will he prepare the seed beforehand, before he tills the ground?",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Does he not, when he has levelled the surface thereof, then sow the small black poppy, or cumin, and afterward sow wheat, and barley, and millet, and bread-corn in thy borders?",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "So thou shalt be chastened by the judgment of thy God, and shalt rejoice.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For the black poppy is not cleansed with harsh treatment, nor will a waggon-wheel pass over the cumin; but the black poppy is threshed with a rod, and the cumin shall be eaten with bread;",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "for I will not be wroth with you for ever, neither shall the voice of my anger crush you.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And these signs came forth from the Lord of hosts. Take counsel, exalt vain comfort.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 28,
+  "lxx_structural_note": "Isaiah 28 contains two landmark Septuagint bridges lifted straight into the New Testament: (1) In v. 15, LXX renders Hebrew Sheol explicitly as Hades—ἐποιήσαμεν διαθήκην μετὰ τοῦ ᾅδου (“we have made a covenant with Hades,” mirroring Rev 6:8’s Death & Hades); and (2) In v. 16, where MT reads “he who believes will not make haste (יָחִישׁ),” the ~200 BC LXX reads ὁ πιστεύων ἐπ᾽ αὐτῷ οὐ μὴ καταισχυνθῇ (“he who believes ON HIM shall by no means be put to shame!”)—the exact Greek wording quoted verbatim in Romans 9:33, Romans 10:11, and 1 Peter 2:6!",
+  "exhibits": [
+    {
+      "id": "isa28_two_covenants_table",
+      "type": "table",
+      "title": "Isaiah 28: Counterfeit Pact with Hades vs. Zion’s Tested Cornerstone",
+      "subtitle": "How Isaiah 28 contrasts unbelieving Jerusalem’s fatal diplomacy with Christ the Cornerstone—and locks into Daniel 9:27 & Romans 9–10.",
+      "verses": [
+        15,
+        16,
+        18,
+        22
+      ],
+      "columns": [
+        "Isaiah 28 Element",
+        "MT / LXX Anchor",
+        "Daniel & NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "Covenant with Death (v. 15)",
+          "בְרִית אֶת־מָוֶת / LXX διαθήκην μετὰ τοῦ ᾅδου",
+          "False security pact broken mid-week (Dan 9:27; Rev 6:8 Death & Hades)"
+        ],
+        [
+          "Tested Cornerstone (v. 16)",
+          "MT “not make haste” vs. LXX “believes ON HIM will not be put to shame”",
+          "Quoted verbatim from LXX in Rom 9:33, Rom 10:11 & 1 Pet 2:6; Eph 2:20"
+        ],
+        [
+          "Treaty Annulled (v. 18)",
+          "וְכֻפַּר (root כָּפַר) + overflowing scourge tramples refuge",
+          "Human strength exhausted before restoration (Deut 32:36; Zech 13:8–9)"
+        ],
+        [
+          "Decreed Destruction (v. 22)",
+          "כָּלָה וְנֶחֱרָצָה / LXX συντετελεσμένα καὶ συντετμημένα",
+          "Exact Hebrew phrase of Dan 9:27 & LXX quote in Rom 9:28"
+        ]
+      ]
+    }
+  ]
+}

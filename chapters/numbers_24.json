@@ -1,0 +1,296 @@
+{
+  "book": "Numbers",
+  "chapter": 24,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Balaam’s “Last Days” Torah Oracle & The Hidden LXX Gog Bombshell: In v. 7, the Septuagint and Samaritan Pentateuch read “A MAN shall come from his seed... exalted HIGHER THAN GOG (Γωγ)” (solving Ezekiel 38:17’s “spoken of in former days”!), followed by the Star & Scepter out of Jacob (v. 17 → Matt 2:2; Qumran 4Q175), the dispossession of Edom (v. 18), and maritime Kittim afflicting Eber & Asshur (v. 24).",
+  "anchors": [
+    "politeia_commonwealth",
+    "nested_clocks",
+    "job_ezekiel_shadows"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when Balaam saw that it pleased God to bless Israel, he did not go according to his custom to meet the omens, but turned his face toward the wilderness.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Balaam lifted up his eyes, and sees Israel encamped by their tribes; and the Spirit of God came upon him.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he took up his parable and said, Balaam son of Beor says, the man who sees truly says,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "he says who hears the oracle of the Mighty One, who saw a vision of God in sleep; his eyes were opened:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "How goodly [are] thy habitations, Jacob, and thy tents, Israel!",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "as shady groves, and as gardens by a river, and as tents which God pitched, and as cedars by the waters.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "There shall come a man out of his seed, and he shall rule over many nations; and the kingdom of Gog shall be exalted, and his kingdom shall be increased.",
+      "highlights": [
+        {
+          "phrase": "There shall come a man out of his seed, and he shall rule over many nations; and the kingdom of Gog shall be exalted, and his kingdom shall be increased.",
+          "type": "lxx_bridge",
+          "preview": "LXX-ONLY TORAH BOMBSHELL → LXX & Samaritan Pentateuch read “A MAN shall come from his seed... exalted HIGHER THAN GOG (Γωγ)”—unlocking Ezekiel 38:17!",
+          "hebrew": "יִזַּל־מַיִם מִדָּלְיָו ... וְיָרֹם מֵאֲגַג מַלְכּוֹ (“Water shall flow from his buckets ... and his king shall be higher than Agag” — Samaritan Pentateuch reads me-Gog)",
+          "lxx_greek": "Ἐξελεύσεται ἄνθρωπος ἐκ τοῦ σπέρματος αὐτοῦ καὶ κυριεύσει ἐθνῶν πολλῶν, καὶ ὑψωθήσεται ἢ Γωγ ἡ βασιλεία αὐτοῦ (ē Gōg — “There shall come a man out of his seed and rule over many nations, and his kingdom shall be exalted higher than Gog”)",
+          "second_temple_bridge": "Both the Samaritan Pentateuch and the ~200 BC Septuagint read “Gog” here (paired with LXX Amos 7:1 “Gog the King”)—proving Gog was already an end-times arch-foe in the Torah long before Ezekiel!",
+          "nt_key": "Ezekiel 38:17 (“Are you he of whom I spoke in former days?”); Amos 7:1 (LXX); Revelation 20:8",
+          "note": "In Ezekiel 38:17, Yahweh asks Gog: “Are you he of whom I spoke in former days by my servants the prophets of Israel?” In MT alone, that question is baffling because Gog NEVER appears prior to Ezekiel 38! Open the Septuagint, however, and the mystery explodes open: LXX Numbers 24:7 (supported by the Samaritan Pentateuch!) explicitly prophesies that Messiah’s kingdom will be exalted HIGHER THAN GOG (ἢ Γωγ)—paired with LXX Amos 7:1 (“behold, one locust-swarm, GOG THE KING!”). Even v. 7a is Messianic in LXX: “A MAN shall come forth from his seed and rule over many nations!”",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "num24_lxx_gog_chain"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "a man out of his seed",
+          "greek": "ἄνθρωπος ἐκ τοῦ σπέρματος αὐτοῦ",
+          "tag": "LXX ⇄ MT",
+          "tip": "Explicitly Messianic in LXX; MT reads 'water shall flow from his buckets.'"
+        },
+        {
+          "phrase": "kingdom of Gog",
+          "greek": "βασιλεία Γώγ",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX reads 'Gog' where MT reads 'Agag' — planting Gog inside the Torah centuries before Ezekiel 38–39."
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "God led him out of Egypt; he has as it were the glory of a unicorn: he shall consume the nations of his enemies, and he shall drain their marrow, and with his darts he shall shoot through the enemy.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He lay down, he rested as a lion, and as a young lion; who shall stir him up? they that bless thee are blessed, and they that curse thee are cursed.",
+      "highlights": [
+        {
+          "phrase": "He lay down, he rested as a lion, and as a young lion; who shall stir him up? they that bless thee are blessed, and they that curse thee are cursed.",
+          "type": "legal_covenant",
+          "preview": "Fuses Genesis 49:9 (Judah’s Lion) + Genesis 12:3 (Bless/Curse Charter) → Even a hired pagan diviner cannot overturn God’s irrevocable covenant with Jacob!",
+          "hebrew": "כָּרַע שָׁכַב כַּאֲרִי וּכְלָבִיא מִי יְקִימֶנּוּ מְבָרְכֶיךָ בָרוּךְ וְאֹרְרֶיךָ אָרוּר (“He crouched, he lay down like a lion and like a lioness; who will rouse him? Blessed are those who bless you, and cursed are those who curse you”)",
+          "lxx_greek": "κατακλιθεὶς ἀνεπαύσατο ὡς λέων καὶ ὡς σκύμνος· τίς ἀναστήσει αὐτόν; οἱ εὐλογοῦντές σε εὐλόγηνται, καὶ οἱ καταρώμενοί σε κεκατήρανται (“Having lain down, he rested as a lion and as a lion’s whelp; who shall rouse him? Those who bless you are blessed, and those who curse you are cursed”)",
+          "nt_key": "Genesis 49:9; Genesis 12:3; Romans 11:28–29; Revelation 5:5",
+          "note": "Balaam verbatim combines Jacob’s Lion of Judah oracle (Gen 49:9) with Abraham’s irrevocable bless-or-curse statute (Gen 12:3) right over Israel’s rebellious wilderness camp! Even while Israel is stumbling and flawed, God’s covenant blessing stands intact—directly anchoring the “Joseph Christian” posture of blessing Israel rather than joining hostile nations in cursing her (Rom 11:18, 28–29).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And Balac was angry with Balaam, and clapped his hands together; and Balac said to Balaam, I called thee to curse my enemy, and behold thou hast decidedly blessed [him] this third time.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Now therefore flee to thy place: I said, I will honour thee, but now the Lord has deprived thee of glory.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Balaam said to Balac, Did I not speak to thy messengers also whom thou sentest to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "If Balac should give me his house full of silver and gold, I shall not be able to transgress the word of the Lord to make it good or bad by myself; whatsoever things God shall say, them will I speak.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And now, behold, I return to my place; come, I will advise thee of what this people shall do to thy people in the last days.",
+      "highlights": [
+        {
+          "phrase": "come, I will advise thee of what this people shall do to thy people in the last days.",
+          "type": "lxx_bridge",
+          "preview": "בְּאַחֲרִית הַיָּמִים / LXX ἐπ᾽ ἐσχάτου τῶν ἡμερῶν (“in the LAST DAYS”) → Locks Balaam’s Star, Scepter & Edom oracle explicitly to the end times (Gen 49:1; Ezek 38:16)!",
+          "hebrew": "בְּאַחֲרִית הַיָּמִים (be-acharit ha-yamim — “in the last days”)",
+          "lxx_greek": "ἐπ᾽ ἐσχάτου τῶν ἡμερῶν (ep’ eschatou tōn hēmerōn — “in the last days”)",
+          "nt_key": "Genesis 49:1; Ezekiel 38:16; Daniel 2:28; Hebrews 1:2",
+          "note": "Just like Jacob in Genesis 49:1, Balaam stamps his final oracle with the exact eschatological time-marker “in the last days” (בְּאַחֲרִית הַיָּמִים / ἐπ᾽ ἐσχάτου τῶν ἡμερῶν)—confirming that the coming Star, Scepter, and dispossession of Edom look past David straight to Christ’s final Kingdom.",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And he took up his parable and said, Balaam the son of Beor says, the man who sees truly says,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "hearing the oracles of God, receiving knowledge from the Most High, and having seen a vision of God in sleep; his eyes were opened.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "I will point to him, but not now; I bless him, but he draws not near: a star shall rise out of Jacob, a man shall spring out of Israel; and shall crush the princes of Moab, and shall spoil all the sons of Seth.",
+      "highlights": [
+        {
+          "phrase": "I will point to him, but not now; I bless him, but he draws not near: a star shall rise out of Jacob, a man shall spring out of Israel;",
+          "type": "lxx_bridge",
+          "preview": "LXX ἀναστήσεται ἄνθρωπος (“A MAN shall rise!”) + Qumran 4Q175 → The premier pre-Christian Messianic Star & Scepter text behind Matthew 2:2 & Revelation 22:16!",
+          "hebrew": "דָּרַךְ כּוֹכָב מִיַּעֲקֹב וְקָם שֵׁבֶט מִיִּשְׂרָאֵל (kokhav ... shevet — “A star shall come out of Jacob, and a scepter shall rise out of Israel”)",
+          "lxx_greek": "ἀνατελεῖ ἄστρον ἐξ Ιακωβ, καὶ ἀναστήσεται ἄνθρωπος ἐξ Ισραηλ (astron ... anthrōpos — “A star shall rise out of Jacob, and a Man shall stand up out of Israel”)",
+          "second_temple_bridge": "Dead Sea Scrolls 1QM (War Scroll) 11:6, Damascus Document (CD) 7:18–20, and 4Q175 (Testimonia) all cite Num 24:17 as THE defining prophecy of the coming Warrior-Messiah!",
+          "nt_key": "Matthew 2:2 (“we saw His star when it rose”); Revelation 22:16 (“the Bright Morning Star”); Genesis 49:10",
+          "note": "Notice how the ~200 BC Septuagint leaves zero ambiguity that “scepter” (שֵׁבֶט, echoing Gen 49:10!) means a personal King: LXX translates it directly as ἄνθρωπος (“A MAN shall rise out of Israel”)! Eastern Magi—inheritors of Mesopotamian prophetic memory from Balaam’s own region (v. 23:7) and Daniel—followed this exact “Star rising (ἀνατελεῖ) out of Jacob” straight to Bethlehem (Matt 2:2), and Jesus seals it in Revelation 22:16 as “the Bright Morning Star.” (Notably, Rabbi Akiva famously misapplied this exact verse to Bar Kokhba, “Son of the Star,” in AD 132 right when rabbinic Judaism abandoned the LXX!)",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "num24_lxx_gog_chain"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "a man",
+          "greek": "ἄνθρωπος",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX decodes MT 'scepter' (shevet) directly into a personal 'man' rising out of Israel."
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And Edom shall be an inheritance, and Esau his enemy shall be an inheritance [of Israel], and Israel wrought valiantly.",
+      "highlights": [
+        {
+          "phrase": "And Edom shall be an inheritance, and Esau his enemy shall be an inheritance [of Israel], and Israel wrought valiantly.",
+          "type": "legal_covenant",
+          "preview": "Dispossession of Edom & Mount Seir → Direct Torah root of Obadiah 1:19, Ezekiel 35, and MT Amos 9:12 (“possess the remnant of Edom”)!",
+          "hebrew": "וְהָיָה אֱדוֹם יְרֵשָׁה וְהָיָה יְרֵשָׁה שֵׂעִיר אֹיְבָיו (Edom yereshah — “And Edom shall be a possession; Seir also, his enemies, shall be a possession”)",
+          "lxx_greek": "καὶ ἔσται Εδωμ κληρονομία, καὶ ἔσται κληρονομία Ησαυ ὁ ἐχθρὸς αὐτοῦ (LXX reads “ESAU” for Seir!)",
+          "nt_key": "Obadiah 1:18–21; Ezekiel 35:10–15; Amos 9:12 (MT vs. LXX); Isaiah 63:1",
+          "note": "Look at how tightly the Torah locks into the Prophets: right after the Messianic Star/Man rises from Jacob (v. 17), Edom/Esau (LXX explicitly writes Ησαυ, “Esau his enemy!”) becomes Messiah’s legal inheritance (κληρονομία)—the exact Torah source echoed in Obadiah 1:19, Ezekiel 35, and Amos 9:12!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "num24_lxx_gog_chain"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And [one] shall arise out of Jacob, and destroy out of the city him that escapes.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And having seen Amalec, he took up his parable and said, Amalec [is] the first of the nations; yet his seed shall perish.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And having seen the Kenite, he took up his parable and said, Thy dwelling-place [is] strong; yet though thou shouldest put thy nest in a rock,",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and though Beor should have a skilfully contrived hiding-place, the Assyrians shall carry thee away captive.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And he looked upon Og, and took up his parable and said, Oh, oh, who shall live, when God shall do these things?",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And one shall come forth from the hands of the Citians, and shall afflict Assur, and shall afflict the Hebrews, and they shall perish together.",
+      "highlights": [
+        {
+          "phrase": "And one shall come forth from the hands of the Citians, and shall afflict Assur, and shall afflict the Hebrews, and they shall perish together.",
+          "type": "second_temple",
+          "preview": "Ships of Kittim (Western Maritime Powers / Rome in DSS & LXX Dan 11:30) → Afflicting Asshur & Eber (Hebrews) before coming to destruction themselves!",
+          "hebrew": "וְצִים מִיַּד כִּתִּים וְעִנּוּ אַשּׁוּר וְעִנּוּ־עֵבֶר (tsim mi-yad Kittim — “And ships shall come from the coast of Kittim and shall afflict Asshur and afflict Eber”)",
+          "lxx_greek": "καὶ ἐξελεύσεται ἐκ χειρὸς Κιτιαίων καὶ κακώσουσιν Ασσουρ καὶ κακώσουσιν Εβραίους (LXX explicitly reads “HEBREWS” for Eber!)",
+          "second_temple_bridge": "Dead Sea Scroll 1QM (War Scroll) and 1QpHab systematically identify “the Kittim” (Japhethite western coastlands, Gen 10:4) as ROME—matching LXX Daniel 11:30 translating “ships of Kittim” directly as Ῥωμαῖοι (“Romans”)!",
+          "nt_key": "Daniel 11:30 (LXX Ῥωμαῖοι); Genesis 10:4; Luke 21:24",
+          "note": "Watch the jaw-dropping LXX clarity in v. 24: where Hebrew says Kittim will afflict “Eber,” the LXX translates it explicitly as Εβραίους (“the HEBREWS”)! And in Daniel 11:30, the LXX translates “ships of Kittim” directly as Ῥωμαῖοι (“the Romans,” echoed throughout the Dead Sea Scrolls!). Thus Balaam’s closing oracle foresaw western Japhethite sea-powers (Greece → Rome → Western empires) crossing the sea to afflict both Assyria/Middle East and the Hebrews—before coming to their own final destruction (“He also shall perish forever”)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "num24_lxx_gog_chain"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the Hebrews",
+          "greek": "Ἑβραίους",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX renders MT 'Eber' directly as the people 'Hebrews' afflicted by western Kittim (Cyprus/Rome)."
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And Balaam rose up and departed and returned to his place, and Balac went to his own home.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 24,
+  "lxx_structural_note": "Numbers 24 contains TWO staggering Messianic and eschatological Septuagint divergences invisible in MT-only English Bibles: (1) In v. 7, MT reads “water shall flow from his buckets... higher than Agag,” whereas LXX (backed by the Samaritan Pentateuch!) reads “A MAN (ἄνθρωπος) shall come forth from his seed and rule over many nations, and his kingdom shall be exalted HIGHER THAN GOG (ἢ Γωγ)”—directly supplying the Torah antecedent behind Ezekiel 38:17! (2) In v. 17, LXX renders Hebrew “scepter” (שֵׁבֶט) explicitly as ἄνθρωπος (“A MAN shall rise out of Israel”)!",
+  "exhibits": [
+    {
+      "id": "num24_lxx_gog_chain",
+      "type": "table",
+      "title": "Numbers 24 (LXX) → Amos 7 (LXX) → Ezekiel 38:17: The Hidden Gog Chain",
+      "subtitle": "How the Septuagint reveals Gog woven from the Torah through the Prophets—solving Ezekiel 38:17’s riddle.",
+      "verses": [
+        7,
+        17,
+        18,
+        24
+      ],
+      "columns": [
+        "Passage",
+        "Masoretic Hebrew (MT)",
+        "Septuagint (LXX ~200 BC)",
+        "Canonical Unlock"
+      ],
+      "rows": [
+        [
+          "Numbers 24:7",
+          "“Water flows from his buckets... higher than AGAG (אֲגָג)”",
+          "“A MAN comes from his seed to rule many nations... higher than GOG (Γωγ)”",
+          "Backed by Samaritan Pentateuch! Places Gog directly in the Torah."
+        ],
+        [
+          "Amos 7:1",
+          "“After the king’s mowings” (לֶקֶשׁ אַחַר גִּזֵּי הַמֶּלֶךְ)",
+          "“Behold, one locust-swarm, GOG THE KING (Γωγ ὁ βασιλεύς)”",
+          "Links demonic/locust imagery (Rev 9) & Gog directly before Ezekiel!"
+        ],
+        [
+          "Ezekiel 38:17",
+          "“Are you he of whom I spoke in former days by my servants the prophets?”",
+          "Identical question—now completely intelligible via LXX Num 24:7 & Amos 7:1!",
+          "Proves Ezekiel 38 expects readers to know Gog from earlier Scripture."
+        ],
+        [
+          "Numbers 24:17–24",
+          "Star/Scepter → dispossess Edom/Seir → ships of Kittim afflict Eber",
+          "Star/MAN → dispossess Edom/ESAU → Kittim afflict HEBREWS (cf. Dan 11:30 Romans)",
+          "Maps Rome/Edom’s affliction of Hebrews right up to Messiah’s final dominion."
+        ]
+      ]
+    }
+  ]
+}

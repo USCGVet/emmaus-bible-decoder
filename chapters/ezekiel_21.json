@@ -1,0 +1,336 @@
+{
+  "book": "Ezekiel",
+  "chapter": 21,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Song of the Unsheathed Sword: announcing a ‘third sword’ (v. 14) and a triple overturning of earthly dominion in Jerusalem—stripping both priestly turban and royal crown until Messiah arrives to claim the legal title deed (v. 27), separating secular political rule from resurrected, redeemed Israel.",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": [],
+      "lxx_verse": 6
+    },
+    {
+      "verse": 2,
+      "text": "Therefore prophesy, son of man, set thy face steadfastly toward Jerusalem, and look toward their holy places, and thou shalt prophesy against the land of Israel,",
+      "highlights": [],
+      "lxx_verse": 7
+    },
+    {
+      "verse": 3,
+      "text": "and thou shalt say to the land of Israel, Thus saith the Lord; Behold, I am against thee, and I will draw forth my sword out of its sheath, and I will destroy out of thee the transgressor and unrighteous.",
+      "highlights": [
+        {
+          "phrase": "I will draw forth my sword out of its sheath, and I will destroy out of thee the transgressor and unrighteous.",
+          "type": "legal_covenant",
+          "preview": "Total clearing of the land before renewal → Sets up the exhaustion point (Deut 32:36) preceding Ezek 37’s resurrection",
+          "hebrew": "וְהוֹצֵאתִי חַרְבִּי מִתַּעְרָהּ וְהִכְרַתִּי מִמֵּךְ צַדִּיק וְרָשָׁע (“And I will draw My sword out of its sheath, and cut off from you both righteous and wicked”)",
+          "lxx_greek": "καὶ ἐκσπάσω τὸ ξίφος μου ἐκ τοῦ κολεοῦ αὐτοῦ καὶ ἐξολεθρεύσω ἐκ σοῦ ἄδικον καὶ ἄνομον (“And I will draw My sword out of its sheath, and destroy out of you the unrighteous and the lawless”)",
+          "nt_key": "Deuteronomy 32:36; Isaiah 26:19; Revelation 19:15",
+          "note": "Notice the fascinating LXX mitigation: where Hebrew says Yahweh cuts off ‘both righteous and wicked’ from the land (clearing the territory completely), the LXX softened ‘righteous’ to ‘unjust and lawless.’ The Hebrew underscores Anchor A: the land undergoes a total clearing before God physically resurrects the slain remnant in Ezekiel 37.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "lxx_verse": 8,
+      "glosses": [
+        {
+          "phrase": "transgressor and unrighteous",
+          "greek": "ἄνομον καὶ ἄδικον",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX narrows MT 'the righteous and the wicked' to only the lawless and unjust."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Because I will destroy out of thee the unrighteous and the transgressor, [therefore] so shall my sword come forth out of its sheath against all flesh from the south to the north:",
+      "highlights": [],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 5,
+      "text": "and all flesh shall know that I the Lord have drawn forth my sword out of its sheath: it shall not return any more.",
+      "highlights": [],
+      "lxx_verse": 10
+    },
+    {
+      "verse": 6,
+      "text": "And thou, son of man, groan with the breaking of thy loins; thou shalt even groan heavily in their sight.",
+      "highlights": [],
+      "lxx_verse": 11
+    },
+    {
+      "verse": 7,
+      "text": "And it shall come to pass, if they shall say to thee, Wherefore dost thou groan? that thou shalt say, For the report; because it comes: and every heart shall break, and all hands shall become feeble, and all flesh and every spirit shall faint, and all thighs shall be defiled with moisture: behold, it comes, saith the Lord.",
+      "highlights": [],
+      "lxx_verse": 12
+    },
+    {
+      "verse": 8,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": [],
+      "lxx_verse": 13
+    },
+    {
+      "verse": 9,
+      "text": "Son of man, prophesy, and thou shalt say, Thus saith the Lord; Say, Sword, sword, be sharpened and rage,",
+      "highlights": [],
+      "lxx_verse": 14
+    },
+    {
+      "verse": 10,
+      "text": "that thou mayest slay victims; be sharpened that thou mayest be bright, ready for slaughter, slay, set at nought, despise every tree.",
+      "highlights": [],
+      "lxx_verse": 15
+    },
+    {
+      "verse": 11,
+      "text": "And he made it ready for his hand to hold: the sword is sharpened, it is ready to put into the hand of the slayer.",
+      "highlights": [],
+      "lxx_verse": 16
+    },
+    {
+      "verse": 12,
+      "text": "Cry out and howl, son of man: for this [sword] is come upon my people, this [sword is come] upon all the princes of Israel: they shall be as strangers: [judgment] with the sword is come upon my people: therefore clap thine hands, for sentence has been passed:",
+      "highlights": [],
+      "lxx_verse": 17
+    },
+    {
+      "verse": 13,
+      "text": "and what if even the tribe be rejected? it shall not be, saith the Lord God.",
+      "highlights": [],
+      "lxx_verse": 18
+    },
+    {
+      "verse": 14,
+      "text": "And thou, son of man, prophesy, and clap thine hands, and take a second sword: the third sword is [the sword] of the slain, the great sword of the slain: and thou shalt strike them with amazement, lest the heart should faint",
+      "highlights": [
+        {
+          "phrase": "take a second sword: the third sword is [the sword] of the slain",
+          "type": "typology_clock",
+          "preview": "חֶרֶב שְׁלִישִׁתָה / τρίτη ἐστὶν → The ‘Third Strike’ sword echoing the triple overturn of v. 27",
+          "hebrew": "וְתִכָּפֵל חֶרֶב שְׁלִישִׁתָה (cherev shelishitah — ‘third sword’)",
+          "lxx_greek": "διπλασίασον μάχαιραν· τρίτη ἐστὶν (tritē estin — ‘it is the third’)",
+          "nt_key": "Deuteronomy 32:36; Zechariah 13:8–9; Luke 21:24",
+          "note": "Paired directly with the three-fold ‘overturn, overturn, overturn’ of v. 27, the ‘third sword’ functions as a structural echo of Israel’s three national reckonings (Babylon 586 BC → Rome AD 70 → final pre-resurrection crisis when human strength is spent, Deut 32:36).",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek21_three_overturns"
+        }
+      ],
+      "lxx_verse": 19,
+      "glosses": [
+        {
+          "phrase": "third sword",
+          "greek": "τρίτη",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX explicitly numbers the 2nd and 3rd swords; MT reads 'let the sword be doubled a third time.'"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "and the weak ones be multiplied at every gate—they are given up to the slaughter of the sword: it is well fitted for slaughter, it is well fitted for glittering.",
+      "highlights": [],
+      "lxx_verse": 20
+    },
+    {
+      "verse": 16,
+      "text": "And do thou go on, sharpen thyself on the right and on the left whithersoever thy face may set itself.",
+      "highlights": [],
+      "lxx_verse": 21
+    },
+    {
+      "verse": 17,
+      "text": "And I also will clap my hands, and let loose my fury: I the Lord have spoken [it].",
+      "highlights": [],
+      "lxx_verse": 22
+    },
+    {
+      "verse": 18,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": [],
+      "lxx_verse": 23
+    },
+    {
+      "verse": 19,
+      "text": "And thou, son of man, appoint thee two ways, that the sword of the king of Babylon may enter in: the two shall go forth of one country; and [there shall be] a force at the top of the way of the city, thou shalt set [it] at the top of the way,",
+      "highlights": [],
+      "lxx_verse": 24
+    },
+    {
+      "verse": 20,
+      "text": "that the sword may enter in upon Rabbath of the children of Ammon, and upon Judea, and upon Jerusalem in the midst thereof.",
+      "highlights": [],
+      "lxx_verse": 25
+    },
+    {
+      "verse": 21,
+      "text": "For the king of Babylon shall stand on the old way, at the head of the two ways, to use divination, to make bright the arrow, and to enquire of the graven images, and to examine [the victims].",
+      "highlights": [],
+      "lxx_verse": 26
+    },
+    {
+      "verse": 22,
+      "text": "On his right was the divination against Jerusalem, to cast a mound, to open the mouth in shouting, to lift up the voice with crying, to cast a mound against her gates, to cast up a heap, and to build forts.",
+      "highlights": [],
+      "lxx_verse": 27
+    },
+    {
+      "verse": 23,
+      "text": "And he was to them as one using divination before them, and he himself recounting his iniquities, that they might be borne in mind.",
+      "highlights": [],
+      "lxx_verse": 28
+    },
+    {
+      "verse": 24,
+      "text": "Therefore thus saith the Lord, Because ye have caused your iniquities to be remembered, in the discovery of your wickedness, so that your sins should be seen, in all your wickedness and in your [evil] practices; because ye have caused remembrance [of them], in these shall ye be taken.",
+      "highlights": [],
+      "lxx_verse": 29
+    },
+    {
+      "verse": 25,
+      "text": "And thou profane wicked prince of Israel, whose day, [even] an end, is come in a season of iniquity, thus saith the Lord;",
+      "highlights": [
+        {
+          "phrase": "profane wicked prince of Israel, whose day, [even] an end, is come in a season of iniquity",
+          "type": "typology_clock",
+          "preview": "בְּעֵת עֲוֺן קֵץ / ἐν καιρῷ ἀδικίας πέρας → Final end-time usurper/ruler right before Messiah claims the throne",
+          "hebrew": "נְשִׂיא יִשְׂרָאֵל אֲשֶׁר־בָּא יוֹמוֹ בְּעֵת עֲוֺן קֵץ (be-et avon qetz — “prince of Israel, whose day has come at the time of final iniquity”)",
+          "lxx_greek": "ἀφηγούμενε τοῦ Ισραηλ, οὗ ἥκει ἡ ἡμέρα ἐν καιρῷ ἀδικίας πέρας (“Leader of Israel, whose day has come in the season of the end of iniquity”)",
+          "nt_key": "2 Thessalonians 2:3–4; Daniel 9:27; Ezekiel 8:16",
+          "note": "Immediate target: Zedekiah, Judah’s last pre-exilic king. Yet the eschatological phrase ‘in the appointed time (καιρός) of final iniquity’ reaches forward to the final corrupt sovereignty ruling before Messiah takes the crown (v. 27).",
+          "confidence": "strong_echo",
+          "clock": "core_3_5",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek21_three_overturns"
+        }
+      ],
+      "lxx_verse": 30
+    },
+    {
+      "verse": 26,
+      "text": "Thou hast taken off the mitre and put on the crown, it shall not have such [another] after it: thou hast abased that which was high, and exalted that which was low.",
+      "highlights": [
+        {
+          "phrase": "Thou hast taken off the mitre and put on the crown, it shall not have such [another] after it: thou hast abased that which was high, and exalted that which was low.",
+          "type": "legal_covenant",
+          "preview": "Priestly turban (מִצְנֶפֶת) + Royal crown (עֲטָרָה) both suspended until one Priest-King unites them (Heb 7; Zech 6:13)",
+          "hebrew": "הָסִיר הַמִּצְנֶפֶת וְהָרִים הָעֲטָרָה (ha-mitznefet … ha-atarah — “Remove the priestly turban and lift off the royal crown”)",
+          "lxx_greek": "ἀφείλου τὴν κίδαριν καὶ ἐπέθου τὸν στέφανον· αὕτη οὐ τοιαύτη ἔσται· ἐταπείνωσας τὸ ὑψηλὸν καὶ τὸ ταπεινὸν ὕψωσας (“You have taken off the mitre and put on the crown; it shall not be like this; you have humbled the high and exalted the low”)",
+          "nt_key": "Luke 1:52; Hebrews 7:1–3; Zechariah 6:12–13",
+          "note": "The mitznefet is specifically the High Priest’s turban (Ex 28:4), while atarah is the Davidic royal crown. Stripping BOTH suspends divided earthly offices until the Melchizedek Priest-King unites throne and altar—and Mary echoes the second half verbatim in the Magnificat (Luke 1:52).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ],
+      "lxx_verse": 31
+    },
+    {
+      "verse": 27,
+      "text": "Injustice, injustice, injustice, will I make it: woe to it: such shall it be until he comes to whom it belongs; and I will deliver [it] to him.",
+      "highlights": [
+        {
+          "phrase": "Injustice, injustice, injustice, will I make it: woe to it: such shall it be until he comes to whom it belongs; and I will deliver [it] to him.",
+          "type": "lxx_bridge",
+          "preview": "עַוָּה ×3 · ἕως οὗ ἔλθῃ ᾧ καθήκει → Triple overturning until Messiah (‘the Coming One,’ Gen 49:10; Heb 10:37) receives the kingdom",
+          "hebrew": "עַוָּה עַוָּה עַוָּה אֲשִׂימֶנָּה… עַד־בֹּא אֲשֶׁר־לוֹ הַמִּשְׁפָּט וּנְתַתִּיו (ad-bo asher-lo ha-mishpat — “A ruin, a ruin, a ruin I will make it ... until He comes whose right/judgment it is, and I will give it to Him”)",
+          "lxx_greek": "Ἀδικίαν ἀδικίαν ἀδικίαν θήσομαι αὐτήν… ἕως οὗ ἔλθῃ ᾧ καθήκει, καὶ παραδώσω αὐτῷ (“Injustice, injustice, injustice I will make it ... until He comes to whom it belongs, and I will deliver it to Him”)",
+          "nt_key": "Luke 1:32–33; Hebrews 10:37; Revelation 11:15; Psalm 2:8",
+          "note": "Echoing Genesis 49:10 (‘until Shiloh / he to whom it belongs comes’), Ezekiel decrees three complete overturnings of earthly rule in the land—confirming no mere secular state is the final kingdom until ‘He comes whose legal right (mishpat / ᾧ καθήκει) it is’ and the Father hands Him the kingdom (Luke 1:32; Rev 11:15).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek21_three_overturns"
+        }
+      ],
+      "lxx_verse": 32,
+      "glosses": [
+        {
+          "phrase": "Injustice, injustice, injustice",
+          "greek": "Ἀδικίαν, ἀδικίαν, ἀδικίαν",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX read MT 'ruin/overturn' (awwah) as 'injustice' (awel); the climax ('until he comes to whom it belongs') echoes Gen 49:10."
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And thou, son of man, prophesy, and thou shalt say, Thus saith the Lord, concerning the children of Ammon, and concerning their reproach; and thou shalt say, O sword, sword, drawn for slaughter, and drawn for destruction, awake, that thou mayest gleam.",
+      "highlights": [],
+      "lxx_verse": 33
+    },
+    {
+      "verse": 29,
+      "text": "While thou art seeing vain [visions], and while thou art prophesying falsehoods, to bring thyself upon the necks of ungodly transgressors, the day is come, [even] an end, in a season of iniquity.",
+      "highlights": [],
+      "lxx_verse": 34
+    },
+    {
+      "verse": 30,
+      "text": "Turn, rest not in this place wherein thou wert born: in thine own land will I judge thee.",
+      "highlights": [],
+      "lxx_verse": 35
+    },
+    {
+      "verse": 31,
+      "text": "And I will pour out my wrath upon thee, I will blow upon thee with the fire of my wrath, and I will deliver thee into the hands of barbarians skilled in working destruction.",
+      "highlights": [],
+      "lxx_verse": 36
+    },
+    {
+      "verse": 32,
+      "text": "Thou shalt be fuel for fire; thy blood shall be in the midst of thy land; there shall be no remembrance at all of thee: for I the Lord have spoken [it].",
+      "highlights": [],
+      "lxx_verse": 37
+    }
+  ],
+  "lxx_chapter": 21,
+  "lxx_structural_note": "English translations align with LXX chapter 21’s verse numbering (MT places vv. 1–5 at the end of ch. 20, making English v. 27 = MT 21:32 = LXX 21:27). In v. 27 the LXX preserves the exact messianic title-deed formula ἕως οὗ ἔλθῃ ᾧ καθήκει, καὶ παραδώσω αὐτῷ (‘until he comes to whom it belongs, and I will deliver it to him’).",
+  "exhibits": [
+    {
+      "id": "ezek21_three_overturns",
+      "type": "timeline",
+      "title": "Ezekiel 21:27 — The Triple Overturn Until Messiah Claims the Right",
+      "subtitle": "How Ezekiel 21 frames three historic/eschatological overturnings before the resurrected, redeemed Israel of Ezekiel 37.",
+      "verses": [
+        14,
+        25,
+        26,
+        27
+      ],
+      "steps": [
+        {
+          "marker": "Overturn 1 · 586 BC",
+          "title": "Babylonian Destruction & Zedekiah Deposed",
+          "detail": "First Temple falls; Davidic crown and priestly turban stripped (v. 26); Temple vessels (σκεύη) carried to Babylon (Jer 28).",
+          "verse": 26
+        },
+        {
+          "marker": "Overturn 2 · AD 70",
+          "title": "Roman Destruction of the Second Temple",
+          "detail": "Following rejection of the Wooden Yoke (Jer 28:13; Luke 19:41–44), Jerusalem is overturned a second time.",
+          "verse": 14
+        },
+        {
+          "marker": "Overturn 3 · Final Crisis",
+          "title": "“The Third Sword” & Exhaustion of Human Power",
+          "detail": "Secular strength reaches zero (Deut 32:36 ‘their power is gone’; Isa 26:18) before God physically resurrects the slain remnant (Ezek 37).",
+          "verse": 14
+        },
+        {
+          "marker": "Title Claimed · v. 27",
+          "title": "“Until He Comes Whose Right It Is” (ᾧ καθήκει)",
+          "detail": "Messiah unites High Priestly turban and Royal Crown, inaugurating the unbreakable kingdom (Rev 11:15; Ps 2:8–9).",
+          "verse": 27
+        }
+      ]
+    }
+  ]
+}

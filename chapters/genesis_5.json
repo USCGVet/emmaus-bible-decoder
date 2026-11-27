@@ -1,0 +1,360 @@
+{
+  "book": "Genesis",
+  "chapter": 5,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Scroll of Adam’s Generations (βίβλος γενέσεως → Matt 1:1) and the Landmark MT vs. LXX Primeval Chronology Delta (+586/+606 years to the Flood), peaking at Enoch’s LXX-quoted translation (εὐηρέστησεν / μετέθηκεν → Heb 11:5; Jude 14) and Noah’s promised rest (διαναπαύσει → Matt 11:28).",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "job_ezekiel_shadows"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "This [is] the genealogy of men in the day in which God made Adam; in the image of God he made him:",
+      "highlights": [
+        {
+          "phrase": "This [is] the genealogy of men in the day in which God made Adam;",
+          "type": "lxx_bridge",
+          "preview": "βίβλος γενέσεως → Exact Greek title lifted verbatim into Matthew 1:1 as the New Genesis of Jesus Christ",
+          "hebrew": "זֶה סֵפֶר תּוֹלְדֹת אָדָם (zeh sefer toledot Adam — only toledot using sefer “scroll/book”)",
+          "lxx_greek": "Αὕτη ἡ βίβλος γενέσεως ἀνθρώπων (hē biblos geneseōs — “This is the book of the generation of mankind”)",
+          "nt_key": "Matthew 1:1 (Βίβλος γενέσεως Ἰησοῦ Χριστοῦ); Luke 3:38; Romans 5:14",
+          "note": "Together with LXX Gen 2:4, LXX Gen 5:1 supplies the exact opening two words of the New Testament: Βίβλος γενέσεως (Matt 1:1). Notice the deliberate literary contrast: Adam’s “scroll of generations” tolls the somber refrain “and he died” eight consecutive times (proving Paul’s verdict in Rom 5:14, “death reigned from Adam to Moses”), while Matthew’s “Book of the Genesis of Jesus Christ” introduces the Last Adam who breaks the death refrain forever.",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "male and female he made them, and blessed them; and he called his name Adam, in the day in which he made them.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Adam lived two hundred and thirty years, and begot [a son] after his [own] form, and after his [own] image, and he called his name Seth.",
+      "highlights": [
+        {
+          "phrase": "And Adam lived two hundred and thirty years, and begot [a son] after his [own] form, and after his [own] image, and he called his name Seth.",
+          "type": "typology_clock",
+          "preview": "MT 130 yrs vs. LXX 230 yrs → Begins the systematic +586/+606-yr MT vs. LXX antediluvian chronology delta (1,656 vs. 2,242/2,262 yrs)",
+          "hebrew": "וַיְחִי אָדָם שְׁלֹשִׁים וּמְאַת שָׁנָה (“And Adam lived 130 years” — MT: 130 + 800 = 930 yrs)",
+          "lxx_greek": "Ἔζησεν δὲ Αδαμ διακόσια καὶ τριάκοντα ἔτη (“And Adam lived 230 years” — LXX: 230 + 700 = 930 yrs)",
+          "second_temple_bridge": "Demetrius the Chronographer (~220 BC), Josephus (Antiquities 1.82–88), and early Church Fathers (Irenaeus, Eusebius, Augustine) preserve the longer LXX patriarchal chronology.",
+          "nt_key": "1 Corinthians 15:48–49; Romans 5:12–14; Psalm 90:4",
+          "note": "Right here begins the great MT vs. LXX chronological fork: for six patriarchs in Genesis 5, the LXX adds +100 years to the begetting age and subtracts −100 from the remaining lifespan, keeping total ages identical (e.g., Adam: MT 130+800=930 vs. LXX 230+700=930) while pushing Creation → Flood from 1,656 years (MT) to 2,242/2,262 years (LXX). Combined with Genesis 11, LXX is ~1,366–1,386 years longer than MT—a decisive reminder per the 80% Rule against building rigid date-setting charts on Ussher’s MT-only arithmetic. Note also the tragic inversion of Gen 1:26: Seth is born in fallen Adam’s image (“we have borne the image of the man of dust”, 1 Cor 15:49).",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen5_mt_lxx_chronology"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the days of Adam, which he lived after his begetting Seth, were seven hundred years; and he begot sons and daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And all the days of Adam which he lived were nine hundred and thirty years, and he died.",
+      "highlights": [
+        {
+          "phrase": "And all the days of Adam which he lived were nine hundred and thirty years, and he died.",
+          "type": "second_temple",
+          "preview": "Jubilees 4:30 → Explicitly applies Psalm 90:4 (1,000 yrs = 1 day) to explain Adam dying 70 yrs short of Day 1 (Gen 2:17)",
+          "hebrew": "תְּשַׁע מֵאוֹת שָׁנָה וּשְׁלֹשִׁים שָׁנָה וַיָּמֹת (“930 years, and he died”)",
+          "lxx_greek": "ἐννακόσια καὶ τριάκοντα ἔτη, καὶ ἀπέθανεν (“930 years, and he died”)",
+          "second_temple_bridge": "Jubilees 4:29–30 (~150 BC) explicitly explains Gen 2:17 (“in the day you eat you shall die”) via Psalm 90:4: “He lacked seventy years of one thousand years; for one thousand years are as one day in the testimony of the heavens.”",
+          "nt_key": "2 Peter 3:8; Psalm 90:4; Genesis 2:17; Romans 5:12–14",
+          "note": "Jubilees 4:30 reveals how Second Temple Jewish interpreters reconciled Genesis 2:17 (“in the day you eat of it, you will surely die”) with Adam living 930 years: under Psalm 90:4’s cosmic clock (“a thousand years in your sight are like one day,” later cited in 2 Peter 3:8), Adam died 70 years short of completing Day 1—and no mortal in Scripture ever reaches 1,000 years (Methuselah stops at 969).",
+          "confidence": "strong_echo",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Now Seth lived two hundred and five years, and begot Enos.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And Seth lived after his begetting Enos, seven hundred and seven years, and he begot sons and daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And all the days of Seth were nine hundred and twelve years, and he died.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Enos lived an hundred and ninety years, and begot Cainan.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And Enos lived after his begetting Cainan, seven hundred and fifteen years, and he begot sons and daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And all the days of Enos were nine hundred and five years, and he died.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Cainan lived an hundred and seventy years, and he begot Maleleel.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Cainan lived after his begetting Maleleel, seven hundred and forty years, and he begot sons and daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And all the days of Cainan were nine hundred and ten years, and he died.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Maleleel lived an hundred and sixty and five years, and he begot Jared.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Maleleel lived after his begetting Jared, seven hundred and thirty years, and he begot sons and daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And all the days of Maleleel were eight hundred and ninety and five years, and he died.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Jared lived an hundred and sixty and two years, and begot Enoch:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "and Jared lived after his begetting Enoch, eight hundred years, and he begot sons and daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And all the days of Jared were nine hundred and sixty and two years, and he died.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Enoch lived an hundred and sixty and five years, and begat Mathusala.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Enoch was well-pleasing to God after his begetting Mathusala, two hundred years, and he begot sons and daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And all the days of Enoch were three hundred and sixty and five years.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And Enoch was well-pleasing to God, and was not found, because God translated him.",
+      "highlights": [
+        {
+          "phrase": "And Enoch was well-pleasing to God, and was not found, because God translated him.",
+          "type": "lxx_bridge",
+          "preview": "LXX εὐηρέστησεν + μετέθηκεν → Quoted VERBATIM in Hebrews 11:5–6 (“pleased God” & “was translated”)—impossible from MT alone!",
+          "hebrew": "וַיִּתְהַלֵּךְ חֲנוֹךְ אֶת־הָאֱלֹהִים וְאֵינֶנּוּ כִּי־לָקַח אֹתוֹ אֱלֹהִים (va-yithallekh — “And Enoch walked with God, and he was not, for God took him”)",
+          "lxx_greek": "καὶ εὐηρέστησεν Ενωχ τῷ θεῷ καὶ οὐχ ηὑρίσκετο, ὅτι μετέθηκεν αὐτὸν ὁ θεός (euērestēsen; metethēken — “And Enoch was well-pleasing to God, and was not found, because God translated him”)",
+          "second_temple_bridge": "1 Enoch 1:9 (quoted verbatim in Jude 14–15, calling Enoch “the seventh from Adam”); Sirach 44:16 & 49:14 (μετετέθη); Wisdom 4:10–11 (εὐάρεστος, taken away before evil corrupted him).",
+          "nt_key": "Hebrews 11:5–6; Jude 14–15; Revelation 11:3–12",
+          "note": "An ironclad proof that the Epistle to the Hebrews reads Genesis through the Septuagint: MT literally says “Enoch walked with God ... for God took him,” whereas LXX interprets “walked” as εὐηρέστησεν (“PLEASED God”) and renders “took” as μετέθηκεν (“translated/transferred”). Hebrews 11:5 quotes LXX Gen 5:24 word-for-word (οὐχ ηὑρίσκετο διότι μετέθηκεν αὐτὸν ὁ θεός) and constructs all of Heb 11:6 (“without faith it is impossible to PLEASE Him”) directly off the LXX-only verb εὐαρεστέω! Note also the stark 7th-generation contrast: Cain’s 7th is murderer Lamech (Gen 4:24); Seth’s 7th (Jude 14) is translated prophet Enoch, living 365 years (one complete solar cycle).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen5_mt_lxx_chronology"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "translated",
+          "greek": "μετέθηκεν",
+          "tag": "Greek Nuance",
+          "tip": "Lit. 'transferred / relocated' — quoted word-for-word in Heb 11:5."
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And Mathusala lived an hundred and sixty and seven years, and begot Lamech.",
+      "highlights": [
+        {
+          "phrase": "And Mathusala lived an hundred and sixty and seven years, and begot Lamech.",
+          "type": "typology_clock",
+          "preview": "MT 187 (dies exact year of Flood) vs. LXX Vaticanus 167 (14-yr anomaly) → Classic scribal delta highlighting the 80% Rule",
+          "hebrew": "מְתוּשֶׁלַח שֶׁבַע וּשְׁמֹנִים שָׁנָה וּמְאַת שָׁנָה (“Methuselah lived 187 years” — MT: 187 + 782 = 969; dies AM 1656, Flood year)",
+          "lxx_greek": "Μαθουσαλα ἑκατὸν ἑξήκοντα ἑπτὰ ἔτη [Vaticanus/Rahlfs: 167 + 802 = 969] | Codex A: 187 + 782 (“Methuselah lived 167 years” [Vaticanus] / “187 years” [Codex A])",
+          "nt_key": "1 Peter 3:20; 2 Peter 3:9",
+          "note": "A prime lesson in textual honesty (80% Rule): in MT (and Codex Alexandrinus), Methuselah’s 187 years plus Lamech’s 182 plus Noah’s 600 equals 969—placing Methuselah’s death in the EXACT year of the Flood (matching the classic reading of his name, “when he dies, it shall be sent,” as a monument to God’s patience in 1 Pet 3:20). Yet LXX Codex Vaticanus/Rahlfs reads 167 + 802 = 969, which mathematically leaves Methuselah alive 14 years AFTER the Flood (AM 2256 vs. Flood AM 2242)—a famous ancient scribal error already discussed by Jerome and Augustine.",
+          "confidence": "inconclusive",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen5_mt_lxx_chronology"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "hundred and sixty and seven",
+          "greek": "ἑκατὸν ἑξήκοντα ἑπτά",
+          "tag": "LXX ⇄ MT",
+          "tip": "Codex Vaticanus reads 167 (which would leave Methuselah alive past the Flood); Codex Alexandrinus & MT read 187."
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "And Mathusala lived after his begetting Lamech eight hundred and two years, and begot sons and daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And all the days of Mathusala which he lived, were nine hundred and sixty and nine years, and he died.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And Lamech lived an hundred and eighty and eight years, and begot a son.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And he called his name Noe, saying, This one will cause us to cease from our works, and from the toils of our hands, and from the earth, which the Lord God has cursed.",
+      "highlights": [
+        {
+          "phrase": "And he called his name Noe, saying, This one will cause us to cease from our works, and from the toils of our hands, and from the earth, which the Lord God has cursed.",
+          "type": "lxx_bridge",
+          "preview": "LXX διαναπαύσει (“will give us REST”) → Lamech’s curse-lifting hope fulfilled in Christ’s “I will give you rest” (Matt 11:28–29)",
+          "hebrew": "זֶה יְנַחֲמֵנוּ מִמַּעֲשֵׂנוּ (yena-chamenu — wordplay on Noach “rest”)",
+          "lxx_greek": "Οὗτος διαναπαύσει ἡμᾶς ἀπὸ τῶν ἔργων ἡμῶν (dianapausei — “will give us rest”)",
+          "nt_key": "Matthew 11:28–29 (κἀγὼ ἀναπαύσω ὑμᾶς); Hebrews 4:8–10; Romans 8:20–22",
+          "note": "Hebrew links Noah (נֹחַ, “rest”) to the verb “comfort/relieve” (נָחַם), while LXX translates it explicitly as διαναπαύσει (“will give us rest,” root ἀναπαύω). Lamech hoped Noah would reverse Genesis 3:17’s cursed ground; Noah’s ark gave only a temporary shadow-rest, pointing directly to Jesus’ declaration in Matthew 11:28–29 (“I will give you rest [ἀναπαύσω] ... take My yoke upon you”) and Creation’s ultimate liberation from futility (Rom 8:20–22).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "text": "And Lamech lived after his begetting Noe, five hundred and sixty and five years, and begot sons and daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And all the days of Lamech were seven hundred and fifty-three years, and he died.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And Noe was five hundred years old, and he begot three sons, Sem, Cham, and Japheth.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 5,
+  "lxx_structural_note": "Genesis 5 contains the first half of the largest chronological divergence between the Masoretic Text and the Septuagint: for six patriarchs (Adam, Seth, Enosh, Kenan, Mahalalel, Enoch), LXX adds +100 years to the age at fatherhood and subtracts −100 years from the remaining life, keeping total lifespans identical while expanding Creation → Flood from 1,656 years (MT) to 2,242 years (LXX Vaticanus/Rahlfs) or 2,262 years (Codex Alexandrinus/Josephus). In addition, v. 24 LXX translates “walked with God” as εὐηρέστησεν (“pleased God”) and “took him” as μετέθηκεν (“translated him”)—the exact wording Hebrews 11:5–6 quotes verbatim.",
+  "exhibits": [
+    {
+      "id": "gen5_mt_lxx_chronology",
+      "type": "table",
+      "title": "Genesis 5: Complete MT vs. LXX Antediluvian Chronology",
+      "subtitle": "Notice how LXX shifts +100 years from post-begetting life to pre-begetting age on six patriarchs—keeping total lifespans identical while adding +586/+606 years before the Flood.",
+      "verses": [
+        3,
+        24,
+        25
+      ],
+      "columns": [
+        "Patriarch",
+        "MT (Beget + Rem = Total)",
+        "LXX Rahlfs / B (Beget + Rem = Total)",
+        "Delta (LXX − MT)"
+      ],
+      "rows": [
+        [
+          "1. Adam",
+          "130 + 800 = 930",
+          "230 + 700 = 930",
+          "+100 yrs"
+        ],
+        [
+          "2. Seth",
+          "105 + 807 = 912",
+          "205 + 707 = 912",
+          "+100 yrs"
+        ],
+        [
+          "3. Enosh",
+          "90 + 815 = 905",
+          "190 + 715 = 905",
+          "+100 yrs"
+        ],
+        [
+          "4. Kenan",
+          "70 + 840 = 910",
+          "170 + 740 = 910",
+          "+100 yrs"
+        ],
+        [
+          "5. Mahalalel",
+          "65 + 830 = 895",
+          "165 + 730 = 895",
+          "+100 yrs"
+        ],
+        [
+          "6. Jared",
+          "162 + 800 = 962",
+          "162 + 800 = 962",
+          "0 yrs"
+        ],
+        [
+          "7. Enoch (Translated)",
+          "65 + 300 = 365",
+          "165 + 200 = 365",
+          "+100 yrs"
+        ],
+        [
+          "8. Methuselah",
+          "187 + 782 = 969",
+          "167 + 802 = 969 [Codex A: 187]",
+          "−20 yrs [A: 0]"
+        ],
+        [
+          "9. Lamech",
+          "182 + 595 = 777",
+          "188 + 565 = 753",
+          "+6 yrs (total −24)"
+        ],
+        [
+          "10. Noah (to Flood)",
+          "600 yrs (Total: 950)",
+          "600 yrs (Total: 950)",
+          "0 yrs"
+        ],
+        [
+          "TOTAL: Creation → Flood",
+          "1,656 years",
+          "2,242 years [Codex A / Josephus: 2,262]",
+          "+586 yrs [+606 yrs]"
+        ]
+      ]
+    }
+  ]
+}

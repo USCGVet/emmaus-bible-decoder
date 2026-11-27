@@ -1,0 +1,393 @@
+{
+  "book": "Genesis",
+  "chapter": 11,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Tower of Babel, Pentecost’s Verbatim LXX Reversal (συγχέω → Acts 2:6), and the Post-Flood MT vs. LXX Chronology Delta (+780 years + Second Cainan → Luke 3:36): Humanity’s self-made “name” (שֵׁם) in Shinar ends in scattering and cosmic disinheritance (Deut 32:8), setting the stage for God to call barren Sarai and Abram out of the Chaldeans.",
+  "anchors": [
+    "politeia_commonwealth",
+    "nested_clocks",
+    "jeremiah_28_blueprint"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And all the earth was one lip, and there was one language to all.",
+      "highlights": [
+        {
+          "phrase": "And all the earth was one lip, and there was one language to all.",
+          "type": "lxx_bridge",
+          "preview": "שָׂפָה אֶחָת (“one lip”) → Rebellious uniformity shattered at Babel, restored as a “pure lip” in Zephaniah 3:9 & Pentecost (Acts 2)",
+          "hebrew": "וַיְהִי כָל־הָאָרֶץ שָׂפָה אֶחָת וּדְבָרִים אֲחָדִים (safah achat — literally “one lip”)",
+          "lxx_greek": "Καὶ ἦν πᾶσα ἡ γῆ χεῖλος ἓν καὶ φωνὴ μία πᾶσιν (cheilos hen kai phōnē mia — “And all the earth was one lip and one voice to all”)",
+          "nt_key": "Zephaniah 3:9; Acts 2:4–11; Revelation 7:9",
+          "note": "Babel’s “one lip” (שָׂפָה אֶחָת) was not righteous unity—it was totalitarian defiance refusing God’s command to fill the earth (Gen 9:1). Look at the prophetic bookend in Zephaniah 3:9: Yahweh promises to reverse Genesis 11:1 by converting the nations to a “pure lip” (שָׂפָה בְרוּרָה) so that every people calls upon the name of Yahweh with one accord—previewed at Pentecost (Acts 2) and fulfilled in Revelation 7:9.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen11_babel_pentecost_table"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And it came to pass as they moved from the east, they found a plain in the land of Senaar, and they dwelt there.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And a man said to his neighbour, Come, let us make bricks and bake them with fire. And the brick was to them for stone, and their mortar was bitumen.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And they said, Come, let us build to ourselves a city and tower, whose top shall be to heaven, and let us make to ourselves a name, before we are scattered abroad upon the face of all the earth.",
+      "highlights": [
+        {
+          "phrase": "let us build to ourselves a city and tower, whose top shall be to heaven, and let us make to ourselves a name, before we are scattered abroad",
+          "type": "legal_covenant",
+          "preview": "וְנַעֲשֶׂה־לָּנוּ שֵׁם (“make a NAME for ourselves”) → Counterfeit ziggurat-mountain directly answered by God calling Abram (Gen 12:2) & Christ’s Name (Phil 2:9)",
+          "hebrew": "עִיר וּמִגְדָּל וְרֹאשׁוֹ בַשָּׁמַיִם וְנַעֲשֶׂה־לָּנוּ שֵׁם (na’aseh-lanu shem — “a city and a tower with its top in the heavens, and let us make a name for ourselves”)",
+          "lxx_greek": "πόλιν καὶ πύργον, οὗ ἡ κεφαλὴ ἔσται ἕως τοῦ οὐρανοῦ, καὶ ποιήσωμεν ἑαυτοῖς ὄνομα (poiēsōmen heautois onoma — “a city and a tower whose top shall reach to heaven, and let us make a name for ourselves”)",
+          "nt_key": "Genesis 12:2; Philippians 2:9; Revelation 17:5; Revelation 18:4–5",
+          "note": "A Mesopotamian ziggurat (“tower whose top is in heaven”) was a counterfeit temple-mountain built to pull heaven down on human terms—the exact opposite of Jacob’s Ladder / Christ as the true bridge from heaven to earth (Gen 28:12; John 1:51). Notice the sharp irony: humanity conspires to “make a NAME (שֵׁם / ὄνομα) for ourselves,” directly usurping the blessing of Shem (9:26). God’s answer arrives one chapter later (Gen 12:2): He bypasses Babel’s skyscraper empire, selects one childless man, and promises “I will make YOUR name great”—culminating in Christ receiving “the Name above every name” (Phil 2:9) while Babylon’s sins “are heaped high as heaven” (Rev 18:5).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen11_babel_pentecost_table"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And the Lord came down to see the city and the tower, which the sons of men built.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the Lord said, Behold, [there is] one race, and one lip of all, and they have begun to do this, and now nothing shall fail from them of all that they may have undertaken to do.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Come, and having gone down let us there confound their tongue, that they may not understand each the voice of his neighbour.",
+      "highlights": [
+        {
+          "phrase": "Come, and having gone down let us there confound their tongue, that they may not understand each the voice of his neighbour.",
+          "type": "lxx_bridge",
+          "preview": "LXX συγχέωμεν (“confuse/confound”) → Exact Babel verb flipped verbatim by Luke at Pentecost (Acts 2:6 συνεχύθη) + Deut 32:8 disinheritance!",
+          "hebrew": "הָבָה נֵרְדָה וְנָבְלָה שָׁם שְׂפָתָם (havah nerdah ve-navlah — mocks vv. 3–4’s “Come, let us...”)",
+          "lxx_greek": "δεῦτε καὶ καταβάντες συγχέωμεν ἐκεῖ αὐτῶν τὴν γλῶσσαν (syncheōmen — “Come, and going down let Us confound their tongue there”)",
+          "nt_key": "Acts 2:6 (συνεχύθη τὸ πλῆθος); Deuteronomy 32:8–9; Genesis 28:12; John 1:51",
+          "note": "One of the sharpest verbatim LXX locks in Luke-Acts: in LXX Genesis 11:7, 9, the signature Babel verb is συγχέω (“confuse/confound,” punning on Babel/balal). When the Spirit descends in Acts 2:3–6 with “divided tongues” (echoing Peleg/Deut 32:8’s διαμερίζω!) upon every nation under heaven, Luke writes συνεχύθη τὸ πλῆθος (“the multitude was confounded”)—lifting LXX Gen 11’s EXACT verb and inverting its outcome from shattered confusion into Spirit-empowered clarity! Meanwhile, Deuteronomy 32:8–9 unveils the unseen Divine Council verdict behind “Let US go down”: Yahweh assigned the scattered 70/72 nations to lesser heavenly sons of God while initiating His own inheritance through Abram.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen11_babel_pentecost_table"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And the Lord scattered them thence over the face of all the earth, and they left off building the city and the tower.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "On this account its name was called Confusion, because there the Lord confounded the languages of all the earth, and thence the Lord scattered them upon the face of all the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And these [are] the generations of Sem: and Sem was a hundred years old when he begot Arphaxad, the second year after the flood.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And Sem lived, after he had begotten Arphaxad, five hundred years, and begot sons and daughters, and died.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Arphaxad lived a hundred and thirty-five years, and begot Cainan.",
+      "highlights": [
+        {
+          "phrase": "And Arphaxad lived a hundred and thirty-five years, and begot Cainan.",
+          "type": "lxx_bridge",
+          "preview": "Post-Flood MT (292 yrs) vs. LXX (1,072 yrs + Second Cainan) → +780-yr gap (+1,366/+1,386 yrs combined with Gen 5) & Luke 3:36 lock!",
+          "hebrew": "וְאַרְפַּכְשַׁד חַי חָמֵשׁ וּשְׁלֹשִׁים שָׁנָה וַיּוֹלֶד אֶת־שָׁלַח (“And Arpachshad lived 35 years and fathered Shelah” — MT omits Cainan; Flood → Abram = 292 yrs)",
+          "lxx_greek": "Αρφαξαδ ἑκατὸν τριάκοντα πέντε ἔτη καὶ ἐγέννησεν τὸν Καιναν ... (“Arphaxad lived 135 years and fathered Cainan ...” — +130 yrs for Cainan; Flood → Abram = 1,072 yrs)",
+          "second_temple_bridge": "Jubilees 8:1–4 preserves Second Cainan; Josephus (Antiquities 1.148–150) preserves the +100-year LXX post-Flood ages (~993 yrs without Cainan).",
+          "nt_key": "Luke 3:36 (τοῦ Σαλά, τοῦ Καϊνάμ, τοῦ Ἀρφαξάδ)",
+          "note": "The second half of the monumental MT vs. LXX chronological divergence: LXX adds +100 years to six post-Flood fathers, +50 to Nahor, AND inserts Second Cainan (130 years—explicitly validated by Luke 3:36!), stretching Flood → Abram’s birth from a tightly compressed 292 years (MT, where Noah is still alive when Abraham is 58 and Shem outlives Abraham!) to a spacious 1,072 years (LXX). Combined with Genesis 5, Creation → Abram spans 3,314/3,334 years in LXX versus 1,948 years in MT—a ~1,366–1,386 year gap that explains early ancient Near Eastern timelines and cautions strongly against rigid MT-only 6,000-year date formulas.",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen11_mt_lxx_chronology"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "begot Cainan",
+          "greek": "ἐγέννησεν τὸν Καϊνάν",
+          "tag": "LXX ⇄ MT",
+          "tip": "Second Cainan appears in LXX and Luke 3:36, but is omitted in the Masoretic Text."
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And Arphaxad lived after he had begotten Cainan, four hundred years, and begot sons and daughters, and died. And Cainan lived a hundred and thirty years and begot Sala; and Cainan lived after he had begotten Sala, three hundred and thirty years, and begot sons and daughters, and died.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Sala lived an hundred and thirty years, and begot Heber.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Sala lived after he had begotten Heber, three hundred and thirty years, and begot sons and daughters, and died.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Heber lived an hundred and thirty-four years, and begot Phaleg.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Heber lived after he had begotten Phaleg two hundred and seventy years, and begot sons and daughters, and died.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Phaleg lived an hundred and thirty years, and begot Ragau.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Phaleg lived after he had begotten Ragau, two hundred and nine years, and begot sons and daughters, and died.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Ragau lived an hundred thirty and two years, and begot Seruch.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Ragau lived after he had begotten Seruch, two hundred and seven years, and begot sons and daughters, and died.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Seruch lived a hundred and thirty years, and begot Nachor.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And Seruch lived after he had begotten Nachor, two hundred years, and begot sons and daughters, and died.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And Nachor lived a hundred and seventy-nine years, and begot Tharrha.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And Nachor lived after he had begotten Tharrha, an hundred and twenty-five years, and begot sons and daughters, and he died.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And Tharrha lived seventy years, and begot Abram, and Nachor, and Arrhan.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And these [are] the generations of Tharrha. Tharrha begot Abram and Nachor, and Arrhan; and Arrhan begot Lot.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And Arrhan died in the presence of Tharrha his father, in the land in which he was born, in the country of the Chaldees.",
+      "highlights": [
+        {
+          "phrase": "And Arrhan died in the presence of Tharrha his father, in the land in which he was born, in the country of the Chaldees.",
+          "type": "lxx_bridge",
+          "preview": "LXX ἐν τῇ χώρᾳ τῶν Χαλδαίων → Echoed by Stephen in Acts 7:4; paired with barren Sarai (v. 30) to show Israel’s birth is sheer resurrection grace",
+          "hebrew": "בְּאֶרֶץ מוֹלַדְתּוֹ בְּאוּר כַּשְׂדִּים (be-Ur Kasdim — “in the land of his birth, in Ur of the Chaldeans”)",
+          "lxx_greek": "ἐν τῇ γῇ, ᾗ ἐγεννήθη, ἐν τῇ χώρᾳ τῶν Χαλδαίων (en tē chōra tōn Chaldaiōn — “in the land in which he was born, in the country of the Chaldeans”)",
+          "nt_key": "Acts 7:2–4; Joshua 24:2; Romans 4:17–21; Hebrews 11:8–12",
+          "note": "Notice how God launches the counter-Babel mission right inside Babel’s own backyard: Joshua 24:2 reveals Terah and Abram served pagan gods beyond the Euphrates, and LXX renders Ur of the Chaldees as “the country of the Chaldeans”—the exact wording Stephen echoes in Acts 7:4. Immediately in v. 30, Moses drops the dramatic pause—“Sarai was barren; she had no child”—ensuring that the promised Gen 3:15 Seed can emerge only by God “giving life to the dead” (Rom 4:17–21).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "And Abram and Nachor took to themselves wives, the name of the wife of Abram was Sara, and the name of the wife of Nachor, Malcha, daughter of Arrhan, and he was the father of Malcha, the father of Jescha.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And Sara was barren, and did not bear children.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And Tharrha took Abram his son, and Lot the son of Arrhan, the son of his son, and Sara his daughter-in-law, the wife of Abram his son, and led them forth out of the land of the Chaldees, to go into the land of Chanaan, and they came as far as Charrhan, and he dwelt there.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And all the days of Tharrha in the land of Charrhan were two hundred and five years, and Tharrha died in Charrhan.",
+      "highlights": [
+        {
+          "phrase": "And all the days of Tharrha in the land of Charrhan were two hundred and five years, and Tharrha died in Charrhan.",
+          "type": "legal_covenant",
+          "preview": "Tri-Witness Textual Tension → MT/LXX 205 yrs vs. Samaritan Pentateuch 145 yrs vs. Stephen’s chronology (Acts 7:4)",
+          "hebrew": "וַיִּהְיוּ יְמֵי־תֶרַח חָמֵשׁ שָׁנִים וּמָאתַיִם שָׁנָה (“And the days of Terah were 205 years” — MT & LXX: 205 yrs | Samaritan Pentateuch: 145 yrs)",
+          "lxx_greek": "καὶ ἐγένοντο αἱ ἡμέραι Θαρα ἐν Χαρραν διακόσια πέντε ἔτη (“And the days of Terah in Haran were 205 years”)",
+          "nt_key": "Acts 7:4; Genesis 11:26; Genesis 12:4",
+          "note": "An honest textual puzzle per the 80% Rule: Gen 11:26 says Terah was 70 when he fathered Abram, Nahor, and Haran, while Gen 12:4 says Abram left Haran at age 75 (70 + 75 = 145). Yet MT and LXX state Terah lived 205 years—leaving 60 years after Abram’s departure unless either (a) Abram was born when Terah was 130 (listed first in v. 26 by covenant prominence, like Shem in 5:32), OR (b) the Samaritan Pentateuch’s 145 years preserves the reading behind Stephen’s statement in Acts 7:4 that Abram departed “after his father died.” Both resolutions remain viable and open.",
+          "confidence": "inconclusive",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen11_mt_lxx_chronology"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 11,
+  "lxx_structural_note": "Genesis 11 delivers two landmark Septuagint revelations: (1) At Babel (vv. 7, 9), LXX uses συγχέω (“confuse/confound”), the exact verb Luke lifts in Acts 2:6 (συνεχύθη) to frame Pentecost as Babel reversed. (2) In the post-Flood Shemite genealogy (vv. 10–26), LXX adds +100 years to six patriarchs, +50 years to Nahor, AND inserts Second Cainan (130 yrs, vv. 12–13—quoted in Luke 3:36!), expanding Flood → Abraham from 292 years (MT) to 1,072 years (LXX)—making Creation → Abraham 3,314/3,334 years in LXX versus 1,948 years in MT (+1,366/+1,386 years!).",
+  "exhibits": [
+    {
+      "id": "gen11_babel_pentecost_table",
+      "type": "table",
+      "title": "Genesis 11 (Babel) → Acts 2 (Pentecost): Verbatim LXX Reversal",
+      "subtitle": "How Luke intentionally reuses LXX Genesis 10–11’s exact Greek vocabulary to present Pentecost as the undoing of Babel.",
+      "verses": [
+        1,
+        4,
+        7
+      ],
+      "columns": [
+        "Babel (Genesis 10–11)",
+        "LXX Greek Lock",
+        "Pentecost Reversal (Acts 2)"
+      ],
+      "rows": [
+        [
+          "One defiant lip / speech (11:1)",
+          "χεῖλος ἓν καὶ φωνὴ μία",
+          "Many tongues declare God’s mighty works in unison (Acts 2:11; Zeph 3:9)"
+        ],
+        [
+          "Peleg / nations partitioned (10:25; Deut 32:8)",
+          "διεμερίσθη / διεμέριζεν (διαμερίζω)",
+          "Divided tongues of fire (διαμεριζόμεναι γλῶσσαι, Acts 2:3) rest on each"
+        ],
+        [
+          "Language confused/confounded (11:7, 9)",
+          "συγχέωμεν / συνέχεεν (συγχέω)",
+          "Multitude confounded (συνεχύθη, Acts 2:6)—now hearing in clear understanding!"
+        ],
+        [
+          "Man makes a “Name” for himself (11:4)",
+          "ποιήσωμεν ἑαυτοῖς ὄνομα",
+          "Everyone who calls on the Name of the Lord (τὸ ὄνομα κυρίου, Acts 2:21) saved"
+        ]
+      ]
+    },
+    {
+      "id": "gen11_mt_lxx_chronology",
+      "type": "table",
+      "title": "Genesis 11: Complete MT vs. LXX Post-Flood Chronology (Flood → Abram)",
+      "subtitle": "Together with Genesis 5, the LXX expands Creation → Abram by +1,366/+1,386 years—and supplies Luke 3:36’s Second Cainan.",
+      "verses": [
+        12,
+        32
+      ],
+      "columns": [
+        "Patriarch",
+        "MT (Beget + Rem = Total)",
+        "LXX Rahlfs (Beget + Rem = Total)",
+        "Delta (LXX − MT)"
+      ],
+      "rows": [
+        [
+          "Shem (after Flood)",
+          "2 yrs (Total: 600)",
+          "2 yrs (Total: 600)",
+          "0 yrs"
+        ],
+        [
+          "Arpachshad",
+          "35 + 403 = 438",
+          "135 + 430 = 565",
+          "+100 yrs"
+        ],
+        [
+          "Cainan (LXX & Luke 3:36!)",
+          "— (Absent in MT)",
+          "130 + 330 = 460",
+          "+130 yrs"
+        ],
+        [
+          "Shelah",
+          "30 + 403 = 433",
+          "130 + 330 = 460",
+          "+100 yrs"
+        ],
+        [
+          "Eber",
+          "34 + 430 = 464",
+          "134 + 370 = 504",
+          "+100 yrs"
+        ],
+        [
+          "Peleg",
+          "30 + 209 = 239",
+          "130 + 209 = 339",
+          "+100 yrs"
+        ],
+        [
+          "Reu",
+          "32 + 207 = 239",
+          "132 + 207 = 339",
+          "+100 yrs"
+        ],
+        [
+          "Serug",
+          "30 + 200 = 230",
+          "130 + 200 = 330",
+          "+100 yrs"
+        ],
+        [
+          "Nahor",
+          "29 + 119 = 148",
+          "79 + 129 = 208",
+          "+50 yrs"
+        ],
+        [
+          "Terah (v. 26 baseline)",
+          "70 yrs (Total: 205 | SP: 145)",
+          "70 yrs (Total: 205)",
+          "0 yrs"
+        ],
+        [
+          "SUBTOTAL: Flood → Abram",
+          "292 years",
+          "1,072 years",
+          "+780 yrs"
+        ],
+        [
+          "GRAND TOTAL: Creation → Abram",
+          "1,948 years (Gen 5 + 11)",
+          "3,314 yrs [Codex A: 3,334 yrs]",
+          "+1,366 [+1,386] yrs"
+        ]
+      ]
+    }
+  ]
+}

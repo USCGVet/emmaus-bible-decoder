@@ -1,0 +1,204 @@
+{
+  "book": "Amos",
+  "chapter": 9,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Sieve of the Nations & The Landmark MT “Edom” vs. LXX “Mankind” Bombshell: God sifts scattered Israel across every nation without losing a single elect kernel (v. 9), raises up David’s fallen Tent (v. 11 → 4Q174 & Acts 15:16), and—through a one-stroke Hebrew variant where MT reads “possess Edom” and LXX reads “remnant of MANKIND seek the Lord”—provides James’s verbatim Jerusalem Council charter (Acts 15:16–18) before Israel’s permanent replanting (v. 15).",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "I saw the Lord standing on the altar: and he said, Smite the mercy-seat, and the porch shall be shaken: and cut through into the heads of all; and I will slay the remnant of them with the sword: no one of them fleeing shall escape, and no one of them striving to save himself shall be delivered.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Though they hide themselves in hell, thence shall my hand drag them forth; and though they go up to heaven, thence will I bring them down.",
+      "highlights": [
+        {
+          "phrase": "Though they hide themselves in hell, thence shall my hand drag them forth; and though they go up to heaven, thence will I bring them down.",
+          "type": "typology_clock",
+          "preview": "Total Cosmic Jurisdiction → Neither bunkers in Hades (ᾅδης) nor heights in heaven escape the Day of Yahweh (Ps 139:8; Obad 1:4; Rev 6:15–17)",
+          "hebrew": "אִם־יַחְתְּרוּ בִשְׁאוֹל מִשָּׁם יָדִי תִקָּחֵם וְאִם־יַעֲלוּ הַשָּׁמַיִם מִשָּׁם אוֹרִידֵם (“Though they dig into Sheol, from there My hand shall take them; and though they climb up to heaven, from there I will bring them down”)",
+          "lxx_greek": "ἐὰν κατορυγῶσιν εἰς ᾅδου, ἐκεῖθεν ἡ χείρ μου ἀνασπάσει αὐτούς· καὶ ἐὰν ἀναβῶσιν εἰς τὸν οὐρανόν, ἐκεῖθεν κατάξω αὐτούς (“Though they hide themselves in Hades, from there My hand shall drag them up; and though they go up to heaven, from there I will bring them down”)",
+          "nt_key": "Revelation 6:15–17; Psalm 139:8; Obadiah 1:4",
+          "note": "Standing directly beside the altar (v. 1), Yahweh dismantles false covenant immunity: when judgment falls on the sinful kingdom (v. 8), neither subterranean Sheol/Hades nor mountain-top fortresses can shield rebels—matching Revelation 6:15–17’s kings hiding in caves from the wrath of the Lamb.",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "If they hide themselves in the top of Carmel, thence will I search [them] out and take them; and if they should go down from my presence into the depths of the sea, there will I command the serpent, and he shall bite them.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And if they should go into captivity before the face of their enemies, there will I command the sword, and it shall slay them: and I will set mine eyes against them for evil, and not for good.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the Lord, the Lord God Almighty, [is he] that takes hold of the land, and causes it to shake, and all that inhabit it shall mourn; and its destruction shall go up as a river, and shall descend as the river of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "[It is he] that builds his ascent up to the sky, and establishes his promise on the earth; who calls the water of the sea, and pours it out on the face of the earth; the Lord Almighty is his name.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Are not ye to me as the sons of the Ethiopians, O children of Israel? saith the Lord. Did I not bring Israel up out of the land of Egypt, and the Philistines from Cappadocia, and the Syrians out of the deep?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Behold, the eyes of the Lord God are upon the kingdom of sinners, and I will cut it off from the face of the earth; only I will not utterly cut off the house of Jacob, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For I [will] give commandment, and sift the house of Israel among all the Gentiles, as [corn] is sifted in a sieve, and [yet] a fragment shall not in any wise fall upon the earth.",
+      "highlights": [
+        {
+          "phrase": "sift the house of Israel among all the Gentiles, as [corn] is sifted in a sieve, and [yet] a fragment shall not in any wise fall upon the earth.",
+          "type": "legal_covenant",
+          "preview": "Shaken Among ALL Nations Without Losing One Kernel → Proves scattered northern & southern tribes are NEVER lost to God (Rev 7:4–8; Rom 11:1–5)!",
+          "hebrew": "וַהֲנִעוֹתִי בְכָל־הַגּוֹיִם אֶת־בֵּית יִשְׂרָאֵל ... וְלֹא־יִפּוֹל צְרוֹר אָרֶץ (tseror — “I will shake the house of Israel among all nations ... yet not a pebble/kernel shall fall to the earth”)",
+          "lxx_greek": "καὶ λικμήσω ἐν πᾶσι τοῖς ἔθνεσιν τὸν οἶκον τοῦ Ισραηλ ... καὶ οὐ μὴ πέσῃ σύντριμμα ἐπὶ τὴν γῆν (“And I will winnow the house of Israel among all the nations ... yet no crushed fragment shall fall upon the earth”)",
+          "nt_key": "Romans 11:1–5; Revelation 7:4–8; James 1:1; Luke 22:31 (Satan demanding to sift like wheat)",
+          "note": "Here is God’s direct answer to the mystery of the “lost tribes”: while v. 10 warns that arrogant sinners among Israel will die by the sword (cf. Zech 13:8), v. 8–9 guarantees Yahweh will NEVER utterly destroy the house of Jacob! Even as He shakes Israel violently through the sieve of EVERY Gentile nation on earth, not one single elect kernel falls through His grasp—which is why Revelation 7:4–8 seals all twelve tribes cleanly at the end of the age, even when humans cannot trace their own bloodlines!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "amos9_mt_lxx_acts15_table"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "All the sinners of my people shall die by the sword, who say, Calamities shall certainly not draw near, nor come upon us.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "In that day I will raise up the tabernacle of David that is fallen, and will rebuild the ruins of it, and will set up the parts thereof that have been broken down, and will build it up as in the ancient days:",
+      "highlights": [
+        {
+          "phrase": "In that day I will raise up the tabernacle of David that is fallen, and will rebuild the ruins of it, and will set up the parts thereof that have been broken down, and will build it up as in the ancient days:",
+          "type": "lxx_bridge",
+          "preview": "LXX τὴν σκηνὴν Δαυιδ τὴν πεπτωκυῖαν → Quoted verbatim in Acts 15:16 (with Jer 12:15’s “After this I will return”!) & decoded as Messiah in Qumran 4Q174!",
+          "hebrew": "בַּיּוֹם הַהוּא אָקִים אֶת־סֻכַּת דָּוִיד הַנֹּפֶלֶת (sukkat David ha-nofelet — “In that day I will raise up the booth/tabernacle of David that has fallen”)",
+          "lxx_greek": "ἐν τῇ ἡμέρᾳ ἐκείνῃ ἀναστήσω τὴν σκηνὴν Δαυιδ τὴν πεπτωκυῖαν (tēn skēnēn Dauid — “In that day I will raise up the tabernacle of David that has fallen”)",
+          "second_temple_bridge": "Dead Sea Scroll 4Q174 (Florilegium 1:12–13) explicitly decodes “the fallen booth of David” in Amos 9:11 as the Messianic Branch of David arising in the last days to save Israel!",
+          "nt_key": "Acts 15:16 (Μετὰ ταῦτα ἀναστρέψω καὶ ἀνοικοδομήσω τὴν σκηνὴν Δαυὶδ τὴν πεπτωκυῖαν); Jeremiah 12:15 LXX; John 1:14 (ἐσκήνωσεν)",
+          "note": "Notice why James’s quotation in Acts 15:16 opens with “After this I will return” (Μετὰ ταῦτα ἀναστρέψω)—words absent from Amos 9:11! Using standard Jewish composite-citation technique, James blends Jeremiah 12:15 LXX (“after I have cast them out, I will return and have compassion”) with Amos 9:11 LXX to lock Israel’s restoration directly to Messiah’s coming/return! And notice Hebrew סֻכַּת (sukkat, Feast of Tabernacles booth) / LXX σκηνή (Tabernacle)—linking David’s rebuilt dynasty to the Fall Feast of Tabernacles (Mo’edim)!",
+          "confidence": "locked",
+          "clock": "moedim",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "amos9_mt_lxx_acts15_table"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "that the remnant of men, and all the Gentiles upon whom my name is called, may earnestly seek [me], saith the Lord who does all these things.",
+      "highlights": [
+        {
+          "phrase": "that the remnant of men, and all the Gentiles upon whom my name is called, may earnestly seek [me], saith the Lord who does all these things.",
+          "type": "lxx_bridge",
+          "preview": "STAGGERING MT vs. LXX BOMBSHELL → MT “possess the remnant of EDOM (אֱדוֹם)” vs. LXX “remnant of MANKIND (אָדָם) may SEEK the Lord” — JAMES QUOTES LXX VERBATIM IN ACTS 15:17!",
+          "hebrew": "לְמַעַן יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם וְכָל־הַגּוֹיִם (yirshu et-she’erit Edom — “That they may possess the remnant of Edom and all the nations”)",
+          "lxx_greek": "ὅπως ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων καὶ πάντα τὰ ἔθνη, ἐφ᾽ οὓς ἐπικέκληται τὸ ὄνομά μου ἐπ᾽ αὐτούς (“That the remnant of men may seek out [the Lord], and all the Gentiles upon whom My name is called”)",
+          "nt_key": "Acts 15:17–18 (ὅπως ἂν ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων τὸν κύριον); Ephesians 2:12–19; Obadiah 1:19",
+          "note": "One of the most jaw-dropping proofs in the entire Bible of why studying MT and LXX together unlocks hidden apostolic meaning: in unpointed Hebrew, EDOM (אדם) and ADAM/MANKIND (אדם) share the EXACT SAME THREE CONSONANTS, and “possess” (יירשו) differs from “seek” (ידרשו) by a single pen-stroke! MT prophesies David’s restored kingdom possessing hostile Edom and the nations; LXX reads “so that the remnant of MANKIND may SEEK the Lord, and all the Gentiles upon whom My Name is called!” At the Jerusalem Council (Acts 15:17), James quotes LXX Amos 9:12 WORD-FOR-WORD to prove Gentiles (even former Edom/Rome!) are welcomed into David’s rebuilt Tent as Gentiles—never replacing Israel, yet fully grafted into its commonwealth (Anchor A)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "amos9_mt_lxx_acts15_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "remnant of men",
+          "greek": "κατάλοιποι τῶν ἀνθρώπων",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX read Heb. Adam ('mankind') for Edom, and 'seek' (darash) for 'possess' (yarash) — quoted verbatim by James in Acts 15:17!"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Behold, the days come, saith the Lord, when the harvest shall overtake the vintage, and the grapes shall ripen at seedtime; and the mountains shall drop sweet wine, and all the hills shall be planted.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And I will turn the captivity of my people Israel, and they shall rebuild the ruined cities, and shall inhabit [them]; and they shall plant vineyards, and shall drink the wine from them; and they shall form gardens, and eat the fruit of them.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And I will plant them on their land, and they shall no more be plucked up from the land which I have given them, saith the Lord God Almighty.",
+      "highlights": [
+        {
+          "phrase": "And I will plant them on their land, and they shall no more be plucked up from the land which I have given them, saith the Lord God Almighty.",
+          "type": "legal_covenant",
+          "preview": "Permanent Final Replanting → Proves the final fulfillment awaits Messiah’s Kingdom (Israel was uprooted in AD 70; once planted here, NEVER plucked up again!)",
+          "hebrew": "וּנְטַעְתִּים עַל־אַדְמָתָם וְלֹא יִנָּתְשׁוּ עוֹד מֵעַל אַדְמָתָם (lo yinnateshu od — “And I will plant them upon their land, and they shall never again be uprooted from their land”)",
+          "lxx_greek": "καὶ καταφυτεύσω αὐτοὺς ἐπὶ τῆς γῆς αὐτῶν, καὶ οὐ μὴ ἐκσπασθῶσιν οὐκέτι ἀπὸ τῆς γῆς αὐτῶν (“And I will plant them upon their own land, and they shall no more be plucked up from their land”)",
+          "nt_key": "Ezekiel 37:25; Jeremiah 31:40; Romans 11:26–29",
+          "note": "Amos closes with an ironclad chronological benchmark for Anchor A: because Judah WAS uprooted again by Rome in AD 70, the post-Babylonian return could not fulfill Amos 9:15—and any temporary secular statehood facing Zechariah 12–13’s crucible still awaits this final planting. Once Yahweh rebuilds David’s Tent and restores Edenic fruitfulness (v. 13, plowman overtaking the reaper), Israel will NEVER AGAIN be uprooted from the land sworn to the patriarchs!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 9,
+  "lxx_structural_note": "Amos 9:11–12 is one of the single most famous MT vs. LXX proof-texts in the entire New Testament! In v. 12, unpointed Hebrew אדם can be read as either EDOM (אֱדוֹם, MT) or ADAM/MANKIND (אָדָם, LXX), and יירשו (“possess”, MT) differs by one letter from ידרשו (“seek”, LXX). Thus MT reads “that they may possess the remnant of EDOM,” whereas the ~200 BC LXX reads “that the remnant of MANKIND (οἱ κατάλοιποι τῶν ἀνθρώπων) may SEEK [the Lord], and all the Gentiles called by My name!” At the Jerusalem Council in Acts 15:16–18, James quotes the SEPTUAGINT wording verbatim!",
+  "exhibits": [
+    {
+      "id": "amos9_mt_lxx_acts15_table",
+      "type": "table",
+      "title": "Amos 9:11–12 Tri-Witness Audit: MT “Edom” vs. LXX “Mankind” → Acts 15",
+      "subtitle": "How a one-letter Hebrew shift between MT and LXX became the exact scriptural charter of the Jerusalem Council.",
+      "verses": [
+        9,
+        11,
+        12
+      ],
+      "columns": [
+        "Witness",
+        "Text of Amos 9:11–12",
+        "Theological & Historical Payoff"
+      ],
+      "rows": [
+        [
+          "Masoretic Hebrew (MT)",
+          "“Raise up David’s fallen booth... that they may POSSESS (יִירְשׁוּ) the remnant of EDOM (אֱדוֹם) and all the nations”",
+          "Affirms restored Israel’s Messianic dominion over hostile Edom & Gentile empires (Obad 1:19)."
+        ],
+        [
+          "Dead Sea Scroll (4Q174)",
+          "Explicitly decodes “David’s fallen booth” (9:11) as the Messianic “Branch of David” arising to save Israel",
+          "Confirms pre-Christian Jewish consensus read Amos 9:11 strictly as Messianic!"
+        ],
+        [
+          "Septuagint (LXX ~200 BC)",
+          "“Raise up David’s fallen tent (σκηνήν)... that the remnant of MANKIND (אָדָם) may SEEK (יִדְרְשׁוּ) [the Lord], and all Gentiles called by My name”",
+          "Reads identical unpointed consonants אדם as Adam/mankind instead of Edom."
+        ],
+        [
+          "James in Acts 15:16–18",
+          "Quotes LXX Amos 9:11–12 VERBATIM (blending Jer 12:15’s “After this I will return”)",
+          "Locks Anchor A: Gentiles enter David’s rebuilt Tent as Gentiles without replacing Israel!"
+        ]
+      ]
+    }
+  ]
+}

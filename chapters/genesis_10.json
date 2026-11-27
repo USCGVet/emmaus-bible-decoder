@@ -1,0 +1,318 @@
+{
+  "book": "Genesis",
+  "chapter": 10,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Table of 70 (MT) vs. 72 (LXX) Nations: Introduces Ezekiel 38’s exact Gog-Magog roster (v. 2), unmasks Nimrod in the LXX as a defiant “Giant” (γίγας ἐναντίον κυρίου, vv. 8–9) founding Babylon (Βαβυλών, v. 10), preserves LXX Second Cainan quoted in Luke 3:36 (v. 24), and locks Peleg’s partitioning (διεμερίσθη, v. 25) straight to Deut 32:8, Luke 10:1, and Pentecost (Acts 2:3).",
+  "anchors": [
+    "politeia_commonwealth",
+    "job_ezekiel_shadows",
+    "jeremiah_28_blueprint",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now these [are] the generations of the sons of Noe, Sem, Cham, Japheth; and sons were born to them after the flood.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "The sons of Japheth, Gamer, and Magog, and Madoi, and Jovan, and Elisa, and Thobel, and Mosoch, and Thiras.",
+      "highlights": [
+        {
+          "phrase": "The sons of Japheth, Gamer, and Magog, and Madoi, and Jovan, and Elisa, and Thobel, and Mosoch, and Thiras.",
+          "type": "lxx_bridge",
+          "preview": "Ezekiel 38 Coalition Map + LXX +Elishah → Exact prophetic roster (Magog, Tubal, Meshech, Gomer, Togarmah) & 70 vs. 72 nations shift",
+          "hebrew": "בְּנֵי יֶפֶת גֹּמֶר וּמָגוֹג וּמָדַי וְיָוָן וְתֻבָל וּמֶשֶׁךְ וְתִירָס (“The sons of Japheth: Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras” — 7 sons in MT)",
+          "lxx_greek": "Γαμερ καὶ Μαγωγ καὶ Μαδαι καὶ Ιωυαν καὶ Ελισα καὶ Θοβελ καὶ Μοσοχ καὶ Θιρας (“Gomer, Magog, Madai, Javan, Elisa, Tubal, Meshech, and Tiras” — 8 sons in LXX: adds Elisa)",
+          "nt_key": "Ezekiel 38:2–6; Ezekiel 39:1–6; Revelation 20:8",
+          "note": "Ezekiel 38’s end-times coalition against resurrected Israel (Anchor A) is lifted straight out of Genesis 10:2–3: Magog, Meshech, Tubal, Gomer, and Beth-togarmah (v. 3), later joined by Ham’s sons Cush and Put (v. 6). Notice also the first half of the 70 vs. 72 LXX Nations delta: LXX adds Elishah (Ελισα) directly to Japheth’s sons here (15 Japhethite nations instead of MT’s 14), pairing with Second Cainan in v. 24 to yield 72 total nations.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen10_70_vs_72_nations"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And the sons of Gamer, Aschanaz, and Riphath, and Thorgama.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the sons of Jovan, Elisa, and Tharseis, Cetians, Rhodians.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "From these were the islands of the Gentiles divided in their land, each according to his tongue, in their tribes and in their nations.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the sons of Cham, Chus, and Mesrain, Phud, and Chanaan.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the sons of Chus, Saba, and Evila, and Sabatha, and Rhegma, and Sabathaca. And the sons of Rhegma, Saba, and Dadan.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Chus begot Nebrod: he began to be a giant upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He was a giant hunter before the Lord God; therefore they say, As Nebrod the giant hunter before the Lord.",
+      "highlights": [
+        {
+          "phrase": "He was a giant hunter before the Lord God; therefore they say, As Nebrod the giant hunter before the Lord.",
+          "type": "lxx_bridge",
+          "preview": "LXX γίγας κυνηγὸς ἐναντίον κυρίου → Exposes Nimrod (“Rebel”) as a “GIANT hunter IN OPPOSITION TO the Lord,” linking straight to Gen 6:4!",
+          "hebrew": "הוּא הָיָה גִבֹּר־צַיִד לִפְנֵי יְהוָה (gibbor — exact Gen 6:4 noun; Nimrod from root מרד “rebel”)",
+          "lxx_greek": "οὗτος ἦν γίγας κυνηγὸς ἐναντίον κυρίου τοῦ θεοῦ (gigas ... enantion kyriou — “a GIANT ... AGAINST the Lord!”)",
+          "second_temple_bridge": "Josephus (Antiquities 1.113–114) and Targum Pseudo-Jonathan identify Nimrod (“we shall rebel”) as the tyrant who mobilized humanity to defy God at Babel.",
+          "nt_key": "Micah 5:6 (“land of Nimrod”); Genesis 6:4; Revelation 13:1–8; Revelation 17:5",
+          "note": "English “mighty hunter before the LORD” sounds almost admiring—until you inspect the Septuagint! LXX translates גִּבֹּר in vv. 8–9 as γίγας (“GIANT”—the exact word LXX Gen 6:4 used for the pre-Flood Nephilim!) and renders לִפְנֵי יְהוָה as ἐναντίον κυρίου (“in opposition to / against the Lord”). Coupled with his name (נִמְרֹד, “rebel”) and his founding of Babel and Nineveh (vv. 10–11), Nimrod emerges as Scripture’s prototype Antichrist—an empire-builder hunting men into a centralized rebel kingdom.",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "gen10_70_vs_72_nations"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "giant hunter",
+          "greek": "γίγας κυνηγός",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX upgrades MT 'mighty one' (gibbor) to gigas ('giant'), tying Nimrod directly back to Gen 6:4."
+        },
+        {
+          "phrase": "before the Lord",
+          "greek": "ἐναντίον κυρίου",
+          "tag": "Greek Nuance",
+          "tip": "Brenton renders mildly 'before,' but enantion often carries an adversarial edge: 'against / in defiance of the Lord.'"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And the beginning of his kingdom was Babylon, and Orech, and Archad, and Chalanne, in the land of Senaar.",
+      "highlights": [
+        {
+          "phrase": "And the beginning of his kingdom was Babylon, and Orech, and Archad, and Chalanne, in the land of Senaar.",
+          "type": "typology_clock",
+          "preview": "בָּבֶל / Βαβυλών in Shinar → Identical Hebrew/Greek name for Babel & Babylon, running straight to Zech 5:11 & Revelation 17–18",
+          "hebrew": "וַתְּהִי רֵאשִׁית מַמְלַכְתּוֹ בָּבֶל ... בְּאֶרֶץ שִׁנְעָר (Bavel ... erets Shinar — “And the beginning of his kingdom was Babel ... in the land of Shinar”)",
+          "lxx_greek": "καὶ ἐγένετο ἀρχὴ τῆς βασιλείας αὐτοῦ Βαβυλών ... ἐν τῇ γῇ Σεννααρ (Babylōn — “And the beginning of his kingdom was Babylon ... in the land of Shinar”)",
+          "nt_key": "Zechariah 5:11; Daniel 1:2; Daniel 4:30; Jeremiah 28 (LXX 35); Revelation 17:5; Revelation 18:2",
+          "note": "English masks a vital canonical thread by spelling the same word “Babel” in Genesis 10–11 and “Babylon” everywhere else. In both Hebrew (בָּבֶל) and LXX Greek (Βαβυλών), it is ONE identical city and spirit: launched by Nimrod in Shinar (Gen 10:10), capturing Yahweh’s Temple σκεύη in Shinar (Dan 1:2; Jer 28), receiving the flying basket of Wickedness back into a house in Shinar (Zech 5:11), and finally falling as “Babylon the Great” (Βαβυλὼν ἡ μεγάλη, Rev 17–18).",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Out of that land came Assur, and built Ninevi, and the city Rhooboth, and Chalach,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and Dase between Ninevi and Chalach: this is the great city.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Mesrain begot the Ludiim, and the Nephthalim, and the Enemetiim, and the Labiim,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "and the Patrosoniim, and the Chasmoniim (whence came forth Phylistiim) and the Gaphthoriim.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Chanaan begot Sidon his first-born, and the Chettite,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and the Jebusite, and the Amorite, and the Girgashite,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "and the Evite, and the Arukite, and the Asennite,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and the Aradian, and the Samarean, and the Amathite; and after this the tribes of the Chananites were dispersed.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the boundaries of the Chananites were from Sidon till one comes to Gerara and Gaza, till one comes to Sodom and Gomorrha, Adama and Seboim, as far as Dasa.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "These [were] the sons of Cham in their tribes according to their tongues, in their countries, and in their nations.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And to Sem himself also were children born, the father of all the sons of Heber, the brother of Japheth the elder.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Sons of Sem, Elam, and Assur, and Arphaxad, and Lud, and Aram, and Cainan.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And sons of Aram, Uz, and Ul, and Gater, and Mosoch.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And Arphaxad begot Cainan, and Cainan begot Sala. And Sala begot Heber.",
+      "highlights": [
+        {
+          "phrase": "And Arphaxad begot Cainan, and Cainan begot Sala. And Sala begot Heber.",
+          "type": "lxx_bridge",
+          "preview": "SMOKING-GUN LXX PROOF → MT omits Cainan here, yet LXX inserts Καινάν (Arpachshad → Cainan → Shelah)—quoted verbatim in Luke 3:36!",
+          "hebrew": "וְאַרְפַּכְשַׁד יָלַד אֶת־שָׁלַח (“And Arpachshad fathered Shelah” — MT omits Second Cainan completely)",
+          "lxx_greek": "καὶ Αρφαξαδ ἐγέννησεν τὸν Καιναν, καὶ Καιναν ἐγέννησεν τὸν Σαλα (“And Arphaxad fathered Cainan, and Cainan fathered Sala” — LXX preserves Second Cainan)",
+          "second_temple_bridge": "Jubilees 8:1–4 independently preserves Cainan son of Arpachshad, confirming he stood in pre-Christian Hebrew traditions behind the LXX.",
+          "nt_key": "Luke 3:36 (τοῦ Σαλά, τοῦ Καϊνάμ, τοῦ Ἀρφαξάδ)",
+          "note": "One of the clearest textual proofs in the Bible that New Testament authors read the Old Testament in the Septuagint: in Masoretic Hebrew Gen 10:24 and 11:12, Second Cainan is completely absent (Arpachshad directly begets Shelah). Yet Luke 3:36, tracing Jesus’ lineage to Adam, explicitly reads “the son of Shelah, the son of CAINAN, the son of Arpachshad”—lifted directly from LXX Genesis 10:24 / 11:12–13 (also corroborated by Jubilees 8:1)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen10_70_vs_72_nations"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And to Heber were born two sons, the name of the one, Phaleg, because in his days the earth was divided, and the name of his brother Jektan.",
+      "highlights": [
+        {
+          "phrase": "the name of the one, Phaleg, because in his days the earth was divided,",
+          "type": "legal_covenant",
+          "preview": "LXX διεμερίσθη → Exact Greek partitioning verb connecting Peleg’s Babel division to Deut 32:8 & Pentecost’s “divided tongues” (Acts 2:3)!",
+          "hebrew": "שֵׁם הָאֶחָד פֶּלֶג כִּי בְיָמָיו נִפְלְגָה הָאָרֶץ (nifleghah — “the name of the one was Peleg, for in his days the earth was divided”; root פלג, cf. Ps 55:9)",
+          "lxx_greek": "ὄνομα τῷ ἑνὶ Φαλεκ, ὅτι ἐν ταῖς ἡμέραις αὐτοῦ διεμερίσθη ἡ γῆ (diemeristhē — “the name of the one was Phalek, because in his days the earth was divided”)",
+          "nt_key": "Deuteronomy 32:8 (LXX διεμέριζεν); Acts 2:3 (διαμεριζόμεναι γλῶσσαι); Acts 17:26",
+          "note": "“The earth” (הָאָרֶץ / ἡ γῆ) in Genesis 10:25 is not continental drift—vv. 32 and 11:1 explicitly define it as the human nations partitioned at Babel! Watch the extraordinary LXX verb lock invisible in English: LXX renders Peleg’s division with διεμερίσθη (root διαμερίζω), the EXACT Greek verb used in LXX Deuteronomy 32:8 when the Most High partitioned the nations according to the number of the angels/sons of God, AND lifted in Acts 2:3 when “divided tongues” (διαμεριζόμεναι γλῶσσαι) of fire descend at Pentecost to begin reuniting those partitioned nations!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen10_70_vs_72_nations"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "And Jektan begot Elmodad, and Saleth, and Sarmoth, and Jarach,",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "and Odorrha, and Aibel, and Decla,",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "and Eval, and Abimael, and Saba,",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "and Uphir, and Evila, and Jobab, all these were the sons of Jektan.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And their dwelling was from Masse, till one comes to Saphera, a mountain of the east.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "These were the sons of Sem in their tribes, according to their tongues, in their countries, and in their nations.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "These are the tribes of the sons of Noe, according to their generations, according to their nations: of them were the islands of the Gentiles scattered over the earth after the flood.",
+      "highlights": [
+        {
+          "phrase": "These are the tribes of the sons of Noe, according to their generations, according to their nations: of them were the islands of the Gentiles scattered over the earth after the flood.",
+          "type": "typology_clock",
+          "preview": "70 (MT) vs. 72 (LXX) Nations → Cosmic map of disinherited Babel nations reclaimed by Jesus sending 70/72 disciples (Luke 10:1; Deut 32:8)",
+          "hebrew": "אֵלֶּה מִשְׁפְּחֹת בְּנֵי־נֹחַ ... וּמֵאֵלֶּה נִפְרְדוּ הַגּוֹיִם (“These are the families of the sons of Noah ... and from these the nations were divided” — 70 nations in MT)",
+          "lxx_greek": "αὗται αἱ φυλαὶ υἱῶν Νωε ... ἀπὸ τούτων διεσπάρησαν νῆσοι τῶν ἐθνῶν (“These are the tribes of the sons of Noah ... from these the islands of the nations were scattered” — 72 nations in LXX)",
+          "second_temple_bridge": "1 Enoch 89:59 depicts 70 angelic shepherds set over the nations; Letter of Aristeas preserves 72 translators (6 per tribe) for the LXX.",
+          "nt_key": "Deuteronomy 32:8–9; Luke 10:1 (70 / 72 disciples!); Luke 10:18; Revelation 5:9; Revelation 7:9",
+          "note": "Genesis 10 is no dry census—it is the legal roster of all disinherited Gentile nations: 70 nations in MT (14 Japheth + 30 Ham + 26 Shem) and 72 nations in LXX (adding Elishah and Cainan). Deuteronomy 32:8 (4QDeut^j & LXX) reveals that Yahweh apportioned these exact 70/72 nations to heavenly sons of God while claiming Israel as His own inheritance (32:9). That is why Jesus in Luke 10:1 sends out 70 (or 72—exact same manuscript variation!) disciples and immediately announces “I saw Satan fall like lightning from heaven” (10:18): Messiah is reclaiming the disinherited nations of Genesis 10!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen10_70_vs_72_nations"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 10,
+  "lxx_structural_note": "Genesis 10 is one of the highest-impact LXX chapters in the entire Old Testament: (1) LXX adds two names (Elishah in v. 2 and Second Cainan in v. 24), shifting MT’s 70 Nations to LXX’s 72 Nations—directly explaining the famous 70 vs. 72 manuscript split in Luke 10:1 AND proving Luke 3:36 drew Cainan from the LXX! (2) In vv. 8–9, where English smooths Nimrod into “a mighty hunter before Yahweh,” LXX exposes him as γίγας ... ἐναντίον κυρίου (“a GIANT ... IN OPPOSITION TO the Lord”), linking him straight back to Gen 6:4’s γίγαντες! (3) In v. 25, LXX uses διεμερίσθη, the exact verb linking Peleg’s division to Deut 32:8 and Acts 2:3’s Pentecost tongues.",
+  "exhibits": [
+    {
+      "id": "gen10_70_vs_72_nations",
+      "type": "table",
+      "title": "Genesis 10: The 70 (MT) vs. 72 (LXX) Nations & NT Reconquest",
+      "subtitle": "How Genesis 10’s two textual counts echo directly into Deuteronomy 32:8, Luke 3:36, and Luke 10:1.",
+      "verses": [
+        2,
+        9,
+        24,
+        25,
+        32
+      ],
+      "columns": [
+        "Feature",
+        "Masoretic Hebrew (MT)",
+        "Septuagint (LXX ~200 BC)",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Japheth Nations (vv. 2–5)",
+          "14 nations (includes Magog, Meshech, Tubal, Gomer)",
+          "15 nations (adds Ελισα in v. 2)",
+          "Ezekiel 38–39 coalition map against restored Israel"
+        ],
+        [
+          "Ham Nations (vv. 6–20)",
+          "30 nations (Nimrod = “mighty hunter before YHWH”)",
+          "30 nations (Nimrod = γίγας ἐναντίον κυρίου, “GIANT against the Lord”)",
+          "Links Nimrod to Gen 6:4 γίγαντες & Babylon the Great (Rev 17–18)"
+        ],
+        [
+          "Shem Nations (vv. 21–31)",
+          "26 nations (Arpachshad → Shelah; omits Cainan)",
+          "27 nations (Arpachshad → Καινάν → Shelah)",
+          "Luke 3:36 quotes LXX Καινάν verbatim in Jesus’ genealogy!"
+        ],
+        [
+          "Total Nations (v. 32)",
+          "70 Nations (matches Gen 46:27 MT 70 souls)",
+          "72 Nations (matches Luke 10:1 early MSS “72”)",
+          "Deut 32:8 disinheritance → Luke 10:1–18 & Acts 2:3 (διαμερίζω) reconquest"
+        ]
+      ]
+    }
+  ]
+}

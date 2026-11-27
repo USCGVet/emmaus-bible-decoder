@@ -1,0 +1,323 @@
+{
+  "book": "Jeremiah",
+  "chapter": 28,
+  "lxx_chapter": 35,
+  "translation": "LXX (Brenton)",
+  "lxx_structural_note": "In the Septuagint, Jeremiah's Oracles Against the Nations are placed mid-book, shifting MT chapters 25–45. MT Jeremiah 28 maps directly to LXX Jeremiah 35, with tighter phrasing in verses 3–4 and 14.",
+  "chapter_summary": "Courtroom clash in the Temple between Jeremiah and Hananiah functioning as a concealed blueprint of the 2,000-year gap, the return of the spiritual vessels, the transition from the Wooden Yoke of grace to Christ's Iron-Rod reign, and judgment anchored to the seventh month.",
+  "anchors": [
+    "jeremiah_28_blueprint",
+    "nested_clocks",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass in the fourth year of Sedekias king of Juda, in the fifth month, [that] Ananias the false prophet, the son of Azor, from Gabaon, spoke to me in the house of the Lord, in the sight of the priests and all the people, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Thus saith the Lord; I have broken the yoke of the king of Babylon.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Yet two full years, and I will return into this place the vessels of the house of the Lord,",
+      "highlights": [
+        {
+          "phrase": "Yet two full years",
+          "type": "typology_clock",
+          "preview": "שְׁנָתַיִם יָמִים → Idiomatic 'two years of days' echoes the 2,000-year macro-gap (Ps 90:4; Hos 6:2)",
+          "hebrew": "שְׁנָתַיִם יָמִים (shenatayim yamim — 'two years of days')",
+          "lxx_greek": "ἔτι δύο ἔτη ἡμερῶν (eti dyo etē hēmerōn — “yet two full years of days”)",
+          "nt_key": "2 Peter 3:8; Hosea 6:2; Isaiah 26:19; Luke 13:32",
+          "note": "Both Hebrew and LXX preserve the unusual phrasing 'two years of days.' Historically Hananiah's short clock was false—yet Jeremiah ratifies the ultimate pattern in v. 6. Paired with Psalm 90:4 and Hosea 6:2 ('after two days he will revive us; on the third day he will raise us up'), the 'two days' frame echoes the ~2,000-year age preceding Israel's third-day resurrection.",
+          "confidence": "strong_echo",
+          "clock": "macro_2000",
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "hananiah_clock"
+        },
+        {
+          "phrase": "the vessels of the house of the Lord",
+          "type": "lxx_bridge",
+          "preview": "σκεύη → Decoded by Paul as believers: 'vessels of mercy' (Rom 9:23; 2 Tim 2:20)",
+          "hebrew": "כְּלֵי בֵּית־יְהוָה (kele beit-YHWH — “the vessels of the house of YHWH”)",
+          "lxx_greek": "τὰ σκεύη οἴκου κυρίου (ta skeuē oikou kyriou — “the vessels of the house of the Lord”)",
+          "nt_key": "Romans 9:23; 2 Timothy 2:20–21; 2 Corinthians 4:7",
+          "note": "In the LXX, the exiled temple vessels are σκεύη (skeuē). Paul lifts this exact Greek term to identify New Testament believers as 'vessels of mercy' and 'vessels for honorable use' in the Master's house—transforming Hananiah's physical temple inventory into a concealed shadow of the Church's gathering and return.",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "vessels_transmission"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "vessels",
+          "greek": "σκεύη",
+          "tag": "Greek Nuance",
+          "tip": "Greek skeuē ('sacred instruments/vessels') — links Jeremiah's 2-year false peace to Heb 9:21 & 2 Tim 2:20."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "and Jechonias, and the captivity of Juda: for I will break the yoke of the king of Babylon.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Then Jeremias spoke to Ananias in the sight of all the people, and in the sight of the priests that stood in the house of the Lord,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "and Jeremias said, May the Lord indeed do thus; may he confirm thy word which thou dost prophesy, to return the vessels of the house of the Lord, and all the captivity, out of Babylon to this place.",
+      "highlights": [
+        {
+          "phrase": "May the Lord indeed do thus",
+          "type": "legal_covenant",
+          "preview": "אָמֵן / Ἀληθῶς → Legal ratification on a higher prophetic plane (cf. Caiaphas, John 11:51)",
+          "hebrew": "אָמֵן כֵּן יַעֲשֶׂה יְהוָה (amen ken ya’aseh YHWH — “Amen! So may YHWH do”)",
+          "lxx_greek": "Ἀληθῶς· οὕτω ποιήσαι κύριος (Alēthōs — “Truly! So may the Lord do”)",
+          "nt_key": "John 11:49–52; 2 Corinthians 1:20; Revelation 3:14",
+          "note": "Instead of rejecting the content outright, Jeremiah pronounces a formal courtroom 'Amen' (rendered Ἀληθῶς, 'Truly,' in the LXX). Like Caiaphas unwittingly prophesying true redemption in John 11:51, Hananiah speaks a false short-term political date while inadvertently stating a true eschatological outcome—which Jeremiah legally seals.",
+          "confidence": "strong_echo",
+          "anchor": "jeremiah_28_blueprint"
+        },
+        {
+          "phrase": "to return the vessels of the house of the Lord",
+          "type": "second_temple",
+          "preview": "2 Macc 2:4–8 → Jeremiah hides the sacred vessels until God 'gathers his people and shows mercy'",
+          "hebrew": "לְהָשִׁיב כְּלֵי בֵּית־יְהוָה (lehashiv kele beit-YHWH — “to bring back the vessels of the house of YHWH”)",
+          "lxx_greek": "τοῦ ἐπιστρέψαι τὰ σκεύη οἴκου κυρίου (tou epistrepsai ta skeuē — “to return the vessels of the house of the Lord”)",
+          "second_temple_bridge": "2 Maccabees 2:4–8 (Jeremiah seals the tabernacle, ark, and altar on Mt. Nebo 'until God gathers his people together again and shows his mercy')",
+          "nt_key": "2 Thessalonians 2:1 (ἐπισυναγωγή); Romans 9:23; Revelation 11:19",
+          "note": "Second Temple tradition explicitly linked Jeremiah's hidden temple vessels to the final eschatological gathering (ἐπισυναγωγή) and mercy (ἵλεως) of God. That intertestamental bridge explains why Paul seamlessly fuses temple 'vessels' (σκεύη) with 'mercy' (Rom 9:23) and the Church's final 'gathering' (2 Thess 2:1).",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "vessels_transmission"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Nevertheless hear ye the word of the Lord which I speak in your ears, and in the ears of all the people.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The prophets that were before me and before you of old, also prophesied over much country, and against great kingdoms, concerning war.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "[As for] the prophet that has prophesied for peace, when the word has come [to pass], they shall know the prophet whom the Lord has sent them in truth.",
+      "highlights": [
+        {
+          "phrase": "the prophet that has prophesied for peace",
+          "type": "lxx_bridge",
+          "preview": "εἰς εἰρήνην / ἐν πίστει → Hidden pointer to the true Peace-Prophet sent in faithfulness (Christ)",
+          "hebrew": "הַנָּבִיא אֲשֶׁר יִנָּבֵא לְשָׁלוֹם... בֶּאֱמֶת (ha-navi ... leshalom ... be’emet — “the prophet who prophesies of peace ... truly sent”)",
+          "lxx_greek": "ὁ προφήτης ὁ προφητεύσας εἰς εἰρήνην... ὃν ἀπέστειλεν κύριος ἐν πίστει (“the prophet who prophesied for peace ... whom the Lord sent in faithfulness”)",
+          "nt_key": "Ephesians 2:14–17; John 6:14; Acts 3:22; Hebrews 3:2 (πιστὸν τῷ ποιήσαντι)",
+          "note": "Where Hebrew uses בֶּאֱמֶת ('in truth'), the LXX renders it ἐν πίστει ('in faithfulness/trust'). Combined with 'the prophet who prophesies unto peace' (εἰς εἰρήνην), the verse embeds a quiet messianic signature matching Moses' promised Prophet (Deut 18:15) and Christ who came 'preaching peace' (Eph 2:17) as the faithful Apostle (Heb 3:1–2).",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Then Ananias took the yokes from the neck of Jeremias in the sight of all the people, and broke them to pieces.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And Ananias spoke in the presence of all the people, saying, Thus said the Lord; Thus will I break the yoke of the king of Babylon from the necks of all the nations. And Jeremias went his way.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the word of the Lord came to Jeremias, after that Ananias had broken the yokes off his neck, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Go and speak to Ananias, saying, Thus saith the Lord; Thou hast broken the yokes of wood; but I will make instead of them yokes of iron.",
+      "highlights": [
+        {
+          "phrase": "broken the yokes of wood",
+          "type": "typology_clock",
+          "preview": "κλοιοὺς ξυλίνους → The Wooden Yoke of grace/cross that rebellious nations can currently snap off",
+          "hebrew": "מוֹטֹת עֵץ שָׁבָרְתָּ (motot etz shavarta — “You have broken wooden yoke-bars”)",
+          "lxx_greek": "κλοιοὺς ξυλίνους συνέτριψας (kloious xylinous — “You have broken wooden yokes”)",
+          "nt_key": "Matthew 11:29–30; Acts 5:30 (ξύλον); Psalm 2:3",
+          "note": "The wooden yoke/bars represent the current age of invitation and grace—tied to the wooden tree (ξύλον) of the Cross and Jesus' 'easy yoke' (Matt 11:29–30). Because it is wood, nations and individuals retain agency during this age to reject and snap it off ('Let us burst their bonds apart,' Ps 2:3)—triggering the transition to iron.",
+          "confidence": "strong_echo",
+          "clock": "macro_2000",
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "yoke_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "yokes",
+          "greek": "κλοιούς",
+          "tag": "Greek Nuance",
+          "tip": "Greek kloioi ('neck-collars / yokes') — MT reads 'bars of wood / iron.'"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "For thus said the Lord, I have put a yoke of iron on the neck of all the nations, that they may serve the king of Babylon.",
+      "highlights": [
+        {
+          "phrase": "a yoke of iron on the neck of all the nations",
+          "type": "typology_clock",
+          "preview": "ζυγὸν σιδηροῦν → Unbreakable millennial rule with the Rod of Iron (Ps 2:9; Rev 19:15)",
+          "hebrew": "עֹל בַּרְזֶל נָתַתִּי עַל־צַוַּאר כָּל־הַגּוֹיִם (ol barzel — “I have put a yoke of iron upon the neck of all these nations”)",
+          "lxx_greek": "Ζυγὸν σιδηροῦν ἔθηκα ἐπὶ τὸν τράχηλον πάντων τῶν ἐθνῶν (Zygon sidēroun — “I have put an iron yoke upon the neck of all the nations”)",
+          "nt_key": "Revelation 2:27; Revelation 12:5; Revelation 19:15 (ῥάβδῳ σιδηρᾷ); Psalm 2:9",
+          "note": "Refusing the wooden yoke does not yield autonomy—it upgrades the sentence to iron. Notice the universal scope ('all these nations' + 'beasts of the field,' echoing Adam's dominion). Typologically, this mirrors the shift from the Church Age to Christ's unbreakable 1,000-year reign with a rod of iron (ῥάβδῳ σιδηρᾷ).",
+          "confidence": "strong_echo",
+          "clock": "outer_7",
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "yoke_matrix"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And Jeremias said to Ananias, The Lord has not sent thee; and thou hast caused this people to trust in unrighteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Therefore thus said the Lord: Behold, I [will] cast thee off from the face of the earth: this year thou shalt die.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "So he died in the seventh month.",
+      "highlights": [
+        {
+          "phrase": "in the seventh month",
+          "type": "typology_clock",
+          "preview": "Tishri (7th Month) → Judgment executed on the Fall Mo'edim calendar (Trumpets → Atonement)",
+          "hebrew": "בַּחֹדֶשׁ הַשְּׁבִיעִי (ba-chodesh ha-shevi’i — “in the seventh month”)",
+          "lxx_greek": "ἐν τῷ μηνὶ τῷ ἑβδόμῳ (en tō mēni tō hebdomō — “in the seventh month”)",
+          "nt_key": "Revelation 11:15–18; 1 Thessalonians 4:16; Hebrews 9:27–28",
+          "note": "Hananiah confronts Jeremiah in the 5th month (Av, v. 1 — historically tied to Temple destruction) and dies exactly two months later in the 7th month (Tishri — the Fall Feasts / Mo'edim of Trumpets, Day of Atonement, and Tabernacles). While the exact prophetic calendar mapping remains a working echo, Scripture repeatedly anchors final reckoning to the 7th-month mo'ed (Ps 102:13; Lev 23).",
+          "confidence": "inconclusive",
+          "clock": "moedim",
+          "anchor": "nested_clocks",
+          "exhibit_id": "hananiah_clock"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "yoke_matrix",
+      "type": "table",
+      "title": "The Two Yokes: Wooden Grace vs. Iron Reign",
+      "subtitle": "How Hananiah snapping Jeremiah's wooden collar blueprints the shift from the Age of Invitation to Christ's unbreakable millennial rule.",
+      "verses": [
+        10,
+        13,
+        14
+      ],
+      "columns": [
+        "Dimension",
+        "Wooden Yoke (v. 13)",
+        "Iron Yoke (v. 14)"
+      ],
+      "rows": [
+        [
+          "LXX Greek",
+          "κλοιοὺς ξυλίνους (wooden bars)",
+          "ζυγὸν σιδηροῦν (iron yoke)"
+        ],
+        [
+          "Covenant Symbol",
+          "The Wooden Cross (ξύλον, Acts 5:30)",
+          "The Rod of Iron (ῥάβδῳ σιδηρᾷ, Ps 2:9)"
+        ],
+        [
+          "Human Agency",
+          "Can be refused & snapped in rebellion (Ps 2:3)",
+          "Unbreakable — nations compelled to serve"
+        ],
+        [
+          "Prophetic Era",
+          "Current 2,000-yr age of invitation (Matt 11:29–30)",
+          "1,000-yr Messianic reign (Rev 19:15; 2:27)"
+        ],
+        [
+          "Dominion Scope",
+          "Voluntary discipleship from the nations",
+          "All nations + 'beasts of the field' (Adamic scope)"
+        ]
+      ]
+    },
+    {
+      "id": "vessels_transmission",
+      "type": "diagram",
+      "title": "The σκεύη (Vessels) Transmission Blueprint",
+      "subtitle": "Tracing the stolen Temple vessels from Babylon through Second Temple tradition into Paul's doctrine of the Church.",
+      "verses": [
+        3,
+        6
+      ],
+      "svg": "<svg viewBox='0 0 640 210' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arrG' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 1 L10 5 L0 9 Z' fill='var(--accent-gold)'/></marker></defs><g font-family='Inter, sans-serif'><rect x='14' y='34' width='134' height='124' rx='10' fill='var(--bg-canvas)' stroke='var(--border-subtle)' stroke-width='1.5'/><text x='81' y='58' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--ink-muted)'>01 · MT JER 28:3</text><text x='81' y='84' text-anchor='middle' font-size='14' font-weight='600' fill='var(--ink-primary)'>כְּלֵי בֵּית־יְהוָה</text><text x='81' y='108' text-anchor='middle' font-size='11' fill='var(--ink-secondary)'>Temple Vessels</text><text x='81' y='125' text-anchor='middle' font-size='10.5' fill='var(--ink-muted)'>Exiled to Babylon</text><text x='81' y='143' text-anchor='middle' font-size='9.5' fill='var(--accent-emerald)'>“2 years of days”</text><line x1='148' y1='96' x2='174' y2='96' stroke='var(--accent-gold)' stroke-width='1.8' marker-end='url(#arrG)'/><rect x='178' y='34' width='134' height='124' rx='10' fill='var(--bg-canvas)' stroke='var(--accent-gold)' stroke-width='1.5'/><text x='245' y='58' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--accent-gold)'>02 · LXX 35:3, 6</text><text x='245' y='85' text-anchor='middle' font-size='15' font-family='Gentium Plus, serif' fill='var(--ink-primary)'>τὰ σκεύη</text><text x='245' y='108' text-anchor='middle' font-size='11' fill='var(--ink-secondary)'>Exact Greek Lift</text><text x='245' y='125' text-anchor='middle' font-size='10.5' fill='var(--ink-muted)'>Ratified by Ἀληθῶς</text><text x='245' y='143' text-anchor='middle' font-size='9.5' fill='var(--accent-gold)'>(~200 BC Lock)</text><line x1='312' y1='96' x2='338' y2='96' stroke='var(--accent-gold)' stroke-width='1.8' marker-end='url(#arrG)'/><rect x='342' y='34' width='134' height='124' rx='10' fill='var(--bg-canvas)' stroke='var(--accent-purple)' stroke-width='1.5'/><text x='409' y='58' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--accent-purple)'>2T · 2 MACC 2:4–8</text><text x='409' y='84' text-anchor='middle' font-size='12.5' font-weight='600' fill='var(--ink-primary)'>Hidden on Nebo</text><text x='409' y='106' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>Sealed until God</text><text x='409' y='122' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>gathers His people</text><text x='409' y='141' text-anchor='middle' font-size='10' fill='var(--accent-purple)'>&amp; shows mercy</text><line x1='476' y1='96' x2='502' y2='96' stroke='var(--accent-gold)' stroke-width='1.8' marker-end='url(#arrG)'/><rect x='506' y='34' width='120' height='124' rx='10' fill='var(--bg-canvas)' stroke='var(--accent-emerald)' stroke-width='1.5'/><text x='566' y='58' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--accent-emerald)'>03 · NT KEY</text><text x='566' y='84' text-anchor='middle' font-size='14' font-family='Gentium Plus, serif' fill='var(--ink-primary)'>σκεύη ἐλέους</text><text x='566' y='106' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>Rom 9:23</text><text x='566' y='123' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>2 Tim 2:20–21</text><text x='566' y='141' text-anchor='middle' font-size='10' fill='var(--accent-emerald)'>2 Thess 2:1 Gather</text><text x='320' y='190' text-anchor='middle' font-size='10.5' font-family='JetBrains Mono, monospace' fill='var(--ink-muted)'>PHYSICAL TEMPLE INVENTORY  ──▶  LIVING VESSELS RETURNED TO THE MASTER'S HOUSE</text></g></svg>",
+      "caption": "Every step in the transmission uses the identical Greek root σκεῦος, revealing why Jeremiah's courtroom 'Amen' ratifies an eschatological gathering far larger than Hananiah's two-year political forecast."
+    },
+    {
+      "id": "hananiah_clock",
+      "type": "timeline",
+      "title": "Courtroom Clash: 5th Month (Av) → 7th Month (Tishri)",
+      "subtitle": "Narrative calendar progression linking Temple confrontation to Fall Mo'edim execution.",
+      "verses": [
+        1,
+        3,
+        10,
+        13,
+        17
+      ],
+      "steps": [
+        {
+          "marker": "5th Month · Av",
+          "title": "Confrontation in Yahweh's House",
+          "detail": "Hananiah speaks in the 5th month—the exact calendar month historically tied to both First and Second Temple destruction.",
+          "verse": 1
+        },
+        {
+          "marker": "False Short Clock",
+          "title": "“Within two years of days”",
+          "detail": "Hananiah promises rapid return of the vessels (σκεύη). Jeremiah pronounces Ἀληθῶς ('Truly/Amen')—ratifying the macro pattern while testing the messenger.",
+          "verse": 3
+        },
+        {
+          "marker": "Sign-Act",
+          "title": "Wooden Yoke Broken in Public",
+          "detail": "Hananiah strips the wooden bar from Jeremiah's neck and snaps it—enacting rebellion against the wooden yoke.",
+          "verse": 10
+        },
+        {
+          "marker": "Verdict Escalated",
+          "title": "Iron Yoke Decreed Over All Nations",
+          "detail": "Breaking wood does not bring liberty; Yahweh replaces wooden collars with an unbreakable iron yoke over all nations.",
+          "verse": 13
+        },
+        {
+          "marker": "7th Month · Tishri",
+          "title": "Hananiah Dies on the Fall Mo'edim Calendar",
+          "detail": "Sentence executes two months later in the 7th month—the season of Trumpets, Day of Atonement, and Tabernacles (working echo per 80% Rule).",
+          "verse": 17
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "book": "Ezekiel",
+  "chapter": 13,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "False Prophets, “Peace; and There Is No Peace,” and the Plastered Wall Laid Bare to Its Foundations: God condemns leaders who cry “Peace” when no peace exists—plastering over a fragile wall with untempered whitewash (v. 10)—and vows to tear that wall down with flooding rain, hailstones, and sweeping wind until “its foundations shall be discovered” (v. 14), providing one of the sharpest LXX echoes of 1 Thess 5:3’s sudden destruction and the open end-times wall/foundation watch!",
+  "anchors": [
+    "nested_clocks",
+    "legal_covenant",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Son of man, prophesy against the prophets of Israel, and thou shalt prophesy, and shalt say to them, Hear ye the word of the Lord:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Thus saith the Lord, Woe to them that prophesy out of their own heart, and who see nothing at all.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Thy prophets, O Israel, are like foxes in the deserts.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "They have not continued steadfast, and they have gathered flocks against the house of Israel, they that say,",
+      "highlights": [
+        {
+          "phrase": "They have not continued steadfast, and they have gathered flocks against the house of Israel,",
+          "type": "lxx_bridge",
+          "preview": "LXX ⇄ MT BREACH CONTRAST → MT says false prophets “did not go up into the gaps/breaches” to build a wall for Israel in the Day of the Lord (v. 6; cf. Ezek 22:30)!",
+          "hebrew": "לֹא עֲלִיתֶם בַּפְּרָצוֹת וַתִּגְדְּרוּ גָדֵר עַל־בֵּית יִשְׂרָאֵל (MT: “did not go up into the breaches to hedge a wall for Israel”)",
+          "lxx_greek": "οὐκ ἔστησαν ἐν στερεώματι καὶ συνήγαγον ποίμνια ἐπὶ τὸν οἶκον τοῦ Ισραηλ (“They did not stand steadfast, and they gathered flocks against the house of Israel”)",
+          "nt_key": "Ezekiel 22:30; Jeremiah 28:9; 1 Thessalonians 5:3; 2 Peter 2:1",
+          "note": "False leaders abandon Israel right when the “day of the Lord” (v. 6) arrives—offering soothing hallucinations instead of standing in the breach with truth (Ezek 22:30). Notice v. 9’s severe verdict: false prophets are blotted out from the written roll of the house of Israel!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezek13_false_peace_wall"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "gathered flocks against",
+          "greek": "συνήγαγον ποίμνια ἐπί",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'built a wall/hedge around the house of Israel' (gader); LXX read similar consonants as 'gathered flocks against.'"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "In the day of the Lord, have not stood, seeing false [visions], prophesying vanities, who say, The Lord saith, and the Lord has not sent them, and they began [to try] to confirm the word.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Have ye not seen a false vision? and spoken vain prophecies?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And therefore say, Thus saith the Lord; Because your words are false, and your prophecies are vain, therefore, behold, I am against you, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And I will stretch forth my hand against the prophets that see false [visions], and those that utter vanities: they shall not partake of the instruction of my people, neither shall they be written in the roll of the house of Israel, and they shall not enter into the land of Israel; and they shall know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Because they have caused my people to err, saying, Peace; and there is no peace; and one builds a wall, and they plaster it,—it shall fall.",
+      "highlights": [
+        {
+          "phrase": "Because they have caused my people to err, saying, Peace; and there is no peace; and one builds a wall, and they plaster it,—it shall fall.",
+          "type": "lxx_bridge",
+          "preview": "“PEACE; AND THERE IS NO PEACE” (Εἰρήνη, καὶ οὐκ ἔστιν εἰρήνη) → Exact end-times warning echoed in Jeremiah 6:14, Jeremiah 28:9 & 1 Thessalonians 5:3!",
+          "hebrew": "יַעַן וּבְיַעַן הִטְעוּ אֶת־עַמִּי לֵאמֹר שָׁלוֹם וְאֵין שָׁלוֹם וְהוּא בֹּנֶה חַיִץ וְהִנָּם טָחִים אֹתוֹ תָּפֵל (“Because they have misled My people, saying ‘Peace,’ and there is no peace; and one builds a flimsy wall, and they plaster it with whitewash”)",
+          "lxx_greek": "ἀνθ᾽ ὧν ἐπλάνησαν τὸν λαόν μου λέγοντες Εἰρήνη, καὶ οὐκ ἔστιν εἰρήνη· καὶ οὗτος οἰκοδομεῖ τοῖχον, καὶ αὐτοὶ ἀλείφουσιν αὐτόν, πεσεῖται (“Because they led My people astray, saying ‘Peace,’ and there is no peace; and one builds a wall, and they plaster it—it shall fall”)",
+          "nt_key": "1 Thessalonians 5:3; Jeremiah 28:9; Isaiah 28:15; Isaiah 30:13; Isaiah 24:23",
+          "note": "Here is the exact recurring signature of pre-wrath delusion across Scripture: leaders promising “Peace; and there is no peace” (cf. Jer 6:14; Jer 28:9; 1 Thess 5:3 “Peace and safety, then sudden destruction!”) while whitewashing an unstable wall (untempered mortar/plaster, MT taphel) built on falsehood instead of the Zion Cornerstone (Isa 28:15–16).",
+          "confidence": "locked",
+          "clock": "times_of_gentiles",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezek13_false_peace_wall"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "plaster it",
+          "greek": "ἀλείφουσιν αὐτόν",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT adds 'with untempered mortar / whitewash' (taphel — literally 'insipid/worthless slime'), stressing cosmetic cover-up over structural rot."
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Say to them that plaster [it], It shall fall; and there shall be a flooding rain; and I will send great stones upon their joinings, and they shall fall; and there shall be a sweeping wind, and it shall be broken.",
+      "highlights": [
+        {
+          "phrase": "there shall be a flooding rain; and I will send great stones upon their joinings, and they shall fall; and there shall be a sweeping wind, and it shall be broken.",
+          "type": "lxx_bridge",
+          "preview": "λίθους πετροβόλους (“GREAT CATAPULT/HAIL STONES”) + FLOODING RAIN → Exact storm triad of Ezekiel 38:22 (Gog judgment) & Matthew 7:27 (house built on sand)!",
+          "hebrew": "גֶּשֶׁם שׁוֹטֵף ... אַבְנֵי אֶלְגָּבִישׁ (avnei elgavish — “flooding rain ... giant hailstones”; same rare word as Ezek 38:22)",
+          "lxx_greek": "ὑετὸς κατακλύζων, καὶ δώσω λίθους πετροβόλους εἰς τοὺς ἐνδέσμους αὐτῶν ... καὶ πνεῦμα ἐξαῖρον (“a flooding rain, and I will send catapult/artillery stones against their joinings ... and a sweeping wind”)",
+          "nt_key": "Ezekiel 38:22; Isaiah 28:17–18; Matthew 7:26–27; Revelation 16:21",
+          "note": "Notice the exact storm vocabulary: “flooding rain” + giant stones (Heb. elgavish, appearing ONLY here and in Ezekiel 38:22’s judgment on Gog!) + “sweeping wind”—the exact imagery Isaiah 28:17–18 uses to wash away the “covenant with Hades” and Jesus uses in Matthew 7:27 for the house built on sand!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezek13_false_peace_wall"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "great stones",
+          "greek": "λίθους πετροβόλους",
+          "tag": "Greek Nuance",
+          "tip": "Lit. 'catapult / artillery stones' — LXX renders Heb. elgavish ('giant hailstones,' same rare word as Ezek 38:22's Gog judgment) with siege-warfare imagery!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And lo! the wall has fallen; and will they not say to you, Where is your plaster wherewith ye plastered [it]?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Therefore thus saith the Lord; I will even cause to burst forth a sweeping blast with fury, and there shall be a flooding rain in my wrath; and in [my] fury I will bring on great stones for complete destruction.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And I will break down the wall which ye have plastered, and it shall fall; and I will lay it on the ground, and its foundations shall be discovered, and it shall fall; and ye shall be consumed with rebukes: and ye shall know that I am the Lord.",
+      "highlights": [
+        {
+          "phrase": "And I will break down the wall which ye have plastered, and it shall fall; and I will lay it on the ground, and its foundations shall be discovered, and it shall fall;",
+          "type": "typology_clock",
+          "preview": "“ITS FOUNDATIONS SHALL BE DISCOVERED” → Sobering open watch (1 Cor 13:12): pairs with LXX Isa 24:23 (“brick & wall fall”), Amos 2:5 (“foundations of Jerusalem”) & Luke 19:44!",
+          "hebrew": "וְהָרַסְתִּי אֶת־הַקִּיר ... וְנִגְלָה יְסֹדוֹ (“I will break down the wall... and its foundation shall be uncovered”)",
+          "lxx_greek": "καὶ κατασκάψω τὸν τοῖχον ... καὶ ἀποκαλυφθήσεται τὰ θεμέλια αὐτοῦ, καὶ πεσεῖται (“And I will break down the wall ... and its foundations shall be uncovered/unveiled, and it shall fall”)",
+          "nt_key": "Isaiah 24:23; Isaiah 30:13; Amos 2:5; Ezekiel 38:20; Luke 19:44",
+          "note": "Notice WHO breaks down the wall: GOD Himself (“I will break down the wall... and its foundations shall be uncovered,” v. 14; “I will accomplish My wrath upon the wall,” v. 15). Open / Speculative Study Note (80% Rule · 1 Cor 13:12 “through a glass, darkly”): Read alongside LXX Isaiah 24:23 (“the brick shall decay, and the wall shall fall”), Isaiah 30:13 (“this sin shall be to you as a wall suddenly falling”), Amos 2:5 LXX (“fire shall devour the foundations of Jerusalem”), and Luke 19:44, this raises a sober, open question about whether false-peace political security—and possibly even remaining Second Temple retaining stonework in unbelieving Jerusalem—collapses in the final shaking before God’s restoration in Ezekiel 36–37. We hold any specific physical mechanism lightly and guard a gentle Joseph-Christian posture (Ezek 11:16; Rom 11:28), while refusing to soften the solemn reality of coming judgment.",
+          "confidence": "inconclusive",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezek13_false_peace_wall"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "its foundations shall be discovered",
+          "greek": "ἀποκαλυφθήσεται τὰ θεμέλια αὐτοῦ",
+          "tag": "Greek Nuance",
+          "tip": "Verb apokalyptō ('apocalypse / unveil!') — judgment strips away false peace to expose the bare foundations (cf. 1 Cor 3:13; Amos 2:5 LXX)."
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And I will accomplish my wrath upon the wall, and upon them that plaster it; it shall fall: and I said to you, The wall is not, nor they that plaster it,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "even the prophets of Israel, who prophesy concerning Jerusalem, and who see [visions of] peace for her, and there is no peace, saith the Lord.",
+      "highlights": [
+        {
+          "phrase": "even the prophets of Israel, who prophesy concerning Jerusalem, and who see [visions of] peace for her, and there is no peace, saith the Lord.",
+          "type": "legal_covenant",
+          "preview": "JERUSALEM’S FALSE-PEACE DELUSION → Directly mirrors Hananiah’s 2-year peace prophecy in Jeremiah 28 & warns against mistaking secular stability for Messiah’s Kingdom!",
+          "hebrew": "נְבִיאֵי יִשְׂרָאֵל הַנִּבְּאִים אֶל־יְרוּשָׁלִַם וְהַחֹזִים לָהּ חֲזוֹן שָׁלוֹם וְאֵין שָׁלוֹם (“the prophets of Israel who prophesy concerning Jerusalem and see visions of peace for her, when there is no peace”)",
+          "lxx_greek": "τοὺς προφήτας τοῦ Ισραηλ τοὺς προφητεύοντας ἐπὶ Ιερουσαλημ καὶ τοὺς ὁρῶντας αὐτῇ εἰρήνην, καὶ εἰρήνη οὐκ ἔστιν (“the prophets of Israel who prophesy concerning Jerusalem and who see peace for her, and there is no peace”)",
+          "nt_key": "Jeremiah 28:9; Isaiah 28:15; 1 Thessalonians 5:3; Luke 19:42–44",
+          "note": "Verse 16 locks the entire metaphor squarely onto Jerusalem: voices proclaiming false security over Jerusalem when true covenant peace with God does not yet exist—echoing Jesus weeping over Jerusalem in Luke 19:42 (“If thou hadst known... the things which belong unto thy peace!”).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek13_false_peace_wall"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And thou, son of man, set thy face firmly against the daughters of thy people, that prophesy out of their own heart; and prophesy against them.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And thou shalt say, Thus saith the Lord, Woe to the [women] that sew pillows under every elbow, and make kerchiefs on the head of every stature to pervert souls! The souls of my people are perverted, and they have saved souls alive.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And they have dishonoured me before my people for a handful of barley, and for pieces of bread, to slay the souls which should not die, and to save alive the souls which should not live, while ye speak to a people hearing vain speeches.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Therefore thus saith the Lord God, Behold, I am against your pillows, whereby ye there confound souls, and I will tear them away from your arms, and will set at liberty their souls which ye pervert to scatter them.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And I will tear your kerchiefs, and will rescue my people out of your hand, and they shall no longer be in your hands to be confounded; and ye shall know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Because ye have perverted the heart of the righteous, whereas I perverted him not, and [that] in order to strengthen the hands of the wicked, that he should not at all turn from his evil way and live:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "therefore ye shall not see false [visions], and ye shall no more utter prophecies: but I will deliver my people out of your hand; and ye shall know that I am the Lord.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 13,
+  "lxx_structural_note": "MT 13 = LXX 13 (exact 23-verse alignment). Notice LXX v. 10–15 repeats the rhythmic hammer “it shall fall” (πεσεῖται) and uses “great stones” (λίθους πετροβόλους — lit. ‘catapult/sling-stones’!) in vv. 11 & 13 against the false-peace plastered wall!",
+  "exhibits": [
+    {
+      "id": "ezek13_false_peace_wall",
+      "type": "table",
+      "title": "The False-Peace Plastered Wall Chain Across Scripture",
+      "subtitle": "How Ezekiel 13 links Jeremiah 28, Isaiah 28, Ezekiel 38, and 1 Thessalonians 5 into one warning against counterfeit peace.",
+      "verses": [
+        5,
+        10,
+        11,
+        14,
+        16
+      ],
+      "columns": [
+        "Ezekiel 13 Signal",
+        "Parallel Witness",
+        "Prophetic Meaning"
+      ],
+      "rows": [
+        [
+          "“Peace; and there is no peace” (vv. 10, 16)",
+          "Jer 6:14; Jer 28:9; 1 Thess 5:3 (“Peace and safety”)",
+          "Counterfeit political/religious assurance right before sudden judgment strikes."
+        ],
+        [
+          "Flooding rain + giant stones (v. 11)",
+          "Isa 28:17–18 (overflowing scourge); Ezek 38:22 (elgavish hailstones); Matt 7:27",
+          "God’s storm strips away every refuge built on falsehood instead of the Zion Cornerstone."
+        ],
+        [
+          "“Its foundations shall be discovered” (v. 14)",
+          "LXX Isa 24:23 (“brick & wall fall”); Amos 2:5 LXX (“foundations of Jerusalem”); Luke 19:44",
+          "Verb apokalyptō (‘unveil’): real, sobering wrath exposes false walls before Ezekiel 36–37’s true restoration."
+        ]
+      ]
+    }
+  ]
+}

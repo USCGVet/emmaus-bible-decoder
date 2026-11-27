@@ -1,0 +1,282 @@
+{
+  "book": "Genesis",
+  "chapter": 9,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Everlasting Noahic Covenant & Non-Supersessionist Blueprint: God institutes the universal blood statute echoed at the Jerusalem Council (v. 4 → Acts 15:20), delegates civil governance grounded in God’s image (v. 6), hangs His war-bow (קֶשֶׁת / τόξον) in the clouds (v. 13 → Ezek 1:28; Rev 4:3), and prophesies Japheth (Gentiles) dwelling INSIDE the tents of Shem (vv. 26–27 → Eph 2:19).",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "job_ezekiel_shadows"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And God blessed Noe and his sons, and said to them, Increase and multiply, and fill the earth and have dominion over it.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the dread and the fear of you shall be upon all the wild beasts of the earth, on all the birds of the sky, and on all things moving upon the earth, and upon all the fishes of the sea, I have placed them under your power.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And every reptile which is living shall be to you for meat, I have given all things to you as the green herbs.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But flesh with blood of life ye shall not eat.",
+      "highlights": [
+        {
+          "phrase": "But flesh with blood of life ye shall not eat.",
+          "type": "legal_covenant",
+          "preview": "Universal Pre-Sinai Blood Law → Explains why the Jerusalem Council bound Gentile believers to abstain from blood (Acts 15:20, 29)",
+          "hebrew": "אַךְ־בָּשָׂר בְּנַפְשׁוֹ דָמוֹ לֹא תֹאכֵלוּ (basar be-nafsho damo — “Only you shall not eat flesh with its life, that is, its blood”)",
+          "lxx_greek": "πλὴν κρέας ἐν αἵματι ψυχῆς οὐ φάγεσθε (en haimati psychēs — “Only flesh in the blood of life you shall not eat”)",
+          "second_temple_bridge": "Jubilees 6:7–14 and 7:28–32 emphasize the Noahic blood prohibition as a perpetual universal ordinance binding every nation descended from Noah.",
+          "nt_key": "Acts 15:20, 29; Leviticus 17:11; Hebrews 9:22; John 6:53–56",
+          "note": "Why did the apostles in Acts 15:20, 29 free Gentile converts from Sinai’s circumcision yoke yet STILL instruct them to abstain from blood and strangled meat? Because Genesis 9:4 is not merely a Mosaic statute—it is a universal Noahic covenant law issued to all humanity! Life (נֶפֶשׁ / ψυχή) belongs solely to God and is reserved exclusively for altar atonement (Lev 17:11; Heb 9:22), which explains why Jesus’ command to “drink My blood” in John 6:53 deliberately shocked listeners as a claim of divine atonement.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen9_noahic_covenant_table"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "For your blood of your lives will I require at the hand of all wild beasts, and I will require the life of man at the hand of [his] brother man.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "He that sheds man's blood, instead of that blood shall his own be shed, for in the image of God I made man.",
+      "highlights": [
+        {
+          "phrase": "He that sheds man's blood, instead of that blood shall his own be shed, for in the image of God I made man.",
+          "type": "legal_covenant",
+          "preview": "Charter of Civil Governance → Human judicial sword instituted explicitly because fallen man STILL bears God’s εἰκών (Rom 13:4; Jas 3:9)",
+          "hebrew": "שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ כִּי בְּצֶלֶם אֱלֹהִים עָשָׂה (“Whoever sheds the blood of man, by man shall his blood be shed, for in the image of God He made man” — 6-word chiastic decree)",
+          "lxx_greek": "ὁ ἐκχέων αἷμα ἀνθρώπου ἀντὶ τοῦ αἵματος αὐτοῦ ἐκχυθήσεται, ὅτι ἐν εἰκόνι θεοῦ ἐποίησα τὸν ἄνθρωπον (“He who sheds man’s blood, instead of that blood his own shall be shed, for in the image of God I made man”)",
+          "nt_key": "Romans 13:1–4; James 3:9; Matthew 26:52",
+          "note": "Before the Flood, God forbade human execution of Cain (4:15); after pre-Flood anarchy filled the earth with violence (6:11), Genesis 9:6 establishes human civil justice (Romans 13:4’s delegated sword) in a crisp 6-word Hebrew chiasm. Crucially, the legal rationale proves humanity did NOT lose the image of God (צֶלֶם / εἰκών) at the Fall or Flood—echoed directly in James 3:9. Note LXX’s forensic phrasing: ἀντὶ τοῦ αἵματος αὐτοῦ (“in exchange for his blood”).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen9_noahic_covenant_table"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "But do ye increase and multiply, and fill the earth, and have dominion over it.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And God spoke to Noe, and to his sons with him, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And behold I establish my covenant with you, and with your seed after you,",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "and with every living creature with you, of birds and of beasts, and with all the wild beasts of the earth, as many as are with you, of all that come out of the ark.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And I will establish my covenant with you and all flesh shall not any more die by the water of the flood, and there shall no more be a flood of water to destroy all the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the Lord God said to Noe, This [is] the sign of the covenant which I set between me and you, and between every living creature which is with you for perpetual generations.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "I set my bow in the cloud, and it shall be for a sign of covenant between me and the earth.",
+      "highlights": [
+        {
+          "phrase": "I set my bow in the cloud, and it shall be for a sign of covenant between me and the earth.",
+          "type": "lxx_bridge",
+          "preview": "קַשְׁתִּי / τὸ τόξον μου (“My WAR-BOW”) → Battle-bow hung upward in clouds, reappearing around God’s Throne (Ezek 1:28; Rev 4:3; 10:1)",
+          "hebrew": "אֶת־קַשְׁתִּי נָתַתִּי בֶּעָנָן וְהָיְתָה לְאוֹת בְּרִית (qashti — literally “My war-bow”)",
+          "lxx_greek": "τὸ τόξον μου τίθημι ἐν τῇ νεφέλῃ, καὶ ἔσται εἰς σημεῖον διαθήκης (to toxon mou ... diathēkēs — “I set My bow in the cloud, and it shall be for a sign of a covenant”)",
+          "nt_key": "Ezekiel 1:28 (τόξου ἐν τῇ νεφέλῃ); Revelation 4:3; Revelation 10:1",
+          "note": "English “rainbow” softens a breathtaking military image: both Hebrew קֶשֶׁת (qeshet) and LXX Greek τόξον (toxon) mean literally a warrior’s battle-bow! God lays down His war-bow in the storm clouds—arched UPWARD toward heaven rather than aimed downward at earth—ratifying an everlasting unilateral διαθήκη (v. 16). When Ezekiel (Ezek 1:28, lifting LXX Gen 9:13’s exact words τόξου ἐν τῇ νεφέλῃ!) and John (Rev 4:3; 10:1) behold God’s Throne right before end-times judgments unfold, that exact covenant bow encircles the Throne, guaranteeing mercy governs wrath.",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "gen9_noahic_covenant_table"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And it shall be when I gather clouds upon the earth, that my bow shall be seen in the cloud.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And I will remember my covenant, which is between me and you, and between every living soul in all flesh, and there shall no longer be water for a deluge, so as to blot out all flesh.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And my bow shall be in the cloud, and I will look to remember the everlasting covenant between me and the earth, and between [every] living soul in all flesh, which is upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And God said to Noe, This [is] the sign of the covenant, which I have made between me and all flesh, which is upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Now the sons of Noe which came out of the ark, were Sem, Cham, Japheth. And Cham was father of Chanaan.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "These three are the sons of Noe, of these were men scattered over all the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Noe began to be a husbandman, and he planted a vineyard.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And he drank of the wine, and was drunk, and was naked in his house.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Cham the father of Chanaan saw the nakedness of his father, and he went out and told his two brothers without.",
+      "highlights": [
+        {
+          "phrase": "And Cham the father of Chanaan saw the nakedness of his father, and he went out and told his two brothers without.",
+          "type": "legal_covenant",
+          "preview": "עֶרְוַת אָבִיו (“father’s nakedness”) → Legal idiom of Leviticus 18:7–8 + deliberate replay of Adam’s Eden fall",
+          "hebrew": "וַיַּרְא חָם אֲבִי כְנַעַן אֵת עֶרְוַת אָבִיו (ervat aviv — “And Ham, the father of Canaan, saw the nakedness of his father”)",
+          "lxx_greek": "καὶ εἶδεν Χαμ ὁ πατὴρ Χανααν τὴν γύμνωσιν τοῦ πατρὸς αὐτοῦ (tēn gymnōsin — “And Ham, the father of Canaan, saw the nakedness of his father”)",
+          "nt_key": "Leviticus 18:7–8, 16; Leviticus 20:11; Habakkuk 2:15",
+          "note": "Notice the eerie Eden replay: Noah—the new Adam—plants a vineyard (v. 20), partakes of its fruit, ends up naked inside his tent (v. 21), and is covered by a garment (v. 23 ↔ Gen 3:21), demonstrating that the Flood cleansed the earth’s surface but could not cure the fallen human heart (8:21). Why did Noah’s curse fall specifically on Canaan (v. 25) after knowing “what his youngest son had done to him” (v. 24)? In Leviticus 18:7–8, “the nakedness of your father” (עֶרְוַת אָבִיךָ) is the exact legal idiom for maternal incest (dynastic usurpation, cf. Gen 35:22; 2 Sam 16:22)—a strong textual echo explaining Canaan’s direct curse, though Genesis leaves the exact act veiled per the 80% Rule.",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And Sem and Japheth having taken a garment, put it on both their backs and went backwards, and covered the nakedness of their father; and their face [was] backward, and they saw not the nakedness of their father.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And Noe recovered from the wine, and knew all that his younger son had done to him.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And he said, Cursed be the servant Chanaan, a slave shall he be to his brethren.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And he said, Blessed [be] the Lord God of Sem, and Chanaan shall be his bond-servant.",
+      "highlights": [
+        {
+          "phrase": "Blessed [be] the Lord God of Sem, and Chanaan shall be his bond-servant.",
+          "type": "legal_covenant",
+          "preview": "“Yahweh, the God of Shem” → First time Yahweh binds His covenant name to a single lineage (Shem → Abraham → Israel → Christ)",
+          "hebrew": "בָּרוּךְ יְהוָה אֱלֹהֵי שֵׁם (barukh YHWH Elohei Shem — “Blessed be YHWH, the God of Shem”)",
+          "lxx_greek": "Εὐλογητὸς κύριος ὁ θεὸς τοῦ Σημ (ho theos tou Sēm — “Blessed be the Lord God of Shem”)",
+          "nt_key": "Luke 3:36; Romans 9:4–5; Ephesians 2:12–19",
+          "note": "Here the Genesis 3:15 Seed thread narrows from all post-Flood humanity down to ONE specific brother’s line: Shem (שֵׁם, literally “Name”). For the first time in Scripture, Yahweh identifies Himself as the covenant God of a particular human patriarch (“Yahweh, the God of Shem”)—anticipating “the God of Abraham, Isaac, and Jacob” and establishing the covenant household through whom Messiah arrives (Luke 3:36; Rom 9:4–5).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen9_noahic_covenant_table"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "May God make room for Japheth, and let him dwell in the habitations of Sem, and let Chanaan be his servant.",
+      "highlights": [
+        {
+          "phrase": "May God make room for Japheth, and let him dwell in the habitations of Sem,",
+          "type": "typology_clock",
+          "preview": "Anchor A in Miniature → Japheth (Gentiles) does NOT replace Shem; he dwells (שָׁכַן) INSIDE the tents/houses of Shem (Eph 2:19; Rom 11:17)",
+          "hebrew": "יַפְתְּ אֱלֹהִים לְיֶפֶת וְיִשְׁכֹּן בְּאָהֳלֵי־שֵׁם (ve-yishkon be-oholei-Shem — “May God enlarge Japheth, and let him dwell/tabernacle in the tents of Shem”)",
+          "lxx_greek": "πλατύναι ὁ θεὸς τῷ Ιαφεθ καὶ κατοικησάτω ἐν τοῖς οἴκοις τοῦ Σημ (en tois oikois tou Sēm — “May God enlarge Japheth, and let him dwell in the houses of Shem”)",
+          "second_temple_bridge": "Targum Onkelos and Pseudo-Jonathan decode “dwell in the tents of Shem” as Gentile nations entering Israel’s covenant dwelling where the Shekinah rests.",
+          "nt_key": "Ephesians 2:12–19 (συμπολῖται / οἰκεῖοι); Romans 11:17–24; Acts 15:14–17",
+          "note": "An extraordinary Anchor A (Non-Supersessionism) oracle at the dawn of the post-Flood world: Noah blesses Japheth (ancestor of the Mediterranean/European Gentile nations in Gen 10:2–5) not to overthrow or replace Shem’s tents, but to dwell (שָׁכַן—the exact Tabernacle-dwelling verb!) INSIDE the tents/houses of Shem (LXX τοῖς οἴκοις τοῦ Σημ). Paul unfolds this exact architecture in Ephesians 2:19 and Romans 11:17: Gentiles are grafted into Shem’s root and naturalized as fellow citizens (συμπολῖται) inside Israel’s existing commonwealth.",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen9_noahic_covenant_table"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And Noe lived after the flood three hundred and fifty years.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And all the days of Noe were nine hundred and fifty years, and he died.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 9,
+  "lxx_structural_note": "In Genesis 9 the Septuagint illuminates three crucial connections: (1) v. 6 translates “by man” as ἀντὶ τοῦ αἵματος αὐτοῦ (“in exchange for his blood”), highlighting strict judicial recompense; (2) v. 13 renders Hebrew qeshet literally as τὸ τόξον μου (“My battle-bow”)—the exact phrase lifted in Ezekiel 1:28’s throne vision; and (3) v. 27 renders “tents of Shem” as τοῖς οἴκοις τοῦ Σημ (“the houses of Shem”), preparing the household-of-God civic imagery of Ephesians 2:19 (οἰκεῖοι τοῦ θεοῦ).",
+  "exhibits": [
+    {
+      "id": "gen9_noahic_covenant_table",
+      "type": "table",
+      "title": "Genesis 9: Architecture of the Everlasting Noahic Covenant",
+      "subtitle": "Four universal statutes and prophecies from Genesis 9 that continue directly into the New Testament.",
+      "verses": [
+        4,
+        6,
+        13,
+        26,
+        27
+      ],
+      "columns": [
+        "Genesis 9 Pillar",
+        "MT / LXX Lexical Lock",
+        "Continuing NT Application"
+      ],
+      "rows": [
+        [
+          "Blood Prohibition (v. 4)",
+          "בְּנַפְשׁוֹ דָמוֹ / ἐν αἵματι ψυχῆς",
+          "Jerusalem Council binds Gentile believers to abstain from blood (Acts 15:20, 29)."
+        ],
+        [
+          "Civil Sword & Image (v. 6)",
+          "בְּצֶלֶם אֱלֹהִים / ἐν εἰκόνι θεοῦ",
+          "Foundation of Romans 13 civil authority & James 3:9 human dignity."
+        ],
+        [
+          "War-Bow Sign (vv. 13–16)",
+          "קַשְׁתִּי / τὸ τόξον μου + διαθήκη",
+          "Encircles God’s Throne in Ezekiel 1:28 & Revelation 4:3; 10:1."
+        ],
+        [
+          "Japheth in Shem’s Tents (vv. 26–27)",
+          "וְיִשְׁכֹּן בְּאָהֳלֵי־שֵׁם / οἴκοις τοῦ Σημ",
+          "Non-supersessionist Gentile inclusion: fellow citizens (Eph 2:19; Rom 11:17)."
+        ]
+      ]
+    }
+  ]
+}

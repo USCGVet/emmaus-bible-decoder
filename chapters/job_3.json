@@ -1,0 +1,227 @@
+{
+  "book": "Job",
+  "chapter": 3,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Job’s opening lament from the ash-heap: a forensic shadow of mortal agony in flesh, unmaking Genesis 1’s ‘Let there be light’ into crucifixion darkness (σκότος), contrasting Job’s curse of his birth with Christ’s Gethsemane ‘Yes’ to the Incarnation and the Hour.",
+  "anchors": [
+    "job_ezekiel_shadows",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "After this Job opened his mouth, and cursed his day,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "saying,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Let the day perish in which I was born, and that night in which they said, Behold a man-child!",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Let that night be darkness, and let not the Lord regard it from above, neither let light come upon it.",
+      "highlights": [
+        {
+          "phrase": "Let that night be darkness",
+          "type": "typology_clock",
+          "preview": "יְהִי חֹשֶׁךְ → Deliberate inversion of Genesis 1:3 (‘Let there be light’); shadow of Golgotha’s 3-hour darkness (Matt 27:45)",
+          "hebrew": "הַיּוֹם הַהוּא יְהִי חֹשֶׁךְ (yehi choshekh — ‘Let there be darkness’)",
+          "lxx_greek": "ἡ ἡμέρα ἐκείνη εἴη σκότος (skotos — “Let that day be darkness”)",
+          "nt_key": "John 12:27; Matthew 27:45; Luke 23:44",
+          "note": "Job deliberately reverses God’s first creative decree (‘Let there be light’ → ‘Let there be darkness’), wishing his birth into mortal flesh had never occurred. Contrast Christ in John 12:27 (‘What shall I say? Father, save me from this hour? But for this purpose I came to this hour!’): the sinless Son never curses His Incarnation, yet steps willingly into the noon darkness (σκότος) Job invokes.",
+          "confidence": "strong_echo",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "But let darkness and the shadow of death seize it; let blackness come upon it;",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "let that day and night be cursed, let darkness carry them away; let it not come into the days of the year, neither let it be numbered with the days of the months.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "But let that night be pain, and let not mirth come upon it, nor joy.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But let him that curses that day curse it, [even] he that is ready to attack the great whale.",
+      "highlights": [
+        {
+          "phrase": "he that is ready to attack the great whale",
+          "type": "second_temple",
+          "preview": "LXX: ὁ μέλλων τὸ μέγα κῆτος χειρώσασθαι → ‘He who is about to subdue the great sea-monster’ (Jonah/Matt 12:40; 1 Enoch 60)",
+          "hebrew": "הָעֲתִידִים עֹרֵר לִוְיָתָן (ha-atidim orer Livyatan — “those who are ready to rouse Leviathan”)",
+          "lxx_greek": "ὁ μέλλων τὸ μέγα κῆτος χειρώσασθαι (to mega kētos — “he who is about to subdue the great sea-monster”)",
+          "second_temple_bridge": "1 Enoch 60:7–9 & 2 Baruch 29:4 (Leviathan as the cosmic chaos-monster dwelling in the abyss until final Messianic judgment)",
+          "nt_key": "Matthew 12:40 (τοῦ κήτους); Revelation 12:9; Job 38:16",
+          "note": "Where MT refers to those who rouse Leviathan, the Septuagint introduces a striking singular figure: ‘he who is about to subdue the great sea-monster (κῆτος).’ That exact Greek word κῆτος is used for Jonah’s sea-monster—which Jesus invokes in Matthew 12:40 as the sign of His three days in the heart of the earth conquering death and the Dragon.",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the great whale",
+          "greek": "τὸ μέγα κῆτος",
+          "tag": "LXX ⇄ MT",
+          "tip": "Greek kētos ('huge sea-monster') for MT 'Leviathan' — same word as Jonah's fish (Matt 12:40)."
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Let the stars of that night be darkened; let it remain [dark], and not come into light; and let it not see the morning star arise:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "because it shut not up the gates of my mother's womb, for [so] it would have removed sorrow from my eyes.",
+      "highlights": [
+        {
+          "phrase": "because it shut not up the gates of my mother's womb",
+          "type": "typology_clock",
+          "preview": "Womb doors (דַּלְתֵי בִטְנִי) → Boomerangs directly into God’s courtroom reply in Job 38:8 (‘who shut up the sea with doors’)",
+          "hebrew": "כִּי לֹא סָגַר דַּלְתֵי בִטְנִי (lo sagar daltei vitni — “because it did not shut the doors of my [mother’s] womb”)",
+          "lxx_greek": "ὅτι οὐ συνέκλεισεν πύλας γαστρὸς μητρός μου (pylas gastros — “because it did not shut up the gates of my mother’s womb”)",
+          "nt_key": "Job 38:8; Job 38:17; Hebrews 10:5",
+          "note": "Job’s bitter lament about his unshut womb-doors sets up the exact courtroom boomerang of Job 38:8–17, where Yahweh asks who controls the doors (דְּלָתַיִם / πύλαι) of the sea-womb and the gates of Death/Hades. Unlike Job, the eternal Son enters the Virgin’s womb willingly (‘a body you have prepared for me,’ Heb 10:5).",
+          "confidence": "strong_echo",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "For why died I not in the belly? and [why] did I not come forth from the womb and die immediately?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And why did the knees support me? and why did I suck the breasts?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Now I should have lain down and been quiet, I should have slept and been at rest,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "with kings [and] councillors of the earth, who gloried in [their] swords;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "or with rulers, whose gold was abundant, who filled their houses with silver:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "or [I should have been] as an untimely birth proceeding from his mother's womb, or as infants who never saw light.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "There the ungodly have burnt out the fury of rage; there the wearied in body rest.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the men of old time have together ceased to hear the exactor's voice.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "The small and great are there, and the servant that feared his lord.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For why is light given to those who are in bitterness, and life to the souls which are in griefs?",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "who desire death, and obtain it not, digging [for it] as [for] treasures;",
+      "highlights": [
+        {
+          "phrase": "who desire death, and obtain it not",
+          "type": "lxx_bridge",
+          "preview": "τοῦ θανάτου καὶ οὐ τυγχάνουσιν → Exact eschatological agony echoed in Revelation 9:6 (5-month Abyss plague)",
+          "hebrew": "הַמְחַכִּים לַמָּוֶת וְאֵינֶנּוּ (ha-mechakim la-mavet — “who long for death, and it comes not”)",
+          "lxx_greek": "οἳ ὁμείρονται τοῦ θανάτου καὶ οὐ τυγχάνουσιν (tou thanatou — “who long for death and do not obtain it”)",
+          "nt_key": "Revelation 9:6; Genesis 7:24; Job 38:17",
+          "note": "Job’s image of bitter souls craving death while death refuses to arrive is lifted directly into Revelation 9:6 (‘people will seek death and will not find it; they will long to die, and death will flee from them’) during the 5-month Abyss judgment—underscoring that only Christ holds the keys of Death and Hades (Rev 1:18).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "and would be very joyful if they should gain it?",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Death [is] rest to [such] a man, for God has hedged him in.",
+      "highlights": [
+        {
+          "phrase": "for God has hedged him in",
+          "type": "legal_covenant",
+          "preview": "סָכַךְ בַּעֲדוֹ / συνέκλεισεν → Ironic echo of Satan’s courtroom accusation in Job 1:10 (‘put a hedge around him’)",
+          "hebrew": "וַיָּסֶךְ אֱלוֹהַּ בַּעֲדוֹ (va-yasekh Eloah ba’ado — “and God has hedged him in”)",
+          "lxx_greek": "συνέκλεισεν δὲ ὁ θεὸς κατ᾽ αὐτοῦ (synekleisen — “and God has shut him in”)",
+          "nt_key": "Matthew 26:38; Hebrews 5:7; Genesis 7:16",
+          "note": "Job unwittingly uses the exact Hebrew verb (sakhakh) Satan used in the heavenly courtroom (Job 1:10): the protective ‘hedge’ now feels like a locked cell (LXX συνέκλεισεν). This previews Gethsemane’s crushing enclosure (‘My soul is exceedingly sorrowful, even to death,’ Matt 26:38), where the Son feels hedged into the cup of wrath.",
+          "confidence": "strong_echo",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "For my groaning comes before my food, and I weep being beset with terror.",
+      "highlights": [
+        {
+          "phrase": "For my groaning comes before my food, and I weep being beset with terror.",
+          "type": "typology_clock",
+          "preview": "Poured out like water + dread (v. 25) → Mirrors Psalm 22:14 & Gethsemane’s ‘strong crying and tears’ (Heb 5:7)",
+          "hebrew": "וַיִּתְּכוּ כַמַּיִם שַׁאֲגֹתָי (va-yittekhu kha-mayim sha’agotai — “and my groanings are poured out like water”)",
+          "lxx_greek": "δακρύω δὲ ἐγὼ συνεχόμενος φόβῳ (“and I weep, gripped/constrained by fear”)",
+          "nt_key": "Hebrews 5:7; Luke 22:44; Matthew 26:39",
+          "note": "Notice the LXX rendering of v. 24: ‘I weep, gripped by fear (φόβῳ).’ It stands as a forensic mirror to Hebrews 5:7—where Jesus, ‘in the days of his flesh, offered up prayers and petitions with strong crying and tears to him who was able to save him from death, and was heard for his godly reverence’—transforming Job’s mortal panic into obedient victory.",
+          "confidence": "strong_echo",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "For the terror of which I meditated has come upon me, and that which I had feared has befallen me.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "I was not at peace, nor quiet, nor had I rest; yet wrath came upon me.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 3,
+  "lxx_structural_note": "LXX Job 3 makes an astonishing messianic turn in v. 8: where MT speaks of plural cursers who ‘rouse Leviathan,’ the Septuagint reads a singular champion—‘he who is about to subdue (χειρώσασθαι) the great sea-monster (τὸ μέγα κῆτος),’ linking directly to Jonah’s κῆτος (Matt 12:40) and Christ crushing the Dragon."
+}

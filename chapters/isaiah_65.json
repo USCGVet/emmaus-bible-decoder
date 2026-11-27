@@ -1,0 +1,280 @@
+{
+  "book": "Isaiah",
+  "chapter": 65,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Gentiles Found, The Preserved Wine-Cluster Remnant, & Millennial Mortality: Paul quotes LXX vv. 1–2 verbatim for Gentile inclusion alongside Israel’s obstinacy (Rom 10:20–21), God spares the remnant cluster (v. 8), calls His servants by a new name (v. 15), and telescopes New Creation with the 1,000-Year Millennium—where human lifespans match “the TREE OF LIFE” (LXX v. 22!) yet a sinner can STILL die at age 100 (v. 20)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "nested_clocks",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "I became manifest to them that asked not for me; I was found of them that sought me not: I said, Behold, I am [here], to a nation, who called not on my name.",
+      "highlights": [
+        {
+          "phrase": "I was found of them that sought me not: I said, Behold, I am [here], to a nation, who called not on my name.",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim from LXX by Paul (Rom 10:20–21) → Gentiles find Messiah while God stretches out His hands all day to rebellious Israel (v. 2)!",
+          "hebrew": "נִמְצֵאתִי לְלֹא בִקְשֻׁנִי ... אֶל־גּוֹי לֹא־קֹרָא בִשְׁמִי (“I was found by those who did not seek Me ... to a nation that was not called by My name”)",
+          "lxx_greek": "εὑρέθην τοῖς ἐμὲ μὴ ζητοῦσιν ... (v. 2 adds καὶ ἀντιλέγοντα — “and contrary,” quoted verbatim in Rom 10:21!)",
+          "nt_key": "Romans 10:20–21; Romans 11:11; Ephesians 2:12–13",
+          "note": "Paul directly lifts LXX Isaiah 65:1–2 (including LXX’s unique addition “and contrary,” καὶ ἀντιλέγοντα, in v. 2!) in Romans 10:20–21 to prove the Gentile mission was never an emergency Plan B—God openly announced centuries earlier that Gentiles who never sought Him would find Him while Israel hardened its heart during the diaspora interval.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "became manifest",
+          "greek": "ἐμφανὴς ἐγενήθην",
+          "tag": "Greek Nuance",
+          "tip": "Quoted verbatim by Paul in Rom 10:20 for God revealing Himself to the Gentiles."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "I have stretched forth my hands all day to a disobedient and gainsaying people, to them that walked in a way that was not good, but after their sins.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "This is the people that provokes me continually in my presence; they offer sacrifices in gardens, and burn incense on bricks to devils, which exist not.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "They lie down to sleep in the tombs and in the caves for the sake of dreams, [even] they that eat swine's flesh, and the broth of [their] sacrifices: all their vessels are defiled:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "who say, Depart from me, draw not nigh to me, for I am pure. This is the smoke of my wrath, a fire burns with it continually.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Behold, it is written before me: I will not be silent until I have recompensed into their bosom,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "their sins and [the sins] of their fathers, saith the Lord, who have burnt incense on the mountains, and reproached me on the hills: I will recompense their works into their bosom.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Thus saith the Lord, As a grape-stone shall be found in the cluster, and they shall say, Destroy it not; for a blessing is in it: so will I do for the sake of him that serves me, for his sake I will not destroy [them] all.",
+      "highlights": [
+        {
+          "phrase": "As a grape-stone shall be found in the cluster, and they shall say, Destroy it not; for a blessing is in it: so will I do for the sake of him that serves me, for his sake I will not destroy [them] all.",
+          "type": "legal_covenant",
+          "preview": "The Wine-Cluster Remnant Principle → God refuses to destroy all Israel because a blessed remnant cluster remains (v. 9 Jacob & Judah inherit; Rom 11:5)!",
+          "hebrew": "אַל־תַּשְׁחִיתֵהוּ כִּי בְרָכָה בּוֹ ... לְבִלְתִּי הַשְׁחִית הַכֹּל (“Do not destroy it, for there is a blessing in it ... so as not to destroy all”)",
+          "lxx_greek": "Μὴ λυμήνῃ αὐτόν, ὅτι εὐλογία κυρίου ἐστὶν ἐν αὐτῷ· οὕτως ποιήσω ἕνεκεν τοῦ δουλεύοντός μοι, τούτου ἕνεκεν οὐ μὴ ἀπολέσω πάντας (“Do not destroy it, for a blessing of the Lord is in it; so will I do for the sake of him who serves Me, for his sake I will not destroy all”)",
+          "nt_key": "Romans 11:1–5; Amos 9:8–9; Zechariah 13:8–9",
+          "note": "Read v. 8 alongside v. 9 (“I will bring forth offspring from Jacob, and from Judah possessors of My mountains”): even when indicting rebellious Judeans (vv. 3–7, 11–12), God explicitly rejects total destruction or Replacement—sparing the vine for the sake of the blessed remnant cluster inside it (Rom 11:5)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And I will lead forth the seed [that came] of Jacob and of Juda, and they shall inherit my holy mountain: and mine elect and my servants shall inherit it, and shall dwell there.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And there shall be in the forest folds of flocks, and the valley of Achor [shall] be for a resting-place of herds for my people, who have sought me.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But ye are they that have left me, and forget my holy mountain, and prepare a table for the devil, and fill up the drink-offering to Fortune.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "I will deliver you up to the sword, ye shall all fall by slaughter: for I called you, and ye hearkened not; I spoke, and ye refused to hear; and ye did evil in my sight, and chose the things wherein I delighted not.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Therefore thus saith the Lord, Behold, my servants shall eat, but ye shall hunger: behold, my servants shall drink, but ye shall thirst: behold, my servants shall rejoice, but ye shall be ashamed:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "behold, my servants shall exult with joy, but ye shall cry for the sorrow of your heart, and shall howl for the vexation of your spirit.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For ye shall leave your name for a loathing to my chosen, and the Lord shall destroy you: but my servants shall be called by a new name,",
+      "highlights": [
+        {
+          "phrase": "For ye shall leave your name for a loathing to my chosen, and the Lord shall destroy you: but my servants shall be called by a new name,",
+          "type": "lxx_bridge",
+          "preview": "LXX ὄνομα καινόν (“a NEW NAME”!) → Contrasts rebellious apostates cut off by sword (v. 12) with faithful servants granted a new name (Acts 11:26; Rev 2:17; 3:12)",
+          "hebrew": "וְלַעֲבָדָיו יִקְרָא שֵׁם אַחֵר (shem acher — “another name”)",
+          "lxx_greek": "τοῖς δὲ δουλεύουσίν μοι κληθήσεται ὄνομα καινόν (onoma kainon — “a NEW name!”)",
+          "nt_key": "Acts 11:26 (“Christians”); Revelation 2:17 (ὄνομα καινόν); Revelation 3:12; Romans 9:6",
+          "note": "Where MT reads “another name,” LXX renders it ὄνομα καινόν (“a NEW name”)—the exact Greek phrase John uses in Revelation 2:17 and 3:12, and echoed when believers are first named “Christians” in Acts 11:26! Notice the precision: God is distinguishing the rebellious idolaters inside Israel (vv. 11–12, destined for the sword) from His faithful remnant servants (v. 9, “from Jacob and Judah”) + grafted Gentile believers—never discarding Jacob’s covenant.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "which shall be blessed on the earth; for they shall bless the true God: and they that swear upon the earth shall swear by the true God; for they shall forget the former affliction, and it shall not come into their mind.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For there shall be a new heaven and a new earth: and they shall not at all remember the former, neither shall they at all come into their mind.",
+      "highlights": [
+        {
+          "phrase": "For there shall be a new heaven and a new earth: and they shall not at all remember the former, neither shall they at all come into their mind.",
+          "type": "lxx_bridge",
+          "preview": "LXX ὁ οὐρανὸς καινὸς καὶ ἡ γῆ καινή → Telescopes the 1,000-Year Millennial preview (vv. 18–25) straight into the Eternal State (2 Pet 3:13; Rev 21:1)!",
+          "hebrew": "כִּי־הִנְנִי בוֹרֵא שָׁמַיִם חֲדָשִׁים וָאָרֶץ חֲדָשָׁה (shamayim chadashim va-arets chadashah — “For behold, I create new heavens and a new earth”)",
+          "lxx_greek": "ἔσται γὰρ ὁ οὐρανὸς καινὸς καὶ ἡ γῆ καινή (ouranos kainos kai hē gē kainē — “For there shall be a new heaven and a new earth”)",
+          "nt_key": "2 Peter 3:13; Revelation 21:1, 4; Revelation 20:4–6",
+          "note": "Old Testament prophets frequently view the 1,000-Year Millennium and the Eternal State as two mountain peaks along one horizon (just as Genesis 49:11 merges First and Second Coming!). Here Isaiah introduces the ultimate New Heavens & New Earth (Rev 21:1), yet vv. 20–25 immediately zoom in on the intervening Millennial age where mortal longevity, house-building, childbirth, and occasional death still occur before Death itself is cast into the Lake of Fire (Rev 20:14)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa65_millennial_mortality_table"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "But they shall find in her joy and exultation; for, behold, I make Jerusalem a rejoicing, and my people a joy.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And I will rejoice in Jerusalem, and will be glad in my people: and there shall no more be heard in her the voice of weeping, or the voice of crying.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Neither shall there be there any more a [child that dies] untimely, or an old man who shall not complete his time: for the youth shall be a hundred years [old], and the sinner who dies at a hundred years shall also be accursed:",
+      "highlights": [
+        {
+          "phrase": "for the youth shall be a hundred years [old], and the sinner who dies at a hundred years shall also be accursed:",
+          "type": "typology_clock",
+          "preview": "DEFINITIVE MILLENNIAL MORTALITY LOCK → Proves mortal people STILL age, bear children (v. 23) & can die during the 1,000-Year Reign (Ezek 44:25; Rev 20:4–10)!",
+          "hebrew": "כִּי הַנַּעַר בֶּן־מֵאָה שָׁנָה יָמוּת וְהַחוֹטֶא בֶּן־מֵאָה שָׁנָה יְקֻלָּל (“For the youth shall die at a hundred years old, and the sinner a hundred years old shall be accursed”)",
+          "lxx_greek": "ἔσται γὰρ ὁ νέος ἑκατὸν ἐτῶν, ὁ δὲ ἀποθνῄσκων ἁμαρτωλὸς ἑκατὸν ἐτῶν καὶ ἐπικατάρατος ἔσται (“For the youth shall be a hundred years old, and the sinner who dies at a hundred years old shall also be accursed”)",
+          "nt_key": "Ezekiel 44:25 (Millennial priests burying dead relatives); Revelation 20:4–10, 14; 1 Corinthians 15:24–26, 52–54",
+          "note": "Read Isaiah 65:20 right beside Ezekiel 44:25 and Revelation 21:4! In the Eternal State (Rev 21:4), “death shall be no more” and glorified saints neither marry nor die (Luke 20:36). Yet here in Isaiah 65:20–23, people STILL bear children, live patriarchal-length lifespans, and a sinner dying at age 100 is cut off under curse! That proves beyond doubt that Isaiah 65:20–25 describes the 1,000-Year Millennial Kingdom (Rev 20:4–10), where immortal glorified saints reign alongside mortal surviving populations (including humbled, restored Israel) BEFORE the final enemy—Death—is abolished (1 Cor 15:26; Rev 20:14)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa65_millennial_mortality_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "youth shall be a hundred years",
+          "greek": "νέος ἑκατὸν ἐτῶν",
+          "tag": "Prophetic Note",
+          "tip": "In the Millennial age, dying at 100 is still counted premature — mortality persists outside the eternal state."
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "and they shall build houses, and themselves shall dwell in [them]; and they shall plant vineyards, and themselves shall eat the fruit thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "They shall by no means build, and others inhabit; and they shall by no means plant, and others eat: for as the days of the tree of life shall be the days of my people, they shall long enjoy the fruits of their labours.",
+      "highlights": [
+        {
+          "phrase": "for as the days of the tree of life shall be the days of my people, they shall long enjoy the fruits of their labours.",
+          "type": "lxx_bridge",
+          "preview": "STUNNING LXX GEM → MT “like the days of a tree” vs. LXX “like the days of THE TREE OF LIFE (τοῦ ξύλου τῆς ζωῆς)” — linking Millennial longevity straight to Gen 2:9 & Rev 22:2!",
+          "hebrew": "כִּי־כִימֵי הָעֵץ יְמֵי עַמִּי (ki-yemei ha-ets — “like the days of THE tree”)",
+          "lxx_greek": "κατὰ γὰρ τὰς ἡμέρας τοῦ ξύλου τῆς ζωῆς ἔσονται αἱ ἡμέραι τοῦ λαοῦ μου (tou xylou tēs zōēs — “For as the days of the tree of life shall be the days of My people”)",
+          "nt_key": "Genesis 2:9 (τὸ ξύλον τῆς ζωῆς); Ezekiel 47:12; Revelation 2:7; Revelation 22:2",
+          "note": "Look at what the ~200 BC Septuagint translators caught inside the Hebrew definite article הָעֵץ (“THE tree”): they rendered it explicitly τοῦ ξύλου τῆς ζωῆς (“the TREE OF LIFE”)! During the 1,000-Year Kingdom, mortal lifespans stretch back toward pre-Flood patriarchal longevity (Gen 5) nourished by the sanctuary trees (Ezek 47:12), while dust remains the serpent’s food (v. 25, echoing Satan bound in the Abyss during the Millennium in Rev 20:1–3)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa65_millennial_mortality_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "tree of life",
+          "greek": "ξύλου τῆς ζωῆς",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX adds 'of life' (MT says simply 'a tree'), linking Isaiah's Millennium directly to Gen 2:9 & Rev 22:2."
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "My chosen shall not toil in vain, neither shall they beget children to be cursed; for they are a seed blessed of God, and their offspring with them.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And it shall come to pass, [that] before they call, I will hearken to them; while they are yet speaking, I will say, What is it?",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Then wolves and lambs shall feed together, and the lion shall eat chaff like the ox, and the serpent earth as bread. They shall not injure nor destroy in my holy mountain, saith the Lord.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 65,
+  "lxx_structural_note": "Isaiah 65 contains THREE extraordinary Septuagint bridges: (1) vv. 1–2 LXX (adding “and contrary,” ἀντιλέγοντα) are quoted verbatim by Paul in Romans 10:20–21; (2) v. 20 LXX clarifies Millennial mortality—“the sinner dying at a hundred years shall be accursed”; and (3) v. 22 LXX expands MT “like the days of a tree” directly into κατὰ γὰρ τὰς ἡμέρας τοῦ ξύλου τῆς ζωῆς (“like the days of the TREE OF LIFE!”), linking Millennial longevity straight back to Genesis 2:9 and Revelation 22:2!",
+  "exhibits": [
+    {
+      "id": "isa65_millennial_mortality_table",
+      "type": "table",
+      "title": "1,000-Year Millennium vs. Final Eternal State: Mortality & Glorification",
+      "subtitle": "How Isaiah 65:20–25, Ezekiel 44–47, and Revelation 20–22 fit together without contradiction.",
+      "verses": [
+        17,
+        20,
+        22
+      ],
+      "columns": [
+        "Feature",
+        "1,000-Year Millennium (Isa 65:20–25; Ezek 40–48; Rev 20)",
+        "Eternal State / New Jerusalem (Rev 21–22)"
+      ],
+      "rows": [
+        [
+          "Physical Death",
+          "Still occurs among mortals (sinner dies at 100, Isa 65:20; priests bury dead kin, Ezek 44:25)",
+          "Completely abolished forever—Death & Hades cast into Lake of Fire (Rev 20:14; 21:4)"
+        ],
+        [
+          "Two Populations",
+          "Immortal glorified saints reigning (Rev 20:4–6) + mortal Israel & Gentile nations bearing children (Isa 65:23)",
+          "All citizens immortal & redeemed; no curse or final rebellion ever again (Rev 22:3)"
+        ],
+        [
+          "Tree & Healing Leaves",
+          "LXX Isa 65:22 “days of the Tree of Life” + Ezek 47:12 sanctuary river leaves “for healing”",
+          "Rev 22:2 lifts Ezek 47:12—perpetual vitality & wellness of redeemed nations"
+        ],
+        [
+          "Satan / Serpent",
+          "Bound in the Abyss (Rev 20:2–3); “dust is the serpent’s food” (Isa 65:25) until final release",
+          "Cast forever into the Lake of Fire (Rev 20:10)"
+        ]
+      ]
+    }
+  ]
+}

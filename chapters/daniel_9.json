@@ -1,0 +1,265 @@
+{
+  "book": "Daniel",
+  "chapter": 9,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Triggered by Daniel reading Jeremiah’s 70-year exile scroll, Gabriel arrives at the exact 3:00 PM evening-sacrifice hour to unveil the 70 Sevens (490 years) decreed for Israel and Jerusalem—pinpointing Messiah being cut off after 69 sevens, the city’s destruction, and the final 7-year / 3.5-year half-week crisis.",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In the first year of Darius the son of Assuerus, of the seed of the Medes, who reigned over the kingdom of the Chaldeans,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "I Daniel understood by books the number of the years which was the word of the Lord to the prophet Jeremias, [even] seventy years for the accomplishment of the desolation of Jerusalem.",
+      "highlights": [
+        {
+          "phrase": "I Daniel understood by books the number of the years which was the word of the Lord to the prophet Jeremias, [even] seventy years for the accomplishment of the desolation of Jerusalem.",
+          "type": "typology_clock",
+          "preview": "Reading Jeremiah’s 70-year Shemitah debt (Jer 25:11; 29:10) → Multiplied 7× into the 70 Sevens (490 years = 10 Jubilees)",
+          "hebrew": "בִּינֹתִי בַּסְּפָרִים מִסְפַּר הַשָּׁנִים אֲשֶׁר הָיָה דְבַר־יְהוָה אֶל־יִרְמְיָה הַנָּבִיא… שִׁבְעִים שָׁנָה (“I discerned in the books the number of the years according to the word of YHWH to Jeremiah the prophet ... seventy years”)",
+          "lxx_greek": "συνῆκα ἐν ταῖς βίβλοις τὸν ἀριθμὸν τῶν ἐτῶν… ἑβδομήκοντα ἔτη (“I understood in the books the number of the years ... seventy years”)",
+          "nt_key": "Jeremiah 28:3; 2 Chronicles 36:21; Matthew 18:22",
+          "note": "Daniel studies Jeremiah’s literal 70-year countdown (70 missed Sabbath years, 2 Chr 36:21). Gabriel answers by scaling 70 years up by seven into 70 Sevens (490 years, ten 49-year Jubilee cycles)—echoing Jesus’ ‘seventy times seven’ forgiveness formula (Matt 18:22).",
+          "confidence": "locked",
+          "clock": "outer_7",
+          "anchor": "nested_clocks",
+          "exhibit_id": "dan9_seventy_weeks"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And I set my face toward the Lord God, to seek [him] diligently by prayer and supplications, with fastings and sackcloth.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And I prayed to the Lord my God, and confessed, and said, O Lord, the great and wonderful God, keeping thy covenant and thy mercy to them that love thee, and to them that keep thy commandments; we have sinned,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "we have done iniquity, we have transgressed, and we have departed and turned aside from thy commandments and from thy judgments:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "and we have not hearkened to thy servants the prophets, who spoke in thy name to our kings, and our princes, and our fathers, and to all the people of the land.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "To thee, O Lord, [belongs] righteousness, and to us confusion of face, as at this day; to the men of Juda, and to the dwellers in Jerusalem, and to all Israel, to them that are near, and to them that are far off in all the earth, wherever thou hast scattered them, for the sin which they committed.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "In thee, O Lord, is our righteousness, and to us [belongs] confusion of face, and to our kings, and to our princes, and to our fathers, forasmuch as we have sinned.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "To thee, the Lord our God, [belong] compassions and forgivenesses, whereas we have departed [from thee];",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "neither have we hearkened to the voice of the Lord our God, to walk in his laws, which he set before us by the hands of his servants the prophets.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Moreover all Israel have transgressed thy law, and have refused to hearken to thy voice; so the curse has come upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And he has confirmed his words, which he spoke against us, and against our judges who judged us, [by] bringing upon us great evils, such as have not happened under the whole heaven, according to what has happened in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "As it is written in the law of Moses, all these evils have come upon us: yet we have not besought the Lord our God, that we might turn away from our iniquities, and have understanding in all thy truth.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "The Lord also has watched, and brought the evils upon us: for the Lord our God is righteous in all his work which he has executed, but we have not hearkened to his voice.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And now, O Lord our God, who broughtest thy people out of the land of Egypt with a mighty hand, and madest to thyself a name, as [at] this day; we have sinned, we have transgressed.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "O Lord, thy mercy is over all: let, I pray thee, thy wrath turn away, and thine anger from thy city Jerusalem, [even] thy holy mountain: for we have sinned, and because of our iniquities, and those of our fathers, Jerusalem and thy people are become a reproach among all that are round about us.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And now, O Lord our God, hearken to the prayer of thy servant, and his supplications, and cause thy face to shine on thy desolate sanctuary, for thine [own] sake, O Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Incline thine ear, O my God, and hear; open thine eyes and behold our desolation, and that of thy city on which thy name is called: for we do not bring our pitiful case before thee on [the ground of] our righteousness, but on [the ground of] thy manifold compassions, O Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Hearken, O Lord; be propitious, O Lord; attend, O Lord; delay not, O my God, for thine own sake: for thy name is called upon thy city and upon thy people.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And while I was yet speaking, and praying, and confessing my sins and the sins of my people Israel, and bringing my pitiful case before the Lord my God concerning the holy mountain;",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "yea, while I was yet speaking in prayer, behold the man Gabriel, whom I had seen in the vision at the beginning, [came] flying, and he touched me about the hour of the evening sacrifice.",
+      "highlights": [
+        {
+          "phrase": "he touched me about the hour of the evening sacrifice",
+          "type": "typology_clock",
+          "preview": "Time of the Evening Offering (3:00 PM / 9th Hour) → Exact hour Jesus cried Τετέλεσται on the Cross (Matt 27:46–50)",
+          "hebrew": "כְּעֵת מִנְחַת־עָרֶב (ke-et minchat-arev — “about the time of the evening offering”, ~3:00 PM Tamid sacrifice)",
+          "lxx_greek": "ὡσεὶ ὥραν θυσίας ἑσπερινῆς (“about the hour of the evening sacrifice”)",
+          "nt_key": "Luke 1:19; Matthew 27:46–50; Hebrews 9:26",
+          "note": "Gabriel—the same angel who later announces Messiah’s conception to Mary (Luke 1:26)—delivers the Messiah’s death-clock at the exact daily hour (the 9th hour / 3:00 PM) when the evening Tamid lamb was offered and when Jesus surrendered His spirit on Golgotha.",
+          "confidence": "strong_echo",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And he instructed me, and spoke with me, and said, O Daniel, I am now come forth to impart to thee understanding.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "At the beginning of thy supplication the word came forth, and I am come to tell thee; for thou art a man much beloved: therefore consider the matter, understand the vision.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Seventy weeks have been determined upon thy people, and upon the holy city, for sin to be ended, and to seal up transgressions, and to blot out the iniquities, and to make atonement for iniquities, and to bring in everlasting righteousness, and to seal the vision and the prophet, and to anoint the Most Holy.",
+      "highlights": [
+        {
+          "phrase": "Seventy weeks have been determined upon thy people, and upon the holy city, for sin to be ended, and to seal up transgressions, and to blot out the iniquities, and to make atonement for iniquities",
+          "type": "legal_covenant",
+          "preview": "שָׁבֻעִים שִׁבְעִים / ἑβδομήκοντα ἑβδομάδες → Explicitly bound to ‘your people & holy city’ (Israel/Jerusalem) for six covenant completions",
+          "hebrew": "שָׁבֻעִים שִׁבְעִים נֶחְתַּךְ עַל־עַמְּךָ וְעַל־עִיר קָדְשֶׁךָ (shavu’im shiv’im — “Seventy weeks [sevens] are decreed upon your people and upon your holy city”)",
+          "lxx_greek": "Ἑβδομήκοντα ἑβδομάδες συνετμήθησαν ἐπὶ τὸν λαόν σου καὶ ἐπὶ τὴν πόλιν τὴν ἁγίαν σου (“Seventy weeks have been cut short/determined upon your people and upon your holy city”)",
+          "nt_key": "Hebrews 9:26; Romans 11:26–27; Luke 21:24",
+          "note": "Six concrete objectives are locked to Daniel’s people (Israel) and holy city (Jerusalem)—confirming Anchor A (Israel’s prophetic program is never erased). While atonement for iniquity occurs at the Cross (Heb 9:26), ending transgression, sealing vision, and anointing the Most Holy await the full completion of the 70th Seven.",
+          "confidence": "locked",
+          "clock": "outer_7",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "dan9_seventy_weeks"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And thou shalt know and understand, that from the going forth of the command for the answer and for the building of Jerusalem until Christ the prince [there shall be] seven weeks, and sixty-two weeks: and then [the time] shall return, and the street shall be built, and the wall, and the times shall be exhausted.",
+      "highlights": [
+        {
+          "phrase": "until Christ the prince [there shall be] seven weeks, and sixty-two weeks",
+          "type": "lxx_bridge",
+          "preview": "מָשִׁיחַ נָגִיד / χριστοῦ ἡγουμένου → Explicit 69-week (483-year) countdown straight to ‘Messiah/Christ the Prince’",
+          "hebrew": "עַד־מָשִׁיחַ נָגִיד שָׁבֻעִים שִׁבְעָה וְשָׁבֻעִים שִׁשִּׁים וּשְׁנַיִם (Mashiach Nagid — “until Messiah the Prince there shall be seven weeks and sixty-two weeks”)",
+          "lxx_greek": "ἕως χριστοῦ ἡγουμένου ἑβδομάδες ἑπτὰ καὶ ἑβδομάδες ἑξήκοντα δύο (christou hēgoumenou — “until Christ the Prince/Leader: seven weeks and sixty-two weeks”)",
+          "nt_key": "Luke 19:41–44; John 1:41; Psalm 2:2",
+          "note": "Daniel explicitly titles the coming Deliverer ‘Anointed One (Mashiach / Χριστός), the Prince’—giving Israel an exact 69-seven (483-year) clock that explains why Jesus wept over Jerusalem in Luke 19:44 ‘because you did not know the time (καιρός) of your visitation.’",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "dan9_seventy_weeks"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Christ the prince",
+          "greek": "Χριστοῦ ἡγουμένου",
+          "tag": "Greek Nuance",
+          "tip": "Greek Christos ('Anointed One') — Theodotion/Brenton explicitly names 'Christ the leader' at the 69-week mark."
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "And after the sixty-two weeks, the anointed one shall be destroyed, and there is no judgment in him: and he shall destroy the city and the sanctuary with the prince that is coming: they shall be cut off with a flood, and to the end of the war which is rapidly completed he shall appoint [the city] to desolations.",
+      "highlights": [
+        {
+          "phrase": "And after the sixty-two weeks, the anointed one shall be destroyed, and there is no judgment in him: and he shall destroy the city and the sanctuary with the prince that is coming",
+          "type": "legal_covenant",
+          "preview": "יִכָּרֵת מָשִׁיחַ → Messiah cut off (Cross probate trigger, Heb 9:16–17) BEFORE AD 70 destroys city & sanctuary",
+          "hebrew": "יִכָּרֵת מָשִׁיחַ וְאֵין לוֹ וְהָעִיר וְהַקֹּדֶשׁ יַשְׁחִית עַם נָגִיד הַבָּא (yikkaret Mashiach — “Messiah shall be cut off and have nothing, and the people of the prince who is to come shall destroy the city and the sanctuary”)",
+          "lxx_greek": "ἐξολεθρευθήσεται χρίσμα, καὶ κρίμα οὐκ ἔστιν ἐν αὐτῷ· καὶ τὴν πόλιν καὶ τὸ ἅγιον διαφθερεῖ σὺν τῷ ἡγουμένῳ τῷ ἐρχομένῳ (“Anointing/the Anointed shall be destroyed, and there is no judgment in him; and he shall destroy the city and the sanctuary with the prince that comes”)",
+          "nt_key": "Hebrews 9:16–17; Hebrews 9:26; Ezekiel 21:27; Luke 21:20–24",
+          "note": "Hebrew karat (‘cut off’) is the classic covenant-making and judicial execution verb. Crucially, Messiah is cut off AFTER week 69 (activating the Hebrews 9 probate will!) and BEFORE the Roman army destroys the city and sanctuary in AD 70—proving a historical interval separates Week 69 from final consummation.",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "dan9_seventy_weeks"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "no judgment in him",
+          "greek": "κρίμα οὐκ ἔστιν ἐν αὐτῷ",
+          "tag": "LXX ⇄ MT",
+          "tip": "Renders MT 'and shall have nothing' as 'no guilt/judgment in him' — echoes Pilate's verdict (Luke 23:4)."
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "And one week shall establish the covenant with many: and in the midst of the week my sacrifice and drink-offering shall be taken away: and on the temple [shall be] the abomination of desolations; and at the end of the time an end shall be put to the desolation.",
+      "highlights": [
+        {
+          "phrase": "And one week shall establish the covenant with many: and in the midst of the week my sacrifice and drink-offering shall be taken away: and on the temple [shall be] the abomination of desolations",
+          "type": "typology_clock",
+          "preview": "Half-week (3.5 yrs) + βδέλυγμα τῶν ἐρημώσεων (Matt 24:15) → Locked 3.5-yr core crisis; antecedent of ‘He’ & 3.5 vs. 7-yr overlap marked open (80% Rule)",
+          "hebrew": "וְהִגְבִּיר בְּרִית לָרַבִּים שָׁבוּעַ אֶחָד וַחֲצִי הַשָּׁבוּעַ יַשְׁבִּית זֶבַח וּמִנְחָה… שִׁקּוּצִים מְשֹׁמֵם (“He shall confirm a covenant with the many for one week, and in the middle of the week he shall cease sacrifice and offering ... abominations causing desolation”)",
+          "lxx_greek": "δυναμώσει διαθήκην πολλοῖς ἑβδομὰς μία, καὶ ἐν τῷ ἡμίσει τῆς ἑβδομάδος ἀρθήσεταί μου θυσία καὶ σπονδή, καὶ ἐπὶ τὸ ἱερὸν βδέλυγμα τῶν ἐρημώσεων (“One week shall confirm the covenant with many, and in the midst of the week My sacrifice and drink-offering shall be taken away, and on the temple shall be the abomination of desolations”)",
+          "nt_key": "Matthew 24:15; Mark 13:14; 2 Thessalonians 2:4; Revelation 11:2–3; Revelation 12:6",
+          "note": "Jesus quotes Theodotion’s exact phrase βδέλυγμα τῶν ἐρημώσεων (‘abomination of desolation’) verbatim in Matthew 24:15, locking the 3.5-year half-week core crisis directly into Revelation’s 42 months / 1,260 days (Rev 11:2–3; 12:6). Per the 80% Rule, note the genuine grammatical ambiguity of ‘he’ in v. 27a: it can refer either to the coming hostile prince (v. 26b) confirming a 7-year pact or to Messiah (v. 26a) confirming the New Covenant (διαθήκη) for ‘the many’ (Matt 26:28) and ending sacrifice at the Cross—keeping exact 3.5 vs. 7-year alignment open.",
+          "confidence": "inconclusive",
+          "clock": "core_3_5",
+          "anchor": "nested_clocks",
+          "exhibit_id": "dan9_seventy_weeks"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 9,
+  "lxx_structural_note": "Theodotion’s Greek text of Daniel 9:27 supplies the exact phrase βδέλυγμα τῶν ἐρημώσεων (‘abomination of desolations’) quoted verbatim by Jesus in Matthew 24:15 and Mark 13:14. Both Hebrew and Greek leave the antecedent of ‘he’ in v. 27 (‘strengthen a covenant for one seven’) open to careful analysis between the coming prince and Messiah—flagged transparently per the 80% Rule.",
+  "exhibits": [
+    {
+      "id": "dan9_seventy_weeks",
+      "type": "diagram",
+      "title": "Daniel 9:24–27 — The Seventy Sevens & Half-Week Architecture",
+      "subtitle": "Mapping what the text explicitly locks in (69 Sevens → Messiah Cut Off → AD 70 → 3.5-yr Abomination Crisis) vs. open intervals (80% Rule).",
+      "verses": [
+        2,
+        24,
+        25,
+        26,
+        27
+      ],
+      "svg": "<svg viewBox='0 0 640 215' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arrD' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 1 L10 5 L0 9 Z' fill='var(--accent-gold)'/></marker></defs><g font-family='Inter, sans-serif'><rect x='14' y='34' width='146' height='120' rx='10' fill='var(--bg-canvas)' stroke='var(--accent-gold)' stroke-width='1.5'/><text x='87' y='56' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--accent-gold)'>WEEKS 1–69 · v.25</text><text x='87' y='80' text-anchor='middle' font-size='13' font-weight='600' fill='var(--ink-primary)'>483 Years</text><text x='87' y='102' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>Decree to rebuild</text><text x='87' y='119' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>→ Messiah the Prince</text><text x='87' y='140' text-anchor='middle' font-size='9.5' fill='var(--accent-emerald)'>7 + 62 SEVENS</text><line x1='160' y1='94' x2='182' y2='94' stroke='var(--accent-gold)' stroke-width='1.8' marker-end='url(#arrD)'/><rect x='186' y='34' width='134' height='120' rx='10' fill='var(--bg-canvas)' stroke='var(--accent-blue)' stroke-width='1.5'/><text x='253' y='56' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--accent-blue)'>AFTER 69 · v.26</text><text x='253' y='80' text-anchor='middle' font-size='13' font-weight='600' fill='var(--ink-primary)'>Cross &amp; AD 70</text><text x='253' y='102' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>Messiah cut off</text><text x='253' y='119' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>(Heb 9 Starting Gun)</text><text x='253' y='140' text-anchor='middle' font-size='9.5' fill='var(--accent-blue)'>Sanctuary destroyed</text><line x1='320' y1='94' x2='342' y2='94' stroke='var(--accent-gold)' stroke-width='1.8' stroke-dasharray='4 3' marker-end='url(#arrD)'/><rect x='346' y='34' width='112' height='120' rx='10' fill='var(--bg-canvas)' stroke='var(--border-subtle)' stroke-width='1.5' stroke-dasharray='5 4'/><text x='402' y='56' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--ink-muted)'>INTERVAL</text><text x='402' y='80' text-anchor='middle' font-size='12.5' font-weight='600' fill='var(--ink-primary)'>2-Day Gap</text><text x='402' y='102' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>Hos 6:2 / Jer 28:3</text><text x='402' y='119' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>High Priest behind</text><text x='402' y='136' text-anchor='middle' font-size='10' fill='var(--ink-muted)'>veil (Heb 9:24)</text><line x1='458' y1='94' x2='480' y2='94' stroke='var(--accent-gold)' stroke-width='1.8' marker-end='url(#arrD)'/><rect x='484' y='34' width='142' height='120' rx='10' fill='var(--bg-canvas)' stroke='var(--accent-purple)' stroke-width='1.6'/><text x='555' y='56' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--accent-purple)'>WEEK 70 · v.27</text><text x='555' y='80' text-anchor='middle' font-size='13' font-weight='600' fill='var(--ink-primary)'>3.5 + 3.5 Yrs</text><text x='555' y='102' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>Midpoint Abomination</text><text x='555' y='119' text-anchor='middle' font-size='10.5' fill='var(--ink-secondary)'>(Matt 24:15 · Rev 11)</text><text x='555' y='140' text-anchor='middle' font-size='9.5' fill='var(--accent-purple)'>OVERLAP OPEN (80%)</text><text x='320' y='190' text-anchor='middle' font-size='10' font-family='JetBrains Mono, monospace' fill='var(--ink-muted)'>70×7 = 490 YEARS DECREED ON ISRAEL &amp; JERUSALEM (v.24) · 1,260-DAY CORE CRISIS</text></g></svg>",
+      "caption": "Daniel 9 anchors both the exact First-Coming cutoff of Messiah (v. 26) and the final 3.5-year Abomination crisis cited by Jesus (Matt 24:15) and Revelation 11–13."
+    }
+  ]
+}

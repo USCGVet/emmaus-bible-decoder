@@ -1,0 +1,204 @@
+{
+  "book": "Ezekiel",
+  "chapter": 35,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Indictment of Mount Seir (Edom) — The Hostile Brother: Strategically placed between Ezekiel 34 (One Shepherd) and Ezekiel 36–37 (Israel’s restoration), God prosecutes Edom for perpetual hatred against Jacob, handing Israel to the sword at “the time of final punishment” (v. 5), and claiming BOTH houses of Israel (“these two nations and two countries”) as its own inheritance while forgetting “Yahweh was there” (v. 10).",
+  "anchors": [
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Son of man, set thy face against mount Seir, and prophesy against it,",
+      "highlights": [
+        {
+          "phrase": "Son of man, set thy face against mount Seir, and prophesy against it,",
+          "type": "second_temple",
+          "preview": "Mount Seir / Edom (Esau) → Positioned right before Israel’s restoration (chs. 36–37); decoded as Rome in ancient Jewish Targums & Talmud",
+          "hebrew": "שִׂים פָּנֶיךָ עַל־הַר שֵׂעִיר (Har Se’ir — “Set your face against Mount Seir”, Edom/Esau’s mountain, Gen 36:8)",
+          "lxx_greek": "στήρισον τὸ πρόσωπόν σου ἐπὶ ὄρος Σηιρ (“Set your face steadfastly against Mount Seir” — v. 15: πᾶσα ἡ Ιδουμαία, “all Idumea”)",
+          "second_temple_bridge": "From the 1st–2nd century onward, Jewish Targums, Midrash, and Talmud systematically used “Edom / Esau” as the prophetic code name for Rome (and later anti-Jewish imperial Christendom) based on Esau’s sword (Gen 27:40) and Obadiah 1:4’s eagle.",
+          "nt_key": "Romans 9:10–13; Hebrews 12:16; Obadiah 1:1–15; Isaiah 34:5–6",
+          "note": "Why does an entire oracle against Edom interrupt Ezekiel’s restoration chapters between ch. 34 (David the One Shepherd) and chs. 36–37 (Israel’s cleansing and resurrection)? Because Esau/Edom represents the bitter brother-power that rejoices when Jacob is disciplined! While geographically rooted in Mount Seir/Bozrah (Isa 63:1), both Israel’s prophets (Isa 34:5–8) and Second Temple/rabbinic tradition recognized Edom as the archetype of hostile brother-nations—especially Rome—who despise Israel’s election (held carefully per the 80% Rule: literal Mount Seir anchors the text, while imperial/anti-Zionist Edom functions as a potent typological echo).",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek35_edom_vs_israel_table"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "and say to it, Thus saith the Lord God; Behold, I am against thee, O mount Seir, and I will stretch out my hand against thee, and will make thee a waste, and thou shalt be made desolate.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And I will cause desolation in thy cities, and thou shalt be desolate, and thou shalt know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Because thou hast been a perpetual enemy, and hast laid wait craftily for the house of Israel, with the hand of enemies with a sword, in the time of injustice, at the last:",
+      "highlights": [
+        {
+          "phrase": "Because thou hast been a perpetual enemy, and hast laid wait craftily for the house of Israel, with the hand of enemies with a sword, in the time of injustice, at the last:",
+          "type": "typology_clock",
+          "preview": "בְּעֵת עֲוֺן קֵץ (“time of the iniquity of THE END”) → Exact Ezekiel 21:25, 29 final-judgment phrase; Edom hands Judah over during God’s chastisement",
+          "hebrew": "אֵיבַת עוֹלָם ... בְּעֵת אֵידָם בְּעֵת עֲוֺן קֵץ (eivat olam — “perpetual enmity ... in the time of their calamity, in the time of final iniquity”)",
+          "lxx_greek": "διὰ τὸ γενέσθαι σε ἐχθρὰν αἰωνίαν ... ἐν καιρῷ ἀδικίας ἐπ᾽ ἐσχάτῳ (“Because you have been a perpetual enemy ... in the season of final iniquity”)",
+          "nt_key": "Ezekiel 21:25, 29; Obadiah 1:10–14; Zechariah 1:15; Romans 11:18–21",
+          "note": "Look at the exact verbal link to Ezekiel 21:25, 29 (the triple-overturn oracle!): בְּעֵת עֲוֺן קֵץ (“in the time of the iniquity of the end,” LXX ἐν καιρῷ ἀδικίας ἐπ᾽ ἐσχάτῳ). Even when God Himself disciplines unbelieving Judah, God prosecutes any brother-nation that piles on with “perpetual hatred” (אֵיבַת עוֹלָם, stretching back to Gen 27:41) and delivers scattered Jews to the sword—the exact opposite of Joseph weeping over his brothers (Gen 45:15) and Paul’s warning in Romans 11:18!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek35_edom_vs_israel_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "time of injustice",
+          "greek": "καιρῷ ἀδικίας",
+          "tag": "Greek Nuance",
+          "tip": "Matches Ezek 21:25/30 ('season of iniquity') — ties Edom's ambush directly to Israel's final judgment."
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Therefore, as I live, saith the Lord God, verily thou hast sinned even to blood, therefore blood shall pursue thee.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And I will make mount Seir a waste, and desolate, and I will destroy from off it men and cattle:",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "and I will fill thy hills and thy valleys with slain men, and in all thy plains there shall fall in thee men slain with the sword.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "I will make thee a perpetual desolation, and thy cities shall not be inhabited any more: and thou shalt know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Because thou saidst, The two nations and the two countries shall be mine, and I shall inherit them; whereas the Lord is there:",
+      "highlights": [
+        {
+          "phrase": "Because thou saidst, The two nations and the two countries shall be mine, and I shall inherit them; whereas the Lord is there:",
+          "type": "legal_covenant",
+          "preview": "THE ANTI-SUPERSESSIONIST INDICTMENT → Edom claims BOTH Israel & Judah’s inheritance as vacated and transferred to itself—ignoring “Yahweh was there” (Ezek 48:35)!",
+          "hebrew": "אֶת־שְׁנֵי הַגּוֹיִם וְאֶת־שְׁתֵּי הָאֲרָצוֹת לִי תִהְיֶינָה ... וַיהוָה שָׁם הָיָה (va-YHWH sham hayah — “These two nations and these two lands shall be mine ... though YHWH was there!”)",
+          "lxx_greek": "Τὰ δύο ἔθνη καὶ αἱ δύο χῶραι ἐμαὶ ἔσονται, καὶ κληρονομήσω αὐτάς· καὶ κύριος ἐκεῖ ἐστιν (“The two nations and the two countries shall be mine, and I shall inherit them—yet the Lord is there”)",
+          "nt_key": "Romans 11:1–2, 18–29; Ephesians 2:12, 19; Ezekiel 37:16–22; Ezekiel 48:35 (YHWH-Shammah)",
+          "note": "Read Ezekiel 35:10 through Anchor A (Non-Supersessionism): Edom looks at exiled northern Israel and fallen southern Judah (“these TWO nations and TWO countries,” anticipating Ezek 37’s Two Sticks!) and declares their inheritance forfeit: “They will be MINE, and WE will inherit (κληρονομήσω) them!” That is the exact spiritual DNA of Replacement Theology and anti-Zionist dispossession—refuted in four devastating Hebrew words: וַיהוָה שָׁם הָיָה (“whereas Yahweh WAS THERE,” anticipating the city’s eternal name YHWH-Shammah in Ezek 48:35!).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek35_edom_vs_israel_table"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "therefore, [as] I live, saith the Lord, I will even deal with thee according to thine enmity, and I will be made known to thee when I shall judge thee:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and thou shalt know that I am the Lord. I have heard the voice of thy blasphemies, whereas thou hast said, The desert mountains of Israel are given to us for food;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and thou hast spoken swelling words against me with thy mouth: I have heard [them].",
+      "highlights": [
+        {
+          "phrase": "and thou hast spoken swelling words against me with thy mouth: I have heard [them].",
+          "type": "lxx_bridge",
+          "preview": "LXX ἐμεγαλορρημονήσατε (“boasted arrogantly”) → Arrogant boasting over Israel’s desolate land is legally prosecuted as blasphemy against Yahweh Himself (Dan 7:8; Rev 13:5)",
+          "hebrew": "וַתַּגְדִּילוּ עָלַי בְּפִיכֶם (va-tagdilu alai be-fikhem — “And you have magnified yourselves against Me with your mouth”)",
+          "lxx_greek": "καὶ ἐμεγαλορρημονήσατε ἐπ᾽ ἐμὲ τῷ στόματι ὑμῶν (emegalorrhēmonēsate — “And you have spoken great boastful words against Me with your mouth”)",
+          "nt_key": "Daniel 7:8, 20; Revelation 13:5–6; Zechariah 2:8 (“touches the apple of His eye”); Romans 11:18",
+          "note": "Edom thought it was only mocking Israel’s empty mountains (“they are laid desolate, given to us to devour,” v. 12); Yahweh’s courtroom reveals they were magnifying their mouth AGAINST GOD HIMSELF! LXX uses the dramatic compound verb ἐμεγαλορρημονήσατε (“spoke boastful/great things”), linking Edom’s arrogance directly to the Beast’s boastful mouth in Daniel 7:8, 20 and Revelation 13:5.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Thus saith the Lord; When all the earth is rejoicing, I will make thee desert.",
+      "highlights": [
+        {
+          "phrase": "When all the earth is rejoicing, I will make thee desert.",
+          "type": "typology_clock",
+          "preview": "Millennial Inversion → As the whole earth enters Kingdom joy (Ezek 36–37), hostile Edom receives exact mirror-desolation (v. 15; Obad 1:15; Isa 34:8–10)",
+          "hebrew": "כִּשְׂמֹחַ כָּל־הָאָרֶץ שְׁמָמָה אֶעֱשֶׂה־לָּךְ (ki-smoach kol-ha-arets — “While the whole earth rejoices, I will make you a desolation”)",
+          "lxx_greek": "Ἐν τῇ εὐφροσύνῃ πάσης τῆς γῆς ἔρημον ποιήσω σε (“When all the earth rejoices, I will make you desolate”)",
+          "nt_key": "Isaiah 34:5–10; Obadiah 1:15–18; Malachi 1:3–4; Revelation 19:1–3",
+          "note": "Ezekiel 35 ends with razor-sharp lex talionis symmetry: because Edom rejoiced over Israel’s desolation (v. 15), Edom will be made a perpetual desolation at the exact moment “the whole earth rejoices” in the Messianic Kingdom—setting up the immediate dramatic contrast of Ezekiel 36:1, where the prophet turns straight from Mount Seir to bless the Mountains of Israel!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezek35_edom_vs_israel_table"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Thou shalt be desert, O mount Seir, and all Idumea; and it shall be utterly consumed: and thou shalt know that I am the Lord their God.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 35,
+  "lxx_structural_note": "Ezekiel 35 forms a deliberate structural diptych with Ezekiel 36: Mount Seir / Edom (ch. 35, LXX Ιδουμαία) stands as the exact negative foil to the Mountains of Israel (ch. 36). Notice v. 13 LXX using ἐμεγαλορρημονήσατε (“you spoke arrogant/boastful things against Me”), echoing the arrogant mouth of Daniel 7:8, 20 and Revelation 13:5, and v. 5’s exact Ezekiel 21:25, 29 phrase “in the time of final iniquity” (ἐν καιρῷ ἀδικίας ἐπ᾽ ἐσχάτῳ).",
+  "exhibits": [
+    {
+      "id": "ezek35_edom_vs_israel_table",
+      "type": "table",
+      "title": "Ezekiel 35 vs. Ezekiel 36: The Two-Mountain Contrast",
+      "subtitle": "How Ezekiel pairs Edom’s supersessionist seizure of the land directly against God’s irrevocable restoration of Israel.",
+      "verses": [
+        2,
+        5,
+        10,
+        14
+      ],
+      "columns": [
+        "Theme",
+        "Mount Seir / Edom (Ezekiel 35)",
+        "Mountains of Israel (Ezekiel 36)"
+      ],
+      "rows": [
+        [
+          "Attitude toward Jacob’s exile",
+          "Perpetual hostility; gloating & handing refugees to the sword (35:5, 15)",
+          "Nations bear their own shame for mocking desolate Zion (36:6–7)"
+        ],
+        [
+          "Claim to the Two Houses",
+          "“These two nations & two countries will be MINE” (35:10 — Replacement boast)",
+          "“All the house of Israel, even ALL of it” inhabits the mountains again (36:10)"
+        ],
+        [
+          "Yahweh’s Presence",
+          "Ignored that “Yahweh was there” (35:10 → Ezek 48:35)",
+          "“Behold, I am FOR you, and I will turn to you” (36:9)"
+        ],
+        [
+          "Final Outcome",
+          "Perpetual desolation when the whole earth rejoices (35:9, 14)",
+          "Ruined land transformed “like the Garden of Eden” (36:35)"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "book": "Daniel",
+  "chapter": 4,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Nebuchadnezzar’s royal proclamation of his humbling: decreed by the heavenly Council of Watchers (עִיר), great Babylon’s ruler is stripped of his human mind and transformed into a literal beast for ‘seven times’ (ἑπτὰ καιροί)—establishing Anchor E’s 7-Year Outer Frame of Gentile beast-dominion until the heavens rule.",
+  "anchors": [
+    "nested_clocks",
+    "jeremiah_28_blueprint"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "King Nabuchodonosor to all nations, tribes, and tongues, who dwell in all the earth; Peace be multiplied to you.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "It seemed good to me to declare to you the signs and wonders which the most high God has wrought with me,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "how great and mighty [they are]: his kingdom is an everlasting kingdom, and his power to all generations.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "I Nabuchodonosor was thriving in my house, and prospering.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "I saw a vision, and it terrified me, and I was troubled on my bed, and the visions of my head troubled me.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And I made a decree to bring in before me all the wise men of Babylon, that they might make known to me the interpretation of the dream.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "So the enchanters, magicians, soothsayers, [and] Chaldeans came in: and I told the dream before them; but they did not make known to me the interpretation thereof;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "until Daniel came, whose name is Baltasar, according to the name of my God, who has within him the Holy Spirit of God; to whom I said,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "O Baltasar, chief of the enchanters, of whom I know that the Holy Spirit of God is in thee, and no mystery is too hard for thee, hear the vision of my dream which I had, and tell me the interpretation of it.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "I had a vision upon my bed; and behold a tree in the midst of the earth, and its height was great.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "The tree grew large and strong, and its height reached to the sky, and its extent to the extremity of the whole earth:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "its leaves were fair, and its fruit abundant, and in it was meat for all; and under it the wild beasts of the field took shelter, and the birds of the sky lodged in the branches of it, and all flesh was fed of it.",
+      "highlights": [
+        {
+          "phrase": "the birds of the sky lodged in the branches of it",
+          "type": "lxx_bridge",
+          "preview": "ἐν τοῖς κλάδοις αὐτοῦ κατεσκήνουν τὰ ὄρνεα τοῦ οὐρανοῦ → Lifted directly by Jesus in the Mustard Seed Parable (Matt 13:32)",
+          "hebrew": "Aramaic: וּבְעַנְפוֹהִי יְדוּרָן צִפְּרֵי שְׁמַיָּא (tzipperei shemayya — “and in its branches the birds of the sky dwelt”)",
+          "lxx_greek": "καὶ ἐν τοῖς κλάδοις αὐτοῦ κατεσκήνουν τὰ ὄρνεα τοῦ οὐρανοῦ (Theodotion — “and in its branches the birds of heaven nested”)",
+          "nt_key": "Matthew 13:32; Mark 4:32; Luke 13:19",
+          "note": "Jesus borrows this exact imperial-tree image from Daniel 4:12 (and Ezek 17:23) when describing the Kingdom of Heaven starting as a tiny mustard seed yet outgrowing Babylon’s world-tree so the birds of the air nest in its branches—subverting worldly empire from below.",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "I beheld in the night vision upon my bed, and, behold, a watcher and an holy one came down from heaven, and cried aloud, and thus he said,",
+      "highlights": [
+        {
+          "phrase": "a watcher and an holy one came down from heaven",
+          "type": "second_temple",
+          "preview": "עִיר וְקַדִּישׁ (Watcher & Holy One) → Direct biblical anchor for 1 Enoch’s Watchers (Ἐγρήγοροι) & Divine Council decree (v. 17)",
+          "hebrew": "Aramaic: עִיר וְקַדִּישׁ מִן־שְׁמַיָּא נָחִת (ir ve-qaddish — “a Watcher and a Holy One came down from heaven”)",
+          "lxx_greek": "ιρ καὶ ἅγιος ἀπ᾽ οὐρανοῦ κατέβη · OG: ἄγγελος (Theodotion: “an Ir [Watcher] and a Holy One came down from heaven” · OG: “an angel”)",
+          "second_temple_bridge": "1 Enoch 1:5; 10:7; 12:2–4 (uses Ἐγρήγοροι / ‘Watchers’ for both loyal heavenly council members and the rebel angels who descended in Gen 6)",
+          "nt_key": "Deuteronomy 32:8; Job 38:7; 1 Timothy 5:21",
+          "note": "Aramaic ‘ir (‘Watcher / Sleepless One’) reveals heavenly governance operating as a formal judicial council (v. 17: ‘by the decree of the Watchers’) that issues binding verdicts over earthly empires—matching the Divine Council framework of Deuteronomy 32:8 and Job 38:7.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "watcher",
+          "greek": "εἴρ",
+          "tag": "Greek Nuance",
+          "tip": "Aramaic ir ('wakeful angelic watcher') transliterated directly into Greek — central to 1 Enoch."
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Cut down the tree, and pluck off its branches, and shake off its leaves, and scatter its fruit: let the wild beasts be removed from under it, and the birds from its branches.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Only leave the stump of its roots in the earth, and [bind it] with an iron and brass band; and it shall lie in the grass that is without and in the dew of heaven, and its portion [shall be] with the wild beasts in the grass of the field.",
+      "highlights": [
+        {
+          "phrase": "leave the stump of its roots in the earth, and [bind it] with an iron and brass band",
+          "type": "typology_clock",
+          "preview": "Stump banded in Iron & Bronze → Signals the root of Babylon survives underground through Greece (bronze) & Rome (iron) to revive (Rev 17:8)",
+          "hebrew": "Aramaic: בְּרַם עִקַּר שָׁרְשׁוֹהִי בְּאַרְעָא שְׁבֻקוּ וּבֶאֱסוּר דִּי־פַרְזֶל וּנְחָשׁ (“Yet leave the stump of its roots in the earth, with a band of iron and bronze”)",
+          "lxx_greek": "πλὴν τὴν φυὴν τῶν ῥιζῶν αὐτοῦ ἐν τῇ γῇ ἄφετε καὶ ἐν δεσμῷ σιδηρῷ καὶ χαλκῷ (“Nevertheless leave the stump of its roots in the earth, and in a band of iron and brass”)",
+          "nt_key": "Revelation 17:8; Jeremiah 28:14; Daniel 9:26",
+          "note": "The felled world-tree is NOT uprooted—its root-stump stays banded in iron and bronze (the exact metals of Daniel 2’s 3rd and 4th world empires, Greece and Rome). Typologically, Babylon’s imperial root survives underground through subsequent empires until it resurfaces in the end-time Beast.",
+          "confidence": "strong_echo",
+          "clock": "outer_7",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "His heart shall be changed from that of man, and the heart of a wild beast shall be given to him; and seven times shall pass over him.",
+      "highlights": [
+        {
+          "phrase": "His heart shall be changed from that of man, and the heart of a wild beast shall be given to him; and seven times shall pass over him.",
+          "type": "typology_clock",
+          "preview": "שִׁבְעָה עִדָּנִין / ἑπτὰ καιροί → Anchor E’s 7-Year Outer Frame: proud world empire becomes a literal Beast for 7 appointed times",
+          "hebrew": "Aramaic: וּלְבַב חֵיוָה יִתְיְהִב לֵהּ וְשִׁבְעָה עִדָּנִין יַחְלְפוּן עֲלוֹהִי (shiv’ah iddanin — “and let a beast’s heart be given to him, and let seven times pass over him”)",
+          "lxx_greek": "καὶ καρδία θηρίου δοθήσεται αὐτῷ, καὶ ἑπτὰ καιροὶ ἀλλαγήσονται ἐπ᾽ αὐτόν (hepta kairoi — “and a beast’s heart shall be given to him, and seven seasons/times shall pass over him”)",
+          "nt_key": "Revelation 13:1–5; Daniel 9:27; Ezekiel 39:9",
+          "note": "Directly establishes Anchor E’s 7-Year Outer Frame: imperial hubris loses human rationality and is handed the heart of a beast (θηρίον) for ‘seven times’ (ἑπτὰ καιροί—seven years, cf. Dan 7:25’s 3.5 ‘times’ = half of seven) until it acknowledges that ‘the heavens do rule’ (v. 26).",
+          "confidence": "strong_echo",
+          "clock": "outer_7",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "The matter is by the decree of the watcher, and the demand is a word of the holy ones; that the living may know that the Lord is most high [over] the kingdom of men, and he will give it to whomsoever he shall please, and will set up over it that which is set at nought of men.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "This is the vision which I king Nabuchodonosor saw: and do thou, Baltasar, declare the interpretation, for none of the wise men of my kingdom are able to shew me the interpretation of it: but thou, Daniel, art able; for the Holy Spirit of God is in thee.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Then Daniel, whose name is Baltasar, was amazed about one hour, and his thoughts troubled him. And Baltasar answered and said, [My] lord, let the dream be to them that hate thee, and the interpretation of it to thine enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "The tree which thou sawest, that grew large and strong, whose height reached to the sky and its extent to all the earth;",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "and whose leaves were flourishing, and its fruit abundant, (and it was meat for all; under it the wild beasts lodged, and the birds of the sky took shelter in its branches:)",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "is thyself, O king; for thou art grown great and powerful, and thy greatness has increased and reached to heaven, and thy dominion to the ends of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And whereas the king saw a watcher and a holy one coming down from heaven, and he said, Strip the tree, and destroy it; only leave the stump of its roots in the ground, and [bind it] with a band of iron and brass; and it shall lie in the grass that is without, and in the dew of heaven, and its portion shall be with wild beasts, until seven times have passed over it;",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "this is the interpretation of it, O king, and it is a decree of the Most High, which has come upon my lord the king.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And they shall drive thee forth from men, and thy dwelling shall be with wild beasts, and they shall feed thee with grass as an ox, and thou shalt have thy lodging under the dew of heaven, and seven times shall pass over thee, until thou know that the Most High is Lord of the kingdom of men, and will give it to whom he shall please.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And whereas they said, Leave the stumps of the roots of the tree; thy kingdom abides [sure] to thee from the time that thou shalt know the power of the heavens.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Therefore, O king, let my counsel please thee, and atone for thy sins by alms, and [thine] iniquities by compassion on the poor: it may be God will be long-suffering to thy trespasses.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "All these things came upon king Nabuchodonosor.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "After a twelvemonth, as he walked in his palace in Babylon,",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "the king answered and said, Is not this great Babylon, which I have built for a royal residence, by the might of my power, for the honour of my glory?",
+      "highlights": [
+        {
+          "phrase": "Is not this great Babylon, which I have built for a royal residence",
+          "type": "lxx_bridge",
+          "preview": "Βαβυλὼν ἡ μεγάλη → Exact Greek title ‘Babylon the Great’ lifted verbatim into Revelation 14:8; 17:5; 18:2",
+          "hebrew": "Aramaic: הֲלָא דָא־הִיא בָּבֶל רַבְּתָא (Bavel rabbeta — “Is this not Babylon the Great?”)",
+          "lxx_greek": "Οὐχ αὕτη ἐστὶν Βαβυλὼν ἡ μεγάλη, ἣν ἐγὼ ᾠκοδόμησα (Babylōn hē megalē — “Is not this Babylon the Great, which I have built?”)",
+          "nt_key": "Revelation 14:8; Revelation 17:5; Revelation 18:2",
+          "note": "Daniel 4:30 is the sole Old Testament source of the exact phrase ‘Babylon the Great’ (Βαβυλὼν ἡ μεγάλη). John lifts this title verbatim throughout Revelation 14–18 to frame the final self-exalting world system that falls in a single hour while boasting in its own glory.",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "While the word was yet in the king's mouth, there came a voice from heaven, [saying], To thee, king Nabuchodonosor, they say, The kingdom has departed from thee.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And they [shall] drive thee from men, and thy dwelling shall be with the wild beasts of the field, and they shall feed thee with grass as an ox: and seven times shall pass over thee, until thou know that the Most High is Lord of the kingdom of men, and he will give it to whomsoever he shall please.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "In the same hour the word was fulfilled upon Nabuchodonosor: and he was driven forth from men, and he ate grass as an ox, and his body was bathed with the dew of heaven, until his hairs were grown like lions' [hairs], and his nails as birds' [claws].",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And at the end of the time I Nabuchodonosor lifted up mine eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised him that lives for ever, and gave [him] glory; for his dominion is an everlasting dominion, and his kingdom [lasts] to all generations:",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "and all the inhabitants of the earth are reputed as nothing: and he does according to his will in the army of heaven, and among the inhabitants of the earth: and there is none who shall withstand his power, and say to him, What hast thou done?",
+      "highlights": [
+        {
+          "phrase": "there is none who shall withstand his power, and say to him, What hast thou done?",
+          "type": "lxx_bridge",
+          "preview": "Echoed directly by Paul in Romans 9:19–20 right before ‘vessels of mercy’ (Rom 9:23)!",
+          "hebrew": "Aramaic: וְלָא אִיתַי דִּי־יְמַחֵא בִידֵהּ וְיֵאמַר לֵהּ מָה עֲבַדְתְּ (“And there is none who can stay His hand or say to Him, ‘What have You done?’”)",
+          "lxx_greek": "καὶ οὐκ ἔστιν ὃς ἀντιποιήσεται τῇ χειρὶ αὐτοῦ καὶ ἐρεῖ αὐτῷ Τί ἐποίησας; (“And there is none who shall resist His hand and say to Him, ‘What have You done?’”)",
+          "nt_key": "Romans 9:20; Romans 9:23; Exodus 9:16",
+          "note": "After seven years of beast-humbling, the pagan emperor confesses absolute divine sovereignty—using the exact rhetorical challenge (‘Who can say to Him, What have you done?’) that Paul echoes in Romans 9:20 alongside Exodus 9:16 and Jeremiah 28:3’s clay vessels.",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 36,
+      "text": "At the same time my reason returned to me, and I came to the honour of my kingdom; and my [natural] form returned to me, and my princes, and my nobles, sought me, and I was established in my kingdom, and more abundant majesty was added to me.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Now therefore I Nabuchodonosor praise and greatly exalt and glorify the King of heaven; for all his works are true, and his paths are judgment: and all that walk in pride he is able to abase.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 4,
+  "lxx_structural_note": "Daniel 4 is preserved in Aramaic (MT) and two distinct Greek witnesses—Old Greek (OG) and Theodotion (which became the standard church LXX text). Notably, Theodotion transliterates Aramaic עִיר (‘Watcher’) directly as ιρ in v. 13 and supplies Jesus’ exact Mustard Seed phrase (κατασκηνοῦν ἐν τοῖς κλάδοις αὐτοῦ, v. 12) and Revelation’s title Βαβυλὼν ἡ μεγάλη (v. 30)."
+}

@@ -1,0 +1,260 @@
+{
+  "book": "Genesis",
+  "chapter": 8,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Cosmic Re-Creation & Tabernacle Unveiling: God’s Spirit/wind (רוּחַ / πνεῦμα) sweeps the waters in a deliberate replay of Genesis 1, the Ark rests on Ararat on the 7th month 17th day (MT; 27th in LXX = exact 1-year symmetry), Noah “unveils” (ἀπεκάλυψεν) the Tabernacle-like covering (מִכְסֵה) on Month 1 Day 1, and his altar ascends as the exact fragrant aroma (ὀσμὴν εὐωδίας) Paul lifts for the Cross (Eph 5:2).",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And God remembered Noe, and all the wild beasts, and all the cattle, and all the birds, and all the reptiles that creep, as many as were with him in the ark, and God brought a wind upon the earth, and the water stayed.",
+      "highlights": [
+        {
+          "phrase": "And God remembered Noe, and all the wild beasts, and all the cattle, and all the birds, and all the reptiles that creep, as many as were with him in the ark, and God brought a wind upon the earth, and the water stayed.",
+          "type": "typology_clock",
+          "preview": "רוּחַ / πνεῦμα over the waters → Deliberate Genesis 1:2 New-Creation replay at the exact hinge of the Flood chiasm",
+          "hebrew": "וַיִּזְכֹּר אֱלֹהִים אֶת־נֹחַ ... וַיַּעֲבֵר אֱלֹהִים רוּחַ עַל־הָאָרֶץ (va-yizkor ... ruach — “And God remembered Noah ... and God caused a wind/Spirit to pass over the earth”)",
+          "lxx_greek": "Καὶ ἐμνήσθη ὁ θεὸς τοῦ Νωε ... καὶ ἐπήγαγεν ὁ θεὸς πνεῦμα ἐπὶ τὴν γῆν (pneuma epi tēn gēn — “And God remembered Noah ... and God brought a wind/Spirit upon the earth”)",
+          "nt_key": "Genesis 1:2; Exodus 2:24; 1 Peter 3:20–21; 2 Peter 3:5–13",
+          "note": "“God remembered” (זָכַר / ἐμνήσθη) is Scripture’s covenant-intervention hinge (Ex 2:24; Luke 1:72) standing at the exact literary center of the Flood narrative. From this verse onward, Genesis 8–9 deliberately replays Genesis 1 in sequence: God’s Spirit/wind (רוּחַ / πνεῦμα) sweeps the deep (8:1 ↔ 1:2), dry land and mountains emerge (8:5, 13 ↔ 1:9), living creatures go forth to multiply (8:17 ↔ 1:22), and humanity receives the renewed creation mandate (9:1 ↔ 1:28)—the blueprint behind Peter’s baptismal rebirth (1 Pet 3:20–21) and New Earth (2 Pet 3:13).",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen8_recreation_clock"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And the fountains of the deep were closed up, and the flood-gates of heaven, and the rain from heaven was withheld.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the water subsided, and went off the earth, and after an hundred and fifty days the water was diminished, and the ark rested in the seventh month, on the twenty-seventh day of the month, on the mountains of Ararat.",
+      "highlights": [
+        {
+          "phrase": "and the ark rested in the seventh month, on the twenty-seventh day of the month, on the mountains of Ararat.",
+          "type": "typology_clock",
+          "preview": "MT Month 7 Day 17 (Nisan 17 Resurrection echo!) vs. LXX Month 7 Day 27 (exact 150-day & 1-yr symmetry)",
+          "hebrew": "וַתָּנַח הַתֵּבָה בַּחֹדֶשׁ הַשְּׁבִיעִי בְּשִׁבְעָה־עָשָׂר יוֹם (va-tanach — “And the ark rested in the seventh month, on the 17th day”; pun on Noach)",
+          "lxx_greek": "καὶ ἐκάθισεν ἡ κιβωτὸς ἐν μηνὶ τῷ ἑβδόμῳ, ἑβδόμῃ καὶ εἰκάδι τοῦ μηνός (“And the ark settled in the seventh month, on the 27th day of the month” — LXX reads 27th)",
+          "nt_key": "Exodus 12:2; Leviticus 23:5–11; 1 Corinthians 15:20",
+          "note": "Two interlocking calendar insights: (1) Watch MT vs. LXX precision—MT runs Month 2 Day 17 → Month 7 Day 17 (150 days = five 30-day months) → Month 2 Day 27 (365-day solar year), whereas LXX runs Month 2 Day 27 (7:11) → Month 7 Day 27 (8:4, same 150 days) → Month 2 Day 27 (8:14 = exact 1-year anniversary). (2) In MT, once God resets Israel’s calendar at the Exodus so the 7th civil month (Aviv/Nisan) becomes the 1st religious month (Ex 12:2), Passover falls on the 14th and Christ’s Firstfruits Resurrection falls three days later on the 17th—matching the exact day Noah’s Ark “rested” (וַתָּנַח, punning on Noach) on Mount Ararat! Held as a strong typological echo given the LXX 27th variant.",
+          "confidence": "strong_echo",
+          "clock": "moedim",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen8_recreation_clock"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "twenty-seventh day",
+          "greek": "ἑβδόμῃ καὶ εἰκάδι",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX reads day 27 (making the Flood one exact solar year, 2/27–2/27) and joins this clause to v. 3; MT reads day 17 in v. 4."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the water continued to decrease until the tenth month.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And in the tenth month, on the first day of the month, the heads of the mountains were seen.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And it came to pass after forty days Noe opened the window of the ark which he had made.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he sent forth a raven; and it went forth and returned not until the water was dried from off the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And he sent a dove after it to see if the water had ceased from off the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the dove not having found rest for her feet, returned to him into the ark, because the water was on all the face of the earth, and he stretched out his hand and took her, and brought her to himself into the ark.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And having waited yet seven other days, he again sent forth the dove from the ark.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the dove returned to him in the evening, and had a leaf of olive, a sprig in her mouth; and Noe knew that the water had ceased from off the earth.",
+      "highlights": [
+        {
+          "phrase": "And the dove returned to him in the evening, and had a leaf of olive, a sprig in her mouth;",
+          "type": "typology_clock",
+          "preview": "περιστερά (Dove over waters → Matt 3:16) + ἐλαία (Olive tree of Israel → Rom 11:17; Zech 4; Rev 11:4)",
+          "hebrew": "וְהִנֵּה עֲלֵה־זַיִת טָרָף בְּפִיהָ (aleh-zayit taraf — “and behold, a freshly plucked olive leaf was in her beak”)",
+          "lxx_greek": "ἡ περιστερὰ ... καὶ εἶχεν φύλλον ἐλαίας κάρφος ἐν τῷ στόματι αὐτῆς (peristera; phyllon elaias — “the dove ... had an olive leaf, a twig, in her mouth”)",
+          "nt_key": "Matthew 3:16; Romans 11:17, 24; Zechariah 4:11–14; Revelation 11:4",
+          "note": "At the dawn of the washed earth, two enduring biblical emblems converge: the dove (περιστερά) returning over the floodwaters foreshadows the Holy Spirit descending as a dove when Jesus rises out of the baptismal waters of the Jordan to launch New Creation (Matt 3:16), while the olive (זַיִת / ἐλαία)—the very first living shoot brought back to Noah—becomes Scripture’s defining symbol of Israel’s anointed covenant root (Jer 11:16; Zech 4:11–14; Rom 11:17–24; Rev 11:4). Notice also Noah’s repeated 7-day waiting cycles (vv. 10, 12).",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen8_recreation_clock"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And having waited yet seven other days, he again sent forth the dove, and she did not return to him again any more.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And it came to pass in the six hundred and first year of the life of Noe, in the first month, on the first day of the month, the water subsided from off the earth, and Noe opened the covering of the ark which he had made, and he saw that the water had subsided from the face of the earth.",
+      "highlights": [
+        {
+          "phrase": "in the six hundred and first year of the life of Noe, in the first month, on the first day of the month, the water subsided from off the earth, and Noe opened the covering of the ark",
+          "type": "typology_clock",
+          "preview": "Month 1 Day 1 + מִכְסֵה (Tabernacle covering, Ex 40:2, 17!) + LXX ἀπεκάλυψεν (“unveiled / apocalypse”)",
+          "hebrew": "בָּרִאשׁוֹן בְּאֶחָד לַחֹדֶשׁ ... וַיָּסַר נֹחַ אֶת־מִכְסֵה הַתֵּבָה (mikseh — “in the first month, on the first of the month ... Noah removed the covering of the ark”; exclusive Tabernacle term)",
+          "lxx_greek": "τοῦ πρώτου μηνός, μιᾷ τοῦ μηνός ... καὶ ἀπεκάλυψεν Νωε τὴν στέγην τῆς κιβωτοῦ (apekalypsen — “in the first month, on the first of the month ... Noah uncovered/unveiled the roof of the ark”)",
+          "nt_key": "Exodus 40:2, 17; Exodus 26:14; Revelation 1:1 (Ἀποκάλυψις)",
+          "note": "An astonishing sanctuary lock: (1) The exact calendar date—Month 1, Day 1 (New Year’s Day)—is the identical date Moses erects the Tabernacle in Exodus 40:2, 17! (2) Hebrew מִכְסֵה (mikseh, “covering”) occurs everywhere else in the Torah exclusively for the leather outer covering of the Tabernacle (Ex 26:14; 36:19; Num 4:8–12). (3) The LXX translates Noah removing that covering with ἀπεκάλυψεν—the exact verb root of Ἀποκάλυψις (“Revelation / Unveiling”)! On New Year’s Day, Noah literally unveils the sanctuary-ark onto a cleansed world.",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen8_recreation_clock"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And in the second month the earth was dried, on the twenty-seventh day of the month.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the Lord God spoke to Noe, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Come out from the ark, thou and thy wife and thy sons, and thy sons' wives with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And all the wild beasts as many as are with thee, and all flesh both of birds and beasts, and every reptile moving upon the earth, bring forth with thee: and increase ye and multiply upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Noe came forth, and his wife and his sons, and his sons' wives with him.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And all the wild beasts and all the cattle and every bird, and every reptile creeping upon the earth after their kind, came forth out of the ark.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Noe built an altar to the Lord, and took of all clean beasts, and of all clean birds, and offered a whole burnt-offering upon the altar.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the Lord God smelled a smell of sweetness, and the Lord God having considered, said, I will not any more curse the earth, because of the works of men, because the imagination of man is intently bent upon evil things from his youth, I will not therefore any more smite all living flesh as I have done.",
+      "highlights": [
+        {
+          "phrase": "And the Lord God smelled a smell of sweetness, and the Lord God having considered, said, I will not any more curse the earth, because of the works of men",
+          "type": "lxx_bridge",
+          "preview": "רֵיחַ הַנִּיחֹחַ (pun on Noach!) / LXX ὀσμὴν εὐωδίας → Lifted VERBATIM by Paul to define Christ’s Cross (Eph 5:2)",
+          "hebrew": "וַיָּרַח יְהוָה אֶת־רֵיחַ הַנִּיחֹחַ (reiach ha-nichoach — “And YHWH smelled the soothing/resting aroma”)",
+          "lxx_greek": "καὶ ὠσφράνθη κύριος ὁ θεὸς ὀσμὴν εὐωδίας (osmēn euōdias — “And the Lord God smelled a savor of sweet fragrance”)",
+          "nt_key": "Ephesians 5:2 (εἰς ὀσμὴν εὐωδίας); Leviticus 1:9, 13; 2 Corinthians 2:15; Philippians 4:18",
+          "note": "Verse 20 introduces the very first explicit altar (מִזְבֵּחַ) and whole burnt offerings (עֹלֹת) in Scripture, immediately rising as a “soothing/resting aroma” (רֵיחַ הַנִּיחֹחַ—directly punning on Noah’s name!) that lifts the Adamic ground-curse (cf. 5:29). The LXX translates this phrase ὀσμὴν εὐωδίας (“fragrant aroma”), which Paul lifts word-for-word in Ephesians 5:2 to decode the Cross: “Christ loved us and gave himself up for us, a fragrant offering and sacrifice to God (εἰς ὀσμὴν εὐωδίας).”",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "All the days of the earth, seed and harvest, cold and heat, summer and spring, shall not cease by day or night.",
+      "highlights": [
+        {
+          "phrase": "All the days of the earth, seed and harvest, cold and heat, summer and spring, shall not cease by day or night.",
+          "type": "legal_covenant",
+          "preview": "Covenant with Day & Night → Cited by Jeremiah 33:20–26 as God’s unbreakable guarantee of Israel’s permanence (Anchor A)",
+          "hebrew": "עֹד כָּל־יְמֵי הָאָרֶץ זֶרַע וְקָצִיר ... וְיוֹם וָלַיְלָה לֹא יִשְׁבֹּתוּ (od kol-yemei ha-arets — “While the earth remains, seedtime and harvest ... and day and night shall not cease”)",
+          "lxx_greek": "πάσας τὰς ἡμέρας τῆς γῆς σπέρμα καὶ θερισμός ... οὐ καταπαύσουσιν (ou katapausousin — “All the days of the earth, seedtime and harvest ... shall not cease”)",
+          "nt_key": "Jeremiah 33:20–26; 2 Peter 3:5–13; Revelation 21:1",
+          "note": "Two legal pillars anchor here: (1) In Jeremiah 33:20–26, God cites His unbreakable covenant with day and night as the constitutional proof that Israel and David’s line can NEVER be replaced or discarded (Anchor A). (2) Notice the exact duration clause—“all the days of the [present] earth” (כָּל־יְמֵי הָאָרֶץ)—which guarantees cyclical stability throughout the present world order while remaining fully harmonized with Peter’s fiery transition into the New Heavens and New Earth (2 Pet 3:7, 10–13; Rev 21:1).",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 8,
+  "lxx_structural_note": "Genesis 8 showcases two remarkable LXX features: (1) Calendar precision—whereas MT puts the Flood’s start on Month 2 Day 17 (7:11), the Ararat landing on Month 7 Day 17 (8:4), and exit on Month 2 Day 27 (8:14 = 1 lunar year + 10 days = 365-day solar year), LXX aligns all three dates to the 27th (7:11 Month 2 Day 27 → 8:4 Month 7 Day 27 [150 days] → 8:14 Month 2 Day 27 = exactly 1 calendar year to the day!). (2) In v. 13, LXX renders Noah removing the Ark’s Tabernacle-covering (מִכְסֵה) with ἀπεκάλυψεν (root of Ἀποκάλυψις, “Unveiling/Revelation”).",
+  "exhibits": [
+    {
+      "id": "gen8_recreation_clock",
+      "type": "timeline",
+      "title": "Genesis 8: The Re-Creation & Tabernacle Unveiling Clock",
+      "subtitle": "How the second half of Noah’s 1-year deluge mirrors Genesis 1 and locks directly onto Israel’s Tabernacle calendar.",
+      "verses": [
+        1,
+        4,
+        11,
+        13,
+        14,
+        21
+      ],
+      "steps": [
+        {
+          "marker": "Midpoint · v. 1",
+          "title": "God Remembers & Sends רוּחַ / πνεῦμα",
+          "detail": "Mirrors Gen 1:2 verbatim as Spirit/wind sweeps the Abyss and halts the floodwaters.",
+          "verse": 1
+        },
+        {
+          "marker": "Mo 7, Day 17 (LXX 27) · v. 4",
+          "title": "Ark Rests (וַתָּנַח) on Mount Ararat",
+          "detail": "Exactly 150 days (five 30-day months) from Flood onset; MT Nisan 17 echoes Resurrection Firstfruits (Ex 12:2; 1 Cor 15:20).",
+          "verse": 4
+        },
+        {
+          "marker": "Two 7-Day Cycles · vv. 10–12",
+          "title": "Dove (περιστερά) Brings Olive Leaf (ἐλαία)",
+          "detail": "Unites the Spirit-dove over waters (Matt 3:16) with Israel’s olive emblem (Rom 11:17; Rev 11:4).",
+          "verse": 11
+        },
+        {
+          "marker": "Mo 1, Day 1 · v. 13",
+          "title": "Noah Unveils (ἀπεκάλυψεν) Tabernacle Covering (מִכְסֵה)",
+          "detail": "Identical New Year’s Day date Moses erects the Tabernacle (Ex 40:2, 17), using the exact Tabernacle-covering noun.",
+          "verse": 13
+        },
+        {
+          "marker": "Mo 2, Day 27 · v. 14",
+          "title": "1-Year Deluge Completes & Altar Aroma Rises (v. 21)",
+          "detail": "Exact 365-day solar year (MT) / exact 1-year anniversary (LXX); Noah’s ὀσμὴν εὐωδίας prefigures Christ’s sacrifice (Eph 5:2).",
+          "verse": 21
+        }
+      ]
+    }
+  ]
+}

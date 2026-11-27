@@ -1,0 +1,239 @@
+{
+  "book": "Ephesians",
+  "chapter": 2,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Paul’s constitutional blueprint of Gentile inclusion: rescued from the cosmic powers of the air (v. 2), Gentiles who were alienated from Israel’s commonwealth (πολιτεία, v. 12) and held only resident-alien status (πάροικοι) are naturalized through Christ our Peace into full fellow citizens (συμπολῖται, v. 19) and a living holy temple.",
+  "anchors": [
+    "politeia_commonwealth",
+    "jeremiah_28_blueprint",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And you hath he quickened, who were dead in trespasses and sins;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience:",
+      "highlights": [
+        {
+          "phrase": "according to the prince of the power of the air",
+          "type": "second_temple",
+          "preview": "τὸν ἄρχοντα τῆς ἐξουσίας τοῦ ἀέρος → Fallen cosmic rulers over the disinherited nations (Deut 32:8 DSS/LXX)",
+          "hebrew": "κατὰ τὸν ἄρχοντα τῆς ἐξουσίας τοῦ ἀέρος (Lit. “According to the ruler of the authority of the air”)",
+          "lxx_greek": "Deut 32:8 LXX / 4QDeutj: κατὰ ἀριθμὸν ἀγγέλων θεοῦ (“According to the number of the angels/sons of God” assigned over the Babel nations)",
+          "nt_key": "Deuteronomy 32:8; Colossians 2:15; Daniel 10:13",
+          "note": "Before Christ’s Cross disarmed the rebel territorial rulers (Col 2:15), the Gentile nations walked under the hostile ‘prince of the power of the air’—directly reflecting the cosmic disinheritance of Babel in Deuteronomy 32:8.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Among whom also we all had our conversation in times past in the lusts of our flesh, fulfilling the desires of the flesh and of the mind; and were by nature the children of wrath, even as others.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But God, who is rich in mercy, for his great love wherewith he loved us,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Even when we were dead in sins, hath quickened us together with Christ, (by grace ye are saved;)",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And hath raised us up together, and made us sit together in heavenly places in Christ Jesus:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "That in the ages to come he might shew the exceeding riches of his grace in his kindness toward us through Christ Jesus.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Not of works, lest any man should boast.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Wherefore remember, that ye being in time past Gentiles in the flesh, who are called Uncircumcision by that which is called the Circumcision in the flesh made by hands;",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "That at that time ye were without Christ, being aliens from the commonwealth of Israel, and strangers from the covenants of promise, having no hope, and without God in the world:",
+      "highlights": [
+        {
+          "phrase": "aliens from the commonwealth of Israel, and strangers from the covenants of promise",
+          "type": "legal_covenant",
+          "preview": "πολιτεία τοῦ Ἰσραήλ → Plato’s civic term ‘constitutional commonwealth’: the Church joins Israel’s existing politeia, never replaces it",
+          "hebrew": "ἀπηλλοτριωμένοι τῆς πολιτείας τοῦ Ἰσραὴλ καὶ ξένοι τῶν διαθηκῶν τῆς ἐπαγγελίας (Lit. “Alienated from the commonwealth/citizenship of Israel and strangers to the covenants of the promise”)",
+          "lxx_greek": "2 Macc 4:11; 8:17 LXX: πολιτεία (“Israel’s constitutional commonwealth, civic order, and covenant citizenship”)",
+          "nt_key": "Isaiah 26:2; Deuteronomy 32:21; Deuteronomy 32:43; Romans 11:11",
+          "note": "Anchor A’s cornerstone term: Paul deliberately uses πολιτεία (constitutional commonwealth/body politic) and plural διαθῆκαι (‘the covenants of the promise’). Gentiles were outsiders to an already-existing commonwealth—and in Christ (v. 13, 19) they are brought NEAR to it, utterly refuting replacement theology.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "eph2_politeia_table"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "But now in Christ Jesus ye who sometimes were far off are made nigh by the blood of Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For he is our peace, who hath made both one, and hath broken down the middle wall of partition between us;",
+      "highlights": [
+        {
+          "phrase": "For he is our peace, who hath made both one",
+          "type": "lxx_bridge",
+          "preview": "αὐτὸς γάρ ἐστιν ἡ εἰρήνη ἡμῶν → Unlocks Jeremiah 28:9’s Peace-Prophet (εἰς εἰρήνην) & Ezekiel 37:22–26’s One Nation / Covenant of Peace",
+          "hebrew": "αὐτὸς γάρ ἐστιν ἡ εἰρήνη ἡμῶν, ὁ ποιήσας τὰ ἀμφότερα ἕν (Lit. “For He Himself is our peace, who made both one”)",
+          "lxx_greek": "LXX Ezek 37:26: διαθήκην εἰρήνης · LXX Ps 101:19: λαὸς ὁ κτιζόμενος (“Covenant of peace” & “a people that shall be created” — cf. Jer 35:9)",
+          "nt_key": "Jeremiah 28:9; Ezekiel 37:22; Ezekiel 37:26; Psalm 102:18",
+          "note": "Paul weaves three major OT strands into one sentence: Christ embodies the Peace-Prophet (Jer 28:9), fulfills Ezekiel 37’s reunification of two separated houses into one under a ‘covenant of peace’ (Ezek 37:22, 26), and creates (v. 15, κτίσῃ) the newly created people promised in Psalm 102:18 (LXX λαὸς ὁ κτιζόμενος).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Having abolished in his flesh the enmity, even the law of commandments contained in ordinances; for to make in himself of twain one new man, so making peace;",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And that he might reconcile both unto God in one body by the cross, having slain the enmity thereby:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And came and preached peace to you which were afar off, and to them that were nigh.",
+      "highlights": [
+        {
+          "phrase": "And came and preached peace to you which were afar off, and to them that were nigh.",
+          "type": "lxx_bridge",
+          "preview": "εὐηγγελίσατο εἰρήνην → Echoes Isaiah 57:19 & Jeremiah 28:9 (‘the prophet who prophesies unto peace’)",
+          "hebrew": "καὶ ἐλθὼν εὐηγγελίσατο εἰρήνην ὑμῖν τοῖς μακρὰν καὶ εἰρήνην τοῖς ἐγγύς (Lit. “And having come, He proclaimed good news of peace to you who were far off and peace to those near”)",
+          "lxx_greek": "LXX Isa 57:19: εἰρήνην ἐπ᾽ εἰρήνην τοῖς μακρὰν καὶ τοῖς ἐγγὺς οὖσιν (“Peace upon peace to those far off and to those who are near”)",
+          "nt_key": "Jeremiah 28:9; Luke 24:36; Isaiah 26:12",
+          "note": "Combines Isaiah 57:19 (‘peace to the far and to the near’) with the true Peace-Prophet credential of Jeremiah 28:9—demonstrating that Christ’s peace reconciles both near (Israel) and far (Gentiles) to the Father (v. 18).",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "For through him we both have access by one Spirit unto the Father.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Now therefore ye are no more strangers and foreigners, but fellowcitizens with the saints, and of the household of God;",
+      "highlights": [
+        {
+          "phrase": "Now therefore ye are no more strangers and foreigners, but fellowcitizens with the saints",
+          "type": "legal_covenant",
+          "preview": "πάροικοι → συμπολῖται: From resident aliens without voting rights to naturalized fellow citizens of Israel’s commonwealth!",
+          "hebrew": "ἄρα οὖν οὐκέτι ἐστὲ ξένοι καὶ πάροικοι, ἀλλὰ ἐστὲ συμπολῖται τῶν ἁγίων (Lit. “So then you are no longer strangers and resident aliens, but fellow citizens with the saints”)",
+          "lxx_greek": "LXX Exod 12:45; Lev 25:23: πάροικος → συμπολῖται (“Resident alien / sojourner” upgraded to full “co-citizens” — cf. LXX Jer 38:34 πολίτην)",
+          "nt_key": "Isaiah 26:2; Deuteronomy 32:43; Romans 15:10; Ezekiel 37:27",
+          "note": "In Greco-Roman civic law, a πάροικος lived beside the city without legal citizenship or voting voice. Through Messiah’s blood, Gentile believers are legally naturalized as συμπολῖται (‘co-citizens’) alongside Israel’s saints—fulfilling Deuteronomy 32:43 (‘Rejoice, Gentiles, WITH His people’) and Isaiah 26:2’s open gates.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "eph2_politeia_table"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone;",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "In whom all the building fitly framed together groweth unto an holy temple in the Lord:",
+      "highlights": [
+        {
+          "phrase": "groweth unto an holy temple in the Lord",
+          "type": "typology_clock",
+          "preview": "Living Temple & Household of God → Connects directly to Paul’s ‘vessels’ (σκεύη, Jer 28:3) & Ezek 37:27’s indwelling tabernacle",
+          "hebrew": "αὔξει εἰς ναὸν ἅγιον ἐν κυρίῳ ... v. 22: κατοικητήριον τοῦ θεοῦ ἐν πνεύματι (Lit. “Grows into a holy temple in the Lord ... a dwelling place of God in the Spirit”)",
+          "lxx_greek": "LXX Ezek 37:27: ἡ κατασκήνωσίς μου ἐν αὐτοῖς · LXX Jer 35:3: σκεύη (“My dwelling/tabernacle shall be among them” & sacred temple vessels)",
+          "nt_key": "Jeremiah 28:3; Ezekiel 37:26; 2 Timothy 2:20",
+          "note": "Jew and Gentile naturalized into one household (οἰκεῖοι τοῦ θεοῦ, v. 19) become the living sanctuary and sacred vessels (σκεύη, Rom 9:23; 2 Tim 2:20) in which God’s Spirit dwells.",
+          "confidence": "strong_echo",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "In whom ye also are builded together for an habitation of God through the Spirit.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "NT Decoder Key for Anchor A (Non-Supersessionism): Paul deploys exact Greek civic-law vocabulary (πολιτεία, ξένοι, πάροικοι, συμπολῖται) to prove Gentile believers are naturalized into Israel’s existing constitutional commonwealth—never replacing Israel.",
+  "exhibits": [
+    {
+      "id": "eph2_politeia_table",
+      "type": "table",
+      "title": "Civic Law Mechanics of Ephesians 2:12–19 (Non-Supersessionism)",
+      "subtitle": "How Paul’s exact Greco-Roman constitutional vocabulary refutes replacement theology.",
+      "verses": [
+        12,
+        14,
+        19
+      ],
+      "columns": [
+        "Greek Civic Term",
+        "Legal Meaning in Antiquity",
+        "Covenantal Status in Christ"
+      ],
+      "rows": [
+        [
+          "πολιτεία (politeia, v. 12)",
+          "Constitutional commonwealth / body politic (Plato)",
+          "Israel’s enduring commonwealth—never abolished or replaced"
+        ],
+        [
+          "ξένοι (xenoi, vv. 12, 19)",
+          "Foreigners / non-treaty outsiders",
+          "Former Gentile status before Messiah’s blood brought them near"
+        ],
+        [
+          "πάροικοι (paroikoi, v. 19)",
+          "Resident aliens living near a city without voting rights",
+          "Former status of God-fearing Gentiles outside full covenant citizenship"
+        ],
+        [
+          "συμπολῖται (sympolitai, v. 19)",
+          "Naturalized fellow citizens with full constitutional standing",
+          "Current status of Gentile believers joined WITH Israel’s saints (Deut 32:43)"
+        ]
+      ]
+    }
+  ]
+}

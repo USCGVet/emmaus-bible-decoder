@@ -1,0 +1,286 @@
+{
+  "book": "Hebrews",
+  "chapter": 10,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Completes Hebrews 9’s Starting Gun argument: decoding the Law as a shadow of Christ’s once-for-all bodily offering (v. 5), His torn flesh as the Temple veil (v. 20), and fusing Deuteronomy 32:35–36 with LXX Isaiah 26:20’s ‘very, very little while’ (μικρὸν ὅσον ὅσον, v. 37) to anchor endurance until the Coming One appears.",
+  "anchors": [
+    "hebrews_9_trigger",
+    "nested_clocks",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For then would they not have ceased to be offered? because that the worshippers once purged should have had no more conscience of sins.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "But in those sacrifices there is a remembrance again made of sins every year.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For it is not possible that the blood of bulls and of goats should take away sins.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Wherefore when he cometh into the world, he saith, Sacrifice and offering thou wouldest not, but a body hast thou prepared me:",
+      "highlights": [
+        {
+          "phrase": "Sacrifice and offering thou wouldest not, but a body hast thou prepared me",
+          "type": "lxx_bridge",
+          "preview": "σῶμα δὲ κατηρτίσω μοι → Quoted directly from LXX Psalm 39:7 (MT 40:6 reads ‘ears’): LXX unlocks the Incarnation!",
+          "hebrew": "θυσίαν καὶ προσφορὰν οὐκ ἠθέλησας, σῶμα δὲ κατηρτίσω μοι (Lit. “Sacrifice and offering You did not desire, but a body You prepared for Me”)",
+          "lxx_greek": "LXX Ps 39:7 / MT 40:6: σῶμα δὲ κατηρτίσω μοι (“A body You prepared for Me” — verbatim LXX! MT reads אָזְנַיִם כָּרִיתָ לִּי, “ears You dug for me”)",
+          "nt_key": "Job 3:10; Hosea 6:6; Hebrews 9:12",
+          "note": "One of the most famous LXX-over-MT citations in the New Testament: where MT Psalm 40:6 says ‘ears you have opened/dug for me,’ the ~200 BC Septuagint translates ‘a body (σῶμα) you prepared for me’—and Hebrews builds the entire argument for Christ’s incarnate sacrifice (v. 10) directly on that LXX wording.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "In burnt offerings and sacrifices for sin thou hast had no pleasure.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Then said I, Lo, I come (in the volume of the book it is written of me,) to do thy will, O God.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Above when he said, Sacrifice and offering and burnt offerings and offering for sin thou wouldest not, neither hadst pleasure therein; which are offered by the law;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Then said he, Lo, I come to do thy will, O God. He taketh away the first, that he may establish the second.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "By the which will we are sanctified through the offering of the body of Jesus Christ once for all.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And every priest standeth daily ministering and offering oftentimes the same sacrifices, which can never take away sins:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "From henceforth expecting till his enemies be made his footstool.",
+      "highlights": [
+        {
+          "phrase": "From henceforth expecting till his enemies be made his footstool.",
+          "type": "typology_clock",
+          "preview": "Psalm 110:1 waiting clock → Explains the ongoing interval between Ascension (Heb 9:24) and Iron-Rod Reign (Ps 2:9)",
+          "hebrew": "τὸ λοιπὸν ἐκδεχόμενος ἕως τεθῶσιν οἱ ἐχθροὶ αὐτοῦ ὑποπόδιον τῶν ποδῶν αὐτοῦ (Lit. “Henceforth waiting until His enemies be placed as a footstool for His feet”)",
+          "lxx_greek": "LXX Ps 109:1 / MT 110:1: ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποπόδιον τῶν ποδῶν σου (“Until I make Your enemies a footstool for Your feet”)",
+          "nt_key": "Hebrews 9:24; Hebrews 9:28; Psalm 2:9; Hosea 6:2",
+          "note": "Explains why the world is not yet subjugated under the Iron Yoke (Jer 28:14; Ps 2:9): having finished atonement once for all, the seated High Priest awaits the Father’s appointed moment (καιρός / mo’ed) to subdue His enemies.",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "For by one offering he hath perfected for ever them that are sanctified.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Whereof the Holy Ghost also is a witness to us: for after that he had said before,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "This is the covenant that I will make with them after those days, saith the Lord, I will put my laws into their hearts, and in their minds will I write them;",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And their sins and iniquities will I remember no more.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Now where remission of these is, there is no more offering for sin.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Having therefore, brethren, boldness to enter into the holiest by the blood of Jesus,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "By a new and living way, which he hath consecrated for us, through the veil, that is to say, his flesh;",
+      "highlights": [
+        {
+          "phrase": "By a new and living way, which he hath consecrated for us, through the veil, that is to say, his flesh",
+          "type": "legal_covenant",
+          "preview": "διὰ τοῦ καταπετάσματος, τοῦτ᾽ ἔστιν τῆς σαρκὸς αὐτοῦ → Explicit Luke 24 Temple-veil decoding (Matt 27:51)",
+          "hebrew": "ὁδὸν πρόσφατον καὶ ζῶσαν διὰ τοῦ καταπετάσματος, τοῦτ᾽ ἔστιν τῆς σαρκὸς αὐτοῦ (Lit. “A freshly-slain and living way through the veil, that is, His flesh”)",
+          "lxx_greek": "LXX Exod 26:31: καταπέτασμα (“The inner sanctuary veil separating the Holy of Holies”)",
+          "nt_key": "Hebrews 9:3; Matthew 27:51; Ezekiel 8:6",
+          "note": "Models the exact Apostolic Luke 24 method: taking an architectural fixture of Moses’ Tabernacle (the inner veil) and decoding it directly as Christ’s incarnate flesh torn on Golgotha to open access to God’s throne.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And having an high priest over the house of God;",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Let us draw near with a true heart in full assurance of faith, having our hearts sprinkled from an evil conscience, and our bodies washed with pure water.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And let us consider one another to provoke unto love and to good works:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.",
+      "highlights": [
+        {
+          "phrase": "Not forsaking the assembling of ourselves together",
+          "type": "second_temple",
+          "preview": "τὴν ἐπισυναγωγήν → Exact ‘gathering’ noun of 2 Maccabees 2:7 (Jeremiah’s vessels) & 2 Thessalonians 2:1",
+          "hebrew": "μὴ ἐγκαταλείποντες τὴν ἐπισυναγωγὴν ἑαυτῶν ... βλέπετε ἐγγίζουσαν τὴν ἡμέραν (Lit. “Not forsaking the gathering together of ourselves ... as you see the Day drawing near”)",
+          "lxx_greek": "2 Macc 2:7: ἕως ἂν συναγάγῃ ὁ θεὸς ἐπισυναγωγὴν τοῦ λαοῦ (“Until God gathers the final assembly/ingathering of the people”)",
+          "second_temple_bridge": "2 Maccabees 2:7 uses ἐπισυναγωγή specifically for God’s end-time gathering of His people when Jeremiah’s hidden Temple vessels are disclosed",
+          "nt_key": "2 Thessalonians 2:1; Jeremiah 28:6; Isaiah 26:20",
+          "note": "The rare compound noun ἐπισυναγωγή occurs only twice in the entire New Testament—here (Heb 10:25) and 2 Thessalonians 2:1 (‘our gathering together to Him’). Believers gathering now rehearse the ultimate eschatological gathering as the Day draws near.",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins,",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "But a certain fearful looking for of judgment and fiery indignation, which shall devour the adversaries.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "He that despised Moses’ law died without mercy under two or three witnesses:",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Of how much sorer punishment, suppose ye, shall he be thought worthy, who hath trodden under foot the Son of God, and hath counted the blood of the covenant, wherewith he was sanctified, an unholy thing, and hath done despite unto the Spirit of grace?",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "For we know him that hath said, Vengeance belongeth unto me, I will recompense, saith the Lord. And again, The Lord shall judge his people.",
+      "highlights": [
+        {
+          "phrase": "Vengeance belongeth unto me, I will recompense, saith the Lord. And again, The Lord shall judge his people.",
+          "type": "lxx_bridge",
+          "preview": "Direct lift of Deuteronomy 32:35–36 → Links the Song of Moses’ Day of Vengeance straight into Isa 26:20’s shelter (v. 37)",
+          "hebrew": "Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω· καὶ πάλιν· Κρινεῖ κύριος τὸν λαὸν αὐτοῦ (Lit. “Vengeance is Mine, I will repay; and again: The Lord will judge His people”)",
+          "lxx_greek": "LXX Deut 32:35–36: ἐν ἡμέρᾳ ἐκδικήσεως ἀνταποδώσω ... ὅτι κρινεῖ κύριος τὸν λαὸν αὐτοῦ (“In the day of vengeance I will repay ... for the Lord will judge His people”)",
+          "nt_key": "Deuteronomy 32:35; Deuteronomy 32:36; Isaiah 34:8",
+          "note": "Hebrews intentionally chains Deuteronomy 32:35–36 (v. 30) directly to Isaiah 26:20 (v. 37)—proving the Apostles read the Song of Moses and Isaiah 26 as overlapping views of the exact same approaching Day of Recompense.",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "It is a fearful thing to fall into the hands of the living God.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "But call to remembrance the former days, in which, after ye were illuminated, ye endured a great fight of afflictions;",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Partly, whilst ye were made a gazingstock both by reproaches and afflictions; and partly, whilst ye became companions of them that were so used.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "For ye had compassion of me in my bonds, and took joyfully the spoiling of your goods, knowing in yourselves that ye have in heaven a better and an enduring substance.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Cast not away therefore your confidence, which hath great recompence of reward.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "For ye have need of patience, that, after ye have done the will of God, ye might receive the promise.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "For yet a little while, and he that shall come will come, and will not tarry.",
+      "highlights": [
+        {
+          "phrase": "For yet a little while, and he that shall come will come, and will not tarry.",
+          "type": "lxx_bridge",
+          "preview": "ἔτι γὰρ μικρὸν ὅσον ὅσον, ὁ ἐρχόμενος ἥξει → Verbatim LXX Isaiah 26:20 lift fused with Habakkuk 2:3 (Anchor E Key!)",
+          "hebrew": "ἔτι γὰρ μικρὸν ὅσον ὅσον, ὁ ἐρχόμενος ἥξει καὶ οὐ χρονίσει (Lit. “For yet a very, very little while, the Coming One will come and will not delay”)",
+          "lxx_greek": "LXX Isa 26:20: μικρὸν ὅσον ὅσον + LXX Hab 2:3: ἐρχόμενος ἥξει καὶ οὐ μὴ χρονίσῃ (“Hide for a very little while” + “the Coming One will come and not delay”)",
+          "nt_key": "Isaiah 26:20; Isaiah 26:21; Hebrews 9:28; Ezekiel 21:27",
+          "note": "Anchor E’s signature Greek lock: the reduplicated intensive phrase μικρὸν ὅσον ὅσον (‘a very, very little while’) is lifted verbatim from LXX Isaiah 26:20 (the shut-door shelter right after resurrection and before wrath) and stitched straight onto Habakkuk 2:3’s ‘the Coming One will come’—linking the Second Coming inseparably to Isaiah 26’s resurrection-and-shelter song.",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 38,
+      "text": "Now the just shall live by faith: but if any man draw back, my soul shall have no pleasure in him.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Hebrews 10 is an extraordinary showcase of Apostolic Septuagint dependence: v. 5 quotes LXX Psalm 39:7 (‘a body you prepared for me,’ where MT reads ‘ears’), v. 30 lifts Deuteronomy 32:35–36, and v. 37 fuses LXX Isaiah 26:20’s rare idiom μικρὸν ὅσον ὅσον verbatim with LXX Habakkuk 2:3."
+}

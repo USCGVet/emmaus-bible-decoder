@@ -1,0 +1,24 @@
+# Local raw archives & private backups (NEVER push to public GitHub Pages)
+notes/private_raw_backup/
+notes/raw_batches/
+notes/verify_run/
+notes/biblegateway_backup.md
+notes/biblegateway_highlights_backup.md
+
+# Local browser profile / session cookies (NEVER push)
+.bg_profile/
+
+# Local scripture source caches & private import scripts
+tools/brenton_src/
+tools/web_cache/
+tools/kjv_cache/
+tools/_*
+tools/bg_backup.py
+tools/compare_bg_backup.py
+tools/import_bg_notes.py
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

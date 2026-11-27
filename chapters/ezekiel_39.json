@@ -1,0 +1,314 @@
+{
+  "book": "Ezekiel",
+  "chapter": 39,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The total defeat of Gog on Israel’s mountains followed by literal cleanup clocks—7 months burying the dead to ritually cleanse the land (v. 12) and 7 years burning weapons for fuel (v. 9)—framed around the Birds’ Great Supper (vv. 17–20 → Rev 19:17–18) and the permanent end of God hiding His face from Israel (v. 29).",
+  "anchors": [
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And thou, son of man, prophesy against Gog, and say, Thus saith the Lord; Behold, I am against thee, O Gog, Rhos prince of Mesoch and Thobel:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and I will assemble thee, and guide thee, and raise thee up on the extremity of the north, and I will bring thee up upon the mountains of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And I will destroy thy bow out of thy left hand, and thine arrows out of thy right hand, and I will cast thee down on the mountains of Israel;",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "and thou and all that belong to thee shall fall, and the nations that are with thee shall be given to multitudes of birds, [even] to every fowl, and I have given thee to all the wild beasts of the field to be devoured.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Thou shalt fall on the face of the field: for I have spoken [it], saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And I will send a fire upon Gog, and the islands shall be securely inhabited: and they shall know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And my holy name shall be known in the midst of my people Israel; and my holy name shall no more be profaned: and the nations shall know that I am the Lord, the Holy [One] in Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Behold it is come, and thou shalt know that it shall be, saith the Lord God; this is the day concerning which I have spoken.",
+      "highlights": [
+        {
+          "phrase": "Behold it is come, and thou shalt know that it shall be",
+          "type": "lxx_bridge",
+          "preview": "הִנֵּה בָאָה וְנִהְיָתָה / ἰδοὺ ἥκει → Echoes the finality cry ‘It is done!’ (Γέγονεν) at the Seventh Bowl (Rev 16:17)",
+          "hebrew": "הִנֵּה בָאָה וְנִהְיָתָה (hinneh va’ah ve-nihyatah — “Behold, it is coming and it shall be done”)",
+          "lxx_greek": "ἰδοὺ ἥκει, καὶ γνώσῃ ὅτι ἔσται (idou hēkei — “Behold, it has come, and you shall know that it shall be”)",
+          "nt_key": "Revelation 16:17; Revelation 21:6; Ezekiel 38:17",
+          "note": "Marks the decisive fulfillment of the prophetic ‘Day’ spoken of across earlier prophets (Ezek 38:17), matching the temple-throne declaration ‘It is done!’ (Γέγονεν) in Revelation 16:17.",
+          "confidence": "strong_echo",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And they that inhabit the cities of Israel shall come forth, and make a fire with the arms, the shields and spears, and bows and arrows, and hand-staves, and lances, and they shall keep fire burning with them for seven years:",
+      "highlights": [
+        {
+          "phrase": "they shall keep fire burning with them for seven years",
+          "type": "typology_clock",
+          "preview": "7-Year Weapon-Burning Clock → Literal Shemitah-length cleanup & disarmament cycle (Anchor A, lens.md)",
+          "hebrew": "וּבִעֲרוּ בָהֶם אֵשׁ שֶׁבַע שָׁנִים (sheva shanim — “And they shall make fires with them for seven years”)",
+          "lxx_greek": "καὶ καύσουσιν ἐν αὐτοῖς πῦρ ἑπτὰ ἔτη (hepta etē — “And they shall burn fire with them for seven years”)",
+          "nt_key": "Ezekiel 38:11; Isaiah 2:4; Psalm 46:9",
+          "note": "Anchor A explicitly tracks this literal 7-year cleanup clock: Israel dismantles and burns Gog’s vast arsenal as fuel across an entire 7-year Shemitah cycle (sparing all forest timber, v. 10), enacting the total physical disarmament of the nations.",
+          "confidence": "locked",
+          "clock": "outer_7",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek36_39_sequence"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "and they shall not take any wood out of the field, neither shall they cut any out of the forests, but they shall burn the weapons with fire: and they shall plunder those that plundered them, and spoil those that spoiled them, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And it shall come to pass [that] in that day I will give to Gog a place of renown, a tomb in Israel, the burial-place of them that approach the sea: and they shall build round about the outlet of the valley, and there they shall bury Gog and all his multitude: and [the place] shall then be called the burial-place of Gog.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the house of Israel shall bury them, that the land may be cleansed in the space of seven months.",
+      "highlights": [
+        {
+          "phrase": "And the house of Israel shall bury them, that the land may be cleansed in the space of seven months.",
+          "type": "typology_clock",
+          "preview": "7-Month Burial & Torah Cleansing Clock (טָהֵר / καθαρίζω) → Ritual land purification (Num 19; Deut 32:43)",
+          "hebrew": "וּקְבָרוּם בֵּית יִשְׂרָאֵל לְמַעַן טַהֵר אֶת־הָאָרֶץ שִׁבְעָה חֳדָשִׁים (shiv’ah chodashim — “And the house of Israel shall bury them in order to cleanse the land, for seven months”)",
+          "lxx_greek": "καὶ κατορύξουσιν αὐτοὺς οἶκος Ισραηλ ἵνα καθαρισθῇ ἡ γῆ ἐν ἑπτάμηνον (katharisthē hē gē — “And the house of Israel shall bury them that the land may be cleansed in seven months”)",
+          "nt_key": "Deuteronomy 32:43; Numbers 19:16; Ezekiel 37:26",
+          "note": "Under Torah (Num 19:16), human bones ritually defile the land where God’s sanctuary dwells. Dedicated search teams mark every stray bone (v. 15) across 7 full months so the land is completely purified (καθαρίζω) for the permanent Temple of Ezekiel 40–48—echoing Deuteronomy 32:43 (‘make atonement for His land’).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek36_39_sequence"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Yea, all the people of the land shall bury them; and it shall be to them a [place] of renown in the day wherein it was glorified, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And they shall appoint men continually to go over the land, to bury them that have been left on the face of the earth, to cleanse it after the space of seven months, and they shall seek [them] out.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And every one that goes through the land, and sees a man's bone, shall set up a mark by it, until the buriers shall have buried it in the valley, the burial-place of Gog.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For the name of the city [shall be] Burial-place: so shall the land be cleansed.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And thou, son of man, say, Thus saith the Lord; Say to every winged bird, and to all the wild beasts of the field, Gather yourselves, and come; gather yourselves from all [places] round about to my sacrifice, which I have made for you, [even] a great sacrifice on the mountains of Israel, and ye shall eat flesh, and drink blood.",
+      "highlights": [
+        {
+          "phrase": "Say to every winged bird, and to all the wild beasts of the field, Gather yourselves, and come; gather yourselves from all [places] round about to my sacrifice",
+          "type": "lxx_bridge",
+          "preview": "Συνάχθητε καὶ ἔλθετε … φάγεσθε κρέα → Lifted verbatim into Revelation 19:17–18’s Great Supper of God!",
+          "hebrew": "אֱמֹר לְצִפּוֹר כָּל־כָּנָף… הִקָּבְצוּ וָבֹאוּ… אִכְלוּ בָשָׂר · v. 18: בְּשַׂר גִּבּוֹרִים (“Speak to every winged bird ... assemble and come ... eat flesh” · v. 18: “flesh of mighty men”)",
+          "lxx_greek": "Εἰπὸν παντὶ ὀρνέῳ πετεινῷ… Συνάχθητε καὶ ἔλθετε… φάγεσθε κρέα γιγάντων (v. 18: ‘flesh of giants’)",
+          "nt_key": "Revelation 19:17–18; Revelation 19:21; Isaiah 34:6",
+          "note": "John lifts Ezekiel 39:17–20 nearly word-for-word in Revelation 19:17–18 (‘Come, gather for the great supper of God, to eat the flesh of kings, captains, mighty men, and horses’) right at Christ’s return with the rod of iron! Notice LXX v. 18 renders Hebrew gibborim (‘mighty ones’) as γιγάντων (‘giants’)—quietly echoing the rebel giant-warriors of Genesis 6 and Isaiah 26:14.",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek36_39_sequence"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "Ye shall eat the flesh of mighty men, and ye shall drink the blood of the princes of the earth, rams, and calves and goats, and they are all fatted calves.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And ye shall eat fat till ye are full, and shall drink wine till ye are drunken, of my sacrifice which I have prepared for you.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And ye shall be filled at my table, [eating] horse, and rider, and mighty man, and every warrior, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And I will set my glory among you, and all the nations shall see my judgment which I have wrought, and my hand which I have brought upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And the house of Israel shall know that I am the Lord their God, from this day and onwards.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And all the nations shall know that the house of Israel were led captive because of their sins, because they rebelled against me, and I turned away my face from them, and delivered them into the hands of their enemies, and they all fell by the sword.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "According to their uncleannesses and according to their transgressions did I deal with them, and I turned away my face from them.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Therefore thus saith the Lord God, Now will I turn back captivity in Jacob, and will have mercy on the house of Israel, and will be jealous for the sake of my holy name.",
+      "highlights": [
+        {
+          "phrase": "Now will I turn back captivity in Jacob, and will have mercy on the house of Israel",
+          "type": "legal_covenant",
+          "preview": "שְׁבוּת יַעֲקֹב / ἀποστρέψω τὴν αἰχμαλωσίαν → Identical restoration formula as Hosea 6:11 & Jeremiah 28:6",
+          "hebrew": "עַתָּה אָשִׁיב אֶת־שְׁבוּת יַעֲקֹב וְרִחַמְתִּי כָּל־בֵּית יִשְׂרָאֵל (“Now I will restore the captivity of Jacob and have compassion on the whole house of Israel”)",
+          "lxx_greek": "νῦν ἀποστρέψω τὴν αἰχμαλωσίαν Ιακωβ καὶ ἐλεήσω τὸν οἶκον Ισραηλ (“Now I will turn back the captivity of Jacob and will have mercy on the house of Israel”)",
+          "nt_key": "Romans 11:26; Hosea 6:11; Jeremiah 28:6",
+          "note": "Reverses the entire exile of the ‘whole house of Israel’ (all 12 tribes reunited, Ezek 37:22) with covenant mercy (ἐλεήσω)—mirroring Paul’s climax in Romans 11:26–32 (‘and so all Israel will be saved… that He may have mercy on all’).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "And they shall bear their reproach, and the iniquity which they committed when they dwelt upon their land in peace. Yet there shall be none to terrify [them]",
+      "highlights": [
+        {
+          "phrase": "And they shall bear their reproach, and the iniquity which they committed when they dwelt upon their land in peace.",
+          "type": "lxx_bridge",
+          "preview": "LXX λήμψονται τὴν ἀτιμίαν ἑαυτῶν (“receive/bear their own DISHONOR/SHAME”) → Restored Israel is forgiven & safe yet deeply humbled (Ezek 16:63; 36:31; 44:13; cf. Dan 12:2)!",
+          "hebrew": "וְנָשׂוּ אֶת־כְּלִמָּתָם וְאֶת־כָּל־מַעֲלָם אֲשֶׁר מָעֲלוּ־בִי (ve-nasu et-kelimmatam — “bear their shame”)",
+          "lxx_greek": "καὶ λήμψονται τὴν ἀτιμίαν ἑαυτῶν καὶ τὴν ἀδικίαν, ἣν ἠδίκησαν (tēn atimian heautōn — “their own dishonor/shame”!)",
+          "nt_key": "Ezekiel 16:63; Ezekiel 36:31–32; Ezekiel 44:13; Daniel 12:2 (80% Rule comparison); 1 Corinthians 15:43 (ἀτιμία vs. δόξα)",
+          "note": "Where several English Bibles soften MT וְנָשׂוּ (“bear”) into “forget their shame,” the Septuagint translates it straight: “and they shall BEAR/RECEIVE THEIR OWN DISHONOR/SHAME (τὴν ἀτιμίαν ἑαυτῶν)” right while dwelling safely in their restored land! This locks an extraordinary Millennial tier insight (Anchor F): restored Israel is forgiven and Spirit-indwelt (v. 29), yet carries a sobering, humbled shame over centuries of past unbelief (cf. Ezek 16:63; 36:31; and unfaithful Levites bearing ἀτιμία in Ezek 44:13)—contrasting with glorified overcomers raised in full honor (Dan 12:3; 1 Cor 15:41–43), while remaining distinct from final condemned abhorrence (Isa 66:24).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "bear their reproach",
+          "greek": "λήμψονται τὴν ἀτιμίαν αὐτῶν",
+          "tag": "Greek Nuance",
+          "tip": "Greek atimia ('dishonor / shame') — same root as 1 Cor 15:43 ('sown in dishonor') & Rom 9:21."
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "when I have brought them back from the nations, and gathered them out of the countries of the nations: and I will be sanctified among them in the presence of the nations.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And they shall know that I am the Lord their God, when I have been manifested to them among the nations.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And I will no more turn away my face from them, because I have poured out my wrath upon the house of Israel, saith the Lord God.",
+      "highlights": [
+        {
+          "phrase": "And I will no more turn away my face from them, because I have poured out my wrath upon the house of Israel",
+          "type": "lxx_bridge",
+          "preview": "οὐκ ἀποστρέψω οὐκέτι τὸ πρόσωπόν μου → Permanently closes Deuteronomy 32:20’s hidden-face interval!",
+          "hebrew": "וְלֹא־אַסְתִּיר עוֹד פָּנַי מֵהֶם אֲשֶׁר שָׁפַכְתִּי אֶת־רוּחִי עַל־בֵּית יִשְׂרָאֵל (“And I will no more hide My face from them, for I have poured out My Spirit upon the house of Israel”)",
+          "lxx_greek": "καὶ οὐκ ἀποστρέψω οὐκέτι τὸ πρόσωπόν μου ἀπ᾽ αὐτῶν (“And I will no more turn away My face from them” — verbatim reversal of LXX Deut 32:20)",
+          "nt_key": "Deuteronomy 32:20; Romans 11:26; Ezekiel 37:14; Zechariah 12:10",
+          "note": "Deuteronomy 32:20 opened Israel’s long night with Yahweh’s decree ‘I will hide my face from them’ (אַסְתִּירָה פָנַי / ἀποστρέψω τὸ πρόσωπόν μου). Ezekiel 39:29 closes that exact bracket word-for-word—sealing the Spirit outpouring over the resurrected, cleansed commonwealth forever.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek36_39_sequence"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "my wrath",
+          "greek": "τὸν θυμόν μου",
+          "tag": "LXX ⇄ MT",
+          "tip": "Major split: LXX reads 'poured out my wrath' (thymon); MT reads 'poured out my Spirit' (ruhi)!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 39,
+  "lxx_structural_note": "MT Ezekiel 39 = LXX Ezekiel 39. The Septuagint directly bridges v. 17–20 into Revelation 19:17–18 (Συνάχθητε καὶ ἔλθετε … φάγεσθε κρέα — notably rendering Hebrew ‘mighty ones’ in v. 18 as γιγάντων, ‘giants’) and closes Deuteronomy 32:20’s hidden-face interval verbatim in v. 29 (οὐκ ἀποστρέψω οὐκέτι τὸ πρόσωπόν μου).",
+  "exhibits": [
+    {
+      "id": "ezek36_39_sequence",
+      "type": "timeline",
+      "title": "Anchor A Full Sequence: Third Strike → Resurrection → Gog → Cleanup Clocks",
+      "subtitle": "Tracing the end-time sequence across Deuteronomy 32 and Ezekiel 21 & 37–39 without confusing secular statehood with redeemed Israel.",
+      "verses": [
+        9,
+        12,
+        17,
+        29
+      ],
+      "steps": [
+        {
+          "marker": "Zero Point · Deut 32:36 & Ezek 21:27",
+          "title": "Third Overturn & Human Strength Exhausted",
+          "detail": "Secular strength is spent (‘their power is gone,’ Deut 32:36) and the land is cleared before renewal.",
+          "verse": 23
+        },
+        {
+          "marker": "Resurrection · Ezek 37:12–26",
+          "title": "Graves Opened & Slain Remnant Raised Into Edenic Land",
+          "detail": "Israel’s dry bones receive the Spirit, reunite under one Shepherd (‘David’), and dwell securely without walls (Ezek 38:11).",
+          "verse": 25
+        },
+        {
+          "marker": "Invasion · Ezek 38 & 39:17",
+          "title": "Gog Provoked & Defeated on Israel’s Mountains",
+          "detail": "Earthquake, hail, and fire destroy Gog’s coalition; birds summoned to God’s Great Supper (v. 17 → Rev 19:17–18).",
+          "verse": 17
+        },
+        {
+          "marker": "7 Months · v. 12",
+          "title": "Burial & Torah Cleansing of the Land",
+          "detail": "Dedicated search teams bury every bone in the Valley of Hamon Gog to purify the land.",
+          "verse": 12
+        },
+        {
+          "marker": "7 Years · v. 9",
+          "title": "Weapons Burned for Fuel Across One Shemitah",
+          "detail": "Israel dismantles and burns the coalition’s weapons for 7 years; God never hides His face again (v. 29).",
+          "verse": 9
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "book": "Zechariah",
+  "chapter": 12,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Siege of Jerusalem & Recognizing the Pierced One: Jerusalem becomes a cup of staggering and lacerating stone dividing ALL nations (vv. 2–3), Yahweh defends Judah supernaturally (v. 8), and pours out the Spirit of grace so David’s house beholds “ME whom they have pierced” (v. 10 — critical MT vs. LXX vs. John 19:37 / Rev 1:7 Tri-Witness lock!), mourning for Him as for an only son (יָחִיד → Gen 22:2) family by family.",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The burden of the word of the Lord for Israel; saith the Lord, that stretches out the sky, and lays the foundation of the earth, and forms the spirit of man within him.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Behold, I [will] make Jerusalem as trembling door-posts to all the nations round about, and in Judea there shall be a siege against Jerusalem.",
+      "highlights": [
+        {
+          "phrase": "Behold, I [will] make Jerusalem as trembling door-posts to all the nations round about, and in Judea there shall be a siege against Jerusalem.",
+          "type": "typology_clock",
+          "preview": "Jerusalem as the Geopolitical Fault Line → Global siege against Judah & Jerusalem splits all nations (v. 3; Joel 3:2; Rev 16:14–16)",
+          "hebrew": "הִנֵּה אָנֹכִי שָׂם אֶת־יְרוּשָׁלִַם סַף־רַעַל לְכָל־הָעַמִּים סָבִיב (saf-ra’al — “Behold, I am making Jerusalem a cup/basin of staggering to all the surrounding peoples”)",
+          "lxx_greek": "Ἰδοὺ ἐγὼ τίθημι τὴν Ιερουσαλημ ὡς πρόθυρα σαλευόμενα πᾶσι τοῖς λαοῖς κύκλῳ (“Behold, I make Jerusalem as shaken porch-doors/thresholds to all the peoples round about”)",
+          "nt_key": "Luke 21:20–24; Revelation 16:14–16; Ezekiel 36:5",
+          "note": "Notice the two layers colliding: first “all the surrounding peoples” (v. 2), then “ALL THE NATIONS OF THE EARTH gathered together against it” (v. 3)—proving Jerusalem must already be re-inhabited by Judah before Messiah’s return so that this final global siege and supernatural deliverance can occur (Anchor A)! Notice also v. 3 LXX translating “burdensome stone” as λίθον καταπατούμενον (“trampled stone”), echoing Jesus’ phrase in Luke 21:24 (“Jerusalem will be trampled underfoot by the Gentiles until the times of the Gentiles are fulfilled”).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "zech12_pierced_triwitness_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "trembling door-posts",
+          "greek": "πρόθυρα σαλευόμενα",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX read Heb. saph as 'threshold/door-post'; MT also means 'cup/basin of reeling.'"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And it shall come to pass in that day [that] I will make Jerusalem a trodden stone to all the nations: every one that tramples on it shall utterly mock at [it], and all the nations of the earth shall be gathered together against it.",
+      "highlights": [
+        {
+          "phrase": "I will make Jerusalem a trodden stone to all the nations: every one that tramples on it shall utterly mock at [it], and all the nations of the earth shall be gathered together against it.",
+          "type": "lxx_bridge",
+          "preview": "LXX λίθον καταπατούμενον (“trampled stone”) + All Nations Lacerated → Every empire trying to hoist or partition Zion tears itself open!",
+          "hebrew": "אֶבֶן מַעֲמָסָה לְכָל־הָעַמִּים כָּל־עֹמְסֶיהָ שָׂרוֹט יִשָּׂרֵטוּ (even ma’amasah — “a burdensome/heavy stone for all the peoples; all who lift it shall surely lacerate themselves”)",
+          "lxx_greek": "λίθον καταπατούμενον πᾶσι τοῖς ἔθνεσιν· πᾶς ὁ καταπατῶν αὐτὴν ἐμπαίζων ἐμπαίξεται (lithon katapatoumenon — “a trodden stone to all the nations; everyone who tramples on it shall utterly mock himself”)",
+          "nt_key": "Luke 21:24 (πατουμένη); Matthew 21:44; Zechariah 14:2; Revelation 11:2",
+          "note": "MT pictures a heavy stone-lifting contest where nations try to heave Jerusalem off its place and rip themselves to shreds; LXX translates it “a stone trampled by all the nations”—linking straight to Luke 21:24 and Revelation 11:2’s 42-month trampling of the holy city right before the nations are destroyed (v. 9).",
+          "confidence": "locked",
+          "clock": "core_3_5",
+          "anchor": "nested_clocks",
+          "exhibit_id": "zech12_pierced_triwitness_table"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "In that day, saith the Lord Almighty, I will smite every horse with amazement, and his rider with madness: but I will open mine eyes upon the house of Juda, and I will smite all the horses of the nations with blindness.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the captains of thousands of Juda shall say in their hearts, We shall find for ourselves the inhabitants of Jerusalem in the Lord Almighty their God.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "In that day I will make the captains of thousands of Juda as a firebrand among wood, and as a torch of fire in stubble; and they shall devour on the right hand and on the left all the nations round about: and Jerusalem shall dwell again by herself, [even] in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the Lord shall save the tabernacles of Juda as at the beginning, that the boast of the house of David, and the pride of the inhabitants of Jerusalem, may not magnify themselves against Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And it shall come to pass in that day, [that] the Lord shall defend the inhabitants of Jerusalem; and the weak one among them in that day shall be as David, and the house of David as the house of God, as the angel of the Lord before them.",
+      "highlights": [
+        {
+          "phrase": "and the weak one among them in that day shall be as David, and the house of David as the house of God, as the angel of the Lord before them.",
+          "type": "typology_clock",
+          "preview": "“Like God, Like the Angel of Yahweh” → Divine Warrior theophany (Gen 48:16; Ex 23:20) bridging straight to the visible appearing of the Pierced One (v. 10)!",
+          "hebrew": "וּבֵית דָּוִיד כֵּאלֹהִים כְּמַלְאַךְ יְהוָה לִפְנֵיהֶם (ke-Elohim ke-Mal’akh YHWH — “and the house of David shall be like God, like the Angel of YHWH before them”)",
+          "lxx_greek": "ὁ δὲ οἶκος Δαυιδ ὡς οἶκος θεοῦ, ὡς ἄγγελος κυρίου ἐνώπιον αὐτῶν (“and the house of David shall be as the house of God, as the angel of the Lord before them”)",
+          "nt_key": "Genesis 48:16; Zechariah 14:3–5; Revelation 19:11–16",
+          "note": "Notice the parallel equating “like God” (Elohim) directly with “like the Angel of Yahweh” leading Israel into battle (Ex 23:20; Josh 5:14)—preparing the stunning revelation two verses later when Yahweh Himself declares they will look on “ME whom they have pierced!”",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And it shall come to pass in that day, [that] I will seek to destroy all the nations that come against Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And I will pour upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace and compassion: and they shall look upon me, because they have mocked [me], and they shall make lamentation for him, as for a beloved [friend], and they shall grieve intensely, as for a first-born [son].",
+      "highlights": [
+        {
+          "phrase": "And I will pour upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace and compassion: and they shall look upon me, because they have mocked [me], and they shall make lamentation for him, as for a beloved [friend],",
+          "type": "lxx_bridge",
+          "preview": "SUPREME TRI-WITNESS INCARNATION LOCK → MT “look to ME whom they PIERCED” (followed by John 19:37 & Rev 1:7!) vs. LXX “mocked”; Talmud Sukkah 52a names slain “Messiah son of Joseph”!",
+          "hebrew": "וְהִבִּיטוּ אֵלַי אֵת אֲשֶׁר־דָּקָרוּ וְסָפְדוּ עָלָיו כְּמִסְפֵּד עַל־הַיָּחִיד (elai et asher-daqaru ... ha-yachid — “And they shall look upon Me whom they have pierced, and they shall mourn for Him as one mourns for an only son”)",
+          "lxx_greek": "καὶ ἐπιβλέψονται πρός με ἀνθ᾽ ὧν κατωρχήσαντο (LXX misread/softened “pierced” as “mocked/danced”; John 19:37 & Rev 1:7 follow MT: εἰς ὃν ἐξεκέντησαν!)",
+          "second_temple_bridge": "Babylonian Talmud Sukkah 52a explicitly testifies that ancient Jewish sages decoded Zechariah 12:10–12 as national mourning for “Messiah son of Joseph (Mashiach ben Yosef), who is slain!”",
+          "nt_key": "John 19:37 (Ὄψονται εἰς ὃν ἐξεκέντησαν); Revelation 1:7–8; Matthew 24:30; Hebrews 10:29 (“Spirit of grace”); Genesis 22:2 (יָחִיד)",
+          "note": "A crowning showcase of comparing MT and LXX side-by-side: (1) Here MT preserves the jaw-dropping first-person incarnational text—Yahweh speaking says “they shall look to ME (אֵלַי) whom they have PIERCED (דָּקָרוּ), and mourn for HIM (עָלָיו) as for an ONLY SON (הַיָּחִיד—the exact Genesis 22:2 word for Isaac!)”—whereas LXX accidentally/softly read the consonants as “mocked/danced” (κατωρχήσαντο). Both John 19:37 (at the Roman spear piercing Jesus’ side!) and Revelation 1:7 (at His Second Coming!) quote the Hebrew “pierced” (εἰς ὃν ἐξεκέντησαν)! (2) Remarkably, Talmud Sukkah 52a recalls this exact mourning as over a slain “Messiah son of Joseph”—mirroring Genesis 45 when Judah finally recognizes their pierced brother Joseph and weeps! (Note on אֵת: grammatically it is standard Hebrew direct-object syntax, while Revelation 1:7–8 immediately links “those who pierced Him” with “I am the Alpha and the Omega” in the very next verse!)",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "zech12_pierced_triwitness_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "because they have mocked [me]",
+          "greek": "ἀνθ᾽ ὧν κατωρχήσαντο",
+          "tag": "LXX ⇄ MT",
+          "tip": "Lit. 'danced in triumph over / insulted' (reading raqad for daqar). MT reads 'whom they pierced' — followed by John 19:37 & Rev 1:7!"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "In that day the lamentation in Jerusalem shall be very great, as the mourning for the pomegranate grove cut down in the plain.",
+      "highlights": [
+        {
+          "phrase": "In that day the lamentation in Jerusalem shall be very great, as the mourning for the pomegranate grove cut down in the plain.",
+          "type": "typology_clock",
+          "preview": "Valley of Megiddon (Armageddon, Rev 16:16!) + Royal (David/Nathan) & Priestly (Levi/Shimei) Houses Repenting Apart (vv. 12–13)!",
+          "hebrew": "כְּמִסְפַּד הֲדַדְרִמּוֹן בְּבִקְעַת מְגִדּוֹן (biq’at Megiddon — “like the mourning for Hadad-rimmon in the plain of Megiddo”)",
+          "lxx_greek": "ὡς κοπετὸς ῥοῶνος ἐν πεδίῳ ἐκκοπτομένου (“as the mourning for a pomegranate grove cut down in the plain” — v. 12: David & Nathan; Levi & Shimei)",
+          "nt_key": "Revelation 16:16 (Ἁρμαγεδών = Har-Megiddo); Matthew 24:30; Luke 3:31 (Jesus’ line through David’s son Nathan!); 2 Chronicles 35:22–25",
+          "note": "Just as all Judah wept bitterly when righteous King Josiah fell at Megiddo (2 Chron 35:22–25), the final crisis centered on Megiddo (Armageddon, Rev 16:16) culminates in profound national repentance across EVERY house individually: David & Nathan (royal—notice Luke 3:31 traces Jesus specifically through David’s son Nathan!) and Levi & Shimei (priestly)—echoed verbatim in Matthew 24:30 (“then all the tribes of the land will mourn, and they will see the Son of Man coming on the clouds of heaven”).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And the land shall lament in separate families, the family of the house of David by itself, and their wives by themselves; the family of the house of Nathan by itself, and their wives by themselves;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "the family of the house of Levi by itself, and their wives by themselves; the family of Symeon by itself, and their wives by themselves;",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "all the families that are left, each family by itself, and their wives by themselves.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 12,
+  "lxx_structural_note": "Zechariah 12:10 is a vital reminder why rigorous scholarship inspects BOTH Hebrew MT and Septuagint Greek instead of following either blindly: MT reads “they shall look unto ME whom they have PIERCED (דָּקָרוּ),” whereas LXX misread/softened the verb as “danced/mocked insultingly” (ἀνθ᾽ ὧν κατωρχήσαντο). Both John 19:37 and Revelation 1:7 deliberately follow the HEBREW “pierced” (εἰς ὃν ἐξεκέντησαν)—matching Aquila and Theodotion—while v. 3 LXX (“trampled stone,” λίθον καταπατούμενον) echoes Luke 21:24!",
+  "exhibits": [
+    {
+      "id": "zech12_pierced_triwitness_table",
+      "type": "table",
+      "title": "Zechariah 12:10 Tri-Witness Audit — Why We Check BOTH MT & LXX",
+      "subtitle": "Where Hebrew MT preserves “pierced” (quoted in John 19:37 & Rev 1:7), while Talmud Sukkah 52a echoes slain Messiah ben Joseph.",
+      "verses": [
+        2,
+        3,
+        10
+      ],
+      "columns": [
+        "Witness",
+        "Reading of Zechariah 12:10",
+        "Critical Takeaway"
+      ],
+      "rows": [
+        [
+          "Masoretic Hebrew (MT)",
+          "וְהִבִּיטוּ אֵלַי אֵת אֲשֶׁר־דָּקָרוּ (“look unto ME whom they PIERCED, and mourn for HIM as for an only son [יָחִיד]”)",
+          "Locks Yahweh Himself as the Pierced One; links Isaac (Gen 22:2 יָחִיד) to Calvary."
+        ],
+        [
+          "Septuagint (LXX ~200 BC)",
+          "ἐπιβλέψονται πρός με ἀνθ᾽ ὧν κατωρχήσαντο (“look to Me because they MOCKED/DANCED insultingly”)",
+          "Read דָּקָרוּ (pierced) as רָקְדוּ (danced)—proving neither MT nor LXX should be read uncritically!"
+        ],
+        [
+          "John 19:37 & Rev 1:7 (GNT)",
+          "Ὄψονται εἰς ὃν ἐξεκέντησαν (“They will look on Him whom they PIERCED”)",
+          "Both John and Revelation follow MT’s “pierced” (also preserved in Aquila & Theodotion)."
+        ],
+        [
+          "Talmud (Sukkah 52a)",
+          "Decodes Zech 12:10–12 as national mourning over “Messiah ben Joseph, who is slain”",
+          "Stunning rabbinic echo of Genesis 45’s betrayed-and-recognized Joseph!"
+        ]
+      ]
+    }
+  ]
+}

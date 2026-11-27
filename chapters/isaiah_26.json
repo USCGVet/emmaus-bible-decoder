@@ -1,0 +1,307 @@
+{
+  "book": "Isaiah",
+  "chapter": 26,
+  "lxx_chapter": 26,
+  "translation": "LXX (Brenton)",
+  "lxx_structural_note": "Chapter numbering aligns (MT 26 = LXX 26), but the LXX makes decisive interpretive moves in vv. 14 and 19–20—explicitly framing bodily resurrection (ἀναστήσονται οἱ νεκροί) and supplying the exact phrase μικρὸν ὅσον ὅσον lifted by Hebrews 10:37.",
+  "chapter_summary": "The prophetic resurrection-and-shelter song of Judah's redeemed commonwealth: contrasting fallen rebel powers (Rephaim) with the physical resurrection of the righteous dead and a brief pre-wrath hiding chamber before the Lord emerges to judge the earth.",
+  "anchors": [
+    "politeia_commonwealth",
+    "nested_clocks",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In that day they shall sing this song in the land of Judea; Behold a strong city; and he shall make salvation [its] wall and bulwark.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Open ye the gates, let the nation enter that keeps righteousness, and keeps truth,",
+      "highlights": [
+        {
+          "phrase": "let the nation enter that keeps righteousness, and keeps truth,",
+          "type": "legal_covenant",
+          "preview": "ἔθνος φυλάσσον δικαιοσύνην → Citizenship admission into Israel's redeemed politeia (Eph 2:19; Rev 21:27)",
+          "hebrew": "גוֹי־צַדִּיק שֹׁמֵר אֱמֻנִים (goy-tzaddiq shomer emunim — “the righteous nation that keeps faith/truth”)",
+          "lxx_greek": "ἔθνος φυλάσσον δικαιοσύνην καὶ φυλάσσον ἀλήθειαν (“a nation keeping righteousness and keeping truth”)",
+          "nt_key": "Ephesians 2:12, 19 (πολιτεία / συμπολῖται); 1 Peter 2:9; Revelation 21:24–27",
+          "note": "Entry through the Strong City's gates is defined constitutionally by covenant faithfulness (emunim) rather than mere secular statehood. Paul preserves this exact civic architecture in Ephesians 2:19: believers do not replace Israel's city—they become naturalized fellow citizens (συμπολῖται) of the redeemed commonwealth.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isaiah26_chiasm"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "supporting truth, and keeping peace: for on thee, O Lord,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "they have trusted with confidence for ever, the great, the eternal God;",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "who hast humbled and brought down them that dwell on high, thou shalt cast down strong cities, and bring them to the ground.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the feet of the meek and lowly shall trample them.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The way of the godly is made straight: the way of the godly is also prepared.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For the way of the Lord is judgment: we have hoped in thy name, and on the remembrance [of thee],",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "which our soul longs for: my spirit seeks thee very early in the morning, O God, for thy commandments are a light on the earth: learn righteousness, ye that dwell upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For the ungodly one is put down: no one who will not learn righteousness on the earth, shall be able to do the truth: let the ungodly be taken away, that he see not the glory of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "O Lord, thine arm is exalted, yet they knew it not: but when they know they shall be ashamed: jealousy shall seize upon an untaught nation, and now fire shall devour the adversaries.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "O Lord our God, give us peace: for thou hast rendered to us all things.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "O Lord our God, take possession of us: O Lord, we know not [any] other beside thee: we name thy name.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But the dead shall not see life, neither shall physicians by any means raise [them] up: therefore thou hast brought [wrath] upon [them], and slain [them], and hast taken away every male of them. Bring more evils upon them, O Lord;",
+      "highlights": [
+        {
+          "phrase": "But the dead shall not see life, neither shall physicians by any means raise [them] up",
+          "type": "second_temple",
+          "preview": "רְפָאִים (Rephaim) → Divine Council / departed giant spirits barred from resurrection (1 Enoch 15)",
+          "hebrew": "רְפָאִים בַּל־יָקֻמוּ (repha’im bal-yaqumu — “shades/Rephaim shall not arise”)",
+          "lxx_greek": "οὐδὲ ἰατροὶ οὐ μὴ ἀναστήσωσιν (oude iatroi — “neither shall physicians by any means raise them up”)",
+          "second_temple_bridge": "1 Enoch 15:8–12 & 10:12–14 (spirits of the giants/Rephaim bound in the earth until judgment, denied bodily resurrection); Wisdom of Solomon 3:1–5",
+          "nt_key": "2 Peter 2:4; Jude 6; Revelation 17:8",
+          "note": "The Hebrew word behind 'deceased' is רְפָאִים (Rephaim)—the underworld shades linked to the pre-flood giants and rebel 'other lords' of v. 13. Fascinatingly, the LXX misread or played on the root rapha ('to heal') as ἰατροί ('physicians cannot raise them'). 1 Enoch develops this exact contrast: the Rephaim never rise, setting up the shock of v. 19 where Yahweh's dead DO rise.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isaiah26_chiasm"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "physicians",
+          "greek": "ἰατροί",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX read MT 'Rephaim' (underworld shades) from the root 'heal' (rapha) as 'physicians.'"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "bring more evils on the glorious ones of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Lord, in affliction I remembered thee; thy chastening was to us with small affliction.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And as a woman in travail draws nigh to be delivered, [and] cries out in her pain; so have we been to thy beloved.",
+      "highlights": [
+        {
+          "phrase": "a woman in travail draws nigh to be delivered, [and] cries out in her pain",
+          "type": "typology_clock",
+          "preview": "Birth-pangs motif → Directly lifted into Revelation 12:2 and Paul's Day-of-the-Lord clock (1 Thess 5:3)",
+          "hebrew": "כְּמוֹ הָרָה תַּקְרִיב לָלֶדֶת תָּחִיל (kemo harah — “like a pregnant woman drawing near to give birth writhes in pain”)",
+          "lxx_greek": "ὡς ἡ ὠδίνουσα ἐγγίζει τοῦ τεκεῖν (hōs hē ōdinousa — “as the woman in travail draws near to be delivered”)",
+          "nt_key": "Revelation 12:2 (ὠδίνουσα καὶ βασανιζομένη τεκεῖν); Deuteronomy 32:36; 1 Thessalonians 5:3; Matthew 24:8",
+          "note": "Isaiah portrays Israel's total exhaustion of human strength ('we brought forth wind,' v. 18 — echoing Deut 32:36 'their power is gone') as labor pangs (ὠδίνουσα) right before resurrection (v. 19). John lifts the identical Greek participle ὠδίνουσα in Revelation 12:2 for the woman's travail preceding the 1,260-day wilderness shelter.",
+          "confidence": "locked",
+          "clock": "core_3_5",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isaiah26_chiasm"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "We have conceived, O Lord, because of thy fear, and have been in pain, and have brought forth the breath of thy salvation, which we have wrought upon the earth: we shall not fall, but all that dwell upon the land shall fall.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "The dead shall rise, and they that are in the tombs shall be raised, and they that are in the earth shall rejoice: for the dew from thee is healing to them: but the land of the ungodly shall perish.",
+      "highlights": [
+        {
+          "phrase": "The dead shall rise, and they that are in the tombs shall be raised",
+          "type": "lxx_bridge",
+          "preview": "ἀναστήσονται οἱ νεκροί → Exact Greek resurrection vocabulary echoed in John 5:28 & Ezek 37",
+          "hebrew": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן (yichyu metecha nevelati yequmun — “Your dead shall live; my dead body/corpses shall arise”)",
+          "lxx_greek": "ἀναστήσονται οἱ νεκροί, καὶ ἐγερθήσονται οἱ ἐν τοῖς μνημείοις (“The dead shall rise, and those who are in the tombs shall be raised”)",
+          "nt_key": "John 5:28–29 (οἱ ἐν τοῖς μνημείοις); Matthew 27:52; Jeremiah 28:3; Psalm 2:7",
+          "note": "Notice the startling Hebrew pronoun shift: 'Your dead' → 'MY corpse(s) shall rise'—binding Yahweh's own body to the slain remnant. The LXX amplifies 'dwellers in dust' into 'those in the tombs' (οἱ ἐν τοῖς μνημείοις), the exact phrase Jesus speaks in John 5:28 to describe the resurrection.",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "shelter_sequence"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Go, my people, enter into thy closets, shut thy door, hide thyself for a little season, until the anger of the Lord have passed away.",
+      "highlights": [
+        {
+          "phrase": "enter into thy closets, shut thy door",
+          "type": "lxx_bridge",
+          "preview": "εἴσελθε εἰς τὰ ταμεῖά σου → Exact wording of Matt 6:6 + Noah's 7-day pre-deluge shelter (Gen 7:4, 16)",
+          "hebrew": "בֹּא בַחֲדָרֶיךָ וּסְגֹר דְּלָתֶיךָ בַּעֲדֶךָ (bo vachadarecha — “Enter into your chambers and shut your doors behind you”)",
+          "lxx_greek": "εἴσελθε εἰς τὰ ταμεῖά σου, ἀπόκλεισον τὴν θύραν σου (“Enter into your closets/chambers, shut your door”)",
+          "nt_key": "Matthew 6:6 (εἴσελθε εἰς τὸ ταμεῖόν σου καὶ κλείσας τὴν θύραν σου); Genesis 7:16; Revelation 12:6",
+          "note": "The LXX uses ταμεῖον (inner chamber/bridal room) and κλείω (shut the door)—echoing both the Lord shutting Noah inside the ark for 7 days before the 1-year deluge (Gen 7:4, 16) and the exact Greek idiom Jesus uses in Matthew 6:6. Structurally, shelter happens immediately after resurrection (v. 19) and before wrath (v. 21).",
+          "confidence": "strong_echo",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "shelter_sequence"
+        },
+        {
+          "phrase": "for a little season",
+          "type": "lxx_bridge",
+          "preview": "μικρὸν ὅσον ὅσον → Verbatim LXX idiom lifted in Hebrews 10:37 for the Second Coming",
+          "hebrew": "כִּמְעַט־רֶגַע (kim’at-rega — “for a little moment”)",
+          "lxx_greek": "μικρὸν ὅσον ὅσον (mikron hoson hoson — 'a very, very little while')",
+          "nt_key": "Hebrews 10:37 (ἔτι γὰρ μικρὸν ὅσον ὅσον, ὁ ἐρχόμενος ἥξει); Hebrews 9:28",
+          "note": "The reduplicated Greek phrase μικρὸν ὅσον ὅσον is extraordinarily rare—and the author of Hebrews lifts it verbatim in Hebrews 10:37 to describe the return of 'the Coming One' right after the High Priest emerges from behind the veil (Heb 9:28). Whether this hiding window maps onto the 1-year wrath, 7-day ark pattern, or 3.5-year wilderness shelter remains open in the text.",
+          "confidence": "inconclusive",
+          "clock": "wrath_1",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "shelter_sequence"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "for a little season",
+          "greek": "μικρὸν ὅσον ὅσον",
+          "tag": "Greek Nuance",
+          "tip": "Lit. 'a very, very little while' — quoted verbatim in Heb 10:37 for Messiah's imminent return."
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "For, behold, the Lord is bringing wrath from [his] holy place upon the dwellers on the earth: the earth also shall disclose her blood, and shall not cover her slain.",
+      "highlights": [
+        {
+          "phrase": "the Lord is bringing wrath from [his] holy place",
+          "type": "typology_clock",
+          "preview": "High Priest emerging from the heavenly sanctuary (Heb 9:28) to execute the 1-year Day of Recompense",
+          "hebrew": "יְהוָה יֹצֵא מִמְּקוֹמוֹ (YHWH yotze mimeqomo — “YHWH is coming out from His place”)",
+          "lxx_greek": "κύριος ἀπὸ τοῦ ἁγίου ἐπάγει τὴν ὀργὴν (“the Lord from the holy place brings His wrath”)",
+          "nt_key": "Hebrews 9:28; Deuteronomy 32:43; Hosea 6:11; Revelation 15:5–8; Revelation 19:11",
+          "note": "Notice the LXX interpretive gloss: MT 'from his place' becomes ἀπὸ τοῦ ἁγίου ('from the Holy Place / sanctuary'). This locks cleanly into the Hebrews 9 Starting Gun—the waiting interval ends the moment the High Priest exits the heavenly Holy of Holies to avenge the shed blood of the martyrs (Rev 6:10; 19:2).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "shelter_sequence"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "isaiah26_chiasm",
+      "type": "chiasm",
+      "title": "Chiastic Structure of Isaiah 26",
+      "subtitle": "The song pivots on Israel's complete exhaustion of human strength (vv. 17–18, cf. Deut 32:36) before reversing the fate of the dead.",
+      "verses": [
+        2,
+        14,
+        17,
+        19,
+        20,
+        21
+      ],
+      "levels": [
+        {
+          "code": "A",
+          "indent": 0,
+          "verse": 2,
+          "text": "Strong City gates open for the faithful commonwealth (goy-tzaddiq)"
+        },
+        {
+          "code": "B",
+          "indent": 1,
+          "verse": 10,
+          "text": "The wicked refuse righteousness; rebel 'other lords' rule (vv. 10–13)"
+        },
+        {
+          "code": "C",
+          "indent": 2,
+          "verse": 14,
+          "text": "Rephaim (רְפָאִים) are dead — they shall NOT rise"
+        },
+        {
+          "code": "X",
+          "indent": 3,
+          "verse": 17,
+          "text": "HINGE: Labor pangs (ὠδίνουσα) & total human inability — 'we brought forth wind' (vv. 17–18)",
+          "hinge": true
+        },
+        {
+          "code": "C'",
+          "indent": 2,
+          "verse": 19,
+          "text": "Yahweh's dead SHALL live — 'those in the tombs' (οἱ ἐν τοῖς μνημείοις) arise!"
+        },
+        {
+          "code": "B'",
+          "indent": 1,
+          "verse": 20,
+          "text": "Enter shut-door chambers (ταμεῖα) for μικρὸν ὅσον ὅσον until wrath passes"
+        },
+        {
+          "code": "A'",
+          "indent": 0,
+          "verse": 21,
+          "text": "Yahweh exits the Holy Place (ἀπὸ τοῦ ἁγίου) to avenge the earth's slain"
+        }
+      ]
+    },
+    {
+      "id": "shelter_sequence",
+      "type": "diagram",
+      "title": "Isaiah 26:18–21 ⇄ Hebrews 9–10 Emergence Sequence",
+      "subtitle": "Ordered prophetic mechanics showing where the text locks sequence vs. where the hiding-window duration remains open (80% Rule).",
+      "verses": [
+        17,
+        19,
+        20,
+        21
+      ],
+      "svg": "<svg viewBox='0 0 640 215' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arrE' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 1 L10 5 L0 9 Z' fill='var(--accent-emerald)'/></marker></defs><g font-family='Inter, sans-serif'><rect x='14' y='30' width='136' height='122' rx='10' fill='var(--bg-canvas)' stroke='var(--border-subtle)' stroke-width='1.5'/><text x='82' y='52' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--ink-muted)'>STAGE 1 · v.17–18</text><text x='82' y='78' text-anchor='middle' font-size='13' font-weight='600' fill='var(--ink-primary)'>Power Exhausted</text><text x='82' y='100' text-anchor='middle' font-size='11' fill='var(--ink-secondary)'>Birth pangs (ὠδίνουσα)</text><text x='82' y='118' text-anchor='middle' font-size='10.5' fill='var(--ink-muted)'>Deut 32:36 / Rev 12:2</text><text x='82' y='138' text-anchor='middle' font-size='9.5' fill='var(--accent-emerald)'>LOCKED SEQUENCE</text><line x1='150' y1='91' x2='174' y2='91' stroke='var(--accent-emerald)' stroke-width='1.8' marker-end='url(#arrE)'/><rect x='178' y='30' width='136' height='122' rx='10' fill='var(--bg-canvas)' stroke='var(--accent-gold)' stroke-width='1.5'/><text x='246' y='52' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--accent-gold)'>STAGE 2 · v.19</text><text x='246' y='78' text-anchor='middle' font-size='13' font-weight='600' fill='var(--ink-primary)'>Tombs Open</text><text x='246' y='100' text-anchor='middle' font-size='11.5' font-family='Gentium Plus, serif' fill='var(--ink-secondary)'>οἱ ἐν τοῖς μνημείοις</text><text x='246' y='118' text-anchor='middle' font-size='10.5' fill='var(--ink-muted)'>John 5:28 / Ezek 37</text><text x='246' y='138' text-anchor='middle' font-size='9.5' fill='var(--accent-gold)'>VERBATIM LXX LIFT</text><line x1='314' y1='91' x2='338' y2='91' stroke='var(--accent-emerald)' stroke-width='1.8' marker-end='url(#arrE)'/><rect x='342' y='30' width='136' height='122' rx='10' fill='var(--bg-canvas)' stroke='var(--accent-blue)' stroke-width='1.5' stroke-dasharray='5 4'/><text x='410' y='52' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--accent-blue)'>STAGE 3 · v.20</text><text x='410' y='78' text-anchor='middle' font-size='13' font-weight='600' fill='var(--ink-primary)'>Shut-Door Shelter</text><text x='410' y='100' text-anchor='middle' font-size='11.5' font-family='Gentium Plus, serif' fill='var(--ink-secondary)'>μικρὸν ὅσον ὅσον</text><text x='410' y='118' text-anchor='middle' font-size='10.5' fill='var(--ink-muted)'>Heb 10:37 / Gen 7:16</text><text x='410' y='138' text-anchor='middle' font-size='9.5' fill='var(--ink-muted)'>DURATION OPEN (80%)</text><line x1='478' y1='91' x2='502' y2='91' stroke='var(--accent-emerald)' stroke-width='1.8' marker-end='url(#arrE)'/><rect x='506' y='30' width='120' height='122' rx='10' fill='var(--bg-canvas)' stroke='var(--accent-emerald)' stroke-width='1.5'/><text x='566' y='52' text-anchor='middle' font-size='9.5' font-family='JetBrains Mono, monospace' fill='var(--accent-emerald)'>STAGE 4 · v.21</text><text x='566' y='78' text-anchor='middle' font-size='13' font-weight='600' fill='var(--ink-primary)'>Exits Sanctuary</text><text x='566' y='100' text-anchor='middle' font-size='11.5' font-family='Gentium Plus, serif' fill='var(--ink-secondary)'>ἀπὸ τοῦ ἁγίου</text><text x='566' y='118' text-anchor='middle' font-size='10.5' fill='var(--ink-muted)'>Heb 9:28 / Rev 15:8</text><text x='566' y='138' text-anchor='middle' font-size='9.5' fill='var(--accent-emerald)'>1-YR WRATH BEGINS</text><text x='320' y='192' text-anchor='middle' font-size='10' font-family='JetBrains Mono, monospace' fill='var(--ink-muted)'>DASHED BORDER ON STAGE 3 = DURATION (7-DAY ARK / 1-YR WRATH / 3.5-YR) LEFT OPEN PER 80% RULE</text></g></svg>",
+      "caption": "LXX Isaiah 26:21 translates MT 'out of his place' as ἀπὸ τοῦ ἁγίου ('from the Holy Place'), locking directly into Hebrews 9:28 where the High Priest emerges from behind the heavenly veil."
+    }
+  ]
+}

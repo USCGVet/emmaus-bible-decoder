@@ -1,0 +1,250 @@
+{
+  "book": "Obadiah",
+  "chapter": 1,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Judgment of Edom’s Eagle & The Two-House Flame: Yahweh drags down Edom’s proud eagle nest set among the stars (v. 4), indicts Esau for gloating and handing fleeing Judahites to the sword in the day of calamity (vv. 10–14), pivots to the Day of Yahweh upon ALL nations (v. 15), and unites Jacob + Joseph as one consuming flame before “rescued men” (LXX σεσῳσμένοι, v. 21) rule from Mount Zion.",
+  "anchors": [
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The vision of Obdias. Thus saith the Lord God to Idumea; I have heard a report from the Lord, and he has sent forth a message to the nations.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Arise ye, and let us rise up against her to war.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Behold, I have made thee small among the Gentiles: thou art greatly dishonoured. The pride of thine heart has elated thee, dwelling [as thou dost] in the holes of the rocks, [as one that] exalts his habitation, saying in his heart, Who will bring me down to the ground?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "If thou shouldest mount up as the eagle, and if thou shouldest make thy nest among the stars, thence will I bring thee down, saith the Lord.",
+      "highlights": [
+        {
+          "phrase": "If thou shouldest mount up as the eagle, and if thou shouldest make thy nest among the stars, thence will I bring thee down, saith the Lord.",
+          "type": "second_temple",
+          "preview": "Edom’s Eagle Nest Among the Stars (נֶשֶׁר / ἀετός) → Literal cliff-fortress Sela AND the classic ancient Jewish bridge linking Edom to Rome’s imperial Eagle!",
+          "hebrew": "אִם־תַּגְבִּיהַּ כַּנֶּשֶׁר וְאִם־בֵּין כּוֹכָבִים שִׂים קִנֶּךָ (ka-nesher — “Though you soar high like the eagle, though your nest is set among the stars”)",
+          "lxx_greek": "ἐὰν μετεωρισθῇς ὡς ἀετὸς καὶ ἐὰν ἀνὰ μέσον τῶν ἄστρων θῇς νοσσιάν σου (hōs aetos — “Though you lift yourself up as an eagle, and though you set your nest among the stars”)",
+          "second_temple_bridge": "Ancient Jewish Targums and Talmud explicitly decoded “Edom” as Rome, seeing Rome’s legionary Eagle standard (aquila) and empire-building pride mirrored in Obadiah 1:4 and Jeremiah 49:16.",
+          "nt_key": "Jeremiah 49:16; Isaiah 14:13–15; Revelation 18:7–8",
+          "note": "Literally aimed at Edom’s towering sandstone cliff-strongholds of Sela/Petra (v. 3), Obadiah 1:4 deliberately echoes the cosmic hubris of Babylon’s king (“above the stars of God,” Isa 14:13). Because Rome adopted the Eagle (ἀετός / aquila) as its imperial banner and later carried that emblem across Western Christendom, ancient Jewish commentators read Edom as Rome’s spiritual archetype—held cleanly per the 80% Rule as a potent typological echo anchored in literal Mount Seir.",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "obad1_edom_indictment_table"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "If thieves came in to thee, or robbers by night, where wouldest thou have been cast away? would they not have stolen [just] enough for themselves? and if grape-gatherers went in to thee, would they not leave a gleaning?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "How has Esau been searched out, and [how] have his hidden things been detected?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "They sent thee to thy coasts: all the men of thy covenant have withstood thee; thine allies have prevailed against thee, they have set snares under thee: they have no understanding.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "In that day, saith the Lord, I will destroy the wise men out of Idumea, and understanding out of the mount of Esau.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And thy warriors from Thæman shall be dismayed, to the end that man may be cut off from the mount of Esau.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Because of the slaughter and the sin [committed against] thy brother Jacob, shame shall cover thee, and thou shalt be cut off for ever.",
+      "highlights": [
+        {
+          "phrase": "Because of the slaughter and the sin [committed against] thy brother Jacob, shame shall cover thee, and thou shalt be cut off for ever.",
+          "type": "lxx_bridge",
+          "preview": "חָמָס (Flood violence!) / LXX σφαγὴν καὶ ἀσέβειαν (“slaughter & impiety against your brother”) → Standing aloof while Jerusalem falls makes Edom an accomplice (v. 11)",
+          "hebrew": "מֵחֲמַס אָחִיךָ יַעֲקֹב (me-chamas achikha Ya’aqov — “Because of the violence done to your brother Jacob”; exact Flood violence noun of Gen 6:11)",
+          "lxx_greek": "διὰ τὴν σφαγὴν καὶ τὴν ἀσέβειαν τὴν εἰς τὸν ἀδελφόν σου Ιακωβ (sphagēn kai asebeian — “Because of the slaughter and the ungodliness against your brother Jacob”)",
+          "nt_key": "Genesis 6:11; Ezekiel 35:5; Joel 3:2–3; Romans 11:18–21",
+          "note": "Notice the chilling escalation in v. 11 immediately after v. 10: even “standing on the other side” while foreigners cast lots for Jerusalem made Edom “like one of them!” LXX intensifies Hebrew chamas (“violence”) to “slaughter and impiety against your brother Jacob,” exposing anti-Jewish hostility during Israel’s chastisement as brother-betrayal directly condemned by Paul in Romans 11:18.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "obad1_edom_indictment_table"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "From the day that thou stoodest in opposition [to him], in the days when foreigners were taking captive his forces, and strangers entered into his gates, and cast lots on Jerusalem, thou also wast as one of them.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And thou shouldest not have looked on the day of thy brother in the day of strangers; nor shouldest thou have rejoiced against the children of Juda in the day of their destruction; neither shouldest thou have boasted in the day of [their] affliction.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Neither shouldest thou have gone into the gates of the people in the day of their troubles; nor yet shouldest thou have looked upon their gathering in the day of their destruction, nor shouldest thou have attacked their host in the day of their perishing.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Neither shouldest thou have stood at the opening of their passages, to destroy utterly those of them that were escaping; neither shouldest thou have shut up his fugitives in the day of affliction.",
+      "highlights": [
+        {
+          "phrase": "Neither shouldest thou have stood at the opening of their passages, to destroy utterly those of them that were escaping; neither shouldest thou have shut up his fugitives in the day of affliction.",
+          "type": "legal_covenant",
+          "preview": "Cutting Off Refugees at the Crossroads → Exact mirror of Ezekiel 35:5 & polar opposite of Matthew 25:34–40’s sheep nations sheltering Christ’s brothers!",
+          "hebrew": "וְאַל־תַּעֲמֹד עַל־הַפֶּרֶק לְהַכְרִית אֶת־פְּלִיטָיו (le-hakhrit et-pelitav — “Do not stand at the crossroads to cut off his fugitives”)",
+          "lxx_greek": "μηδὲ ἐπιστῇς ἐπὶ τὰς διεκβολὰς αὐτῶν τοῦ ἐξολεθρεῦσαι τοὺς ἀνασῳζομένους αὐτῶν (“Neither stand at their outlets to utterly destroy those of them who are escaping”)",
+          "nt_key": "Matthew 25:34–40; Ezekiel 35:5; Genesis 45:7, 15 (Joseph sheltering the remnant!)",
+          "note": "Contrast two diametrically opposite postures toward Judah in the day of distress: Edom stands at the crossroads cutting off Jewish fugitives and delivering survivors up to slaughter (Obad 1:14; Ezek 35:5), whereas Joseph shelters his brothers in Goshen and weeps on their shoulders (Gen 45:7–15)—the exact dividing line Jesus enforces at the Sheep & Goats judgment of the nations in Matthew 25:34–40!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "obad1_edom_indictment_table"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "For the day of the Lord is near upon all the Gentiles: as thou hast done, so shall it be [done] to thee: thy recompense shall be returned on thine [own] head.",
+      "highlights": [
+        {
+          "phrase": "For the day of the Lord is near upon all the Gentiles: as thou hast done, so shall it be [done] to thee: thy recompense shall be returned on thine [own] head.",
+          "type": "typology_clock",
+          "preview": "Pivot from Edom to ALL Nations → Universal lex talionis standard of the Day of Yahweh (Joel 3:14; Matt 25:32; Rev 18:6)",
+          "hebrew": "כִּי־קָרוֹב יוֹם־יְהוָה עַל־כָּל־הַגּוֹיִם כַּאֲשֶׁר עָשִׂיתָ יֵעָשֶׂה לָּךְ (“For the day of YHWH is near upon all the nations; as you have done, it shall be done to you”)",
+          "lxx_greek": "διότι ἐγγὺς ἡμέρα κυρίου ἐπὶ πάντα τὰ ἔθνη· ὃν τρόπον ἐποίησας, οὕτως ἔσται σοι (“For the day of the Lord is near upon all the nations; in the way you have done, so shall it be to you”)",
+          "nt_key": "Joel 3:2, 14; Matthew 25:31–46; Revelation 18:6; Galatians 6:7",
+          "note": "Right at v. 15, Obadiah widens the lens from local Mount Seir to ALL GENTILE NATIONS (כָּל־הַגּוֹיִם / πάντα τὰ ἔθνη): Edom becomes the courtroom precedent proving every empire and people on earth will be measured by the exact standard it dealt to Jacob during the Day of Yahweh.",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "obad1_edom_indictment_table"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "For as thou hast drunk upon my holy mountain, [so] shall all the nations drink wine; they shall drink, and go down, and be as if they were not.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But on mount Sion there shall be deliverance, and there shall be a sanctuary; and the house of Jacob shall take for an inheritance those that took them for an inheritance.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the house of Jacob shall be fire, and the house of Joseph a flame, and the house of Esau [shall be] for stubble; and [Israel] shall flame forth against them, and shall devour them, and there shall not be a corn-field [left] to the house of Esau; because the Lord has spoken.",
+      "highlights": [
+        {
+          "phrase": "And the house of Jacob shall be fire, and the house of Joseph a flame, and the house of Esau [shall be] for stubble;",
+          "type": "typology_clock",
+          "preview": "Jacob + Joseph Reunited as One Flame → Directly pairs Judah & northern Ephraim/Joseph (Ezek 37:19; Gen 48–49) consuming Esau’s hostility!",
+          "hebrew": "וְהָיָה בֵית־יַעֲקֹב אֵשׁ וּבֵית יוֹסֵף לֶהָבָה וּבֵית עֵשָׂו לְקַשׁ (“And the house of Jacob shall be a fire, and the house of Joseph a flame, and the house of Esau stubble”)",
+          "lxx_greek": "καὶ ἔσται ὁ οἶκος Ιακωβ πῦρ, ὁ δὲ οἶκος Ιωσηφ φλόξ, ὁ δὲ οἶκος Ησαυ εἰς καλάμην (“And the house of Jacob shall be fire, and the house of Joseph a flame, and the house of Esau for stubble”)",
+          "nt_key": "Ezekiel 37:16–22 (Stick of Judah + Stick of Joseph); Zechariah 10:6; Zechariah 12:6",
+          "note": "Notice the unmistakable Two-House reunion right inside Obadiah’s climax: BOTH the house of Jacob (Judah) AND the house of Joseph (Ephraim/Manasseh, Gen 48:19; Ezek 37:19) operate together as fire and flame—reversing centuries of fraternal division and fulfilling Isaac’s ancient word that Jacob would outlast Esau’s sword (Gen 27:40; Num 24:18).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "obad1_edom_indictment_table"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And they [that dwell] in the south shall inherit the mount of Esau, and they in the plain the Philistines: and they shall inherit the mount of Ephraim, and the plain of Samaria, and Benjamin, and the land of Galaad.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And this [shall be] the domain of the captivity of the children of Israel, the land of the Chananites as far as Sarepta; and the captives of Jerusalem [shall inherit] as far as Ephratha; they shall inherit the cities of the south.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And they that escape shall come up from mount Sion, to take vengeance on the mount of Esau; and the kingdom shall be the Lord's.",
+      "highlights": [
+        {
+          "phrase": "And they that escape shall come up from mount Sion, to take vengeance on the mount of Esau; and the kingdom shall be the Lord's.",
+          "type": "lxx_bridge",
+          "preview": "MT מוֹשִׁעִים (“saviors”) vs. LXX ἄνδρες σεσῳσμένοι (“SAVED/RESCUED MEN”) → Echoes saints judging the world (1 Cor 6:2) & Rev 11:15 (“the kingdom has become our Lord’s”)",
+          "hebrew": "וְעָלוּ מוֹשִׁעִים בְּהַר צִיּוֹן לִשְׁפֹּט אֶת־הַר עֵשָׂו וְהָיְתָה לַיהוָה הַמְּלוּכָה (“And saviors shall go up to Mount Zion to judge Mount Esau, and the kingdom shall be YHWH’s”)",
+          "lxx_greek": "καὶ ἀναβήσονται ἄνδρες σεσῳσμένοι ἐξ ὄρους Σιων τοῦ ἐκδικῆσαι τὸ ὄρος Ησαυ, καὶ ἔσται τῷ κυρίῳ ἡ βασιλεία (“And men who have been saved shall go up from Mount Zion to take vengeance on Mount Esau, and the kingdom shall be the Lord’s”)",
+          "nt_key": "Revelation 11:15 (ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ κυρίου ἡμῶν); Revelation 14:1; 1 Corinthians 6:2; Daniel 7:22",
+          "note": "Watch the illuminating MT vs. LXX vocalization shift: reading the identical Hebrew consonants מושיעים as active (MT) yields “deliverers/saviors” (like Judges’ deliverers), while reading them as passive (LXX) yields ἄνδρες σεσῳσμένοι (“SAVED/RESCUED MEN ascending from Mount Zion to execute justice on Mount Esau”)—a vivid shadow of the redeemed saints standing with the Lamb on Mount Zion (Rev 14:1; 1 Cor 6:2) as the Seventh Trumpet proclaims Obadiah’s closing sentence: “The kingdom of the world has become the kingdom of our Lord!” (Rev 11:15).",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "obad1_edom_indictment_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "they that escape",
+          "greek": "ἄνδρες σεσῳσμένοι",
+          "tag": "LXX ⇄ MT",
+          "tip": "Lit. 'rescued / saved men' (passive); MT reads active 'saviors / deliverers' (moshi'im)."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 1,
+  "lxx_structural_note": "Obadiah is the shortest book in the Old Testament yet packs key Septuagint nuances: (1) v. 10 intensifies Hebrew “violence” (חָמָס) into τὴν σφαγὴν καὶ τὴν ἀσέβειαν (“the slaughter and impiety against your brother Jacob”); and (2) v. 21 renders Hebrew “saviors” (מוֹשִׁעִים) as ἄνδρες σεσῳσμένοι (“rescued/saved men ascending out of Mount Zion to judge Mount Esau, and the kingdom shall be the Lord’s”—echoing Rev 11:15 & 1 Cor 6:2).",
+  "exhibits": [
+    {
+      "id": "obad1_edom_indictment_table",
+      "type": "table",
+      "title": "Obadiah 1: Edom’s Spirit vs. Joseph’s Spirit Toward Judah",
+      "subtitle": "Contrasting the two rival postures toward Israel during its days of chastisement across Scripture.",
+      "verses": [
+        4,
+        10,
+        14,
+        15,
+        18,
+        21
+      ],
+      "columns": [
+        "Crisis Moment",
+        "Esau / Edom Posture (Obadiah 1 & Ezek 35)",
+        "Joseph / Romans 11 Posture (Gen 45 & Rom 11)"
+      ],
+      "rows": [
+        [
+          "Self-Image",
+          "Eagle soaring above the stars; arrogant boasting (v. 4; Ezek 35:13)",
+          "Humble grafted branch warning: “Do not be arrogant” (Rom 11:18–20)"
+        ],
+        [
+          "When Judah falls",
+          "Stands aloof, gloats, casts lots for Jerusalem (vv. 11–12)",
+          "Weeps over Judah’s shoulders & longs for their regrafting (Gen 45:15; Rom 11:23)"
+        ],
+        [
+          "Treatment of survivors",
+          "Ambushes fugitives at crossroads & hands them to the sword (v. 14)",
+          "Preserves a remnant (κατάλειμμα) in Goshen & blesses them (Gen 45:7; Matt 25:40)"
+        ],
+        [
+          "Final Verdict",
+          "Recompense returns on Edom’s head; consumed as stubble (vv. 15, 18)",
+          "Saved men on Mount Zion reign in Yahweh’s Kingdom (v. 21; Rev 11:15)"
+        ]
+      ]
+    }
+  ]
+}

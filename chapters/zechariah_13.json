@@ -1,0 +1,187 @@
+{
+  "book": "Zechariah",
+  "chapter": 13,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Opened Fountain, The Struck Shepherd, & The 2/3–1/3 Crucible: Immediately after Judah beholds the Pierced One (12:10), a cleansing fountain opens in Jerusalem (v. 1), the Father’s sword strikes “My Shepherd, the Man who is My Associate” scattering the sheep (v. 7 → Matt 26:31), and two-thirds in the land perish while the surviving one-third passes through refining fire until they call on Yahweh’s Name and are restored as “My people” (vv. 8–9).",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In that day every place shall be opened to the house of David and to the inhabitants of Jerusalem for removal and for separation.",
+      "highlights": [
+        {
+          "phrase": "In that day every place shall be opened to the house of David and to the inhabitants of Jerusalem for removal and for separation.",
+          "type": "legal_covenant",
+          "preview": "Opened Fountain (מָקוֹר / πηγή) → Immediate sequel to beholding the Pierced One (12:10); mirrors John 19:34’s pierced side & Ezekiel 36:25’s clean water!",
+          "hebrew": "יִהְיֶה מָקוֹר נִפְתָּח לְבֵית דָּוִיד ... לְחַטַּאת וּלְנִדָּה (maqor niftach — “There shall be a fountain opened for the house of David ... for sin and for uncleanness”)",
+          "lxx_greek": "ἔσται πᾶς τόπος διανοιγόμενος τῷ οἴκῳ Δαυιδ ... εἰς τὴν μετακίνησιν καὶ εἰς τὸν χωρισμόν (“Every place shall be opened to the house of David ... for removal and for separation”)",
+          "nt_key": "John 19:34 (blood and water from His pierced side); Ezekiel 36:25; Hebrews 9:13–14; Hebrews 10:22",
+          "note": "Read Zechariah 13:1 straight across the chapter break from 12:10: the moment Judah looks upon the Pierced One in Spirit-poured repentance, a cleansing fountain for sin (חַטָּאת) and impurity (נִדָּה—the exact impurity word of Ezek 36:17, 25!) bursts open for David’s house and Jerusalem, fulfilling the blood-and-water cleansing opened at Calvary (John 19:34; Heb 10:22).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "zech13_refining_timeline"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "every place",
+          "greek": "πᾶς τόπος",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX reads 'every place' for MT 'a fountain/spring' (maqor) — and 'removal/separation' for MT 'sin and impurity.'"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And it shall come to pass in that day, saith the Lord of hosts, [that] I will utterly destroy the names of the idols from off the land, and there shall be no longer [any] remembrance of them: and I will cut off the false prophets and the evil spirit from the land.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And it shall come to pass, if a man will yet prophesy, that his father and his mother which gave birth to him shall say to him, Thou shalt not live; for thou hast spoken lies in the name of the Lord: and his father and his mother who gave him birth shall bind him as he is prophesying.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And it shall come to pass in that day, [that] the prophets shall be ashamed every one of his vision when he prophesies; and they shall clothe themselves with a garment of hair, because they have lied.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And [one] shall say, I am not a prophet, for I am a tiller of the ground, for a man brought me up [thus] from my youth.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And I will say to him, What are these wounds between thine hands? and he shall say, [Those] with which I was wounded in my beloved house.",
+      "highlights": [
+        {
+          "phrase": "And I will say to him, What are these wounds between thine hands? and he shall say, [Those] with which I was wounded in my beloved house.",
+          "type": "lxx_bridge",
+          "preview": "LXX ἀνὰ μέσον τῶν χειρῶν σου (“in the midst of your hands!”) → Primary context: ashamed false prophets (vv. 2–5); possible ironic shadow of Christ (80% Rule)",
+          "hebrew": "מָה הַמַּכּוֹת הָאֵלֶּה בֵּין יָדֶיךָ ... אֲשֶׁר הֻכֵּיתִי בֵּית מְאַהֲבָי (bein yadekha — literally “between your hands”)",
+          "lxx_greek": "Τί αἱ πληγαὶ αὗται ἀνὰ μέσον τῶν χειρῶν σου; ... Ἃς ἐπλήγην ἐν τῷ οἴκῳ τῷ ἀγαπητῷ μου (“‘What are these wounds between your hands?’ ... ‘Those with which I was wounded in my beloved house’”)",
+          "nt_key": "John 1:11 (“He came to His own, and His own people did not receive Him”); John 20:27; 1 Kings 18:28",
+          "note": "Applying the 80% Rule honestly: in strict immediate context (vv. 2–6), the speaker is a disgraced false prophet denying his self-inflicted ritual scars (cf. 1 Kgs 18:28) when idols and false spirits are banished from Israel. Yet LXX’s literal “wounds in the midst of your hands” received “in the house of my beloved” sits directly one verse before the struck Shepherd of v. 7—making its Messianic resonance an intriguing secondary echo, never forced over v. 7’s explicit Gospel citation.",
+          "confidence": "inconclusive",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Awake, O sword, against my shepherds, and against the man [who is] my citizen, saith the Lord Almighty: smite the shepherds, and draw out the sheep: and I will bring mine hand upon the little ones.",
+      "highlights": [
+        {
+          "phrase": "Awake, O sword, against my shepherds, and against the man [who is] my citizen, saith the Lord Almighty: smite the shepherds, and draw out the sheep:",
+          "type": "lxx_bridge",
+          "preview": "QUOTED VERBATIM BY JESUS (Matt 26:31; Mark 14:27) → “Man who is My Associate (עֲמִיתִי)” struck by the Father’s sword, scattering the sheep into diaspora!",
+          "hebrew": "עַל־רֹעִי וְעַל־גֶּבֶר עֲמִיתִי ... הַךְ אֶת־הָרֹעֶה וּתְפוּצֶיןָ הַצֹּאן (gever amiti — “the Man My Associate/Equal”!)",
+          "lxx_greek": "ἐπὶ τοὺς ποιμένας μου [Codex A: τὸν ποιμένα] καὶ ἐπ᾽ ἄνδρα πολίτην μου ... πατάξατε [Matt 26:31: Πατάξω τὸν ποιμένα] (“against My shepherds [Codex A: My shepherd] and against the man My fellow-citizen ... smite!” [Matt 26:31: “I will strike the shepherd”])",
+          "nt_key": "Matthew 26:31; Mark 14:27; John 10:11, 30; Isaiah 53:10",
+          "note": "Jesus locks Zechariah 13:7 directly to Calvary on the night of Gethsemane (Matt 26:31; Mark 14:27)! Look at the astonishing title Yahweh gives the struck Shepherd: גֶּבֶר עֲמִיתִי (“the Man who is My Associate/Equal”; LXX ἄνδρα πολίτην μου—“the Man My FELLOW-CITIZEN,” same civic root as Anchor A’s πολιτεία!). Notice also the MT vs. LXX delta: MT singular “strike the Shepherd” matches Jesus’ quotation, whereas LXX Vaticanus pluralized it to “shepherds.” Once the Shepherd is struck, the sheep scatter—launching the exact dispersion leading into vv. 8–9’s refining crucible!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "zech13_refining_timeline"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "my shepherds",
+          "greek": "τοὺς ποιμένας μου",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX pluralizes 'shepherds'; MT has singular 'my shepherd' — quoted by Jesus in Matt 26:31 & Mark 14:27!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And it shall come to pass, [that] in all the land, saith the Lord, two parts thereof shall be cut off and perish; but the third shall be left therein.",
+      "highlights": [
+        {
+          "phrase": "And it shall come to pass, [that] in all the land, saith the Lord, two parts thereof shall be cut off and perish; but the third shall be left therein.",
+          "type": "typology_clock",
+          "preview": "THE 2/3 CUT OFF & 1/3 SURVIVING REMNANT → Explicit prophetic arithmetic of the final refining strike on the land before national restoration (Anchor A; Ezek 5:1–4; 21:27)",
+          "hebrew": "פִּי־שְׁנַיִם בָּהּ יִכָּרְתוּ יִגְוָעוּ וְהַשְּׁלִשִׁית יִוָּתֶר בָּהּ (pi-shenayim ... ve-ha-shelishit — “Two-thirds in it shall be cut off and perish, and one-third shall be left alive in it”)",
+          "lxx_greek": "τὰ δύο μέρη αὐτῆς ἐξολεθρευθήσονται καὶ ἐκλείψουσιν, τὸ δὲ τρίτον ὑπολειφθήσεται ἐν αὐτῇ (“Two parts of it shall be cut off and perish, but the third shall be left in it”)",
+          "nt_key": "Ezekiel 5:1–4, 12 (threefold division of hair); Ezekiel 21:27; Deuteronomy 32:36; Romans 9:27; Romans 11:5",
+          "note": "Zechariah 13:8 states bluntly what Anchor A tracks across Ezekiel 21 and Deuteronomy 32:36: unbelieving regathered Israel does NOT glide painlessly into the Millennium. In the final refining crisis across the land, two-thirds perish while one-third remains alive to pass through the furnace (v. 9)—echoing Ezekiel 5:1–12’s thirds and proving why secular statehood is NOT yet the resurrected, cleansed Israel of Ezekiel 37.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "zech13_refining_timeline"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And I will bring the third [part] through the fire, and I will try them as silver is tried, and I will prove them as gold is proved: they shall call upon my name, and I will hear them, and say, This is my people: and they shall say, The Lord [is] my God.",
+      "highlights": [
+        {
+          "phrase": "And I will bring the third [part] through the fire, and I will try them as silver is tried, and I will prove them as gold is proved: they shall call upon my name, and I will hear them, and say, This is my people: and they shall say, The Lord [is] my God.",
+          "type": "lxx_bridge",
+          "preview": "1/3 Refined Like Gold (1 Pet 1:7) + LXX ἐπικαλέσεται τὸ ὄνομά μου → Remnant calls on Yahweh’s Name (Rom 10:13; Matt 23:39) & regrafted as “My people” (Hos 2:23; Rom 9:25)!",
+          "hebrew": "וְצֵרַפְתִּים כִּצְרֹף אֶת־הַכֶּסֶף ... הוּא יִקְרָא בִשְׁמִי ... עַמִּי הוּא (“And I will refine them as one refines silver ... they will call upon My name ... ‘They are My people’”)",
+          "lxx_greek": "καὶ πυρώσω αὐτοὺς ὡς πυροῦται τὸ ἀργύριον ... οὗτος ἐπικαλέσεται τὸ ὄνομά μου ... Λαός μου οὗτός ἐστιν (“And I will try them by fire as silver is tried ... this one shall call upon My name ... ‘This is My people’”)",
+          "nt_key": "1 Peter 1:7 (gold tested by fire); Romans 10:13 (“everyone who calls on the Name of the Lord”); Matthew 23:39; Hosea 2:23 / Romans 9:25–26; Romans 11:26",
+          "note": "Fire is NOT God’s tool to annihilate Israel—it is a silversmith’s crucible purifying the surviving one-third until all dross and false treaties burn away! Watch the exact chain of NT echoes closing v. 9: refined like gold (1 Pet 1:7) → calling on the Lord’s Name (LXX ἐπικαλέσεται τὸ ὄνομά μου, identical to Gen 4:26, Joel 2:32, Acts 2:21 & Rom 10:13, answering Jesus’ condition in Matt 23:39: “You will not see Me again until you say, ‘Blessed is He who comes in the name of the Lord!’”) → covenant remarriage (“It is My people!”—reversing Hosea’s Lo-Ammi, Rom 9:25–26)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "zech13_refining_timeline"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 13,
+  "lxx_structural_note": "Zechariah 13 features a crucial MT vs. LXX distinction in v. 7: MT reads singular “Strike the Shepherd” (הַךְ אֶת־הָרֹעֶה), matching Jesus’ verbatim citation in Matthew 26:31 and Mark 14:27 (Πατάξω τὸν ποιμένα), whereas LXX Codex Vaticanus pluralized it (“strike the shepherds,” πατάξατε τοὺς ποιμένας; Codex Alexandrinus restores singular τὸν ποιμένα). Meanwhile, v. 9 LXX uses ἐπικαλέσεται τὸ ὄνομά μου (“call upon My Name”), linking straight to Joel 2:32, Acts 2:21, and Romans 10:13!",
+  "exhibits": [
+    {
+      "id": "zech13_refining_timeline",
+      "type": "timeline",
+      "title": "Zechariah 12–13: From the Struck Shepherd to the Purified One-Third",
+      "subtitle": "Tracing the exact redemptive arc from Gethsemane/Calvary through Israel’s crucible to national regrafting.",
+      "verses": [
+        1,
+        7,
+        8,
+        9
+      ],
+      "steps": [
+        {
+          "marker": "Calvary · 13:7",
+          "title": "Sword Strikes “My Shepherd, My Associate”",
+          "detail": "Quoted verbatim by Jesus (Matt 26:31); sheep scatter across the nations during the long diaspora.",
+          "verse": 7
+        },
+        {
+          "marker": "Global Siege · 12:2–3",
+          "title": "Jerusalem Becomes a Heavy Stone Splitting All Nations",
+          "detail": "Unbelieving regathered Jerusalem faces global coalition siege (Luke 21:24; Zech 14:2).",
+          "verse": 8
+        },
+        {
+          "marker": "The Crucible · 13:8–9a",
+          "title": "2/3 Cut Off; Surviving 1/3 Enters the Refining Fire",
+          "detail": "Counterfeit pacts burn away (Isa 28:18; Deut 32:36); surviving third refined like silver & gold (1 Pet 1:7).",
+          "verse": 8
+        },
+        {
+          "marker": "Recognition · 12:10 & 13:1",
+          "title": "Spirit of Grace Poured Out; Beholding the Pierced One",
+          "detail": "Judah mourns as for an only son (Gen 22:2; Gen 45 Joseph); cleansing fountain opens for sin (Ezek 36:25).",
+          "verse": 1
+        },
+        {
+          "marker": "Regrafting · 13:9b",
+          "title": "“They Will Call on My Name ... It Is My People!”",
+          "detail": "Fulfils Matt 23:39, Rom 10:13 & Rom 11:26 as the broken branches are grafted back into Israel’s root!",
+          "verse": 9
+        }
+      ]
+    }
+  ]
+}

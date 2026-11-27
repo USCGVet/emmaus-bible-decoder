@@ -1,0 +1,366 @@
+{
+  "book": "Genesis",
+  "chapter": 2,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The First Temple-Sanctuary and the First Adam: God finishes creation on the SIXTH day in LXX (v. 2), forms Adam as a clay vessel animated by divine breath (v. 7 → John 20:22), stations him as priest-guardian in Paradise (παράδεισος, vv. 8–15), and draws Eve from his side (πλευρά) so “the two” (LXX οἱ δύο, v. 24) become one flesh.",
+  "anchors": [
+    "hebrews_9_trigger",
+    "jeremiah_28_blueprint",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the heavens and the earth were finished, and the whole world of them.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And God finished on the sixth day his works which he made, and he ceased on the seventh day from all his works which he made.",
+      "highlights": [
+        {
+          "phrase": "And God finished on the sixth day his works which he made, and he ceased on the seventh day",
+          "type": "lxx_bridge",
+          "preview": "Landmark MT vs. LXX Delta → LXX reads “on the SIXTH day God finished” (συνετέλεσεν → John 19:30 Τετέλεσται; Heb 4:4)",
+          "hebrew": "וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ ... וַיִּשְׁבֹּת בַּיּוֹם הַשְּׁבִיעִי (ba-yom ha-shevi’i — “And on the seventh day God finished His work ... and He rested on the seventh day”)",
+          "lxx_greek": "καὶ συνετέλεσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ τὰ ἔργα αὐτοῦ ... καὶ κατέπαυσεν τῇ ἡμέρᾳ τῇ ἑβδόμῃ (tē hektē — “And God finished His works on the sixth day ... and rested on the seventh day”)",
+          "second_temple_bridge": "Jubilees 2:16, the Samaritan Pentateuch, and the Syriac Peshitta all agree with the LXX: God completed His work on the SIXTH day and rested on the seventh.",
+          "nt_key": "Hebrews 4:4, 9–10; John 5:17; John 19:30 (Τετέλεσται)",
+          "note": "One of the most famous MT vs. LXX variants in the Torah: MT literally says God “finished on the seventh day,” whereas the LXX (backed by Jubilees 2:16 and the Samaritan Pentateuch) reads “on the SIXTH day” (τῇ ἕκτῃ)—avoiding any suggestion that God worked on the Sabbath. Look at the Luke 24 echo too: LXX uses συνετέλεσεν (root τελέω, brought to full completion) right before Sabbath rest, which Jesus echoes on the sixth day of Passion Week (Friday afternoon) with Τετέλεσται (“It is finished”, John 19:30) before resting in the tomb on the Sabbath. Hebrews 4:4 quotes LXX κατέπαυσεν verbatim to anchor the coming eschatological Sabbath-rest (σαββατισμός, Heb 4:9).",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen2_eden_temple_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "sixth day",
+          "greek": "ἡμέρᾳ τῇ ἕκτῃ",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX, Samaritan Pentateuch & Syriac say God finished on the 6th day; MT reads 'seventh day.'"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And God blessed the seventh day and sanctified it, because in it he ceased from all his works which God began to do.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "This [is] the book of the generation of heaven and earth, when they were made, in the day in which the Lord God made the heaven and the earth,",
+      "highlights": [
+        {
+          "phrase": "This [is] the book of the generation of heaven and earth",
+          "type": "lxx_bridge",
+          "preview": "βίβλος γενέσεως → Exact LXX two-word phrase lifted verbatim as the opening words of the New Testament (Matt 1:1)",
+          "hebrew": "אֵלֶּה תוֹלְדוֹת הַשָּׁמַיִם וְהָאָרֶץ (elleh toledot — “These are the generations of the heavens and the earth”)",
+          "lxx_greek": "Αὕτη ἡ βίβλος γενέσεως οὐρανοῦ καὶ γῆς (hē biblos geneseōs — “This is the book of the generation of heaven and earth”)",
+          "nt_key": "Matthew 1:1 (Βίβλος γενέσεως Ἰησοῦ Χριστοῦ); Genesis 5:1",
+          "note": "In Hebrew, אֵלֶּה תוֹלְדוֹת (“these are the generations”) is the 10-fold structural hinge dividing the entire book of Genesis. The LXX renders it βίβλος γενέσεως (“book of genesis/origin”) here and in Gen 5:1. Matthew opens the entire New Testament with those exact two Greek words—Βίβλος γενέσεως Ἰησοῦ Χριστοῦ (Matt 1:1)—signaling that the arrival of Jesus is literally the New Genesis of heaven and earth. Without the LXX, that verbal lock disappears in English!",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "and every herb of the field before it was on the earth, and all the grass of the field before it sprang up, for God had not rained on the earth, and there was not a man to cultivate it.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But there rose a fountain out of the earth, and watered the whole face of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And God formed the man [of] dust of the earth, and breathed upon his face the breath of life, and the man became a living soul.",
+      "highlights": [
+        {
+          "phrase": "And God formed the man [of] dust of the earth, and breathed upon his face the breath of life, and the man became a living soul.",
+          "type": "lxx_bridge",
+          "preview": "ἔπλασεν + ἐνεφύσησεν + ψυχὴν ζῶσαν → Triple LXX lock: potter-vessels (Rom 9:20), Jesus’ breath (John 20:22), Last Adam (1 Cor 15:45)",
+          "hebrew": "וַיִּיצֶר יְהוָה אֱלֹהִים אֶת־הָאָדָם ... וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה (“And YHWH God formed the man ... and breathed into his nostrils the breath of life, and the man became a living soul”)",
+          "lxx_greek": "καὶ ἔπλασεν ὁ θεὸς τὸν ἄνθρωπον χοῦν ἀπὸ τῆς γῆς καὶ ἐνεφύσησεν εἰς τὸ πρόσωπον αὐτοῦ πνοὴν ζωῆς, καὶ ἐγένετο ὁ ἄνθρωπος εἰς ψυχὴν ζῶσαν (“And God formed man of dust from the earth, and breathed into his face the breath of life, and man became a living soul”)",
+          "second_temple_bridge": "Wisdom of Solomon 15:11 echoes this exact verb pair—God as potter molding clay and breathing (ἐμφυσήσαντα) a living spirit into man.",
+          "nt_key": "John 20:22 (ἐνεφύσησεν); 1 Corinthians 15:45; Romans 9:20–23",
+          "note": "Three locked LXX → NT bridges collide in one sentence: (1) Hebrew יָצַר (a potter shaping clay) becomes ἔπλασεν, which Paul cites in Romans 9:20–23 right beside Jeremiah’s clay vessels (σκεύη, Anchor C). (2) LXX ἐνεφύσησεν (“breathed into”) occurs ONLY ONCE in the entire New Testament—in John 20:22, when the resurrected Jesus breathes (ἐνεφύσησεν) on the apostles on Resurrection Sunday, launching New Creation. (3) Paul quotes LXX Gen 2:7 verbatim in 1 Corinthians 15:45 (“the first man Adam became εἰς ψυχὴν ζῶσαν”) to contrast the clay Adam with the Last Adam, a life-giving Spirit.",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "gen2_eden_temple_table"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And God planted a garden eastward in Edem, and placed there the man whom he had formed.",
+      "highlights": [
+        {
+          "phrase": "And God planted a garden eastward in Edem",
+          "type": "lxx_bridge",
+          "preview": "παράδεισον → LXX introduces Persian loanword “Paradise,” lifted directly by Jesus (Luke 23:43) & Revelation (Rev 2:7)",
+          "hebrew": "וַיִּטַּע יְהוָה אֱלֹהִים גַּן־בְּעֵדֶן מִקֶּדֶם (gan be-Eden mi-qedem — “And YHWH God planted a garden in Eden in the east”)",
+          "lxx_greek": "καὶ ἐφύτευσεν κύριος ὁ θεὸς παράδεισον ἐν Εδεμ κατὰ ἀνατολάς (paradeison — “And the Lord God planted a paradise in Eden toward the east”)",
+          "second_temple_bridge": "1 Enoch 32:3 and 60:8 call Eden “the Garden of Righteousness / Paradise”; Ezekiel 36:35 LXX promises restored Israel will become ὡς παράδεισος τρυφῆς (“like the Paradise of Eden”).",
+          "nt_key": "Luke 23:43; 2 Corinthians 12:4; Revelation 2:7; Ezekiel 36:35",
+          "note": "The LXX translators chose the royal Persian loanword παράδεισος (paradeisos—an enclosed royal sanctuary park) to render Hebrew גַּן (“garden”). Every New Testament mention of “Paradise”—Jesus’ promise to the thief (Luke 23:43), Paul’s ascent (2 Cor 12:4), and the overcomer’s reward (Rev 2:7)—traces directly to LXX Gen 2:8. Even more pointedly for Anchor A, Ezekiel 36:35 uses this exact Eden-Paradise phrase for Israel’s physically restored land right before Gog’s invasion!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen2_eden_temple_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "garden",
+          "greek": "παράδεισον",
+          "tag": "Greek Nuance",
+          "tip": "Greek paradeisos ('walled royal park') — the source of NT 'Paradise' (Luke 23:43, Rev 2:7)."
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And God made to spring up also out of the earth every tree beautiful to the eye and good for food, and the tree of life in the midst of the garden, and the tree of learning the knowledge of good and evil.",
+      "highlights": [
+        {
+          "phrase": "the tree of life in the midst of the garden, and the tree of learning the knowledge of good and evil",
+          "type": "typology_clock",
+          "preview": "τὸ ξύλον τῆς ζωῆς → LXX translates “tree” as ξύλον (“wood/timber”), linking Eden’s Tree directly to the Cross (1 Pet 2:24) & Rev 22:2",
+          "hebrew": "וְעֵץ הַחַיִּים בְּתוֹךְ הַגָּן וְעֵץ הַדַּעַת טוֹב וָרָע (ets ha-chayyim — “and the tree of life in the midst of the garden, and the tree of the knowledge of good and evil”)",
+          "lxx_greek": "καὶ τὸ ξύλον τῆς ζωῆς ἐν μέσῳ τῷ παραδείσῳ (to xylon tēs zōēs — “and the tree of life in the midst of the paradise”)",
+          "second_temple_bridge": "1 Enoch 24–25 envisions the Tree of Life transplanted to the holy Temple-mountain for the righteous after final judgment; Wisdom 14:7 blesses the ξύλον (“wood”) bringing righteousness.",
+          "nt_key": "Revelation 2:7; Revelation 22:2, 14; Acts 5:30; Galatians 3:13; 1 Peter 2:24",
+          "note": "Instead of the ordinary Greek word for a living tree (δένδρον), the LXX renders Hebrew עֵץ as ξύλον (“wood/timber”). Revelation 2:7 and 22:2, 14 lift τὸ ξύλον τῆς ζωῆς verbatim from LXX Gen 2:9, while Acts 5:30, Galatians 3:13, and 1 Peter 2:24 repeatedly name the Cross τὸ ξύλον—uniting the forbidden wood of Genesis, Noah’s wooden ark (Wis 14:7), Jeremiah’s wooden yoke (LXX Jer 35:13), the Cross, and the restored Tree of Life in one continuous lexical chain.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen2_eden_temple_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "tree of life",
+          "greek": "ξύλον τῆς ζωῆς",
+          "tag": "Greek Nuance",
+          "tip": "Greek xylon ('wood / timber') — the exact term the Apostles use for the Cross (Acts 5:30, 1 Pet 2:24)."
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And a river proceeds out of Edem to water the garden, thence it divides itself into four heads.",
+      "highlights": [
+        {
+          "phrase": "And a river proceeds out of Edem to water the garden, thence it divides itself into four heads.",
+          "type": "typology_clock",
+          "preview": "Eden as Cosmic Temple-Mountain → Single source river flowing outward (ἐκπορεύεται) reappears in Ezekiel 47 & Revelation 22:1",
+          "hebrew": "וְנָהָר יֹצֵא מֵעֵדֶן לְהַשְׁקוֹת אֶת־הַגָּן (nahar yotse me-Eden — “And a river went out from Eden to water the garden”)",
+          "lxx_greek": "ποταμὸς δὲ ἐκπορεύεται ἐξ Εδεμ ποτίζειν τὸν παράδεισον (potamos ekporeuetai — “And a river goes forth out of Eden to water the paradise”)",
+          "nt_key": "Ezekiel 47:1–12; Ezekiel 28:13–14; John 7:38; Revelation 22:1–2",
+          "note": "Because a single river divides downward into four headwaters, Eden sits at an elevated summit—which Ezekiel 28:13–14 explicitly calls “Eden, the garden of God... the holy mountain of God.” Notice also v. 12’s pure gold and onyx stone (שֹׁהַם), the exact materials later mandated for the Tabernacle and High Priest’s shoulders (Ex 25:7; 28:9). The verb ἐκπορεύεται (“flows out”) reappears verbatim in Revelation 22:1 as the river of the water of life flowing from the throne of God and the Lamb (parallel to Ezekiel 47’s Millennial Temple river).",
+          "confidence": "strong_echo",
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "gen2_eden_temple_table"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "The name of the one, Phisom, this it is which encircles the whole land of Evilat, where there is gold.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the gold of that land is good, there also is carbuncle and emerald.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And the name of the second river is Geon, this it is which encircles the whole land of Ethiopia.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the third river is Tigris, this is that which flows forth over against the Assyrians. And the fourth river is Euphrates.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the Lord God took the man whom he had formed, and placed him in the garden of Delight, to cultivate and keep it.",
+      "highlights": [
+        {
+          "phrase": "placed him in the garden of Delight, to cultivate and keep it.",
+          "type": "legal_covenant",
+          "preview": "לְעָבְדָהּ וּלְשָׁמְרָהּ (“serve & guard”) → Exact technical job description of Levitical priests guarding the Tabernacle (Num 3:7–8; 18:5–7)",
+          "hebrew": "לְעָבְדָהּ וּלְשָׁמְרָהּ (le-ovdah u-le-shomrah — “to serve it and to guard it”)",
+          "lxx_greek": "ἐργάζεσθαι αὐτὸν καὶ φυλάσσειν (ergazesthai kai phylassein — “to till/work it and to guard/keep it”)",
+          "second_temple_bridge": "Jubilees 3:27 explicitly portrays Adam offering sweet frankincense in Eden as the prototype high priest.",
+          "nt_key": "Numbers 3:7–8; Numbers 8:26; Numbers 18:5–7; Revelation 1:6; Revelation 5:10",
+          "note": "In the entire Pentateuch, whenever the Hebrew verb pair עָבַד (avad, “work/serve”) and שָׁמַר (shamar, “guard/keep”) occur together with a sacred precinct as their object (Num 3:7–8; 8:26; 18:5–7), they strictly designate the Levitical priesthood’s duty to serve and guard the sanctuary from unclean intrusion. Adam was commissioned not as an idle gardener, but as priest-king of God’s first sanctuary—which explains why failing to guard Eden against the serpent in chapter 3 resulted in immediate priestly expulsion while cherubim assumed his שָׁמַר guard post (3:24).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen2_eden_temple_table"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "And the Lord God gave a charge to Adam, saying, Of every tree which is in the garden thou mayest freely eat,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "but of the tree of the knowledge of good and evil—of it ye shall not eat, but in whatsoever day ye eat of it, ye shall surely die.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the Lord God said, [It is] not good that the man should be alone, let us make for him a help suitable to him.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And God formed yet farther out of the earth all the wild beasts of the field, and all the birds of the sky, and he brought them to Adam, to see what he would call them, and whatever Adam called any living creature, that was the name of it.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Adam gave names to all the cattle and to all the birds of the sky, and to all the wild beasts of the field, but for Adam there was not found a help like to himself.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And God brought a trance upon Adam, and he slept, and he took one of his ribs, and filled up the flesh instead thereof.",
+      "highlights": [
+        {
+          "phrase": "And God brought a trance upon Adam, and he slept, and he took one of his ribs",
+          "type": "lxx_bridge",
+          "preview": "πλευρά (“side”) → Exact Greek noun used in John 19:34 for Christ’s pierced side, from which the Bride (Church) is born",
+          "hebrew": "וַיַּפֵּל יְהוָה אֱלֹהִים תַּרְדֵּמָה עַל־הָאָדָם ... וַיִּקַּח אַחַת מִצַּלְעֹתָיו (tardemah; tsela — “And YHWH God caused a deep sleep to fall upon the man ... and took one of his ribs/sides”)",
+          "lxx_greek": "καὶ ἐπέβαλεν ὁ θεὸς ἔκστασιν ἐπὶ τὸν Αδαμ ... καὶ ἔλαβεν μίαν τῶν πλευρῶν αὐτοῦ (ekstasin; pleurōn — “And God cast a trance/ecstasy upon Adam ... and took one of his ribs/sides”)",
+          "nt_key": "John 19:34 (ἔνυξεν αὐτοῦ τὴν πλευράν); Ephesians 5:25–32; Acts 10:10 (ἔκστασις)",
+          "note": "Hebrew צֵלָע (tsela) means “side” (the same architectural term used for the Tabernacle’s side frames in Ex 26:20, 26!), and the LXX translates it πλευρά (“side”). Strikingly, John 19:34 uses this exact Greek word πλευρά when the spear pierces the sleeping Last Adam’s side on the Cross, pouring forth blood and water—which apostolic typology (paired with Paul’s Gen 2:24 quote in Eph 5:30–32) reads as the birth of the New Eve (the Church) from Christ’s opened side. Notice also LXX ἔκστασιν (“trance/ecstasy”)—the identical word used for Abram’s covenant-cutting trance (Gen 15:12) and Peter’s rooftop vision (Acts 10:10).",
+          "confidence": "strong_echo",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen2_eden_temple_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "trance",
+          "greek": "ἔκστασιν",
+          "tag": "Greek Nuance",
+          "tip": "Greek ekstasis ('prophetic trance / stupor') — same word as Peter's rooftop vision (Acts 10:10)."
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And God formed the rib which he took from Adam into a woman, and brought her to Adam.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And Adam said, This now is bone of my bones, and flesh of my flesh; she shall be called woman, because she was taken out of her husband.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Therefore shall a man leave his father and his mother and shall cleave to his wife, and they two shall be one flesh.",
+      "highlights": [
+        {
+          "phrase": "Therefore shall a man leave his father and his mother and shall cleave to his wife, and they two shall be one flesh.",
+          "type": "lxx_bridge",
+          "preview": "LXX-Only οἱ δύο (“the TWO”) → Absent from MT Hebrew, yet quoted verbatim by Jesus (Matt 19:5) & Paul (Eph 5:31–32)",
+          "hebrew": "וְדָבַק בְּאִשְׁתּוֹ וְהָיוּ לְבָשָׂר אֶחָד (ve-hayu le-vasar echad — NO word “two” in MT!)",
+          "lxx_greek": "καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ, καὶ ἔσονται οἱ δύο εἰς σάρκα μίαν (hoi dyo eis sarka mian — “and shall cleave to his wife, and the two shall become one flesh”)",
+          "nt_key": "Matthew 19:5; Mark 10:8; 1 Corinthians 6:16; Ephesians 5:31–32",
+          "note": "A textbook demonstration of the New Testament relying on the Septuagint: the Masoretic Hebrew literally reads “and they shall become one flesh”—the word “two” is completely absent from MT. Yet the ~200 BC LXX (alongside the Samaritan Pentateuch) reads οἱ δύο (“and THE TWO shall become one flesh”). Every single time Jesus (Matt 19:5; Mark 10:8) and Paul (1 Cor 6:16; Eph 5:31) quote Genesis 2:24, they quote the LXX wording with οἱ δύο—and Paul unlocks this verse as a concealed Luke 24 blueprint: “This mystery is profound, and I am saying that it refers to Christ and the Church” (Eph 5:32).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen2_eden_temple_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "they two",
+          "greek": "οἱ δύο",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX explicitly adds 'the two' (absent in MT) — quoted verbatim by Jesus (Matt 19:5) and Paul (Eph 5:31)."
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And the two were naked, both Adam and his wife, and were not ashamed.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 2,
+  "lxx_structural_note": "Genesis 2 showcases two landmark MT vs. LXX divergences quoted directly across the New Testament: (1) In v. 2, MT states God finished His work “on the seventh day,” whereas the LXX (supported by the Samaritan Pentateuch, Syriac Peshitta, and Jubilees 2:16) reads “on the SIXTH day” (ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ), preserving strict Sabbath cessation and paralleling Christ’s Friday “Τετέλεσται.” (2) In v. 24, MT lacks the word “two” (“they shall become one flesh”), whereas LXX explicitly reads οἱ δύο (“the TWO shall become one flesh”)—the exact wording quoted by Jesus (Matt 19:5; Mark 10:8) and Paul (1 Cor 6:16; Eph 5:31).",
+  "exhibits": [
+    {
+      "id": "gen2_eden_temple_table",
+      "type": "table",
+      "title": "Genesis 2: Eden as the Prototype Sanctuary & Last-Adam Blueprint",
+      "subtitle": "How Genesis 2’s Hebrew sanctuary vocabulary and LXX deltas anchor both the Levitical Tabernacle and Christ’s New Creation.",
+      "verses": [
+        2,
+        7,
+        8,
+        9,
+        10,
+        15,
+        21,
+        24
+      ],
+      "columns": [
+        "Genesis 2 Element",
+        "MT / LXX Lexical Lock",
+        "Tabernacle / Temple Echo",
+        "NT Christological Key"
+      ],
+      "rows": [
+        [
+          "Work Finished (v. 2)",
+          "MT: 7th day | LXX & Jub 2:16: 6th day (συνετέλεσεν)",
+          "Sabbath completion after Tabernacle finished (Ex 39:32)",
+          "Jesus cries Τετέλεσται on Day 6 (John 19:30); Sabbath rest (Heb 4:4, 9)"
+        ],
+        [
+          "Divine Breath (v. 7)",
+          "ἔπλασεν (“molded clay”) + ἐνεφύσησεν (“breathed”)",
+          "Potter’s clay vessels (Jer 18; LXX σκεύη)",
+          "Risen Jesus breathes (ἐνεφύσησεν, John 20:22); Last Adam (1 Cor 15:45)"
+        ],
+        [
+          "Eastern Paradise (vv. 8–12)",
+          "παράδεισος + single river (ἐκπορεύεται) + gold & onyx",
+          "East-facing Tabernacle + Priestly onyx & gold (Ex 28:9)",
+          "Paradise restored (Luke 23:43; Rev 2:7) + Throne river (Ezek 47; Rev 22:1)"
+        ],
+        [
+          "Tree of Life (v. 9)",
+          "LXX τὸ ξύλον τῆς ζωῆς (“wood/tree of life”)",
+          "Golden Lampstand (almond-tree menorah) in Holy Place",
+          "The Cross as τὸ ξύλον (1 Pet 2:24) reopens τὸ ξύλον τῆς ζωῆς (Rev 22:2)"
+        ],
+        [
+          "Adam’s Mandate (v. 15)",
+          "לְעָבְדָהּ וּלְשָׁמְרָהּ (“serve & guard”)",
+          "Exact Levitical priest duty (Num 3:7–8; 18:5–7)",
+          "Believers restored as a royal priesthood (Rev 1:6; 5:10)"
+        ],
+        [
+          "Side & Union (vv. 21, 24)",
+          "πλευρά (“side”) + LXX-only οἱ δύο (“the two”)",
+          "Tabernacle side frames (tsela, Ex 26:20)",
+          "Christ’s pierced πλευρά (John 19:34); Christ & Bride mystery (Eph 5:31–32)"
+        ]
+      ]
+    }
+  ]
+}

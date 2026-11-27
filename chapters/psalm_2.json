@@ -1,0 +1,165 @@
+{
+  "book": "Psalm",
+  "chapter": 2,
+  "lxx_chapter": 2,
+  "translation": "LXX (Brenton)",
+  "lxx_structural_note": "MT Psalm 2 = LXX Psalm 2, yet two decisive Septuagint choices unlock major New Testament quotes: v. 3 translates Hebrew 'cords' as ζυγόν ('yoke', linking Jeremiah 28), and v. 9 reads unpointed תרעם as ποιμανεῖς ('you shall shepherd them') rather than MT 'break them'—the exact reading quoted three times in Revelation.",
+  "chapter_summary": "Royal enthronement decree of the Anointed Son (Χριστός) contrasting the nations snapping off God's wooden yoke/bonds with Messiah's coming Iron-Rod shepherding and shattering of rebel clay vessels.",
+  "anchors": [
+    "jeremiah_28_blueprint",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Wherefore did the heathen rage, and the nations imagine vain things?",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "The kings of the earth stood up, and the rulers gathered themselves together, against the Lord, and against his Christ;",
+      "highlights": [
+        {
+          "phrase": "against the Lord, and against his Christ",
+          "type": "lxx_bridge",
+          "preview": "κατὰ τοῦ χριστοῦ αὐτοῦ → Exact Greek title 'Christ' quoted verbatim by the Apostles in Acts 4:26",
+          "hebrew": "עַל־יְהוָה וְעַל־מְשִׁיחוֹ (al-YHWH ve-al-Meshicho — “against YHWH and against His Anointed/Messiah”)",
+          "lxx_greek": "κατὰ τοῦ κυρίου καὶ κατὰ τοῦ χριστοῦ αὐτοῦ (kata tou christou autou — “against the Lord and against His Christ/Anointed”)",
+          "nt_key": "Acts 4:25–28; Revelation 11:15 (τοῦ κυρίου ἡμῶν καὶ τοῦ χριστοῦ αὐτοῦ)",
+          "note": "Psalm 2:2 is the foundational source of the royal title Χριστός ('Anointed One'). The Jerusalem church quotes this exact LXX wording in Acts 4:25–26 to frame the crucifixion conspiracy, and Revelation 11:15 echoes the exact pair ('our Lord and His Christ') at the Seventh Trumpet.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "his Christ",
+          "greek": "τοῦ χριστοῦ αὐτοῦ",
+          "tag": "Greek Nuance",
+          "tip": "Greek Christos ('Anointed One / Messiah') — quoted directly by the Apostles in Acts 4:26."
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "[saying], Let us break through their bonds, and cast away their yoke from us.",
+      "highlights": [
+        {
+          "phrase": "cast away their yoke from us",
+          "type": "lxx_bridge",
+          "preview": "τὸν ζυγὸν αὐτῶν → LXX translates 'cords' as 'YOKE', directly bridging into Jeremiah 28:13–14",
+          "hebrew": "וְנַשְׁלִיכָה מִמֶּנּוּ עֲבֹתֵימוֹ (avoteimo — 'their cords')",
+          "lxx_greek": "καὶ ἀπορρίψωμεν ἀφ᾽ ἡμῶν τὸν ζυγὸν αὐτῶν (ton zygon autōn — 'their yoke')",
+          "nt_key": "Jeremiah 28:13; Jeremiah 28:14; Matthew 11:29–30",
+          "note": "Where modern MT-based English Bibles say 'cords,' the ~200 BC Septuagint explicitly renders the rebellion as throwing off God's YOKE (ζυγόν). That Greek bridge links the nations' rebellion here directly to Hananiah snapping Jeremiah's wooden yoke (Jer 28:10–13) and Jesus offering His easy yoke (Matt 11:29–30).",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "He that dwells in the heavens shall laugh them to scorn, and the Lord shall mock them.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Then shall he speak to them in his anger, and trouble them in his fury.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But I have been made king by him on Sion his holy mountain,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "declaring the ordinance of the Lord: the Lord said to me, Thou art my Son, to-day have I begotten thee.",
+      "highlights": [
+        {
+          "phrase": "Thou art my Son, to-day have I begotten thee.",
+          "type": "legal_covenant",
+          "preview": "Royal decree (חֹק / πρόσταγμα) → Cited by Paul as Christ's resurrection enthronement (Acts 13:33; Heb 1:5)",
+          "hebrew": "בְּנִי אַתָּה אֲנִי הַיּוֹם יְלִדְתִּיךָ (beni atah — “You are My Son; today I have begotten You”)",
+          "lxx_greek": "Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε (“You are My Son; today I have begotten You”)",
+          "nt_key": "Acts 13:33; Hebrews 1:5; Hebrews 5:5; Isaiah 26:19",
+          "note": "In ancient Near Eastern law, 'Today I have begotten you' is a formal royal adoption/coronation decree (חֹק). Crucially, Paul decodes 'Today' in Acts 13:33 not as Bethlehem, but as the Resurrection—and Hebrews 5:5 ties it to Christ's installation as eternal High Priest.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Ask of me, and I will give thee the heathen [for] thine inheritance, and the ends of the earth [for] thy possession.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Thou shalt rule them with a rod of iron; thou shalt dash them in pieces as a potter's vessel.",
+      "highlights": [
+        {
+          "phrase": "Thou shalt rule them with a rod of iron",
+          "type": "lxx_bridge",
+          "preview": "Ποιμανεῖς ἐν ῥάβδῳ σιδηρᾷ → LXX reads 'SHEPHERD with a rod of iron', quoted 3× in Revelation & linking Jer 28:14",
+          "hebrew": "תְּרֹעֵם בְּשֵׁבֶט בַּרְזֶל (tero'em / tir'em be-shevet barzel)",
+          "lxx_greek": "Ποιμανεῖς αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ (Poimaneis autous — “You shall shepherd/rule them with a rod of iron”)",
+          "nt_key": "Revelation 19:15; Revelation 12:5; Revelation 2:27; Jeremiah 28:14",
+          "note": "Classic MT vs. LXX vowel shift: the unpointed Hebrew consonants תרעם can be vocalized either tero'em ('break them,' MT) or tir'em ('shepherd them,' LXX ποιμανεῖς). Revelation 2:27, 12:5, and 19:15 ALL follow the Septuagint ('shepherd them with a rod of iron')—connecting directly to Jeremiah 28:14's unbreakable Iron Yoke.",
+          "confidence": "locked",
+          "clock": "outer_7",
+          "anchor": "jeremiah_28_blueprint"
+        },
+        {
+          "phrase": "thou shalt dash them in pieces as a potter's vessel",
+          "type": "lxx_bridge",
+          "preview": "ὡς σκεῦος κεραμέως συντρίψεις → Exact Greek 'vessel' (σκεῦος) & 'shatter' (συντρίβω) from Jer 28 & Rom 9",
+          "hebrew": "כִּכְלִי יוֹצֵר תְּנַפְּצֵם (ki-kheli yotzer — “like a potter’s vessel You shall dash them in pieces”)",
+          "lxx_greek": "ὡς σκεῦος κεραμέως συντρίψεις αὐτούς (hōs skeuos kerameōs — “as a potter’s vessel You shall shatter them”)",
+          "nt_key": "Romans 9:21–23; Revelation 2:27; Jeremiah 28:3; Jeremiah 28:13",
+          "note": "Look at the twin Greek locks hidden here: σκεῦος ('vessel,' matching Jeremiah 28:3's temple σκεύη and Paul's potter-and-vessels argument in Rom 9:21–23) and συντρίβω ('shatter,' the exact verb in LXX Jer 35:13 for snapping the wooden bars). Rebel nations that shatter the wooden yoke become potter's vessels shattered under the rod of iron.",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "rule them",
+          "greek": "ποιμανεῖς αὐτούς",
+          "tag": "Brenton Note",
+          "tip": "Lit. 'shepherd them' (Brenton softens to 'rule'); MT reads 'break them.' Rev 2:27 & 19:15 quote LXX 'shepherd'!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Now therefore understand, ye kings: be instructed, all ye that judge the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Serve the Lord with fear, and rejoice in him with trembling.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Accept correction, lest at any time the Lord be angry, and ye should perish from the righteous way: whensoever his wrath shall be suddenly kindled, blessed are all they that trust in him.",
+      "highlights": [
+        {
+          "phrase": "whensoever his wrath shall be suddenly kindled, blessed are all they that trust in him.",
+          "type": "typology_clock",
+          "preview": "Wrath kindled suddenly + refuge shelter → Echoes Isaiah 26:20–21 pre-wrath hiding chamber",
+          "hebrew": "כִּי־יִבְעַר כִּמְעַט אַפּוֹ אַשְׁרֵי כָּל־חוֹסֵי בוֹ (“for His wrath is quickly kindled; blessed are all who take refuge in Him”)",
+          "lxx_greek": "ὅταν ἐκκαυθῇ ἐν τάχει ὁ θυμὸς αὐτοῦ· μακάριοι πάντες οἱ πεποιθότες ἐπ᾽ αὐτῷ (“when His wrath is quickly kindled; blessed are all who trust in Him”)",
+          "nt_key": "Isaiah 26:20; Isaiah 26:21; Revelation 6:16–17; Hebrews 10:37",
+          "note": "Notice the Hebrew adverb כִּמְעַט ('in a little / suddenly')—the exact root behind Isaiah 26:20's כִּמְעַט־רֶגַע ('for a little moment,' LXX μικρὸν ὅσον ὅσον). The psalm closes with the same binary choice as Isaiah 26:20–21: shelter in the Son before His wrath flashes forth.",
+          "confidence": "strong_echo",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    }
+  ]
+}

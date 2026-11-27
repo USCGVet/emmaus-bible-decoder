@@ -1,0 +1,327 @@
+{
+  "book": "Exodus",
+  "chapter": 9,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Plagues 5, 6, and 7 (livestock pestilence, furnace-ash boils, and fire-laced hail) reveal the structural blueprint of Revelation’s Bowl judgments: God’s appointed mo’ed timing, Goshen exemption for Israel, Pharaoh preserved to display God’s name (Rom 9:17), and the flax/barley vs. wheat agricultural timestamp locking the Exodus plagues into a ~1-year final wrath cycle.",
+  "anchors": [
+    "nested_clocks",
+    "jeremiah_28_blueprint",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Lord said to Moses, Go in to Pharao, and thou shalt say to him, These things saith the Lord God of the Hebrews; Send my people away that they may serve me.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "If however thou wilt not send my people away, but yet detainest them:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "behold, the hand of the Lord shall be upon thy cattle in the fields, both on the horses, and on the asses, and on the camels and oxen and sheep, a very great mortality.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And I will make a marvellous distinction in that time between the cattle of the Egyptians, and the cattle of the children of Israel: nothing shall die of all that is of the children's of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And God fixed a limit, saying, To-morrow the Lord will do this thing on the land.",
+      "highlights": [
+        {
+          "phrase": "God fixed a limit",
+          "type": "typology_clock",
+          "preview": "וַיָּשֶׂם יְהוָה מוֹעֵד → Every plague runs on God’s fixed mo’ed calendar, not chaotic coincidence",
+          "hebrew": "וַיָּשֶׂם יְהוָה מוֹעֵד (va-yasem YHWH mo’ed — “And YHWH set an appointed time”)",
+          "lxx_greek": "καὶ ἔδωκεν ὁ θεὸς ὅρον (horon — “And God set a fixed boundary / appointed limit”)",
+          "nt_key": "Acts 17:26; Psalm 102:13; Revelation 11:18",
+          "note": "The Hebrew word behind ‘set time’ is מוֹעֵד (mo’ed)—the exact calendar word for God’s appointed Feasts (Lev 23; Ps 102:13). Judgment does not unfold randomly; it ticks on fixed divine appointments while sparing Israel’s Goshen boundary (vv. 4, 26).",
+          "confidence": "locked",
+          "clock": "moedim",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ex9_agricultural_clock"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And the Lord did this thing on the next day, and all the cattle of the Egyptians died, but of the cattle of the children of Israel there died not one.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And when Pharao saw, that of all the cattle of the children of Israel there died not one, the heart of Pharao was hardened, and he did not let the people go.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the Lord spoke to Moses and Aaron, saying, Take you handfuls of ashes of the furnace, and let Moses scatter it toward heaven before Pharao, and before his servants.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And let it become dust over all the land of Egypt, and there shall be upon men and upon beasts sore blains breaking forth both on men and on beasts, in all the land of Egypt.",
+      "highlights": [
+        {
+          "phrase": "sore blains breaking forth both on men and on beasts",
+          "type": "lxx_bridge",
+          "preview": "ἕλκη φλυκτίδες → Exact Greek noun ἕλκος lifted for the First Bowl judgment in Revelation 16:2",
+          "hebrew": "שְׁחִין אֲבַעְבֻּעֹת פֹּרֵחַ (shechin aba’bu’ot — “boils breaking out in festering sores”)",
+          "lxx_greek": "ἕλκη φλυκτίδες ἀναζέουσαι (helkē — “festering boils and blisters boiling up”)",
+          "nt_key": "Revelation 16:2 (ἕλκος κακὸν καὶ πονηρόν); Deuteronomy 28:27",
+          "note": "Moses throws kiln/furnace ashes heavenward—ironic judicial payback for Egypt’s brick-furnace oppression of Israel. John lifts the exact LXX term ἕλκος in Revelation 16:2 for the First Bowl poured out on those wearing the Beast’s mark, showing Revelation’s Bowls intentionally replay Exodus’s final wrath.",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "So he took of the ashes of the furnace before Pharao, and Moses scattered it toward heaven, and it became sore blains breaking forth both on men and on beasts.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the sorcerers could not stand before Moses because of the sores, for the sores were on the sorcerers, and in all the land of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the Lord hardened Pharao's heart, and he hearkened not to them, as the Lord appointed.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And the Lord said to Moses, Rise up early in the morning, and stand before Pharao; and thou shalt say to him, These things saith the Lord God of the Hebrews, Send away my people that they may serve me.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For at this present time do I send forth all my plagues into thine heart, and the heart of thy servants and of thy people; that thou mayest know that there is not another such as I in all the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For now I will stretch forth my hand and smite thee and kill thy people, and thou shalt be consumed from off the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And for this purpose hast thou been preserved, that I might display in thee my strength, and that my name might be published in all the earth.",
+      "highlights": [
+        {
+          "phrase": "And for this purpose hast thou been preserved, that I might display in thee my strength, and that my name might be published in all the earth.",
+          "type": "lxx_bridge",
+          "preview": "ἵνα ἐνδείξωμαι … διαγγελῇ τὸ ὄνομά μου → Quoted by Paul in Romans 9:17 right before ‘vessels of mercy’ (Rom 9:23)",
+          "hebrew": "בַּעֲבוּר זֹאת הֶעֱמַדְתִּיךָ בַּעֲבוּר הַרְאֹתְךָ אֶת־כֹּחִי (he’emadtikha — “For this very reason I have caused you to stand, to show you My power”)",
+          "lxx_greek": "καὶ ἕνεκεν τούτου διετηρήθης, ἵνα ἐνδείξωμαι ἐν σοὶ τὴν ἰσχύν μου, καὶ ὅπως διαγγελῇ τὸ ὄνομά μου ἐν πάσῃ τῇ γῇ (“And for this cause you have been preserved, that I might display My strength in you, and that My name might be proclaimed in all the earth”)",
+          "nt_key": "Romans 9:17; Romans 9:23; Jeremiah 28:3",
+          "note": "Paul cites this exact verse in Romans 9:17 (combining Hebrew ‘raised you up’ with LXX ἐνδείξωμαι and διαγγελῇ τὸ ὄνομά μου) directly before unfolding the Potter’s clay and ‘vessels of mercy’ (σκεύη ἐλέους, Rom 9:23). Pharaoh’s stubborn stand functions as the legal stage on which God displays sovereignty over the nations.",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "hast thou been preserved",
+          "greek": "διετηρήθης",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX renders MT 'made you stand' as 'spared / kept alive' — closely echoed by Paul in Rom 9:17."
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "Dost thou then yet exert thyself to hinder my people, so as not to let them go?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Behold, to-morrow at this hour I will rain a very great hail, such as has not been in Egypt, from the time it was created until this day.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Now then hasten to gather thy cattle, and all that thou hast in the fields; for all the men and cattle as many as shall be found in the fields, and shall not enter into a house, (but the hail shall fall upon them,) shall die.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "He of the servants of Pharao that feared the word of the Lord, gathered his cattle into the houses.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And he that did not attend in his mind to the word of the Lord, left the cattle in the fields.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And the Lord said to Moses, Stretch out thine hand to heaven, and there shall be hail on all the land of Egypt, both on the men and on the cattle, and on all the herbage on the land.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And Moses stretched forth his hand to heaven, and the Lord sent thunderings and hail; and the fire ran along upon the ground, and the Lord rained hail on all the land of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "So there was hail and flaming fire mingled with hail; and the hail was very great, such as was not in Egypt, from the time there was a nation upon it.",
+      "highlights": [
+        {
+          "phrase": "hail and flaming fire mingled with hail; and the hail was very great",
+          "type": "second_temple",
+          "preview": "χάλαζα καὶ τὸ πῦρ → Wisdom 16:16–19 meditates on fire burning inside hail; lifted into Rev 8:7 & 16:21",
+          "hebrew": "בָּרָד וְאֵשׁ מִתְלַקַּחַת בְּתוֹךְ הַבָּרָד (barad ve-esh mitlaqachat — “hail and fire flashing continually in the midst of the hail”)",
+          "lxx_greek": "χάλαζα καὶ τὸ πῦρ φλογίζον ἐν τῇ χαλάζῃ (chalaza kai to pyr — “hail and fire flaming in the midst of the hail”)",
+          "second_temple_bridge": "Wisdom of Solomon 16:16–19 & 19:20–21 (reflects explicitly on fire blazing fiercely inside water/hail to execute judgment while sparing the righteous)",
+          "nt_key": "Revelation 8:7; Revelation 16:21; Job 38:23",
+          "note": "Unnatural fire flashing continuously inside falling ice breaks normal physics to signal direct heavenly warfare—linking Job 38:22–23’s ‘storehouses of hail reserved for war’ directly to Revelation’s First Trumpet (Rev 8:7, hail and fire mingled) and Seventh Bowl (Rev 16:21).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And the hail smote in all the land of Egypt both man and beast, and the hail smote all the grass in the field, and the hail broke in pieces all the trees in the field.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Only in the land of Gesem where the children of Israel were, the hail was not.",
+      "highlights": [
+        {
+          "phrase": "Only in the land of Gesem where the children of Israel were, the hail was not.",
+          "type": "typology_clock",
+          "preview": "Goshen Exemption → Covenant people sheltered inside the land while final wrath falls outside (cf. Isa 26:20; Gen 7:16)",
+          "hebrew": "רַק בְּאֶרֶץ גֹּשֶׁן אֲשֶׁר־שָׁם בְּנֵי יִשְׂרָאֵל לֹא הָיָה בָרָד (“Only in the land of Goshen, where the sons of Israel were, there was no hail”)",
+          "lxx_greek": "πλὴν ἐν γῇ Γεσεμ, οὗ ἦσαν οἱ υἱοὶ Ισραηλ, οὐκ ἐγένετο ἡ χάλαζα (“Except in the land of Goshen, where the children of Israel were, there was no hail”)",
+          "nt_key": "Revelation 7:3; Revelation 9:4; Isaiah 26:20; Genesis 7:16",
+          "note": "Notice the covenant distinction (v. 4): Israel is not yet removed from Egypt, yet God draws an invisible protective boundary around Goshen so wrath cannot cross it—paralleled by Noah’s shut ark (Gen 7:16), Isaiah’s hidden chambers (Isa 26:20), and the sealed servants of Revelation 7:3 / 9:4.",
+          "confidence": "strong_echo",
+          "clock": "wrath_1",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ex9_agricultural_clock"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "And Pharao sent and called Moses and Aaron, and said to them, I have sinned this time: the Lord [is] righteous, and I and my people are wicked.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Pray then for me to the Lord, and let him cause the thunderings of God to cease, and the hail and the fire, and I will send you forth and ye shall remain no longer.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And Moses said to him, When I shall have departed from the city, I will stretch out my hands to the Lord, and the thunderings shall cease, and the hail and the rain shall be no longer, that thou mayest know that the earth [is] the Lord's.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "But as for thee and thy servants, I know that ye have not yet feared the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And the flax and the barley were smitten, for the barley was advanced, and the flax was seeding.",
+      "highlights": [
+        {
+          "phrase": "And the flax and the barley were smitten, for the barley was advanced, and the flax was seeding.",
+          "type": "typology_clock",
+          "preview": "הַשְּׂעֹרָה אָבִיב (Aviv!) → Botanical timestamp fixing Plague 7 to late Jan/Feb & the 10 plagues to a ~1-year wrath cycle",
+          "hebrew": "הַפִּשְׁתָּה וְהַשְּׂעֹרָה נֻכָּתָה כִּי הַשְּׂעֹרָה אָבִיב (ha-se’orah aviv — “And the flax and the barley were struck down, for the barley was in the ear [aviv]”)",
+          "lxx_greek": "τὸ δὲ λίνον καὶ ἡ κριθὴ ἐπλήγη· ἡ γὰρ κριθὴ παρεστηκυῖα, τὸ δὲ λίνον σπερματίζον (“And the flax and the barley were smitten; for the barley was ripe in the ear, and the flax was seeding”)",
+          "nt_key": "Isaiah 34:8; Genesis 7:4; Hosea 6:11",
+          "note": "This seemingly minor farming aside is a hidden chronological lock. Hebrew אָבִיב (Aviv, ‘fresh green ear’) is literally the calendar word that names the Passover month (Ex 13:4). In Egypt, barley ears and flax buds in late January–February, while wheat/spelt (v. 32) mature in March–April—anchoring Plagues 1–10 from Nile flood (~July/Aug) to Passover (Nisan 14) as an ~8–12 month ‘year of recompense’ blueprint (Isa 34:8).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ex9_agricultural_clock"
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "But the wheat and the rye were not smitten, for they were late.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And Moses went forth from Pharao out of the city, and stretched out his hands to the Lord, and the thunders ceased and the hail, and the rain did not drop on the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And when Pharao saw that the rain and the hail and the thunders ceased, he continued to sin; and [he] hardened his heart, and the heart of his servants.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And the heart of Pharao was hardened, and he did not send forth the children of Israel, as the Lord said to Moses.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 9,
+  "lxx_structural_note": "MT Exodus 9 = LXX Exodus 9. The Septuagint locks three major NT links: v. 9 supplies ἕλκος (the exact Greek word for the First Bowl sores in Rev 16:2), v. 16 supplies Paul’s exact vocabulary in Romans 9:17 (ἐνδείξωμαι … διαγγελῇ τὸ ὄνομά μου), and v. 31 preserves the botanical harvest timestamp anchoring the entire 10-plague sequence to a ~1-year agricultural wrath cycle.",
+  "exhibits": [
+    {
+      "id": "ex9_agricultural_clock",
+      "type": "timeline",
+      "title": "Exodus Plagues: The ~1-Year Agricultural Wrath Clock",
+      "subtitle": "How Exodus 9:31–32’s barley/flax vs. wheat/spelt footnote timestamps the 10 plagues across Egypt’s annual crop cycle.",
+      "verses": [
+        5,
+        24,
+        26,
+        31,
+        32
+      ],
+      "steps": [
+        {
+          "marker": "Summer · Jul/Aug",
+          "title": "Plague 1–2: Nile Inundation Turns to Blood & Frogs",
+          "detail": "Annual Nile rise reaches peak in late summer; turning the floodwaters to blood strikes Egypt’s agricultural lifeblood.",
+          "verse": 5
+        },
+        {
+          "marker": "Autumn / Winter",
+          "title": "Plagues 3–6: Gnats, Flies, Livestock Pestilence & Boils",
+          "detail": "Livestock are out in winter pasture (Ex 9:3); God sets Goshen apart (v. 4) and executes fixed mo’ed appointments (v. 5).",
+          "verse": 5
+        },
+        {
+          "marker": "Late Jan / Feb · v. 31",
+          "title": "Plague 7 (Hail): Barley in Aviv & Flax in Bloom",
+          "detail": "Hail shatters early-ripening barley (אָבִיב) and flax, while Goshen remains untouched (v. 26).",
+          "verse": 31
+        },
+        {
+          "marker": "Feb / Mar · v. 32",
+          "title": "Plague 8 (Locusts): Late Wheat & Spelt Spared for Next Strike",
+          "detail": "Because wheat and spelt ripen ~1 month later, they survive hail only to be stripped by the east-wind locusts (Ex 10).",
+          "verse": 32
+        },
+        {
+          "marker": "Nisan 14 · Spring Mo’ed",
+          "title": "Plague 10: Passover Night & Exodus Deliverance",
+          "detail": "Completes the ~1-year wrath cycle (echoing Noah’s 1-year deluge and Isaiah 34:8’s ‘year of recompense’).",
+          "verse": 31
+        }
+      ]
+    }
+  ]
+}

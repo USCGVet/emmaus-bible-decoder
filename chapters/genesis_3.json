@@ -1,0 +1,304 @@
+{
+  "book": "Genesis",
+  "chapter": 3,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Sanctuary Breach & First Messianic Promise: Wisdom 2:24 identifies the shrewd serpent (ὄφις) with the Devil, LXX v. 15 breaks Greek gender grammar with masculine αὐτός (“HE”) to lock a single male Messiah crushing the serpent’s head, and God’s cherubim-guarded east gate establishes the exact Tabernacle Veil architecture torn open at the Cross.",
+  "anchors": [
+    "hebrews_9_trigger",
+    "job_ezekiel_shadows",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now the serpent was the most crafty of all the brutes on the earth, which the Lord God made, and the serpent said to the woman, Wherefore has God said, Eat not of every tree of the garden?",
+      "highlights": [
+        {
+          "phrase": "Now the serpent was the most crafty of all the brutes on the earth",
+          "type": "second_temple",
+          "preview": "Wisdom 2:24 → Second Temple bridge locking Genesis 3’s ὄφις as the Devil (Διάβολος → Rev 12:9 “ancient serpent”)",
+          "hebrew": "וְהַנָּחָשׁ הָיָה עָרוּם מִכֹּל חַיַּת הַשָּׂדֶה (ha-nachash hayah arum — “Now the serpent was more crafty than any beast of the field”)",
+          "lxx_greek": "ὁ δὲ ὄφις ἦν φρονιμώτατος πάντων τῶν θηρίων (ho ophis ēn phronimōtatos — “Now the serpent was the most shrewd/prudent of all the wild beasts”)",
+          "second_temple_bridge": "Wisdom of Solomon 2:24 (“through the devil’s [διαβόλου] envy death entered the world”) supplies the explicit intertestamental link connecting Genesis 3’s serpent to Satan before the New Testament.",
+          "nt_key": "Revelation 12:9; Revelation 20:2; 2 Corinthians 11:3; John 8:44",
+          "note": "Hebrew links Gen 2:25 and 3:1 by an unmistakable pun: the man and wife were עֲרוּמִּים (arummim, “naked”), while the serpent was עָרוּם (arum, “shrewd/crafty”). Moreover, Hebrew נָחָשׁ (nachash) shares consonantal roots with “divining” and “shining bronze” (cf. Num 21:8–9; Isa 14:29’s fiery seraph-serpent). Genesis 3 never uses the word “Satan”—Wisdom of Solomon 2:24 bridges that gap in the Second Temple period, and John seals it verbatim in Revelation 12:9: “the ancient serpent (ὁ ὄφις ὁ ἀρχαῖος), who is called the Devil and Satan.”",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "gen3_fall_reversal_table"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And the woman said to the serpent, We may eat of the fruit of the trees of the garden,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "but of the fruit of the tree which is in the midst of the garden, God said, Ye shall not eat of it, neither shall ye touch it, lest ye die.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the serpent said to the woman, Ye shall not surely die.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For God knew that in whatever day ye should eat of it your eyes would be opened, and ye would be as gods, knowing good and evil.",
+      "highlights": [
+        {
+          "phrase": "your eyes would be opened, and ye would be as gods, knowing good and evil.",
+          "type": "lxx_bridge",
+          "preview": "LXX ὡς θεοί (“like GODS”, plural) → Divine Council usurpation inverted by Christ in Philippians 2:6",
+          "hebrew": "וִהְיִיתֶם כֵּאלֹהִים יֹדְעֵי טוֹב וָרָע (ke-Elohim — “and you shall be like God / gods, knowing good and evil”)",
+          "lxx_greek": "καὶ ἔσεσθε ὡς θεοὶ γινώσκοντες καλὸν καὶ πονηρόν (hōs theoi — “and you shall be as gods [explicitly plural], knowing good and evil”)",
+          "second_temple_bridge": "1 Enoch 69:6 and Jubilees 3 frame the Fall as grasping forbidden heavenly/angelic prerogative.",
+          "nt_key": "Philippians 2:6; Psalm 82:1, 6 (LXX 81:1, 6); 2 Thessalonians 2:4",
+          "note": "Notice the LXX interpretive choice: where most English Bibles smooth Hebrew אֱלֹהִים into singular “like God,” the LXX renders it explicitly plural ὡς θεοί (“like gods,” echoing Divine Council language in Gen 3:22’s “like one of us” and Ps 82:6). Paul reverses this exact temptation in Philippians 2:6: whereas the First Adam reached out to seize equality with God through rebellion, Christ—already existing in the form of God—did not count equality with God a thing to be grasped, undoing Adam’s seizure through obedience to the wood of the Cross.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And the woman saw that the tree was good for food, and that it was pleasant to the eyes to look upon and beautiful to contemplate, and having taken of its fruit she ate, and she gave to her husband also with her, and they ate.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the eyes of both were opened, and they perceived that they were naked, and they sewed fig leaves together, and made themselves aprons to go round them.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they heard the voice of the Lord God walking in the garden in the afternoon; and both Adam and his wife hid themselves from the face of the Lord God in the midst of the trees of the garden.",
+      "highlights": [
+        {
+          "phrase": "And they heard the voice of the Lord God walking in the garden in the afternoon",
+          "type": "typology_clock",
+          "preview": "מִתְהַלֵּךְ (“walking back and forth”) → Exact Tabernacle presence verb (Lev 26:12; 2 Cor 6:16) at the afternoon offering hour",
+          "hebrew": "אֶת־קוֹל יְהוָה אֱלֹהִים מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם (qol YHWH mithallekh — “the sound/voice of YHWH God walking in the garden in the breeze/wind of the day”)",
+          "lxx_greek": "τῆς φωνῆς κυρίου τοῦ θεοῦ περιπατοῦντος ἐν τῷ παραδείσῳ τὸ δειλινόν (peripatountos; to deilinon — “the voice of the Lord God walking in the paradise in the evening”)",
+          "nt_key": "Leviticus 26:12; 2 Samuel 7:6–7; 2 Corinthians 6:16; John 1:14; Revelation 2:1",
+          "note": "Two subtle temple mechanics stand out here: (1) The Hebrew Hitpael participle מִתְהַלֵּךְ (“walking about”) is the identical covenant-presence verb Yahweh later uses for dwelling in Israel’s Tabernacle (Lev 26:12; 2 Sam 7:6–7, quoted in 2 Cor 6:16)—confirming Eden as God’s physical earthly sanctuary. (2) Hebrew לְרוּחַ הַיּוֹם (“at the wind/breeze of the day”, LXX τὸ δειλινόν, late afternoon) marks the daily afternoon judgment/offering hour (cf. Dan 9:21’s evening sacrifice hour). Remarkably, the text says it was Yahweh’s Voice (קוֹל) walking in the garden—which ancient Aramaic Targums rendered “the voice of the Memra (Word) of the LORD.”",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And the Lord God called Adam and said to him, Adam, where art thou?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And he said to him, I heard thy voice as thou walkedst in the garden, and I feared because I was naked and I hid myself.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And God said to him, Who told thee that thou wast naked, unless thou hast eaten of the tree concerning which I charged thee of it alone not to eat?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Adam said, The woman whom thou gavest to be with me—she gave me of the tree and I ate.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And the Lord God said to the woman, Why hast thou done this? And the woman said, The serpent deceived me and I ate.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the Lord God said to the serpent, Because thou hast done this thou art cursed above all cattle and all the brutes of the earth, on thy breast and belly thou shalt go, and thou shalt eat earth all the days of thy life.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And I will put enmity between thee and the woman and between thy seed and her seed, he shall watch against thy head, and thou shalt watch against his heel.",
+      "highlights": [
+        {
+          "phrase": "between thy seed and her seed, he shall watch against thy head, and thou shalt watch against his heel.",
+          "type": "lxx_bridge",
+          "preview": "LXX Grammatical Bombshell → Masculine singular αὐτός (“HE”) overrides neuter σπέρμα, locking a single male Messiah 200 yrs before Bethlehem",
+          "hebrew": "וּבֵין זַרְעֲךָ וּבֵין זַרְעָהּ הוּא יְשׁוּפְךָ רֹאשׁ וְאַתָּה תְּשׁוּפֶנּוּ עָקֵב (zar’ah — “and between your seed and her seed; he shall bruise/crush your head, and you shall bruise his heel”)",
+          "lxx_greek": "καὶ ἀνὰ μέσον τοῦ σπέρματός σου καὶ ἀνὰ μέσον τοῦ σπέρματος αὐτῆς· αὐτός σου τηρήσει κεφαλήν, καὶ σὺ τηρήσεις αὐτοῦ πτέρναν (AUTOS masculine — “and between your seed and her seed; HE shall watch your head, and you shall watch his heel”)",
+          "second_temple_bridge": "Targum Neofiti and Pseudo-Jonathan decode Gen 3:15 explicitly as “the days of King Messiah”; Testament of Levi 18:12 depicts Messiah binding Beliar and treading down evil spirits.",
+          "nt_key": "Galatians 3:16; Romans 16:20; Hebrews 2:14–15; Revelation 12:1–17; Luke 10:19",
+          "note": "One of the premier LXX proofs in all of Scripture: Greek τὸ σπέρμα (“seed/offspring”) is grammatically NEUTER, so normal Greek syntax requires the neuter pronoun αὐτό (“it”). Instead, the ~200 BC Jewish LXX translators deliberately broke grammatical gender agreement and wrote the MASCULINE SINGULAR αὐτός (“HE will watch/strike your head”)—testifying two centuries before Jesus that “the woman’s seed” points to ONE individual male Deliverer who suffers a wounded heel while delivering the fatal blow to the serpent’s head. Paul builds Galatians 3:16 (“to your seed, who is Christ”) on this exact singular-seed logic, and Romans 16:20 promises God will soon crush Satan under believers’ feet.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen3_fall_reversal_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "he shall watch against",
+          "greek": "αὐτός σου τηρήσει",
+          "tag": "LXX ⇄ MT",
+          "tip": "Masculine 'he' (autos) despite neuter 'seed' points to one male Deliverer. Greek tēreō means 'watch/lie in wait'; MT shuph means 'bruise/crush' (Rom 16:20)."
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "And to the woman he said, I will greatly multiply thy pains and thy groanings; in pain thou shalt bring forth children, and thy submission shall be to thy husband, and he shall rule over thee.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And to Adam he said, Because thou hast hearkened to the voice of thy wife, and eaten of the tree concerning which I charged thee of it only not to eat—of that thou hast eaten, cursed [is] the ground in thy labours, in pain shalt thou eat of it all the days of thy life.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Thorns and thistles shall it bring forth to thee, and thou shalt eat the herb of the field.",
+      "highlights": [
+        {
+          "phrase": "Thorns and thistles shall it bring forth to thee",
+          "type": "typology_clock",
+          "preview": "ἀκάνθας καὶ τριβόλους → Exact Greek badge of the Adamic curse lifted into Heb 6:8 and pressed onto Christ’s brow (Matt 27:29)",
+          "hebrew": "וְקוֹץ וְדַרְדַּר תַּצְמִיחַ לָךְ (qots ve-dardar — “and thorns and thistles it shall bring forth for you”)",
+          "lxx_greek": "ἀκάνθας καὶ τριβόλους ἀνατελεῖ σοι (akanthas kai tribolous — “thorns and thistles it shall sprout for you”)",
+          "nt_key": "Matthew 27:29 (στέφανον ἐξ ἀκανθῶν); John 19:2, 5; Hebrews 6:8; Galatians 3:13",
+          "note": "Hebrews 6:8 lifts LXX Gen 3:18’s exact noun pair ἀκάνθας καὶ τριβόλους (“thorns and thistles”) verbatim as the legal signature of land under curse. In the Gospels, Roman soldiers unwittingly enact Luke 24 typology by weaving a crown of ἀκανθῶν (“thorns”, Matt 27:29; John 19:2) and pressing the literal emblem of Genesis 3:18 onto the Last Adam’s head right before He bears the curse on the ξύλον (Gal 3:13).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen3_fall_reversal_table"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "In the sweat of thy face shalt thou eat thy bread until thou return to the earth out of which thou wast taken, for earth thou art and to earth thou shalt return.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Adam called the name of his wife Life, because she was the mother of all living.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the Lord God made for Adam and his wife garments of skin, and clothed them.",
+      "highlights": [
+        {
+          "phrase": "And the Lord God made for Adam and his wife garments of skin, and clothed them.",
+          "type": "legal_covenant",
+          "preview": "כָּתְנוֹת / χιτῶνας (“priestly tunics”) → Identical garment & clothing verb used to vest Aaron’s priesthood (Ex 28:40; Lev 8:13)",
+          "hebrew": "כָּתְנוֹת עוֹר וַיַּלְבִּשֵׁם (kotnot or va-yalbishem — “tunics of skin, and clothed them”)",
+          "lxx_greek": "χιτῶνας δερματίνους καὶ ἐνέδυσεν αὐτούς (chitōnas dermatinous — “garments of skin, and clothed them”)",
+          "nt_key": "Exodus 28:4, 40; Leviticus 8:13; Hebrews 9:22; Galatians 3:27; Revelation 3:18",
+          "note": "Human self-covering (fig leaves, v. 7) fails; God Himself provides blood-costly skin garments. Strikingly, the exact noun pair Hebrew כָּתְנוֹת / LXX χιτῶνας (“tunics”) combined with the verb לָבַשׁ / ἐνδύω (“clothed them”) is the technical vocabulary later used when Moses clothes Aaron and his sons as priests (Ex 28:40; Lev 8:13). The scene forms the earliest shadow of substitutionary blood covering (Heb 9:22) and believers being legally clothed in Christ (Χριστὸν ἐνεδύσασθε, Gal 3:27).",
+          "confidence": "strong_echo",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen3_fall_reversal_table"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And God said, Behold, Adam is become as one of us, to know good and evil, and now lest at any time he stretch forth his hand, and take of the tree of life and eat, and [so] he shall live for ever—",
+      "highlights": [
+        {
+          "phrase": "and now lest at any time he stretch forth his hand, and take of the tree of life and eat, and [so] he shall live for ever—",
+          "type": "legal_covenant",
+          "preview": "Merciful aposiopesis → Exile prevents immortalized sin until Christ legally reopens τὸ ξύλον τῆς ζωῆς (John 6:51; Rev 22:14)",
+          "hebrew": "פֶּן־יִשְׁלַח יָדוֹ וְלָקַח גַּם מֵעֵץ הַחַיִּים וְאָכַל וָחַי לְעֹלָם (va-chai le-olam — “lest he reach out his hand and take also from the tree of life and eat, and live forever”)",
+          "lxx_greek": "μήποτε ἐκτείνῃ τὴν χεῖρα καὶ λάβῃ τοῦ ξύλου τῆς ζωῆς καὶ φάγῃ καὶ ζήσεται εἰς τὸν αἰῶνα (“lest at any time he stretch forth his hand and take of the tree of life and eat, and live forever”)",
+          "second_temple_bridge": "1 Enoch 25:4–6 explains that the Tree of Life is sealed off from mortal touch until the final judgment, when its fruit is granted to the righteous.",
+          "nt_key": "John 6:51 (ζήσει εἰς τὸν αἰῶνα); Revelation 2:7; Revelation 22:2, 14",
+          "note": "Notice the broken-off sentence (aposiopesis) right after “and live forever—”: exile from Eden is divine mercy dressed as judgment, preventing humanity from eating of τὸ ξύλον τῆς ζωῆς in a fallen state and becoming permanently locked in immortal evil. Jesus directly reverses Genesis 3:22’s blocked eating in John 6:51 (“if anyone eats of this bread, he will live forever,” ζήσει εἰς τὸν αἰῶνα), culminating in Revelation 22:14 granting washed saints legal authority (ἐξουσία) back to the Tree of Life.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "So the Lord God sent him forth out of the garden of Delight to cultivate the ground out of which he was taken.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And he cast out Adam and caused him to dwell over against the garden of Delight, and stationed the cherubs and the fiery sword that turns about to keep the way of the tree of life.",
+      "highlights": [
+        {
+          "phrase": "and stationed the cherubs and the fiery sword that turns about to keep the way of the tree of life.",
+          "type": "typology_clock",
+          "preview": "וַיַּשְׁכֵּן (Mishkan root) + East-facing Cherubim → Exact blueprint of the Tabernacle Veil torn open by Christ’s flesh (Heb 10:20)",
+          "hebrew": "וַיַּשְׁכֵּן מִקֶּדֶם לְגַן־עֵדֶן אֶת־הַכְּרֻבִים ... לִשְׁמֹר אֶת־דֶּרֶךְ עֵץ הַחַיִּים (va-yashken; ha-keruvim — “And He stationed east of the garden of Eden the cherubim ... to guard the way to the tree of life”)",
+          "lxx_greek": "καὶ ἔταξεν τὰ χερουβιμ καὶ τὴν φλογίνην ῥομφαίαν τὴν στρεφομένην φυλάσσειν τὴν ὁδὸν τοῦ ξύλου τῆς ζωῆς (“And He stationed the cherubim and the flaming sword that turned every way to keep the way of the tree of life”)",
+          "nt_key": "Exodus 25:18–22; Exodus 26:31; Ezekiel 1 & 10; Hebrews 9:5, 8; Hebrews 10:19–20; John 14:6",
+          "note": "Every architectural feature of Israel’s Tabernacle and Temple flows directly out of Genesis 3:24: (1) Hebrew וַיַּשְׁכֵּן (“caused to dwell”) is the exact verb root of מִשְׁכָּן (Mishkan, Tabernacle). (2) The cherubim (כְּרֻבִים / χερουβιμ) assume Adam’s forfeited guard verb (שָׁמַר / φυλάσσειν, cf. 2:15) at the EAST entrance—which is why Israel’s Tabernacle always opens eastward and embroideries of cherubim cover the Veil blocking access to God’s presence (Ex 26:31; Heb 9:8). (3) When Christ’s flesh is torn and the Veil splits from top to bottom, He opens “the new and living way (ὁδόν, Heb 10:20)” past the flaming sword straight back to the Tree of Life.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen3_fall_reversal_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "garden of Delight",
+          "greek": "παραδείσου τῆς τρυφῆς",
+          "tag": "Greek Nuance",
+          "tip": "LXX translates 'Eden' by its meaning ('Delight / Luxury') — echoed in Ezek 36:35."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 3,
+  "lxx_structural_note": "Genesis 3 contains one of the single most remarkable grammatical Christological witnesses in the entire Septuagint: in v. 15, although the Greek noun σπέρμα (“seed/offspring”) is grammatically NEUTER, the ~200 BC LXX translators deliberately broke grammar and wrote the MASCULINE SINGULAR pronoun αὐτός (“HE will watch/strike your head”)—proving two centuries before Christ that ancient Jewish exegesis already read “her seed” as an individual male Deliverer. Note also v. 5 LXX translating Elohim explicitly plural (ὡς θεοί, “like gods”).",
+  "exhibits": [
+    {
+      "id": "gen3_fall_reversal_table",
+      "type": "table",
+      "title": "Genesis 3 → Calvary: Point-by-Point Reversal of the Fall",
+      "subtitle": "How the Passion and Hebrews systematically undo every legal sentence issued in Genesis 3.",
+      "verses": [
+        1,
+        15,
+        18,
+        21,
+        24
+      ],
+      "columns": [
+        "Genesis 3 Breach / Curse",
+        "MT / LXX Anchor",
+        "Christological Reversal (NT Key)"
+      ],
+      "rows": [
+        [
+          "Serpent’s deception (v. 1)",
+          "ὄφις → Wisdom 2:24 links to Διάβολος",
+          "“Ancient serpent” cast down & crushed (Rev 12:9; Rom 16:20)"
+        ],
+        [
+          "Woman’s Seed vs. Serpent (v. 15)",
+          "LXX masculine αὐτός overrides neuter σπέρμα",
+          "Heel pierced at Cross; Devil’s power broken (Heb 2:14; Gal 3:16)"
+        ],
+        [
+          "Thorns & thistles curse (v. 18)",
+          "ἀκάνθας καὶ τριβόλους (verbatim in Heb 6:8)",
+          "Crown of thorns (ἀκανθῶν, Matt 27:29) worn by the Last Adam"
+        ],
+        [
+          "Fig leaves replaced by skin tunics (v. 21)",
+          "כָּתְנוֹת / χιτῶνας (priestly garment term)",
+          "Blood atonement (Heb 9:22); believers clothed in Christ (Gal 3:27)"
+        ],
+        [
+          "East gate sealed by Cherubim (v. 24)",
+          "וַיַּשְׁכֵּן (Mishkan root) + χερουβιμ guarding ὁδόν",
+          "Cherubim Veil torn; “new and living way (ὁδόν)” opened (Heb 10:20)"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "book": "Revelation",
+  "chapter": 11,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The 1,260-day / 42-month core crisis of the Two Witnesses and the Seventh Trumpet: illustrating how precise Greek grammar locks in mission completion (ὅταν τελέσωσιν) while leaving the 3.5 vs. 7-year overlap honestly open (τὸ ἀναβαῖνον), before climaxing in Christ’s kingdom and the revealed heavenly Ark.",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "jeremiah_28_blueprint"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And there was given me a reed like unto a rod: and the angel stood, saying, Rise, and measure the temple of God, and the altar, and them that worship therein.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "But the court which is without the temple leave out, and measure it not; for it is given unto the Gentiles: and the holy city shall they tread under foot forty and two months.",
+      "highlights": [
+        {
+          "phrase": "and the holy city shall they tread under foot forty and two months.",
+          "type": "typology_clock",
+          "preview": "42 months = 1,260 days (v. 3) → Anchor E’s 3.5-Year Core Crisis anchored to Daniel 9:27’s half-week & Gen 7:24’s 30-day month",
+          "hebrew": "πατήσουσιν μῆνας τεσσεράκοντα καὶ δύο ... v. 3: ἡμέρας χιλίας διακοσίας ἑξήκοντα (Lit. “They shall trample [the holy city] forty-two months ... 1,260 days”)",
+          "lxx_greek": "Dan 9:27; Dan 7:25; Gen 7:24 (“Half-week / time, times & half a time = 42 × 30-day prophetic months = 1,260 days”)",
+          "nt_key": "Daniel 9:27; Genesis 7:24; Luke 21:24",
+          "note": "42 prophetic months of 30 days equals exactly 1,260 days (v. 3)—locking Revelation’s core crisis onto the identical 3.5-year span of Daniel 9:27’s half-week and Elijah’s 3.5-year drought (v. 6; James 5:17).",
+          "confidence": "locked",
+          "clock": "core_3_5",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And I will give power unto my two witnesses, and they shall prophesy a thousand two hundred and threescore days, clothed in sackcloth.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "These are the two olive trees, and the two candlesticks standing before the God of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And if any man will hurt them, fire proceedeth out of their mouth, and devoureth their enemies: and if any man will hurt them, he must in this manner be killed.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "These have power to shut heaven, that it rain not in the days of their prophecy: and have power over waters to turn them to blood, and to smite the earth with all plagues, as often as they will.",
+      "highlights": [
+        {
+          "phrase": "These have power to shut heaven, that it rain not in the days of their prophecy: and have power over waters to turn them to blood, and to smite the earth with all plagues",
+          "type": "typology_clock",
+          "preview": "Elijah’s 3.5-yr drought + Moses’ Exodus plagues → Fuses Law & Prophets (Luke 24) into the final 1,260-day witness",
+          "hebrew": "ἐξουσίαν κλεῖσαι τὸν οὐρανόν ... καὶ πατάξαι τὴν γῆν ἐν πάσῃ πληγῇ (Lit. “Authority to shut the sky ... and to strike the earth with every plague”)",
+          "lxx_greek": "1 Kgs 17:1; Exod 7–11 (“Elijah’s 3.5-year drought + Moses’ plagues of blood and judgment”)",
+          "nt_key": "Exodus 9:24; James 5:17; Luke 9:30",
+          "note": "The Two Witnesses wield the exact dual signatures of Elijah (shutting heaven for 3.5 years, James 5:17) and Moses (turning water to blood and calling plagues, Ex 7–9)—echoing Moses and Elijah standing beside Jesus at the Transfiguration (Luke 9:30).",
+          "confidence": "locked",
+          "clock": "core_3_5",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And when they shall have finished their testimony, the beast that ascendeth out of the bottomless pit shall make war against them, and shall overcome them, and kill them.",
+      "highlights": [
+        {
+          "phrase": "And when they shall have finished their testimony, the beast that ascendeth out of the bottomless pit shall make war against them",
+          "type": "lxx_bridge",
+          "preview": "ὅταν τελέσωσιν (100% completed, like Τετέλεσται!) + τὸ ἀναβαῖνον (‘the Abyss-Climber’ — 3.5 vs. 7-yr overlap left open!)",
+          "hebrew": "καὶ ὅταν τελέσωσιν τὴν μαρτυρίαν αὐτῶν, τὸ θηρίον τὸ ἀναβαῖνον ἐκ τῆς ἀβύσσου (Lit. “And when they have finished their testimony, the beast that ascends out of the abyss”)",
+          "lxx_greek": "LXX Gen 7:11: ἀβύσσου · John 19:30: Τετέλεσται (“Abyss/bottomless deep” & “finished” — articular participle functions as a title, not a timestamp)",
+          "nt_key": "Daniel 9:27; Genesis 7:11; Job 38:16; Daniel 4:16",
+          "note": "Anchor E’s premier Greek grammar test: (1) ὅταν τελέσωσιν (‘whenever they have 100% completed’) uses the same root as Jesus’ Τετέλεσται on the Cross—proving the Beast cannot touch them until their 1,260-day assignment is completely finished; (2) τὸ ἀναβαῖνον (‘the one ascending out of the Abyss’) is a substantival present participle functioning as a title (‘the Abyss-Climber’), NOT a temporal adverb—which genuinely leaves the exact 3.5-year vs. 7-year alignment open per the 80% Rule.",
+          "confidence": "inconclusive",
+          "clock": "core_3_5",
+          "anchor": "nested_clocks",
+          "exhibit_id": "rev11_greek_grammar"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And they of the people and kindreds and tongues and nations shall see their dead bodies three days and an half, and shall not suffer their dead bodies to be put in graves.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.",
+      "highlights": [
+        {
+          "phrase": "And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet",
+          "type": "lxx_bridge",
+          "preview": "πνεῦμα ζωῆς … εἰσῆλθεν ἐν αὐτοῖς, καὶ ἔστησαν ἐπὶ τοὺς πόδας αὐτῶν → Verbatim lift of LXX Ezekiel 37:10!",
+          "hebrew": "πνεῦμα ζωῆς ἐκ τοῦ θεοῦ εἰσῆλθεν ἐν αὐτοῖς, καὶ ἔστησαν ἐπὶ τοὺς πόδας αὐτῶν (Lit. “A breath/Spirit of life from God entered into them, and they stood upon their feet”)",
+          "lxx_greek": "LXX Ezek 37:10: καὶ εἰσῆλθεν εἰς αὐτοὺς τὸ πνεῦμα, καὶ ἔζησαν καὶ ἔστησαν ἐπὶ τῶν ποδῶν αὐτῶν (“And the breath entered into them, and they lived and stood upon their feet”)",
+          "nt_key": "Ezekiel 37:10; Isaiah 26:19; Hosea 6:2",
+          "note": "John lifts LXX Ezekiel 37:10 nearly verbatim—turning the public resurrection of the Two Witnesses in Jerusalem into the unmistakable firstfruits sign of Ezekiel 37’s dry-bones resurrection.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And they heard a great voice from heaven saying unto them, Come up hither. And they ascended up to heaven in a cloud; and their enemies beheld them.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And the same hour was there a great earthquake, and the tenth part of the city fell, and in the earthquake were slain of men seven thousand: and the remnant were affrighted, and gave glory to the God of heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "The second woe is past; and, behold, the third woe cometh quickly.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the seventh angel sounded; and there were great voices in heaven, saying, The kingdoms of this world are become the kingdoms of our Lord, and of his Christ; and he shall reign for ever and ever.",
+      "highlights": [
+        {
+          "phrase": "And the seventh angel sounded; and there were great voices in heaven, saying, The kingdoms of this world are become the kingdoms of our Lord, and of his Christ",
+          "type": "lxx_bridge",
+          "preview": "τοῦ κυρίου ἡμῶν καὶ τοῦ χριστοῦ αὐτοῦ → Exact LXX Psalm 2:2 title + Ezekiel 21:27 title-deed transfer on the 7th Trumpet!",
+          "hebrew": "ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ κυρίου ἡμῶν καὶ τοῦ χριστοῦ αὐτοῦ (Lit. “The kingdom of the world has become [that] of our Lord and of His Christ”)",
+          "lxx_greek": "LXX Ps 2:2: τοῦ κυρίου καὶ κατὰ τοῦ χριστοῦ αὐτοῦ · LXX Ezek 21:32 (“Of the Lord and His Christ” + “until He comes to whom it belongs”)",
+          "nt_key": "Psalm 2:2; Psalm 2:9; Ezekiel 21:27; Jeremiah 28:17",
+          "note": "At the Seventh Trumpet (echoing the 7th-month Feast of Trumpets, Lev 23:24), heaven announces the legal transfer of world sovereignty using the exact LXX pair from Psalm 2:2 (‘our Lord and His Christ’), launching the wrath (v. 18) and Iron-Rod kingdom (Ps 2:9; Jer 28:14).",
+          "confidence": "locked",
+          "clock": "moedim",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "And the four and twenty elders, which sat before God on their seats, fell upon their faces, and worshipped God,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Saying, We give thee thanks, O Lord God Almighty, which art, and wast, and art to come; because thou hast taken to thee thy great power, and hast reigned.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, and that thou shouldest give reward unto thy servants the prophets, and to the saints, and them that fear thy name, small and great; and shouldest destroy them which destroy the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the temple of God was opened in heaven, and there was seen in his temple the ark of his testament: and there were lightnings, and voices, and thunderings, and an earthquake, and great hail.",
+      "highlights": [
+        {
+          "phrase": "And the temple of God was opened in heaven, and there was seen in his temple the ark of his testament",
+          "type": "second_temple",
+          "preview": "ὤφθη ἡ κιβωτὸς τῆς διαθήκης αὐτοῦ → Completes 2 Maccabees 2:4–8 (Jeremiah’s hidden Ark disclosed at God’s mercy & gathering!)",
+          "hebrew": "καὶ ἠνοίγη ὁ ναὸς τοῦ θεοῦ ὁ ἐν τῷ οὐρανῷ, καὶ ὤφθη ἡ κιβωτὸς τῆς διαθήκης αὐτοῦ (Lit. “And the temple of God in heaven was opened, and the ark of His covenant appeared”)",
+          "lxx_greek": "2 Macc 2:7–8 (“The Ark hidden by Jeremiah remains concealed until God gathers His people and discloses His glory”)",
+          "second_temple_bridge": "2 Maccabees 2:4–8 (explicit Second Temple tradition that the Ark and sacred vessels remain hidden until the final gathering and mercy of God)",
+          "nt_key": "Hebrews 9:4; Jeremiah 28:6; Genesis 7:1; Exodus 9:24",
+          "note": "Right as the Seventh Trumpet inaugurates Messiah’s reign and wrath, the heavenly sanctuary opens to reveal the Ark of His Covenant (κιβωτὸς τῆς διαθήκης)—immediately followed by lightning, thunder, earthquake, and great hail (echoing Ex 9:24; Job 38:23; Ezek 38:22).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "NT Decoder Key for Anchor E (Nested Clocks & Greek Grammar): Revelation 11 synthesizes Daniel 9:27’s half-week (42 months / 1,260 days), Moses & Elijah’s plagues (v. 6), LXX Ezekiel 37:10’s resurrection wording verbatim (v. 11), LXX Psalm 2:2 at the Seventh Trumpet (v. 15), and 2 Maccabees 2:4–8’s disclosed Ark (v. 19)—while v. 7’s Greek grammar (ὅταν τελέσωσιν + τὸ ἀναβαῖνον) models the 80% Rule.",
+  "exhibits": [
+    {
+      "id": "rev11_greek_grammar",
+      "type": "table",
+      "title": "Revelation 11:7 Greek Grammar Audit (The 80% Rule)",
+      "subtitle": "Separating what Greek syntax explicitly locks in from what it deliberately leaves open regarding the 3.5 vs. 7-year timeline.",
+      "verses": [
+        2,
+        3,
+        7
+      ],
+      "columns": [
+        "Greek Construction",
+        "Grammatical Function",
+        "Epistemic Verdict (80% Rule)"
+      ],
+      "rows": [
+        [
+          "ὅταν τελέσωσιν (v. 7a)",
+          "Aorist subjunctive of τελέω (same root as Τετέλεσται, John 19:30)",
+          "LOCKED: The 1,260-day testimony reaches 100% completion—never interrupted early"
+        ],
+        [
+          "τὸ ἀναβαῖνον ἐκ τῆς ἀβύσσου (v. 7b)",
+          "Articular present participle functioning as an identifying title (‘the Abyss-Climber’)",
+          "INCONCLUSIVE OVERLAP: Names WHO attacks them, without locking WHEN the Beast first ascends relative to the 3.5 vs. 7-year frame"
+        ],
+        [
+          "42 months / 1,260 days (vv. 2–3)",
+          "Identical 3.5-year duration (42 × 30-day prophetic months, Gen 7:24)",
+          "LOCKED DURATION: Exact half-week core crisis of Daniel 9:27 & Elijah’s drought"
+        ]
+      ]
+    }
+  ]
+}

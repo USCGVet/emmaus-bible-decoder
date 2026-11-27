@@ -1,0 +1,303 @@
+{
+  "book": "Ezekiel",
+  "chapter": 11,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Wrath on Unbelieving Leadership Balanced by God’s Tender “Little Sanctuary” for Diaspora Israel: While God brings the real sword of judgment on Jerusalem’s arrogant princes who mocked the exiles (“Keep far from the Lord—the land is given to US!”, v. 15), He makes a breathtaking promise to scattered Israel: “Yet will I be to them for a LITTLE SANCTUARY (ἁγίασμα μικρόν) in the countries which they shall enter!” (v. 16)—followed by regathering, a new heart of flesh (vv. 17–20), and the Shekinah Glory ascending to the Mount of Olives (v. 23)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Moreover the Spirit took me up, and brought me to the front gate of the house of the Lord, that looks eastward: and behold at the entrance of the gate were about five and twenty men; and I saw in the midst of them Jechonias the son of Ezer, and Phaltias the son of Banæas, the leaders of the people.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the Lord said to me, Son of man, these are the men that devise vanities, and take evil counsel in this city:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "who say, Have not the houses been newly built? This is the caldron, and we are the flesh.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Therefore prophesy against them, prophesy, son of man.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the Spirit of the Lord fell upon me, and said to me, say; Thus saith the Lord; Thus have ye said, O house of Israel: and I know the devices of your spirit.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Ye have multiplied your dead in this city, and ye have filled your ways with slain men.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Therefore thus saith the Lord; Your dead whom ye have smitten in the midst of it, these are the flesh, and this[city] is the caldron: but I will bring you forth out of the midst of it.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Ye fear the sword; and I will bring a sword upon you, saith the Lord.",
+      "highlights": [
+        {
+          "phrase": "Ye fear the sword; and I will bring a sword upon you, saith the Lord.",
+          "type": "legal_covenant",
+          "preview": "REAL SWORD OF JUDGMENT → Prophetic wrath is never soft allegory—arrogant leaders in Jerusalem who trusted the city’s walls (“this city is the caldron,” v. 3) face real invasion (vv. 8–10)!",
+          "hebrew": "חֶרֶב יְרֵאתֶם וְחֶרֶב אָבִיא עֲלֵיכֶם נְאֻם אֲדֹנָי יְהוִה (“You have feared the sword, and I will bring a sword upon you, declares the Lord YHWH”)",
+          "lxx_greek": "ῥομφαίαν φοβεῖσθε, καὶ ῥομφαίαν ἐπάξω ἐφ᾽ ὑμᾶς, λέγει κύριος (“You fear the sword, and I will bring a sword upon you, says the Lord”)",
+          "nt_key": "Ezekiel 21:14; Acts 13:40–41; Luke 19:44; Zechariah 13:8",
+          "note": "Jerusalem’s complacent leadership boasted they were safe inside the city (“caldron,” v. 3) while despising their exiled brothers. God answers with terrifying concreteness: the very sword they dread will come upon them (v. 8), delivering them into the hands of strangers (v. 9)—reminding us that divine judgment in history is real, sober, and literal.",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezek11_sanctuary_balance"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And I will bring you forth out of the midst of it, and will deliver you into the hands of strangers, and will execute judgments among you.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Ye shall fall by the sword; I will judge you on the mountains of Israel; and ye shall know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[Omitted in the Septuagint]",
+          "greek": "— (OG LXX omission)",
+          "tag": "LXX ⇄ MT",
+          "tip": "vv. 11–12 are absent in OG LXX. MT adds: 'This city shall not be your caldron... I will judge you in the border of Israel.'"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[Omitted in the Septuagint]",
+          "greek": "— (OG LXX omission)",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT adds: 'And ye shall know that I am the Lord: for ye have not walked in my statutes... but have done after the manners of the heathen.'"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And it came to pass, while I was prophesying, that Phaltias the son of Banæas died. And I fell upon my face, and cried with a loud voice, and said, Alas, alas, O Lord! wilt thou utterly destroy the remnant of Israel?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Son of man, thy brethren, and the men of thy captivity, and all the house of Israel are come to the full, to whom the inhabitants of Jerusalem said, Keep ye far away from the Lord: the land is given to us for an inheritance.",
+      "highlights": [
+        {
+          "phrase": "to whom the inhabitants of Jerusalem said, Keep ye far away from the Lord: the land is given to us for an inheritance.",
+          "type": "legal_covenant",
+          "preview": "THE PROTOTYPE OF REPLACEMENT ARROGANCE → Boasting “the exiles are far from the Lord—their inheritance now belongs to US!” triggers God’s immediate defense of the scattered diaspora (v. 16)!",
+          "hebrew": "רַחֲקוּ מֵעַל יְהוָה לָנוּ הִיא נִתְּנָה הָאָרֶץ לְמוֹרָשָׁה (“Keep far from YHWH; to us this land has been given for a possession”)",
+          "lxx_greek": "Μακρὰν ἀπέχετε ἀπὸ τοῦ κυρίου, ἡμῖν δέδοται ἡ γῆ εἰς κληρονομίαν (“Keep far away from the Lord; to us the land has been given for an inheritance”)",
+          "nt_key": "Ezekiel 35:10; Ezekiel 36:5; Psalm 94:5, 14; Romans 11:1–2, 18–22",
+          "note": "Listen to the exact boast God rebukes in v. 15: people looking down on scattered, chastised Israel and crowing, “Keep far from the Lord—the inheritance has been transferred to US!” It is the exact ancestral voice of both Edom (Ezek 35:10; 36:5) and Replacement Theology (Rom 11:18–19)—and God immediately shatters it in v. 16!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek11_sanctuary_balance"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Therefore say thou, Thus saith the Lord; I will cast them off among the nations, and will disperse them into every land, yet will I be to them for a little sanctuary in the countries which they shall enter.",
+      "highlights": [
+        {
+          "phrase": "I will cast them off among the nations, and will disperse them into every land, yet will I be to them for a little sanctuary in the countries which they shall enter.",
+          "type": "lxx_bridge",
+          "preview": "εἰς ἁγίασμα μικρόν (“A LITTLE SANCTUARY”) → Even WHILE dispersing Israel in real wrath, God Himself becomes a portable sanctuary for them in exile—demolishing Replacement Theology (Rom 11:1–2)!",
+          "hebrew": "וָאֱהִי לָהֶם לְמִקְדָּשׁ מְעַט בָּאֲרָצוֹת אֲשֶׁר־בָּאוּ שָׁם (le-miqdash me’at — “a little sanctuary”)",
+          "lxx_greek": "καὶ ἔσομαι αὐτοῖς εἰς ἁγίασμα μικρὸν ἐν ταῖς χώραις, οὗ ἂν εἰσέλθωσιν ἐκεῖ (“And I will be to them for a little sanctuary in the countries wherever they shall enter”)",
+          "nt_key": "Romans 11:1–2; Romans 11:28–29; Psalm 94:14; Zechariah 2:8; Nehemiah 13:1–2",
+          "note": "Here is the exact biblical tenderness that keeps a believer’s heart gentle even while taking coming prophetic wrath seriously: YES, God truly dispersed rebellious Israel across the nations—YET He declares, “I will be to them for a LITTLE SANCTUARY (ἁγίασμα μικρόν) in every country they enter!” Even outside the land and under discipline, God never abandoned His people (Ps 94:14; Rom 11:1–2). That is why a Joseph Christian speaks soberly about judgment while holding out bread and water (Neh 13:2) and refusing every drop of Edomite malice.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek11_sanctuary_balance"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "a little sanctuary",
+          "greek": "ἁγίασμα μικρόν",
+          "tag": "Greek Nuance",
+          "tip": "Heb. miqdash me'at ('a little sanctuary' or 'a sanctuary for a little while') — God's personal presence guarding scattered Israel throughout diaspora!"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "Therefore say thou, Thus saith the Lord; I will also take them from the heathen, and gather them out of the lands wherein I have scattered them, and will give them the land of Israel.",
+      "highlights": [
+        {
+          "phrase": "I will also take them from the heathen, and gather them out of the lands wherein I have scattered them, and will give them the land of Israel.",
+          "type": "legal_covenant",
+          "preview": "DIVINE REGATHERING → Contrasts secular partial return with God’s own sovereign gathering paired with cleansing (v. 18) and a new heart (v. 19)!",
+          "hebrew": "וְקִבַּצְתִּי אֶתְכֶם מִן־הָעַמִּים ... וְנָתַתִּי לָכֶם אֶת־אַדְמַת יִשְׂרָאֵל (“I will gather you from the peoples ... and I will give you the land of Israel”)",
+          "lxx_greek": "καὶ εἰσδέξομαι αὐτοὺς ἐκ τῶν ἐθνῶν καὶ συνάξω αὐτοὺς ἐκ τῶν χωρῶν ... καὶ δώσω αὐτοῖς τὴν γῆν τοῦ Ισραηλ (“And I will receive them from the nations and gather them out of the countries ... and I will give them the land of Israel”)",
+          "nt_key": "Ezekiel 36:24–26; Ezekiel 37:12; Jeremiah 31:10; Romans 11:26",
+          "note": "Notice the two-stage distinction: Ezekiel 11:17–20 matches Ezekiel 36:24–27—when GOD Himself completes Israel’s final gathering, He cleanses the land of abominations (v. 18) and implants a new spirit and heart of flesh (v. 19), contrasting sharply with any prior secular regathering still standing in unbelief.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezek11_sanctuary_balance"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And they shall enter in there, and shall remove all the abominations of it, and all its iniquities from it.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And I will give them another heart, and will put a new spirit within them; and will extract the heart of stone from their flesh, and give them a heart of flesh:",
+      "highlights": [
+        {
+          "phrase": "And I will give them another heart, and will put a new spirit within them; and will extract the heart of stone from their flesh, and give them a heart of flesh:",
+          "type": "lxx_bridge",
+          "preview": "HEART OF STONE → HEART OF FLESH → First preview of Ezekiel 36:26 & Jeremiah 31:33’s New Covenant transformation of Israel!",
+          "hebrew": "וְנָתַתִּי לָהֶם לֵב אֶחָד (MT: “one heart”; LXX reads “another heart”)",
+          "lxx_greek": "καὶ δώσω αὐτοῖς καρδίαν ἑτέραν καὶ πνεῦμα καινὸν δώσω ἐν αὐτοῖς ... τὴν καρδίαν τὴν λιθίνην ... καρδίαν σαρκίνην (“And I will give them another heart, and put a new spirit within them ... [remove] the stony heart ... [give] a heart of flesh”)",
+          "nt_key": "Ezekiel 36:26; Jeremiah 31:33; 2 Corinthians 3:3; Romans 11:26–27",
+          "note": "Even before Jerusalem’s fall, God unveils the exact New Covenant cure He repeats in Ezekiel 36:26 and Jeremiah 31:33: extracting Israel’s stone heart and giving a living heart of flesh and a new spirit—proving the end goal of discipline is always regeneration, never annihilation.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ezek11_sanctuary_balance"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "another heart",
+          "greek": "καρδίαν ἑτέραν",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX reads 'another heart' (heteran, reading aher); MT reads 'one heart' (ehad)."
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "that they may walk in my commandments, and keep mine ordinances, and do them: and they shall be to me a people, and I will be to them a God.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And as for the heart [set upon] their abominations and their iniquities, as their heart went [after them], I have recompensed their ways on their heads, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Then the cherubs lifted up their wings, and the wheels beside them; and the glory of the God of Israel was over them above.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And the glory of the Lord went up from the midst of the city, and stood on the mountain which was in front of the city.",
+      "highlights": [
+        {
+          "phrase": "And the glory of the Lord went up from the midst of the city, and stood on the mountain which was in front of the city.",
+          "type": "typology_clock",
+          "preview": "THE GLORY DEPARTS TO THE MOUNT OF OLIVES → Exact mountain from which Jesus ascended (Acts 1:9–12) and to which His feet return (Zech 14:4; Ezek 43:2)!",
+          "hebrew": "וַיַּעַל כְּבוֹד יְהוָה מֵעַל תּוֹךְ הָעִיר וַיַּעֲמֹד עַל־הָהָר אֲשֶׁר מִקֶּדֶם לָעִיר (“And the glory of YHWH went up from the midst of the city and stood upon the mountain east of the city” — Mount of Olives)",
+          "lxx_greek": "καὶ ἀνέβη ἡ δόξα κυρίου ἐκ μέσης τῆς πόλεως καὶ ἔστη ἐπὶ τοῦ ὄρους τοῦ ἀπέναντι τῆς πόλεως (“And the glory of the Lord went up from the midst of the city and stood upon the mountain in front of the city”)",
+          "nt_key": "Ezekiel 1:26; Ezekiel 8:6; Acts 1:9–12; Zechariah 14:4; Ezekiel 43:2–4",
+          "note": "Watch the exact geographic trajectory of God’s Shekinah Glory: driven away by temple abominations (Ezek 8:6), the Glory lifts off Jerusalem and pauses on the Mount of Olives east of the city (v. 23)—the exact spot where the risen Jesus ascended into the cloud (Acts 1:9–12) and where Zechariah 14:4 and Ezekiel 43:2–4 promise the Glory will touch down again to re-enter the eastern gate!",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ezek11_sanctuary_balance"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the mountain which was in front of the city",
+          "greek": "τοῦ ὄρους τοῦ ἀπέναντι τῆς πόλεως",
+          "tag": "MT Context",
+          "tip": "MT specifies 'east of the city' — the Mount of Olives (Acts 1:12; Zech 14:4)."
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "And the Spirit took me up, and brought me to the land of the Chaldeans, to the captivity, in a vision by the Spirit of God: and I went up after the vision which I saw.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And I spoke to the captivity all the words of the Lord which he had shewed me.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 11,
+  "lxx_structural_note": "MT 11 = LXX 11, except Old Greek LXX genuinely omits vv. 11–12 (marked cleanly below with an MT gloss). Notice LXX v. 19 reads “another heart” (καρδίαν ἑτέραν) where MT reads “one heart” (לֵב אֶחָד), and v. 16’s “little sanctuary” (ἁγίασμα μικρόν) became the classic Jewish & Joseph-Christian anchor for God’s presence with scattered Judah in exile!",
+  "exhibits": [
+    {
+      "id": "ezek11_sanctuary_balance",
+      "type": "table",
+      "title": "Ezekiel 11: Real Judgment AND Tender Diaspora Guardianship",
+      "subtitle": "How Ezekiel 11 holds both truths together without flinching—uncompromising on coming judgment, yet fiercely protective of scattered Judah.",
+      "verses": [
+        8,
+        15,
+        16,
+        17,
+        19,
+        23
+      ],
+      "columns": [
+        "Ezekiel 11 Movement",
+        "Textual Anchor",
+        "Joseph Christian Balance"
+      ],
+      "rows": [
+        [
+          "Real sword on complacent leaders (vv. 3–10)",
+          "“Ye fear the sword; and I will bring a sword upon you” (v. 8)",
+          "Never soft-pedals real prophetic wrath against unrepentant pride."
+        ],
+        [
+          "Boasting over exiled brothers (v. 15)",
+          "“Keep far from the Lord: the land is given to US!”",
+          "Exposes the exact spirit of Edom (Ezek 35:10) & Replacement Theology (Rom 11:18)."
+        ],
+        [
+          "God as “a little sanctuary” in exile (v. 16)",
+          "εἰς ἁγίασμα μικρόν (miqdash me’at)",
+          "Keeps our heart gentle & merciful toward diaspora Judah (Neh 13:2; Ps 94:14; Rom 11:28)."
+        ],
+        [
+          "Regathering, new heart & Mount of Olives Glory (vv. 17–23)",
+          "New spirit + heart of flesh; Glory ascends east of the city",
+          "Points straight to Messiah’s return to the Mount of Olives (Zech 14:4) & full national renewal."
+        ]
+      ]
+    }
+  ]
+}

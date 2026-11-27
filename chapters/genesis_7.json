@@ -1,0 +1,273 @@
+{
+  "book": "Genesis",
+  "chapter": 7,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The primary Old Testament blueprint of pre-wrath shelter and global judgment: a 7-day sealed interval inside the Ark (κιβωτός) closed by God’s own hand (κλείω) immediately before the Abyss bursts open for a 150-day prevailing flood and full 1-year deluge cycle.",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "jeremiah_28_blueprint"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Lord God said to Noe, Enter thou and all thy family into the ark, for thee have I seen righteous before me in this generation.",
+      "highlights": [
+        {
+          "phrase": "Enter thou and all thy family into the ark",
+          "type": "lxx_bridge",
+          "preview": "εἰς τὴν κιβωτόν → LXX calls Noah’s vessel κιβωτός, the exact Greek word for the Ark of the Covenant (Heb 9:4; 11:7; 1 Pet 3:20)",
+          "hebrew": "בֹּא־אַתָּה וְכָל־בֵּיתְךָ אֶל־הַתֵּבָה (el-ha-tevah — “Come, you and all your household, into the ark”)",
+          "lxx_greek": "Εἴσελθε σὺ καὶ πᾶς ὁ οἶκός σου εἰς τὴν κιβωτόν (eis tēn kibōton — “Enter, you and all your house, into the ark”)",
+          "nt_key": "1 Peter 3:20; Hebrews 11:7; Matthew 24:38; Revelation 11:19",
+          "note": "Hebrew tevah appears only twice in Scripture—Noah’s vessel and baby Moses’ reed basket (Ex 2:3). The ~200 BC Septuagint renders Noah’s vessel κιβωτός, the identical Greek word used for the Ark of the Covenant (Heb 9:4; Rev 11:19). Peter and Hebrews lift κιβωτός verbatim, framing the Ark as a floating sanctuary preserving the righteous household through judgment.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen7_deluge_timeline"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And of the clean cattle take in to thee sevens, male and female, and of the unclean cattle pairs male and female.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And of clean flying creatures of the sky sevens, male and female, and of all unclean flying creatures pairs, male and female, to maintain seed on all the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For yet seven days [having passed] I bring rain upon the earth forty days and forty nights, and I will blot out every offspring which I have made from the face of all the earth.",
+      "highlights": [
+        {
+          "phrase": "For yet seven days [having passed] I bring rain upon the earth forty days and forty nights",
+          "type": "typology_clock",
+          "preview": "7-day pre-judgment shelter → Noah enters 7 days before the 1-year deluge begins (cf. Isa 26:20; Matt 24:37–39)",
+          "hebrew": "כִּי לְיָמִים עוֹד שִׁבְעָה אָנֹכִי מַמְטִיר עַל־הָאָרֶץ (le-yamim od shiv’ah — “For in seven days more I will send rain upon the earth”)",
+          "lxx_greek": "ἔτι γὰρ ἡμερῶν ἑπτὰ ἐγὼ ἐπάγω ὑετὸν ἐπὶ τὴν γῆν (hēmerōn hepta — “For yet seven days, and I bring rain upon the earth”)",
+          "nt_key": "Matthew 24:37–39; Luke 17:26–27; Isaiah 26:20",
+          "note": "Anchor E’s nested-wrath benchmark: Noah’s household enters shelter exactly 7 days before the floodgates break (v. 10), launching a full 1-year deluge (Gen 7:11 → Gen 8:14). Jesus explicitly cites “the days of Noah” for the Son of Man’s coming; whether the 7-day pre-deluge pause maps to a 7-year outer frame or a brief pre-wrath hiding moment (Isa 26:20) remains open per the 80% Rule.",
+          "confidence": "strong_echo",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen7_deluge_timeline"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And Noe [did] all things whatever the Lord God commanded him.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Noe was six hundred years old when the flood of water was upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And then went in Noe and his sons and his wife, and his sons' wives with him into the ark, because of the water of the flood.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And of clean flying creatures and of unclean flying creatures, and of clean cattle and of unclean cattle, and of all things that creep upon the earth,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "pairs went in to Noe into the ark, male and female, as God commanded Noe.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And it came to pass after the seven days that the water of the flood came upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "In the six hundredth year of the life of Noe, in the second month, on the twenty-seventh day of the month, on this day all the fountains of the abyss were broken up, and the flood-gates of heaven were opened.",
+      "highlights": [
+        {
+          "phrase": "all the fountains of the abyss were broken up",
+          "type": "lxx_bridge",
+          "preview": "πηγαὶ τῆς ἀβύσσου → The Abyss (ἄβυσσος) breaks open in cosmic judgment (Job 38:16; 2 Pet 3:5–6; Rev 9:1)",
+          "hebrew": "נִבְקְעוּ כָּל־מַעְיְנֹת תְּהוֹם רַבָּה (tehom rabbah — “all the fountains of the great deep burst open”)",
+          "lxx_greek": "ἐρράγησαν πᾶσαι αἱ πηγαὶ τῆς ἀβύσσου (tēs abyssou — “all the fountains of the abyss were broken open”)",
+          "nt_key": "2 Peter 3:5–6; Job 38:16; Revelation 9:1–2; Revelation 11:7",
+          "note": "The flood is not merely heavy weather—it is the controlled de-creation of Genesis 1 as the fountains of the Abyss (tehom / ἄβυσσος) rupture from below while heaven’s windows open above. Peter cites this exact cosmic unmaking in 2 Peter 3:5–6 as the legal precedent proving the world will be judged again by fire.",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen7_deluge_timeline"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "abyss",
+          "greek": "ἀβύσσου",
+          "tag": "Greek Nuance",
+          "tip": "Greek abyssos ('bottomless deep') — same word for the demonic prison in Luke 8:31 & Rev 9:1."
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And the rain was upon the earth forty days and forty nights.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "On that very day entered Noe, Sem, Cham, Japheth, the sons of Noe, and the wife of Noe, and the three wives of his sons with him into the ark.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And all the wild beasts after their kind, and all cattle after their kind, and every reptile moving itself on the earth after its kind, and every flying bird after its kind,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "went in to Noe into the ark, pairs, male and female of all flesh in which is the breath of life.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And they that entered went in male and female of all flesh, as God commanded Noe, and the Lord God shut the ark outside of him.",
+      "highlights": [
+        {
+          "phrase": "and the Lord God shut the ark outside of him.",
+          "type": "lxx_bridge",
+          "preview": "וַיִּסְגֹּר בַּעֲדוֹ / ἔκλεισεν → Exact shut-door verb lifted into Isaiah 26:20 & Matt 25:10",
+          "hebrew": "וַיִּסְגֹּר יְהוָה בַּעֲדוֹ (va-yisgor YHWH ba’ado — “And YHWH shut him in”)",
+          "lxx_greek": "καὶ ἔκλεισεν κύριος ὁ θεὸς τὴν κιβωτὸν ἔξωθεν αὐτοῦ (ekleisen — “And the Lord God shut the ark from outside him”)",
+          "nt_key": "Isaiah 26:20; Matthew 25:10; Revelation 3:7",
+          "note": "Both the Hebrew idiom (sagar ba’ado, “shut behind him”) and LXX Greek verb (κλείω, “shut”) reappear verbatim in Isaiah 26:20 (“enter your chambers and shut your doors behind you until indignation passes”). God Himself seals the boundary between the sheltered remnant and the coming wrath—echoed in Jesus’ parable of the shut wedding door (Matt 25:10).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen7_deluge_timeline"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And the flood was upon the earth forty days and forty nights, and the water abounded greatly and bore up the ark, and it was lifted on high from off the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the water prevailed and abounded exceedingly upon the earth, and the ark was borne upon the water.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the water prevailed exceedingly upon the earth, and covered all the high mountains which were under heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Fifteen cubits upwards was the water raised, and it covered all the high mountains.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And there died all flesh that moved upon the earth, of flying creatures and cattle, and of wild beasts, and every reptile moving upon the earth, and every man.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And all things which have the breath of life, and whatever was on the dry land, died.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And [God] blotted out every offspring which was upon the face of the earth, both man and beast, and reptiles, and birds of the sky, and they were blotted out from the earth, and Noe was left alone, and those with him in the ark.",
+      "highlights": [
+        {
+          "phrase": "and Noe was left alone, and those with him in the ark.",
+          "type": "second_temple",
+          "preview": "Wisdom 14:7 → “Blessed is the wood (ξύλον) through which righteousness comes” (bridging Ark & Cross)",
+          "hebrew": "וַיִּשָּׁאֶר אַךְ־נֹחַ וַאֲשֶׁר אִתּוֹ בַּתֵּבָה (va-yisha’er akh-Noach — “Only Noah was left, and those who were with him in the ark”)",
+          "lxx_greek": "καὶ κατελείφθη μόνος Νωε καὶ οἱ μετ᾽ αὐτοῦ ἐν τῇ κιβωτῷ (“And Noah alone was left, and those with him in the ark”)",
+          "second_temple_bridge": "Wisdom of Solomon 10:4 & 14:6–7 (“Blessed is the wood [ξύλον] through which righteousness comes about,” directly linking Noah’s wooden ark to righteous deliverance)",
+          "nt_key": "1 Peter 3:20; 2 Peter 2:5; Jeremiah 28:13",
+          "note": "Exactly eight souls (a new-creation eighth-day remnant, 1 Pet 3:20; 2 Pet 2:5) survive inside a wooden vessel. Wisdom 14:7 forms an extraordinary intertestamental bridge by blessing the wood (ξύλον) of Noah’s ark—the exact Greek word the Apostles use for the wooden Cross (Acts 5:30; 1 Pet 2:24) and LXX Jeremiah 35:13 uses for the Wooden Yoke.",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "And the water was raised over the earth an hundred and fifty days.",
+      "highlights": [
+        {
+          "phrase": "And the water was raised over the earth an hundred and fifty days.",
+          "type": "typology_clock",
+          "preview": "150 days (5 prophetic months) → Exact duration of the Abyss torment clock in Revelation 9:5, 10",
+          "hebrew": "חֲמִשִּׁים וּמְאַת יוֹם (chamishim u-me’at yom — “one hundred and fifty days”)",
+          "lxx_greek": "ἑκατὸν πεντήκοντα ἡμέρας (hekaton pentēkonta hēmeras — “one hundred and fifty days”)",
+          "nt_key": "Revelation 9:5; Revelation 9:10; Revelation 11:7",
+          "note": "In Genesis 7:11 → 8:3–4, 150 days equals exactly five 30-day prophetic months—establishing the 360-day prophetic year calendar later used in Daniel and Revelation (42 months = 1,260 days). Strikingly, when the Abyss (ἄβυσσος) opens again in Revelation 9:1–10, the torment lasts the exact same 5-month / 150-day window.",
+          "confidence": "strong_echo",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen7_deluge_timeline"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 7,
+  "lxx_structural_note": "In Genesis 7 the Septuagint unites Noah’s vessel with the Temple Ark of the Covenant via the exact Greek noun κιβωτός (kibōtos) and echoes the identical shut-door verb κλείω lifted into Isaiah 26:20. Note a calendar variant in v. 11: MT gives the 17th day of the 2nd month, while LXX gives the 27th day.",
+  "exhibits": [
+    {
+      "id": "gen7_deluge_timeline",
+      "type": "timeline",
+      "title": "Noah’s 7-Day Shelter & 1-Year Deluge Clock",
+      "subtitle": "How Genesis 7 establishes both the 30-day prophetic month calendar and the pre-wrath shut-door shelter pattern.",
+      "verses": [
+        1,
+        4,
+        11,
+        16,
+        24
+      ],
+      "steps": [
+        {
+          "marker": "Day −7 · v. 4",
+          "title": "7-Day Pre-Judgment Entry Window",
+          "detail": "Noah’s household enters the wooden κιβωτός seven days before rain falls—mirroring pre-wrath hiding motifs.",
+          "verse": 4
+        },
+        {
+          "marker": "Sealed · v. 16",
+          "title": "Yahweh Shuts the Door (ἔκλεισεν)",
+          "detail": "God personally seals the Ark from outside—identical Hebrew/Greek wording lifted into Isaiah 26:20.",
+          "verse": 16
+        },
+        {
+          "marker": "Month 2, Day 17 · v. 11",
+          "title": "Fountains of the Abyss (ἄβυσσος) Burst",
+          "detail": "40 days and nights of downpour initiate cosmic unmaking (2 Pet 3:5–6).",
+          "verse": 11
+        },
+        {
+          "marker": "150 Days · v. 24",
+          "title": "Five 30-Day Months of Prevailing Waters",
+          "detail": "Fixes the 30-day prophetic month baseline (5 × 30 = 150 days; echoed in Rev 9:5, 10).",
+          "verse": 24
+        },
+        {
+          "marker": "1 Full Year · Gen 8:14",
+          "title": "1-Year Deluge Cycle Completes",
+          "detail": "Month 2 Day 17 → next year Month 2 Day 27 = one complete solar year (matching Isa 34:8’s 1-year recompense frame).",
+          "verse": 24
+        }
+      ]
+    }
+  ]
+}

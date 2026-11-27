@@ -1,0 +1,386 @@
+{
+  "book": "Psalm",
+  "chapter": 94,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Paul’s Hidden Anti-Boasting Courtroom Behind Romans 11: A Second Temple Wednesday Psalm (LXX-only title) crying out against proud nations who boast (καυχήσονται, v. 3) while afflicting God’s people and heritage (v. 5), warning the Gentiles (ἔθνη, v. 10), declaring human vanity (v. 11 → 1 Cor 3:20), and sealing the irrevocable oath Paul quotes verbatim in Romans 11:1–2: “For the Lord will NOT cast off His people, neither will He forsake His inheritance!” (v. 14).",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Psalm of David for the fourth [day] of the week. The Lord is a God of vengeance; the God of vengeance has declared himself.",
+      "highlights": [
+        {
+          "phrase": "A Psalm of David for the fourth [day] of the week. The Lord is a God of vengeance; the God of vengeance has declared himself.",
+          "type": "lxx_bridge",
+          "preview": "LXX-only Second Temple Wednesday liturgy + θεὸς ἐκδικήσεων (“God of vengeance”) → Locks directly to Deut 32:35, Rom 12:19 & Heb 10:30!",
+          "hebrew": "אֵל־נְקָמוֹת יְהוָה (El-neqamot YHWH — “God of vengeances” — MT omits the David / Wednesday title!)",
+          "lxx_greek": "Ψαλμὸς τῷ Δαυιδ, τετράδι σαββάτων. Θεὸς ἐκδικήσεων κύριος, θεὸς ἐκδικήσεων ἐπαρρησιάσατο (“A Psalm of David, for the fourth day of the week [Wednesday]. The Lord is a God of vengeance; the God of vengeance has declared Himself boldly”)",
+          "nt_key": "Deuteronomy 32:35; Romans 11:1; Romans 12:19; Hebrews 10:30",
+          "note": "The Septuagint preserves the Second Temple liturgical heading absent from the Masoretic Text: the Levites sang this exact psalm every Wednesday in the Temple (Mishnah Tamid 7:4). Opening with “God of vengeance” (θεὸς ἐκδικήσεων, echoing Deut 32:35) and ἐπαρρησιάσατο (“spoke openly / declared Himself boldly”), the psalm convenes a divine courtroom against nations that abuse God’s covenanted people.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps94_rom11_courtroom"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "fourth [day] of the week",
+          "greek": "τετράδι σαββάτων",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX-only heading (Wednesday Second Temple liturgy, m. Tamid 7:4); absent from MT. Printed LXX numbers this Psalm 93; e-Sword Brenton aligns it to MT Psalm 94."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Be thou exalted, thou that judgest the earth: render a reward to the proud.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "How long shall sinners, O Lord, how long shall sinners boast?",
+      "highlights": [
+        {
+          "phrase": "How long shall sinners, O Lord, how long shall sinners boast?",
+          "type": "lxx_bridge",
+          "preview": "καυχήσονται (“BOAST”) → Exact Greek root behind Paul’s warning to Gentile believers in Romans 11:18 (“Boast not [μὴ κατακαυχῶ] against the branches!”)!",
+          "hebrew": "עַד־מָתַי רְשָׁעִים יַעֲלֹזוּ (ad-matay resha’im ya’alozu — “how long shall the wicked exult/triumph?”)",
+          "lxx_greek": "ἕως πότε ἁμαρτωλοί, κύριε, ἕως πότε ἁμαρτωλοὶ καυχήσονται; (“How long shall sinners, O Lord, how long shall sinners boast?”)",
+          "nt_key": "Romans 11:18; Matthew 7:23; 1 Corinthians 3:20–21; Zechariah 1:15; Isaiah 47:6; Obadiah 1:12",
+          "note": "Paul’s bombshell move in Romans 11 (written to ROME right after Claudius’s AD 49 expulsion of Jews, Acts 18:2): God explicitly calls those who boast over afflicted Israel “sinners” (ἁμαρτωλοί, v. 3) and “workers of lawlessness” (οἱ ἐργαζόμενοι τὴν ἀνομίαν, vv. 4 & 16—the EXACT Greek phrase Jesus speaks to professing “Lord, Lord” Christians in Matthew 7:23!). By aiming LXX Psalm 93 directly at Gentile Christians in Romans 11:18 (μὴ κατακαυχῶ, “Boast not!” ← v. 3 καυχήσονται) and 1 Corinthians 3:21, Paul isn’t treating anti-Israel Replacement Theology as a mild disagreement—he condemns Christian boasters as sinners standing on the wrong side of the “God of vengeance” (v. 1)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps94_rom11_courtroom"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "sinners",
+          "greek": "ἁμαρτωλοί",
+          "tag": "NT Link",
+          "tip": "God calls boasters over Israel 'sinners' — meaning Paul's Rom 11:18 echo indicts boasting Gentile Christians as sinners, not merely mistaken!"
+        },
+        {
+          "phrase": "boast",
+          "greek": "καυχήσονται",
+          "tag": "Greek Nuance",
+          "tip": "Exact Greek root of Paul's 'boast not against the branches' (μὴ κατακαυχῶ) in Rom 11:18! MT reads 'exult / triumph.'"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "They will utter and speak unrighteousness; all the workers of iniquity will speak [so].",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "workers of iniquity",
+          "greek": "οἱ ἐργαζόμενοι τὴν ἀνομίαν",
+          "tag": "NT Quote",
+          "tip": "Lit. 'workers of lawlessness' — exact Greek phrase Jesus uses in Matt 7:23 ('Depart from me, ye that work iniquity!')!"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "They have afflicted thy people, O Lord, and hurt thine heritage.",
+      "highlights": [
+        {
+          "phrase": "They have afflicted thy people, O Lord, and hurt thine heritage.",
+          "type": "legal_covenant",
+          "preview": "τὸν λαόν σου ... τὴν κληρονομίαν σου → Identifies WHO the proud are boasting over: God’s chastised people & inheritance (Ezek 35:5; Obad 1:10–14)!",
+          "hebrew": "עַמְּךָ יְהוָה יְדַכְּאוּ וְנַחֲלָתְךָ יְעַנּוּ (ammekha YHWH yedakke’u — “They crush Your people, O YHWH, and afflict Your heritage”)",
+          "lxx_greek": "τὸν λαόν σου, κύριε, ἐταπείνωσαν καὶ τὴν κληρονομίαν σου ἐκάκωσαν (“They have humbled Your people, O Lord, and afflicted Your inheritance”)",
+          "nt_key": "Romans 11:1–2; Romans 11:18–22; Ezekiel 35:5–10; Obadiah 1:10–15",
+          "note": "Here is the exact target of the boasting in vv. 2–4: hostile nations and proud oppressors crushing “Thy people” (τὸν λαόν σου) and mistreating “Thine heritage” (τὴν κληρονομίαν σου)—the exact two nouns repeated in v. 14’s promise of non-rejection! Even when Israel is under divine discipline (v. 12), God holds the nations strictly accountable for gloating over and afflicting His people (cf. Ezek 35:5; Obad 1:12; Zech 1:15).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps94_rom11_courtroom"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "They have slain the widow and fatherless, and murdered the stranger.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "stranger",
+          "greek": "προσήλυτον",
+          "tag": "Greek Nuance",
+          "tip": "Greek prosēlytos ('resident alien / proselyte') — same word for grafted sojourners in Ezek 47:22."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And they said, The Lord shall not see, neither shall the God of Jacob understand.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Understand now, ye simple among the people; and ye fools, at length be wise.",
+      "highlights": [
+        {
+          "phrase": "Understand now, ye simple among the people; and ye fools, at length be wise.",
+          "type": "lxx_bridge",
+          "preview": "ἄφρονες ἐν τῷ λαῷ ... μωροί, ποτὲ φρονήσατε → Blunt rebuke to senseless insiders “among the people”—feeding the exact φρον- & μωρός vocabulary of Rom 11:20, 25 & 1 Cor 3:18!",
+          "hebrew": "בִּינוּ בֹּעֲרִים בָּעָם וּכְסִילִים מָתַי תַּשְׂכִּילוּ (“Understand, you brutish/cattle-minded ones among the people; and dullards, when will you gain sense?”)",
+          "lxx_greek": "σύνετε δή, ἄφρονες ἐν τῷ λαῷ, καὶ μωροί, ποτὲ φρονήσατε (“Understand now, mindless ones among the people; and dull-headed fools, at last come to your senses!”)",
+          "nt_key": "Romans 11:20; Romans 11:25; 1 Corinthians 3:18–20; Psalm 94:14",
+          "note": "Brenton’s polite “ye simple” softens a scorching rebuke aimed squarely at insiders “among the people” (ἐν τῷ λαῷ) who bought v. 7’s lie that God stopped watching Jacob! Hebrew bo’arim means “brutish / cattle-minded” (willful spiritual dullness), LXX ἄφρονες means “mindless / devoid of discernment,” and μωροί means “dull-headed fools” (the literal Greek root of English “moron”). Watch that EXACT Greek vocabulary carry straight into Paul: LXX Ps 93:8 ἄφρονες / φρονήσατε → Rom 11:20 (μὴ ὑψηλὰ φρόνει, “be not high-minded”) & Rom 11:25 (ἐν ἑαυτοῖς φρόνιμοι, “wise in your own conceits”); and μωροί → 1 Cor 3:18 (μωρὸς γενέσθω, “let him become a fool”), literally two verses before Paul quotes Ps 94:11 verbatim! Verse 9 seals it with biting sarcasm: “He that planted the ear, does He not hear? He that formed the eye, does He not perceive?”—calling boastful insiders to wake up before judgment hits.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps94_rom11_courtroom"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "simple",
+          "greek": "ἄφρονες",
+          "tag": "Brenton Note",
+          "tip": "Brenton softens this: Greek means 'mindless / devoid of sense' (Heb. bo'arim = 'brutish / cattle-minded') — aimed at insiders 'among the people!'"
+        },
+        {
+          "phrase": "fools",
+          "greek": "μωροί",
+          "tag": "Greek Nuance",
+          "tip": "Greek mōroi ('dull-headed fools,' root of English 'moron') — echoed in 1 Cor 3:18 just two verses before Paul quotes Ps 94:11!"
+        },
+        {
+          "phrase": "be wise",
+          "greek": "φρονήσατε",
+          "tag": "NT Link",
+          "tip": "Lit. 'come to your senses / think straight' — exact φρον- root Paul flips in Rom 11:20 ('be not high-minded') & 11:25 ('wise in your own conceits')!"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "He that planted the ear, does he not hear? or he that formed the eye, does not he perceive?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "He that chastises the heathen, shall not he punish, [even] he that teaches man knowledge?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "heathen",
+          "greek": "ἔθνη",
+          "tag": "Greek Nuance",
+          "tip": "Greek ethnē ('nations / Gentiles') — God Himself disciplines the nations that mistreat Israel."
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "The Lord knows the thoughts of men, that they are vain.",
+      "highlights": [
+        {
+          "phrase": "The Lord knows the thoughts of men, that they are vain.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM IN 1 COR 3:20 → Paul quotes this exact line right beside 1 Cor 3:15 (“saved, yet so as by fire”) AND pairs it with v. 10’s warning to the Gentiles (ἔθνη)!",
+          "hebrew": "יְהוָה יֹדֵעַ מַחְשְׁבוֹת אָדָם כִּי־הֵמָּה הָבֶל (ki-hemmah havel — “YHWH knows the thoughts of man, that they are vanity/breath”)",
+          "lxx_greek": "κύριος γινώσκει τοὺς διαλογισμοὺς τῶν ἀνθρώπων ὅτι εἰσὶν μάταιοι (“The Lord knows the reasonings of men, that they are vain”)",
+          "nt_key": "1 Corinthians 3:20; 1 Corinthians 3:14–15; Romans 11:25 (“wise in your own conceits”)",
+          "note": "Look at the jaw-dropping Pauline chain: right after v. 10 asks “He who disciplines the Gentiles (ἔθνη), shall He not punish?”, v. 11 exposes human self-importance as vain (μάταιοι)—and Paul quotes this EXACT LXX sentence in 1 Corinthians 3:20, just five verses after warning careless builders they can lose their reward/inheritance (“saved, yet so as by fire,” 1 Cor 3:15) and right before warning “let no man glory/boast in men” (1 Cor 3:21)! Paul echoes the same humility check in Romans 11:25 (“lest ye should be wise in your own conceits”).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps94_rom11_courtroom"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Blessed is the man whomsoever thou shalt chasten, O Lord, and shalt teach him out of thy law;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "to give him rest from evil days, until a pit be digged for the sinful one.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For the Lord will not cast off his people, neither will he forsake his inheritance;",
+      "highlights": [
+        {
+          "phrase": "For the Lord will not cast off his people, neither will he forsake his inheritance;",
+          "type": "lxx_bridge",
+          "preview": "PAUL’S VERBATIM ROMANS 11:1–2 ANCHOR → οὐκ ἀπώσεται κύριος τὸν λαὸν αὐτοῦ permanently shuts down Replacement Theology!",
+          "hebrew": "כִּי לֹא־יִטֹּשׁ יְהוָה עַמּוֹ וְנַחֲלָתוֹ לֹא יַעֲזֹב (ki lo-yittosh YHWH ammo — “For YHWH will not forsake His people; He will not abandon His heritage”)",
+          "lxx_greek": "ὅτι οὐκ ἀπώσεται κύριος τὸν λαὸν αὐτοῦ καὶ τὴν κληρονομίαν αὐτοῦ οὐκ ἐγκαταλείψει (“For the Lord will not cast off His people, neither will He forsake His inheritance”)",
+          "nt_key": "Romans 11:1–2; Romans 11:28–29; Jeremiah 31:35–37; Zechariah 1:15–17; Isaiah 47:6",
+          "note": "This is the exact LXX sentence Paul lifts into Romans 11:1–2 as a divine restraining order shielding even unbelieving Israel from Gentile Christian hostility: LXX οὐκ ἀπώσεται κύριος τὸν λαὸν αὐτοῦ → GNT μὴ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ; ... οὐκ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ ὃν προέγνω! Notice vv. 12–14’s sequence: Israel’s chastening (παιδεύσῃς, v. 12) is measured discipline until the pit is dug for the wicked (v. 13; Isa 47:11)—NEVER divorce or covenant cancellation (v. 14; Jer 31:35–37 / LXX 38:35–37; Zech 1:15–17)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps94_rom11_courtroom"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "cast off his people",
+          "greek": "ἀπώσεται κύριος τὸν λαὸν αὐτοῦ",
+          "tag": "NT Quote",
+          "tip": "Quoted verbatim by Paul in Romans 11:1–2 ('Hath God cast away his people? God forbid!')."
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "until righteousness return to judgment, and all the upright in heart shall follow it. Pause.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Who will rise up for me against the transgressors? or who will stand up with me against the workers of iniquity?",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "If the Lord had not helped me, my soul had almost sojourned in Hades.",
+      "highlights": [
+        {
+          "phrase": "If the Lord had not helped me, my soul had almost sojourned in Hades.",
+          "type": "second_temple",
+          "preview": "παρῴκησεν τῷ ᾅδῃ (“sojourned in Hades”) → LXX translates MT “silence” (דּוּמָה) explicitly as Hades, matching Isa 28:15 & Job 38:17!",
+          "hebrew": "כִּמְעַט שָׁכְנָה דוּמָה נַפְשִׁי (kim’at shakhnah dumah nafshi — “my soul had almost dwelt in silence”)",
+          "lxx_greek": "παρὰ βραχὺ παρῴκησεν τῷ ᾅδῃ ἡ ψυχή μου (“My soul had almost dwelt/sojourned in Hades”)",
+          "nt_key": "Isaiah 28:15; Job 38:17; Amos 9:2; Revelation 1:18",
+          "note": "Where the Hebrew poetically calls the grave “silence” (dumah), the Septuagint translators render it explicitly as Hades (ᾅδῃ)—using the verb παροικέω (“sojourn as an exile/alien”) to describe a soul nearly trapped in the underworld realm of the dead apart from divine rescue.",
+          "confidence": "strong_echo",
+          "anchor": "hebrews_9_trigger"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Hades",
+          "greek": "ᾅδῃ",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX renders MT dumah ('silence') explicitly as 'Hades' (underworld realm of the dead)."
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "If I said, My foot has been moved;",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "thy mercy, O Lord, helped me. O Lord, according to the multitude of my griefs within my heart, thy consolations have soothed my soul.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "thy mercy, O Lord, helped me.",
+          "greek": "τὸ ἔλεός σου, κύριε, ἐβοήθει μοι",
+          "tag": "Verse Split",
+          "tip": "Brenton / Rahlfs LXX begins v. 19 here; MT & KJV place this clause at the end of v. 18."
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Shall the throne of iniquity have fellowship with thee, which frames mischief by an ordinance?",
+      "highlights": [
+        {
+          "phrase": "Shall the throne of iniquity have fellowship with thee, which frames mischief by an ordinance?",
+          "type": "legal_covenant",
+          "preview": "θρόνος ἀνομίας (“THRONE OF LAWLESSNESS”) → Evil codified into official decree (πλάσσων κόπον ἐπὶ προστάγματι) against the righteous & innocent blood (v. 21)!",
+          "hebrew": "הַיְחָבְרְךָ כִּסֵּא הַוּוֹת יֹצֵר עָמָל עֲלֵי־חֹק (kisse hawwot — “Can a throne of destruction be allied with You, one that frames mischief by statute?”)",
+          "lxx_greek": "μὴ συμπροσέσται σοι θρόνος ἀνομίας, ὁ πλάσσων κόπον ἐπὶ προστάγματι; (“Shall a throne of lawlessness have fellowship with You, which frames mischief by an ordinance?”)",
+          "nt_key": "Daniel 7:25; 2 Thessalonians 2:3–8 (ὁ ἄνομος); Ezekiel 35:5; Obadiah 1:15",
+          "note": "The psalm climaxes by indicting institutionalized evil: a “throne of lawlessness” (θρόνος ἀνομίας—same root as Paul’s “man of lawlessness” in 2 Thess 2:3, 8) that uses legal ordinances (προστάγματι) to hunt down the righteous and condemn innocent blood (v. 21), just as v. 6 exposed the murder of widows, orphans, and sojourners. Verse 23 delivers the courtroom verdict: God turns their own wickedness back on their heads and cuts them off (ἀφανιεῖ αὐτούς)—matching Obadiah 1:15 and Paul’s warning to arrogant Gentile branches in Romans 11:22 (“otherwise thou also shalt be cut off”).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ps94_rom11_courtroom"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "ordinance",
+          "greek": "προστάγματι",
+          "tag": "Greek Nuance",
+          "tip": "Lit. 'decree / statute' — evil codified into official law by a 'throne of lawlessness' (θρόνος ἀνομίας)."
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "They will hunt for the soul of the righteous, and condemn innocent blood.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "But the Lord was my refuge; and my God the helper of my hope.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And he will recompense to them their iniquity and their wickedness: the Lord our God shall utterly destroy them.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 93,
+  "lxx_structural_note": "Numbering Note (e-Sword vs. Rahlfs LXX): In printed Greek Septuagint / Rahlfs, Psalms 9 & 10 are merged, shifting Psalms 10–147 down by one—so this chapter is LXX Psalm 93 (MT Psalm 94). e-Sword’s Brenton module re-indexes to MT numbering so it appears as Psalm 94:14 there. LXX also preserves an ancient liturgical superscription absent from MT (“for the fourth day of the week” = Wednesday Temple psalm, m. Tamid 7:4), renders MT “silence” as “Hades” (v. 17), and splits v. 18’s closing clause into v. 19.",
+  "exhibits": [
+    {
+      "id": "ps94_rom11_courtroom",
+      "type": "table",
+      "title": "Psalm 94 (LXX 93) → Romans 11 & 1 Corinthians 3",
+      "subtitle": "How Paul’s Romans 11:1–2 citation pulls the entire anti-boasting courtroom of LXX Psalm 93 into his rebuke of Gentile arrogance.",
+      "verses": [
+        1,
+        3,
+        5,
+        8,
+        11,
+        14,
+        20
+      ],
+      "columns": [
+        "Psalm 94 (LXX 93)",
+        "LXX Greek Signal",
+        "Pauline / End-Times Lock"
+      ],
+      "rows": [
+        [
+          "Proud sinners boast (vv. 2–4)",
+          "ὑπερηφάνοις / ἁμαρτωλοί / καυχήσονται",
+          "Rom 11:18–20: “Boast not (μὴ κατακαυχῶ) against the branches” + v. 4 workers of lawlessness (Matt 7:23)!"
+        ],
+        [
+          "Afflicting Thy people & heritage (v. 5)",
+          "τὸν λαόν σου ... τὴν κληρονομίαν σου",
+          "Edom & nations abusing diaspora Judah under chastisement (Ezek 35:5; Obad 1:10–14)."
+        ],
+        [
+          "Senseless fools “among the people” (v. 8)",
+          "ἄφρονες ἐν τῷ λαῷ ... μωροί, φρονήσατε",
+          "Rom 11:20 (μὴ ὑψηλὰ φρόνει), Rom 11:25 (φρόνιμοι), 1 Cor 3:18 (μωρός) — wake up before judgment!"
+        ],
+        [
+          "Chastening the Gentiles & vain thoughts (vv. 10–11)",
+          "παιδεύων ἔθνη / διαλογισμοὺς ... μάταιοι",
+          "1 Cor 3:20 quotes v. 11 verbatim right after 1 Cor 3:15 (loss of reward/inheritance) + Rom 11:25."
+        ],
+        [
+          "God will NOT cast off His people (v. 14)",
+          "οὐκ ἀπώσεται κύριος τὸν λαὸν αὐτοῦ",
+          "Rom 11:1–2 verbatim anchor: Israel’s discipline (v. 12) is never permanent rejection!"
+        ],
+        [
+          "Throne of lawlessness cut off (vv. 20–23)",
+          "θρόνος ἀνομίας / ἀφανιεῖ αὐτούς",
+          "2 Thess 2:8 + Rom 11:22 (“otherwise thou also shalt be cut off”) + Obad 1:15."
+        ]
+      ]
+    }
+  ]
+}

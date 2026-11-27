@@ -1,0 +1,245 @@
+{
+  "book": "Ezekiel",
+  "chapter": 37,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The physical resurrection of Israel’s slain remnant out of their graves into the land (vv. 1–14), followed by the reunification of Judah and Ephraim into one undivided nation under one Shepherd-King (‘David,’ vv. 15–24) and an everlasting covenant of peace with God’s sanctuary dwelling permanently among them (vv. 26–28).",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the hand of the Lord came upon me, and the Lord brought me forth by the Spirit, and set me in the midst of the plain, and it was full of human bones.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he led me round about them every way: and, behold, [there were] very many on the face of the plain, very dry.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he said to me, Son of man, will these bones live? and I said, O Lord God, thou knowest this.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And he said to me, Prophesy upon these bones, and thou shalt say to them, Ye dry bones, hear the word of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Thus saith the Lord to these bones; Behold, I [will] bring upon you the breath of life:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "and I will lay sinews upon you, and will bring up flesh upon you, and will spread skin upon you, and will put my Spirit into you, and ye shall live; and ye shall know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "So I prophesied as [the Lord] commanded me: and it came to pass while I was prophesying, that, behold, [there was] a shaking, and the bones approached each one to his joint.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And I looked, and, behold, sinews and flesh grew upon them, and skin came upon them above: but there was no breath in them.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And he said to me, Prophesy to the wind, prophesy, son of man, and say to the wind, Thus saith the Lord; Come from the four winds, and breathe upon these dead [men], and let them live.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "So I prophesied as he commanded me, and the breath entered into them, and they lived, and stood upon their feet, a very great congregation.",
+      "highlights": [
+        {
+          "phrase": "the breath entered into them, and they lived, and stood upon their feet, a very great congregation.",
+          "type": "lxx_bridge",
+          "preview": "εἰσῆλθεν εἰς αὐτοὺς τὸ πνεῦμα … ἔστησαν ἐπὶ τῶν ποδῶν αὐτῶν → Lifted verbatim in Revelation 11:11 (Two Witnesses rising)",
+          "hebrew": "וַתָּבוֹא בָהֶם הָרוּחַ וַיִּחְיוּ וַיַּעַמְדוּ עַל־רַגְלֵיהֶם (ha-ruach — “And the breath/Spirit entered into them, and they lived, and stood upon their feet”)",
+          "lxx_greek": "καὶ εἰσῆλθεν εἰς αὐτοὺς τὸ πνεῦμα, καὶ ἔζησαν καὶ ἔστησαν ἐπὶ τῶν ποδῶν αὐτῶν (“And the Spirit entered into them, and they lived and stood upon their feet”)",
+          "nt_key": "Revelation 11:11; John 20:22 (ἐνεφύσησεν); Isaiah 26:19",
+          "note": "Two exact LXX lifts converge here: v. 9’s imperative ‘breathe’ (ἐμφύσησον) reappears in John 20:22 when the risen Jesus breathes the Spirit onto the disciples, and v. 10’s ‘the Spirit entered them and they stood upon their feet’ is lifted almost word-for-word in Revelation 11:11 for the Two Witnesses’ resurrection.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "very great congregation",
+          "greek": "συναγωγὴ πολλὴ σφόδρα",
+          "tag": "LXX ⇄ MT",
+          "tip": "Greek synagōgē ('assembly / synagogue'); MT reads hayil ('exceedingly great army')."
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And the Lord spoke to me, saying, Son of man, these bones are the whole house of Israel: and they say, Our bones are become dry, our hope has perished, we are quite spent.",
+      "highlights": [
+        {
+          "phrase": "Our bones are become dry, our hope has perished, we are quite spent.",
+          "type": "typology_clock",
+          "preview": "Total zero-point despair → Matches Deut 32:36 (‘their power is gone’) & Isa 26:18 (‘we brought forth wind’)",
+          "hebrew": "יָבְשׁוּ עַצְמוֹתֵינוּ וְאָבְדָה תִקְוָתֵנוּ נִגְזַרְנוּ לָנוּ (“Our bones are dried up, and our hope has perished; we are utterly cut off”)",
+          "lxx_greek": "Ξηρὰ γέγονεν τὰ ὀστᾶ ἡμῶν, ἀπόλωλεν ἡ ἐλπὶς ἡμῶν, διαπεφωνήκαμεν (“Our bones have become dry, our hope has perished, we are utterly spent”)",
+          "nt_key": "Deuteronomy 32:36; Isaiah 26:17; Hosea 6:2",
+          "note": "Anchor A’s decisive distinction: Ezekiel 37 does not picture a self-reliant secular military state—it pictures a slain people whose human strength is 100% spent (Deut 32:36) and whose hope is dead, forcing an unmistakable supernatural resurrection.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Therefore prophesy and say, Thus saith the Lord; Behold, I [will] open your tombs, and will bring you up out of your tombs, and will bring you into the land of Israel.",
+      "highlights": [
+        {
+          "phrase": "Behold, I [will] open your tombs, and will bring you up out of your tombs, and will bring you into the land of Israel.",
+          "type": "lxx_bridge",
+          "preview": "ἀνοίγω ὑμῶν τὰ μνήματα → Physical resurrection out of tombs (Matt 27:52; John 5:28; Isa 26:19) into the Edenic land",
+          "hebrew": "הִנֵּה אֲנִי פֹתֵחַ אֶת־קִבְרוֹתֵיכֶם וְהַעֲלֵיתִי אֶתְכֶם מִקִּבְרוֹתֵיכֶם (qivroteikhem — “Behold, I will open your graves and cause you to come up out of your graves”)",
+          "lxx_greek": "ἰδοὺ ἐγὼ ἀνοίγω ὑμῶν τὰ μνήματα καὶ ἀνάξω ὑμᾶς ἐκ τῶν μνημάτων ὑμῶν (ta mnēmata — “Behold, I open your tombs and will bring you up out of your tombs”)",
+          "nt_key": "Matthew 27:52; John 5:28; Isaiah 26:19; Hosea 6:2",
+          "note": "Notice the sequence locked explicitly in vv. 12–14: open the graves → raise the slain remnant → put God’s Spirit in them → settle them in their own Edenic land (Ezek 36:35). Matthew 27:52 (‘the tombs were opened’) gives the firstfruits preview right at Christ’s crucifixion/resurrection.",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And ye shall know that I am the Lord, when I have opened your graves, that I may bring up my people from [their] graves.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And I will put my Spirit within you, and ye shall live, and I will place you upon your own land: and ye shall know that I [am] the Lord; I have spoken, and will do [it], saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Son of man, take for thyself a rod, and write upon it, Juda, and the children of Israel his adherents; and thou shalt take for thyself another rod, and thou shalt inscribe it for Joseph, the rod of Ephraim, and all the children of Israel that belong to him.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And thou shalt join them together for thyself, so as that they should bind themselves into one stick; and they shall be in thine hand.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And it shall come to pass, when the children of thy people shall say to thee, Wilt thou not tell us what thou meanest by these things?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Then shalt thou say to them, Thus saith the Lord; Behold, I will take the tribe of Joseph, which is in the hand of Ephraim, and the tribes of Israel that belong to him, and I will add them to the tribe of Juda, and they shall become one rod in the hand of Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And the rods on which thou didst write shall be in thine hand in their presence.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And thou shalt say to them, Thus saith the Lord God; Behold, I [will] take the whole house of Israel out of the midst of the nations, among whom they have gone, and I will gather them from all that are round about them, and I will bring them into the land of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And I will make them a nation in my land, even on the mountains of Israel; and they shall have one prince: and they shall be no more two nations, neither shall they be divided any more at all into two kingdoms:",
+      "highlights": [
+        {
+          "phrase": "And I will make them a nation in my land, even on the mountains of Israel; and they shall have one prince:",
+          "type": "legal_covenant",
+          "preview": "Two sticks reunited into one indivisible commonwealth → Parallels Paul’s ‘made both one’ in Ephesians 2:14–19",
+          "hebrew": "וְעָשִׂיתִי אֹתָם לְגוֹי אֶחָד בָּאָרֶץ (le-goy echad — “And I will make them one nation in the land”)",
+          "lxx_greek": "καὶ δώσω αὐτοὺς εἰς ἔθνος ἓν ἐν τῇ γῇ μου … καὶ ἄρχων εἷς ἔσται αὐτῶν (“And I will make them into one nation in My land ... and there shall be one prince over them”)",
+          "nt_key": "Ephesians 2:14; Ephesians 2:19; Romans 11:25",
+          "note": "The reuniting of Judah and Ephraim (vv. 16–22) repairs the Solomonic split—and establishes the constitutional template Paul applies in Ephesians 2:14–19 when Gentile believers are naturalized as fellow citizens (συμπολῖται) into Israel’s single Messianic commonwealth.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "one prince",
+          "greek": "ἄρχων εἷς",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX uses archōn ('ruler/prince') where MT uses melekh ('one king')."
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "that they may no more defile themselves with their idols; and I will deliver them from all their transgressions whereby they have sinned, and will cleanse them; and they shall be to me a people, and I the Lord will be to them a God.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And my servant David [shall be] a prince in the midst of them: there shall be one shepherd of [them] all; for they shall walk in mine ordinances, and keep my judgments, and do them.",
+      "highlights": [
+        {
+          "phrase": "And my servant David [shall be] a prince in the midst of them: there shall be one shepherd of [them] all",
+          "type": "lxx_bridge",
+          "preview": "ποιμὴν εἷς → Quoted verbatim by Jesus in John 10:16 (‘one flock, one shepherd’) to identify Himself as the Messianic David",
+          "hebrew": "וְעַבְדִּי דָוִד מֶלֶךְ עֲלֵיהֶם וְרוֹעֶה אֶחָד יִהְיֶה לְכֻלָּם (ro’eh echad — “And My servant David shall be king over them, and they shall all have one shepherd”)",
+          "lxx_greek": "καὶ ὁ δοῦλός μου Δαυιδ ἄρχων ἐν μέσῳ αὐτῶν, καὶ ποιμὴν εἷς ἔσται πάντων (poimēn heis — “And My servant David shall be prince in the midst of them, and there shall be one shepherd of all”)",
+          "nt_key": "John 10:16 (εἷς ποιμήν); Luke 1:32–33; Psalm 2:9",
+          "note": "When Jesus announces in John 10:16 that He will bring ‘other sheep’ so there will be ‘one flock, one shepherd’ (εἷς ποιμήν), He lifts this exact phrase from Ezekiel 37:24—claiming the throne of ‘My servant David’ and binding Jew and Gentile under one Shepherd.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And they shall dwell in their land, which I have given to my servant Jacob, where their fathers dwelt; and they shall dwell upon it: and David my servant [shall be their] prince for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And I will make with them a covenant of peace; it shall be an everlasting covenant with them; and I will establish my sanctuary in the midst of them for ever.",
+      "highlights": [
+        {
+          "phrase": "And I will make with them a covenant of peace; it shall be an everlasting covenant with them",
+          "type": "legal_covenant",
+          "preview": "διαθήκην εἰρήνης + v. 27 ‘My tabernacle with them’ → Lifted verbatim in 2 Cor 6:16 & Revelation 21:3!",
+          "hebrew": "וְכָרַתִּי לָהֶם בְּרִית שָׁלוֹם בְּרִית עוֹלָם · v. 27 מִשְׁכָּנִי עֲלֵיהֶם (berit shalom — “And I will cut with them a covenant of peace, an everlasting covenant” · v. 27: “My tabernacle shall be over them”)",
+          "lxx_greek": "καὶ διαθήσομαι αὐτοῖς διαθήκην εἰρήνης, διαθήκη αἰωνία ἔσται μετ᾽ αὐτῶν · v. 27: ἡ κατασκήνωσίς μου ἐν αὐτοῖς (“And I will make with them a covenant of peace, an everlasting covenant shall be with them” · v. 27: “My tabernacle/dwelling shall be among them”)",
+          "nt_key": "2 Corinthians 6:16; Revelation 21:3; Hebrews 13:20; Jeremiah 28:9",
+          "note": "Both Paul (2 Cor 6:16) and John (Rev 21:3, ‘Behold, the tabernacle/dwelling of God is with men… they will be His people’) quote v. 27 directly—tying the everlasting covenant of peace (διαθήκη εἰρήνης) to the permanent return of the Glory that departed in Ezekiel 8–11.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "And my tabernacle shall be among them; and I will be to them a God, and they shall be my people.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And the nations shall know that I am the Lord that sanctifies them, when my sanctuary is in the midst of them for ever.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 37,
+  "lxx_structural_note": "MT Ezekiel 37 = LXX Ezekiel 37 (notably, the ~AD 200 Greek Papyrus 967 places ch. 38–39 before ch. 37, while MT/Codex Vaticanus keep the 37 → 38 → 39 order). LXX Ezekiel 37 directly supplies Jesus’ ‘one shepherd’ (ποιμὴν εἷς, John 10:16), John 20:22’s breathing of the Spirit (ἐμφυσάω), Revelation 11:11’s ‘stood on their feet,’ and Revelation 21:3’s dwelling tabernacle."
+}

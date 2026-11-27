@@ -1,0 +1,251 @@
+{
+  "book": "Ezekiel",
+  "chapter": 34,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "God’s courtroom indictment of Israel’s self-feeding false shepherds (paralleled by Zechariah 11 and Isaiah 56), His oath to personally come seek the scattered flock, the Sheep-and-Goats separation, and the installation of One Shepherd (‘My servant David’) breaking the oppressors’ yoke under a covenant of peace.",
+  "anchors": [
+    "politeia_commonwealth",
+    "jeremiah_28_blueprint",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Son of man, prophesy against the shepherds of Israel, prophesy, and say to the shepherds, Thus saith the Lord God; O shepherds of Israel, do shepherds feed themselves? do not the shepherds feed the sheep?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Behold, ye feed on the milk, and clothe yourselves with the wool, and slay the fat: but ye feed not my sheep.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "The weak one ye have not strengthened, and the sick ye have not cherished, and the bruised ye have not bound up, and the stray one ye have not turned back, and the lost ye have not sought; and the strong ye have wearied with labour.",
+      "highlights": [
+        {
+          "phrase": "The weak one ye have not strengthened, and the sick ye have not cherished, and the bruised ye have not bound up, and the stray one ye have not turned back, and the lost ye have not sought",
+          "type": "typology_clock",
+          "preview": "Indictment of predatory shepherds → Exact antithesis of Zechariah 11:15–17’s foolish/idol shepherd & fulfilled in Christ (Luke 19:10)",
+          "hebrew": "אֶת־הַנַּחְלוֹת לֹא חִזַּקְתֶּם… וְאֶת־הָאֹבֶדֶת לֹא בִקַּשְׁתֶּם (“The weak you have not strengthened ... and the lost you have not sought”)",
+          "lxx_greek": "τὸ ἠσθενηκὸς οὐκ ἐνισχύσατε … καὶ τὸ ἀπολωλὸς οὐκ ἐζητήσατε (to apolōlos — “The weak you did not strengthen ... and the lost you did not seek”)",
+          "nt_key": "Luke 19:10; John 10:10–13; Zechariah 11:16–17; Isaiah 56:10–12",
+          "note": "Notice the exact Greek participle in v. 4 & 16—τὸ ἀπολωλός (‘that which was lost’)—lifted verbatim in Luke 19:10 (‘the Son of Man came to seek and to save the lost,’ ζητῆσαι καὶ σῶσαι τὸ ἀπολωλός). The same checklist of neglected duties reappears in Zechariah 11:16 as the profile of the foolish/worthless Antichrist shepherd.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And my sheep were scattered, because there were no shepherds: and they became meat to all the wild beasts of the field.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And my sheep were scattered on every mountain, and on every high hill: yea, they were scattered on the face of the earth, and there was none to seek them out, nor to bring them back.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Therefore, ye shepherds, hear the word of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "[As] I live, saith the Lord God, surely because my sheep became a prey, and my sheep became meat to all the wild beasts of the field, because there were no shepherds, and the shepherds sought not out my sheep, and the shepherds fed themselves, but fed not my sheep.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For this cause, O shepherds,",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "thus saith the Lord God, Behold, I am against the shepherds; and I will require my sheep at their hands, and will turn them back that they shall not feed my sheep, and the shepherds shall no longer feed them; and I will deliver my sheep out of their mouth, and they shall no longer be meat for them.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For thus saith the Lord God, Behold, I will seek out my sheep, and will visit them.",
+      "highlights": [
+        {
+          "phrase": "Behold, I will seek out my sheep, and will visit them.",
+          "type": "lxx_bridge",
+          "preview": "הִנְנִי־אָנִי / ἰδοὺ ἐγὼ ἐκζητήσω → Yahweh Himself vows to become the Shepherd; fulfilled directly by Jesus Christ (John 10:11)",
+          "hebrew": "הִנְנִי־אָנִי וְדָרַשְׁתִּי אֶת־צֹאנִי וּבִקַּרְתִּים (hineni-ani — “Behold, I Myself will search for My sheep and seek them out”)",
+          "lxx_greek": "ἰδοὺ ἐγὼ ἐκζητήσω τὰ πρόβατά μου καὶ ἐπισκέψομαι αὐτά (episkepsomai — “Behold, I will seek out My sheep and will visit/inspect them”)",
+          "nt_key": "John 10:11; Luke 15:4–6; Luke 19:10; John 1:14",
+          "note": "God strips the corrupt leaders of authority and swears ‘I Myself, even I’ will personally search out and visit (LXX ἐπισκέψομαι — same visitation verb as Luke 1:68; 19:44) His scattered flock—proving Jesus’ claim ‘I am the Good Shepherd’ (John 10:11) is an explicit claim to be Yahweh incarnate.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "As the shepherd seeks his flock, in the day when there is darkness and cloud, in the midst of the sheep that are separated: so will I seek out my sheep, and will bring them back from every place where they were scattered in the day of cloud and darkness.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And I will bring them out from the Gentiles, and will gather them from the countries, and will bring them into their own land, and will feed them upon the mountains of Israel, and in the valleys, and in every inhabited place of the land.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "I will feed them in a good pasture, on a high mountain of Israel: and their folds shall be there, and they shall lie down, and there shall they rest in perfect prosperity, and they shall feed in a fat pasture on the mountains of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "I will feed my sheep, and I will cause them to rest; and they shall know that I am the Lord: thus saith the Lord God.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "I will seek that which is lost, and I will recover the stray one, and will bind up that which was broken, and will strengthen the fainting, and will guard the strong, and will feed them with judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And [as for] you, ye sheep, thus saith the Lord God, Behold, I will distinguish between sheep and sheep, [between] rams and he-goats.",
+      "highlights": [
+        {
+          "phrase": "Behold, I will distinguish between sheep and sheep, [between] rams and he-goats.",
+          "type": "lxx_bridge",
+          "preview": "ἀνὰ μέσον προβάτου … κριῶν καὶ τράγων → Direct OT blueprint of Jesus’ Sheep & Goats judgment (Matthew 25:32)",
+          "hebrew": "הִנְנִי שֹׁפֵט בֵּין־שֶׂה לָשֶׂה לָאֵילִים וְלָעַתּוּדִים (“Behold, I judge between sheep and sheep, between the rams and the male goats”)",
+          "lxx_greek": "ἰδοὺ ἐγὼ διακρινῶ ἀνὰ μέσον προβάτου καὶ προβάτου, κριῶν καὶ τράγων (“Behold, I will distinguish/judge between sheep and sheep, rams and he-goats”)",
+          "nt_key": "Matthew 25:31–33; Revelation 20:12",
+          "note": "Jesus’ Olivet separation of the nations as a shepherd separates sheep from goats (Matt 25:32) draws directly on Ezekiel 34:17–22—showing Messiah exercises the exact judicial prerogative Yahweh claims for Himself here.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And [is it] not enough for you that ye fed on the good pasture, that ye trampled with your feet the remnant of your pasture? and [that] ye drank the standing water, [that] ye disturbed the residue with your feet?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "So my sheep fed on that which ye had trampled with your feet; and they drank the water that had been disturbed by your feet.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Therefore thus saith the Lord God; Behold, I will separate between the strong sheep and the weak sheep.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Ye did thrust with your sides and shoulders, and pushed with your horns, and ye cruelly treated all the sick.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Therefore I will save my sheep, and they shall not be any more for a prey; and will judge between ram and ram.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And I will raise up one shepherd over them, and he shall tend them, [even] my servant David, and he shall be their shepherd;",
+      "highlights": [
+        {
+          "phrase": "And I will raise up one shepherd over them, and he shall tend them, [even] my servant David",
+          "type": "lxx_bridge",
+          "preview": "רֹעֶה אֶחָד / ποιμένα ἕνα → Quoted verbatim in John 10:16 (‘one flock, one shepherd’) & paired with Ezekiel 37:24",
+          "hebrew": "וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד וְרָעָה אֶתְהֶן אֵת עַבְדִּי דָוִיד (ro’eh echad — “And I will set up over them one shepherd, and he shall feed them—My servant David”)",
+          "lxx_greek": "καὶ ἀναστήσω ἐπ᾽ αὐτοὺς ποιμένα ἕνα καὶ ποιμανεῖ αὐτούς, τὸν δοῦλόν μου Δαυιδ (poimena hena — “And I will raise up over them one shepherd, and he shall shepherd them, My servant David”)",
+          "nt_key": "John 10:16; Ezekiel 37:24; Psalm 2:9; Hebrews 13:20",
+          "note": "Even though Yahweh says ‘I Myself will shepherd them’ in vv. 11 & 15, He simultaneously announces ‘I will raise up (ἀναστήσω — resurrection verb!) one shepherd, My servant David’—uniting Yahweh’s divine identity and the Davidic Messiah in one Person (John 10:11, 16, 30).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "tend them",
+          "greek": "ποιμανεῖ αὐτούς",
+          "tag": "Greek Nuance",
+          "tip": "Lit. 'shepherd them' — same verb as Ps 2:9 (LXX) & John 21:16."
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "and I the Lord will be to them a God, and David a prince in the midst of them; I the Lord have spoken it.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And I will make with David a covenant of peace, and I will utterly destroy evil beasts from off the land; and they shall dwell in the wilderness, and sleep in the forests.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And I will settle them round about my mountain; and I will give you the rain, the rain of blessing.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And the trees that are in the field shall yield their fruit, and the earth shall yield her strength, and they shall dwell in the confidence of peace on their land, and they shall know that I am the Lord, when I have broken their yoke; and I will deliver them out of the hand of those that enslaved them.",
+      "highlights": [
+        {
+          "phrase": "when I have broken their yoke; and I will deliver them out of the hand of those that enslaved them.",
+          "type": "legal_covenant",
+          "preview": "שָׁבַר מֹטוֹת עֻלָּם / συντρῖψαί με τὸν ζυγὸν αὐτῶν → Covenant of peace (v. 25) shattering enemy yokes (Jer 28:13–14; Ezek 37:26)",
+          "hebrew": "בְּשִׁבְרִי אֶת־מֹטוֹת עֻלָּם (be-shivri et-motot ullama — “when I break the bars of their yoke”)",
+          "lxx_greek": "ἐν τῷ συντρῖψαί με τὸν ζυγὸν αὐτῶν (syntripsai me ton zygon autōn — “when I shatter their yoke”)",
+          "nt_key": "Jeremiah 28:13; Jeremiah 28:14; Ezekiel 37:26; Ephesians 2:14",
+          "note": "Uses the identical Hebrew (‘bars of their yoke,’ motot ul) and LXX Greek (συντρίβω + ζυγός) vocabulary as Jeremiah 28:13–14 and Psalm 2:3—paired with the everlasting ‘covenant of peace’ (v. 25, διαθήκη εἰρήνης) and secure Edenic dwelling (vv. 25–28, leading straight into Ezek 37–38).",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And they shall no more be a spoil to the nations, and the wild beasts of the land shall no more at all devour them; and they shall dwell safely, and there shall be none to make them afraid.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And I will raise up for them a plant of peace, and they shall no more perish with hunger upon the land, and they shall no more bear the reproach of the nations.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And they shall know that I am the Lord their God, and they my people. O house of Israel, saith the Lord God,",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "ye are my sheep, even the sheep of my flock, and I am the Lord your God, saith the Lord God.",
+      "highlights": [
+        {
+          "phrase": "ye are my sheep, even the sheep of my flock, and I am the Lord your God",
+          "type": "typology_clock",
+          "preview": "אָדָם אַתֶּם (‘you are Adam / mankind’) → Explicitly decodes Israel’s flock imagery in MT (note: omitted in LXX)",
+          "hebrew": "וְאַתֵּן צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם אֲנִי אֱלֹהֵיכֶם (adam attem — “And you are My flock, the flock of My pasture; you are men [Adam], and I am your God”)",
+          "lxx_greek": "πρόβατά μου καὶ πρόβατα ποιμνίου μού ἐστε, καὶ ἐγὼ κύριος ὁ θεὸς ὑμῶν (omits ‘men’)",
+          "nt_key": "John 10:16; Ezekiel 37:27; Ephesians 2:19",
+          "note": "Ezekiel closes the oracle by decoding his own metaphor in Hebrew: ‘you are Adam (mankind), and I am your God’—revealing that Israel’s restored flock stands as the covenant pattern for redeemed humanity.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 34,
+  "lxx_structural_note": "MT Ezekiel 34 = LXX Ezekiel 34. The Septuagint bridges directly into Jesus’ Good Shepherd discourse (John 10:11–16, ποιμένα ἕνα in v. 23) and the Sheep & Goats verdict (Matt 25:32, κριῶν καὶ τράγων in v. 17). Notably in v. 31, MT explicitly decodes the metaphor (‘you are Adam/mankind,’ אָדָם אַתֶּם) where the LXX omits the word ‘men.’"
+}

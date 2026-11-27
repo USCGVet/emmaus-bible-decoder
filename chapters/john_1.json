@@ -1,0 +1,355 @@
+{
+  "book": "John",
+  "chapter": 1,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The eternal Word (Λόγος) who was with God and was God in the beginning enters flesh to tabernacle among us—uniting Genesis 1 Creation, Tabernacle Glory, Deuteronomy 18’s Prophet, the Lamb of God, and Jacob’s Ladder at Bethel as the living gate between heaven and earth.",
+  "anchors": [
+    "hebrews_9_trigger",
+    "job_ezekiel_shadows",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "highlights": [
+        {
+          "phrase": "In the beginning was the Word, and the Word was with God, and the Word was God",
+          "type": "lxx_bridge",
+          "preview": "Ἐν ἀρχῇ ἦν ὁ λόγος → Deliberate verbatim echo of LXX Genesis 1:1 (Ἐν ἀρχῇ) & Psalm 33:6 + Wisdom 18:15",
+          "hebrew": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος (Lit. “In the beginning was the Word, and the Word was with God, and God was the Word”)",
+          "lxx_greek": "LXX Gen 1:1: Ἐν ἀρχῇ ἐποίησεν ὁ θεός · LXX Ps 32:6: τῷ λόγῳ τοῦ κυρίου (“In the beginning God made” + “by the Word of the Lord the heavens were established”)",
+          "second_temple_bridge": "Wisdom of Solomon 18:15 (‘Your all-powerful Word [Λόγος] leaped from heaven, from the royal throne’); Targum Memra (‘the Word of Yahweh’)",
+          "nt_key": "Job 38:4; Psalm 102:25; Revelation 19:13; Hebrews 1:3",
+          "note": "John intentionally opens his Gospel with the exact first two Greek words of LXX Genesis 1:1 (Ἐν ἀρχῇ)—revealing that the divine creative Word (Λόγος / Aramaic Memra) who spoke creation into existence is an eternal divine Person distinct from yet fully God alongside the Father.",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "The same was in the beginning with God.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "All things were made by him; and without him was not any thing made that was made.",
+      "highlights": [
+        {
+          "phrase": "All things were made by him; and without him was not any thing made that was made.",
+          "type": "lxx_bridge",
+          "preview": "πάντα δι᾽ αὐτοῦ ἐγένετο → Christ’s unmistakable ‘Yes’ to God’s courtroom interrogation of Job (Job 38:4; Heb 1:10)",
+          "hebrew": "πάντα δι᾽ αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν (Lit. “All things came into being through Him, and apart from Him not even one thing came into being”)",
+          "lxx_greek": "LXX Ps 101:26 / MT 102:25; Job 38:4; Prov 8:27–30 (“In the beginning You laid the foundation of the earth” — divine Creator agency)",
+          "nt_key": "Job 38:4; Psalm 102:25; Hebrews 1:10; Colossians 1:16",
+          "note": "Draws an absolute binary boundary between everything created and the uncreated Word: if nothing created came into being apart from Him, the Word Himself stands wholly on the Creator side—directly answering Job 38:4 and Hebrews 1:6–10.",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "In him was life; and the life was the light of men.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the light shineth in darkness; and the darkness comprehended it not.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "There was a man sent from God, whose name was John.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The same came for a witness, to bear witness of the Light, that all men through him might believe.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "He was not that Light, but was sent to bear witness of that Light.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "That was the true Light, which lighteth every man that cometh into the world.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "He was in the world, and the world was made by him, and the world knew him not.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "He came unto his own, and his own received him not.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.",
+      "highlights": [
+        {
+          "phrase": "And the Word was made flesh, and dwelt among us, (and we beheld his glory",
+          "type": "lxx_bridge",
+          "preview": "ἐσκήνωσεν ἐν ἡμῖν (‘tabernacled among us’) → Temple/Tabernacle Presence incarnate (Ex 25:8; Ezek 37:27; Rev 21:3)",
+          "hebrew": "καὶ ὁ λόγος σὰρξ ἐγένετο καὶ ἐσκήνωσεν ἐν ἡμῖν, καὶ ἐθεασάμεθα τὴν δόξαν αὐτοῦ (Lit. “And the Word became flesh and tabernacled/pitched His tent among us, and we beheld His glory”)",
+          "lxx_greek": "LXX Exod 25:8: σκηνή · LXX Ezek 37:27: ἡ κατασκήνωσίς μου ἐν αὐτοῖς (“Tabernacle” & “My tabernacling dwelling shall be among them”)",
+          "nt_key": "Ezekiel 37:26; Hebrews 9:11; Hebrews 10:20; Revelation 21:3",
+          "note": "The verb σκηνόω literally means ‘to pitch a tent / tabernacle’—an unmistakable pun on Hebrew mishkan (Tabernacle) and Shekinah glory. The Glory that departed Jerusalem’s stone Temple in Ezekiel 8–11 has returned in human flesh (Heb 10:20, ‘the veil, that is, His flesh’).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And of his fulness have all we received, and grace for grace.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For the law was given by Moses, but grace and truth came by Jesus Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.",
+      "highlights": [
+        {
+          "phrase": "No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.",
+          "type": "lxx_bridge",
+          "preview": "ἐκεῖνος ἐξηγήσατο (‘He has exegeted/unfolded Him’) → Every visible OT appearance of Yahweh is the Son revealing the Father",
+          "hebrew": "θεὸν οὐδεὶς ἑώρακεν πώποτε· μονογενὴς θεὸς/υἱὸς ὁ ὢν εἰς τὸν κόλπον τοῦ πατρὸς ἐκεῖνος ἐξηγήσατο (Lit. “No one has ever seen God; the only-begotten Son/God, who is in the bosom of the Father, He has declared/exegeted Him”)",
+          "lxx_greek": "Ezek 1:26; Ps 2:7; Isa 6:1–5 (“The Enthroned Man above the firmament” & “Isaiah saw His glory” — cf. John 12:41)",
+          "nt_key": "Ezekiel 1:26; Psalm 2:7; Hebrews 1:3; John 12:41",
+          "note": "John uses ἐξηγέομαι (the root of ‘exegesis’—to interpret/make visible). Whenever prophets saw Yahweh visibly in the Old Testament—such as Isaiah 6 (explicitly credited to Jesus in John 12:41) or the enthroned Man of Ezekiel 1:26—it was the Son making the invisible Father known.",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And this is the record of John, when the Jews sent priests and Levites from Jerusalem to ask him, Who art thou?",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And he confessed, and denied not; but confessed, I am not the Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And they asked him, What then? Art thou Elias? And he saith, I am not. Art thou that prophet? And he answered, No.",
+      "highlights": [
+        {
+          "phrase": "Art thou that prophet? And he answered, No.",
+          "type": "legal_covenant",
+          "preview": "ὁ προφήτης (‘THE Prophet’) → Messianic title from Deuteronomy 18:15–18 & Jeremiah 28:9’s Peace-Prophet",
+          "hebrew": "ὁ προφήτης εἶ σύ; καὶ ἀπεκρίθη Οὔ (Lit. “Are you THE Prophet? And he answered, No”)",
+          "lxx_greek": "LXX Deut 18:15: προφήτην ἐκ τῶν ἀδελφῶν σου ὡς ἐμὲ ἀναστήσει σοι κύριος (“A Prophet like me from among your brothers the Lord will raise up for you”)",
+          "nt_key": "Jeremiah 28:9; John 6:14; Acts 3:22",
+          "note": "Notice the definite article: ‘THE Prophet’—referring to Moses’ promise in Deuteronomy 18:15 that God would raise up a Prophet from among Israel’s brothers (identifying Messiah as both Lord and brother of Israel) and matching Jeremiah 28:9’s true Peace-Prophet.",
+          "confidence": "locked",
+          "anchor": "jeremiah_28_blueprint"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "Then said they unto him, Who art thou? that we may give an answer to them that sent us. What sayest thou of thyself?",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "He said, I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And they which were sent were of the Pharisees.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And they asked him, and said unto him, Why baptizest thou then, if thou be not that Christ, nor Elias, neither that prophet?",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "John answered them, saying, I baptize with water: but there standeth one among you, whom ye know not;",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "He it is, who coming after me is preferred before me, whose shoe’s latchet I am not worthy to unloose.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "These things were done in Bethabara beyond Jordan, where John was baptizing.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.",
+      "highlights": [
+        {
+          "phrase": "Behold the Lamb of God, which taketh away the sin of the world.",
+          "type": "typology_clock",
+          "preview": "ὁ ἀμνὸς τοῦ θεοῦ → Fuses Isaac’s ram/lamb (Gen 22:8), Passover (Ex 12), and the Servant-Lamb of Isaiah 53:7",
+          "hebrew": "Ἴδε ὁ ἀμνὸς τοῦ θεοῦ ὁ αἴρων τὴν ἁμαρτίαν τοῦ κόσμου (Lit. “Behold the Lamb of God who takes away the sin of the world”)",
+          "lxx_greek": "LXX Gen 22:8: ὁ θεὸς ὄψεται ἑαυτῷ πρόβατον · LXX Isa 53:7: ὡς ἀμνός (“God will provide for Himself a sheep” + “like a lamb before its shearer”)",
+          "nt_key": "Hebrews 9:26; Hebrews 9:28; Daniel 9:26; Revelation 5:6",
+          "note": "John the Baptist condenses the entire Levitical sacrificial system into one person: the Passover Lamb (Ex 12), God’s provided sacrifice on Moriah (Gen 22:8), and the silent Lamb of Isaiah 53:7 who activates the Hebrews 9 probate covenant once for all.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "text": "This is he of whom I said, After me cometh a man which is preferred before me: for he was before me.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And I knew him not: but that he should be made manifest to Israel, therefore am I come baptizing with water.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And John bare record, saying, I saw the Spirit descending from heaven like a dove, and it abode upon him.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And I knew him not: but he that sent me to baptize with water, the same said unto me, Upon whom thou shalt see the Spirit descending, and remaining on him, the same is he which baptizeth with the Holy Ghost.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And I saw, and bare record that this is the Son of God.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Again the next day after John stood, and two of his disciples;",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And looking upon Jesus as he walked, he saith, Behold the Lamb of God!",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And the two disciples heard him speak, and they followed Jesus.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Then Jesus turned, and saw them following, and saith unto them, What seek ye? They said unto him, Rabbi, (which is to say, being interpreted, Master,) where dwellest thou?",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "He saith unto them, Come and see. They came and saw where he dwelt, and abode with him that day: for it was about the tenth hour.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "One of the two which heard John speak, and followed him, was Andrew, Simon Peter’s brother.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "He first findeth his own brother Simon, and saith unto him, We have found the Messias, which is, being interpreted, the Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And he brought him to Jesus. And when Jesus beheld him, he said, Thou art Simon the son of Jona: thou shalt be called Cephas, which is by interpretation, A stone.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "The day following Jesus would go forth into Galilee, and findeth Philip, and saith unto him, Follow me.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "Now Philip was of Bethsaida, the city of Andrew and Peter.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "Philip findeth Nathanael, and saith unto him, We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And Nathanael said unto him, Can there any good thing come out of Nazareth? Philip saith unto him, Come and see.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "Jesus saw Nathanael coming to him, and saith of him, Behold an Israelite indeed, in whom is no guile!",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "Nathanael saith unto him, Whence knowest thou me? Jesus answered and said unto him, Before that Philip called thee, when thou wast under the fig tree, I saw thee.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "Nathanael answered and saith unto him, Rabbi, thou art the Son of God; thou art the King of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "Jesus answered and said unto him, Because I said unto thee, I saw thee under the fig tree, believest thou? thou shalt see greater things than these.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.",
+      "highlights": [
+        {
+          "phrase": "Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.",
+          "type": "lxx_bridge",
+          "preview": "τοὺς ἀγγέλους τοῦ θεοῦ ἀναβαίνοντας καὶ καταβαίνοντας → Verbatim lift of LXX Genesis 28:12 (Jacob’s Ladder at Bethel) + Ezek 1:1!",
+          "hebrew": "ὄψεσθε τὸν οὐρανὸν ἀνεῳγότα καὶ τοὺς ἀγγέλους τοῦ θεοῦ ἀναβαίνοντας καὶ καταβαίνοντας ἐπὶ τὸν υἱὸν τοῦ ἀνθρώπου (Lit. “You shall see heaven opened and the angels of God ascending and descending upon the Son of Man”)",
+          "lxx_greek": "LXX Gen 28:12: οἱ ἄγγελοι τοῦ θεοῦ ἀνέβαινον καὶ κατέβαινον ἐπ᾽ αὐτῆς · LXX Ezek 1:1 (“The angels of God were ascending and descending on it” + “the heavens were opened”)",
+          "nt_key": "Ezekiel 1:1; Deuteronomy 32:43; Hebrews 1:6; Luke 24:27",
+          "note": "A pure Luke 24 unlock right at the end of John 1: Jesus lifts LXX Genesis 28:12 verbatim and substitutes ‘the Son of Man’ for Jacob’s ladder! Christ Himself is Bethel—the true House of God and living gate connecting heaven and earth.",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "NT Theological Cornerstone: John 1 re-opens Genesis 1:1 verbatim via the Septuagint (Ἐν ἀρχῇ), decodes the Incarnation as God ‘tabernacling’ (ἐσκήνωσεν) among humanity (v. 14), identifies Christ as Deuteronomy 18’s Prophet (v. 21) and the Passover/Isaiah 53 Lamb (v. 29), and lifts LXX Genesis 28:12 (Jacob’s Ladder) verbatim in v. 51."
+}

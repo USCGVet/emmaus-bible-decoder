@@ -1,0 +1,194 @@
+{
+  "book": "Isaiah",
+  "chapter": 34,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The prophetic oracle of the 1-Year Final Wrath (‘a year of recompense for the cause of Zion,’ v. 8): judgment beginning with the heavenly host as the sky rolls up like a scroll (Rev 6:14), descending on Edom/Bozrah, and unmaking rebel power back to Genesis 1:2’s tohu va-vohu.",
+  "anchors": [
+    "nested_clocks",
+    "politeia_commonwealth",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Draw near, ye nations; and hearken, ye princes; let the earth hear, and they that are in it; the world, and the people that are therein.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For the wrath of the Lord is upon all nations, and [his] anger upon the number of them, to destroy them, and give them up to slaughter.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And their slain shall be cast forth, and their corpses; and their [ill] savour shall come up, and the mountains shall be made wet with their blood.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And all the powers of the heavens shall melt, and the sky shall be rolled up like a scroll: and all the stars shall fall like leaves from a vine, and as leaves fall from a fig-tree.",
+      "highlights": [
+        {
+          "phrase": "the sky shall be rolled up like a scroll: and all the stars shall fall like leaves from a vine, and as leaves fall from a fig-tree.",
+          "type": "lxx_bridge",
+          "preview": "ἑλιγήσεται ὁ οὐρανὸς ὡς βιβλίον → Lifted directly into the Sixth Seal of Revelation 6:13–14 (scroll sky & falling figs)",
+          "hebrew": "וְנָגֹלּוּ כַסֵּפֶר הַשָּׁמַיִם (ve-nagollu kha-sefer ha-shamayim — “And the heavens shall be rolled up like a scroll”)",
+          "lxx_greek": "καὶ ἑλιγήσεται ὁ οὐρανὸς ὡς βιβλίον, καὶ πάντα τὰ ἄστρα πεσεῖται ὡς φύλλα ἐξ ἀμπέλου καὶ ὡς πίπτει φύλλα ἀπὸ συκῆς (“And the sky shall be rolled up like a scroll, and all the stars shall fall like leaves from a vine and as leaves fall from a fig tree”)",
+          "nt_key": "Revelation 6:13–14; Psalm 102:26; Matthew 24:29",
+          "note": "John lifts both exact images from LXX Isaiah 34:4 directly into the Sixth Seal (Rev 6:13–14): the sky rolled up like a scroll (βιβλίον + verb ἑλίσσω, matching LXX Ps 101:27 / Heb 1:12) and stars dropping like fig leaves/figs. Notice v. 5 immediately confirms God’s sword drinks first ‘in the heavens’—judging rebel cosmic powers before striking earth (cf. Deut 32:8).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "My sword has been made drunk in heaven: behold, it shall come down upon Idumea, and with judgment upon the people doomed to destruction.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "The sword of the Lord is filled with blood, it is glutted with fat, with the blood of goats and lambs, and with the fat of goats and rams: for the Lord has a sacrifice in Bosor, and a great slaughter in Idumea.",
+      "highlights": [
+        {
+          "phrase": "for the Lord has a sacrifice in Bosor, and a great slaughter in Idumea.",
+          "type": "typology_clock",
+          "preview": "Bozrah / Edom judgment → Sets up Messiah’s blood-stained return from Bozrah (Isa 63:1–4; Rev 19:13–15)",
+          "hebrew": "זֶבַח לַיהוָה בְּבָצְרָה וְטֶבַח גָּדוֹל בְּאֶרֶץ אֱדוֹם (“YHWH has a sacrifice in Bozrah, and a great slaughter in the land of Edom”)",
+          "lxx_greek": "θυσία γὰρ κυρίῳ ἐν Βοσορ καὶ σφαγὴ μεγάλη ἐν τῇ Ἰδουμαίᾳ (“For the Lord has a sacrifice in Bosor, and a great slaughter in Idumea”)",
+          "nt_key": "Revelation 19:13–15; Isaiah 26:21; Hosea 6:11",
+          "note": "Edom/Bozrah represents the hostile brother-kingdom that gloated over Jerusalem’s fall—serving as the prophetic stage for the Warrior-Messiah’s blood-spattered return in Isaiah 63:1–6 and Revelation 19:13–15.",
+          "confidence": "strong_echo",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Idumea",
+          "greek": "Ἰδουμαίᾳ",
+          "tag": "Greek Nuance",
+          "tip": "Greek form of Edom (Esau's territory) — Brenton keeps 'Idumea' across the Prophets."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And the mighty ones shall fall with them, and the rams and the bulls; and the land shall be soaked with blood, and shall be filled with their fat.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For it is the day of the judgment of the Lord, and the year of the recompence of Sion in judgment.",
+      "highlights": [
+        {
+          "phrase": "For it is the day of the judgment of the Lord, and the year of the recompence of Sion in judgment.",
+          "type": "typology_clock",
+          "preview": "שְׁנַת שִׁלּוּמִים / ἐνιαυτὸς ἀνταποδόσεως → Anchor E’s explicit 1-Year Final Wrath interval (cf. Gen 7; Ex 9:31–32)",
+          "hebrew": "כִּי יוֹם נָקָם לַיהוָה שְׁנַת שִׁלּוּמִים לְרִיב צִיּוֹן (shenat shillumim — “For YHWH has a day of vengeance, a year of recompense for the cause of Zion”)",
+          "lxx_greek": "ἡμέρα γὰρ κρίσεως κυρίου καὶ ἐνιαυτὸς ἀνταποδόσεως κρίσεως Σιων (eniautos antapodoseōs — “For it is the day of the Lord’s judgment, and the year of recompense for the judgment of Zion”)",
+          "nt_key": "Luke 4:18–19; Hebrews 10:30; Deuteronomy 32:35; Exodus 9:31",
+          "note": "Hebrew parallelism defines the prophetic ‘Day of Vengeance’ as a literal ‘Year of Recompense’ (shenat shillumim / ἐνιαυτὸς ἀνταποδόσεως—same recompense noun as Deut 32:35 & Heb 10:30). Crucially, in Luke 4:18–19 Jesus closes the Isaiah scroll right before ‘the day of vengeance of our God’ (Isa 61:2), leaving this 1-year final wrath interval reserved for His Second Coming—matching Noah’s 1-year deluge (Gen 7) and the Exodus 1-year agricultural plague cycle (Ex 9:31–32).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And her valleys shall be turned into pitch, and her land into sulphur; and her land shall be as pitch burning night and day;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "and it shall never be quenched, and her smoke shall go up: it shall be made desolate throughout her generations,",
+      "highlights": [
+        {
+          "phrase": "and it shall never be quenched, and her smoke shall go up",
+          "type": "lxx_bridge",
+          "preview": "ἀναβήσεται ὁ καπνὸς αὐτῆς εἰς τὸν αἰῶνα → Lifted verbatim into Revelation 14:11 & 19:3 for fallen Babylon",
+          "hebrew": "לְעוֹלָם יַעֲלֶה עֲשָׁנָהּ (le-olam ya’aleh ashanah — “Forever her smoke shall go up”)",
+          "lxx_greek": "ἀναβήσεται ὁ καπνὸς αὐτῆς ἄνω εἰς τὸν αἰῶνα (ho kapnos autēs — “Her smoke shall go up on high forever”)",
+          "nt_key": "Revelation 14:11; Revelation 19:3; Genesis 19:28",
+          "note": "John lifts this exact LXX wording verbatim in Revelation 19:3 (‘Hallelujah! The smoke from her goes up forever and ever’) to declare that the final Babylon shares the irreversible Sodom-and-Edom verdict of Isaiah 34:9–10.",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "and for a long time birds and hedgehogs, and ibises and ravens shall dwell in it: and the measuring line of desolation shall be cast over it, and satyrs shall dwell in it.",
+      "highlights": [
+        {
+          "phrase": "and the measuring line of desolation shall be cast over it",
+          "type": "legal_covenant",
+          "preview": "תֹהוּ … בֹהוּ (tohu va-vohu!) → Exact Genesis 1:2 words; judgment un-creates rebel empire back to primordial chaos",
+          "hebrew": "וְנָטָה עָלֶיהָ קַו־תֹהוּ וְאַבְנֵי־בֹהוּ (qav-tohu ve-avnei-vohu — “And He shall stretch over it the measuring line of formlessness [tohu] and the plumb-stones of emptiness [vohu]”)",
+          "lxx_greek": "καὶ ἐπιβληθήσεται ἐπ᾽ αὐτὴν σπαρτίον γεωμετρίας ἐρήμου (“And the measuring line of wasteland shall be cast upon it”)",
+          "nt_key": "Genesis 1:2; Jeremiah 4:23; 2 Peter 3:10",
+          "note": "Isaiah uses the rare Genesis 1:2 word-pair tohu and bohu (‘formless and void’)—ironically measured out with an architect’s plumb line. Just as Genesis 7 unmade the pre-flood world, the Year of Recompense methodically deconstructs rebellious human kingdoms back to emptiness before Zion’s Edenic renewal (Isa 35).",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Her princes shall be no more; for her kings and her great men shall be destroyed.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And thorns shall spring up in their cities, and in her strong holds: and they shall be habitations of monsters, and a court for ostriches.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And devils shall meet with satyrs, and they shall cry one to the other: there shall satyrs rest, having found for themselves [a place of] rest.",
+      "highlights": [
+        {
+          "phrase": "And devils shall meet with satyrs, and they shall cry one to the other: there shall satyrs rest",
+          "type": "second_temple",
+          "preview": "LXX δαιμόνια (demons) → Exact desert-haunt vocabulary lifted into Revelation 18:2 & 1 Enoch 10:4–5",
+          "hebrew": "וְשָׂעִיר עַל־רֵעֵהוּ יִקְרָא אַךְ־שָׁם הִרְגִּיעָה לִּילִית (sa’ir … lilit — “and the goat-demon shall cry to his fellow; indeed there Lilith [night-creature] shall settle”)",
+          "lxx_greek": "καὶ συναντήσουσιν δαιμόνια ὀνοκενταύροις … ἐκεῖ ἀναπαύσονται ὀνοκένταυροι (daimonia — “And demons shall meet with satyrs/onocentaurs ... there onocentaurs shall rest”)",
+          "second_temple_bridge": "1 Enoch 10:4–5 (binding rebellious Watchers in the desert wastes of Dudael until final judgment); Tobit 8:3",
+          "nt_key": "Revelation 18:2; Matthew 12:43; Deuteronomy 32:17",
+          "note": "Hebrew sa’ir (‘goat-demon,’ cf. Lev 17:7) and lilit are translated by the LXX directly as δαιμόνια (‘demons’). John pulls this exact catalog of ruined palaces turned into a cage for demons and desert birds directly into Revelation 18:2’s dirge over Babylon.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "devils",
+          "greek": "δαιμόνια",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX renders MT desert creatures/Lilith explicitly as daimonia ('demons') — echoed in Rev 18:2."
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "There has the hedgehog made its nest, and the earth has safely preserved its young: there have the deer met, and seen one another's faces.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "They passed by in [full] number, and not one of them perished: they sought not one another; for the Lord commanded them, and his Spirit gathered them.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he shall cast lots for them, and his hand has portioned out [their] pasture, [saying], Ye shall inherit [the land] for ever: they shall rest on it [through] all generations.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 34,
+  "lxx_structural_note": "MT Isaiah 34 = LXX Isaiah 34. The Septuagint directly supplies John’s Greek vocabulary for Revelation 6:13–14 (ἑλιγήσεται ὁ οὐρανὸς ὡς βιβλίον, rolling up the sky like a scroll), Revelation 14:11 / 19:3 (ὁ καπνὸς αὐτῆς ἀναβαίνει εἰς τὸν αἰῶνα), and Revelation 18:2 (haunt of δαιμόνια in v. 14)."
+}

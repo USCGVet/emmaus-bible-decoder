@@ -1,0 +1,212 @@
+{
+  "book": "Ezekiel",
+  "chapter": 38,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The northern coalition under Gog of Magog is provoked by the sight of resurrected, unwalled, Edenic Israel dwelling securely after Ezekiel 37—only to be shattered on Israel’s mountains by a great earthquake (σεισμὸς μέγας), mutual sword-confusion, and stockpiled hail, fire, and sulfur.",
+  "anchors": [
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Son of man, set thy face against Gog, and the land of Magog, Rhos, prince of Mesoch and Thobel, and prophesy against him,",
+      "highlights": [
+        {
+          "phrase": "Gog, and the land of Magog, Rhos, prince of Mesoch and Thobel",
+          "type": "lxx_bridge",
+          "preview": "Γωγ καὶ τὴν γῆν τοῦ Μαγωγ → Lifted directly into Revelation 20:8; exact chronological relationship to Rev 19 vs. 20 held open (80% Rule)",
+          "hebrew": "גּוֹג אֶרֶץ הַמָּגוֹג נְשִׂיא רֹאשׁ מֶשֶׁךְ וְתֻבָל (Gog eretz ha-Magog — “Gog, of the land of Magog, chief prince [or prince of Rosh] of Meshech and Tubal”)",
+          "lxx_greek": "Γωγ καὶ τὴν γῆν τοῦ Μαγωγ, ἄρχοντα Ρως, Μοσοχ καὶ Θοβελ (“Gog, and the land of Magog, prince of Ros, Meshech, and Tubal”)",
+          "nt_key": "Revelation 20:8; Revelation 19:17–18; Ezekiel 39:17",
+          "note": "John lifts ‘Gog and Magog’ verbatim in Revelation 20:8 for the post-millennial uprising, while Revelation 19:17–18 lifts Ezekiel 39:17–20’s Birds’ Supper verbatim for Christ’s pre-millennial return. Per the 80% Rule, whether Ezekiel 38–39 describes one invasion, a typological twin pattern, or spans both horizons should be tracked transparently rather than forced.",
+          "confidence": "inconclusive",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Rhos",
+          "greek": "Ῥώς",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX treats Heb. rosh ('chief') as a proper name 'Rhos' alongside Mesoch and Thobel."
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "and say to him, Thus saith the Lord God; Behold, I am against thee, Rhos prince of Mesoch and Thobel:",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "and I will gather thee, and all thine host, horses and horsemen, all wearing breast-plates, with a great multitude, shields and helmets and swords:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Persians, and Ethiopians, and Libyans; all with helmets and shields.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Gomer, and all belonging to him; the house of Thorgama, from the end of the north, and all belonging to him; and many nations with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Be thou prepared, prepare thyself, thou, and all thy multitude that is assembled with thee, and thou shalt be to me for a guard.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "He shall be prepared after many days, and he shall come at the end of years, and shall come to a land that is brought back from the sword, when [the people] are gathered from many nations against the land of Israel, which was entirely desolate: and he is come forth out of the nations, and they shall all dwell securely.",
+      "highlights": [
+        {
+          "phrase": "he shall come at the end of years, and shall come to a land that is brought back from the sword",
+          "type": "typology_clock",
+          "preview": "ἐπ᾽ ἐσχάτου ἐτῶν … ἐν εἰρήνῃ → Targets Israel AFTER resurrection & Edenic restoration (Ezek 36–37), not during mortal warfare",
+          "hebrew": "בְּאַחֲרִית הַשָּׁנִים תָּבוֹא אֶל־אֶרֶץ מְשׁוֹבֶבֶת מֵחֶרֶב… וְיָשְׁבוּ לָבֶטַח כֻּלָּם (“In the latter years you shall come into a land restored from the sword ... and all of them dwell securely”)",
+          "lxx_greek": "ἐπ᾽ ἐσχάτου ἐτῶν ἥξει… κατοικοῦντας ἐν εἰρήνῃ ἅπαντας (“At the end of years he shall come ... all of them dwelling in peace”)",
+          "nt_key": "Ezekiel 37:12; Ezekiel 37:26; Ezekiel 39:25",
+          "note": "Read in sequence after Ezekiel 37: the land Gog invades has already been ‘brought back from the sword’ and resettled into complete security and peace (LXX ἐν εἰρήνῃ)—a state achieved only after the resurrection and covenant of peace of Ezekiel 37:12–26.",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And thou shalt go up as rain, and shalt arrive as a cloud to cover the land, and there shall be thou, and all that are about thee, and many nations with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Thus saith the Lord God; It shall also come to pass in that day, that thoughts shall come up into thine heart, and thou shalt devise evil devices.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And thou shalt say, I will go up to the rejected land; I will come upon them that are at ease in tranquillity, and dwelling in peace, all inhabiting a land in which there is no wall, nor bars, nor have they doors;",
+      "highlights": [
+        {
+          "phrase": "all inhabiting a land in which there is no wall, nor bars, nor have they doors",
+          "type": "legal_covenant",
+          "preview": "No walls, bars, or gates → Anchor A proof distinguishing a fortified modern secular state from resurrected Edenic Israel",
+          "hebrew": "אֶעֱלֶה עַל־אֶרֶץ פְּרָזוֹת… כֻּלָּם יֹשְׁבִים בְּאֵין חוֹמָה וּבְרִיחַ וּדְלָתַיִם אֵין לָהֶם (“I will go up against a land of unwalled villages ... all of them dwelling without walls, having neither bars nor gates”)",
+          "lxx_greek": "ἀναβήσομαι ἐπὶ γῆν ἀπερριμμένην… πάντας κατοικοῦντας γῆν ἐν ᾗ οὐκ ἔστιν τεῖχος οὐδὲ μοχλοί (“I will go up against a rejected/open land ... all dwelling in a land in which there is neither wall nor bars”)",
+          "nt_key": "Zechariah 2:4–5; Ezekiel 37:25; Isaiah 26:1",
+          "note": "Modern secular Israel relies on concrete separation walls, defense barriers, and missile shields. By contrast, Gog is lured by an Israel dwelling completely ‘without walls, bars, or gates’—the supernatural Edenic security promised only after Ezekiel 37’s resurrection and Zechariah 2:4–5 (‘Jerusalem shall be inhabited as villages without walls, for I will be a wall of fire around her’).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "to seize plunder, and to take their spoil; to turn my hands against the desolate land that is [now] inhabited, and against a nation that is gathered from many nations, that have acquired property, dwelling in the midst of the land.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Sabba, and Dædan, and Carthaginian merchants, and all their villages shall say to thee, Thou art come for plunder to take a prey, and to get spoils: thou hast gathered thy multitude to take silver and gold, to carry off property, to take spoils.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Therefore prophesy, son of man, and say to Gog, Thus saith the Lord; Wilt thou not arise in that day, when my people Israel are dwelling securely,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and come out of thy place from the farthest north, and many nations with thee? all of them mounted on horses, a great gathering, and a large force?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And thou shalt come up upon my people Israel as a cloud to cover the land; it shall come to pass in the last days, that I will bring thee up upon my land, that all the nations may know me, when I am sanctified in thee before them.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Thus saith the Lord God, to Gog; Thou art [he] concerning whom I spoke in former times, by the hand of my servants the prophets of Israel, in those days and years, that I would bring thee up against them.",
+      "highlights": [
+        {
+          "phrase": "Thou art [he] concerning whom I spoke in former times, by the hand of my servants the prophets of Israel",
+          "type": "lxx_bridge",
+          "preview": "LXX Numbers 24:7 (‘higher than Gog’) & LXX Amos 7:1 (‘Gog the king’ of locusts) → Hidden LXX backstory absent in MT!",
+          "hebrew": "הַאַתָּה־הוּא אֲשֶׁר־דִּבַּרְתִּי בְּיָמִים קַדְמוֹנִים בְּיַד עֲבָדַי נְבִיאֵי יִשְׂרָאֵל (“Are you he of whom I spoke in former days by the hand of My servants the prophets of Israel?”)",
+          "lxx_greek": "Εἰ σὺ εἶ περὶ οὗ ἐλάλησα πρὸ ἡμερῶν ἔμπροσθεν διὰ χειρὸς τῶν δούλων μου προφητῶν (“Are you he concerning whom I spoke in former days by the hand of My servants the prophets?”)",
+          "nt_key": "Revelation 9:11; Revelation 20:8; Ezekiel 39:8",
+          "note": "In MT-only Bibles, this rhetorical question puzzles readers because no pre-Ezekiel book mentions Gog. The Septuagint unlocks the missing links: LXX Numbers 24:7 predicts Israel’s Messiah will be ‘exalted higher than Gog (Γωγ)’ (MT reads ‘Agag’), and LXX Amos 7:1 names the apocalyptic locust leader ‘Gog the king’ (Γωγ ὁ βασιλεύς—echoing Rev 9:11).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And it shall come to pass in that day, in the day when Gog shall come against the land of Israel, saith the Lord God,",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "[that] my wrath and my jealousy shall arise, I have spoken in the fire of mine anger, verily in that day there shall be a great shaking in the land of Israel;",
+      "highlights": [
+        {
+          "phrase": "verily in that day there shall be a great shaking in the land of Israel",
+          "type": "lxx_bridge",
+          "preview": "רַעַשׁ גָּדוֹל / σεισμὸς μέγας → Exact Greek ‘great earthquake’ lifted across Revelation 6:12; 11:13; 16:18",
+          "hebrew": "אִם־לֹא בַּיּוֹם הַהוּא יִהְיֶה רַעַשׁ גָּדוֹל עַל אַדְמַת יִשְׂרָאֵל (ra’ash gadol — “Surely in that day there shall be a great shaking/earthquake upon the land of Israel”)",
+          "lxx_greek": "εἰ μὴν ἐν τῇ ἡμέρᾳ ἐκείνῃ ἔσται σεισμὸς μέγας ἐπὶ γῆς Ισραηλ (seismos megas — “Surely in that day there shall be a great earthquake upon the land of Israel”)",
+          "nt_key": "Revelation 16:18; Revelation 11:13; Revelation 6:12",
+          "note": "Ezekiel’s ‘great shaking’ (σεισμὸς μέγας) toppling mountains and every wall (v. 20) directly feeds the Seventh Bowl earthquake of Revelation 16:18–20 (‘such a great earthquake as had never been since man was on earth’).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "and the fish of the sea shall quake at the presence of the Lord, and the birds of the sky and the wild beasts of the field, and all the reptiles that creep upon the earth, and all the men that are on the face of the earth; and the mountains shall be rent, and the valleys shall fall, and every wall on the land shall fall.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And I will summon against it even every fear, saith the Lord: the sword of [every] man shall be against his brother.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And I will judge him with pestilence, and blood, and sweeping rain, and hailstones; and I will rain upon him fire and brimstone, and upon all that are with him, and upon many nations with him.",
+      "highlights": [
+        {
+          "phrase": "sweeping rain, and hailstones; and I will rain upon him fire and brimstone",
+          "type": "lxx_bridge",
+          "preview": "λίθοις χαλάζης καὶ πῦρ καὶ θεῖον → Job 38:23’s reserved hail storehouses unleashed (Ex 9:24; Rev 16:21; 20:9)",
+          "hebrew": "גֶּשֶׁם שׁוֹטֵף וְאַבְנֵי אֶלְגָּבִישׁ אֵשׁ וְגָפְרִית (avnei elgavish esh ve-gofrit — “flooding rain and giant hailstones, fire and brimstone”)",
+          "lxx_greek": "ὑετῷ κατακλύζοντι καὶ λίθοις χαλάζης καὶ πῦρ καὶ θεῖον (“with flooding rain, and hailstones, and fire, and brimstone”)",
+          "nt_key": "Revelation 16:21; Revelation 20:9; Job 38:23; Exodus 9:24",
+          "note": "Connects the full biblical hail-and-fire motif: stockpiled in Job 38:22–23 (‘reserved for the day of battle’), previewed in Exodus 9:24, poured upon Gog here, and consummated in Revelation 16:21 (100-lb hailstones) and 20:9 (fire from heaven).",
+          "confidence": "locked",
+          "clock": "wrath_1",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And I will be magnified, and sanctified, and glorified; and I will be known in the presence of many nations, and they shall know that I am the Lord.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 38,
+  "lxx_structural_note": "MT Ezekiel 38 = LXX Ezekiel 38. Crucially, the Septuagint solves the long-standing puzzle of v. 17 (‘Are you he of whom I spoke in old time by my servants the prophets?’): whereas earlier MT books never name Gog, LXX Numbers 24:7 reads ‘higher than Gog (Γωγ)’ and LXX Amos 7:1 names the locust leader ‘Gog the king’ (Γωγ ὁ βασιλεύς)."
+}

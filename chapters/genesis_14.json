@@ -1,0 +1,261 @@
+{
+  "book": "Genesis",
+  "chapter": 14,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Giant-King Campaign & Melchizedek King-Priest of Salem: LXX exposes the Rephaim of Bashan as “Giants” (γίγαντες, v. 5), names Abram “the Crosser-Over” (περάτης, v. 13), and unveils Melchizedek—King of Righteousness & Peace bringing bread and wine as “priest of God Most High” (LXX v. 18 → Ps 110:4; 11Q13; Heb 7)—to whom Abram gives a tenth of war spoils while refusing even a shoelace from Sodom.",
+  "anchors": [
+    "hebrews_9_trigger",
+    "job_ezekiel_shadows",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass in the reign of Amarphal king of Sennaar, and Arioch king of Ellasar, that Chodollogomor king of Elam, and Thargal king of nations,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "made war with Balla king of Sodom, and with Barsa king of Gomorrha, and with Sennaar, king of Adama, and with Symobor king of Seboim and the king of Balac, this is Segor.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "All these met with one consent at the salt valley; this is [now] the sea of salt.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Twelve years they served Chodollogomor, and the thirteenth year they revolted.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And in the fourteenth year came Chodollogomor, and the kings with him, and cut to pieces the giants in Astaroth, and Carnain, and strong nations with them, and the Ommæans in the city Save.",
+      "highlights": [
+        {
+          "phrase": "cut to pieces the giants in Astaroth, and Carnain, and strong nations with them, and the Ommæans in the city Save.",
+          "type": "lxx_bridge",
+          "preview": "LXX τοὺς γίγαντας (“the Giants”) → Post-Flood Rephaim giant clans in Bashan (Deut 3:11) confirming Gen 6:4’s “and also after that”",
+          "hebrew": "וַיַּכּוּ אֶת־רְפָאִים בְּעַשְׁתְּרֹת קַרְנַיִם (et-Refa’im — “And they struck down the Rephaim in Ashteroth-karnaim”)",
+          "lxx_greek": "καὶ κατέκοψαν τοὺς γίγαντας τοὺς ἐν Ασταρωθ Καρναιν (tous gigantas — “And they cut down the giants who were in Ashteroth-karnaim”)",
+          "nt_key": "Genesis 6:4; Deuteronomy 2:10–11, 20; Deuteronomy 3:11; Isaiah 26:14",
+          "note": "Notice the exact Transjordan geography and LXX rendering: Chedorlaomer’s eastern alliance sweeps straight through the giant-clan enclaves—Rephaim, Zuzim (Zamzummim), and Emim (all explicitly identified as towering giant clans in Deut 2:10–11, 20)—starting at Ashteroth Karnaim, the future capital of Og king of Bashan (“only Og was left of the remnant of the Rephaim”, Deut 3:11). The LXX renders Rephaim here directly as τοὺς γίγαντας (“the Giants”), connecting right back to Genesis 6:4’s “and also after that.”",
+          "confidence": "locked",
+          "anchor": "job_ezekiel_shadows"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And the Chorrhæans in the mountains of Seir, to the turpentine tree of Pharan, which is in the desert.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And having turned back they came to the well of judgment; this is Cades, and they cut in pieces all the princes of Amalec, and the Amorites dwelling in Asasonthamar.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the king of Sodom went out, and the king of Gomorrha, and king of Adama, and king of Seboim, and king of Balac, this is Segor, and they set themselves in array against them for war in the salt valley,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "against Chodollogomor king of Elam, and Thargal king of nations, and Amarphal king of Sennaar, and Arioch king of Ellasar, the four kings against the five.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now the salt valley [consists of] slime-pits. And the king of Sodom fled and the king of Gomorrha, and they fell in there: and they that were left fled to the mountain country.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And they took all the cavalry of Sodom and Gomorrha, and all their provisions, and departed.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And they took also Lot the son of Abram's brother, and his baggage, and departed, for he dwelt in Sodom.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And one of them that had been rescued came and told Abram the Hebrew; and he dwelt by the oak of Mamre the Amorite the brother of Eschol, and the brother of Aunan, who were confederates with Abram.",
+      "highlights": [
+        {
+          "phrase": "And one of them that had been rescued came and told Abram the Hebrew;",
+          "type": "lxx_bridge",
+          "preview": "FIRST “Hebrew” (הָעִבְרִי) in Scripture → LXX translates τῷ περάτῃ (“the Crosser-Over” who crossed the Euphrates out of Babylon)",
+          "hebrew": "לְאַבְרָם הָעִבְרִי (le-Avram ha-Ivri — first occurrence of “Hebrew” in the Bible!)",
+          "lxx_greek": "Αβραμ τῷ περάτῃ (tō peratē — “the one who crossed over”)",
+          "nt_key": "Joshua 24:2–3; Hebrews 11:8–10; 2 Corinthians 11:22; Philippians 3:5",
+          "note": "Genesis 14:13 introduces the Bible’s very first occurrence of the word “Hebrew” (הָעִבְרִי, ha-Ivri—linked both to ancestor Eber and root עבר, “to cross over”). Rather than merely transliterating it, the ~200 BC LXX translates its exact meaning: τῷ περάτῃ (“the crosser-over”)—identifying Abram as the pilgrim who crossed over the Euphrates River out of Babylon’s idolatrous plain (Josh 24:2–3) into God’s promised inheritance.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the Hebrew",
+          "greek": "τῷ περάτῃ",
+          "tag": "Brenton Note",
+          "tip": "LXX literally says 'the passer-over / crosser' (one who crossed the Euphrates); Brenton substitutes the familiar name 'Hebrew.'"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And Abram having heard that Lot his nephew had been taken captive, numbered his own home-born [servants] three hundred and eighteen, and pursued after them to Dan.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And he came upon them by night, he and his servants, and he smote them and pursued them as far as Choba, which is on the left of Damascus.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And he recovered all the cavalry of Sodom, and he recovered Lot his nephew, and all his possessions, and the women and the people.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the king of Sodom went out to meet him, after he returned from the slaughter of Chodollogomor, and the kings with him, to the valley of Saby; this was the plain of the kings.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Melchisedec king of Salem brought forth loaves and wine, and he was the priest of the most high God.",
+      "highlights": [
+        {
+          "phrase": "And Melchisedec king of Salem brought forth loaves and wine, and he was the priest of the most high God.",
+          "type": "legal_covenant",
+          "preview": "LXX ἱερεὺς τοῦ θεοῦ τοῦ ὑψίστου → Royal King-Priest uniting throne & altar with bread & wine; quoted verbatim in Ps 110:4, 11Q13 & Heb 7:1–3",
+          "hebrew": "וּמַלְכִּי־צֶדֶק מֶלֶךְ שָׁלֵם הוֹצִיא לֶחֶם וָיָיִן וְהוּא כֹהֵן לְאֵל עֶלְיוֹן (Malki-Tsedeq ... El Elyon — “And Melchizedek king of Salem brought out bread and wine; and he was priest of God Most High”)",
+          "lxx_greek": "Μελχισεδεκ βασιλεὺς Σαλημ ἐξήνεγκεν ἄρτους καὶ οἶνον· ἦν δὲ ἱερεὺς τοῦ θεοῦ τοῦ ὑψίστου (“Melchizedek king of Salem brought forth loaves and wine; and he was priest of the Most High God”)",
+          "second_temple_bridge": "Dead Sea Scroll 11Q13 (11QMelchizedek) portrays Melchizedek as a heavenly eschatological deliverer proclaiming Isaiah 61 Jubilee liberty and executing final Day of Atonement judgment!",
+          "nt_key": "Hebrews 7:1–3, 15–17; Hebrews 5:6, 10; Psalm 110:4 (LXX 109:4); Luke 22:19–20",
+          "note": "Under Sinai’s Law, kingship (Judah) and priesthood (Levi) were strictly separated; yet 400+ years BEFORE Levi was born, Melchizedek (“King of Righteousness”) reigns in Salem (Jerusalem, Ps 76:2—“King of Peace”) as BOTH King and Priest of El Elyon (“God Most High,” Deut 32:8), bringing out covenant bread and wine (ἄρτους καὶ οἶνον) to the victorious patriarch! Psalm 110:4 swears Messiah is “a priest forever after the order of Melchizedek,” and Hebrews 7:1–3 lifts LXX Gen 14:18 verbatim to decode Christ’s superior, indestructible royal priesthood (Anchor B).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen14_melchizedek_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "loaves and wine",
+          "greek": "ἄρτους καὶ οἶνον",
+          "tag": "Greek Nuance",
+          "tip": "Exact Greek bread-and-wine vocabulary echoed at the Last Supper."
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And he blessed Abram, and said, Blessed be Abram of the most high God, who made heaven and earth,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "and blessed be the most high God who delivered thine enemies into thy power. And Abram gave him the tithe of all.",
+      "highlights": [
+        {
+          "phrase": "And Abram gave him the tithe of all.",
+          "type": "legal_covenant",
+          "preview": "One-Time War-Spoil Tithe (ἀκροθίνια, Heb 7:4) → Legal proof that Levi (in Abraham’s loins) bowed to Melchizedek’s superior priesthood",
+          "hebrew": "וַיִּתֶּן־לוֹ מַעֲשֵׂר מִכֹּל (ma’aser mi-kol — “And he gave him a tenth of everything”, recovered war plunder)",
+          "lxx_greek": "καὶ ἔδωκεν αὐτῷ δεκάτην ἀπὸ πάντων (dekatēn apo pantōn — “And he gave him a tithe from all”)",
+          "nt_key": "Hebrews 7:4–10 (δεκάτην ... ἐκ τῶν ἀκροθινίων — “tenth of the spoils”)",
+          "note": "Look closely at the exact legal distinction Hebrews 7:4 highlights: Abram did not pay a recurring Levitical agricultural produce tithe here—he presented a one-time tenth of the top war spoils (ἀκροθίνια, Heb 7:4) to the superior King-Priest who blessed him. Hebrews 7:7–10 turns this single sentence into a courtroom knockout: “Beyond dispute, the inferior is blessed by the superior”—meaning Levi, still unborn in Abraham’s loins, legally paid tithes to Melchizedek, proving Christ’s Melchizedekian priesthood outranks Aaron’s!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen14_melchizedek_table"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And the king of Sodom said to Abram, Give me the men, and take the horses to thyself.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Abram said to the king of Sodom, I will stretch out my hand to the Lord the most high God, who made the heaven and the earth,",
+      "highlights": [
+        {
+          "phrase": "I will stretch out my hand to the Lord the most high God, who made the heaven and the earth,",
+          "type": "lxx_bridge",
+          "preview": "יְהוָה אֵל עֶלְיוֹן → Abram explicitly fuses Melchizedek’s El Elyon (Deut 32:8) with Yahweh, rejecting Sodom’s patronage (v. 23)",
+          "hebrew": "הֲרִימֹתִי יָדִי אֶל־יְהוָה אֵל עֶלְיוֹן קֹנֵה שָׁמַיִם וָאָרֶץ (YHWH El Elyon — “I have lifted my hand to YHWH, God Most High, Possessor/Maker of heaven and earth”)",
+          "lxx_greek": "Ἐκτενῶ τὴν χεῖρά μου πρὸς τὸν θεὸν τὸν ὕψιστον, ὃς ἔκτισεν τὸν οὐρανὸν καὶ τὴν γῆν (“I will stretch out my hand to the Most High God, who created heaven and earth”)",
+          "nt_key": "Deuteronomy 32:8; Revelation 10:5–6 (lifted-hand oath to the Creator); Revelation 18:4",
+          "note": "Watch the dramatic contrast of two kings meeting Abram in the King’s Valley: Abram gladly receives bread, wine, and blessing from the King of Righteousness & Peace (Melchizedek), while raising his oath-hand to Yahweh—explicitly identifying Melchizedek’s El Elyon (“God Most High”) with YHWH—and refusing even a thread or sandal strap from the King of Sodom (v. 23, whose name Bera literally means “in evil”). Note the LXX nuance: MT reads YHWH El Elyon, while LXX omits YHWH here and renders qoneh (“possessor”) as ὃς ἔκτισεν (“who created”).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen14_melchizedek_table"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "[that] I will not take from all thy goods from a string to a shoe-latchet, lest thou shouldest say, I have made Abram rich.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Except what things the young men have eaten, and the portion of the men that went with me, Eschol, Aunan, Mambre, these shall take a portion.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 14,
+  "lxx_structural_note": "Genesis 14 contains three decisive Septuagint bridges: (1) v. 5 renders the Rephaim at Ashteroth Karnaim (Og of Bashan’s territory) directly as τοὺς γίγαντας (“the Giants”), linking back to Gen 6:4; (2) v. 13 translates Scripture’s very first occurrence of “Hebrew” (הָעִבְרִי) as τῷ περάτῃ (“the one who crossed over [the Euphrates]”); and (3) vv. 18–20 supply the exact Greek title ἱερεὺς τοῦ θεοῦ τοῦ ὑψίστου (“priest of the Most High God”) and war-spoil tithe phrase lifted verbatim into Hebrews 7:1–4.",
+  "exhibits": [
+    {
+      "id": "gen14_melchizedek_table",
+      "type": "table",
+      "title": "Genesis 14: The Two Kings & The Melchizedekian Priesthood",
+      "subtitle": "How Genesis 14:18–23 establishes the exact legal case of Psalm 110:4 and Hebrews 7.",
+      "verses": [
+        18,
+        20,
+        22
+      ],
+      "columns": [
+        "Genesis 14 Detail",
+        "MT / LXX / Qumran Witness",
+        "Hebrews 7 & NT Christological Key"
+      ],
+      "rows": [
+        [
+          "Melchizedek, King of Salem (v. 18)",
+          "מַלְכִּי־צֶדֶק (King of Righteousness) + שָׁלֵם (Peace / Jerusalem, Ps 76:2)",
+          "Christ unites eternal Kingship & Priesthood (Ps 110:4; Heb 7:1–3)"
+        ],
+        [
+          "Bread & Wine (v. 18)",
+          "לֶחֶם וָיָיִן / ἄρτους καὶ οἶνον (no animal blood offered here)",
+          "Foreshadows the New Covenant Table of Christ’s priesthood (Luke 22:19–20)"
+        ],
+        [
+          "Priest of God Most High (v. 18)",
+          "LXX ἱερεὺς τοῦ θεοῦ τοῦ ὑψίστου; 11Q13 heavenly Jubilee deliverer",
+          "Quoted verbatim in Heb 7:1; Jesus is “Son of the Most High” (Luke 1:32)"
+        ],
+        [
+          "Tenth of War Spoils (v. 20)",
+          "δεκάτην ἀπὸ πάντων (one-time plunder tithe, Heb 7:4 ἀκροθίνια)",
+          "Levi pays tithes in Abraham’s loins → Melchizedek > Aaron (Heb 7:7–10)"
+        ],
+        [
+          "King of Sodom Refused (vv. 21–23)",
+          "Bera (“in evil”) offers wealth; Abram refuses even a sandal strap",
+          "Rejects worldly Babylon/Sodom patronage to rely on God alone (Rev 18:4)"
+        ]
+      ]
+    }
+  ]
+}

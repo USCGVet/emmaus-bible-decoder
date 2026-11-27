@@ -1,0 +1,297 @@
+{
+  "book": "Genesis",
+  "chapter": 22,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Akedah on Mount Moriah — The Supreme Old Testament Blueprint of Calvary: First occurrence of “love” (a Father’s beloved/only son, ἀγαπητόν / μονογενῆ, v. 2), a 3rd-day figurative resurrection (v. 4 → Heb 11:19), the son carrying his own wood (ξύλα, v. 6), “God will provide Himself the lamb” (v. 8 → John 1:29), LXX “did not spare” lifted verbatim into Romans 8:32 (v. 12), and “On the mountain the Lord shall be SEEN” (v. 14).",
+  "anchors": [
+    "hebrews_9_trigger",
+    "nested_clocks",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass after these things that God tempted Abraam, and said to him, Abraam, Abraam; and he said, Lo! I [am here].",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he said, Take thy son, the beloved one, whom thou hast loved—Isaac, and go into the high land, and offer him there for a whole-burnt-offering on one of the mountains which I will tell thee of.",
+      "highlights": [
+        {
+          "phrase": "Take thy son, the beloved one, whom thou hast loved—Isaac, and go into the high land, and offer him there for a whole-burnt-offering",
+          "type": "lxx_bridge",
+          "preview": "FIRST “love” in Scripture + LXX τὸν υἱόν σου τὸν ἀγαπητόν (“beloved son”) → Exact Father’s voice at Baptism/Transfiguration & John 3:16 (μονογενῆ, Heb 11:17)",
+          "hebrew": "אֶת־בִּנְךָ אֶת־יְחִידְךָ אֲשֶׁר־אָהַבְתָּ ... אֶל־אֶרֶץ הַמֹּרִיָּה (yachid; ahavta; Moriah — “your son, your only one, whom you love ... to the land of Moriah”)",
+          "lxx_greek": "τὸν υἱόν σου τὸν ἀγαπητόν, ὃν ἠγάπησας ... εἰς τὴν γῆν τὴν ὑψηλήν (ton hyion sou ton agapēton — “your beloved son, whom you have loved ... to the high land”)",
+          "nt_key": "Matthew 3:17; Mark 9:7; John 3:16; Hebrews 11:17 (τὸν μονογενῆ); 2 Chronicles 3:1",
+          "note": "Remarkably, the VERY FIRST appearance of the word “love” (אָהַב) in the entire Bible is not romantic love—it is a Father’s love for His “only/unique son” (יְחִידְךָ)! The LXX translates it τὸν υἱόν σου τὸν ἀγαπητόν (“your beloved son”), the exact phrase spoken from heaven over Jesus (Matt 3:17; Mark 9:7), while Hebrews 11:17 translates yachid as μονογενής (“only-begotten,” John 3:16)! Even the geography locks tight: 2 Chronicles 3:1 explicitly identifies Mount Moriah as Jerusalem’s Temple ridge—the very mountain range where Calvary stands!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen22_akedah_calvary_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the beloved one",
+          "greek": "τὸν ἀγαπητόν",
+          "tag": "LXX ⇄ MT",
+          "tip": "Greek agapētos ('beloved') for MT yahid ('only one') — echoed directly at Jesus' baptism ('My beloved Son')."
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And Abraam rose up in the morning and saddled his ass, and he took with him two servants, and Isaac his son, and having split wood for a whole-burnt-offering, he arose and departed, and came to the place of which God spoke to him,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "on the third day; and Abraam having lifted up his eyes, saw the place afar off.",
+      "highlights": [
+        {
+          "phrase": "on the third day; and Abraam having lifted up his eyes, saw the place afar off.",
+          "type": "typology_clock",
+          "preview": "Third-Day Resurrection Pattern → Decoded explicitly by Hebrews 11:19 as receiving Isaac back from the dead “in a parable” (Hos 6:2; Luke 24:46)",
+          "hebrew": "בַּיּוֹם הַשְּׁלִישִׁי (ba-yom ha-shelishi — “on the third day”)",
+          "lxx_greek": "τῇ ἡμέρᾳ τῇ τρίτῃ (tē hēmera tē tritē — “on the third day”)",
+          "nt_key": "Hebrews 11:17–19 (ἐν παραβολῇ); Hosea 6:2; Luke 24:46; 1 Corinthians 15:4",
+          "note": "From the moment God issued the command until they reached Moriah, Isaac was legally dead in Abraham’s heart for three full days—yet in v. 5 Abraham tells the servants in the plural: “WE will worship and WE will come back to you!” Hebrews 11:19 unlocks the Luke 24 blueprint explicitly: Abraham “considered that God was able even to raise him from the dead, from which, figuratively speaking (ἐν παραβολῇ—in a living parable!), he did receive him back”—on the THIRD DAY!",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen22_akedah_calvary_table"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And Abraam said to his servants, Sit ye here with the ass, and I and the lad will proceed thus far, and having worshipped we will return to you.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Abraam took the wood of the whole-burnt-offering, and laid it on Isaac his son, and he took into his hands both the fire and the knife, and the two went together.",
+      "highlights": [
+        {
+          "phrase": "And Abraam took the wood of the whole-burnt-offering, and laid it on Isaac his son,",
+          "type": "second_temple",
+          "preview": "LXX τὰ ξύλα (“the wood”) → Isaac carries his own sacrifice-wood up Moriah, prefiguring Christ carrying His cross (John 19:17; 1 Pet 2:24)",
+          "hebrew": "וַיִּקַּח אַבְרָהָם אֶת־עֲצֵי הָעֹלָה וַיָּשֶׂם עַל־יִצְחָק בְּנוֹ (atsei ha-olah — “And Abraham took the wood of the burnt offering and laid it on Isaac his son”)",
+          "lxx_greek": "ἔλαβεν δὲ Αβρααμ τὰ ξύλα τῆς ὁλοκαρπώσεως καὶ ἐπέθηκεν Ισαακ τῷ υἱῷ αὐτοῦ (ta xyla — “And Abraham took the wood of the whole burnt offering and laid it upon Isaac his son”)",
+          "second_temple_bridge": "Ancient Jewish midrash (Genesis Rabbah 56:3) explicitly comments on Gen 22:6: “Like a condemned man who carries his cross on his shoulder!”",
+          "nt_key": "John 19:17 (βαστάζων αὑτῷ τὸν σταυρόν); 1 Peter 2:24 (ἐπὶ τὸ ξύλον)",
+          "note": "Isaac was not a helpless toddler—he was strong enough to haul a full pyre of burnt-offering timber (LXX τὰ ξύλα—same noun as Eden’s Tree and the Cross!) up a mountainside, meaning he submitted voluntarily to his aged father’s binding (v. 9). John 19:17 highlights the exact parallel: Jesus went out “bearing His own cross” up that same Jerusalem ridge.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen22_akedah_calvary_table"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And Isaac said to Abraam his father, Father. And he said, What is it, son? And he said, Behold the fire and the wood, where is the sheep for a whole-burnt-offering?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Abraam said, God will provide himself a sheep for a whole-burnt-offering, [my] son. And both having gone together,",
+      "highlights": [
+        {
+          "phrase": "God will provide himself a sheep for a whole-burnt-offering, [my] son.",
+          "type": "typology_clock",
+          "preview": "אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה → “God will provide for Himself THE lamb”—unanswered by v. 13’s ram until John 1:29 (“Behold, the Lamb of God!”)",
+          "hebrew": "אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה לְעֹלָה בְּנִי (Elohim yir’eh-lo ha-seh — “God will see/provide for Himself the lamb for a burnt offering, my son”)",
+          "lxx_greek": "Ὁ θεὸς ὄψεται ἑαυτῷ πρόβατον εἰς ὁλοκάρπωσιν, τέκνον (ho theos opsetai heautō probaton — “God will look out for Himself a sheep for a whole burnt offering, child”)",
+          "nt_key": "John 1:29 (Ἴδε ὁ ἀμνὸς τοῦ θεοῦ); Isaiah 53:7; 1 Peter 1:19; Revelation 5:6",
+          "note": "Notice the deliberate prophetic tension left unresolved in Genesis 22 itself: in v. 8 Abraham prophesies that God will provide a LAMB (הַשֶּׂה / πρόβατον)—yet in v. 13 God substitutes a RAM (אַיִל / κριός) caught by its horns in a thicket of thorns! The promised “Lamb of God” remained a standing promissory note on Mount Moriah for two millennia until John the Baptist pointed at Jesus and declared: “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen22_akedah_calvary_table"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "came to the place which God spoke of to him; and there Abraam built the altar, and laid the wood on it, and having bound the feet of Isaac his son together, he laid him on the altar upon the wood.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And Abraam stretched forth his hand to take the knife to slay his son.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And an angel of the Lord called him out of heaven, and said, Abraam, Abraam. And he said, Behold, I [am here].",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And he said, Lay not thine hand upon the child, neither do anything to him, for now I know that thou fearest God, and for my sake thou hast not spared thy beloved son.",
+      "highlights": [
+        {
+          "phrase": "for my sake thou hast not spared thy beloved son.",
+          "type": "lxx_bridge",
+          "preview": "LXX οὐκ ἐφείσω τοῦ υἱοῦ σου (“did NOT spare your son”) → Lifted VERBATIM by Paul in Romans 8:32 for God the Father at Calvary!",
+          "hebrew": "וְלֹא חָשַׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידְךָ מִמֶּנִּי (lo chasakhta et-binkha — “and you have not withheld your son, your only one, from Me”)",
+          "lxx_greek": "καὶ οὐκ ἐφείσω τοῦ υἱοῦ σου τοῦ ἀγαπητοῦ δι᾽ ἐμέ (ouk epheisō tou hyiou sou — “and you have not spared your beloved son for My sake”)",
+          "nt_key": "Romans 8:32 (ὅς γε τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο); John 3:16",
+          "note": "One of the most electrifying verbatim LXX lifts in Paul’s letters: in both vv. 12 and 16, LXX renders “you have not withheld your beloved son” with the exact Greek verb οὐκ ἐφείσω (“you did not spare”). Paul lifts that exact phrase verbatim in Romans 8:32—“He who did not spare (οὐκ ἐφείσατο) His own Son, but gave Him up for us all!”—revealing that the knife God stopped in Abraham’s hand fell in full upon God’s own Son on the same mountain!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen22_akedah_calvary_table"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And Abraam lifted up his eyes and beheld, and lo! a ram caught by his horns in a plant of Sabec; and Abraam went and took the ram, and offered him up for a whole-burnt-offering in the place of Isaac his son.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Abraam called the name of that place, The Lord hath seen; that they might say to-day, In the mount the Lord was seen.",
+      "highlights": [
+        {
+          "phrase": "that they might say to-day, In the mount the Lord was seen.",
+          "type": "lxx_bridge",
+          "preview": "MT יֵרָאֶה / LXX κύριος ὤφθη → Literally “On Yahweh’s mountain, HE SHALL BE SEEN!” (same verb as Ps 102:16 & Heb 9:28)",
+          "hebrew": "בְּהַר יְהוָה יֵרָאֶה (be-har YHWH yera’eh — Niphal passive: “He shall be SEEN!”)",
+          "lxx_greek": "Ἐν τῷ ὄρει κύριος ὤφθη (En tō orei kyrios ōphthē — “On the mountain the Lord APPEARED!”)",
+          "nt_key": "Psalm 102:16 (LXX 101:17 ὀφθήσεται); Hebrews 9:28 (ὀφθήσεται); 2 Chronicles 3:1",
+          "note": "English “it will be provided” obscures a stunning Hebrew Niphal pun made crystal clear in the Septuagint: the name YHWH-Yireh (“Yahweh will see/provide”) flips in the proverb to passive yera’eh (“will be SEEN”), which LXX translates explicitly: “On the mountain the LORD APPEARED (κύριος ὤφθη)!” It prophesies that on Mount Moriah/Zion, Yahweh Himself would visibly appear as the provision—echoed by ὀφθήσεται in Psalm 102:16 and Hebrews 9:28’s Second Emergence.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen22_akedah_calvary_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "was seen",
+          "greek": "ὤφθη",
+          "tag": "LXX ⇄ MT",
+          "tip": "Passive 'appeared / was seen' (1 Cor 15's resurrection verb); MT reads 'it will be provided.'"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And an angel of the Lord called Abraam the second time out of heaven,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "saying, I have sworn by myself, says the Lord, because thou hast done this thing, and on my account hast not spared thy beloved son,",
+      "highlights": [
+        {
+          "phrase": "I have sworn by myself, says the Lord, because thou hast done this thing, and on my account hast not spared thy beloved son,",
+          "type": "legal_covenant",
+          "preview": "LXX Κατ᾽ ἐμαυτοῦ ὤμοσα → Quoted verbatim in Hebrews 6:13–18 as God’s unbreakable self-oath; v. 17–18 unlocks Matt 16:18 & Gal 3:16!",
+          "hebrew": "בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה ... וְיִרַשׁ זַרְעֲךָ אֵת שַׁעַר אֹיְבָיו (v. 17: singular “his enemies”)",
+          "lxx_greek": "Κατ᾽ ἐμαυτοῦ ὤμοσα, λέγει κύριος ... Ἦ μὴν εὐλογῶν εὐλογήσω σε ... καὶ κληρονομήσει τὸ σπέρμα σου τὰς πόλεις τῶν ὑπεναντίων (“By Myself I have sworn, says the Lord ... Surely blessing I will bless you ... and your seed shall inherit the cities of their adversaries”)",
+          "nt_key": "Hebrews 6:13–18; Galatians 3:16; Matthew 16:18 (“gates of Hades shall not prevail”); Acts 3:25",
+          "note": "Hebrews 6:13–18 quotes LXX Genesis 22:16–17 word-for-word to prove the immutability of God’s promise: because God could swear by no one greater, He swore by Himself! Notice also two hidden singular pronouns in vv. 17–18: “your Seed shall possess the gate of HIS enemies” (singular suffix in MT—echoed by Jesus in Matt 16:18, “the gates of Hades shall not prevail”), and “by your Seed (singular, Gal 3:16) all the nations of the earth shall be blessed.”",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "surely blessing I will bless thee, and multiplying I will multiply thy seed as the stars of heaven, and as the sand which is by the shore of the sea, and thy seed shall inherit the cities of their enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And in thy seed shall all the nations of the earth be blessed, because thou hast hearkened to my voice.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Abraam returned to his servants, and they arose and went together to the well of the oath; and Abraam dwelt at the well of the oath.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And it came to pass after these things, that it was reported to Abraam, saying, Behold, Melcha herself too has born sons to Nachor thy brother,",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Uz the first-born, and Baux his brother, and Camuel the father of the Syrians, and Chazad, and",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Azav and Phaldes, and Jeldaph, and Bathuel, and Bathuel begot Rebecca;",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "these are eight sons, which Melcha bore to Nachor the brother of Abraam.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And his concubine whose name was Rheuma, she also bore Tabec, and Taam, and Tochos, and Mocha.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 22,
+  "lxx_structural_note": "Genesis 22 is saturated with exact Septuagint phrases quoted across the Gospels, Romans, and Hebrews: (1) v. 2 renders “your only son whom you love” as τὸν υἱόν σου τὸν ἀγαπητόν (“your beloved son”), echoed verbatim by the Father’s voice at Jesus’ Baptism & Transfiguration (Matt 3:17; Mark 9:7); (2) vv. 12 & 16 use οὐκ ἐφείσω (“you did not spare”), lifted directly by Paul in Romans 8:32 (τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο); (3) v. 14 reads “On the mountain the Lord APPEARED/WAS SEEN” (κύριος ὤφθη); and (4) vv. 16–17’s divine self-oath is quoted word-for-word in Hebrews 6:13–14.",
+  "exhibits": [
+    {
+      "id": "gen22_akedah_calvary_table",
+      "type": "table",
+      "title": "Genesis 22 (Mount Moriah) → Calvary: Point-by-Point Blueprint",
+      "subtitle": "How the Akedah’s Hebrew text and Septuagint phrasing construct the exact courtroom preview of the Cross and Resurrection.",
+      "verses": [
+        2,
+        4,
+        6,
+        8,
+        12,
+        14
+      ],
+      "columns": [
+        "Genesis 22 Detail",
+        "MT / LXX Lexical Lock",
+        "New Testament Fulfillment"
+      ],
+      "rows": [
+        [
+          "Beloved / Only Son (v. 2)",
+          "יְחִידְךָ אֲשֶׁר־אָהַבְתָּ / τὸν υἱόν σου τὸν ἀγαπητόν",
+          "Father’s voice (Matt 3:17; Mark 9:7) + μονογενῆ (John 3:16; Heb 11:17)"
+        ],
+        [
+          "Land of Moriah (v. 2)",
+          "הַמֹּרִיָּה → Temple Mount ridge (2 Chron 3:1)",
+          "Calvary stands on the exact same Jerusalem mountain ridge"
+        ],
+        [
+          "On the Third Day (v. 4)",
+          "בַּיּוֹם הַשְּׁלִישִׁי / τῇ ἡμέρᾳ τῇ τρίτῃ",
+          "Isaac received back from death “in a parable” (Heb 11:19; Luke 24:46)"
+        ],
+        [
+          "Son Carries the Wood (v. 6)",
+          "עֲצֵי הָעֹלָה / τὰ ξύλα (“wood”)",
+          "Jesus carries His wooden cross (John 19:17; 1 Pet 2:24 ἐπὶ τὸ ξύλον)"
+        ],
+        [
+          "God Provides the Lamb (v. 8)",
+          "הַשֶּׂה / πρόβατον (ram substitutes in v. 13, leaving Lamb open)",
+          "“Behold, the Lamb of God!” (John 1:29; Rev 5:6)"
+        ],
+        [
+          "Did Not Spare / Seen on Mount (vv. 12, 14)",
+          "LXX οὐκ ἐφείσω + κύριος ὤφθη (“the Lord appeared”)",
+          "“He who did not spare (οὐκ ἐφείσατο) His own Son” (Rom 8:32)"
+        ]
+      ]
+    }
+  ]
+}

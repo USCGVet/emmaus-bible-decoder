@@ -1,0 +1,244 @@
+{
+  "book": "1 Corinthians",
+  "chapter": 3,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Paul’s Second Psalm 94 Strike — Loss of Reward & The Anti-Boasting Fire Test: Every believer builds on the sole foundation of Jesus Christ (v. 11), yet works of wood, hay, and stubble are burned up at the Day—leaving careless builders “saved; yet so as by fire” with NO reward/inheritance (v. 15). Five verses later, Paul quotes LXX Psalm 93:11 (MT 94:11) verbatim (v. 20) to smash Christian boasting (“Therefore let no man glory [καυχάσθω] in men!”, v. 21)—the exact same Psalm he aims at Gentile arrogance in Romans 11!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "I have fed you with milk, and not with meat: for hitherto ye were not able to bear it, neither yet now are ye able.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For ye are yet carnal: for whereas there is among you envying, and strife, and divisions, are ye not carnal, and walk as men?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For while one saith, I am of Paul; and another, I am of Apollos; are ye not carnal?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Who then is Paul, and who is Apollos, but ministers by whom ye believed, even as the Lord gave to every man?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "I have planted, Apollos watered; but God gave the increase.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Now he that planteth and he that watereth are one: and every man shall receive his own reward according to his own labour.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For we are labourers together with God: ye are God’s husbandry, ye are God’s building.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "According to the grace of God which is given unto me, as a wise masterbuilder, I have laid the foundation, and another buildeth thereon. But let every man take heed how he buildeth thereupon.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For other foundation can no man lay than that is laid, which is Jesus Christ.",
+      "highlights": [
+        {
+          "phrase": "For other foundation can no man lay than that is laid, which is Jesus Christ.",
+          "type": "lxx_bridge",
+          "preview": "θεμέλιον (FOUNDATION) → Echoes Isaiah 28:16’s tested Cornerstone laid in Zion (LXX: εἰς τὰ θεμέλια Σιων)!",
+          "hebrew": "θεμέλιον γὰρ ἄλλον οὐδεὶς δύναται θεῖναι παρὰ τὸν κείμενον, ὅς ἐστιν Ἰησοῦς Χριστός (Lit. “For no one can lay another foundation besides the one laid, which is Jesus Christ”)",
+          "lxx_greek": "LXX Isa 28:16: ἐμβαλῶ εἰς τὰ θεμέλια Σιων λίθον πολυτελῆ (“Behold, I lay for the foundations of Zion a costly, chosen cornerstone”)",
+          "nt_key": "Isaiah 28:16; Ephesians 2:20–21; Romans 11:18 (the Root supports you!)",
+          "note": "Jesus Christ is the sole tested Zion foundation (Isa 28:16) upon which every apostolic builder must work—never replacing Israel’s covenant foundation, but building faithfully upon it.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "1cor3_ps94_inheritance_table"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Now if any man build upon this foundation gold, silver, precious stones, wood, hay, stubble;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Every man’s work shall be made manifest: for the day shall declare it, because it shall be revealed by fire; and the fire shall try every man’s work of what sort it is.",
+      "highlights": [
+        {
+          "phrase": "Every man’s work shall be made manifest: for the day shall declare it, because it shall be revealed by fire; and the fire shall try every man’s work of what sort it is.",
+          "type": "typology_clock",
+          "preview": "“THE DAY” REVEALED BY FIRE → Bema-seat testing of believers’ works separates eternal honor/reward (v. 14) from bare survival with loss (v. 15)!",
+          "hebrew": "ἡ γὰρ ἡμέρα δηλώσει, ὅτι ἐν πυρὶ ἀποκαλύπτεται· καὶ ἑκάστου τὸ ἔργον ... τὸ πῦρ αὐτὸ δοκιμάσει (Lit. “For the Day will make it clear, because it is revealed by fire; and the fire itself will test each one’s work”)",
+          "lxx_greek": "Mal 3:2–3; Zech 13:9 LXX: δοκιμῶ αὐτοὺς ὡς δοκιμάζεται τὸ χρυσίον (“I will test them as gold is tested in the fire” — cf. Dan 12:2–3)",
+          "nt_key": "Zechariah 13:9; Daniel 12:2–3; Ezekiel 44:13–15; Romans 14:10",
+          "note": "Notice what the Day’s fire tests: not whether you are on the foundation (Christ), but the QUALITY of what you built on it—gold, silver, and precious stones vs. wood, hay, and stubble (v. 12). Faithful ministry wins enduring honor/reward (v. 14); carnal faction-building and boastful theology burn to ash (v. 15).",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "1cor3_ps94_inheritance_table"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "If any man’s work abide which he hath built thereupon, he shall receive a reward.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "If any man’s work shall be burned, he shall suffer loss: but he himself shall be saved; yet so as by fire.",
+      "highlights": [
+        {
+          "phrase": "If any man’s work shall be burned, he shall suffer loss: but he himself shall be saved; yet so as by fire.",
+          "type": "legal_covenant",
+          "preview": "“SAVED; YET SO AS BY FIRE” (ζημιωθήσεται) → Proves a saved believer can suffer loss of reward/inheritance—mirroring Ezek 44:13’s dishonored Levites & warning anti-Israel boasters!",
+          "hebrew": "ζημιωθήσεται, αὐτὸς δὲ σωθήσεται, οὕτως δὲ ὡς διὰ πυρός (Lit. “He shall suffer loss, yet he himself shall be saved, but so as through fire”)",
+          "lxx_greek": "Ezek 44:13–15 LXX: λήμψονται τὴν ἀτιμίαν αὐτῶν (“Unfaithful Levites spared life yet bear dishonor & lose inner-court inheritance vs. faithful Zadokites”)",
+          "nt_key": "Ezekiel 44:13–15; Daniel 12:2–3; Romans 11:18–22; 2 John 1:8",
+          "note": "Crucial distinction between salvation itself and Kingdom reward/inheritance: a true believer on Christ’s foundation who builds with worldly arrogance, partisan boasting, or Replacement-Theology contempt against Israel suffers real loss (ζημιωθήσεται)—getting in “by the skin of their teeth” without reward or honor, while faithful “Joseph Christians” who bless Israel in her exile build with gold and silver (cf. Ezek 44:13–15; Rom 11:18–28)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "1cor3_ps94_inheritance_table"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "If any man defile the temple of God, him shall God destroy; for the temple of God is holy, which temple ye are.",
+      "highlights": [
+        {
+          "phrase": "If any man defile the temple of God, him shall God destroy; for the temple of God is holy, which temple ye are.",
+          "type": "legal_covenant",
+          "preview": "φθείρει ... φθερεῖ (“DEFILE / DESTROY”) → Severe reciprocal judgment against those who corrupt God’s holy temple (matching Ps 94:23 & Rom 11:22)!",
+          "hebrew": "εἴ τις τὸν ναὸν τοῦ θεοῦ φθείρει, φθερεῖ τοῦτον ὁ θεός (Lit. “If anyone destroys/defiles the temple of God, God will destroy that one”)",
+          "lxx_greek": "LXX Ps 93:23 / MT Ps 94:23: ἀποδώσει αὐτοῖς τὴν ἀνομίαν αὐτῶν (“He will repay them their own iniquity” — cf. Obad 1:15 reciprocal judgment)",
+          "nt_key": "Ephesians 2:21; Psalm 94:20–23; Obadiah 1:15; Romans 11:22",
+          "note": "Notice the chilling mirror-verb (φθείρει → φθερεῖ): corrupting the temple of God invites reciprocal destruction—echoing the exact courtroom symmetry of Psalm 94:23 and Obadiah 1:15.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "Let no man deceive himself. If any man among you seemeth to be wise in this world, let him become a fool, that he may be wise.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "For the wisdom of this world is foolishness with God. For it is written, He taketh the wise in their own craftiness.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And again, The Lord knoweth the thoughts of the wise, that they are vain.",
+      "highlights": [
+        {
+          "phrase": "And again, The Lord knoweth the thoughts of the wise, that they are vain.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX PSALM 93:11 (MT 94:11) QUOTE → Paul’s SECOND deployment of Psalm 94 to demolish Christian arrogance right before banning boasting in v. 21!",
+          "hebrew": "Κύριος γινώσκει τοὺς διαλογισμοὺς τῶν σοφῶν ὅτι εἰσὶν μάταιοι (Lit. “The Lord knows the reasonings of the wise, that they are vain/empty”)",
+          "lxx_greek": "LXX Ps 93:11 / MT Ps 94:11: κύριος γινώσκει τοὺς διαλογισμοὺς τῶν ἀνθρώπων ὅτι εἰσὶν μάταιοι (“The Lord knows the thoughts of men, that they are vain” — verbatim LXX quote!)",
+          "nt_key": "Psalm 94:11; Psalm 94:3; Psalm 94:14; Romans 11:1–2; Romans 11:18, 25",
+          "note": "STOP AND NOTICE THIS SECOND PAULINE LOCK ON PSALM 94 (LXX 93): In Romans 11, Paul pulls Psalm 94:14 (“God has NOT cast off His people”) and Psalm 94:3’s boasting verb to crush Gentile arrogance over Israel—and warns “lest ye should be wise in your own conceits” (Rom 11:25). Here in 1 Corinthians 3, right after warning about losing inheritance in the fire (v. 15), Paul reaches into THE EXACT SAME PSALM (Ps 94:11 / LXX 93:11) to call human “wisdom” vain (μάταιοι) and immediately bans boasting in v. 21!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "1cor3_ps94_inheritance_table"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Therefore let no man glory in men. For all things are yours;",
+      "highlights": [
+        {
+          "phrase": "Therefore let no man glory in men. For all things are yours;",
+          "type": "lxx_bridge",
+          "preview": "μηδεὶς καυχάσθω (“LET NO MAN BOAST”) → Same Greek boasting verb as LXX Psalm 93:3 (καυχήσονται) & Romans 11:18 (μὴ κατακαυχῶ)!",
+          "hebrew": "Ὥστε μηδεὶς καυχάσθω ἐν ἀνθρώποις· πάντα γὰρ ὑμῶν ἐστιν (Lit. “Therefore let no one boast in men; for all things are yours”)",
+          "lxx_greek": "LXX Ps 93:3: καυχήσονται · LXX Jer 9:23: μὴ καυχάσθω ὁ σοφός (“How long shall sinners boast?” / “Let not the wise man boast in his wisdom”)",
+          "nt_key": "Psalm 94:3; Romans 11:18; Jeremiah 9:23–24",
+          "note": "The exact conclusion drawn from Psalm 94:11 (v. 20) is μηδεὶς καυχάσθω—“Let no one BOAST!” Whether in Corinth (partisan pride over teachers) or in Rome (Gentile Christian pride over Israel), Paul wields Psalm 94 (LXX 93) as his master axe against boasting.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "1cor3_ps94_inheritance_table"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "Whether Paul, or Apollos, or Cephas, or the world, or life, or death, or things present, or things to come; all are yours;",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And ye are Christ’s; and Christ is God’s.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "NT Key (Greek New Testament): Look at Paul’s twin deployment of LXX Psalm 93 (MT 94) across two epistles—(1) here in 1 Cor 3:20 he quotes LXX Ps 93:11 verbatim (“The Lord knoweth the thoughts of the wise, that they are vain”) right after warning about losing reward/inheritance (v. 15) and right before banning boasting (καυχάσθω, v. 21 ← LXX Ps 93:3); and (2) in Romans 11:1–2 & 11:18 he deploys the exact same Psalm (vv. 3, 14) to stop Gentile believers from boasting over broken Jewish branches!",
+  "exhibits": [
+    {
+      "id": "1cor3_ps94_inheritance_table",
+      "type": "table",
+      "title": "Paul’s Twin Psalm 94 (LXX 93) Strikes: 1 Corinthians 3 & Romans 11",
+      "subtitle": "How Paul uses the exact same Septuagint psalm in both Corinth and Rome to strip away Christian boasting and warn of lost inheritance.",
+      "verses": [
+        11,
+        13,
+        15,
+        20,
+        21
+      ],
+      "columns": [
+        "Psalm 94 (LXX 93) Source",
+        "1 Corinthians 3 Deployment",
+        "Romans 11 Deployment"
+      ],
+      "rows": [
+        [
+          "v. 3 — Sinners boast (καυχήσονται)",
+          "v. 21 — “Let no man glory/boast (καυχάσθω) in men!”",
+          "v. 18 — “Boast not (μὴ κατακαυχῶ) against the branches!”"
+        ],
+        [
+          "vv. 10–11 — Chastening Gentiles; thoughts of men are vain",
+          "v. 20 — Verbatim LXX Ps 93:11 quote (“thoughts of the wise... vain”)",
+          "v. 25 — “Lest ye should be wise in your own conceits”"
+        ],
+        [
+          "v. 14 — God will NOT cast off His people/inheritance",
+          "vv. 14–15 — Faithful work wins reward; wood/hay/stubble suffers loss “as by fire”",
+          "vv. 1–2, 22 — Israel NOT cast off; boasting Gentile branches risk being cut off!"
+        ]
+      ]
+    }
+  ]
+}

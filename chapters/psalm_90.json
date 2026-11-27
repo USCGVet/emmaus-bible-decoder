@@ -1,0 +1,173 @@
+{
+  "book": "Psalm",
+  "chapter": 90,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Moses’ prayer contrasting mortal frailty under Adam’s curse with God’s eternal time-scale—supplying the foundational ‘1,000 years = 1 day’ conversion key (v. 4 → 2 Pet 3:8) that pairs with Hosea 6:2 and Jeremiah 28:3 to frame the 2,000-year macro-gap before the morning of restoration.",
+  "anchors": [
+    "nested_clocks",
+    "jeremiah_28_blueprint",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Prayer of Moses the man of God. Lord, thou hast been our refuge in all generations.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Before the mountains existed, and [before] the earth and the world were formed, even from age to age, Thou art.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Turn not man back to [his] low place, whereas thou saidst, Return, ye sons of men?",
+      "highlights": [
+        {
+          "phrase": "Turn not man back to [his] low place, whereas thou saidst, Return, ye sons of men?",
+          "type": "legal_covenant",
+          "preview": "Return to dust (Gen 3:19) → Sets the mortality baseline under Adam’s broken covenant (Hos 6:7; Rom 5:14)",
+          "hebrew": "תָּשֵׁב אֱנוֹשׁ עַד־דַּכָּא וַתֹּאמֶר שׁוּבוּ בְנֵי־אָדָם (shuvu benei-Adam — “You turn man back to dust, and say, ‘Return, O children of Adam’”)",
+          "lxx_greek": "μὴ ἀποστρέψῃς ἄνθρωπον εἰς ταπείνωσιν, καὶ εἶπας Ἐπιστρέψατε, υἱοὶ τῶν ἀνθρώπων (“Turn not man back to humiliation; yet You said, ‘Return, O sons of men’”)",
+          "nt_key": "Romans 5:14; Hosea 6:7; 1 Corinthians 15:22",
+          "note": "Moses invokes the Edenic sentence upon ‘sons of Adam’ (benei-Adam, Gen 3:19)—framing why human lifespans are measured in brief decades (v. 10) until the One who holds the keys of death reverses the curse (Deut 32:39; Isa 26:19).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "low place",
+          "greek": "ταπείνωσιν",
+          "tag": "LXX ⇄ MT",
+          "tip": "Greek tapeinōsis ('humiliation / low estate'); MT reads dakka ('dust / crushing')."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "For a thousand years in thy sight are as the yesterday which is past, and as a watch in the night.",
+      "highlights": [
+        {
+          "phrase": "For a thousand years in thy sight are as the yesterday which is past, and as a watch in the night.",
+          "type": "second_temple",
+          "preview": "χίλια ἔτη … ὡς ἡ ἡμέρα → Lifted in 2 Peter 3:8 & Jubilees 4:30; core conversion key of the 2,000-year macro-gap",
+          "hebrew": "כִּי אֶלֶף שָׁנִים בְּעֵינֶיךָ כְּיוֹם אֶתְמוֹל כִּי יַעֲבֹר (elef shanim — “For a thousand years in Your sight are like yesterday when it is past”)",
+          "lxx_greek": "ὅτι χίλια ἔτη ἐν ὀφθαλμοῖς σου ὡς ἡ ἡμέρα ἡ ἐχθές, ἥτις διῆλθεν (chilia etē — “For a thousand years in Your eyes are as yesterday, which has passed”)",
+          "second_temple_bridge": "Jubilees 4:30 (‘One thousand years are as one day in the testimony of the heavens’—explaining how Adam died ‘in the day’ he ate); 2 Enoch 33:1–2",
+          "nt_key": "2 Peter 3:8; Hosea 6:2; Jeremiah 28:3",
+          "note": "Peter lifts this exact verse in 2 Peter 3:8 right while answering scoffers who mock the ‘delay’ of Christ’s Second Coming—proving the apparent delay runs on divine millennial days. Paired with Hosea 6:2 (‘after two days… on the third day’) and Jeremiah 28:3 (‘two years of days’), it anchors the working 2,000-year macro-gap.",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Years shall be vanity to them: let the morning pass away as grass.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "In the morning let it flower, and pass away: in the evening let it droop, let it be withered and dried up.",
+      "highlights": [
+        {
+          "phrase": "In the morning let it flower, and pass away: in the evening let it droop, let it be withered and dried up.",
+          "type": "lxx_bridge",
+          "preview": "Mortal grass withering by evening → Echoed in James 1:10–11 & 1 Peter 1:24 against God’s abiding Word",
+          "hebrew": "בַּבֹּקֶר יָצִיץ וְחָלָף לָעֶרֶב יְמוֹלֵל וְיָבֵשׁ (“In the morning it flourishes and is renewed; in the evening it fades and withers”)",
+          "lxx_greek": "τὸ πρωὶ ἀνθήσαι καὶ παρέλθοι, τὸ ἑσπέρας ἀποπέσοι, σκληρυνθείη καὶ ξηρανθείη (“In the morning let it bloom and pass away; in the evening let it fall, grow hard, and wither”)",
+          "nt_key": "1 Peter 1:24; James 1:10–11; Isaiah 40:6–8",
+          "note": "Moses contrasts fleeting human generations—sprouting like grass at dawn and dry by nightfall—with the eternal God of vv. 1–2. Peter and James reuse this exact grass-withering motif to redirect believers from fragile earthly kingdoms toward the indestructible Word.",
+          "confidence": "strong_echo",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "For we have perished in thine anger, and in thy wrath we have been troubled.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Thou hast set our transgressions before thee: our age is in the light of thy countenance.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For all our days are gone, and we have passed away in thy wrath: our years have spun out their tale as a spider.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "[As for] the days of our years, in them are seventy years; and if [men should be] in strength, eighty years: and the greater part of them would be labour and trouble; for weakness overtakes us, and we shall be chastened.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Who knows the power of thy wrath?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and [who knows how] to number [his days] because of the fear of thy wrath? So manifest thy right hand, and those that are instructed in wisdom in the heart.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Return, O Lord, how long? and be intreated concerning thy servants.",
+      "highlights": [
+        {
+          "phrase": "Return, O Lord, how long? and be intreated concerning thy servants.",
+          "type": "lxx_bridge",
+          "preview": "ἕως πότε · παρακλήθητι ἐπὶ τοῖς δούλοις σου → Mirrors Moses’ own Deut 32:36 & the martyrs’ ‘How long?’ (Rev 6:10)",
+          "hebrew": "שׁוּבָה יְהוָה עַד־מָתָי וְהִנָּחֵם עַל־עֲבָדֶיךָ (ad-matai — “Return, O YHWH! How long? And have compassion on Your servants”)",
+          "lxx_greek": "ἐπίστρεψον, κύριε· ἕως πότε; καὶ παρακλήθητι ἐπὶ τοῖς δούλοις σου (heōs pote — “Return, O Lord—how long? And be entreated concerning Your servants”)",
+          "nt_key": "Revelation 6:10 (ἕως πότε); Deuteronomy 32:36; Psalm 102:13",
+          "note": "Notice Moses’ identical lexical fingerprint across both Deuteronomy 32:36 and Psalm 90:13: ‘have compassion on your servants’ (Hebrew nacham / LXX παρακαλέω). Paired with the urgent cry ‘Return, Lord—how long (ἕως πότε)?’, it anticipates the slain martyrs beneath the heavenly altar crying ‘How long?’ in Revelation 6:10.",
+          "confidence": "locked",
+          "clock": "macro_2000",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "We have been satisfied in the morning with thy mercy; and we did exult and rejoice:",
+      "highlights": [
+        {
+          "phrase": "We have been satisfied in the morning with thy mercy",
+          "type": "typology_clock",
+          "preview": "Morning of mercy (τὸ πρωὶ τοῦ ἐλέους) → Third-day resurrection dawn ending the long night of wrath (Hos 6:2–3)",
+          "hebrew": "שַׂבְּעֵנוּ בַבֹּקֶר חַסְדֶּךָ (ba-boqer chasdekha — “Satisfy us in the morning with Your steadfast love”)",
+          "lxx_greek": "ἐνεπλήσθημεν τὸ πρωὶ τοῦ ἐλέους σου (to prōi tou eleous sou — “We have been filled in the morning with Your mercy”)",
+          "nt_key": "Hosea 6:2; Hosea 6:3; Romans 9:23",
+          "note": "In v. 4 a thousand years is ‘a watch in the night’; here Moses prays for the ‘morning’ of chesed / ἔλεος (mercy) to break—the exact prophetic dawn imagery of Hosea 6:2–3 (‘after two days… as surely as the dawn He will appear’).",
+          "confidence": "strong_echo",
+          "clock": "macro_2000",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "let us rejoice in all our days, in return for the days wherein thou didst afflict us, the years wherein we saw evil.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And look upon thy servants, and upon thy works; and guide their children.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And let the brightness of the Lord our God be upon us: and do thou direct for us the works of our hands.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 89,
+  "lxx_structural_note": "Because the Septuagint merges MT Psalms 9–10 into one psalm, MT Psalm 90 is numbered LXX Psalm 89. Attributed to Moses (‘the man of God’), it directly echoes Moses’ covenant vocabulary from Deuteronomy 32—especially v. 13’s cry for compassion (παρακλήθητι ἐπὶ τοῖς δούλοις σου)."
+}

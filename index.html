@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="vigil">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMMAUS — Bible Decoder</title>
+  <meta name="description" content="Text-driven Bible study codex comparing Masoretic Hebrew (MT), Brenton’s Septuagint (LXX), Second Temple witnesses, and Apostolic New Testament keys." />
+  <meta property="og:title" content="EMMAUS — Bible Decoder" />
+  <meta property="og:description" content="Verse-by-verse Old & New Testament study codex tracing Hebrew (MT), Septuagint (LXX), Second Temple witnesses, and Apostolic keys under the 80% Rule and the Joseph Christian Charter." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://uscgvet.github.io/emmaus-bible-decoder/" />
+  <meta name="twitter:card" content="summary" />
+
+  <!-- Curated Scholarly Typography: Display, Scripture, RTL Hebrew, Polytonic Greek, UI, Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css?v=7" />
+</head>
+<body>
+  <!-- TOP COMMAND BAR -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div id="brandAboutBtn" class="brand" role="button" tabindex="0" title="About EMMAUS — Study Method & Translations">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <rect x="14" y="2.5" width="16.26" height="16.26" rx="1.5" transform="rotate(45 14 2.5)" stroke="currentColor" stroke-width="1.35" stroke-opacity="0.85"/>
+            <circle cx="14" cy="14" r="4.4" stroke="currentColor" stroke-width="1.35"/>
+            <circle cx="14" cy="14" r="1.4" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Emmaus</span>
+          <span class="brand-sub">LXX · Bible Decoder</span>
+        </div>
+      </div>
+
+      <span class="divider-v" aria-hidden="true"></span>
+
+      <div class="history-nav" role="group" aria-label="Study trail navigation">
+        <button id="navBackBtn" class="history-btn" title="Go back in study trail (Backspace)" disabled aria-label="Back">←</button>
+        <button id="navForwardBtn" class="history-btn" title="Go forward in study trail" disabled aria-label="Forward">→</button>
+      </div>
+
+      <div class="chapter-picker">
+        <select id="chapterSelect" class="chapter-select" aria-label="Select Chapter"></select>
+      </div>
+
+      <button id="openCanonBtn" class="btn-ghost" title="Open 66-Book OT + NT Canon Navigator (Shortcut: C)">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        <span id="canonBadgeText">Canon</span>
+      </button>
+
+      <button id="openImportBtn" class="btn-ghost" title="Load a custom chapter JSON file matching lens.md">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="17 8 12 3 7 8"/>
+          <line x1="12" y1="3" x2="12" y2="15"/>
+        </svg>
+        <span>Load JSON</span>
+      </button>
+    </div>
+
+    <div class="topbar-center">
+      <div class="lens-switch" role="group" aria-label="Reading Lens Mode">
+        <button class="lens-btn" data-mode="veiled" title="Pure Scripture with highlights concealed (Shortcut: 1)">
+          <span class="lens-dot"></span>
+          <span>Veiled</span>
+        </button>
+        <button class="lens-btn active" data-mode="decoded" title="Reveal decoded signals inline (Shortcut: 2)">
+          <span class="lens-dot"></span>
+          <span>Decoded</span>
+        </button>
+        <button class="lens-btn" data-mode="xray" title="Dim surrounding prose to spotlight the concealed structure (Shortcut: 3)">
+          <span class="lens-dot"></span>
+          <span>X-Ray</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="scale-control" role="group" aria-label="Text size">
+        <button id="scaleDownBtn" class="scale-btn" title="Decrease text size (Shortcut: -)">A−</button>
+        <button id="scaleResetBtn" class="scale-readout" title="Reset text size to 100% (Shortcut: 0)">100%</button>
+        <button id="scaleUpBtn" class="scale-btn" title="Increase text size (Shortcut: +)">A+</button>
+      </div>
+      <div class="bookmark-menu-wrap">
+        <button id="bookmarksBtn" class="btn-ghost" title="Pinned Decoder Bookmarks (Shortcut: B)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span id="bookmarksCount" class="bm-count">0</span>
+        </button>
+        <div id="bookmarksPopover" class="bookmarks-popover" hidden></div>
+      </div>
+      <button id="themeToggleBtn" class="btn-ghost" title="Switch between Vigil Dark and Archival Parchment (Shortcut: T)">
+        <span id="themeIcon" aria-hidden="true">☀</span>
+        <span id="themeLabel">Parchment</span>
+      </button>
+      <button id="aboutBtn" class="btn-ghost btn-charter" title="About EMMAUS & The Joseph Christian Charter (#about)">About · Charter</button>
+      <button id="shortcutsBtn" class="btn-ghost btn-icon" title="Keyboard shortcuts (?)">?</button>
+    </div>
+  </header>
+
+  <!-- STUDY BREADCRUMB TRAIL BAR (Appears automatically once you navigate across verses/chapters) -->
+  <nav id="trailBar" class="trail-bar" aria-label="Study breadcrumb trail" hidden>
+    <div class="trail-inner">
+      <span class="trail-label">Trail</span>
+      <div id="trailCrumbs" class="trail-crumbs"></div>
+    </div>
+    <button id="clearTrailBtn" class="trail-clear-btn" title="Clear study trail">Clear</button>
+  </nav>
+
+  <!-- MAIN TWO-COLUMN CODEX WORKSPACE -->
+  <main id="workspace" class="workspace mode-decoded">
+    <!-- LEFT: ILLUMINATED SCRIPTURE CODEX -->
+    <section class="codex-pane" aria-label="Old Testament Chapter">
+      <article class="codex-sheet">
+        <header class="chapter-masthead">
+          <div class="masthead-kicker">
+            <span id="metaTranslation">LXX (Brenton)</span>
+            <span>·</span>
+            <span id="metaMapping" class="mapping-pill">MT 28 ⇄ LXX 35</span>
+          </div>
+
+          <div class="masthead-row">
+            <h1 id="chapterTitle" class="chapter-title">Loading…</h1>
+            <div id="densityBadge" class="density-badge"></div>
+          </div>
+
+          <p id="chapterSummary" class="chapter-summary"></p>
+          <div id="lxxNoteBar" class="lxx-note-bar" hidden></div>
+        </header>
+
+        <!-- Category Filter Chips -->
+        <div id="filterStrip" class="filter-strip" role="toolbar" aria-label="Filter highlight categories"></div>
+
+        <!-- Verses Container -->
+        <div id="versesList" class="verses-list"></div>
+
+        <!-- Underline Legend -->
+        <footer class="codex-legend">
+          <div class="legend-group">
+            <span class="legend-item"><span class="line-sample"></span> Locked</span>
+            <span class="legend-item"><span class="line-sample dashed"></span> Echo</span>
+            <span class="legend-item"><span class="line-sample dotted"></span> Open</span>
+            <span class="legend-item"><span class="gloss-sample">1</span> LXX Note</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <button type="button" class="footer-charter-link" data-open-about="1">Read the Joseph Christian Charter →</button>
+            <span style="font-family:var(--font-mono);font-size:10.5px;">Hover/click <sup>1</sup> for Greek nuance · J / K to step</span>
+          </div>
+        </footer>
+      </article>
+    </section>
+
+    <!-- RIGHT: STICKY DECODER INSTRUMENT -->
+    <aside class="inspector-pane" aria-label="Bible Decoder Inspector">
+      <nav class="inspector-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="decoder" role="tab" aria-selected="true">Decoder</button>
+        <button class="tab-btn" data-tab="notes" role="tab" aria-selected="false">
+          <span>My Notes</span>
+          <span id="notesCount" class="tab-count" hidden>0</span>
+        </button>
+        <button class="tab-btn" data-tab="blueprint" role="tab" aria-selected="false">Blueprint</button>
+        <button id="exhibitsTabBtn" class="tab-btn" data-tab="exhibits" role="tab" aria-selected="false" hidden>
+          <span>Exhibits</span>
+          <span id="exhibitsCount" class="tab-count">0</span>
+        </button>
+        <button class="tab-btn" data-tab="clocks" role="tab" aria-selected="false">Clocks</button>
+      </nav>
+
+      <div id="inspectorBody" class="inspector-body"></div>
+
+      <footer class="inspector-footer">
+        <button id="prevSignalBtn" class="step-btn" title="Previous signal (K or Left Arrow)">← Prev</button>
+        <span id="stepCounter" class="step-counter">0 / 0</span>
+        <button id="nextSignalBtn" class="step-btn" title="Next signal (J or Right Arrow)">Next →</button>
+      </footer>
+    </aside>
+  </main>
+
+  <!-- FLOATING MICRO-DECODER HOVER TOOLTIP -->
+  <div id="microTooltip" class="micro-tooltip" role="tooltip" aria-hidden="true">
+    <div class="tooltip-meta">
+      <span id="tooltipType" class="tooltip-type"></span>
+      <span id="tooltipConf"></span>
+    </div>
+    <div id="tooltipBody" class="tooltip-body"></div>
+    <div class="tooltip-hint">Click to trace MT → LXX → NT</div>
+  </div>
+
+  <!-- FLOATING LXX WORD GLOSS POPOVER (ISV-Style Hover / Click-to-Pin) -->
+  <div id="glossPopover" class="gloss-popover" role="dialog" aria-label="LXX word nuance" aria-hidden="true">
+    <div class="gloss-pop-head">
+      <div class="gloss-pop-meta">
+        <span id="glossPopTag" class="gloss-pop-tag"></span>
+        <span id="glossPopGreek" class="gloss-pop-greek"></span>
+      </div>
+      <button id="glossPopClose" class="gloss-pop-close" type="button" aria-label="Close word note" title="Close (Esc)">✕</button>
+    </div>
+    <div id="glossPopPhrase" class="gloss-pop-phrase"></div>
+    <div id="glossPopTip" class="gloss-pop-tip"></div>
+    <div id="glossPopHint" class="gloss-pop-hint">Click number to pin</div>
+  </div>
+
+  <!-- 66-BOOK CANON NAVIGATOR MODAL (OT + NT · 1,189 Chapters) -->
+  <div id="canonModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card canon-card" role="dialog" aria-modal="true" aria-labelledby="canonModalTitle">
+      <div class="modal-head lightbox-head">
+        <div>
+          <div class="section-kicker" style="margin-bottom:4px;">EMMAUS Full Bible Codex · 66 Books</div>
+          <h2 id="canonModalTitle" class="modal-title">Old &amp; New Testament Canon</h2>
+          <div id="canonProgressLine" class="canon-progress-line"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <div class="lens-switch" role="group" aria-label="Canon filter">
+            <button class="lens-btn active" data-canon-filter="decoded">Decoded</button>
+            <button class="lens-btn" data-canon-filter="OT">All OT (39)</button>
+            <button class="lens-btn" data-canon-filter="NT">All NT (27)</button>
+          </div>
+          <button id="closeCanonBtn" class="btn-ghost btn-icon" aria-label="Close canon map">✕</button>
+        </div>
+      </div>
+      <div id="canonBody" class="lightbox-body canon-body"></div>
+    </div>
+  </div>
+
+  <!-- EXPANDABLE STUDY EXHIBIT LIGHTBOX MODAL -->
+  <div id="exhibitLightbox" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card lightbox-card" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <div class="modal-head lightbox-head">
+        <div>
+          <div id="lightboxKicker" class="section-kicker" style="margin-bottom:4px;">Study Exhibit</div>
+          <h2 id="lightboxTitle" class="modal-title"></h2>
+          <p id="lightboxSubtitle" class="lightbox-subtitle"></p>
+        </div>
+        <button id="closeLightboxBtn" class="btn-ghost btn-icon" aria-label="Close exhibit">✕</button>
+      </div>
+      <div id="lightboxBody" class="lightbox-body"></div>
+      <div id="lightboxFooter" class="lightbox-footer"></div>
+    </div>
+  </div>
+
+  <!-- IMPORT CUSTOM CHAPTER JSON MODAL -->
+  <div id="importModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="importModalTitle">
+      <div class="modal-head">
+        <h2 id="importModalTitle" class="modal-title">Load Chapter JSON</h2>
+        <button id="closeImportBtn" class="btn-ghost btn-icon" aria-label="Close">✕</button>
+      </div>
+
+      <div id="dropzone" class="dropzone" tabindex="0">
+        <strong>Drop a chapter <code>.json</code> file here</strong>
+        <p>Follows the <code>lens.md</code> schema (<code>/chapters/&lt;book&gt;_&lt;chapter&gt;.json</code>) — or click to browse</p>
+        <input id="fileInput" type="file" accept=".json,application/json" hidden />
+      </div>
+
+      <label for="jsonTextarea" class="section-kicker" style="display:block;">Or paste raw JSON directly:</label>
+      <textarea id="jsonTextarea" class="json-textarea" placeholder='{"book":"Jeremiah","chapter":28,...}'></textarea>
+      <div id="importStatus" class="status-msg"></div>
+
+      <div class="modal-actions">
+        <button id="cancelImportBtn" class="btn-ghost">Cancel</button>
+        <button id="loadPastedBtn" class="btn-primary">Decode Chapter</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT EMMAUS MODAL (Joseph Christian Charter, Luke 24 Magnifying Glass & Translations) -->
+  <div id="aboutModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card about-card" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+      <div class="modal-head">
+        <div>
+          <div class="section-kicker" style="margin-bottom:4px;">Position Statement · Study Method &amp; Reader’s Guide</div>
+          <h2 id="aboutTitle" class="modal-title">About EMMAUS</h2>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button id="copyCharterLinkBtn" class="btn-ghost" type="button" title="Copy direct shareable #about link to this Charter">Copy Link</button>
+          <button id="closeAboutBtn" class="btn-ghost btn-icon" aria-label="Close about">✕</button>
+        </div>
+      </div>
+      <div class="about-body">
+        <section class="charter-hero">
+          <div class="charter-kicker">Foundation &amp; Immovable Position</div>
+          <h3 class="charter-title">The “Joseph Christian” Charter</h3>
+          <p class="charter-prose">
+            This entire study codex stands on one fixed, non-negotiable biblical posture — the <strong>Joseph Christian</strong> stance drawn from <strong>Genesis 45</strong>, <strong>Psalm 94 (LXX 93)</strong>, <strong>Zechariah 12–13</strong>, and <strong>Romans 11</strong>. It deliberately rejects <em>both</em> modern distortions:
+          </p>
+          <ul class="charter-pillars">
+            <li>
+              <strong>1. Honest about the Gospel:</strong> Unbelieving Israel is not saved apart from Jesus Christ (<em>“As concerning the gospel, they are enemies for your sakes,”</em> <strong>Romans 11:28a</strong>), and secular political Zionism is not confused with the Messiah’s Kingdom.
+            </li>
+            <li>
+              <strong>2. Uncompromising against Replacement Theology &amp; Jew-Hatred:</strong> God has <em>never</em> cast off His covenanted people (<strong>Psalm 94:14</strong>; <strong>Jeremiah 31:35–37</strong>; <strong>Romans 11:1–2</strong>). Paul aimed <strong>Psalm 94 (LXX 93)</strong> straight at Gentile believers in Rome as a divine restraining order — warning that boasting over broken Jewish branches puts Christians on the wrong side of God’s courtroom (<strong>Romans 11:18–22</strong>; <strong>Zechariah 1:15</strong>; <strong>Isaiah 47:6</strong>).
+            </li>
+            <li>
+              <strong>3. The Posture of Joseph (Genesis 45 · Numbers 23–24 · Nehemiah 13:1–2):</strong> Like Joseph weeping on the shoulders of the brothers who betrayed him — <em>“God meant it unto good”</em> (<strong>Gen 45:5–15</strong>) — a Joseph Christian refuses to curse Israel (<strong>Num 23–24</strong>), meets scattered Judah with <strong>bread and water</strong> in her diaspora (<strong>Neh 13:1–2</strong>; <strong>Rom 11:28b–29</strong>), and waits faithfully for the day the veil lifts, Judah looks upon <strong>the One they pierced</strong> (<strong>Zechariah 12:10</strong>), and the natural branches are regrafted into their own Olive Tree (<strong>Romans 11:23–26</strong>).
+            </li>
+          </ul>
+          <div class="charter-anchors">
+            <span class="charter-anchors-label">Key Anchor Chapters:</span>
+            <button type="button" class="meta-pill-btn charter-jump-btn" data-about-jump="romans_11:1">Romans 11 ↗</button>
+            <button type="button" class="meta-pill-btn charter-jump-btn" data-about-jump="psalm_94:3">Psalm 94 (LXX 93) ↗</button>
+            <button type="button" class="meta-pill-btn charter-jump-btn" data-about-jump="genesis_45:5">Genesis 45 ↗</button>
+            <button type="button" class="meta-pill-btn charter-jump-btn" data-about-jump="jeremiah_31:35">Jeremiah 31 (LXX 38) ↗</button>
+            <button type="button" class="meta-pill-btn charter-jump-btn" data-about-jump="zechariah_1:15">Zechariah 1:15 ↗</button>
+            <button type="button" class="meta-pill-btn charter-jump-btn" data-about-jump="zechariah_12:10">Zechariah 12:10 ↗</button>
+          </div>
+        </section>
+
+        <p class="about-lead">
+          <strong>Why “EMMAUS”?</strong> Think of this site as personal Bible study notes viewed through a <strong>“Luke 24 magnifying glass”</strong> — named after the road to Emmaus (<em>Luke 24:27, 44</em>), where the risen Jesus began with Moses, the Prophets, and the Psalms to reveal Himself across the entire Old Testament.
+        </p>
+        <div class="about-grid">
+          <div class="about-block">
+            <div class="section-kicker">Translations Used</div>
+            <p><strong>Old Testament:</strong> Sir Lancelot Brenton’s English Septuagint (<code>LXX</code>), the Greek Old Testament widely quoted by Jesus and the Apostles. Hover or click any numbered green badge (<sup>1</sup>) for concise Greek-vs.-Hebrew nuances.</p>
+            <p><strong>New Testament:</strong> King James Version (<code>KJV</code>), paired with New Testament Greek (<code>GNT</code>) and its underlying OT / LXX sources.</p>
+          </div>
+          <div class="about-block">
+            <div class="section-kicker">Four Highlight Signals</div>
+            <ul class="about-list">
+              <li><span class="swatch-dot" style="background:var(--accent-gold);"></span><span><strong>LXX Bridge (α):</strong> Septuagint Greek lifted directly by NT authors.</span></li>
+              <li><span class="swatch-dot" style="background:var(--accent-blue);"></span><span><strong>Legal / Covenant (§):</strong> Covenant oaths, citizenship (<em>politeia</em>), and probate mechanics.</span></li>
+              <li><span class="swatch-dot" style="background:var(--accent-purple);"></span><span><strong>Second Temple (✦):</strong> Intertestamental context bridging Malachi to Matthew.</span></li>
+              <li><span class="swatch-dot" style="background:var(--accent-emerald);"></span><span><strong>Typology &amp; Clock (◷):</strong> Shadows, Temple patterns, and prophetic timelines.</span></li>
+            </ul>
+          </div>
+          <div class="about-block">
+            <div class="section-kicker">Intellectual Honesty (The 80% Rule)</div>
+            <p>Underline style shows epistemic weight: <strong>solid</strong> = locked verbatim text, <strong>dashed</strong> = strong thematic echo, <strong>dotted</strong> = open study hypothesis.</p>
+          </div>
+          <div class="about-block">
+            <div class="section-kicker">My Notes &amp; Study Synthesis</div>
+            <p>The <strong>My Notes</strong> tab houses years of personal Scripture study notes alongside cross-scroll LXX synthesis cards and 4-color verse highlights.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KEYBOARD SHORTCUTS MODAL -->
+  <div id="shortcutsModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="shortcutsTitle" style="max-width:420px;">
+      <div class="modal-head">
+        <h2 id="shortcutsTitle" class="modal-title">Codex Shortcuts</h2>
+        <button id="closeShortcutsBtn" class="btn-ghost btn-icon" aria-label="Close">✕</button>
+      </div>
+      <div class="kbd-grid">
+        <span>Next decoded signal</span><span><kbd>J</kbd> / <kbd>→</kbd></span>
+        <span>Previous decoded signal</span><span><kbd>K</kbd> / <kbd>←</kbd></span>
+        <span>Veiled mode (pure text)</span><span><kbd>1</kbd></span>
+        <span>Decoded mode (Emmaus Lens)</span><span><kbd>2</kbd></span>
+        <span>X-Ray mode (dim prose)</span><span><kbd>3</kbd></span>
+        <span>Increase / decrease text size</span><span><kbd>+</kbd> / <kbd>-</kbd></span>
+        <span>Reset text size to 100%</span><span><kbd>0</kbd></span>
+        <span>Toggle Decoder bookmark</span><span><kbd>B</kbd></span>
+        <span>Open 66-Book Canon map</span><span><kbd>C</kbd></span>
+        <span>Go back in jump trail</span><span><kbd>Backspace</kbd></span>
+        <span>Toggle Vigil / Parchment theme</span><span><kbd>T</kbd></span>
+        <span>Close modals / tooltips</span><span><kbd>Esc</kbd></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+{
+  "book": "Genesis",
+  "chapter": 4,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Two Bloodlines & Landmark LXX Divergences: Abel’s accepted gifts (δῶρα → Heb 11:4), LXX v. 7’s dramatic priestly reading (“did not rightly divide”), LXX v. 8 restoring Cain’s missing words dropped from MT (“Let us go out into the field”), Abel’s blood crying from the earth (Heb 12:24), and Jesus flipping LXX v. 24’s exact vengeance phrase (ἑβδομηκοντάκις ἑπτά) into unlimited forgiveness (Matt 18:22).",
+  "anchors": [
+    "hebrews_9_trigger",
+    "nested_clocks",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And Adam knew Eve his wife, and she conceived and brought forth Cain and said, I have gained a man through God.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And she again bore his brother Abel. And Abel was a keeper of sheep, but Cain was a tiller of the ground.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And it was so after some time that Cain brought of the fruits of the earth a sacrifice to the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Abel also brought of the firstborn of his sheep and of his fatlings, and God looked upon Abel and his gifts,",
+      "highlights": [
+        {
+          "phrase": "And Abel also brought of the firstborn of his sheep and of his fatlings, and God looked upon Abel and his gifts,",
+          "type": "lxx_bridge",
+          "preview": "ἐπὶ τοῖς δώροις αὐτοῦ → Exact LXX phrase quoted verbatim in Hebrews 11:4 explaining Abel’s faith-offering",
+          "hebrew": "מִבְּכֹרוֹת צֹאנוֹ וּמֵחֶלְבֵהֶן וַיִּשַׁע יְהוָה אֶל־הֶבֶל וְאֶל־מִנְחָתוֹ (minchato — “of the firstborn of his flock and of their fat portions; and YHWH had regard for Abel and for his offering”)",
+          "lxx_greek": "καὶ ἐπεῖδεν ὁ θεὸς ἐπὶ Αβελ καὶ ἐπὶ τοῖς δώροις αὐτοῦ (epi tois dōrois autou — “And God looked upon Abel and upon his gifts”)",
+          "nt_key": "Hebrews 11:4; 1 John 3:12; Exodus 13:2; Leviticus 3:16",
+          "note": "Whereas Cain brought mere produce without distinction (v. 3), Abel deliberately brought the firstborn (בְּכֹרוֹת) and the fat portions (חֵלֶב)—anticipating the Torah’s firstborn and fat statutes (Ex 13:2; Lev 3:16). Notice the LXX verbal lock: Hebrew calls Abel’s tribute מִנְחָה (minchah), while LXX uses δῶρα (“gifts”, ἐπὶ τοῖς δώροις αὐτοῦ). Hebrews 11:4 quotes that exact LXX phrase verbatim—“God commending him by accepting his gifts (ἐπὶ τοῖς δώροις αὐτοῦ)”—confirming Abel’s superior sacrifice flowed from covenant faith.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen4_mt_lxx_cain_table"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "but Cain and his sacrifices he regarded not, and Cain was exceedingly sorrowful and his countenance fell.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the Lord God said to Cain, Why art thou become very sorrowful and why is thy countenance fallen?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Hast thou not sinned if thou hast brought it rightly, but not rightly divided it? be still, to thee shall be his submission, and thou shalt rule over him.",
+      "highlights": [
+        {
+          "phrase": "Hast thou not sinned if thou hast brought it rightly, but not rightly divided it? be still, to thee shall be his submission, and thou shalt rule over him.",
+          "type": "lxx_bridge",
+          "preview": "Major MT vs. LXX Delta → MT “sin crouches at the door” vs. LXX “if you offered rightly, yet did NOT rightly divide (ὀρθῶς διέλῃς), you sinned”",
+          "hebrew": "הֲלוֹא אִם־תֵּיטִיב שְׂאֵת וְאִם לֹא תֵיטִיב לַפֶּתַח חַטָּאת רֹבֵץ (la-petach chattat rovets — “If you do well, will you not be accepted? And if you do not do well, sin is crouching at the door”)",
+          "lxx_greek": "οὐκ, ἐὰν ὀρθῶς προσενέγκῃς, ὀρθῶς δὲ μὴ διέλῃς, ἥμαρτες; ἡσύχασον· πρὸς σὲ ἡ ἀποστροφὴ αὐτοῦ, καὶ σὺ ἄρξεις αὐτοῦ (“Have you not sinned if you have brought it rightly, but not rightly divided it? Be still; to you shall be his return, and you shall rule over him”)",
+          "second_temple_bridge": "Philo (On the Sacrifices of Cain and Abel 52–88) and early Christian writers expound LXX Gen 4:7 as a liturgical flaw in priestly division of the sacrifice.",
+          "nt_key": "Hebrews 11:4; 2 Timothy 2:15 (ὀρθοτομοῦντα); 1 Peter 5:8; 1 John 3:12",
+          "note": "One of the sharpest MT vs. LXX divergences in Genesis: MT Hebrew is famously compact—either “sin crouches like a predator at the door” or “a sin-offering (חַטָּאת can mean both sin and sin-offering!) lies ready at the doorway.” By contrast, the ~200 BC LXX translated a slightly different Hebrew consonantal reading (taking לַפֶּתַח as dividing/apportioning): “If you offered rightly, yet did NOT rightly divide (ὀρθῶς διέλῃς), have you not sinned? Be still!” Both witnesses reinforce why Cain’s worship failed—an inward disorder of heart and sacrificial fidelity, echoed in Paul’s charge to “rightly divide” (ὀρθοτομοῦντα) the word of truth (2 Tim 2:15).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen4_mt_lxx_cain_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "not rightly divided it",
+          "greek": "μὴ ὀρθῶς διέλῃς",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX traces Cain's sin to improper sacrificial division; MT reads 'sin crouches at the door.'"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And Cain said to Abel his brother, Let us go out into the plain; and it came to pass that when they were in the plain Cain rose up against Abel his brother, and slew him.",
+      "highlights": [
+        {
+          "phrase": "And Cain said to Abel his brother, Let us go out into the plain;",
+          "type": "lxx_bridge",
+          "preview": "Missing in MT, Restored by LXX → Masoretic Hebrew drops Cain’s words completely; LXX Διέλθωμεν εἰς τὸ πεδίον restores the lost line",
+          "hebrew": "וַיֹּאמֶר קַיִן אֶל־הֶבֶל אָחִיו [lacuna in MT] וַיְהִי בִּהְיוֹתָם בַּשָּׂדֶה (“And Cain spoke to Abel his brother [missing words in MT]; and it came to pass when they were in the field”)",
+          "lxx_greek": "Καὶ εἶπεν Καιν πρὸς Αβελ τὸν ἀδελφὸν αὐτοῦ Διέλθωμεν εἰς τὸ πεδίον (Dielthōmen eis to pedion — “And Cain said to Abel his brother, ‘Let us go out into the plain/field’”)",
+          "nt_key": "Matthew 23:35; 1 John 3:12; Jude 11",
+          "note": "Textbook proof of why the Septuagint matters alongside the Masoretic Text: in MT Gen 4:8, the Hebrew literally breaks off in mid-air (“And Cain said to Abel his brother. And when they were in the field...”), missing Cain’s actual speech due to an ancient scribal drop. The ~200 BC LXX—corroborated by the Samaritan Pentateuch, Syriac Peshitta, Targums, and Vulgate—preserves the exact missing words: Διέλθωμεν εἰς τὸ πεδίον (“Let us go out into the field”). Nearly every modern English Bible (WEB, ESV, NIV, NLT) silently relies on the LXX here to complete the sentence!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen4_mt_lxx_cain_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Let us go out into the plain",
+          "greek": "Διέλθωμεν εἰς τὸ πεδίον",
+          "tag": "LXX ⇄ MT",
+          "tip": "Preserved in LXX, Samaritan Pentateuch & Syriac; MT drops Cain's spoken words."
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And the Lord God said to Cain, Where is Abel thy brother? and he said, I know not, am I my brother's keeper?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the Lord said, What hast thou done? the voice of thy brother's blood cries to me out of the ground.",
+      "highlights": [
+        {
+          "phrase": "the voice of thy brother's blood cries to me out of the ground.",
+          "type": "legal_covenant",
+          "preview": "דְּמֵי (plural “bloods”) → Innocent blood files a legal suit from earth, inverted by Christ’s sprinkled blood (Heb 12:24; Rev 6:10)",
+          "hebrew": "קוֹל דְּמֵי אָחִיךָ צֹעֲקִים אֵלַי מִן־הָאֲדָמָה (qol demei achikha — “The voice of your brother’s bloods is crying out to Me from the ground”)",
+          "lxx_greek": "Φωνὴ αἵματος τοῦ ἀδελφοῦ σου βοᾷ πρός με ἐκ τῆς γῆς (Phōnē haimatos ... boa — “The voice of your brother’s blood cries out to Me from the earth”)",
+          "second_temple_bridge": "1 Enoch 22:5–7 pictures Abel’s spirit filing a courtroom accusation from Sheol until Cain’s violent line is judged.",
+          "nt_key": "Hebrews 12:24; Matthew 23:35; Revelation 6:9–10",
+          "note": "Hebrew places blood in the PLURAL—דְּמֵי (“bloods”) with a plural participle (“are crying out”)—signifying violent bloodshed and every unborn generation severed with Abel. This establishes the biblical courtroom principle echoed by the slain martyrs under the altar in Revelation 6:10 (“How long until you avenge our blood?”). Hebrews 12:24 supplies the decisive Anchor B reversal: Abel’s blood cried out from the ground for vengeance, whereas Jesus’ sprinkled blood of the New Covenant (διαθήκη) “speaks a better word than the blood of Abel”—legal pardon and probate justification.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And now thou [art] cursed from the earth which has opened her mouth to receive thy brother's blood from thy hand.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "When thou tillest the earth, then it shall not continue to give its strength to thee: thou shalt be groaning and trembling on the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Cain said to the Lord God, My crime [is] too great for me to be forgiven.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "If thou castest me out this day from the face of the earth, and I shall be hidden from thy presence, and I shall be groaning and trembling upon the earth, then it will be that any one that finds me shall slay me.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the Lord God said to him, Not so, any one that slays Cain shall suffer seven-fold vengeance; and the Lord God set a mark upon Cain that no one that found him might slay him.",
+      "highlights": [
+        {
+          "phrase": "any one that slays Cain shall suffer seven-fold vengeance; and the Lord God set a mark upon Cain",
+          "type": "legal_covenant",
+          "preview": "אוֹת / σημεῖον (“protective sign”) → Not a curse-brand, but legal restraint reserving vengeance solely to Yahweh (Deut 32:35; Rom 12:19)",
+          "hebrew": "שִׁבְעָתַיִם יֻקָּם וַיָּשֶׂם יְהוָה לְקַיִן אוֹת (shiv’atayim yuqqam; ot — “vengeance shall be taken sevenfold; and YHWH put a sign/mark on Cain”)",
+          "lxx_greek": "ἑπτὰ ἐκδικούμενα παραλύσει. καὶ ἔθετο κύριος ὁ θεὸς σημεῖον τῷ Καιν (sēmeion — “he shall pay sevenfold vengeance; and the Lord God set a sign for Cain”)",
+          "nt_key": "Deuteronomy 32:35; Romans 12:19; Matthew 18:21–22",
+          "note": "Contrary to popular folklore, the “mark” of Cain (אוֹת / σημεῖον, “sign”—the exact word used for Day 4 celestial signs and covenant signs) is not a punitive deformity; it is a divine legal injunction forbidding vigilante blood-feuds because ultimate vengeance belongs solely to Yahweh (Deut 32:35; Rom 12:19). Notice also the sevenfold baseline set here, which Cain’s descendant Lamech grotesquely inflates to 77-fold in v. 24.",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "So Cain went forth from the presence of God and dwelt in the land of Nod over against Edem.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Cain knew his wife, and having conceived she bore Enoch; and he built a city; and he named the city after the name of his son, Enoch.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And to Enoch was born Gaidad; and Gaidad begot Maleleel; and Maleleel begot Mathusala; and Mathusala begot Lamech.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Lamech took to himself two wives; the name of the one was Ada, and the name of the second Sella.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Ada bore Jobel; he was the father of those that dwell in tents, feeding cattle.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the name of his brother was Jubal; he it was who invented the psaltery and harp.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Sella also bore Thobel; he was a smith, a manufacturer both of brass and iron; and the sister of Thobel was Noëma.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And Lamech said to his wives, Ada and Sella, Hear my voice, ye wives of Lamech, consider my words, because I have slain a man to my sorrow and a youth to my grief.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Because vengeance has been exacted seven times on Cain's behalf, on Lamech's [it shall be] seventy times seven.",
+      "highlights": [
+        {
+          "phrase": "Because vengeance has been exacted seven times on Cain's behalf, on Lamech's [it shall be] seventy times seven.",
+          "type": "lxx_bridge",
+          "preview": "LXX ἑβδομηκοντάκις ἑπτά (“seventy times seven”) → Exact Greek phrase of Lamech’s blood-boast flipped by Jesus into Kingdom forgiveness (Matt 18:22)",
+          "hebrew": "כִּי שִׁבְעָתַיִם יֻקַּם־קָיִן וְלֶמֶךְ שִׁבְעִים וְשִׁבְעָה (shiv’im ve-shiv’ah — “If Cain is avenged sevenfold, then Lamech seventy-sevenfold”)",
+          "lxx_greek": "ὅτι ἑπτάκις ἐκδεδίκηται ἐκ Καιν, ἐκ δὲ Λαμεχ ἑβδομηκοντάκις ἑπτά (hebdomēkontakis hepta — “Because vengeance has been exacted seven times for Cain, but for Lamech seventy times seven”)",
+          "nt_key": "Matthew 18:22 (οὐ λέγω σοι ἕως ἑπτάκις ἀλλὰ ἕως ἑβδομηκοντάκις ἑπτά)",
+          "note": "One of the most stunning Luke 24 reversals hidden inside the Septuagint: in Matthew 18:21–22, when Peter asks whether to forgive “seven times” (ἑπτάκις), Jesus answers: “not seven times, but seventy times seven (ἑβδομηκοντάκις ἑπτά).” That exact Greek phrase—ἑβδομηκοντάκις ἑπτά—appears in ONLY ONE verse in the entire Greek Old Testament: LXX Genesis 4:24, Lamech’s boast of limitless blood-revenge! Jesus intentionally lifts the exact vocabulary of Cain’s 7th-generation tyrant (contrast Seth’s 7th generation, Enoch!) and turns limitless vengeance upside down into limitless forgiveness.",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "gen4_mt_lxx_cain_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "seventy times seven",
+          "greek": "ἑβδομηκοντάκις ἑπτά",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX multiplies Lamech's vengeance to 490-fold (MT: 77-fold) — the exact phrase Jesus flips into forgiveness (Matt 18:22)."
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And Adam knew Eve his wife, and she conceived and bore a son, and called his name Seth, saying, For God has raised up to me another seed instead of Abel, whom Cain slew.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And Seth had a son, and he called his name Enos: he hoped to call on the name of the Lord God.",
+      "highlights": [
+        {
+          "phrase": "he hoped to call on the name of the Lord God.",
+          "type": "lxx_bridge",
+          "preview": "LXX ἤλπισεν ἐπικαλεῖσθαι τὸ ὄνομα κυρίου → Enosh “hoped to call on the Lord’s name,” launching the apostolic worship formula (Acts 2:21; Rom 10:13)",
+          "hebrew": "אָז הוּחַל לִקְרֹא בְּשֵׁם יְהוָה (az huchal li-qro — “Then men began to call upon the name of YHWH”)",
+          "lxx_greek": "οὗτος ἤλπισεν ἐπικαλεῖσθαι τὸ ὄνομα κυρίου τοῦ θεοῦ (ēlpisēn epikaleisthai — “This man hoped to call upon the name of the Lord God”)",
+          "nt_key": "Joel 2:32 (LXX 3:5); Acts 2:21; Romans 10:13; 1 Corinthians 1:2",
+          "note": "Right after Seth (“appointed/substituted seed”, v. 25) restores the threatened Gen 3:15 line, his son Enosh (“mortal man”) launches corporate covenant worship. Watch the LXX Delta: where MT passive הוּחַל means “it was begun” (and rabbinic Targums even worried it meant “profaned”), the LXX reads Hebrew root יחל (“to hope”): “this one HOPED (ἤλπισεν) to call upon the name of the Lord God!” The resulting Greek liturgical formula—ἐπικαλεῖσθαι τὸ ὄνομα κυρίου—becomes the apostolic title of the redeemed remnant in Joel 2:32, Acts 2:21, Romans 10:13, and 1 Corinthians 1:2.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen4_mt_lxx_cain_table"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 4,
+  "lxx_structural_note": "Genesis 4 is a masterclass in why the Septuagint is essential for biblical study: (1) In v. 7, where MT reads “sin crouches at the door,” LXX reads a different Hebrew Vorlage—“If you offered rightly, yet did not rightly divide (ὀρθῶς διέλῃς), have you not sinned? Be still!” (2) In v. 8, MT accidentally dropped Cain’s spoken quotation after “Cain said to Abel his brother,” while LXX (backed by Samaritan Pentateuch & Peshitta) preserves “Let us go out into the field” (Διέλθωμεν εἰς τὸ πεδίον)—which almost every modern English Bible silently borrows! (3) In v. 24, LXX renders Lamech’s boast ἑβδομηκοντάκις ἑπτά (“seventy times seven”), the EXACT phrase Jesus lifts and reverses in Matthew 18:22. (4) In v. 26, LXX reads “he HOPED (ἤλπισεν) to call upon the name of the Lord.”",
+  "exhibits": [
+    {
+      "id": "gen4_mt_lxx_cain_table",
+      "type": "table",
+      "title": "Genesis 4: Four Landmark MT vs. LXX Divergences",
+      "subtitle": "How the Septuagint preserves missing text, clarifies worship mechanics, and supplies Jesus’ exact Greek reversal in Matthew 18:22.",
+      "verses": [
+        4,
+        7,
+        8,
+        24,
+        26
+      ],
+      "columns": [
+        "Verse",
+        "Masoretic Hebrew (MT)",
+        "Septuagint (LXX ~200 BC)",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "4:4",
+          "מִנְחָתוֹ (“his tribute/offering”)",
+          "ἐπὶ τοῖς δώροις αὐτοῦ (“upon his gifts”)",
+          "Quoted verbatim in Hebrews 11:4 (“accepting his gifts”)."
+        ],
+        [
+          "4:7",
+          "“If not, sin crouches at the door”",
+          "“If you offered rightly, yet did NOT rightly divide (ὀρθῶς διέλῃς), you sinned”",
+          "Frames worship fidelity (Heb 11:4; cf. 2 Tim 2:15 ὀρθοτομοῦντα)."
+        ],
+        [
+          "4:8",
+          "Drops Cain’s spoken words entirely (scribal lacuna)",
+          "Preserves Διέλθωμεν εἰς τὸ πεδίον (“Let us go out into the field”)",
+          "Borrowed directly from LXX/SP by almost all modern English Bibles."
+        ],
+        [
+          "4:24",
+          "שִׁבְעִים וְשִׁבְעָה (“seventy-seven”)",
+          "ἑβδομηκοντάκις ἑπτά (“seventy times seven”)",
+          "Flipped verbatim by Jesus from Lamech’s vengeance to forgiveness (Matt 18:22)."
+        ],
+        [
+          "4:26",
+          "“Then it was begun to call on YHWH’s name”",
+          "“This one HOPED (ἤλπισεν) to call upon the name of the Lord God”",
+          "ἐπικαλεῖσθαι τὸ ὄνομα κυρίου → Acts 2:21; Rom 10:13; 1 Cor 1:2."
+        ]
+      ]
+    }
+  ]
+}
