@@ -1,0 +1,432 @@
+{
+  "book": "1 Corinthians",
+  "chapter": 15,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "NT Decoder Key — The Resurrection Manifesto: Earliest Apostolic Creed (“According to the Scriptures,” vv. 3–8!), Christ as Levitical Firstfruits, the Three-Stage Resurrection & Millennial Reign Putting All Enemies Under His Feet (vv. 20–28 → Ps 110:1; Ps 8:6!), Last Adam vs. First Adam (Gen 2:7), the Last-Trump Transformation Mystery (vv. 51–52 → Isa 26:19–21!) & the Explosive Fusion of MT Isaiah 25:8 + LXX Hosea 13:14 (“Death Swallowed Up in Victory! O Death, Where Is Thy Sting?”): Confronting Greeks who denied bodily resurrection, Paul anchors Christianity on verifiable history: Christ died for our sins, was buried, rose the third day “according to the Scriptures” (Isa 53; Ps 16:10; Hos 6:2; Jonah 1:17!), and appeared to Cephas, the Twelve, 500+ witnesses, James, and Paul himself (vv. 1–8). Rising as Passover’s “Firstfruits” (v. 20 → Lev 23:10!), Messiah initiates a strict multi-stage order (vv. 23–28): First Christ → then Christ’s own at His Coming → then His Kingdom reign until “the last enemy that shall be destroyed is death” (v. 26 → Rev 20:14!). Contrasting earthy First Adam with life-giving Last Adam from heaven (vv. 45–49 → Gen 2:7!), Paul unveils the Last-Trump mystery changing living and dead in “the twinkling of an eye” (vv. 51–52 → Isa 26:19–20!) — shattering mortality forever with Isaiah 25:8 & LXX Hosea 13:14’s victory shout (vv. 54–58)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "nested_clocks",
+    "politeia_commonwealth"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Moreover, brethren, I declare unto you the gospel which I preached unto you, which also ye have received, and wherein ye stand;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "By which also ye are saved, if ye keep in memory what I preached unto you, unless ye have believed in vain.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;",
+      "highlights": [
+        {
+          "phrase": "how that Christ died for our sins according to the scriptures;",
+          "type": "lxx_bridge",
+          "preview": "THE OLDEST RECORDED CREED OF CHRISTIANITY (RECEIVED BY PAUL WITHIN ~3–5 YEARS OF CALVARY!) — TWICE STAMPED “ACCORDING TO THE SCRIPTURES” (vv. 3–4)! → Your note lists the exact OT resurrection chain: Isaiah 53, Psalm 2:7, Psalm 16:10, Psalm 110:1, Psalm 118:17–18, Hosea 6:2, and Jonah 1:17 (3 days & nights in the sea-monster before emerging onto land!) — verified by 500+ living eyewitnesses (v. 6)!",
+          "hebrew": "ὅτι Χριστὸς ἀπέθανεν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν κατὰ τὰς γραφὰς καὶ ὅτι ἐτάφη καὶ ὅτι ἐγήγερται τῇ ἡμέρᾳ τῇ τρίτῃ κατὰ τὰς γραφάς (“That Messiah died on behalf of our sins according to the Scriptures, and that He was buried, and that He has been raised on the third day according to the Scriptures”)",
+          "lxx_greek": "LXX Isa 53:5, 12; Ps 15:10 [MT 16:10]; Hos 6:2: αὐτὸς δὲ ἐτραυματίσθη διὰ τὰς ἀνομίας ἡμῶν · οὐδὲ δώσεις τὸν ὅσιόν σου ἰδεῖν διαφθοράν · ἐν τῇ ἡμέρᾳ τῇ τρίτῃ ἀναστησόμεθα (“He was wounded because of our sins” · “nor let Your Holy One see decay” · “on the third day we shall rise”)",
+          "nt_key": "Isaiah 53:5–12; Psalm 16:10; Hosea 6:2; Jonah 1:17; Matthew 12:40; Luke 24:46; Acts 10:39–43",
+          "note": "Notice the Greek perfect tense ἐγήγερται (“He HAS BEEN RAISED — and stands risen forever!”) in v. 4, contrasting the aorist “died” and “was buried”! And Paul stakes the ENTIRE Christian faith on empty-tomb physical fact (v. 14, 17): “If Christ be not risen, your faith is vain; ye are yet in your sins!”",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1cor15_resurrection_architecture"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And that he was buried, and that he rose again the third day according to the scriptures:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And that he was seen of Cephas, then of the twelve:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "After that, he was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "After that, he was seen of James; then of all the apostles.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And last of all he was seen of me also, as of one born out of due time.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For I am the least of the apostles, that am not meet to be called an apostle, because I persecuted the church of God.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "But by the grace of God I am what I am: and his grace which was bestowed upon me was not in vain; but I laboured more abundantly than they all: yet not I, but the grace of God which was with me.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Therefore whether it were I or they, so we preach, and so ye believed.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Now if Christ be preached that he rose from the dead, how say some among you that there is no resurrection of the dead?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "But if there be no resurrection of the dead, then is Christ not risen:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And if Christ be not risen, then is our preaching vain, and your faith is also vain.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Yea, and we are found false witnesses of God; because we have testified of God that he raised up Christ: whom he raised not up, if so be that the dead rise not.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For if the dead rise not, then is not Christ raised:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And if Christ be not raised, your faith is vain; ye are yet in your sins.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Then they also which are fallen asleep in Christ are perished.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "If in this life only we have hope in Christ, we are of all men most miserable.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "But now is Christ risen from the dead, and become the firstfruits of them that slept.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For since by man came death, by man came also the resurrection of the dead.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "For as in Adam all die, even so in Christ shall all be made alive.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "But every man in his own order: Christ the firstfruits; afterward they that are Christ’s at his coming.",
+      "highlights": [
+        {
+          "phrase": "But every man in his own order: Christ the firstfruits; afterward they that are Christ’s at his coming.",
+          "type": "lxx_bridge",
+          "preview": "LEVITICUS 23:10 PASSOVER FIRSTFRUITS + THREE-STAGE ORDER (τάγμα) LEADING THROUGH THE MILLENNIAL REIGN TO DEATH’S ABOLITION (vv. 20–28)! → Look at the exact military troop-order (τάγμα): (1) Christ Firstfruits (Nisan 16/17!), (2) “afterward [ἔπειτα]” believers at His Parousia, (3) “then [εἶτα] the end” AFTER He reigns subduing all enemies (Ps 110:1; Ps 8:6 → your v. 24 note maps the 1,000-year Kingdom!) until Death itself is thrown into the Lake of Fire (v. 26 → Rev 20:14)!",
+          "hebrew": "ἕκαστος δὲ ἐν τῷ ἰδίῳ τάγματι· ἀπαρχὴ Χριστός, ἔπειτα οἱ τοῦ Χριστοῦ ἐν τῇ παρουσίᾳ αὐτοῦ, εἶτα τὸ τέλος (“Each in his own troop-order: Firstfruits Messiah, afterward those who belong to Messiah at His coming, then the end”)",
+          "lxx_greek": "LXX Lev 23:10; Ps 109:1 [MT 110:1]; Ps 8:7 [MT 8:6]: οἴσετε δράγμα ἀπαρχὴν τοῦ θερισμοῦ ὑμῶν · ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποπόδιον τῶν ποδῶν σου · πάντα ὑπέταξας ὑποκάτω τῶν ποδῶν αὐτοῦ (“Bring a sheaf as firstfruits of your harvest” · “until I make Your enemies a footstool” · “You put all things under His feet”)",
+          "nt_key": "Leviticus 23:10–11; Psalm 110:1; 8:6; Revelation 20:4–6, 14; 1 Corinthians 15:20–28",
+          "note": "Notice WHY Paul uses the exact festival term ἀπαρχή (“Firstfruits,” Lev 23:10–11)! Under Torah, the Firstfruits barley sheaf was waved “on the morrow after the Sabbath” during Passover week—the EXACT Sunday morning Jesus walked out of the tomb! And notice the two time-interval adverbs ἔπειτα (“afterward”) and εἶτα (“then”) leave exact room for Revelation 20’s 1,000-year Messianic reign between v. 23 and v. 24!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "1cor15_resurrection_architecture"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "Then cometh the end, when he shall have delivered up the kingdom to God, even the Father; when he shall have put down all rule and all authority and power.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "For he must reign, till he hath put all enemies under his feet.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "The last enemy that shall be destroyed is death.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For he hath put all things under his feet. But when he saith, all things are put under him, it is manifest that he is excepted, which did put all things under him.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And when all things shall be subdued unto him, then shall the Son also himself be subject unto him that put all things under him, that God may be all in all.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Else what shall they do which are baptized for the dead, if the dead rise not at all? why are they then baptized for the dead?",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And why stand we in jeopardy every hour?",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "I protest by your rejoicing which I have in Christ Jesus our Lord, I die daily.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "If after the manner of men I have fought with beasts at Ephesus, what advantageth it me, if the dead rise not? let us eat and drink; for to morrow we die.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "let us eat and drink; for to morrow we die.",
+          "greek": "φάγωμεν καὶ πίωμεν, αὔριον γὰρ ἀποθνῄσκομεν",
+          "tag": "OT Link",
+          "tip": "Verbatim quotation of LXX Isaiah 22:13! Without bodily resurrection, fatalistic hedonism would make sense — with the empty tomb, every act of faithfulness echoes in eternity (v. 58)!"
+        }
+      ]
+    },
+    {
+      "verse": 33,
+      "text": "Be not deceived: evil communications corrupt good manners.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Awake to righteousness, and sin not; for some have not the knowledge of God: I speak this to your shame.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "But some man will say, How are the dead raised up? and with what body do they come?",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Thou fool, that which thou sowest is not quickened, except it die:",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And that which thou sowest, thou sowest not that body that shall be, but bare grain, it may chance of wheat, or of some other grain:",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "But God giveth it a body as it hath pleased him, and to every seed his own body.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "All flesh is not the same flesh: but there is one kind of flesh of men, another flesh of beasts, another of fishes, and another of birds.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "There are also celestial bodies, and bodies terrestrial: but the glory of the celestial is one, and the glory of the terrestrial is another.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "There is one glory of the sun, and another glory of the moon, and another glory of the stars: for one star differeth from another star in glory.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "So also is the resurrection of the dead. It is sown in corruption; it is raised in incorruption:",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "It is sown in dishonour; it is raised in glory: it is sown in weakness; it is raised in power:",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "It is sown a natural body; it is raised a spiritual body. There is a natural body, and there is a spiritual body.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "And so it is written, The first man Adam was made a living soul; the last Adam was made a quickening spirit.",
+      "highlights": [
+        {
+          "phrase": "And so it is written, The first man Adam was made a living soul; the last Adam was made a quickening spirit.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX GENESIS 2:7 + “LAST ADAM” / “SECOND MAN FROM HEAVEN” (vv. 45–49)! → Directly following v. 41’s Daniel 12:3 star-glory tiers (“one star differeth from another star in glory”), Paul contrasts First Adam (earthy dust, Gen 2:7) with Jesus the Last Adam—who doesn’t merely receive breath, but GIVES resurrection life (ζῳοποιοῦν) and transforms our earthy bodies into His heavenly image (v. 49)!",
+          "hebrew": "οὕτως καὶ γέγραπται, Ἐγένετο ὁ πρῶτος ἄνθρωπος Ἀδὰμ εἰς ψυχὴν ζῶσαν· ὁ ἔσχατος Ἀδὰμ εἰς πνεῦμα ζῳοποιοῦν (“Thus also it is written, The first man Adam became a living soul; the last Adam became a life-giving spirit”)",
+          "lxx_greek": "LXX Gen 2:7; Dan 12:3: καὶ ἐγένετο ὁ ἄνθρωπος εἰς ψυχὴν ζῶσαν · φανοῦσιν ὡς φωστῆρες ... ὡς οἱ ἀστέρες εἰς τοὺς αἰῶνας (“And the man became a living soul” · “they shall shine like stars forever”)",
+          "nt_key": "Genesis 2:7; Daniel 12:3; Romans 5:14–19; Philippians 3:20–21; John 5:21",
+          "note": "Check v. 44’s crisp Greek contrast so nobody misreads “spiritual body” (σῶμα πνευματικόν) as a ghost! Just as a “natural/soulish body” (σῶμα ψυχικόν) is a physical body animated by natural soul-life, a “spiritual body” is a tangible, real physical body (like Jesus eating fish in Luke 24:39–43!) animated permanently by the Spirit of God—incorruptible, glorious, and immortal!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1cor15_resurrection_architecture"
+        }
+      ]
+    },
+    {
+      "verse": 46,
+      "text": "Howbeit that was not first which is spiritual, but that which is natural; and afterward that which is spiritual.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "The first man is of the earth, earthy: the second man is the Lord from heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "As is the earthy, such are they also that are earthy: and as is the heavenly, such are they also that are heavenly.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "And as we have borne the image of the earthy, we shall also bear the image of the heavenly.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "Now this I say, brethren, that flesh and blood cannot inherit the kingdom of God; neither doth corruption inherit incorruption.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "Behold, I shew you a mystery; We shall not all sleep, but we shall all be changed,",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "We shall not all sleep, but we shall all be changed,",
+          "greek": "πάντες οὐ κοιμηθησόμεθα, πάντες δὲ ἀλλαγησόμεθα",
+          "tag": "NT Key",
+          "tip": "First-century believers' blessed hope (1 Thess 4:15–17): an entire final generation of saints will skip physical death and be instantly transformed into immortal bodies!"
+        }
+      ]
+    },
+    {
+      "verse": 52,
+      "text": "In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.",
+      "highlights": [
+        {
+          "phrase": "In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.",
+          "type": "lxx_bridge",
+          "preview": "THE LAST-TRUMP TRANSFORMATION MYSTERY (vv. 51–52) — LINKED IN YOUR NOTES TO ISAIAH 26:19–21 & 1 THESSALONIANS 4:16! → Greek ἐν ἀτόμῳ (“in an atom / indivisible split-second” — the blink of an eye!): living and dead believers alike put on immortality simultaneously at the sound of God’s trumpet (Isa 27:13; Matt 24:31; 1 Thess 4:16)!",
+          "hebrew": "ἐν ἀτόμῳ, ἐν ῥιπῇ ὀφθαλμοῦ, ἐν τῇ ἐσχάτῃ σάλπιγγι· σαλπίσει γάρ, καὶ οἱ νεκροὶ ἐγερθήσονται ἄφθαρτοι, καὶ ἡμεῖς ἀλλαγησόμεθα (“In an indivisible instant, in the blink of an eye, at the last trumpet; for the trumpet will sound and the dead will be raised imperishable, and we shall be changed”)",
+          "lxx_greek": "LXX Isa 26:19–20; Isa 27:13; Zech 9:14: ἀναστήσονται οἱ νεκροί, καὶ ἐγερθήσονται οἱ ἐν τοῖς μνημείοις · σαλπιοῦσιν τῇ σάλπιγγι τῇ μεγάλῃ (“The dead shall rise, and those in the tombs shall be raised” · “they shall blow the great trumpet”)",
+          "nt_key": "Isaiah 26:19–21; 27:13; 1 Thessalonians 4:16–17; Matthew 24:31; Philippians 3:21",
+          "note": "Your notes tie vv. 51–52 directly to Isaiah 26:19–21 (“Thy dead men shall live... enter thy chambers until the indignation be overpast”)! Notice the English word “atom” comes straight from Paul’s Greek word here — ἐν ἀτόμῳ (“in an uncuttable flash of time”) — as mortal decay vanishes instantly into Christ’s resurrection glory!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "1cor15_resurrection_architecture"
+        }
+      ]
+    },
+    {
+      "verse": 53,
+      "text": "For this corruptible must put on incorruption, and this mortal must put on immortality.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "O death, where is thy sting? O grave, where is thy victory?",
+      "highlights": [
+        {
+          "phrase": "O death, where is thy sting? O grave, where is thy victory?",
+          "type": "lxx_bridge",
+          "preview": "STUNNING DOUBLE OT QUOTATION: MT ISAIAH 25:8 (v. 54 “DEATH SWALLOWED UP IN VICTORY”) + LXX HOSEA 13:14 (v. 55 “WHERE IS THY STING?”)! → Watch Paul’s bilingual mastery: in v. 54 he uses MT/Theodotion Isaiah 25:8 (“swallowed up in victory” — where standard LXX read “death prevailed”!), and in v. 55 he switches immediately to LXX Hosea 13:14’s unique word “STING” [κέντρον], proving Jesus stripped Death of its venom forever (vv. 56–57)!",
+          "hebrew": "ποῦ σου, θάνατε, τὸ νῖκος; ποῦ σου, θάνατε, τὸ κέντρον; (“Where, O Death, is your victory? Where, O Death, is your sting?”)",
+          "lxx_greek": "MT/Th. Isa 25:8; LXX Hos 13:14: בִּלַּע הַמָּוֶת לָנֶצַח [κατεπόθη ὁ θάνατος εἰς νῖκος] · ποῦ ἡ δίκη σου, θάνατε; ποῦ τὸ κέντρον σου, ᾅδη; (“He will swallow up death forever/in victory” · “where is your penalty, O Death? Where is your sting, O Hades?”)",
+          "nt_key": "Isaiah 25:8; Hosea 13:14; Revelation 20:14; 21:4; Hebrews 2:14–15; 2 Timothy 1:10",
+          "note": "Read v. 56–57 and watch the Gospel clinch the knockout: a scorpion or hornet is harmless once its stinger is pulled out! Sin is Death’s stinger, and the Law gave sin its legal condemning strength—so when Jesus paid sin’s debt and fulfilled the Law at the Cross, He yanked Death’s stinger clean out forever, leaving ONLY victory (v. 57) and steadfast, unmovable labor that is NEVER in vain (v. 58)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1cor15_resurrection_architecture"
+        }
+      ]
+    },
+    {
+      "verse": 56,
+      "text": "The sting of death is sin; and the strength of sin is the law.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "But thanks be to God, which giveth us the victory through our Lord Jesus Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "Therefore, my beloved brethren, be ye stedfast, unmovable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "1cor15_resurrection_architecture",
+      "type": "table",
+      "title": "1 Corinthians 15 — Eight Old Testament Pillars of Bodily Resurrection",
+      "subtitle": "How Paul welds Torah, Psalms, Isaiah, Hosea, and Daniel into Christianity’s supreme victory chapter.",
+      "verses": [
+        3,
+        23,
+        45,
+        52,
+        55
+      ],
+      "columns": [
+        "1 Cor 15 Section",
+        "Direct OT / LXX Anchor",
+        "Resurrection Truth"
+      ],
+      "rows": [
+        [
+          "Gospel Creed (vv. 3–4)",
+          "Isaiah 53; Psalm 16:10; Hosea 6:2; Jonah 1:17",
+          "Died & rose 3rd day “according to the Scriptures”"
+        ],
+        [
+          "Order & Reign (vv. 20–28)",
+          "Leviticus 23:10; Psalm 110:1; Psalm 8:6",
+          "Christ Firstfruits → Parousia → Millennial Reign → Death slain"
+        ],
+        [
+          "Star Glories & Last Adam (vv. 41–49)",
+          "Daniel 12:3; Verbatim LXX Genesis 2:7",
+          "Glorified Spirit-animated physical bodies like risen Christ"
+        ],
+        [
+          "Last Trump Mystery (vv. 51–52)",
+          "Isaiah 26:19–20; 27:13; Zechariah 9:14",
+          "Instantaneous transformation in an “atom” of time"
+        ],
+        [
+          "Victory Taunt (vv. 54–57)",
+          "MT/Th. Isaiah 25:8 + LXX Hosea 13:14 (“sting”)",
+          "Death swallowed up; sin’s stinger pulled out forever!"
+        ]
+      ]
+    }
+  ]
+}

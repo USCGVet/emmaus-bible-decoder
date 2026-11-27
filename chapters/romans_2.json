@@ -1,0 +1,268 @@
+{
+  "book": "Romans",
+  "chapter": 2,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "NT Decoder Key — God’s Kindness Leading to Repentance, Total Impartiality in Judgment (“No Respect of Persons,” v. 11!), Conscience as Law Written on Gentile Hearts, Smoking-Gun LXX Isaiah 52:5 (“Name Blasphemed Through You,” v. 24!) & True Heart Circumcision (vv. 28–29 → Jer 9:25–26; Deut 30:6!): Having exposed pagan idolatry in chapter 1, Paul turns the spotlight squarely on self-righteous moralists and religious insiders who judge others while doing the same things (vv. 1–3)! God’s patience isn’t indifference—His goodness is meant to lead us to genuine repentance (v. 4 → Ps 32:1–5!) before the impartial Day when He renders to every person according to their deeds (vv. 5–10 → Ps 62:12; Prov 24:12), “for there is no respect of persons with God” (v. 11 → Deut 10:17; Jas 2:1!). Conscience proves even lawless Gentiles know right from wrong (vv. 14–16), while boasting in Torah possession without obeying it fulfills verbatim LXX Isaiah 52:5: “the Name of God is blasphemed among the Gentiles through you” (v. 24!). Closing straight from Deuteronomy 30:6 & Jeremiah 9:25–26, Paul reveals that true covenant belonging is inward heart-circumcision by the Spirit—a Hebrew pun on Judah (*Yehudah* = “Praise!”): “whose PRAISE is not of men, but of God” (vv. 28–29 — balanced right away by Romans 3:1–2 & 11:28–29)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "politeia_commonwealth",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Therefore thou art inexcusable, O man, whosoever thou art that judgest: for wherein thou judgest another, thou condemnest thyself; for thou that judgest doest the same things.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "But we are sure that the judgment of God is according to truth against them which commit such things.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And thinkest thou this, O man, that judgest them which do such things, and doest the same, that thou shalt escape the judgment of God?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Or despisest thou the riches of his goodness and forbearance and longsuffering; not knowing that the goodness of God leadeth thee to repentance?",
+      "highlights": [
+        {
+          "phrase": "not knowing that the goodness of God leadeth thee to repentance?",
+          "type": "lxx_bridge",
+          "preview": "GOD’S PATIENCE IS AN INVITATION TO REPENT, NEVER A LICENSE TO KEEP SINNING! → Your notes tie Romans 2:4 directly to Psalm 32:1–5 (confessing sin and finding full forgiveness) and Psalm 7:12: mistaking God’s slow anger (Exod 34:6) for tolerance only “treasures up wrath” against the impartial Judgment Day (vv. 5–6 → Ps 62:12)!",
+          "hebrew": "ἀγνοῶν ὅτι τὸ χρηστὸν τοῦ θεοῦ εἰς μετάνοιάν σε ἄγει (“Not knowing that the kindness of God is leading you into repentance”)",
+          "lxx_greek": "LXX Exod 34:6; Ps 61:13 [MT 62:12]; Wis 11:23: κύριος ὁ θεὸς οἰκτίρμων καὶ ἐλεήμων, μακρόθυμος · σὺ ἀποδώσεις ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ (“The Lord God compassionate, merciful, slow to anger” · “You will repay each according to his works”)",
+          "nt_key": "Exodus 34:6; Psalm 32:1–5; 62:12; Proverbs 24:12; 2 Peter 3:9; Revelation 22:12",
+          "note": "Watch how cleanly vv. 6–10 harmonize with justification by faith! Paul is laying out the impartial standard of Judgment Day (quoting LXX Ps 61:13 / Prov 24:12 verbatim in v. 6: “render to every man according to his deeds”!) to demonstrate TWO things simultaneously: (1) NO mere external badge escapes God’s scrutiny (preparing Rom 3:19–20, where EVERY mouth is stopped!), and (2) genuine faith inevitably produces patient endurance in good works seeking glory, honor, and immortality (v. 7 — matching James 2 & Rom 8:4)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom2_impartial_lxx_heart"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "But after thy hardness and impenitent heart treasurest up unto thyself wrath against the day of wrath and revelation of the righteous judgment of God;",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Who will render to every man according to his deeds:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Who will render to every man according to his deeds:",
+          "greek": "ὃς ἀποδώσει ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ",
+          "tag": "OT Link",
+          "tip": "Verbatim quotation of LXX Psalm 61:13 [MT 62:12] & Proverbs 24:12 — echoed by Jesus Himself in Matthew 16:27 and Revelation 22:12!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "To them who by patient continuance in well doing seek for glory and honour and immortality, eternal life:",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But unto them that are contentious, and do not obey the truth, but obey unrighteousness, indignation and wrath,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Tribulation and anguish, upon every soul of man that doeth evil, of the Jew first, and also of the Gentile;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "But glory, honour, and peace, to every man that worketh good, to the Jew first, and also to the Gentile:",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For there is no respect of persons with God.",
+      "highlights": [
+        {
+          "phrase": "For there is no respect of persons with God.",
+          "type": "lxx_bridge",
+          "preview": "THE UNBROKEN IMPARTIALITY LAW — LINKED IN YOUR NOTE DIRECTLY TO JAMES 2:1, 9, ACTS 10:34 & DEUTERONOMY 10:17! → Notice the exact phrase “to the Jew first, and also to the Gentile” appears TWICE back-to-back in vv. 9–10 — first in judgment AND first in blessing! Israel’s historical priority means greater accountability, never a courtroom bribe!",
+          "hebrew": "οὐ γάρ ἐστιν προσωπολημψία παρὰ τῷ θεῷ (“For there is no partiality/face-favoritism with God”)",
+          "lxx_greek": "LXX Deut 10:17; 2 Chr 19:7; Lev 19:15: ὃς οὐ θαυμάζει πρόσωπον οὐδ᾽ οὐ μὴ λάβῃ δῶρον (“Who does not show partiality nor take a bribe”)",
+          "nt_key": "Deuteronomy 10:17; 2 Chronicles 19:7; Acts 10:34; Ephesians 6:9; James 2:1, 9; 1 Peter 1:17",
+          "note": "Check vv. 13–15 right underneath v. 11: hearing Torah without doing it justifies nobody (v. 13 → echoing Jas 1:22!), and even Gentiles without Sinai’s tablets carry the moral imprint of God’s Law in their conscience (v. 15) — proving ALL humanity, Jew and Gentile alike, stands equally guilty before God and equally in need of Romans 3:24’s free grace!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "rom2_impartial_lxx_heart"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "For as many as have sinned without law shall also perish without law: and as many as have sinned in the law shall be judged by the law;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "(For not the hearers of the law are just before God, but the doers of the law shall be justified.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For when the Gentiles, which have not the law, do by nature the things contained in the law, these, having not the law, are a law unto themselves:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Which shew the work of the law written in their hearts, their conscience also bearing witness, and their thoughts the mean while accusing or else excusing one another;)",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "In the day when God shall judge the secrets of men by Jesus Christ according to my gospel.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Behold, thou art called a Jew, and restest in the law, and makest thy boast of God,",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and restest in the law, and makest thy boast of God,",
+          "greek": "καὶ ἐπαναπαύῃ νόμῳ καὶ καυχᾶσαι ἐν θεῷ",
+          "tag": "Greek Nuance",
+          "tip": "Greek ἐπαναπαύομαι ('lean back lazily / rest easy on') — exposing the complacency of relying on merely owning Scripture rather than obeying it!"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And knowest his will, and approvest the things that are more excellent, being instructed out of the law;",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And art confident that thou thyself art a guide of the blind, a light of them which are in darkness,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "An instructor of the foolish, a teacher of babes, which hast the form of knowledge and of the truth in the law.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Thou therefore which teachest another, teachest thou not thyself? thou that preachest a man should not steal, dost thou steal?",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Thou that sayest a man should not commit adultery, dost thou commit adultery? thou that abhorrest idols, dost thou commit sacrilege?",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Thou that makest thy boast of the law, through breaking the law dishonourest thou God?",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "For the name of God is blasphemed among the Gentiles through you, as it is written.",
+      "highlights": [
+        {
+          "phrase": "For the name of God is blasphemed among the Gentiles through you, as it is written.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM QUOTATION OF BRENTON LXX ISAIAH 52:5 (+ EZEKIEL 36:20–23)! → Your study note quotes LXX Isaiah 52:5 directly: notice MT simply says “My Name is continually despised all day,” whereas LXX explicitly adds “BECAUSE OF YOU [δι᾽ ὑμᾶς] My Name is continually blasphemed AMONG THE GENTILES [ἐν τοῖς ἔθνεσιν]” — AND PAUL QUOTES THE EXACT LXX WORDING VERBATIM!",
+          "hebrew": "τὸ γὰρ ὄνομα τοῦ θεοῦ δι᾽ ὑμᾶς βλασφημεῖται ἐν τοῖς ἔθνεσιν, καθὼς γέγραπται (“For the Name of God is blasphemed because of you among the Gentiles, just as it is written”)",
+          "lxx_greek": "LXX Isa 52:5; Ezek 36:20, 23: δι᾽ ὑμᾶς διὰ παντὸς τὸ ὄνομά μου βλασφημεῖται ἐν τοῖς ἔθνεσιν · ἐβεβήλωσαν τὸ ὄνομά μου τὸ ἅγιον (“Because of you continually My Name is blasphemed among the Gentiles” · “they profaned My holy Name”)",
+          "nt_key": "Isaiah 52:5; Ezekiel 36:20–23; 2 Samuel 12:14; 1 Timothy 6:1; Titus 2:5",
+          "note": "What a razor-sharp LXX proof! Paul takes LXX Isaiah 52:5’s exact phrase (“through you... among the Gentiles” — echoing Ezekiel 36:20–23 & Nathan’s rebuke to David in 2 Sam 12:14!) to puncture religious hypocrisy: boasting of Scripture while breaking its commands (vv. 17–23) brings dishonor on God’s Name—a warning equally urgent for hypocritical Christians today (Titus 2:5)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom2_impartial_lxx_heart"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "For circumcision verily profiteth, if thou keep the law: but if thou be a breaker of the law, thy circumcision is made uncircumcision.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Therefore if the uncircumcision keep the righteousness of the law, shall not his uncircumcision be counted for circumcision?",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And shall not uncircumcision which is by nature, if it fulfil the law, judge thee, who by the letter and circumcision dost transgress the law?",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "For he is not a Jew, which is one outwardly; neither is that circumcision, which is outward in the flesh:",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "But he is a Jew, which is one inwardly; and circumcision is that of the heart, in the spirit, and not in the letter; whose praise is not of men, but of God.",
+      "highlights": [
+        {
+          "phrase": "But he is a Jew, which is one inwardly; and circumcision is that of the heart, in the spirit, and not in the letter; whose praise is not of men, but of God.",
+          "type": "lxx_bridge",
+          "preview": "DEUTERONOMY 10:16 & 30:6 + JEREMIAH 9:25–26 + HEBREW WORDPLAY ON JUDAH (“PRAISE”!) — WITHOUT ERASING ISRAEL! → Look at Paul’s hidden Hebrew pun: *Yehudah* [Jew/Judah, Gen 29:35; 49:8] literally means “PRAISE” — so a true Jew’s “PRAISE [ἔπαινος] is not from men, but from God!” Yet Paul IMMEDIATELY prevents Replacement Theology in the VERY NEXT VERSE (Rom 3:1–2: “What advantage then hath the Jew? Much every way!”) and Romans 11:28–29!",
+          "hebrew": "ἀλλ᾽ ὁ ἐν τῷ κρυπτῷ Ἰουδαῖος, καὶ περιτομὴ καρδίας ἐν πνεύματι οὐ γράμματι, οὗ ὁ ἔπαινος οὐκ ἐξ ἀνθρώπων ἀλλ᾽ ἐκ τοῦ θεοῦ (“Rather the one inwardly is a Jew, and circumcision is of heart, in Spirit not letter, whose praise is not from humans but from God”)",
+          "lxx_greek": "LXX Deut 10:16; Deut 30:6; Jer 9:25–26: περιτεμεῖσθε τὴν σκληροκαρδίαν ὑμῶν · περικαθαριεῖ κύριος τὴν καρδίαν σου · πᾶς οἶκος Ισραηλ ἀπερίτμητοι καρδίας (“Circumcise your hard-heartedness” · “the Lord will cleanse/circumcise your heart” · “all the house of Israel are uncircumcised of heart”)",
+          "nt_key": "Deuteronomy 10:16; 30:6; Jeremiah 4:4; 9:25–26; Philippians 3:3; Romans 3:1–2; 11:28–29",
+          "note": "Hold Romans 2:28–29 AND Romans 3:1–2 / 11:26–29 side by side! Paul is NOT redefining physical Israel out of existence—he is quoting Moses (Deut 30:6) and Jeremiah (Jer 4:4; 9:25–26) to prove that physical birthright without a Spirit-circumcised heart never saved anyone in the Old Testament either! Every believer in Christ shares that Spirit-circumcised heart (Phil 3:3), while God’s national covenant gifts to physical Israel remain irrevocable (Rom 11:29)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "rom2_impartial_lxx_heart"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "rom2_impartial_lxx_heart",
+      "type": "table",
+      "title": "Romans 2 — Impartial Judgment, LXX Isaiah 52:5 & Heart Circumcision",
+      "subtitle": "How Paul dismantles religious presumption using Moses, Psalms, Isaiah, and Jeremiah before unveiling Romans 3’s grace.",
+      "verses": [
+        4,
+        11,
+        24,
+        29
+      ],
+      "columns": [
+        "Romans 2 Pillar",
+        "Exact OT / LXX Root",
+        "Gospel Purpose"
+      ],
+      "rows": [
+        [
+          "Kindness → repentance & deeds (vv. 4–10)",
+          "Exodus 34:6; Psalm 32:1–5; LXX Psalm 61:13",
+          "Patience invites repentance, never smug presumption"
+        ],
+        [
+          "Zero partiality (v. 11)",
+          "Deuteronomy 10:17; 2 Chronicles 19:7",
+          "Matches Acts 10:34 & James 2:1, 9 identically"
+        ],
+        [
+          "Name blasphemed (v. 24)",
+          "Verbatim LXX Isaiah 52:5 + Ezekiel 36:20",
+          "Hypocrisy dishonors God’s Name before the nations"
+        ],
+        [
+          "Heart circumcision & “Praise” (vv. 28–29)",
+          "Deuteronomy 30:6; Jeremiah 9:25–26; Gen 29:35",
+          "True Judah = Spirit-changed heart; balanced by Rom 3:1–2!"
+        ]
+      ]
+    }
+  ]
+}

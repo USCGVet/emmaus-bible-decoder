@@ -1211,6 +1211,17 @@
       "subtitle": "The New Covenant & The Sun-and-Moon Guarantee: Replacement Theology always stops reading at "
     },
     {
+      "id": "jeremiah_50",
+      "file": "chapters/jeremiah_50.json",
+      "book": "Jeremiah",
+      "chapter": 50,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 50",
+      "lxxLabel": "LXX 27",
+      "subtitle": "Babylon’s Collapse & Israel’s Two-House Restoration (LXX Jeremiah 27!): Mirroring Jeremiah 5"
+    },
+    {
       "id": "jeremiah_51",
       "file": "chapters/jeremiah_51.json",
       "book": "Jeremiah",
@@ -1528,6 +1539,17 @@
       "label": "Hosea 6",
       "lxxLabel": "LXX 6",
       "subtitle": "Follows Yahweh's withdrawal to His place (Hos 5:15) with Israel's repentance song: the dual-"
+    },
+    {
+      "id": "hosea_13",
+      "file": "chapters/hosea_13.json",
+      "book": "Hosea",
+      "chapter": 13,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 13",
+      "lxxLabel": "LXX 13",
+      "subtitle": "“No Saviour Beside Me” (Expanded LXX Creator Formula → Titus 3:4–6!), the Lion-Bear-Leopard "
     },
     {
       "id": "joel_1",
@@ -1871,6 +1893,17 @@
       "subtitle": "Water (Work & Mosaic Law) Transformed Into Wine (Finished Work, Rest & New Covenant Joy): On"
     },
     {
+      "id": "john_4",
+      "file": "chapters/john_4.json",
+      "book": "John",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 4",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Jacob’s Well at Sychar (Joseph’s Parcel!), Jesus as the Fountain of Living "
+    },
+    {
       "id": "john_6",
       "file": "chapters/john_6.json",
       "book": "John",
@@ -1915,6 +1948,28 @@
       "subtitle": "NT Decoder Key — Paul’s First Missionary Launch & Monumental Synagogue Sermon at Pisidian An"
     },
     {
+      "id": "romans_2",
+      "file": "chapters/romans_2.json",
+      "book": "Romans",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 2",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — God’s Kindness Leading to Repentance, Total Impartiality in Judgment (“No R"
+    },
+    {
+      "id": "romans_8",
+      "file": "chapters/romans_8.json",
+      "book": "Romans",
+      "chapter": 8,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 8",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Summit of Assurance: “No Condemnation” (Isa 43:25; 44:22!), Christ as L"
+    },
+    {
       "id": "romans_10",
       "file": "chapters/romans_10.json",
       "book": "Romans",
@@ -1948,6 +2003,39 @@
       "subtitle": "Paul’s Second Psalm 94 Strike — Loss of Reward & The Anti-Boasting Fire Test: Every believer"
     },
     {
+      "id": "1_corinthians_7",
+      "file": "chapters/1_corinthians_7.json",
+      "book": "1 Corinthians",
+      "chapter": 7,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 7",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Marriage, Singleness, Christ’s Contagious Holiness Over Mixed Households (v"
+    },
+    {
+      "id": "1_corinthians_15",
+      "file": "chapters/1_corinthians_15.json",
+      "book": "1 Corinthians",
+      "chapter": 15,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 15",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Resurrection Manifesto: Earliest Apostolic Creed (“According to the Scr"
+    },
+    {
+      "id": "galatians_3",
+      "file": "chapters/galatians_3.json",
+      "book": "Galatians",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Galatians 3",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Six Interlocking OT Quotations Proving Justification by Faith Alone: Gospel"
+    },
+    {
       "id": "ephesians_2",
       "file": "chapters/ephesians_2.json",
       "book": "Ephesians",
@@ -1957,6 +2045,17 @@
       "label": "Ephesians 2",
       "lxxLabel": "GNT",
       "subtitle": "Paul’s constitutional blueprint of Gentile inclusion: rescued from the cosmic powers of the "
+    },
+    {
+      "id": "1_thessalonians_4",
+      "file": "chapters/1_thessalonians_4.json",
+      "book": "1 Thessalonians",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Thessalonians 4",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — Sexual Holiness, Honest Quiet Labor (vv. 11–12!), “Asleep in Jesus,” Return"
     },
     {
       "id": "1_thessalonians_5",
@@ -2001,6 +2100,17 @@
       "label": "Hebrews 10",
       "lxxLabel": "GNT",
       "subtitle": "Completes Hebrews 9’s Starting Gun argument: decoding the Law as a shadow of Christ’s once-f"
+    },
+    {
+      "id": "hebrews_11",
+      "file": "chapters/hebrews_11.json",
+      "book": "Hebrews",
+      "chapter": 11,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 11",
+      "lxxLabel": "GNT",
+      "subtitle": "NT Decoder Key — The Hall of Faith Built Entirely on Septuagint Torah & Prophets: Defining f"
     },
     {
       "id": "james_2",

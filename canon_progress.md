@@ -1,8 +1,9 @@
 # EMMAUS — Bible Decoder · Codex Build Tracker
 
-**Current Progress:** **206 / 1,190 Chapters Decoded** (OT: 163 / 930 in Brenton LXX · NT: 43 / 260 in KJV — **1,052 Decoder Highlights** · **487 Inline Glosses** · **1,007 / 1,958 Personal Notes [`51.4%`] Covered — OVER HALF OF ALL NOTES!**)  
+**Current Progress:** **216 / 1,190 Chapters Decoded** (OT: 165 / 930 in Brenton LXX · NT: 51 / 260 in KJV — **1,096 Decoder Highlights** · **507 Inline Glosses** · **1,077 / 1,958 Personal Notes [`55.0%`] Covered!**)  
 **Integrated Study Archive (`notes/my_notes.json` & `notes/my_highlights.json`):** **100% OF ALL 66 BOOKS / 1,189 KJV CHAPTERS** — **1,958 Study Notes** & **13,380 Highlighted Verse-Versions / 46,606 Merged Color Segments** across 970 chapters.  
 **Milestones Completed:**
+- **Personal Notes Priority Wave 5 (All 10 Remaining 7-Note Chapters — 70 Notes Unlocked → `55.0%` Total Notes & `507` Glosses!):** **COMPLETE (10 / 10 — `Jer 50 [LXX 27]`, `Hos 13`, `John 4`, `Rom 2 & 8`, `1 Cor 7 & 15`, `Gal 3`, `1 Thess 4`, `Heb 11`)**
 - **Personal Notes Priority Wave 4 + COMPLETE BOOK OF HABAKKUK (`3/3`) (12 Chapters · 87 Notes Unlocked — Crossed `200+` Chapters & `51.4%` of All Notes!):** **COMPLETE (12 / 12 — `1 Sam 10`, `Job 5`, `Ezek 3`, `Hab 1–3`, `John 6 & 12`, `1 Thess 5`, `Gen 19`, `Jer 3 & 7`)**
 - **Personal Notes Priority Wave 3 (Top 16 Remaining High-Note Chapters — 163 Notes Unlocked):** **COMPLETE (16 / 16 — `Job 30`, `Jer 8–9`, `Deut 2`, `Ps 69`, `Ezek 5`, `Zeph 2`, `Matt 5`, `Acts 10 & 13`, `Rom 10`, `Jas 2`, `Luke 19 & 21`, `2 Thess 2`, `1 Pet 1`)**
 - **FULL BOOK MILESTONE — THE ENTIRE BOOK OF ISAIAH (Isaiah 1–66 · 185+ Personal Notes Integrated):** **COMPLETE (66 / 66)**
@@ -21,6 +22,20 @@
 - **Personal Notes Priority Wave 2 (Next Top 5 Heaviest-Noted Chapters — 73 Notes):** **COMPLETE (5 / 5 — Matthew 24, Revelation 18, Jeremiah 6, Isaiah 10, Revelation 6)**
 
 **Ethos:** Solo chapter-by-chapter analysis (no auto-generated filler, strict 4–10 high-signal cap, exact MT/LXX/DSS verification, mandatory English translations under every Hebrew & Greek Decoder box).
+
+---
+
+## Personal Notes Priority Wave 5 (All 10 Remaining 7-Note Chapters · 70 Notes Unlocked)
+- [x] **Jeremiah 50 (LXX 27)** (`chapters/jeremiah_50.json` — 7 notes) — Twin Babylon oracle to `Jer 51`: Israel & Judah weeping home together (`vv. 4–5` → `Zech 12:10`), **direct source of `Rev 18:4` (*"Flee out of the midst of Babylon"*, `v. 8`)**, total pardon *"sins sought & none found"* (`v. 20` → `Rom 11:32`), **verbatim `Rev 18:6` payback (`v. 29`)**, *"their Redeemer is STRONG"* (`v. 34` → `Rev 18:8`) & Sodom ruin (`v. 40`)
+- [x] **Hosea 13** (`chapters/hosea_13.json` — 7 notes, `15v` LXX) — **Expanded LXX Creator hymn + *"no Saviour beside Me"* (`v. 4` → `Titus 3:4–6; John 10:30`)**, **exact `Dan 7 / Rev 13` leopard-bear-lion triad (`vv. 7–8`)**, kings given in anger (`v. 11` → `1 Sam 8; Luke 19:14`), and **smoking-gun LXX `v. 14` (*"O Hades, where is thy STING?"* → verbatim `1 Cor 15:55`!)**
+- [x] **John 4** (`chapters/john_4.json` — 7 notes) — NT Key: Joseph’s parcel at Sychar (`LXX Gen 48:22`), Living Water thread (`Jer 2:13; Ps 36:9 → Rev 21:6; 22:1`), **Joseph-Charter pillar *"salvation is of the Jews"* (`v. 22`)**, **Burning-Bush `Ἐγώ εἰμι` (*"I AM"*) spoken straight to a Samaritan Torah-believer (`v. 26`)**, white harvest & two days (`vv. 35–43` → `Hos 6:2`)
+- [x] **Romans 2** (`chapters/romans_2.json` — 7 notes) — NT Key: Goodness leading to repentance (`v. 4` ← `Ps 32`), impartial Judge (`v. 11` ← `Deut 10:17; Jas 2:1`), **verbatim LXX `Isa 52:5` (*"Name blasphemed through you among the Gentiles"*, `v. 24`)**, heart circumcision & Hebrew *Yehudah* (*"Praise"*) wordplay (`vv. 28–29` ← `Deut 30:6; Jer 9:25–26`)
+- [x] **Romans 8** (`chapters/romans_8.json` — 7 notes) — NT Key: *"No condemnation"* (`Isa 43:25`) & Levitical Sin-Offering (`v. 3`), full Trinitarian Resurrection witness (`v. 11` ← `Ezek 37:14`), groaning creation reversing `Gen 3:17` (`vv. 19–23`), **verbatim LXX `Gen 22:16` Akedah (*"spared not His own Son"*, `v. 32`)**, **verbatim LXX `Ps 43:23 [44:22]`** & *"more than conquerors"* (`vv. 36–39`)
+- [x] **1 Corinthians 7** (`chapters/1_corinthians_7.json` — 7 notes) — NT Key: Contagious New Covenant holiness over mixed households reversing `Hag 2:12` (`vv. 14–16` + `Ezek 44:19; Prov 3:33; 1 Clement 46`), circumcision vs. obedience (`v. 19`), bought with a price (`v. 23` ← `Isa 52:3`), living lightly while *"the fashion of this world passeth away"* (`vv. 29–31`)
+- [x] **1 Corinthians 15** (`chapters/1_corinthians_15.json` — 7 notes) — NT Key: Earliest Gospel Creed *"according to the Scriptures"* (`vv. 3–8`), `Lev 23:10` Firstfruits & 3-stage Resurrection / Millennial order (`vv. 20–28` ← `Ps 110:1; 8:6`), verbatim LXX `Gen 2:7` Last Adam (`v. 45`), Last-Trump mystery (`vv. 51–52` ← `Isa 26:19–21`), and **double OT victory shout fusing MT `Isa 25:8` + LXX `Hos 13:14` (`vv. 54–57`)**
+- [x] **Galatians 3** (`chapters/galatians_3.json` — 7 notes) — NT Key: **Seven OT pillars proving faith alone:** LXX `Gen 15:6`, LXX `Gen 12:3` *"pre-evangelized Gospel"* (`v. 8`), LXX `Deut 27:26` (+ *"ALL"*), `Hab 2:4`, `Lev 18:5`, **LXX `Deut 21:23` curse of the tree (`v. 13`)**, singular Seed (`v. 16`) & **smoking-gun LXX `Exod 12:40` 430-year lock (`v. 17`)**, Torah as *paidagogos* (`v. 24`)
+- [x] **1 Thessalonians 4** (`chapters/1_thessalonians_4.json` — 7 notes) — NT Key: Quiet honest labor & voluntary stewardship (`vv. 11–12`), body sleeps / spirit with Christ returning like `Zech 14:5` (`vv. 13–14`), `"by the word of the Lord"` (`Matt 24:30–31`), shout + archangel + `Exod 19:16` Trump of God, and **`ἁρπαγησόμεθα` (*harpazo* / caught up in clouds to royal `ἀπάντησις` meeting in the air, `vv. 16–18`)**
+- [x] **Hebrews 11** (`chapters/hebrews_11.json` — 7 notes) — NT Key: **Hall of Faith built on LXX Torah:** faith as title-deed (`v. 1`), **verbatim LXX `Gen 5:24` Enoch (`vv. 5–6`)**, Abraham’s Heavenly City with foundations (`vv. 10, 16` → `Rev 21`), `Gen 22` Moriah resurrection parable (`v. 19`), **smoking-gun LXX `Gen 47:31` Jacob’s *"staff"* (`v. 21`)**, Moses esteeming *"reproach of Christ"* (`v. 26`), Rahab & OT/NT saints perfected together (`vv. 31, 40`)
 
 ---
 
