@@ -1,0 +1,171 @@
+{
+  "book": "Isaiah",
+  "chapter": 25,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Song After the Fallen City, the Messianic Banquet for All Nations on Mount Zion (v. 6!), the Death-Shroud Lifted (MT v. 7), “Death Swallowed Up Forever” & Every Tear Wiped Away (v. 8 → 1 Cor 15:54 & Rev 21:4!): Rising immediately after Isaiah 24’s cosmic judgment and falling wall, Isaiah 25 bursts into jubilant praise! The ungodly city lies permanently ruined while God shelters the poor (vv. 1–5); then YHWH spreads a lavish coronation banquet of rich food and fine aged wine on Mount Zion “for ALL the nations” (v. 6 → Matt 8:11; Rev 19:9!), rips away the burial shroud/veil covering all peoples (MT v. 7), swallows up Death itself forever (MT v. 8 → quoted by Paul in 1 Corinthians 15:54!), wipes every tear from every face and erases His people’s reproach from all the earth (v. 8b → Revelation 7:17; 21:4!), while the redeemed cry: “Lo, this is our God; we have waited for Him, and He will save us!” (v. 9)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "O Lord God, I will glorify thee, I will sing to thy name; for thou hast done wonderful things, [even] an ancient [and] faithful counsel. So be it.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For thou hast made cities a heap, [even] cities [made] strong that their foundations should not fall: the city of ungodly men shall not be built for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Therefore shall the poor people bless thee, and cities of injured men shall bless thee.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For thou hast been a helper to every lowly city, and a shelter to them that were disheartened by reason of poverty: thou shalt deliver them from wicked men: [thou hast been] a shelter of them that thirst, and a refreshing air to injured men.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "[We were] as faint-hearted men thirsting in Sion, by reason of ungodly men to whom thou didst deliver us.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the Lord of hosts shall make [a feast] for all the nations: on this mount they shall drink gladness, they shall drink wine:",
+      "highlights": [
+        {
+          "phrase": "And the Lord of hosts shall make [a feast] for all the nations: on this mount they shall drink gladness, they shall drink wine:",
+          "type": "legal_covenant",
+          "preview": "THE MESSIANIC CORONATION BANQUET FOR ALL NATIONS (vv. 6–7)! → Direct OT blueprint of Matthew 8:11 (“many shall come from the east and west, and sit down with Abraham, Isaac, and Jacob”) & the Marriage Supper of the Lamb (Rev 19:9)!",
+          "hebrew": "וְעָשָׂה יְהוָה צְבָאוֹת לְכָל־הָעַמִּים בָּהָר הַזֶּה מִשְׁתֵּה שְׁמָנִים מִשְׁתֵּה שְׁמָרִים (“On this mountain YHWH of hosts will make for all peoples a feast of rich food, a feast of well-aged wine”)",
+          "lxx_greek": "Καὶ ποιήσει κύριος σαβαωθ πᾶσι τοῖς ἔθνεσιν ἐπὶ τὸ ὄρος τοῦτο· πίονται εὐφροσύνην, πίονται οἶνον (“And the Lord Sabaoth shall make [a feast] for all the nations on this mountain; they shall drink gladness, they shall drink wine”)",
+          "nt_key": "Matthew 8:11; Luke 13:29; Luke 22:18; Revelation 19:7–9",
+          "note": "Read v. 6 alongside MT v. 7 (“And He will destroy on this mountain the shroud/veil cast over all peoples, the covering spread over all nations”)! As your study note asks, WHO is invited to Mount Zion’s banquet? Not one ethnic clique alone, and not unrepentant rebels (v. 10 Moab trodden down)—rather, redeemed people from “ALL the nations” (πᾶσι τοῖς ἔθνεσιν) whose shroud of death and spiritual blindness has been torn off by Christ so they rejoice at the Lamb’s Supper (Matt 8:11; Rev 19:9)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa25_death_swallowed"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "they shall anoint themselves with ointment in this mountain. Impart thou all these things to the nations; for this is [God's] counsel upon all the nations.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Impart thou all these things to the nations;",
+          "greek": "παράδος ταῦτα πάντα τοῖς ἔθνεσιν",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'He will swallow up on this mountain the shroud/veil spread over all nations' — the burial veil of death and spiritual blindness lifted at Christ's return!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Death has prevailed and swallowed [men] up; but again the Lord God has taken away every tear from every face. He has taken away the reproach of [his] people from all the earth: for the mouth of the Lord has spoken it.",
+      "highlights": [
+        {
+          "phrase": "Death has prevailed and swallowed [men] up; but again the Lord God has taken away every tear from every face. He has taken away the reproach of [his] people from all the earth:",
+          "type": "lxx_bridge",
+          "preview": "BLOCKBUSTER MT vs. LXX CONTRAST → 1 CORINTHIANS 15:54 & REVELATION 21:4! → MT: “He will swallow up DEATH forever” (Paul’s Resurrection victory cry!) · LXX: “Death prevailed and swallowed up; YET AGAIN God wiped away every tear”!",
+          "hebrew": "בִּלַּע הַמָּוֶת לָנֶצַח וּמָחָה אֲדֹנָי יְהוִה דִּמְעָה מֵעַל כָּל־פָּנִים וְחֶרְפַּת עַמּוֹ יָסִיר מֵעַל כָּל־הָאָרֶץ (“He will swallow up death forever; and the Lord YHWH will wipe away tears from all faces, and the reproach of His people He will take away from all the earth”)",
+          "lxx_greek": "κατέπιεν ὁ θάνατος ἰσχύσας, καὶ πάλιν ἀφεῖλεν ὁ θεὸς πᾶν δάκρυον ἀπὸ παντὸς προσώπου· τὸ ὄνειδος τοῦ λαοῦ ἀφεῖλεν ἀπὸ πάσης τῆς γῆς (“Death prevailed and swallowed up, and again God removed every tear from every face; He took away the reproach of the people from all the earth”)",
+          "nt_key": "1 Corinthians 15:54; Revelation 7:17; Revelation 21:4; Hebrews 2:14–15",
+          "note": "What a classic Bible-decoder gem! In Hebrew, בִּלַּע הַמָּוֶת (“He [God] swallowed up Death”) has no explicit case endings, so LXX accidentally made Death the subject (“Death prevailed and swallowed men up—YET God wiped away every tear!”), whereas Paul in 1 Corinthians 15:54 follows MT/Theodotion’s triumphant passive: “Death is swallowed up in victory [Κατεπόθη ὁ θάνατος εἰς νῖκος]!” Then John quotes the second clause verbatim in Revelation 7:17 & 21:4 (“God shall wipe away all tears from their eyes”)—AND notice the Joseph-Charter promise right beside it: God removes “the reproach of His people [Israel] from ALL the earth” forever!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa25_death_swallowed"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Death has prevailed and swallowed [men] up;",
+          "greek": "κατέπιεν ὁ θάνατος ἰσχύσας",
+          "tag": "LXX ⇄ MT",
+          "tip": "Famous subject flip! MT reads 'HE [YHWH] will swallow up Death forever/in victory' — quoted by Paul in 1 Corinthians 15:54, followed immediately by Rev 21:4's wiped tears!"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And in that day they shall say, Behold our God in whom we have trusted, and he shall save us: this [is] the Lord; we have waited for him, and we have exulted, and will rejoice in our salvation.",
+      "highlights": [
+        {
+          "phrase": "Behold our God in whom we have trusted, and he shall save us: this [is] the Lord; we have waited for him, and we have exulted, and will rejoice in our salvation.",
+          "type": "legal_covenant",
+          "preview": "THE SECOND COMING ACCLAMATION (v. 9 → TITUS 2:13; HEB 9:28)! → “Lo, THIS is our God; we have waited for Him!” — Messiah’s physical appearing met with pure joy by those who waited for Him!",
+          "hebrew": "הִנֵּה אֱלֹהֵינוּ זֶה קִוִּינוּ לוֹ וְיוֹשִׁיעֵנוּ זֶה יְהוָה קִוִּינוּ לוֹ נָגִילָה וְנִשְׂמְחָה בִּישׁוּעָתוֹ (“Behold, this is our God; we have waited for Him, that He might save us. This is YHWH; we have waited for Him; let us be glad and rejoice in His salvation”)",
+          "lxx_greek": "Ἰδοὺ ὁ θεὸς ἡμῶν, ἐφ᾽ ᾧ ἠλπίζομεν καὶ ἠγαλλιώμεθα, οὗτος κύριος, ὑπεμείναμεν αὐτῷ καὶ ἠγαλλιώμεθα καὶ εὐφρανθησόμεθα ἐπὶ τῇ σωτηρίᾳ ἡμῶν (“Behold our God, in whom we hoped and rejoiced; this is the Lord, we waited for Him, and we have exulted and will rejoice in our salvation”)",
+          "nt_key": "Hebrews 9:28; Titus 2:13; 2 Thessalonians 1:10; Revelation 19:6–7",
+          "note": "Read the triumphant pointing finger in Hebrew: זֶה אֱלֹהֵינוּ (“THIS ONE is our God! THIS ONE is YHWH!”). On the day Death is swallowed up and the Lamb descends to Mount Zion, the waiting saints don’t ask who He is—they point straight at the returning King and shout: “THIS is our God; we have waited for Him!”",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa25_death_swallowed"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "God will give rest on this mountain, and the country of Moab shall be trodden down, as they tread the floor with waggons.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And he shall spread forth his hands, even as he also brings down [man] to destroy [him]: and he shall bring low his pride [in regard to the thing] on which he has laid his hands.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And he shall bring down the height of the refuge of the wall, and it shall come down even to the ground.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 25,
+  "lxx_structural_note": "MT 25 = LXX 25 (exact 12-verse alignment). Look at ONE OF THE MOST FASCINATING LXX ⇄ MT INVERSIONS IN THE BIBLE at v. 8! MT reads “He [YHWH] will swallow up Death forever” (בִּלַּע הַמָּוֶת לָנֶצַח—which Paul quotes via Theodotion’s Greek in 1 Corinthians 15:54 as “Death is swallowed up in victory”!), whereas Old Greek LXX inverted the subject to “Death prevailed and swallowed [men] up”—before BOTH texts unite identically on the glorious promise: “and the Lord God has wiped away every tear from every face” (Rev 7:17; 21:4)!",
+  "exhibits": [
+    {
+      "id": "isa25_death_swallowed",
+      "type": "table",
+      "title": "Isaiah 25:6–9 — The Resurrection Banquet & Tri-Witness Death Reversal",
+      "subtitle": "How four verses in Isaiah 25 anchor Matthew 8:11, 1 Corinthians 15:54, and Revelation 7:17 & 21:4.",
+      "verses": [
+        6,
+        8,
+        9
+      ],
+      "columns": [
+        "Verse",
+        "Isaiah 25 Witness",
+        "New Testament Fulfillment"
+      ],
+      "rows": [
+        [
+          "v. 6",
+          "Lavish feast of wine & rich food on Mount Zion for ALL nations",
+          "Sitting down with Abraham, Isaac & Jacob (Matt 8:11); Marriage Supper (Rev 19:9)"
+        ],
+        [
+          "v. 7 (MT)",
+          "Burial shroud / veil over all peoples destroyed on Mount Zion",
+          "Spiritual veil lifted in Christ (2 Cor 3:14–16) & death’s shroud removed"
+        ],
+        [
+          "v. 8",
+          "MT: “Swallows up Death forever” · Both: “Wipes every tear from every face”",
+          "1 Corinthians 15:54 (“Death swallowed up in victory”) & Rev 7:17; 21:4"
+        ],
+        [
+          "v. 9",
+          "“Behold, THIS is our God; we have waited for Him!”",
+          "Appearing to those who eagerly wait for Him (Heb 9:28; Titus 2:13)"
+        ]
+      ]
+    }
+  ]
+}

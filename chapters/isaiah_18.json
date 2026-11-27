@@ -1,0 +1,140 @@
+{
+  "book": "Isaiah",
+  "chapter": 18,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Envoy From Beyond the Rivers of Cush (Ethiopia), the Mountain Banner & Trumpet to the World, God Watching Quietly Before Pruning & Ethiopian Tribute Brought to Mount Zion (Acts 8:27–39!): When ambassadors from the Cushite-Ethiopian dynasty of Egypt race down the Nile in papyrus boats trying to recruit Judah into an anti-Assyrian military alliance (vv. 1–2), Isaiah sends them straight home with a global announcement: watch for God’s OWN banner and trumpet on the mountains (v. 3)! From His heavenly dwelling God watches calmly like shimmering harvest heat (v. 4), then abruptly prunes the invader’s budding war-plans and leaves their army as a feast for mountain vultures and beasts (vv. 5–6 → Ezek 39:17; Rev 19:17!)—moving that far-off nation to bring gifts directly to “the place of the Name of the Lord of hosts, Mount Sion” (v. 7 → Ps 68:31; Acts 8:27–39)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Woe to you, ye wings of the land of ships, beyond the rivers of Ethiopia.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "He sends messengers by the sea, and paper letters on the water: for swift messengers shall go to a lofty nation, and to a strange and harsh people. Who is beyond it? a nation not looked for, and trodden down.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "paper letters on the water",
+          "greek": "ἐπιστολὰς βιβλίνας ἐπάνω τοῦ ὕδατος",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'vessels of papyrus' (light Nile reed-boats); LXX translates papyrus as 'papyrus letters' sent swiftly over water!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Now all the rivers of the land shall be inhabited as an inhabited country; their land shall be as when a signal is raised from a mountain; it shall be audible as the sound of a trumpet.",
+      "highlights": [
+        {
+          "phrase": "their land shall be as when a signal is raised from a mountain; it shall be audible as the sound of a trumpet.",
+          "type": "typology_clock",
+          "preview": "MOUNTAIN BANNER & TRUMPET HEARD BY ALL EARTH’S INHABITANTS! → MT explicitly addresses “All ye inhabitants of the world” — echoing Isaiah 11:10–12’s Banner & Matthew 24:31’s Great Trumpet!",
+          "hebrew": "כָּל־יֹשְׁבֵי תֵבֵל וְשֹׁכְנֵי אָרֶץ כִּנְשֹׂא־נֵס הָרִים תִּרְאוּ וְכִתְקֹעַ שׁוֹפָר תִּשְׁמָעוּ (“All you inhabitants of the world, you who dwell on the earth, when a signal/banner [nes] is raised on the mountains, look! When a trumpet [shophar] is blown, hear!”)",
+          "lxx_greek": "πάντες ὡς χώρα οἰκουμένη κατοικηθήσεται ἡ χώρα αὐτῶν, ὡσεὶ σημεῖον ἀπὸ ὄρους ἀρθῇ, ὡς σάλπιγγος φωνὴ ἀκουστὸν ἔσται (“All their land shall be inhabited like an inhabited country; as when a signal is lifted from a mountain, like the sound of a trumpet it shall be heard”)",
+          "nt_key": "Matthew 24:30–31; Isaiah 11:12; Isaiah 27:13; 1 Thessalonians 4:16",
+          "note": "Isaiah turns a local 715 BC diplomatic crisis with Cushite envoys into a worldwide summons! Don’t trust frantic geopolitical alliances (vv. 1–2): watch for the Lord’s OWN Banner lifted on the mountains and His Shophar sounding across the whole earth!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa18_cush_zion"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "For thus said the Lord to me, There shall be security in my city, as the light of noonday heat, and it shall be as a cloud of dew in the day of harvest.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Before the reaping time, when the flower has been completely formed, and the unripe grape has put forth its flower and blossomed, then shall he take away the little clusters with pruning-hooks, and shall take away the small branches, and cut them off;",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "and he shall leave [them] together to the birds of the sky, and to the wild beasts of the earth: and the fowls of the sky shall be gathered upon them, and all the beasts of the land shall come upon him.",
+      "highlights": [
+        {
+          "phrase": "and he shall leave [them] together to the birds of the sky, and to the wild beasts of the earth: and the fowls of the sky shall be gathered upon them,",
+          "type": "typology_clock",
+          "preview": "THE BIRDS’ SUPPER ON FALLEN INVADERS → Direct prophetic link to Ezekiel 39:4, 17–20 & Revelation 19:17–18, as God silently waits until the enemy’s scheme ripens and prunes it in one stroke (vv. 4–5)!",
+          "hebrew": "יֵעָזְבוּ יַחְדָּו לְעֵיט הָרִים וּלְבֶהֱמַת הָאָרֶץ וְקָץ עָלָיו הָעַיִט וְכָל־בֶּהֱמַת הָאָרֶץ עָלָיו תֶּחֱרָף (“They shall all of them be left to the birds of prey of the mountains and to the beasts of the earth; the birds of prey will summer on them, and all the beasts of the earth will winter on them”)",
+          "lxx_greek": "καὶ καταλείψει ἅμα τοῖς πετεινοῖς τοῦ οὐρανοῦ καὶ τοῖς θηρίοις τῆς γῆς, καὶ συναχθήσεται ἐπ᾽ αὐτοὺς τὰ πετεινὰ τοῦ οὐρανοῦ, καὶ πάντα τὰ θηρία τῆς γῆς ἐπ᾽ αὐτὸν ἥξει (“And he shall leave them together to the birds of heaven and wild beasts of the earth, and the birds of heaven shall gather upon them and all beasts of the earth shall come upon him”)",
+          "nt_key": "Ezekiel 39:4, 17–20; Revelation 19:17–18; Matthew 24:28",
+          "note": "Look at God’s terrifying calm in vv. 4–5: He doesn’t panic when empires mobilize—He waits quietly until the invader’s plots blossom right before harvest, then swings the pruning hook in one decisive act and leaves the fallen host to the birds of the sky!",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "In that time shall presents be brought to the Lord of hosts from a people afflicted and peeled, and from a people great from henceforth and for ever; a nation hoping and [yet] trodden down, which is in a part of a river of his land, to the place where is the name of the Lord of hosts, the mount Sion.",
+      "highlights": [
+        {
+          "phrase": "In that time shall presents be brought to the Lord of hosts from a people afflicted and peeled",
+          "type": "legal_covenant",
+          "preview": "AFRICA / ETHIOPIA BRINGING WORSHIP TO MOUNT ZION! → Echoes Psalm 68:31 (“Ethiopia shall soon stretch out her hands unto God”) & Zephaniah 3:10 — firstfruits seen in the Ethiopian eunuch of Acts 8:27–39!",
+          "hebrew": "בָּעֵת הַהִיא יוּבַל־שַׁי לַיהוָה צְבָאוֹת עַם מְמֻשָּׁךְ וּמוֹרָט ... אֶל־מְקוֹם שֵׁם־יְהוָה צְבָאוֹת הַר־צִיּוֹן (“At that time tribute will be brought to YHWH of hosts from a people tall and smooth ... to the place of the name of YHWH of hosts, Mount Zion”)",
+          "lxx_greek": "ἐν τῷ καιρῷ ἐκείνῳ οἰσθήσεται δῶρα κυρίῳ σαβαωθ ἐκ λαοῦ τεθλιμμένου καὶ τετιλμένου ... εἰς τὸν τόπον, οὗ τὸ ὄνομα κυρίου σαβαωθ, ὄρος Σιων (“In that time gifts shall be brought to the Lord Sabaoth from a people afflicted and plucked ... to the place where the name of the Lord Sabaoth is, Mount Zion”)",
+          "nt_key": "Acts 8:27–39; Psalm 68:31; Zephaniah 3:10; Revelation 21:24",
+          "note": "Remember the exact verse that launched the Gospel into Africa in Acts 8? An Ethiopian royal treasurer had just traveled all the way up from Cush to worship at Jerusalem and was reading the Scroll of Isaiah! Isaiah 18:7 promises that remote Cush—once offering carnal military aid—will ultimately bring willing worship straight to Mount Zion!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa18_cush_zion"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "presents be brought to the Lord of hosts",
+          "greek": "οἰσθήσεται δῶρα κυρίῳ σαβαωθ",
+          "tag": "NT Link",
+          "tip": "Echoes Psalm 68:31 & Zephaniah 3:10 — seen in firstfruits when the Ethiopian court official travels to Jerusalem reading Isaiah (Acts 8:27–39)!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 18,
+  "lxx_structural_note": "MT 18 = LXX 18 (exact 7-verse alignment). Look at v. 1–2: MT’s vivid Hebrew “land of whirring wings” (צִלְצַל כְּנָפַיִם—buzzing Nile insects or double-winged sails) is rendered in LXX as “wings of the land of ships” (πλοίων πτέρυγες), and MT’s “vessels of papyrus” (גֹּמֶא) becomes “paper letters on the water” (ἐπιστολὰς βιβλίνας)!",
+  "exhibits": [
+    {
+      "id": "isa18_cush_zion",
+      "type": "table",
+      "title": "Isaiah 18 — From Human Diplomacy to Mount Zion Worship",
+      "subtitle": "How Isaiah 18 redirects Cushite-Ethiopian envoys from military coalitions to the King of Mount Zion.",
+      "verses": [
+        3,
+        6,
+        7
+      ],
+      "columns": [
+        "Verse",
+        "Action",
+        "Canonical Parallel"
+      ],
+      "rows": [
+        [
+          "vv. 1–3",
+          "Cushite envoys told to watch for God’s Banner & Shophar on the mountains",
+          "Isaiah 11:12; Matthew 24:30–31"
+        ],
+        [
+          "vv. 4–6",
+          "God waits quietly, then prunes invaders for birds & beasts",
+          "Ezekiel 39:17–20; Revelation 19:17–18"
+        ],
+        [
+          "v. 7",
+          "Cush/Ethiopia brings gifts to the Name of YHWH on Mount Zion",
+          "Psalm 68:31; Zephaniah 3:10; Acts 8:27–39"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "book": "Isaiah",
+  "chapter": 7,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Virgin Birth Sign of Immanuel (v. 14 → Matt 1:23!), the 65-Year Ephraim Countdown & Assyria as God’s Hired Razor: When Syria (Aram) and northern Israel (Ephraim) march on Jerusalem to depose David’s line, God sends Isaiah and his son Shear-jashub (“A Remnant Shall Return”) to steady trembling King Ahaz—foretelling Ephraim’s collapse within 65 years (v. 8) and declaring “if ye believe not, neither shall ye be established” (v. 9). When hypocritical Ahaz refuses to ask for a sign, God bypasses him and addresses the entire “House of David” with the supreme sign of history: “Behold, a virgin [LXX ἡ παρθένος!] shall conceive... and call his name Emmanuel [God with us]” (v. 14 → quoted verbatim in Matthew 1:23!), before warning that unbelieving Judah will be shaved bare by God’s “hired razor,” the king of Assyria (vv. 17–25)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass in the days of Achaz [the son] of Joatham, the son of Ozias, king of Juda, there came up Rasin king of Aram, and Phakee son of Romelias, king of Israel, against Jerusalem to war against it, but they could not take it.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And a message was brought to the house of David, saying, Aram has conspired with Ephraim. And his soul was amazed, and the soul of his people, as in a wood a tree is moved by the wind.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the Lord said to Esaias, Go forth to meet Achaz, thou, and thy son Jasub who is left, to the pool of the upper way of the fuller's field.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "thy son Jasub who is left",
+          "greek": "ὁ καταλειφθεὶς Ιασουβ ὁ υἱός σου",
+          "tag": "Hebrew Root",
+          "tip": "Hebrew Shear-jashub means 'A Remnant Shall Return' — Isaiah's own son stood as a walking sermon of both judgment and preserved mercy (Rom 9:27)!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And thou shalt say to him, Take care to be quiet, and fear not, neither let thy soul be disheartened because of these two smoking firebrands: for when my fierce anger is over, I will heal again.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And [as for] the son of Aram, and the son of Romelias, forasmuch as they have devised an evil counsel, [saying],",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "We will go up against Judea, and having conferred with them we will turn them away to our side, and we will make the son of Tabeel king of it;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "thus saith the Lord of hosts, This counsel shall not abide, nor come to pass.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But the head of Aram is Damascus, and the head of Damascus, Rasim; and yet within sixty and five years the kingdom of Ephraim shall cease from [being] a people.",
+      "highlights": [
+        {
+          "phrase": "and yet within sixty and five years the kingdom of Ephraim shall cease from [being] a people.",
+          "type": "typology_clock",
+          "preview": "EXACT 65-YEAR PROPHETIC COUNTDOWN (734 BC → 669 BC)! → Fulfilled to the year when Esarhaddon & Ashurbanipal resettled Samaria with foreign colonists (2 Kgs 17:24; Ezra 4:2)!",
+          "hebrew": "וּבְעוֹד שִׁשִּׁים וְחָמֵשׁ שָׁנָה יֵחַת אֶפְרַיִם מֵעָם (“And within sixty-five years Ephraim will be shattered from being a people”)",
+          "lxx_greek": "ἀλλ᾽ ἔτι ἑξήκοντα καὶ πέντε ἐτῶν ἐκλείψει ἡ βασιλεία Εφραιμ ἀπὸ λαοῦ (“Yet within sixty-five years the kingdom of Ephraim shall fail from being a people”)",
+          "nt_key": "2 Kings 17:6, 24; Ezra 4:2; Isaiah 7:9",
+          "note": "Check the calendar precision! Isaiah spoke this oracle around 734 BC; Samaria fell in 722 BC, and roughly 65 years later (c. 669 BC) Assyrian emperor Esarhaddon imported pagan populations into Samaria (Ezra 4:2), permanently extinguishing the northern kingdom as an independent state—proving God’s clocks hit their target to the exact year!",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And the head of Ephraim is Somoron, and the head of Somoron the son of Romelias: but if ye believe not, neither will ye at all understand.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the Lord again spoke to Achaz, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Ask for thyself a sign of the Lord thy God, in the depth or in the height.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Achaz said, I will not ask, neither will I tempt the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And he said, Hear ye now, O house of David; is it a little thing for you to contend with men? and how do ye contend against the Lord?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Therefore the Lord himself shall give you a sign; behold, a virgin shall conceive in the womb, and shall bring forth a son, and thou shalt call his name Emmanuel.",
+      "highlights": [
+        {
+          "phrase": "Therefore the Lord himself shall give you a sign; behold, a virgin shall conceive in the womb, and shall bring forth a son, and thou shalt call his name Emmanuel.",
+          "type": "lxx_bridge",
+          "preview": "THE CROWN-JEWEL LXX MESSIANIC SIGN QUOTED VERBATIM IN MATTHEW 1:23! → Pre-Christian Jewish translators rendered הָעַלְמָה explicitly as ἡ παρθένος (“the virgin”) — fulfilled in Mary & Jesus (“God with us”)!",
+          "hebrew": "לָכֵן יִתֵּן אֲדֹנָי הוּא לָכֶם אוֹת הִנֵּה הָעַלְמָה הָרָה וְיֹלֶדֶת בֵּן וְקָרָאת שְׁמוֹ עִמָּנוּ אֵל (“Therefore the Lord Himself will give you [plural] a sign: behold, the maiden/virgin conceives and bears a son, and shall call his name Immanuel [God with us]”)",
+          "lxx_greek": "διὰ τοῦτο δώσει κύριος αὐτὸς ὑμῖν σημεῖον· ἰδοὺ ἡ παρθένος ἐν γαστρὶ ἕξει καὶ τέξεται υἱόν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ Εμμανουηλ (“Therefore the Lord Himself will give you a sign: behold, the virgin shall have in the womb and bear a son, and you shall call his name Emmanuel”)",
+          "nt_key": "Matthew 1:22–23; Luke 1:27–35; Isaiah 8:8, 10; Genesis 3:15",
+          "note": "Notice two unmistakable proofs inside the grammar! First, in v. 13–14 God switches from singular Ahaz to PLURAL “you” (לָכֶם / ὑμῖν—addressing the whole House of David across the centuries!). Second, an ordinary young woman getting married and having a baby would never be an earth-shattering “sign in the depth or height” (v. 11)—which is why pre-Christian Alexandrian Jews translated הָעַלְמָה as ἡ παρθένος (“the virgin”), preparing the exact verse Matthew 1:23 cites when God became flesh as “God with us”!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa7_immanuel_sign"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "a virgin shall conceive in the womb",
+          "greek": "ἡ παρθένος ἐν γαστρὶ ἕξει",
+          "tag": "LXX ⇄ MT",
+          "tip": "Pre-Christian Jewish scholars translated Hebrew ha-almah explicitly as he parthenos ('the virgin') — quoted verbatim in Matthew 1:23!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Butter and honey shall he eat, before he knows either to prefer evil, [or] choose the good.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For before the child shall know good or evil, he refuses evil, to choose the good; and the land shall be forsaken which thou art afraid of because of the two kings.",
+      "highlights": [
+        {
+          "phrase": "before the child shall know good or evil, he refuses evil, to choose the good; and the land shall be forsaken which thou art afraid of because of the two kings.",
+          "type": "typology_clock",
+          "preview": "NEAR-TERM DELIVERANCE FROM TWO KINGS + FAR-HORIZON ECHO → Historically fulfilled within 2–3 years as Assyria crushed Damascus & Samaria (732 BC); open-study echo to Daniel 11’s two rival kings & Rev 12’s Man-Child!",
+          "hebrew": "כִּי בְּטֶרֶם יֵדַע הַנַּעַר מָאֹס בָּרָע וּבָחֹר בַּטּוֹב תֵּעָזֵב הָאֲדָמָה אֲשֶׁר אַתָּה קָץ מִפְּנֵי שְׁנֵי מְלָכֶיהָ (“For before the boy knows to refuse the evil and choose the good, the land whose two kings you dread will be deserted”)",
+          "lxx_greek": "διότι πρὶν ἢ γνῶναι τὸ παιδίον ἀγαθὸν ἢ κακὸν ἀπειθεῖ πονηρίᾳ τοῦ ἐκλέξασθαι τὸ ἀγαθόν, καὶ καταλειφθήσεται ἡ γῆ, ἣν σὺ φοβῇ ἀπὸ προσώπου τῶν δύο βασιλέων (“For before the child knows good or evil, he rejects wickedness to choose the good; and the land shall be forsaken which you fear because of the two kings”)",
+          "nt_key": "2 Kings 16:9; Revelation 12:5; Daniel 11:40",
+          "note": "Classic biblical “double fulfillment” (telescoping prophecy)! Near-term, Isaiah’s young son Shear-jashub (standing right beside Ahaz in v. 3!) served as a toddler-clock: before he reached accountability, Assyria wiped out Rezin and Pekah (732 BC). Far-term, the ultimate Virgin-born Immanuel of v. 14—who alone “refuses evil to choose the good” sinlessly!—anchors the entire Davidic hope through to the end of the age!",
+          "confidence": "working",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa7_immanuel_sign"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "But God shall bring upon thee, and upon thy people, and upon the house of thy father, days which have never come, from the day that Ephraim took away from Juda the king of the Assyrians.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And it shall come to pass in that day that the Lord shall hiss for the flies, which [insect] shall rule over a part of the river of Egypt, and for the bee which is in the land of the Assyrians.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And they all shall enter into the clefts of the land, and into the holes of the rocks, and into the caves, and into every ravine.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "In that day the Lord shall shave with the hired razor of the king of Assyria beyond the river the head, and the hairs of the feet, and will remove the beard.",
+      "highlights": [
+        {
+          "phrase": "In that day the Lord shall shave with the hired razor of the king of Assyria beyond the river the head, and the hairs of the feet, and will remove the beard.",
+          "type": "typology_clock",
+          "preview": "GOD’S “HIRED RAZOR” — ASSYRIA (v. 20) → Ahaz secretly bribed Assyria for protection (2 Kgs 16:7–8), so God turns the very mercenary Ahaz hired into a razor stripping Judah bare (Isa 10:5)!",
+          "hebrew": "בַּיּוֹם הַהוּא יְגַלַּח אֲדֹנָי בְּתַעַר הַשְּׂכִירָה בְּעֶבְרֵי נָהָר בְּמֶלֶךְ אַשּׁוּר אֶת־הָרֹאשׁ וְשַׂעַר הָרַגְלָיִם וְגַם אֶת־הַזָּקָן תִּסְפֶּה (“In that day the Lord will shave with a razor hired beyond the River—with the king of Assyria—the head and the hair of the feet, and it will sweep away the beard also”)",
+          "lxx_greek": "ἐν τῇ ἡμέρᾳ ἐκείνῃ ξυρήσει κύριος τῷ ξυρῷ τῷ μεγάλῳ καὶ μεμεθυσμένῳ, ὅ ἐστιν πέραν τοῦ ποταμοῦ βασιλέως Ἀσσυρίων, τὴν κεφαλὴν καὶ τὰς τρίχας τῶν ποδῶν καὶ τὸν πώγωνα ἀφελεῖ (“In that day the Lord will shave with the great intoxicated razor beyond the river of the king of Assyrians—the head, the hair of the feet, and remove the beard”)",
+          "nt_key": "2 Kings 16:7–9; Isaiah 10:5–6; Isaiah 8:7–8",
+          "note": "Bitter prophetic irony! Refusing to trust God, King Ahaz stripped silver and gold from the Temple to “hire” Tiglath-Pileser III of Assyria—so God warns him that the very superpower Ahaz hired from across the Euphrates will become God’s own razor humiliating Judah from head to toe, turning prized vineyards into barren briars and thorns (vv. 23–25)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa7_immanuel_sign"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the hired razor",
+          "greek": "τῷ ξυρῷ τῷ μεγάλῳ καὶ μεμεθυσμένῳ",
+          "tag": "LXX ⇄ MT",
+          "tip": "Hebrew ha-sekhirah ('hired'); LXX read similar consonants (shikkur) as 'intoxicated/drunken' razor — Brenton harmonizes back to 'hired'!"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And it shall come to pass in that day, [that] a man shall rear a heifer, and two sheep.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And it shall come to pass from their drinking an abundance of milk, [that] every one that is left on the land shall eat butter and honey.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And it shall come to pass in that day, [for] every place where there shall be a thousand vines at a thousand shekels, they shall become barren land and thorns.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "[Men] shall enter thither with arrow and bow; for all the land shall be [barren] ground and thorns.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And every mountain shall be certainly ploughed: there shall no fear come thither: for there shall be from [among] the [barren] ground and thorns that whereon cattle shall feed and oxen shall tread.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 7,
+  "lxx_structural_note": "MT 7 = LXX 7 (exact 25-verse alignment). Verse 14 is the most famous Septuagint translation in history: two centuries before Christ, Jewish scholars in Alexandria translated Hebrew הָעַלְמָה (ha-almah, “the young maiden”) explicitly as ἡ παρθένος (“the virgin”)—which Matthew 1:23 quotes verbatim to verify Jesus’ miraculous virgin conception!",
+  "exhibits": [
+    {
+      "id": "isa7_immanuel_sign",
+      "type": "table",
+      "title": "Isaiah 7 — The Immanuel Sign & the Assyrian Razor",
+      "subtitle": "How Isaiah 7 pairs a near-term historical sign (734–732 BC) with the supreme Virgin-Birth promise of Matthew 1:23.",
+      "verses": [
+        14,
+        16,
+        20
+      ],
+      "columns": [
+        "Verse",
+        "Immediate 734 BC Context",
+        "Ultimate Messianic / Prophetic Scope"
+      ],
+      "rows": [
+        [
+          "v. 14",
+          "God bypasses unbelieving Ahaz & addresses plural “House of David”",
+          "Mary conceives Jesus — “God with us” (quoted verbatim from LXX in Matt 1:23)"
+        ],
+        [
+          "v. 16",
+          "Damascus & Samaria fall before young boy reaches maturity (732 BC)",
+          "Sinless Messiah who chooses good; echoes final defeat of rival kings"
+        ],
+        [
+          "vv. 17–25",
+          "Assyria (hired by Ahaz) sweeps across Judah leaving thorns",
+          "God sovereignly uses proud empires as temporary instruments (Isa 10:5)"
+        ]
+      ]
+    }
+  ]
+}

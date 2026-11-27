@@ -1,0 +1,226 @@
+{
+  "book": "Isaiah",
+  "chapter": 2,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Mountain of the Lord’s House Exalted in the Last Days (Micah 4:1–3!), Swords Beaten Into Plowshares & Men Fleeing Into Rock Caves on the Day of the Lord (Rev 6:15–17!): Isaiah unveils two towering bookends of history. First, the Millennial climax: in the last days God’s temple-mountain rises above every hill, all nations stream up to Zion to learn Torah from Jerusalem, and war itself ends forever (vv. 2–4 → verbatim twin of Micah 4:1–3!). Second, the terrifying Day of the Lord that MUST precede that peace: because the land is choked with pride, divination, wealth, and idols (vv. 6–8), God arises to shake the earth terribly—driving proud humanity to throw away its gold idols and hide inside caves and clefts of the rocks (vv. 10, 19–21 → quoted straight into the Sixth Seal of Revelation 6:15–17 & 2 Thessalonians 1:9)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The word which came to Esaias the son of Amos concerning Judea, and concerning Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For in the last days the mountain of the Lord shall be glorious, and the house of God [shall be] on the top of the mountains, and it shall be exalted above the hills; and all nations shall come to it.",
+      "highlights": [
+        {
+          "phrase": "For in the last days the mountain of the Lord shall be glorious, and the house of God [shall be] on the top of the mountains, and it shall be exalted above the hills; and all nations shall come to it.",
+          "type": "typology_clock",
+          "preview": "VERBATIM TWIN OF MICAH 4:1–3! → In “the last days” (ἐν ταῖς ἐσχάταις ἡμέραις) the Messianic Temple-Mountain rises supreme as ALL nations stream uphill to Jerusalem!",
+          "hebrew": "וְהָיָה בְּאַחֲרִית הַיָּמִים נָכוֹן יִהְיֶה הַר בֵּית־יְהוָה בְּרֹאשׁ הֶהָרִים וְנִשָּׂא מִגְּבָעוֹת וְנָהֲרוּ אֵלָיו כָּל־הַגּוֹיִם (“And it shall come about in the latter days that the mountain of YHWH’s house shall be established at the head of the mountains, lifted above the hills, and all nations shall stream to it”)",
+          "lxx_greek": "Ὅτι ἔσται ἐν ταῖς ἐσχάταις ἡμέραις ἐμφανὲς τὸ ὄρος κυρίου καὶ ὁ οἶκος τοῦ θεοῦ ἐπ᾽ ἄκρου τῶν ὀρέων καὶ ὑψωθήσεται ὑπεράνω τῶν βουνῶν· καὶ ἥξουσιν ἐπ᾽ αὐτὸ πάντα τὰ ἔθνη (“For in the last days the mountain of the Lord shall be manifest, and the house of God on the summit of the mountains, exalted above the hills; and all the nations shall come to it”)",
+          "nt_key": "Micah 4:1–3; Zechariah 14:16; Ezekiel 40:2; Hebrews 12:22",
+          "note": "Isaiah 2:2–4 and Micah 4:1–3 preserve the exact same Spirit-given oracle across two contemporary prophets! Notice the supernatural geography: rivers normally flow downhill, yet Hebrew נָהֲרוּ (“shall flow like a river”) pictures ALL Gentile nations flowing UPHILL toward the exalted Millennial Temple after Christ’s return (v. 3: “out of Zion shall go forth Torah”)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa2_mountain_vs_caves"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the mountain of the Lord shall be glorious",
+          "greek": "ἐμφανὲς τὸ ὄρος κυρίου",
+          "tag": "NT Link",
+          "tip": "Exact prophetic twin of Micah 4:1–3 — establishing Zion's Millennial Temple above all hills after Messiah returns."
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And many nations shall go and say, Come, and let us go up to the mountain of the Lord, and to the house of the God of Jacob; and he will tell us his way, and we will walk in it: for out of Sion shall go forth the law, and the word of the Lord out of Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And he shall judge among the nations, and shall rebuke many people: and they shall beat their swords into plough-shares, and their spears into sickles: and nation shall not take up sword against nation, neither shall they learn to war any more.",
+      "highlights": [
+        {
+          "phrase": "they shall beat their swords into plough-shares, and their spears into sickles: and nation shall not take up sword against nation, neither shall they learn to war any more.",
+          "type": "typology_clock",
+          "preview": "WORLD DISARMAMENT ONLY UNDER MESSIAH’S RULE — DIRECT REVERSAL OF JOEL 3:10! → Before Christ returns, nations beat plowshares INTO swords (Joel 3:10); ONLY after He judges from Zion do swords become plowshares!",
+          "hebrew": "וְכִתְּתוּ חַרְבוֹתָם לְאִתִּים וַחֲנִיתוֹתֵיהֶם לְמַזְמֵרוֹת לֹא־יִשָּׂא גוֹי אֶל־גּוֹי חֶרֶב וְלֹא־יִלְמְדוּ עוֹד מִלְחָמָה (“And they shall hammer their swords into plowshares and their spears into pruning hooks; nation shall not lift sword against nation, neither shall they train for war any longer”)",
+          "lxx_greek": "καὶ συγκόψουσιν τὰς μαχαίρας αὐτῶν εἰς ἄροτρα καὶ τὰς ζιβύνας αὐτῶν εἰς δρέπανα, καὶ οὐ λήμψεται ἔτι ἔθνος ἐπ᾽ ἔθνος μάχαιραν, καὶ οὐ μὴ μάθωσιν ἔτι πολεμεῖν (“And they shall beat their swords into plows and their spears into sickles, and nation shall no longer take sword against nation, nor learn to make war anymore”)",
+          "nt_key": "Micah 4:3; Joel 3:10; Psalm 46:9; Revelation 19:15; Revelation 20:4",
+          "note": "Though engraved outside the United Nations building, Isaiah 2:4 proves human diplomacy CANNOT bring world peace! Look at the exact causal sequence in v. 4a: FIRST “He [Messiah] shall judge among the nations and rebuke many peoples”—and ONLY THEN do nations disarm, reversing Joel 3:10’s pre-Armageddon mobilization!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa2_mountain_vs_caves"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And now, O house of Jacob, come, [and] let us walk in the light of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For he has forsaken his people the house of Israel, because their land is filled as at the beginning with divinations, as the [land] of the Philistines, and many strange children were born to them.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For their land is filled with silver and gold, and there was no number of their treasures; their land also is filled with horses, and there was no number of their chariots.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the land is filled with abominations, [even] the works of their hands; and they have worshipped [the works] which their fingers made.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the mean man bowed down, and the great man was humbled: and I will not pardon them.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now therefore enter ye into the rocks, and hide yourselves in the earth, for fear of the Lord, and by reason of the glory of his might, when he shall arise to strike terribly the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For the eyes of the Lord are high, but man is low; and the haughtiness of men shall be brought low, and the Lord alone shall be exalted in that day.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For the day of the Lord of hosts shall be upon every one that is proud and haughty, and upon every one that is high and towering, and they shall be brought down;",
+      "highlights": [
+        {
+          "phrase": "For the day of the Lord of hosts shall be upon every one that is proud and haughty, and upon every one that is high and towering, and they shall be brought down;",
+          "type": "typology_clock",
+          "preview": "THE DAY OF THE LORD SHATTERS ALL HUMAN PRIDE (vv. 11–17) → Towers, walls, cedars, and global maritime trade ships (“ships of Tarshish” MT v. 16 → Rev 18:17–19) brought low so YHWH ALONE is exalted!",
+          "hebrew": "כִּי יוֹם לַיהוָה צְבָאוֹת עַל כָּל־גֵּאֶה וָרָם וְעַל כָּל־נִשָּׂא וְשָׁפֵל (“For YHWH of hosts has a day against all that is proud and lofty, against all that is lifted up—and it shall be brought low”)",
+          "lxx_greek": "ἡμέρα γὰρ κυρίου σαβαωθ ἐπὶ πάντα ὑβριστὴν καὶ ὑπερήφανον καὶ ἐπὶ πάντα ὑψηλὸν καὶ μετέωρον, καὶ ταπεινωθήσονται (“For a day of the Lord Sabaoth is upon every insolent and arrogant one, and upon every lofty and towering thing, and they shall be humbled”)",
+          "nt_key": "Revelation 18:17–19; 1 Peter 5:5; 2 Thessalonians 2:4–8",
+          "note": "Notice the sweeping catalog of human hubris dismantled in vv. 12–16: tall forests (empires), high towers and fortified walls (military strength), and luxury merchant ships (v. 16, MT “ships of Tarshish”—echoed in Revelation 18:17’s burning shipping industry!). On that Day, every rival throne collapses so “the Lord alone shall be exalted” (vv. 11, 17)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "and upon every cedar of Libanus, of them that are high and towering, and upon every oak of Basan,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "and upon every high mountain, and upon every high hill,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and upon every high tower, and upon every high wall,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and upon every ship of the sea, and upon every display of fine ships.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And every man shall be brought low, and the pride of men shall fall: and the Lord alone shall be exalted in that day.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And they shall hide all [idols] made with hands,",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "having carried [them] into the caves, and into the clefts of the rocks, and into the caverns of the earth, for fear of the Lord, and by reason of the glory of his might, when he shall arise to strike terribly the earth.",
+      "highlights": [
+        {
+          "phrase": "having carried [them] into the caves, and into the clefts of the rocks, and into the caverns of the earth, for fear of the Lord, and by reason of the glory of his might, when he shall arise to strike terribly the earth.",
+          "type": "lxx_bridge",
+          "preview": "DIRECT OT SOURCE OF REVELATION 6:15 & 2 THESSALONIANS 1:9! → Kings and mighty men fleeing into caves from “the glory of His might” (δόξης τῆς ἰσχύος αὐτοῦ — Paul’s EXACT LXX phrase in 2 Thess 1:9)!",
+          "hebrew": "וּבָאוּ בִּמְעָרוֹת צֻרִים וּבִמְחִלּוֹת עָפָר מִפְּנֵי פַּחַד יְהוָה וּמֵהֲדַר גְּאוֹנוֹ בְּקוּמוֹ לַעֲרֹץ הָאָרֶץ (“And men shall enter caves of the rocks and holes of the dust from before the dread of YHWH and from the splendor of His majesty, when He rises to terrify the earth”)",
+          "lxx_greek": "εἰσενέγκαντες εἰς τὰ σπήλαια καὶ εἰς τὰς σχισμὰς τῶν πετρῶν καὶ εἰς τὰς τρώγλας τῆς γῆς ἀπὸ προσώπου τοῦ φόβου κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ, ὅταν ἀναστῇ θραῦσαι τὴν γῆν (“Having gone into the caves and clefts of the rocks and caverns of the earth, from the presence of the fear of the Lord and from the glory of His might, when He arises to shatter the earth”)",
+          "nt_key": "Revelation 6:15–17; 2 Thessalonians 1:9; Luke 23:30; Hosea 10:8",
+          "note": "Check the verbatim LXX fingerprint! Paul’s terrifying sentence in 2 Thessalonians 1:9—“everlasting destruction from the presence of the Lord, and from the glory of His power” (ἀπὸ προσώπου τοῦ κυρίου καὶ ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ)—quotes THIS EXACT LXX REFRAIN (vv. 10, 19, 21) word-for-word, while Revelation 6:15 lifts the exact panic of hiding in caves and rocks on the Day of the Lord!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa2_mountain_vs_caves"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "by reason of the glory of his might",
+          "greek": "ἀπὸ τῆς δόξης τῆς ἰσχύος αὐτοῦ",
+          "tag": "NT Link",
+          "tip": "Quoted verbatim from LXX Isaiah 2:10/19/21 by Paul in 2 Thessalonians 1:9 for Christ's fiery appearing!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "For in that day a man shall cast forth his silver and gold abominations, which they made [in order] to worship vanities and bats;",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "to enter into the caverns of the solid rock, and into the clefts of the rocks, for fear of the Lord, and by reason of the glory of his might, when he shall arise to strike terribly the earth.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "when he shall arise to strike terribly the earth.",
+          "greek": "ὅταν ἀναστῇ θραῦσαι τὴν γῆν",
+          "tag": "LXX ⇄ MT",
+          "tip": "Brenton LXX ends ch. 2 here at v. 21, omitting MT v. 22 ('Cease from man, whose breath is in his nostrils')."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 2,
+  "lxx_structural_note": "MT 2 has 22 verses, whereas Brenton LXX 2 ends at v. 21—omitting MT v. 22 (“Cease ye from man, whose breath is in his nostrils: for wherein is he to be accounted of?”). Also notice how LXX v. 10/19/21 (“from the fear of the Lord, and from the glory of His might”) supplies Paul’s exact Greek wording in 2 Thessalonians 1:9!",
+  "exhibits": [
+    {
+      "id": "isa2_mountain_vs_caves",
+      "type": "table",
+      "title": "Isaiah 2 — The Two Horizons: Day of the Lord Terror vs. Millennial Peace",
+      "subtitle": "How Isaiah 2 anchors BOTH the Sixth Seal (Rev 6:15 / 2 Thess 1:9) and the subsequent Kingdom of Peace (Micah 4:1–3).",
+      "verses": [
+        2,
+        4,
+        19
+      ],
+      "columns": [
+        "Horizon",
+        "Isaiah 2 Scene",
+        "Direct Canonical Twin"
+      ],
+      "rows": [
+        [
+          "1 · Day of the Lord (vv. 10–21)",
+          "Human pride & shipping shattered; men flee into caves from “the glory of His might”",
+          "Revelation 6:15–17 (Sixth Seal) & verbatim LXX quote in 2 Thessalonians 1:9"
+        ],
+        [
+          "2 · Millennial Kingdom (vv. 2–4)",
+          "Mountain of God’s house exalted; Torah goes out of Zion; swords beaten into plowshares",
+          "Micah 4:1–3 verbatim; reverses Joel 3:10’s pre-Armageddon weapons"
+        ]
+      ]
+    }
+  ]
+}

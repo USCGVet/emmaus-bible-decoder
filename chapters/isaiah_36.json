@@ -1,0 +1,221 @@
+{
+  "book": "Isaiah",
+  "chapter": 36,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Sennacherib’s Siege of Jerusalem (701 BC), the Exact Upper-Pool Test (v. 2!), Rabshakeh’s Psychological Warfare & His Seductive Counterfeit Peace Offer (vv. 16–20): Opening Isaiah’s four-chapter historical hinge (Isa 36–39, matching 2 Kings 18–20!), Assyrian emperor Sennacherib overruns every fortified city of Judah and sends his chief spokesman Rabshakeh straight to the EXACT conduit of the upper pool where Ahaz had failed his faith test in Isaiah 7:3 (v. 2)! Speaking loudly in Hebrew to terrify the citizens on the wall, Rabshakeh mocks Egypt as a splintering reed (v. 6), dangles a deceptive “make peace with me... eat from your own vine and fig tree” surrender deal (vv. 16–17 — a classic counterfeit covenant of death!), and crosses the fatal red line by comparing Israel’s Living God to the powerless wooden idols of conquered nations (vv. 18–20)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now it came to pass in the fourteenth year of the reign of Ezekias, [that] Sennacherim, king of the Assyrians, came up against the strong cities of Judea, and took them.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the king of the Assyrians sent Rabsaces out of Laches to Jerusalem to king Ezekias with a large force: and he stood by the conduit of the upper pool in the way of the fuller's field.",
+      "highlights": [
+        {
+          "phrase": "and he stood by the conduit of the upper pool in the way of the fuller's field.",
+          "type": "typology_clock",
+          "preview": "EXACT GEOGRAPHIC REPLAY OF ISAIAH 7:3! → Thirty years earlier, faithless Ahaz failed the trust test at this VERY spot and invited Assyria in; now faithful Hezekiah faces the consequence at the exact same pool!",
+          "hebrew": "וַיַּעֲמֹד בִּתְעָלַת הַבְּרֵכָה הָעֶלְיוֹנָה בִּמְסִלַּת שְׂדֵה כוֹבֵס (“And he stood by the conduit of the upper pool on the highway to the Washer’s Field”)",
+          "lxx_greek": "καὶ ἔστη ἐν τῷ ὑδραγωγῷ τῆς κολυμβήθρας τῆς ἄνω ἐν τῇ ὁδῷ τοῦ ἀγροῦ τοῦ γναφέως (“And he stood by the aqueduct of the upper pool on the road of the fuller’s field”)",
+          "nt_key": "Isaiah 7:3; 2 Kings 18:17; Isaiah 22:20–22",
+          "note": "What breathtaking narrative symmetry! In Isaiah 7:3, Isaiah met King Ahaz at THIS EXACT aqueduct begging him to trust God rather than Assyria—Ahaz refused and hired Assyria instead. Now Assyria’s general stands on that identical spot taunting Ahaz’s godly son Hezekiah—and notice in v. 3 that Isaiah 22:20’s prophecy has ALREADY come true: Eliakim is now prime minister and humbled Shebna is demoted to secretary!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa36_rabshakeh_propaganda"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And there went forth to him Heliakim the steward, the [son] of Chelcias, and Somnas the scribe, and Joach the [son] of Asaph, the recorder.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Rabsaces said to them, Say to Ezekias, Thus says the great king, the king of the Assyrians, Why art thou secure?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Is war carried on with counsel and [mere] words of the lips? and now on whom dost thou trust, that thou rebellest against me?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Behold, thou trustest on this bruised staff of reed, on Egypt: [as soon] as a man leans upon it, it shall go into his hand, and pierce it: so is Pharao king of Egypt and all that trust in him.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "this bruised staff of reed, on Egypt:",
+          "greek": "τὴν ῥάβδον τὴν καλαμίνην τὴν τεθλασμένην ταύτην, ἐπ᾽ Αἴγυπτον",
+          "tag": "NT Link",
+          "tip": "Ironic truth from an enemy's lips! Isaiah himself had warned Judah (Isa 30–31) that Egypt is a splintering reed (Ezek 29:6)."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "But if ye say, We trust in the Lord our God;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "yet now make an agreement with my lord the king of the Assyrians, and I will give you two thousand horses, if ye shall be able to set riders upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And how can ye [then] turn to the face of the satraps? They that trust on the Egyptians for horse and rider are [our] servants.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And now, Have we come up against this land to fight against it without the Lord? The Lord said to me, Go up against this land, and destroy it.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Then Eliakim and Somnas and Joach said to him, Speak to thy servants in the Syrian tongue; for we understand [it]: and speak not to us in the Jewish tongue: and wherefore speakest thou in the ears of the men on the wall?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Rabsaces said to them, Has my lord sent me to your lord or to you, to speak these words? [has he] not [sent] me to the men that sit on the wall, that they may eat dung, and drink [their] water together with you?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Rabsaces stood, and cried with a loud voice in the Jewish language, and said, Hear ye the words of the great king, the king of the Assyrians:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "thus says the king, Let not Ezekias deceive you with words: he will not be able to deliver you.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And let not Ezekias say to you, That God will deliver you, and this city will not at all be delivered into the hand of the king of the Assyrians.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Hearken not to Ezekias: thus says the king of the Assyrians, If ye wish to be blessed, come out to me: and ye shall eat every one [of] his vine and his fig-trees, and ye shall drink water out of your own cisterns;",
+      "highlights": [
+        {
+          "phrase": "If ye wish to be blessed, come out to me: and ye shall eat every one [of] his vine and his fig-trees, and ye shall drink water out of your own cisterns;",
+          "type": "typology_clock",
+          "preview": "THE ANTICHRIST’S COUNTERFEIT PEACE DEAL (vv. 16–17)! → Rabshakeh mimics Micah 4:4’s Messianic “vine and fig tree” peace to lure Jerusalem into a fatal “covenant with death” (Isa 28:15; Dan 9:27; 1 Thess 5:3) — followed by deportation (v. 17)!",
+          "hebrew": "עֲשׂוּ־אִתִּי בְרָכָה וּצְאוּ אֵלַי וְאִכְלוּ אִישׁ־גַּפְנוֹ וְאִישׁ תְּאֵנָתוֹ וּשְׁתוּ אִישׁ מֵי־בוֹרוֹ (“Make your peace [lit. blessing/treaty] with me and come out to me, and every one of you will eat of his own vine and fig tree and drink the water of his own cistern”)",
+          "lxx_greek": "εἰ βούλεσθε εὐλογηθῆναι, ἐξέλθετε πρός με καὶ φάγεσθε ἕκαστος τὴν ἄμπελον αὐτοῦ καὶ τὰς συκᾶς καὶ πίεσθε ὕδωρ τοῦ λάκκου ὑμῶν (“If you wish to be blessed, come out to me, and each shall eat his vine and fig trees and drink water from your cistern”)",
+          "nt_key": "Isaiah 28:15; Daniel 8:25; Daniel 9:27; 1 Thessalonians 5:3; Micah 4:4",
+          "note": "Your study note nails Rabshakeh’s exact Satanic playbook! Notice how he plagiarizes God’s own Millennial promise (“every man under his vine and fig tree,” Mic 4:4) to sell a “blessing/treaty” of surrender—slipping the fine print right into v. 17 (“UNTIL I come and deport you to another land!”). That exact blend of flattering false peace + hidden destruction prefigures Isaiah 28:15’s “covenant with death” and Daniel 8:25 (“by peace shall he destroy many”)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa36_rabshakeh_propaganda"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "If ye wish to be blessed, come out to me:",
+          "greek": "εἰ βούλεσθε εὐλογηθῆναι, ἐξέλθετε πρός με",
+          "tag": "Hebrew Root",
+          "tip": "MT reads 'Make a blessing [berakhah = surrender treaty] with me' — an Antichrist-style counterfeit peace deal masking exile (v. 17)!"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "until I come and take you to a land, like your own land, a land of corn and wine, and bread and vineyards.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Let not Ezekias deceive you, saying, God will deliver you. Have the gods of the nations delivered each one his own land out of the hand of the king of the Assyrians?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Where is the god of Emath, and Arphath? and where is the god of Eppharuaim? have they been able to deliver Samaria out of my hand?",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Which is the god of all these nations, that has delivered his land out of my hand, that God should deliver Jerusalem out of my hand?",
+      "highlights": [
+        {
+          "phrase": "Which is the god of all these nations, that has delivered his land out of my hand, that God should deliver Jerusalem out of my hand?",
+          "type": "legal_covenant",
+          "preview": "THE FATAL BLASPHEMY SEALING SENNACHERIB’S DOOM! → Mocking YHWH as just another helpless pagan tribal god triggers God’s direct intervention in Chapter 37 — prefiguring the Beast’s blasphemous mouth (Dan 7:8; Rev 13:5–6)!",
+          "hebrew": "מִי בְּכָל־אֱלֹהֵי הָאֲרָצוֹת הָאֵלֶּה אֲשֶׁר־הִצִּילוּ אֶת־אַרְצָם מִיָּדִי כִּי־יַצִּיל יְהוָה אֶת־יְרוּשָׁלִַם מִיָּדִי (“Who among all the gods of these lands have delivered their lands out of my hand, that YHWH should deliver Jerusalem out of my hand?”)",
+          "lxx_greek": "τίς τῶν θεῶν πάντων τῶν ἐθνῶν τούτων ἐξείλατο τὴν γῆν αὐτοῦ ἐκ τῆς χειρός μου, ὅτι ῥύσεται κύριος τὴν Ιερουσαλημ ἐκ χειρός μου; (“Which of the gods of all these nations rescued his land out of my hand, that the Lord should deliver Jerusalem out of my hand?”)",
+          "nt_key": "2 Thessalonians 2:4; Revelation 13:5–6; Daniel 7:8; Isaiah 37:4, 23",
+          "note": "Up to v. 17, Assyria was merely a terrifying empire—at v. 18–20, Rabshakeh crosses the line into direct cosmic blasphemy against the Living God of Israel! Look at Jerusalem’s disciplined response on the wall in v. 21: dead silence—refusing to argue with Satanic propaganda, they carry the taunt straight to Hezekiah and into the House of the Lord!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa36_rabshakeh_propaganda"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And they were silent, and none answered him a word; because the king had commanded that none should answer.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Heliakim the [son] of Chelcias, the steward, and Somnas the military scribe, and Joach the [son] of Asaph, the recorder, came in to Ezekias, having their garments rent, and they reported to him the words of Rabsaces.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 36,
+  "lxx_structural_note": "MT 36 = LXX 36 (exact 22-verse alignment, parallel to 2 Kings 18:13–37). Notice v. 3 & v. 22: Eliakim son of Hilkiah—whom Isaiah 22:20–22 prophesied would replace Shebna as royal steward holding David’s Key!—is ALREADY wearing the steward’s office while demoted Shebna serves underneath him as mere scribe!",
+  "exhibits": [
+    {
+      "id": "isa36_rabshakeh_propaganda",
+      "type": "table",
+      "title": "Isaiah 36 — Anatomy of Enemy Psychological Warfare",
+      "subtitle": "How Rabshakeh’s four tactics at Jerusalem’s wall model the exact playbook of the end-time Beast.",
+      "verses": [
+        2,
+        16,
+        20
+      ],
+      "columns": [
+        "Rabshakeh’s Tactic",
+        "Isaiah 36 Verse",
+        "End-Time Parallel"
+      ],
+      "rows": [
+        [
+          "1 · Undermine Faith & Claim Divine Backing",
+          "vv. 7, 10 (“The Lord sent me to destroy it!”)",
+          "False spiritual authority deceiving the unwary (Matt 24:24)"
+        ],
+        [
+          "2 · Counterfeit Peace Offer",
+          "vv. 16–17 (“Your own vine & fig tree... until I deport you”)",
+          "Covenant with death / “by peace destroying many” (Isa 28:15; Dan 8:25; 9:27)"
+        ],
+        [
+          "3 · Direct Blasphemy Against YHWH",
+          "vv. 18–20 (Equating YHWH with conquered idols)",
+          "Mouth speaking great blasphemies (Dan 7:8; Rev 13:5–6; 2 Thess 2:4)"
+        ],
+        [
+          "4 · Believer’s Answer",
+          "v. 21 (Silence on the wall → carry it straight to God in ch. 37)",
+          "“The battle is not yours, but God’s” (2 Chron 20:15)"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "book": "Isaiah",
+  "chapter": 35,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Blossoming Desert, Jesus’ Messianic Proof to John the Baptist (vv. 5–6 → Matt 11:5!), the Highway of Holiness (v. 8 → Isa 11:16) & “Sorrow and Sighing Shall Flee Away” (v. 10 → Rev 21:4!): Directly reversing Chapter 34’s smoking Edom wasteland, Isaiah 35 explodes into Edenic rebirth! The thirsty desert blooms like a lily, weak hands and feeble knees take courage (v. 3 → quoted in Hebrews 12:12!), God Himself arrives to save (v. 4), and Messianic healing signs erupt—blind eyes opened, deaf ears unstopped, lame leaping like deer, mute singing (vv. 5–6 → Jesus’ exact credentials sent to imprisoned John the Baptist in Matthew 11:5 & Luke 7:22!). Streams burst through dry sand (v. 7), a pure “Highway of Holiness” opens safe from every predator (vv. 8–9 → Isa 11:16), and the ransomed of the Lord return to Zion crowned with everlasting joy while sorrow and pain flee forever (v. 10 → Rev 21:4; Isa 51:11)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Be glad, thou thirsty desert: let the wilderness exult, and flower as the lily.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the desert places of Jordan shall blossom and rejoice; the glory of Libanus has been given to it, and the honour of Carmel; and my people shall see the glory of the Lord, and the majesty of God.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Be strong, ye relaxed hands and palsied knees.",
+      "highlights": [
+        {
+          "phrase": "Be strong, ye relaxed hands and palsied knees.",
+          "type": "lxx_bridge",
+          "preview": "QUOTED DIRECTLY FROM LXX IN HEBREWS 12:12! → Strength for weary believers waiting for v. 4’s promise: “Behold, our God... HE will come and save us”!",
+          "hebrew": "חַזְּקוּ יָדַיִם רָפוֹת וּבִרְכַּיִם כֹּשְׁלוֹת אַמֵּצוּ (“Strengthen the weak hands, and make firm the feeble knees”)",
+          "lxx_greek": "ἰσχύσατε, χεῖρες ἀνειμέναι καὶ γόνατα παραλελυμένα (“Be strong, slackened hands and paralyzed knees”)",
+          "nt_key": "Hebrews 12:12; Job 4:3–4; Isaiah 35:4",
+          "note": "Hebrews 12:12 lifts LXX Isaiah 35:3’s exact medical Greek—τὰς παρειμένας χεῖρας καὶ τὰ παραλελυμένα γόνατα (“slackened hands and paralyzed knees”)—to rally exhausted saints pressing toward Mount Zion (Heb 12:22) because v. 4 guarantees: “God Himself will come and save you”!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa35_highway_joy"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Comfort one another, ye faint-hearted; be strong, fear not; behold, our God renders judgment, and he will render [it]; he will come and save us.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Then shall the eyes of the blind be opened, and the ears of the deaf shall hear.",
+      "highlights": [
+        {
+          "phrase": "Then shall the eyes of the blind be opened, and the ears of the deaf shall hear.",
+          "type": "lxx_bridge",
+          "preview": "JESUS’ EXACT MESSIANIC CREDENTIALS TO JOHN THE BAPTIST (vv. 5–6 → MATT 11:4–5; LUKE 7:22)! → Blind seeing, deaf hearing, lame leaping, mute singing — proving YHWH Himself (“our God will come,” v. 4) walked Galilee in flesh!",
+          "hebrew": "אָז תִּפָּקַחְנָה עֵינֵי עִוְרִים וְאָזְנֵי חֵרְשִׁים תִּפָּתַחְנָה (“Then the eyes of the blind shall be opened, and the ears of the deaf unstopped”)",
+          "lxx_greek": "τότε ἀνοιχθήσονται ὀφθαλμοὶ τυφλῶν, καὶ ὦτα κωφῶν ἀκούσονται (“Then the eyes of the blind shall be opened, and the ears of the deaf shall hear”)",
+          "nt_key": "Matthew 11:4–5; Luke 7:22; Mark 7:32–37; John 9:32",
+          "note": "When John the Baptist asked from prison “Art thou He that should come?” (Matt 11:3), Jesus didn’t offer a theological debate—He simply pointed straight to Isaiah 35:5–6! Even more staggering: v. 4 says THOSE EXACT MIRACLES happen when “GOD HIMSELF comes to save you”—proving Jesus’ healings were God’s personal calling card in human flesh!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa35_highway_joy"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the eyes of the blind be opened, and the ears of the deaf shall hear.",
+          "greek": "ἀνοιχθήσονται ὀφθαλμοὶ τυφλῶν, καὶ ὦτα κωφῶν ἀκούσονται",
+          "tag": "NT Link",
+          "tip": "Jesus cited this exact passage to John the Baptist's disciples (Matt 11:5; Luke 7:22) as proof that 'our God will come and save us' (v. 4) was happening in Him!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Then shall the lame man leap as an hart, and the tongue of the stammerers shall speak plainly; for water has burst forth in the desert, and a channel [of water] in a thirsty land.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the dry land shall become pools, and a fountain of water shall [be poured] into the thirsty land; there shall there be a joy of birds, ready habitations and marshes.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "a joy of birds, ready habitations and marshes.",
+          "greek": "εὐφροσύνη ὀρνέων, ἐπαύλεις καλάμου καὶ ἕλη",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'in the haunt of jackals [KJV: dragons, tannim] where they lie down, grass shall become reeds and rushes' — desert predator lairs turned into lush wetlands!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "There shall be there a pure way, and it shall be called a holy way; and there shall not pass by there any unclean person, neither shall there be there an unclean way; but the dispersed shall walk on it, and they shall not go astray.",
+      "highlights": [
+        {
+          "phrase": "There shall be there a pure way, and it shall be called a holy way; and there shall not pass by there any unclean person,",
+          "type": "legal_covenant",
+          "preview": "THE HIGHWAY OF HOLINESS (vv. 8–9 → ISA 11:16; JOHN 14:6; REV 21:27)! → Direct companion to Isaiah 11:16’s Second-Exodus highway — closed to the unclean and every roaring predator, yet so clear that simple wayfarers never lose their way!",
+          "hebrew": "וְהָיָה־שָׁם מַסְלוּל וָדֶרֶךְ וְדֶרֶךְ הַקֹּדֶשׁ יִקָּרֵא לָהּ לֹא־יַעַבְרֶנָּה טָמֵא (“And a highway shall be there, and it shall be called the Way of Holiness; the unclean shall not pass over it”)",
+          "lxx_greek": "ἐκεῖ ἔσται ὁδὸς καθαρὰ καὶ ὁδὸς ἁγία κληθήσεται, καὶ οὐ μὴ παρέλθῃ ἐκεῖ ἀκάθαρτος (“There shall be a pure way, and it shall be called a holy way, and no unclean person shall pass along it”)",
+          "nt_key": "Isaiah 11:16; John 14:6; Hebrews 12:14; Revelation 21:27",
+          "note": "Linking Isaiah 11:16 with Isaiah 35:8–9 reveals the road home to Zion! Where jackals/dragons once haunted waterless deserts (MT v. 7), streams burst open and a pure raised highway runs straight to Jerusalem—guarded from every lion or devouring beast (v. 9) and walked exclusively by “the redeemed” (v. 9b)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa35_highway_joy"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And there shall be no lion there, neither shall any evil beast go up upon it, nor at all be found there; but the redeemed and gathered on the Lord's behalf, shall walk in it,",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "and shall return, and come to Sion with joy, and everlasting joy [shall be] over their head; for on their head [shall be] praise and exultation, and joy shall take possession of them: sorrow and pain, and groaning have fled away.",
+      "highlights": [
+        {
+          "phrase": "and shall return, and come to Sion with joy, and everlasting joy [shall be] over their head; for on their head [shall be] praise and exultation, and joy shall take possession of them: sorrow and pain, and groaning have fled away.",
+          "type": "lxx_bridge",
+          "preview": "THE RANSOMED RETURNING TO ZION & END OF ALL SORROW (REV 21:4; ISA 51:11; JOB 33:24)! → Paid for by Messiah’s ransom (פְּדוּיֵי יְהוָה), sorrow, pain, and groaning flee forever!",
+          "hebrew": "וּפְדוּיֵי יְהוָה יְשֻׁבוּן וּבָאוּ צִיּוֹן בְּרִנָּה וְשִׂמְחַת עוֹלָם עַל־רֹאשָׁם ... וְנָסוּ יָגוֹן וַאֲנָחָה (“And the ransomed of YHWH shall return and come to Zion with singing; everlasting joy shall be upon their heads ... and sorrow and sighing shall flee away”)",
+          "lxx_greek": "καὶ ἀποστραφήσονται καὶ ἥξουσιν εἰς Σιων μετ᾽ εὐφροσύνης, καὶ εὐφροσύνη αἰώνιος ὑπὲρ κεφαλῆς αὐτῶν ... ἀπέδρα ὀδύνη καὶ λύπη καὶ στεναγμός (“And they shall return and come to Zion with joy, and everlasting joy over their head ... pain and grief and groaning have fled away”)",
+          "nt_key": "Revelation 21:4; Isaiah 51:11; Job 33:24; Mark 10:45",
+          "note": "As your study note recalls from Job 33:24 (“I have found a ransom!”), the travelers on Zion’s Highway aren’t self-made heroes—they are “the RANSOMED of YHWH” (פְּדוּיֵי יְהוָה, bought by Christ’s ransom in Mark 10:45!), crowned with eternal joy while Revelation 21:4’s exact LXX trio of pain, grief, and groaning flees forever!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa35_highway_joy"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 35,
+  "lxx_structural_note": "MT 35 = LXX 35 (exact 10-verse alignment). Look at THREE direct LXX-to-NT fingerprints in ten short verses: (1) v. 3’s “relaxed hands and palsied knees” (χεῖρες ἀνειμέναι καὶ γόνατα παραλελυμένα) is quoted verbatim in Hebrews 12:12; (2) vv. 5–6’s four healing miracles directly answer John the Baptist in Matthew 11:5; and (3) v. 10’s exact LXX triad ὀδύνη καὶ λύπη καὶ στεναγμός (“pain, grief, and groaning”) flows straight into Revelation 21:4!",
+  "exhibits": [
+    {
+      "id": "isa35_highway_joy",
+      "type": "table",
+      "title": "Isaiah 35 — Four New Testament Anchors on the Highway of Holiness",
+      "subtitle": "How Isaiah 35 contrasts Chapter 34’s judgment with Messianic healing, Hebrews 12, and Revelation 21.",
+      "verses": [
+        3,
+        5,
+        8,
+        10
+      ],
+      "columns": [
+        "Verse",
+        "Isaiah 35 Promise",
+        "Direct NT Link"
+      ],
+      "rows": [
+        [
+          "vv. 3–4",
+          "Strengthen weak hands & palsied knees; God Himself comes to save",
+          "Quoted verbatim from LXX in Hebrews 12:12"
+        ],
+        [
+          "vv. 5–6",
+          "Blind see, deaf hear, lame leap, mute sing",
+          "Jesus’ proof of Messiahship to John the Baptist (Matt 11:5; Luke 7:22)"
+        ],
+        [
+          "vv. 8–9",
+          "Highway of Holiness barred to unclean & lions",
+          "Isaiah 11:16; John 14:6; Revelation 21:27"
+        ],
+        [
+          "v. 10",
+          "Ransomed return to Zion; pain, grief & groaning flee",
+          "Mark 10:45; Revelation 21:4; verbatim twin of Isaiah 51:11"
+        ]
+      ]
+    }
+  ]
+}

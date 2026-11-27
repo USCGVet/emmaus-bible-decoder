@@ -1,0 +1,302 @@
+{
+  "book": "Isaiah",
+  "chapter": 1,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Great Covenant Lawsuit Opening Isaiah — Rebellious Children, Strangers Devouring the Land, Verbatim LXX Remnant Seed (Rom 9:29!), “Wash You, Be Clean” & Faithful Sion Restored: Isaiah opens his entire 66-chapter prophecy by summoning heaven and earth as covenant witnesses (Deut 32:1) against Judah (v. 2), exposing cities burned and devoured by strangers (v. 7 → Ezek 36:5 & Justin Martyr ch. 139 on Noah’s prophecy!), preserving a miraculous remnant seed so Zion does not perish like Sodom (v. 9 → quoted verbatim from LXX by Paul in Romans 9:29!), rejecting empty blood-stained rituals in favor of true repentance and cleansing (vv. 11–18 → Matt 3:11; Ezek 36:25!), and vowing to purge away the dross until the harlot city is restored as “the faithful mother-city Sion” (vv. 21–27)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The vision which Esaias the son of Amos saw, which he saw against Juda and against Jerusalem, in the reign of Ozias, and Joatham, and Achaz, and Ezekias, who reigned over Judea.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Hear, O heaven, and hearken, O earth: for the Lord has spoken, [saying], I have begotten and reared up children, but they have rebelled against me.",
+      "highlights": [
+        {
+          "phrase": "Hear, O heaven, and hearken, O earth: for the Lord has spoken,",
+          "type": "legal_covenant",
+          "preview": "DEUTERONOMY 32:1 COVENANT LAWSUIT SUMMONS! → Isaiah opens his book by calling heaven and earth to the witness stand against Judah’s breach of Sinai!",
+          "hebrew": "שִׁמְעוּ שָׁמַיִם וְהַאֲזִינִי אֶרֶץ כִּי יְהוָה דִּבֵּר (“Listen, O heavens, and give ear, O earth, because YHWH has spoken”)",
+          "lxx_greek": "Ἄκουε, οὐρανέ, καὶ ἐνωτίζου, γῆ, ὅτι κύριος ἐλάλησεν (“Listen, O heaven, and give ear, O earth, for the Lord has spoken”)",
+          "nt_key": "Deuteronomy 32:1; Micah 6:1–2; Romans 10:19–21",
+          "note": "Isaiah starts the entire 66-chapter prophecy as a formal Torah courtroom trial (riv). By quoting Moses’ exact opening summons from Deuteronomy 32:1, Isaiah proves that Israel’s coming disasters are never arbitrary cruelty—they are the covenant witnesses testifying to a breached treaty (Deut 28–32) whose remedy is still promised mercy!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa1_lawsuit_arc"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "The ox knows his owner, and the ass his master's crib: but Israel does not know me, and the people has not regarded me.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Ah sinful nation, a people full of sins, an evil seed, lawless children: ye have forsaken the Lord, and provoked the Holy One of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Why should ye be smitten [any] more, transgressing more and more? the whole head is pained, and the whole heart sad.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "From the feet to the head, there is no soundness in them; neither wound, nor bruise, nor festering ulcer [are healed]: it is not possible to apply a plaister, nor oil, nor bandages.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Your land is desolate, your cities burned with fire: your land, strangers devour it in your presence, and it is made desolate, overthrown by strange nations.",
+      "highlights": [
+        {
+          "phrase": "your land, strangers devour it in your presence, and it is made desolate, overthrown by strange nations.",
+          "type": "typology_clock",
+          "preview": "FOREIGNERS DEVOURING GOD’S LAND → Links directly to Ezekiel 36:5 (“Idumea/nations appointed My land as their possession”) & Justin Martyr’s Dialogue with Trypho ch. 139 on Shem and Japheth!",
+          "hebrew": "אַדְמַתְכֶם לְנֶגְדְּכֶם זָרִים אֹכְלִים אֹתָהּ וּשְׁמָמָה כְּמַהְפֵּכַת זָרִים (“Your soil—right before your eyes foreigners consume it; it is a desolation like an overthrow by foreigners”)",
+          "lxx_greek": "τὴν χώραν ὑμῶν ἐνώπιον ὑμῶν ἀλλότριοι κατεσθίουσιν αὐτήν, καὶ ἠρήμωται κατεστραμμένη ὑπὸ λαῶν ἀλλοτρίων (“Your country—before your face aliens devour it, and it is desolated, overturned by alien peoples”)",
+          "nt_key": "Ezekiel 36:5; Luke 21:24; Genesis 9:24–27",
+          "note": "Fulfilled sequentially under Assyria, Babylon, and Rome (70 AD, Luke 21:24)! As your study note highlights via Justin Martyr (Dialogue with Trypho ch. 139), early Christian readers traced this exact cycle back to Noah’s oracle in Genesis 9:27—yet also remembered that God’s jealous fire in Ezekiel 36:5 ultimately rebukes predatory empires that gloat over seizing His land!",
+          "confidence": "working",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa1_lawsuit_arc"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "The daughter of Sion shall be deserted as a tent in a vineyard, and as a storehouse of fruits in a garden of cucumbers, as a besieged city.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And if the Lord of Sabaoth had not left us a seed, we should have been as Sodoma, and we should have been made like to Gomorrha.",
+      "highlights": [
+        {
+          "phrase": "And if the Lord of Sabaoth had not left us a seed, we should have been as Sodoma, and we should have been made like to Gomorrha.",
+          "type": "lxx_bridge",
+          "preview": "QUOTED VERBATIM FROM LXX BY PAUL IN ROMANS 9:29! → LXX’s “a seed” (σπέρμα, where MT says “remnant”) is Paul’s proof that God NEVER annihilates Israel completely!",
+          "hebrew": "לוּלֵי יְהוָה צְבָאוֹת הוֹתִיר לָנוּ שָׂרִיד כִּמְעָט כִּסְדֹם הָיִינוּ לַעֲמֹרָה דָּמִינוּ (“Had not YHWH of hosts left us a few survivors, we would have been like Sodom and resembled Gomorrah”)",
+          "lxx_greek": "καὶ εἰ μὴ κύριος σαβαωθ ἐγκατέλιπεν ἡμῖν σπέρμα, ὡς Σοδομα ἂν ἐγενήθημεν καὶ ὡς Γομορρα ἂν ὡμοιώθημεν (“And unless the Lord Sabaoth had left us a seed, we would have become like Sodom and been made like Gomorrah”)",
+          "nt_key": "Romans 9:29; Romans 11:1–5; Genesis 19:24–25",
+          "note": "Every single Greek word in Romans 9:29 matches LXX Isaiah 1:9! By translating Hebrew שָׂרִיד (“survivor”) as σπέρμα (“seed”), the Septuagint connects Isaiah’s spared remnant straight back to Abraham’s promised Seed (Gen 12:7; Gal 3:16)—guaranteeing that Judah’s judgment never ends in Sodom-style extinction!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa1_lawsuit_arc"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "left us a seed",
+          "greek": "ἐγκατέλιπεν ἡμῖν σπέρμα",
+          "tag": "NT Link",
+          "tip": "MT reads 'a tiny remnant/survivor' (sarid kim'at); Paul quotes THIS EXACT LXX reading ('seed', sperma) verbatim in Romans 9:29!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Hear the word of the Lord, ye rulers of Sodoma; attend to the law of God, thou people of Gomorrha.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Of what [value] to me is the abundance of your sacrifices? saith the Lord: I am full of whole-burnt-offerings of rams; and I delight not in the fat of lambs, and the blood of bulls and goats:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "neither shall ye come [with these] to appear before me; for who has required these things at your hands? Ye shall no more tread my court.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Though ye bring fine flour, [it is] vain; incense is an abomination to me; I cannot bear your new moons, and your sabbaths, and the great day;",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "[your] fasting, and rest from work, your new moons also, and your feasts my soul hates: ye have become loathsome to me; I will no more pardon your sins.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "When ye stretch forth your hands, I will turn away mine eyes from you: and though ye make many supplications, I will not hearken to you; for your hands are full of blood.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Wash you, be clean; remove your iniquities from your souls before mine eyes; cease from your iniquities;",
+      "highlights": [
+        {
+          "phrase": "Wash you, be clean; remove your iniquities from your souls before mine eyes; cease from your iniquities;",
+          "type": "legal_covenant",
+          "preview": "TRUE REPENTANCE WASHING (vv. 16–18) → Bridges John’s baptism of repentance (Matt 3:11), Jeremiah 4:14 & Ezekiel 36:25’s clean water turning scarlet sins white as snow!",
+          "hebrew": "רַחֲצוּ הִזַּכּוּ הָסִירוּ רֹעַ מַעַלְלֵיכֶם מִנֶּגֶד עֵינָי חִדְלוּ הָרֵעַ (“Wash yourselves, purify yourselves; remove the evil of your deeds from before My eyes; stop doing evil”)",
+          "lxx_greek": "λούσασθε, καθαροὶ γένεσθε, ἀφέλετε τὰς πονηρίας ἀπὸ τῶν ψυχῶν ὑμῶν ἀπέναντι τῶν ὀφθαλμῶν μου, παύσασθε ἀπὸ τῶν πονηριῶν ὑμῶν (“Wash yourselves, become clean, remove wicked deeds from your souls before My eyes, cease from your iniquities”)",
+          "nt_key": "Matthew 3:11; Jeremiah 4:14; Ezekiel 36:25–27; Hebrews 10:22",
+          "note": "God rejects mechanical temple rituals accompanied by blood-stained hands (vv. 11–15) and calls instead for moral washing paired with justice for orphans and widows (v. 17)—anticipating John the Baptist’s washing of repentance (Matt 3:11) and Christ’s Spirit-cleansing that turns scarlet sin white as snow (v. 18; Ezek 36:25)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa1_lawsuit_arc"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "learn to do well; diligently seek judgment, deliver him that is suffering wrong, plead for the orphan, and obtain justice for the widow.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And come, let us reason together, saith the Lord: and though your sins be as purple, I will make them white as snow; and though they be as scarlet, I will make [them] white as wool.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And if ye be willing, and hearken to me, ye shall eat the good of the land:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "but if ye be not willing, nor hearken to me, a sword shall devour you: for the mouth of the Lord has spoken this.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "How has the faithful city Sion, [once] full of judgment, become a harlot! wherein righteousness lodged, but now murderers.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Your silver is worthless, thy wine merchants mix the wine with water.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Thy princes are rebellious, companions of thieves, loving bribes, seeking after rewards; not pleading for orphans, and not heeding the cause of widows.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Therefore thus saith the Lord, the Lord of hosts, Woe to the mighty [men] of Israel; for my wrath shall not cease against mine adversaries, and I will execute judgment on mine enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And I will bring my hand upon thee, and purge thee completely, and I will destroy the rebellious, and will take away from thee all transgressors.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And I will establish thy judges as before, and thy counsellors as at the beginning: and afterward thou shalt be called the city of righteousness, the faithful mother-city Sion.",
+      "highlights": [
+        {
+          "phrase": "afterward thou shalt be called the city of righteousness, the faithful mother-city Sion.",
+          "type": "legal_covenant",
+          "preview": "FROM HARLOT (v. 21) BACK TO “FAITHFUL MOTHER-CITY [METROPOLIS] SION”! → Reverses v. 21’s fall; echoes Galatians 4:26 (“Jerusalem above... the mother of us all”) & Revelation 21:2!",
+          "hebrew": "אַחֲרֵי־כֵן יִקָּרֵא לָךְ עִיר הַצֶּדֶק קִרְיָה נֶאֱמָנָה (“Afterward you shall be called the City of Righteousness, the Faithful City”)",
+          "lxx_greek": "μετὰ ταῦτα κληθήσῃ Πόλις δικαιοσύνης, μητρόπολις πιστὴ Σιων (“After these things you shall be called City of Righteousness, faithful mother-city Sion”)",
+          "nt_key": "Galatians 4:26; Hebrews 12:22; Revelation 21:2; Isaiah 1:27",
+          "note": "Notice the breathtaking LXX noun μητρόπολις (“mother-city / metropolis”)! Judgment in Isaiah 1 is surgical, not terminal (vv. 20, 25, 28): God smelts away the alloy and rebellious leaders so that Zion’s repentant captives (“converts” in MT v. 27) are redeemed with justice and mercy!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa1_lawsuit_arc"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the faithful mother-city Sion.",
+          "greek": "μητρόπολις πιστὴ Σιων",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX uses metropolis ('mother-city') — anticipating Paul's 'Jerusalem above... the mother of us all' (Gal 4:26)!"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "For her captives shall be saved with judgment, and with mercy.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "her captives shall be saved",
+          "greek": "ἡ αἰχμαλωσία αὐτῆς σωθήσεται",
+          "tag": "LXX ⇄ MT",
+          "tip": "Hebrew shav-eha can be read either as 'her repentant ones / returnees' (MT) or 'her captives' (LXX, pointing the same consonants slightly differently) — both find fulfillment in Messiah's rescue!"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And the transgressors and the sinners shall be crushed together, and they that forsake the Lord shall be utterly consumed.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "For they shall be ashamed of their idols, which they delighted in, and they are made ashamed of the gardens which they coveted.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "For they shall be as a turpentine tree that has cast its leaves, and as a garden that has no water.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And their strength shall be as a thread of tow, and their works as sparks, and the transgressors and the sinners shall be burnt up together, and there shall be none to quench [them].",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 1,
+  "lxx_structural_note": "MT 1 = LXX 1 (exact 31-verse alignment). Look at v. 9: where MT reads “a very small remnant” (שָׂרִיד כִּמְעָט), LXX renders “a seed” (σπέρμα)—and Paul in Romans 9:29 quotes THIS EXACT LXX VERSE WORD-FOR-WORD (“Except the Lord of Sabaoth had left us a seed”)!",
+  "exhibits": [
+    {
+      "id": "isa1_lawsuit_arc",
+      "type": "table",
+      "title": "Isaiah 1 — The Opening Covenant Lawsuit Blueprint of the Whole Book",
+      "subtitle": "How Chapter 1 summarizes all 66 chapters of Isaiah: breach, foreign devastation, preserved seed, cleansing, and faithful Zion restored.",
+      "verses": [
+        2,
+        7,
+        9,
+        16,
+        26
+      ],
+      "columns": [
+        "Stage in Isaiah 1",
+        "Textual Witness",
+        "Canonical / NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "vv. 2–4 · Indictment",
+          "Heaven & earth summoned against rebellious sons",
+          "Deuteronomy 32:1 covenant lawsuit reopened"
+        ],
+        [
+          "vv. 7–9 · Judgment & Seed",
+          "Foreigners devour land, yet God leaves a spared σπέρμα",
+          "Ezekiel 36:5; Luke 21:24; quoted verbatim in Romans 9:29"
+        ],
+        [
+          "vv. 16–18 · Cleansing",
+          "Wash clean; scarlet sins turned white as snow",
+          "Repentance baptism (Matt 3:11) & Spirit washing (Ezek 36:25)"
+        ],
+        [
+          "vv. 25–27 · Restoration",
+          "Dross purged; harlot city becomes faithful Metropolis Sion",
+          "Jerusalem above (Gal 4:26) & redeemed Zion (Rom 11:26)"
+        ]
+      ]
+    }
+  ]
+}

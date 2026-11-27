@@ -1,0 +1,176 @@
+{
+  "book": "Isaiah",
+  "chapter": 16,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Refuge at the Rock (Sela/Petra), the Mercy Throne in the Tabernacle of David (v. 5!), Moab’s Fatal Pride & the Exact 3-Year Hireling Clock: Continuing the Moab oracle, Isaiah urges Moab to send tribute to Mount Zion and shelter hunted refugees from the destroyer (vv. 1–4 — note MT’s famous plea “let Mine outcasts dwell with thee, Moab,” echoing Jordan/Petra’s end-time refuge in Dan 11:41 & Rev 12:14!) until “a throne is established with mercy... in the tabernacle of David” (v. 5 → Amos 9:11; Acts 15:16; Luke 1:32!). Yet Moab’s notorious pride refuses humility (v. 6), so its famous vineyards fall silent (vv. 8–10), its idols fail at the high places (v. 12), and God stamps a razor-sharp 3-year hireling deadline on its collapse (v. 14)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "I will send as it were reptiles on the land: is [not] the mount of the daughter of Sion a desolate rock?",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For thou shalt be as a young bird taken away from a bird that has flown: [even] thou shalt be [so], daughter of Moab: and then do thou, O Arnon,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "take farther counsel, and continually make thou a shelter from grief: they flee in darkness at mid-day; they are amazed; be not thou led captive.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "The fugitives of Moab shall sojourn with thee; they shall be to you a shelter from the face of the pursuer: for thine alliance has been taken away, and the oppressing ruler has perished from off the earth.",
+      "highlights": [
+        {
+          "phrase": "The fugitives of Moab shall sojourn with thee; they shall be to you a shelter from the face of the pursuer: for thine alliance has been taken away, and the oppressing ruler has perished from off the earth.",
+          "type": "lxx_bridge",
+          "preview": "SHELTERING OUTCASTS FROM THE PURSUER (MT vs. LXX FLIP)! → MT: “Let Mine outcasts dwell with thee, O Moab; be a covert from the spoiler” (echoed in Dan 11:41 & Rev 12:14’s wilderness refuge in Edom/Moab!) · LXX: Moab’s fugitives find refuge in Zion!",
+          "hebrew": "יָגוּרוּ בָךְ נִדָּחַי מוֹאָב הֱוִי־סֵתֶר לָמוֹ מִפְּנֵי שׁוֹדֵד כִּי־אָפֵס הַמֵּץ כָּלָה שֹׁד (“Let the outcasts of Moab [or: My outcasts, O Moab] sojourn with you; be a hiding place to them from the destroyer, for the extortioner is at an end, destruction has ceased”)",
+          "lxx_greek": "παροικήσουσίν σοι οἱ φυγάδες Μωαβ, ἔσονται σκέπη ὑμῖν ἀπὸ προσώπου διώκοντος, ὅτι ἤρθη ἡ συμμαχία σου, καὶ ὁ ἄρχων ἀπώλετο ὁ καταπατῶν ἐπὶ τῆς γῆς (“The fugitives of Moab shall sojourn with you; they shall be a shelter to you from the face of the pursuer, for your alliance has been taken away and the trampling ruler has perished from the earth”)",
+          "nt_key": "Daniel 11:41; Revelation 12:6, 14; Matthew 24:16; Ruth 1:1–2",
+          "note": "Read v. 1 (“from Sela [the Rock/Petra] to the mount of the daughter of Zion”) together with v. 4! Because Hebrew can be pointed either “My outcasts, O Moab” (KJV/MT—often connected to fleeing Judean refugees sheltered across the Jordan in Moab/Edom, where Daniel 11:41 says the Antichrist cannot reach!) OR “the outcasts of Moab” (LXX—Moabites finding shelter under David’s King, just as Ruth the Moabitess did!), BOTH readings end in the exact same triumphant climax in v. 4b–5: “the oppressing ruler has perished from off the earth”!",
+          "confidence": "working",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa16_david_tent"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "The fugitives of Moab shall sojourn with thee",
+          "greek": "παροικήσουσίν σοι οἱ φυγάδες Μωαβ",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT can be read 'Let MY [Israel's] outcasts sojourn with thee, O Moab' (often linked to Dan 11:41 & Rev 12:14); LXX reads Moab's fugitives sheltering with Zion."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And a throne shall be established with mercy; and one shall sit upon it with truth in the tabernacle of David, judging, and earnestly seeking judgments, and hasting righteousness.",
+      "highlights": [
+        {
+          "phrase": "And a throne shall be established with mercy; and one shall sit upon it with truth in the tabernacle of David, judging, and earnestly seeking judgments, and hasting righteousness.",
+          "type": "legal_covenant",
+          "preview": "MESSIAH’S THRONE OF MERCY & TRUTH IN “THE TABERNACLE OF DAVID”! → Bridges 2 Samuel 7, Amos 9:11 (“raise up the tabernacle of David” → Acts 15:16!), Isaiah 9:7 & Luke 1:32–33!",
+          "hebrew": "וְהוּכַן בַּחֶסֶד כִּסֵּא וְיָשַׁב עָלָיו בֶּאֱמֶת בְּאֹהֶל דָּוִד שֹׁפֵט וְדֹרֵשׁ מִשְׁפָּט וּמְהִר צֶדֶק (“Then a throne will be established in steadfast love [chesed], and on it will sit in faithfulness in the tent of David one who judges and seeks justice and is swift to do righteousness”)",
+          "lxx_greek": "καὶ διορθωθήσεται μετ᾽ ἐλέους θρόνος, καὶ καθίεται ἐπ᾽ αὐτοῦ μετὰ ἀληθείας ἐν σκηνῇ Δαυιδ κρίνων καὶ ἐκζητῶν κρίμα καὶ σπεύδων δικαιοσύνην (“And a throne shall be established with mercy, and one shall sit upon it with truth in the tent of David, judging and diligently seeking judgment and hastening righteousness”)",
+          "nt_key": "Amos 9:11; Acts 15:16; Luke 1:32–33; John 1:14, 17",
+          "note": "What a hidden Messianic gem buried right inside the oracle of Moab! Right when the trampling world-oppressor vanishes (v. 4), a King rises inside the “Tabernacle/Tent of David” (בְּאֹהֶל דָּוִד / ἐν σκηνῇ Δαυιδ—the EXACT phrase James cites from Amos 9:11 in Acts 15:16 to welcome Gentiles into Messiah’s kingdom!), ruling in “mercy and truth” (John 1:14, 17 “full of grace and truth”)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa16_david_tent"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "in the tabernacle of David",
+          "greek": "ἐν σκηνῇ Δαυιδ",
+          "tag": "NT Link",
+          "tip": "Exact Greek phrase of Amos 9:11 quoted by James at the Jerusalem Council (Acts 15:16) — Messiah's throne of mercy & truth welcoming all nations!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "We have heard of the pride of Moab; he is very proud. I have cut off his pride: thy prophecy shall not be thus, [no] not thus.",
+      "highlights": [
+        {
+          "phrase": "We have heard of the pride of Moab; he is very proud.",
+          "type": "legal_covenant",
+          "preview": "WHY MOAB REJECTS MERCY → Six Hebrew words for arrogance stack up in MT v. 6 (pride, haughtiness, insolence, idle boasts) — echoed verbatim in Jeremiah 48:29 & Proverbs 16:18!",
+          "hebrew": "שָׁמַעְנוּ גְאוֹן־מוֹאָב גֵּא מְאֹד גַּאֲוָתוֹ וּגְאוֹנוֹ וְעֶבְרָתוֹ לֹא־כֵן בַּדָּיו (“We have heard of the pride of Moab—how proud he is!—of his arrogance, his pride, and his insolence; in his idle boasting he is not right”)",
+          "lxx_greek": "Ἠκούσαμεν τὴν ὕβριν Μωαβ, ὑβριστὴς σφόδρα· τὴν ὑπερηφανίαν ἐξῆρα, οὐχ οὕτως ἡ μαντεία σου, οὐχ οὕτως (“We have heard the insolence of Moab, exceedingly insolent; I have cut off his pride; not thus is your divination, not thus”)",
+          "nt_key": "Jeremiah 48:29; James 4:6; 1 Peter 5:5",
+          "note": "David’s Throne of Mercy stands wide open in v. 5—yet v. 6 explains why Moab misses refuge: stubborn pride refuses to bow to Zion’s King! So Moab wears itself out praying at useless pagan shrines (v. 12) while God sets a strict 3-year countdown “like the years of a hired worker” (v. 14—who never works one extra day past contract!) on its downfall!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa16_david_tent"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Moab shall howl; for all shall howl in the land of Moab: but thou shalt care for them that dwell in Seth, and thou shalt not be ashamed.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The plains of Esebon shall mourn, the vine of Sebama: swallowing up the nations, trample ye her vines, even to Jazer: ye shall not come together; wander ye in the desert: they that were sent are deserted, for they have gone over to the sea.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Therefore will I weep as with the weeping of Jazer for the vine of Sebama; Esebon and Eleale have cast down thy trees; for I will trample on thy harvest and on thy vintages, and all [thy plants] shall fall.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And gladness and rejoicing shall be taken away from the vineyards; and they shall not rejoice at all in thy vineyards; and they shall not at all tread wine into the vats; for [the vintage] has ceased.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Therefore my belly shall sound as a harp for Moab, and thou hast repaired my inward parts as a wall.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And it shall be to thy shame, (for Moab is wearied at the altars,) that he shall go in to the idols thereof to pray, but they shall not be at all able to deliver him.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "This is the word which the Lord spoke against Moab, when he spoke.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And now I say, In three years, of the years of an hireling, the glory of Moab shall be dishonoured [with] all his great wealth; and he shall be left few in number, and not honoured.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 16,
+  "lxx_structural_note": "MT 16 = LXX 16 (exact 14-verse alignment). Look closely at v. 1 and v. 4: MT v. 1 mentions “from Sela [סֶלַע, Petra!] to the mount of the daughter of Zion,” and MT v. 4 pleads “Let Mine [Israel’s] outcasts sojourn with thee, O Moab”—whereas LXX v. 4 flips the direction so “the fugitives of Moab shall sojourn with thee [Zion]”!",
+  "exhibits": [
+    {
+      "id": "isa16_david_tent",
+      "type": "table",
+      "title": "Isaiah 16 — Refuge, the Tabernacle of David & the 3-Year Clock",
+      "subtitle": "How Isaiah 16 holds out Messianic mercy to Gentile Moab even during judgment.",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "columns": [
+        "Verse",
+        "Moab’s Choice / Verdict",
+        "Canonical Connection"
+      ],
+      "rows": [
+        [
+          "vv. 1, 4",
+          "Shelter fugitives from the oppressor; tribute from Sela (Rock/Petra)",
+          "Ruth’s covenant heritage; wilderness refuge (Dan 11:41; Rev 12:14)"
+        ],
+        [
+          "v. 5",
+          "Throne of mercy & truth established in the Tabernacle of David",
+          "Amos 9:11 → Acts 15:16; Luke 1:32–33"
+        ],
+        [
+          "vv. 6, 14",
+          "Stubborn pride rejects Zion → exact 3-year hireling countdown",
+          "Jeremiah 48:29; “God resists the proud” (James 4:6)"
+        ]
+      ]
+    }
+  ]
+}

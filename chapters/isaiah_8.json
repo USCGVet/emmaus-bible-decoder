@@ -1,0 +1,260 @@
+{
+  "book": "Isaiah",
+  "chapter": 8,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Maher-shalal-hash-baz, the Stone of Stumbling (1 Pet 2:8!), “Behold I and the Children” (Heb 2:13!), Forbidden Necromancy & “Galilee of the Gentiles” (v. 23 → Matt 4:15!): Isaiah inscribes a prophetic billboard—Maher-shalal-hash-baz (“Swift to the Spoil, Speedy to the Plunder,” vv. 1–4)—as Assyria’s flood surges into “thy land, O Immanuel” (v. 8) while God warns all scheming nations that their plots shatter because “God is with us” (vv. 9–10). God charges the faithful not to fear human conspiracies (vv. 12–13 → 1 Pet 3:14–15!), declares Himself either a Sanctuary or a Stumbling-Stone (v. 14 → Rom 9:33; 1 Pet 2:8!), puts Messiah’s own confession on record (“I will trust in Him; Behold I and the children whom God hath given Me,” vv. 17–18 → quoted verbatim in Hebrews 2:13!), condemns consulting the dead instead of the living God (vv. 19–20), and ends at v. 23 (= KJV 9:1!) with light dawning over Zebulun, Naphtali, and “Galilee of the Gentiles” (Matt 4:15)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Lord said to me, Take to thyself a volume of a great new [book], and write in it with a man's pen concerning the making a rapid plunder of spoils; for it is near at hand.",
+      "highlights": [
+        {
+          "phrase": "write in it with a man's pen concerning the making a rapid plunder of spoils; for it is near at hand.",
+          "type": "typology_clock",
+          "preview": "MAHER-SHALAL-HASH-BAZ (“HURRY TO THE PLUNDER, QUICK TO THE LOOT”) → Longest name in Scripture; historical Assyrian invasion (732 BC) AND recurring pattern of the swift end-time plunderer (Dan 11:24)!",
+          "hebrew": "כְּתֹב עָלָיו בְּחֶרֶט אֱנוֹשׁ לְמַהֵר שָׁלָל חָשׁ בַּז (“Write upon it in ordinary script: ‘Belonging to Maher-shalal-hash-baz’ [Swift to the Spoil, Speedy to the Prey]”)",
+          "lxx_greek": "γράψον εἰς αὐτὸν γραφίδι ἀνθρώπου τοῦ ὀξέως προνομὴν ποιῆσαι σκύλων· πάρεστιν γάρ (“Write in it with a man’s stylus concerning swiftly making a plunder of spoils; for it is near”)",
+          "nt_key": "Isaiah 10:6; Daniel 11:24; Ezekiel 38:12",
+          "note": "God commanded Isaiah to post this name publicly before reliable witnesses (v. 2) and name his newborn son “Speed-Spoil, Hurry-Prey” (v. 3). Within two years Tiglath-Pileser III plundered Damascus and Samaria—yet notice v. 8 calls Judah “THY land, O Immanuel,” proving that even when invading armies flood the borders, the land belongs to Messiah and every hostile coalition ultimately shatters (vv. 9–10)!",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa8_immanuel_keys"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And make me witnesses [of] faithful men, Urias, and Zacharias the son of Barachias.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And I went in to the prophetess; and she conceived, and bore a son. And the Lord said to me, Call his name, Spoil quickly, plunder speedily.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For before the child shall know [how] to call [his] father or [his] mother, [one] shall take the power of Damascus and the spoils of Samaria before the king of the Assyrians.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the Lord spoke to me yet again, [saying],",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Because this people chooses not the water of Siloam that goes softly, but wills to have Rassin, and the son of Romelias [to be] king over you;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "therefore, behold, the Lord brings up upon you the water of the river, strong and abundant, [even] the king of the Assyrians, and his glory: and he shall come up over every valley of yours, and shall walk over every wall of yours:",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "and he shall take away from Juda [every] man who shall be able to lift up his head, [and every one] able to accomplish anything; and his camp shall fill the breadth of thy land, [O] God with us.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Know, ye Gentiles, and be conquered; hearken ye, even to the extremity of the earth: be conquered, after ye have strengthened yourselves; for even if ye should again strengthen yourselves, ye shall again be conquered.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And whatsoever counsel ye shall take, the Lord shall bring it to nought; and whatsoever word ye shall speak, it shall not stand among you: for God is with us.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Thus saith the Lord, With a strong hand they revolt from the course of the way of this people, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Let them not say, [It is] hard, for whatsoever this people says, is hard: but fear not ye their fear, neither be dismayed.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Sanctify ye the Lord himself; and he shall be thy fear.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And if thou shalt trust in him, he shall be to thee for a sanctuary; and ye shall not come against [him] as against a stumbling-stone, neither as against the falling of a rock: but the houses of Jacob are in a snare, and the dwellers in Jerusalem in a pit.",
+      "highlights": [
+        {
+          "phrase": "And if thou shalt trust in him, he shall be to thee for a sanctuary; and ye shall not come against [him] as against a stumbling-stone, neither as against the falling of a rock:",
+          "type": "lxx_bridge",
+          "preview": "SANCTUARY OR STUMBLING-STONE (1 PET 2:8 & ROM 9:33)! → Notice how MT states the warning (“stone of stumbling”) while LXX states the promise (“if you trust in Him, He is your Sanctuary, NOT a stumbling-stone”)!",
+          "hebrew": "וְהָיָה לְמִקְדָּשׁ וּלְאֶבֶן נֶגֶף וּלְצוּר מִכְשׁוֹל לִשְׁנֵי בָּתֵּי יִשְׂרָאֵל (“And He shall become a sanctuary, and a stone of offense and a rock of stumbling to both houses of Israel”)",
+          "lxx_greek": "καὶ ἐὰν ἐπ᾽ αὐτῷ πεποιθὼς ᾖς, ἔσται σοι εἰς ἁγίασμα, καὶ οὐχ ὡς λίθου προσκόμματι συναντήσεσθε αὐτῷ οὐδὲ ὡς πέτρας πτώματι (“And if you have trusted in Him, He shall be to you for a sanctuary, and you shall not encounter Him as a stone of stumbling nor as a rock of falling”)",
+          "nt_key": "Romans 9:32–33; 1 Peter 2:7–8; 1 Peter 3:14–15; Luke 2:34; Ezekiel 11:16",
+          "note": "Look at TWO massive NT quotations right here! First, Peter quotes vv. 12–13 verbatim in 1 Peter 3:14–15 (“be not afraid of their terror... but sanctify the Lord Christ in your hearts”—identifying YHWH of hosts directly as Christ!). Second, Paul (Rom 9:33) and Peter (1 Pet 2:8) fuse Isaiah 28:16 with MT Isaiah 8:14 (“stone of stumbling and rock of offense”)—and notice LXX’s precious word ἁγίασμα (“sanctuary,” matching Ezekiel 11:16’s “little sanctuary”!): to everyone who trusts Christ, He is our living Sanctuary; only to unbelief does He become a stumbling-stone!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa8_immanuel_keys"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "he shall be to thee for a sanctuary;",
+          "greek": "ἔσται σοι εἰς ἁγίασμα",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'a sanctuary AND a stone of stumbling' (Rom 9:33; 1 Pet 2:8); LXX adds 'if you trust in Him... you shall NOT stumble' — same hagiasma ('sanctuary') as Ezekiel 11:16!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Therefore many among them shall be weak, and fall, and be crushed; and they shall draw nigh, and men shall be taken securely.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Then shall those who seal themselves that they may not learn the law be made manifest.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And [one] shall say, I will wait for God, who has turned away his face from the house of Jacob, and I will trust in him.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Behold I and the children which God has given me: and they shall be [for] signs and wonders in the house of Israel from the Lord of hosts, who dwells in mount Sion.",
+      "highlights": [
+        {
+          "phrase": "Behold I and the children which God has given me: and they shall be [for] signs and wonders in the house of Israel from the Lord of hosts, who dwells in mount Sion.",
+          "type": "lxx_bridge",
+          "preview": "QUOTED VERBATIM BY THE AUTHOR OF HEBREWS 2:13 ON JESUS & HIS REDEEMED BRETHREN! → Even while God hides His face from unbelieving Jacob (v. 17), Christ stands with “the children God has given Me”!",
+          "hebrew": "הִנֵּה אָנֹכִי וְהַיְלָדִים אֲשֶׁר נָתַן־לִי יְהוָה לְאֹתוֹת וּלְמוֹפְתִים בְּיִשְׂרָאֵל מֵעִם יְהוָה צְבָאוֹת הַשֹּׁכֵן בְּהַר צִיּוֹן (“Behold, I and the children whom YHWH has given me are for signs and wonders in Israel from YHWH of hosts, who dwells on Mount Zion”)",
+          "lxx_greek": "ἰδοὺ ἐγὼ καὶ τὰ παιδία, ἅ μοι ἔδωκεν ὁ θεός, καὶ ἔσται εἰς σημεῖα καὶ τέρατα ἐν τῷ οἴκῳ Ισραηλ παρὰ κυρίου σαβαωθ, ὃς κατοικεῖ ἐν τῷ ὄρει Σιων (“Behold, I and the children whom God has given me; and it shall be for signs and wonders in the house of Israel from the Lord Sabaoth, who dwells on Mount Zion”)",
+          "nt_key": "Hebrews 2:13; John 17:6–9; Isaiah 8:17",
+          "note": "Your study note highlights one of the cleanest Apostolic unlocks in the entire Bible! In Hebrews 2:13, the Apostle quotes BOTH LXX Isaiah 8:17 (“I will put My trust in Him”) AND LXX Isaiah 8:18 (“Behold I and the children which God hath given Me”) straight from the lips of JESUS! Historically Isaiah stood with his prophetically named sons while Judah refused to listen; ultimately Jesus stands with His redeemed Church—waiting faithfully in trust while God’s face is temporarily hidden from unbelieving Israel (v. 17 → Rom 11:25)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa8_immanuel_keys"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Behold I and the children which God has given me:",
+          "greek": "ἰδοὺ ἐγὼ καὶ τὰ παιδία, ἅ μοι ἔδωκεν ὁ θεός",
+          "tag": "NT Link",
+          "tip": "Quoted verbatim from LXX by Hebrews 2:13 straight from the mouth of Jesus speaking of His redeemed brethren!"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And if they should say to you, Seek those who have in them a divining spirit, and them that speak out of the earth, them that speak vain words, who speak out of their belly: shall not a nation diligently seek to their God? why do they seek to the dead concerning the living?",
+      "highlights": [
+        {
+          "phrase": "shall not a nation diligently seek to their God? why do they seek to the dead concerning the living?",
+          "type": "legal_covenant",
+          "preview": "DIRECT BIBLICAL REBUKE OF CONSULTING THE DEAD! → “To the Law and to the testimony” (MT v. 20) — believers go straight to the Living God & Risen Christ, never to mediums or departed dead!",
+          "hebrew": "הֲלוֹא־עַם אֶל־אֱלֹהָיו יִדְרֹשׁ בְּעַד הַחַיִּים אֶל־הַמֵּתִים (“Should not a people inquire of their God? Should they inquire of the dead on behalf of the living?”)",
+          "lxx_greek": "οὐκ ἔθνος πρὸς θεὸν αὐτοῦ ἐκζητήσουσιν; τί ἐκζητοῦσιν περὶ τῶν ζώντων τοὺς νεκρούς; (“Shall not a nation seek out its God? Why do they seek the dead concerning the living?”)",
+          "nt_key": "Deuteronomy 18:10–12; 1 Timothy 2:5; John 11:9–10; Isaiah 8:20",
+          "note": "Your study note nails the enduring scriptural principle! Whether ancient occult spiritists muttering out of the earth or any later religious custom of addressing departed human beings, Isaiah’s question cuts like a laser: why consult the dead on behalf of the living when we have direct access to the Living God and the one Mediator Christ Jesus (1 Tim 2:5)? And MT v. 20 sets the iron standard: “To the law and to the testimony: if they speak not according to this word, there is no dawn/light in them” (echoing John 11:10)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "For he has given the law for a help, that they should not speak according to this word, concerning which there are no gifts to give for it.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And famine shall come sorely upon you, and it shall come to pass, [that] when ye shall be hungry, ye shall be grieved, and ye shall speak ill of the prince and your fathers' ordinances: and they shall look up to heaven above,",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and they shall look on the earth below, and behold severe distress, and darkness, affliction, and anguish, and darkness so that [one cannot] see; and he that is in anguish shall not be distressed only for a time.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Drink this first. Act quickly, O land of Zabulon, land of Nephthalim, and the rest [inhabiting] the sea-coast, and [the land] beyond Jordan, Galilee of the Gentiles.",
+      "highlights": [
+        {
+          "phrase": "O land of Zabulon, land of Nephthalim, and the rest [inhabiting] the sea-coast, and [the land] beyond Jordan, Galilee of the Gentiles.",
+          "type": "lxx_bridge",
+          "preview": "KJV ISAIAH 9:1 SITS HERE AS LXX & MT ISAIAH 8:23! → Quoted directly in Matthew 4:15–16 when Jesus moves to Capernaum on the Sea of Galilee to launch His ministry!",
+          "hebrew": "כָּעֵת הָרִאשׁוֹן הֵקַל אַרְצָה זְבֻלוּן וְאַרְצָה נַפְתָּלִי וְהָאַחֲרוֹן הִכְבִּיד דֶּרֶךְ הַיָּם עֵבֶר הַיַּרְדֵּן גְּלִיל הַגּוֹיִם (“In the former time He brought into contempt the land of Zebulun and the land of Naphtali, but in the latter time He has made glorious the way of the sea, beyond the Jordan, Galilee of the nations”)",
+          "lxx_greek": "τοῦτο πρῶτον πίε, ταχὺ ποίει, χώρα Ζαβουλων, ἡ γῆ Νεφθαλιμ ὁδὸν θαλάσσης καὶ οἱ λοιποὶ οἱ τὴν παραλίαν κατοικοῦντες καὶ πέραν τοῦ Ιορδάνου, Γαλιλαία τῶν ἐθνῶν (“Drink this first, act quickly, region of Zebulun, land of Naphtali, way of the sea, and the rest inhabiting the coast and beyond the Jordan, Galilee of the Gentiles”)",
+          "nt_key": "Matthew 4:12–16; 2 Kings 15:29; Isaiah 9:1",
+          "note": "Watch the verse numbering! Both MT and LXX end Chapter 8 with this famous Galilee verse (shifting all of LXX Isaiah 9 down by -1 verse compared to KJV!). Historically, Zebulun and Naphtali were the VERY FIRST tribes deported by Assyria in 732 BC (2 Kgs 15:29)—so in exquisite grace, God ordained that the VERY FIRST region humbled by exile would be the VERY FIRST region illuminated by Messiah’s earthly ministry around Capernaum (Matt 4:13–16)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa8_immanuel_keys"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Galilee of the Gentiles.",
+          "greek": "Γαλιλαία τῶν ἐθνῶν",
+          "tag": "LXX ⇄ MT",
+          "tip": "This is Isaiah 9:1 in KJV! Because MT & LXX keep it as 8:23, all of LXX Isaiah 9 is numbered -1 relative to KJV (quoted in Matt 4:15)."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 8,
+  "lxx_structural_note": "CRITICAL CHAPTER-BOUNDARY SHIFT! Both Hebrew MT and Brenton LXX attach “Zebulun, Naphtali... Galilee of the Gentiles” onto the end of Isaiah 8 as v. 23 (23 verses total), whereas English KJV makes that verse Isaiah 9:1! As a result, ALL of Isaiah 9 in Brenton LXX is shifted by -1 verse relative to KJV! Also watch v. 14: MT reads “a stone of stumbling” (quoted in Rom 9:33 & 1 Pet 2:8), whereas LXX inserts “not” (“if you trust in Him, you shall NOT come against Him as a stumbling-stone”)!",
+  "exhibits": [
+    {
+      "id": "isa8_immanuel_keys",
+      "type": "table",
+      "title": "Isaiah 8 — Four Direct New Testament Locks",
+      "subtitle": "How Isaiah 8 powers 1 Peter 2–3, Romans 9, Hebrews 2, and Matthew 4.",
+      "verses": [
+        1,
+        14,
+        18,
+        23
+      ],
+      "columns": [
+        "Isaiah 8 Verse",
+        "Core Text",
+        "Direct NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "vv. 12–13",
+          "“Fear not their fear... sanctify the Lord Himself”",
+          "Quoted verbatim in 1 Peter 3:14–15 — naming CHRIST as that Lord!"
+        ],
+        [
+          "v. 14",
+          "Sanctuary to believers / Stone of Stumbling to unbelief",
+          "Fused with Isa 28:16 in Romans 9:33 & 1 Peter 2:8"
+        ],
+        [
+          "vv. 17–18",
+          "“I will trust in Him... Behold I and the children God gave Me”",
+          "Quoted verbatim from LXX in Hebrews 2:13 of Jesus & His Church"
+        ],
+        [
+          "v. 23 [= KJV 9:1]",
+          "Zebulun, Naphtali, Way of the Sea, Galilee of the Gentiles",
+          "Quoted directly in Matthew 4:15–16 at the launch of Jesus’ ministry"
+        ]
+      ]
+    }
+  ]
+}

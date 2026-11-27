@@ -1,0 +1,268 @@
+{
+  "book": "Isaiah",
+  "chapter": 5,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Song of the Vineyard (Jesus’ Wicked Tenants Parable!), Six Terrifying “Woes,” Moral Inversion (“Calling Evil Good”), Hades Opening Wide & the Swift Invasion From Afar: Isaiah sings a heartbreaking love-ballad about God planting Judah as His prized hilltop vineyard—complete with hedge, watchtower, and winepress—only for it to yield sour wild grapes/thorns, prompting God to tear down its wall (vv. 1–7 → lifted directly by Jesus in Matthew 21:33–41 & Mark 12:1–9!). Then six thunderous “Woes” strike greedy land-grabbers, drunken revelers, cynics mocking judgment, and moral perverters who “call evil good, and good evil” (vv. 8–23), closing with God raising a banner and whistling for a tireless, lion-like superpower from the ends of the earth under darkening skies (vv. 26–30)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now I will sing to [my] beloved a song of my beloved concerning my vineyard. [My] beloved had a vineyard on a high hill in a fertile place.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And I made a hedge round it, and dug a trench, and planted a choice vine, and built a tower in the midst of it, and dug a place for the wine-vat in it: and I waited [for it] to bring forth grapes, and it brought forth thorns.",
+      "highlights": [
+        {
+          "phrase": "made a hedge round it, and dug a trench, and planted a choice vine, and built a tower in the midst of it, and dug a place for the wine-vat in it:",
+          "type": "lxx_bridge",
+          "preview": "EXACT LXX BLUEPRINT OF JESUS’ PARABLE OF THE WICKED TENANTS (MATT 21:33; MARK 12:1)! → Hedge, wine-vat, tower, planted vine — every Temple leader immediately recognized Isaiah 5!",
+          "hebrew": "וַיְעַזְּקֵהוּ וַיְסַקְּלֵהוּ וַיִּטָּעֵהוּ שֹׂרֵק וַיִּבֶן מִגְדָּל בְּתוֹכוֹ וְגַם־יֶקֶב חָצֵב בּוֹ (“And He dug it and cleared it of stones, and planted it with choice vines; He built a watchtower in its midst, and also hewed out a wine vat in it”)",
+          "lxx_greek": "καὶ φραγμὸν περιέθηκα καὶ ἐχαράκωσα καὶ ἐφύτευσα ἄμπελον σωρηχ καὶ ᾠκοδόμησα πύργον ἐν μέσῳ αὐτοῦ καὶ προλήνιον ὤρυξα ἐν αὐτῷ (“And I put a hedge around it, and dug a trench, and planted a choice Sorek vine, and built a tower in its midst, and dug a wine-vat in it”)",
+          "nt_key": "Matthew 21:33–45; Mark 12:1–12; Luke 20:9–19; John 15:1–6",
+          "note": "When Jesus told the Parable of the Vineyard in the Temple courtyard during Passion Week, He copied Isaiah 5:2 LXX’s exact Greek nouns—φραγμόν (hedge), πύργον (tower), προλήνιον/ὑπολήνιον (winepress)! That is why the chief priests immediately realized “He spake of them” (Matt 21:45): God had spared nothing for His vineyard (v. 4), yet instead of justice (mishpat) He found bloodshed (mispach), and instead of righteousness (tzedaqah) He heard a shriek of distress (tze’aqah, MT v. 7)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa5_vineyard_woes"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "planted a choice vine",
+          "greek": "ἐφύτευσα ἄμπελον σωρηχ",
+          "tag": "Hebrew Root",
+          "tip": "LXX transliterates Hebrew soreq ('choice red-grape vine') directly — lifted by Jesus into the Parable of the Wicked Tenants (Matt 21:33; Mark 12:1)!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And now, ye dwellers in Jerusalem, and [every] man of Juda, judge between me and my vineyard.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "What shall I do any more to my vineyard, that I have not done to it? Whereas I expected [it] to bring forth grapes, but it has brought forth thorns.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And now I will tell you what I will do to my vineyard: I will take away its hedge, and it shall be for a spoil; and I will pull down its walls, and it shall be [left] to be trodden down.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And I will forsake my vineyard; and it shall not be pruned, nor dug, and thorns shall come up upon it as on barren land; and I will command the clouds to rain no rain upon it.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For the vineyard of the Lord of hosts is the house of Israel, and the men of Juda [his] beloved plant: I expected [it] to bring forth judgment, and it brought forth iniquity; and not righteousness, but a cry.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "not righteousness, but a cry.",
+          "greek": "οὐ δικαιοσύνην, ἀλλὰ κραυγήν",
+          "tag": "Hebrew Root",
+          "tip": "Famous Hebrew pun! God looked for mishpat ('justice') and saw mispach ('bloodshed'); He looked for tzedaqah ('righteousness') and heard tze'aqah ('outcry')!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Woe [to them] that join house to house, and add field to field, that they may take away something of their neighbour's: will ye dwell alone upon the land?",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For these things have reached the ears of the Lord of hosts: for though many houses should be built, many and fair houses shall be desolate, and there shall be no inhabitants in them.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For where ten yoke of oxen plough [the land] shall yield one jar-full, and he that sows six homers shall produce three measures.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Woe [to them] that rise up in the morning, and follow strong drink; who wait [at it till] the evening: for the wine shall inflame them.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For they drink wine with harp, and psaltery, and drums, and pipes: but they regard not the works of the Lord, and consider not the works of his hands.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Therefore my people have been taken captive, because they know not the Lord: and there has been a multitude of dead [bodies], because of hunger and of thirst for water.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Therefore hell has enlarged its desire and opened its mouth without ceasing: and her glorious and great, and her rich and her pestilent men shall go down [into it].",
+      "highlights": [
+        {
+          "phrase": "Therefore hell has enlarged its desire and opened its mouth without ceasing: and her glorious and great, and her rich and her pestilent men shall go down [into it].",
+          "type": "typology_clock",
+          "preview": "SHEOL / HADES OPENING ITS JAWS WIDE → Direct poetic twin of Habakkuk 2:5, Proverbs 27:20 & Revelation 6:8 (“Death, and Hades followed with him”)!",
+          "hebrew": "לָכֵן הִרְחִיבָה שְּׁאוֹל נַפְשָׁהּ וּפָעֲרָה פִיהָ לִבְלִי־חֹק (“Therefore Sheol has enlarged its appetite and opened its mouth beyond measure”)",
+          "lxx_greek": "καὶ ἐπλάτυνεν ὁ ᾅδης τὴν ψυχὴν αὐτοῦ καὶ διήνοιξεν τὸ στόμα αὐτοῦ τοῦ μὴ διαλιπεῖν (“And Hades widened its appetite and opened its mouth without ceasing”)",
+          "nt_key": "Revelation 6:8; Revelation 20:13–14; Habakkuk 2:5; Luke 16:23",
+          "note": "Notice the chilling irony right after vv. 11–13: drunken elites who spent day and night opening their mouths for wine and luxury while ignoring God’s works are swallowed whole by Hades opening ITS mouth wide without limit!",
+          "confidence": "locked",
+          "anchor": "nested_clocks"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And the mean man shall be brought low, and the great man shall be disgraced, and the lofty eyes shall be brought low.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "But the Lord of hosts shall be exalted in judgment, and the holy God shall be glorified in righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And they that were spoiled shall be fed as bulls, and lambs shall feed on the waste places of them that are taken away.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Woe [to them] that draw sins to them as with a long rope, and iniquities as with a thong of the heifer's yoke:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "who say, Let him speedily hasten what he will do, that we may see [it]: and let the counsel of the Holy One of Israel come, that we may know [it].",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Woe [to them] that call evil good, and good evil; who make darkness light, and light darkness; who make bitter sweet, and sweet bitter.",
+      "highlights": [
+        {
+          "phrase": "Woe [to them] that call evil good, and good evil; who make darkness light, and light darkness; who make bitter sweet, and sweet bitter.",
+          "type": "legal_covenant",
+          "preview": "THE FOURTH WOE — TOTAL MORAL INVERSION! → Not merely committing sin, but systematically redefining evil as virtue and darkness as light (Rom 1:28–32; 2 Tim 3:1–5)!",
+          "hebrew": "הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע שָׂמִים חֹשֶׁךְ לְאוֹר וְאוֹר לְחֹשֶׁךְ שָׂמִים מַר לְמָתוֹק וּמָתוֹק לְמָר (“Woe to those who call evil good and good evil, who put darkness for light and light for darkness, who put bitter for sweet and sweet for bitter”)",
+          "lxx_greek": "οὐαὶ οἱ λέγοντες τὸ πονηρὸν καλὸν καὶ τὸ καλὸν πονηρόν, οἱ τιθέντες τὸ σκότος φῶς καὶ τὸ φῶς σκότος, οἱ τιθέντες τὸ πικρὸν γλυκὺ καὶ τὸ γλυκὺ πικρόν (“Woe to those calling the evil noble and the noble evil, who set darkness as light and light as darkness, who set bitter as sweet and sweet as bitter”)",
+          "nt_key": "Romans 1:28–32; Matthew 6:23; John 3:19–20; 2 Timothy 3:1–5",
+          "note": "Isaiah 5’s six “Woes” (vv. 8, 11, 18, 20, 21, 22) trace the exact spiral of cultural death: greedy monopolies (v. 8) → escapist drunkenness (v. 11) → brazen mockery of God’s judgment (vv. 18–19, echoed in 2 Pet 3:4!) → full moral inversion calling darkness light (v. 20) → intellectual pride (v. 21) → corrupt courts acquitting the guilty for bribes (v. 23)!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa5_vineyard_woes"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Woe [to them] that are wise in their own conceit, and knowing in their own sight.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Woe to the strong [ones] of you that drink wine, and the mighty [ones] that mingle strong drink:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "who justify the ungodly for rewards, and take away the righteousness of the righteous.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Therefore as stubble shall be burnt by a coal of fire, and shall be consumed by a violent flame, their root shall be as chaff, and their flower shall go up as dust: for they rejected the law of the Lord of hosts, and insulted the word of the Holy One of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Therefore the Lord of hosts was greatly angered against his people, and he reached forth his hand upon them, and smote them: and the mountains were troubled, and their carcases were as dung in the midst of the way: yet for all this his anger has not been turned away, but his hand is yet raised.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Therefore shall he lift up a signal to the nations that are afar, and shall hiss for them from the end of the earth; and, behold, they are coming very quickly.",
+      "highlights": [
+        {
+          "phrase": "Therefore shall he lift up a signal to the nations that are afar, and shall hiss for them from the end of the earth; and, behold, they are coming very quickly.",
+          "type": "typology_clock",
+          "preview": "THE SWIFT SIGNAL-STRIKE FROM EARTH’S END (vv. 26–30) → Tireless armies, whirlwind chariots, lion-roar & darkened skies — Assyria/Babylon in history, echoing forward into the Seals of Revelation 6!",
+          "hebrew": "וְנָשָׂא־נֵס לַגּוֹיִם מֵרָחוֹק וְשָׁרַק לוֹ מִקְצֵה הָאָרֶץ וְהִנֵּה מְהֵרָה קַל יָבוֹא (“He will raise a signal for nations far away, and whistle for them from the ends of the earth; and behold, swiftly, speedily they come!”)",
+          "lxx_greek": "τοιγαροῦν ἀρεῖ σύσσημον ἐν τοῖς ἔθνεσιν τοῖς μακρὰν καὶ συριεῖ αὐτοῖς ἀπ᾽ ἄκρου τῆς γῆς, καὶ ἰδοὺ ταχὺ κούφως ἔρχονται (“Therefore He will lift up a signal among the distant nations and whistle for them from the end of the earth; and behold, swiftly and lightly they come”)",
+          "nt_key": "Deuteronomy 28:49; Jeremiah 4:13; Joel 2:2–11; Revelation 6:2–12",
+          "note": "Look at the cinematic terror of vv. 26–30 that your study note highlights: God raises the battle-signal (נֵס / σύσσημον) and whistles for a tireless superpower whose chariot-wheels roar like a whirlwind (v. 28) while thick darkness eclipses the sky (v. 30)! Historically this summoned Assyria and Babylon—yet the sequence (swift war, famine, Hades swallowing multitudes in v. 14, roaring invasion, darkened sky) mirrors the exact progression of Revelation 6’s opening Seals, followed immediately by Isaiah 6’s Heavenly Throne Room!",
+          "confidence": "working",
+          "anchor": "nested_clocks",
+          "exhibit_id": "isa5_vineyard_woes"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "They shall not hunger nor be weary, neither shall they slumber nor sleep; neither shall they loose their girdles from their loins, neither shall their shoe-latchets be broken.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Whose arrows are sharp, and their bows bent; their horses' hoofs are counted as solid rock: their chariot-wheels are as a storm.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "They rage as lions, and draw nigh as a lion's whelps: and he shall seize, and roar as a wild beast, and he shall cast [them] forth, and there shall be none to deliver them.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And he shall roar on account of them in that day, as the sound of the swelling sea; and they shall look to the land, and, behold, [there shall be] thick darkness in their perplexity.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 5,
+  "lxx_structural_note": "MT 5 = LXX 5 (exact 30-verse alignment). Look closely at v. 2 & v. 7: where MT reads “wild/sour grapes” (בְּאֻשִׁים), LXX renders “thorns” (ἀκάνθας—echoing Genesis 3:18!), AND Matthew 21:33 / Mark 12:1 lifts Isaiah 5:2 LXX’s exact four-part vineyard blueprint (hedge, winepress, tower, planted vine) word-for-word!",
+  "exhibits": [
+    {
+      "id": "isa5_vineyard_woes",
+      "type": "table",
+      "title": "Isaiah 5 — The Vineyard Parable, Six Woes & Swift Strike",
+      "subtitle": "How Isaiah 5 supplies Jesus’ Passion-Week vineyard parable and diagnoses the exact anatomy of national judgment.",
+      "verses": [
+        2,
+        20,
+        26
+      ],
+      "columns": [
+        "Section",
+        "Isaiah 5 Focus",
+        "NT / End-Time Echo"
+      ],
+      "rows": [
+        [
+          "vv. 1–7 · Vineyard Song",
+          "Hedge, choice Sorek vine, tower, wine-vat → yields thorns/wild grapes",
+          "Parable of the Wicked Tenants (Matt 21:33–45; Mark 12:1–12)"
+        ],
+        [
+          "vv. 8–23 · Six Woes",
+          "Monopolies, drunkenness, scoffing at judgment, calling evil good, corrupt courts",
+          "Moral inversion (Rom 1:28–32) & scoffing in last days (2 Pet 3:3–4)"
+        ],
+        [
+          "vv. 24–30 · Swift Strike",
+          "Signal lifted to distant nations; whirlwind chariots, lion-roar & darkened land",
+          "Assyria/Babylon historically; echoes opening Seals of Revelation 6"
+        ]
+      ]
+    }
+  ]
+}

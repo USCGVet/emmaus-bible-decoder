@@ -1,0 +1,226 @@
+{
+  "book": "Isaiah",
+  "chapter": 33,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Woe to the Treacherous Destroyer, “Who Shall Dwell With Consuming Fire?” (v. 14 → Heb 12:29!), “The King in His Beauty” (v. 17!), Paul’s “Where Are the Scribes?” (v. 18 → 1 Cor 1:20!) & One God Holding All Three Branches of Government (v. 22!): Closing the six-Woe cycle (Isa 28–33), God pronounces woe on the treacherous destroyer who broke his covenant (vv. 1, 8 — Sennacherib historically, prefiguring Daniel 9:27’s covenant-breaking Antichrist!). As God arises in consuming fire (vv. 10–14 → Heb 12:29), the righteous walk unharmed in a rock fortress with guaranteed bread and water (vv. 15–16), behold “the King in His beauty” (v. 17), ask “Where are the scribes?” (v. 18 → 1 Cor 1:20!), see immovable Zion guarded by God Himself as Judge, Lawgiver, and King (v. 22 — Judicial, Legislative, and Executive united in Christ!), where no inhabitant ever says “I am sick” because all iniquity is forgiven (v. 24)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Woe to them that afflict you; but no one makes you miserable: and he that deals perfidiously with you does not deal perfidiously: they that deal perfidiously shall be taken and given up, and as a moth on a garment, so shall they be spoiled.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Lord, have mercy upon us; for we have trusted in thee: the seed of the rebellious is gone to destruction, but our deliverance was in a time of affliction.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "By reason of the terrible sound the nations were dismayed for fear of thee, and the heathen were scattered.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And now shall the spoils of your small and great be gathered: as if one should gather locusts, so shall they mock you.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "The God who dwells on high is holy: Sion is filled with judgment and righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "They shall be delivered up to the law: our salvation is our treasure: there are wisdom and knowledge and piety toward the Lord; these are the treasures of righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Behold now, these shall be terrified with fear of you: those whom ye feared shall cry out because of you: messengers shall be sent, bitterly weeping, entreating for peace.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For the ways of these shall be made desolate: the terror of the nations has been made to cease, and the covenant with these is taken away, and ye shall by no means deem them men.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "The land mourns; Libanus is ashamed: Saron is become marshes; Galilee shall be laid bare, and Chermel.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now will I arise, saith the Lord, now will I be glorified; now will I be exalted.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Now shall ye see, now shall ye perceive; the strength of your breath shall be vain; fire shall devour you.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the nations shall be burnt up; as a thorn in the field cast out and burnt up.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "They that are afar off shall hear what I have done; they that draw nigh shall know my strength.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "The sinners in Sion have departed; trembling shall seize the ungodly. Who will tell you that a fire is kindled? Who will tell you of the eternal place?",
+      "highlights": [
+        {
+          "phrase": "The sinners in Sion have departed; trembling shall seize the ungodly. Who will tell you that a fire is kindled? Who will tell you of the eternal place?",
+          "type": "lxx_bridge",
+          "preview": "MT “WHO SHALL DWELL WITH THE DEVOURING FIRE & EVERLASTING BURNINGS?” → Direct OT source of Hebrews 12:29 (“For our God is a consuming fire”) — answered in vv. 15–16 by the righteous whose bread & water are sure!",
+          "hebrew": "פָּחֲדוּ בְצִיּוֹן חַטָּאִים אָחֲזָה רְעָדָה חֲנֵפִים מִי יָגוּר לָנוּ אֵשׁ אוֹכֵלָה מִי יָגוּר לָנוּ מוֹקְדֵי עוֹלָם (“The sinners in Zion are afraid; trembling has seized the godless: ‘Who among us can dwell with the consuming fire? Who among us can dwell with everlasting burnings?’”)",
+          "lxx_greek": "ἀπέστησαν οἱ ἐν Σιων ἄνομοι, λήμψεται τρόμος τοὺς ἀσεβεῖς· τίς ἀναγγελεῖ ὑμῖν ὅτι πῦρ καίεται; τίς ἀναγγελεῖ ὑμῖν τὸν τόπον τὸν αἰώνιον; (“The lawless in Zion have departed; trembling shall seize the ungodly: ‘Who will announce to you that fire burns? Who will announce to you the eternal place?’”)",
+          "nt_key": "Hebrews 12:29; Psalm 15:1–5; Psalm 24:3–4; Malachi 3:2",
+          "note": "Here is the exact Old Testament tension answered by the Gospel! God’s own holy Presence IS a devouring fire (Deut 4:24; Heb 12:29)—terror to hypocrites in Zion, yet v. 15–16 answers immediately: the upright man who refuses bribes and bloodshed dwells safely in the high rock-citadel with guaranteed bread and water (echoed in Revelation 12:6, 14’s wilderness provision)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa33_king_three_branches"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "He that walks in righteousness, speaking rightly, hating transgression and iniquity, and shaking his hands from gifts, stopping his ears that he should not hear the judgment of blood, shutting his eyes that he should not see injustice;",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "he shall dwell in a high cave of a strong rock: bread shall be given him, and his water shall be sure.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Ye shall see a king with glory: your eyes shall behold a land from afar.",
+      "highlights": [
+        {
+          "phrase": "Ye shall see a king with glory: your eyes shall behold a land from afar.",
+          "type": "lxx_bridge",
+          "preview": "MT “THINE EYES SHALL SEE THE KING IN HIS BEAUTY” + v. 18 “WHERE ARE THE SCRIBES?” (1 COR 1:20)! → After siege-terror vanishes, redeemed eyes look straight on Messiah’s unveiled face (Rev 22:4; 1 John 3:2)!",
+          "hebrew": "מֶלֶךְ בְּיָפְיוֹ תֶּחֱזֶינָה עֵינֶיךָ תִּרְאֶינָה אֶרֶץ מַרְחַקִּים (“Your eyes will behold the King in His beauty; they will see a land that stretches afar”)",
+          "lxx_greek": "βασιλέα μετὰ δόξης ὄψεσθε, οἱ ὀφθαλμοὶ ὑμῶν ὄψονται γῆν πόρρωθεν (“You shall see a king with glory; your eyes shall see a land from afar”)",
+          "nt_key": "1 Corinthians 1:20; Revelation 22:4; 1 John 3:2; Isaiah 33:18",
+          "note": "Read vv. 17–18 together! Yesterday’s terrified Jerusalem couldn’t even look past Assyrian siege walls; tomorrow’s redeemed citizens gaze straight on “the King in His beauty” across wide open horizons and laugh in relief: “Where is the scribe? Where is the tax-collector who weighed tribute?” (v. 18 — quoted directly by Paul in 1 Corinthians 1:20 to celebrate the victory of Christ’s Cross over every hostile authority)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa33_king_three_branches"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "Your soul shall meditate terror. Where are the scribes? where are the counsellors, where is he that numbers them that are growing up,",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Where are the scribes?",
+          "greek": "ποῦ εἰσιν οἱ γραμματικοί;",
+          "tag": "NT Link",
+          "tip": "Quoted directly by Paul in 1 Corinthians 1:20 ('Where is the wise? where is the scribe?') celebrating the triumph of the Cross!"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "[even] the small and great people? with whom he took not counsel, neither did he understand [a people] of deep speech, so that a despised people should not hear, and there is no understanding to him that hears.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Behold the city Sion, our refuge: thine eyes shall behold Jerusalem, a rich city, tabernacles which shall not be shaken, neither shall the pins of her tabernacle be moved for ever, neither shall her cords be at all broken:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "for the name of the Lord is great to you: ye shall have a place, [even] rivers and wide and spacious channels: thou shalt not go this way, neither a vessel with oars go [thereby].",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "For my God is great: the Lord our judge shall not pass me by: the Lord is our prince, the Lord is our king; the Lord, he shall save us.",
+      "highlights": [
+        {
+          "phrase": "the Lord our judge shall not pass me by: the Lord is our prince, the Lord is our king; the Lord, he shall save us.",
+          "type": "legal_covenant",
+          "preview": "JUDICIAL, LEGISLATIVE & EXECUTIVE UNITED IN ONE SAVIOR! → MT: “YHWH is our Judge, YHWH is our Lawgiver, YHWH is our King; HE will save us” — safe in fallen humanity ONLY when divided, perfected ONLY in Christ!",
+          "hebrew": "כִּי יְהוָה שֹׁפְטֵנוּ יְהוָה מְחֹקְקֵנוּ יְהוָה מַלְכֵּנוּ הוּא יוֹשִׁיעֵנוּ (“For YHWH is our Judge, YHWH is our Lawgiver, YHWH is our King; He will save us”)",
+          "lxx_greek": "ὁ γὰρ θεός μου μέγας ἐστίν, οὐ παρελεύσεταί με κύριος κριτὴς ἡμῶν, κύριος ἄρχων ἡμῶν, κύριος βασιλεὺς ἡμῶν, κύριος οὗτος ἡμᾶς σώσει (“For my God is great; the Lord our Judge shall not pass me by; the Lord is our Ruler, the Lord is our King; the Lord Himself shall save us”)",
+          "nt_key": "James 4:12; Revelation 19:16; Isaiah 9:6–7; Isaiah 33:24",
+          "note": "Your study note spotlights one of the most famous political-theology verses ever written! James Madison and the framers of the U.S. Constitution separated Judicial, Legislative, and Executive power specifically because fallen humans are too sinful to hold all three—citing Isaiah 33:22 as proof that ONLY the sinless God-Man Christ can safely unite Judge, Lawgiver, King, and Savior in one throne, inaugurating v. 24 where “the inhabitant shall not say, I am sick: the people that dwell therein shall be forgiven their iniquity”!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa33_king_three_branches"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the Lord is our prince, the Lord is our king;",
+          "greek": "κύριος ἄρχων ἡμῶν, κύριος βασιλεὺς ἡμῶν",
+          "tag": "Hebrew Root",
+          "tip": "MT reads 'Judge [Judicial], Lawgiver [Legislative], King [Executive] — HE will save us!' — united safely ONLY in the sinless Messiah!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "Thy cords are broken, for they had no strength: thy mast has given way, it shall not spread the sails, it shall not bear a signal, until it be given up for plunder; therefore shall many lame men take spoil.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the people dwelling among them shall by no means say, I am in pain: for their sin shall be forgiven them.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 33,
+  "lxx_structural_note": "MT 33 = LXX 33 (exact 24-verse alignment). Look at TWO super-sharp bridges: (1) v. 18’s “Where are the scribes?” (ποῦ εἰσιν οἱ γραμματικοί;) directly feeds Paul’s taunt in 1 Corinthians 1:20 (“Where is the scribe?”); and (2) v. 22’s MT triad “Judge, Lawgiver, King” (שֹׁפְטֵנוּ / מְחֹקְקֵנוּ / מַלְכֵּנוּ—LXX “Judge, Prince, King”) is one of the most famous verses in Western constitutional history!",
+  "exhibits": [
+    {
+      "id": "isa33_king_three_branches",
+      "type": "table",
+      "title": "Isaiah 33 — Consuming Fire, the King in Beauty & Threefold Governance",
+      "subtitle": "How Isaiah 33 closes the Book of Woes (Isa 28–33) with Messiah’s unshakable Zion.",
+      "verses": [
+        14,
+        17,
+        22
+      ],
+      "columns": [
+        "Verse",
+        "Isaiah 33 Anchor",
+        "New Testament / Historical Link"
+      ],
+      "rows": [
+        [
+          "vv. 14–16",
+          "Who dwells with consuming fire? The righteous, with bread & water sure",
+          "Hebrews 12:29; wilderness sustenance (Rev 12:6, 14)"
+        ],
+        [
+          "vv. 17–18",
+          "Eyes see the King in His beauty; “Where are the scribes?”",
+          "1 Corinthians 1:20; seeing His face (Rev 22:4)"
+        ],
+        [
+          "vv. 22, 24",
+          "YHWH = Judge, Lawgiver, King & Savior; no more sickness, sin forgiven",
+          "James 4:12; Revelation 21:4; triad behind separation of powers"
+        ]
+      ]
+    }
+  ]
+}

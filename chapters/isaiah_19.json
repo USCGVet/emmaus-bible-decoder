@@ -1,0 +1,250 @@
+{
+  "book": "Isaiah",
+  "chapter": 19,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Lord Riding a Swift Cloud Into Egypt, the Dried-Up Nile, the Tri-Witness “City of Righteousness / Sun / Destruction” (v. 18), an Altar in Egypt & the Stunning Millennial Highway Uniting Egypt, Assyria & Israel (vv. 23–25!): One of the most astonishing grace-climax chapters in the entire Old Testament! Opening with YHWH riding a swift cloud into Egypt while its idols tremble, civil war erupts, the Nile dries up, and proud wise men stagger in confusion (vv. 1–15 → echoing Ezek 29 & 31!), Isaiah suddenly announces five miraculous “In that day” reversals (vv. 16–25): five Egyptian cities speaking Canaan’s language including “City of Asedec/Righteousness” (v. 18), an altar and pillar to YHWH right inside Egypt where God sends “a Saviour and a Great One” to deliver them (vv. 19–20), Egypt smitten and completely healed (v. 22), and finally a Highway linking Egypt, Assyria, and Israel as THREE equal heirs of God’s blessing (vv. 23–25)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The Vision of Egypt. Behold, the Lord sits on a swift cloud, and shall come to Egypt: and the idols of Egypt shall be moved at his presence, and their heart shall faint within them.",
+      "highlights": [
+        {
+          "phrase": "Behold, the Lord sits on a swift cloud, and shall come to Egypt: and the idols of Egypt shall be moved at his presence,",
+          "type": "typology_clock",
+          "preview": "YHWH RIDING A SWIFT CLOUD INTO EGYPT → Classic Divine Cloud-Rider title reserved strictly for YHWH (Ps 68:4; 104:3; Dan 7:13 → applied directly to Jesus in Mark 14:62 & Rev 1:7!), and linked by early Christians to Christ’s flight into Egypt (Matt 2:14–15)!",
+          "hebrew": "הִנֵּה יְהוָה רֹכֵב עַל־עָב קַל וּבָא מִצְרַיִם וְנָעוּ אֱלִילֵי מִצְרַיִם מִפָּנָיו (“Behold, YHWH is riding on a swift cloud and comes to Egypt; and the idols of Egypt will tremble at His presence”)",
+          "lxx_greek": "Ἰδοὺ κύριος κάθηται ἐπὶ νεφέλης κούφης καὶ ἥξει εἰς Αἴγυπτον, καὶ σεισθήσεται τὰ χειροποίητα Αἰγύπτου ἀπὸ προσώπου αὐτοῦ (“Behold, the Lord sits upon a light cloud and shall come to Egypt, and the handmade idols of Egypt shall be shaken from His presence”)",
+          "nt_key": "Matthew 2:14–15; Daniel 7:13; Mark 14:62; Revelation 1:7; Ezekiel 29:1–16",
+          "note": "In ancient Near Eastern myth, pagan Baal boasted of being “Rider on the Clouds”—yet Scripture strips that title away and gives it to YHWH alone (Ps 104:3; Isa 19:1), until Jesus claims it openly before the Sanhedrin in Mark 14:62! Notice also how vv. 2–15 mirror Ezekiel 29 & 31’s humiliation of Egypt’s Nile and Pharaonic pride before God heals Egypt in v. 22!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa19_egypt_highway"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And the Egyptians shall be stirred up against the Egyptians: and a man shall fight against his brother, and a man against his neighbour, city against city, and law against law.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the spirit of the Egyptians shall be troubled within them; and I will frustrate their counsel: and they shall enquire of their gods and their images, and them that speak out of the earth, and them that have in them a divining spirit.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And I will deliver Egypt into the hands of men, of cruel lords; and cruel kings shall rule over them: thus saith the Lord of hosts.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the Egyptians shall drink the water that is by the sea, but the river shall fail, and be dried up.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the streams shall fail, and the canals of the river; and every reservoir of water shall be dried up, in every marsh also of reed and papyrus.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And all the green herbage round about the river, and everything sown by the side of the river, shall be blasted with the wind and dried up.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the fishermen shall groan, and all that cast a hook into the river shall groan; they also that cast nets, and the anglers shall mourn.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And shame shall come upon them that work fine flax, and them that make fine linen.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they that work at them shall be in pain, and all that make beer shall be grieved, and be pained in their souls.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the princes of Tanis shall be fools: [as for] the king's wise counsellors, their counsel shall be turned into folly: how will ye say to the king, We are sons of wise men, sons of ancient kings?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Where are now thy wise men? and let them declare to thee, and say, What has the Lord of hosts purposed upon Egypt?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The princes of Tanis have failed, and the princes of Memphis are lifted up [with pride], and they shall cause Egypt to wander by tribes.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For the Lord has prepared for them a spirit of error, and they have caused Egypt to err in all their works, as one staggers who is drunken and vomits also.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And there shall be no work to the Egyptians, which shall make head or tail, or beginning or end.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "But in that day the Egyptians shall be as women, in fear and in trembling because of the hand of the Lord of hosts, which he shall bring upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the land of the Jews shall be for a terror to the Egyptians: whosoever shall name it to them, they shall fear, because of the counsel which the Lord of hosts has purposed concerning it.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "In that day there shall be five cities in Egypt speaking the language of Chanaan, and swearing by the name of the Lord of hosts; one city shall be called the city of Asedec.",
+      "highlights": [
+        {
+          "phrase": "In that day there shall be five cities in Egypt speaking the language of Chanaan, and swearing by the name of the Lord of hosts; one city shall be called the city of Asedec.",
+          "type": "lxx_bridge",
+          "preview": "FAMOUS THREE-WAY TEXTUAL WITNESS (MT vs. DSS 1QIsa^a vs. LXX)! → MT: “City of Destruction” (ha-Heres) · DSS 1QIsa^a: “City of the Sun” (ha-Cheres = Heliopolis!) · LXX: “City of Asedec” (ha-Tzedeq = “City of Righteousness”)!",
+          "hebrew": "בַּיּוֹם הַהוּא יִהְיוּ חָמֵשׁ עָרִים בְּאֶרֶץ מִצְרַיִם מְדַבְּרוֹת שְׂפַת כְּנַעַן ... עִיר הַהֶרֶס יֵאָמֵר לְאֶחָת (“In that day there will be five cities in the land of Egypt speaking the language of Canaan ... one of these will be called the City of Destruction [DSS 1QIsa^a: City of the Sun]”)",
+          "lxx_greek": "Τῇ ἡμέρᾳ ἐκείνῃ ἔσονται πέντε πόλεις ἐν Αἰγύπτῳ λαλοῦσαι τῇ γλώσσῃ τῇ Χανανίτιδι καὶ ὀμνύουσαι τῷ ὀνόματι κυρίου· Πόλις ασεδεκ κληθήσεται ἡ μία πόλις (“In that day there shall be five cities in Egypt speaking the Canaanite tongue and swearing by the name of the Lord; one city shall be called City of Asedec [Righteousness]”)",
+          "nt_key": "Isaiah 1:26; Matthew 2:15; Acts 2:10; Zephaniah 3:9",
+          "note": "What a manuscript detective story! In Hebrew, הֶרֶס (heres, “destruction,” MT) and חֶרֶס (cheres, “sun,” Dead Sea Scroll 1QIsa^a—referring to pagan Heliopolis/On!) differ by ONE tiny stroke—while the Alexandrian Jewish translators (who built a famous temple at Leontopolis in the Heliopolis district!) read הַצֶּדֶק (ha-tzedeq, “City of Righteousness,” matching Isa 1:26)! Either way, Egypt’s ancient sun-worship heartland turns to swear loyalty to YHWH of hosts!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa19_egypt_highway"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the city of Asedec.",
+          "greek": "Πόλις ασεδεκ",
+          "tag": "LXX ⇄ MT",
+          "tip": "Three-way textual delta! MT reads 'City of Destruction' (ha-Heres); DSS 1QIsa^a reads 'City of the Sun' (ha-Cheres = Heliopolis); LXX transliterates ha-Tzedeq ('City of Righteousness')!"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "In that day there shall be an altar to the Lord in the land of the Egyptians, and a pillar to the Lord by its border.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And it shall be for a sign to the Lord for ever in the land of Egypt: for they shall presently cry to the Lord by reason of them that afflict them, and he shall send them a man who shall save them; he shall judge and save them.",
+      "highlights": [
+        {
+          "phrase": "for they shall presently cry to the Lord by reason of them that afflict them, and he shall send them a man who shall save them; he shall judge and save them.",
+          "type": "lxx_bridge",
+          "preview": "AN EXODUS IN REVERSE — GOD SENDS EGYPT A SAVIOUR! → Just as Israel once cried out under Egyptian bondage and God sent a Deliverer, oppressed Egypt cries out to YHWH and He sends “a Man who shall save them” (v. 20) & heals them (v. 22)!",
+          "hebrew": "כִּי־יִצְעֲקוּ אֶל־יְהוָה מִפְּנֵי לֹחֲצִים וְיִשְׁלַח לָהֶם מוֹשִׁיעַ וָרָב וְהִצִּילָם (“When they cry to YHWH because of oppressors, He will send them a Savior and Defender, and deliver them”)",
+          "lxx_greek": "ὅτι κεκράξονται πρὸς κύριον διὰ τοὺς θλίβοντας αὐτούς, καὶ ἀποστελεῖ αὐτοῖς κύριος ἄνθρωπον, ὃς σώσει αὐτούς, κρίνων σώσει αὐτούς (“For they shall cry to the Lord because of those who afflict them, and the Lord will send them a man who shall save them; judging, he shall save them”)",
+          "nt_key": "1 John 4:14; Acts 17:31; Exodus 3:7–9; Isaiah 19:19–22",
+          "note": "Look at the breathtaking Exodus inversion! In Exodus 3:7–9, Israel cried out under Egyptian oppressors and God sent Moses; here in Isaiah 19:19–22, an altar to YHWH stands in Egypt itself, Egyptians cry out to YHWH under oppressors, and God sends them “a Man who shall save them” (ἄνθρωπον ὃς σώσει αὐτούς—Messiah!), smiting them only to heal them completely (v. 22)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa19_egypt_highway"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And the Lord shall be known to the Egyptians, and the Egyptians shall know the Lord in that day; and they shall offer sacrifices, and shall vow vows to the Lord, and pay [them].",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And the Lord shall smite the Egyptians with a stroke, and shall completely heal them: and they shall return to the Lord, and he shall hear them, and thoroughly heal them.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "In that day there shall be a way from Egypt to the Assyrians, and the Assyrians shall enter into Egypt, and the Egyptians shall go to the Assyrians, and the Egyptians shall serve the Assyrians.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "In that day shall Israel be third with the Egyptians and the Assyrians, blessed in the land which the Lord of hosts has blessed,",
+      "highlights": [
+        {
+          "phrase": "In that day shall Israel be third with the Egyptians and the Assyrians, blessed in the land which the Lord of hosts has blessed,",
+          "type": "legal_covenant",
+          "preview": "THE MOST ASTONISHING MISSIONARY CLIMAX IN THE OLD TESTAMENT (vv. 23–25)! → Israel’s TWO greatest ancient enemies—Egypt AND Assyria—worship together on one Highway as “My people Egypt, Assyria the work of My hands, and Israel Mine inheritance”!",
+          "hebrew": "בַּיּוֹם הַהוּא יִהְיֶה יִשְׂרָאֵל שְׁלִישִׁיָּה לְמִצְרַיִם וּלְאַשּׁוּר בְּרָכָה בְּקֶרֶב הָאָרֶץ ... בָּרוּךְ עַמִּי מִצְרַיִם וּמַעֲשֵׂה יָדַי אַשּׁוּר וְנַחֲלָתִי יִשְׂרָאֵל (“In that day Israel will be the third with Egypt and Assyria, a blessing in the midst of the earth ... ‘Blessed be Egypt My people, and Assyria the work of My hands, and Israel My inheritance’” — vv. 24–25)",
+          "lxx_greek": "τῇ ἡμέρᾳ ἐκείνῃ ἔσται Ισραηλ τρίτος ἐν τοῖς Ἀσσυρίοις καὶ ἐν τοῖς Αἰγυπτίοις εὐλογημένος ἐν τῇ γῇ ... Εὐλογημένος ὁ λαός μου ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις καὶ ἡ κληρονομία μου Ισραηλ (“In that day Israel shall be third among the Assyrians and among the Egyptians, blessed in the land ... ‘Blessed be My people who is in Egypt and who is among the Assyrians, and My inheritance Israel’” — vv. 24–25)",
+          "nt_key": "Ephesians 2:14–19; Galatians 3:8, 28; Genesis 12:3; Zechariah 14:16–19",
+          "note": "Read MT v. 25 aloud and marvel! God takes His TWO most sacred covenant titles previously reserved exclusively for Israel—“My people” (עַמִּי) and “the work of My hands” (מַעֲשֵׂה יָדַי)—and bestows them directly on redeemed Egypt and redeemed Assyria (Iraq/Syria), with Israel standing right in the center as “My inheritance” (נַחֲלָתִי)! Even LXX hesitated slightly at that radical generosity (adding “in Egypt / among Assyrians” to make it sound like Diaspora Jews)—yet MT proves the Gospel reconciles bitterest enemies into one worshiping Commonwealth without erasing Israel’s distinct inheritance!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa19_egypt_highway"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "saying, Blessed be my people that is in Egypt, and that is among the Assyrians, and Israel mine inheritance.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Blessed be my people that is in Egypt, and that is among the Assyrians",
+          "greek": "Εὐλογημένος ὁ λαός μου ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT is even bolder: 'Blessed be EGYPT My people, and ASSYRIA the work of My hands, and ISRAEL Mine inheritance!' — LXX added 'in/among' to protect Israel's exclusivity."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 19,
+  "lxx_structural_note": "MT 19 = LXX 19 (exact 25-verse alignment). Look at TWO blockbuster LXX ⇄ MT textual jewels: (1) In v. 18, MT reads “City of Destruction” (עִיר הַהֶרֶס), DSS 1QIsa^a reads “City of the Sun” (עיר החרס, Heliopolis!), and LXX transliterates “City of Asedec” (πόλις ασεδεκ = Hebrew עִיר הַצֶּדֶק “City of Righteousness”!); and (2) In v. 25, MT boldly calls Egypt itself “My people Egypt” and Assyria “the work of My hands,” whereas LXX narrows it slightly to “My people that is IN Egypt and among the Assyrians”!",
+  "exhibits": [
+    {
+      "id": "isa19_egypt_highway",
+      "type": "table",
+      "title": "Isaiah 19 — From Smitten Egypt to the Triple Blessing Highway",
+      "subtitle": "How Isaiah 19 transforms Israel’s ancient oppressors (Egypt & Assyria) into co-heirs alongside Israel.",
+      "verses": [
+        1,
+        18,
+        20,
+        24
+      ],
+      "columns": [
+        "Stage in Isaiah 19",
+        "Prophetic Turn",
+        "MT / LXX / NT Witness"
+      ],
+      "rows": [
+        [
+          "vv. 1–15 · Cloud-Rider",
+          "YHWH rides a swift cloud; idols shake, Nile dries up, counselors stagger",
+          "Dan 7:13; Mark 14:62; parallels Ezekiel 29 & 31"
+        ],
+        [
+          "v. 18 · Five Cities",
+          "Five cities in Egypt swear by YHWH’s Name",
+          "MT “Destruction” / DSS “Sun (Heliopolis)” / LXX “Asedec (Righteousness)”"
+        ],
+        [
+          "vv. 19–22 · Altar & Savior",
+          "Altar in Egypt; God sends “a Man who shall save them” & heals them",
+          "Reverse Exodus — Egypt cries out to YHWH and receives Messiah"
+        ],
+        [
+          "vv. 23–25 · Triple Highway",
+          "Egypt (“My people”), Assyria (“work of My hands”) & Israel (“My inheritance”)",
+          "Fulfillment of Genesis 12:3 & Ephesians 2:14–19 without Replacement Theology!"
+        ]
+      ]
+    }
+  ]
+}

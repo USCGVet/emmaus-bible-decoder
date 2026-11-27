@@ -1,0 +1,136 @@
+{
+  "book": "Isaiah",
+  "chapter": 12,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Song of the Second Exodus — “Behold, God Is My Yeshua!” & Drawing Water From the Wells of Salvation (John 7:37–39!): Immediately after Isaiah 11’s Second Exodus across dried-up waters, Isaiah 12 erupts into the redeemed remnant’s new Song of the Sea—quoting Moses’ exact victory line from Exodus 15:2 (“The Lord is my strength and my song, and is become my Yeshua/salvation,” v. 2!), repeating the Hebrew name Yeshua (“Salvation”) THREE times across vv. 2–3, providing the exact Feast of Tabernacles liturgy Jesus fulfilled when He stood up on the Last Great Day crying “If any man thirst, let him come unto Me, and drink!” (v. 3 → John 7:37–39!), and commanding Zion to broadcast God’s deeds to all the Gentiles because “the Holy One of Israel is exalted in the midst of her” (vv. 4–6)!",
+  "anchors": [
+    "politeia_commonwealth",
+    "hebrews_9_trigger",
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in that day thou shalt say, I [will] bless thee, O Lord; for thou wast angry with me, but thou hast turned aside thy wrath, and hast pitied me.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Behold, my God is my Saviour; I will trust in him, and not be afraid: for the Lord is my glory and my praise, and is become my salvation.",
+      "highlights": [
+        {
+          "phrase": "Behold, my God is my Saviour; I will trust in him, and not be afraid: for the Lord is my glory and my praise, and is become my salvation.",
+          "type": "lxx_bridge",
+          "preview": "EXODUS 15:2 REBORN WITH THE NAME YESHUA (יְשׁוּעָה)! → MT literally reads “Behold, God is my Yeshua... Yah YHWH is my strength and song, and He has become my Yeshua” — Song of Moses & the Lamb (Rev 15:3)!",
+          "hebrew": "הִנֵּה אֵל יְשׁוּעָתִי אֶבְטַח וְלֹא אֶפְחָד כִּי־עָזִּי וְזִמְרָת יָהּ יְהוָה וַיְהִי־לִי לִישׁוּעָה (“Behold, God is my salvation [Yeshu’ati]; I will trust and not be afraid; for Yah YHWH is my strength and song, and He has become my salvation [Yeshu’ah]”)",
+          "lxx_greek": "ἰδοὺ ὁ θεός μου σωτήρ μου κύριος, πεποιθὼς ἔσομαι ἐπ᾽ αὐτῷ καὶ οὐ φοβηθήσομαι, διότι ἡ δόξα μου καὶ ἡ αἴνεσίς μου κύριος καὶ ἐγένετό μοι εἰς σωτηρίαν (“Behold, my God is my Savior, the Lord; I will trust in Him and not be afraid, because the Lord is my glory and my praise, and He has become salvation to me”)",
+          "nt_key": "Exodus 15:2; Psalm 118:14; Revelation 15:3; Matthew 1:21",
+          "note": "Notice the exact progression from Isaiah 11:15–16! Moses sang Exodus 15:2 on the eastern shore of the Red Sea; here, the Second-Exodus remnant sings the exact same line—expanded with “Behold, God is my Yeshua!”—and John hears it sung a third and final time beside the sea of glass in Revelation 15:3 (“the song of Moses... and the song of the Lamb”)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa12_wells_yeshua"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "is become my salvation.",
+          "greek": "ἐγένετό μοι εἰς σωτηρίαν",
+          "tag": "Hebrew Root",
+          "tip": "Direct quote of Exodus 15:2 using Hebrew Yeshu'ah ('Salvation') — repeated 3 times in vv. 2–3!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Draw ye therefore water with joy out of the wells of salvation.",
+      "highlights": [
+        {
+          "phrase": "Draw ye therefore water with joy out of the wells of salvation.",
+          "type": "lxx_bridge",
+          "preview": "EXACT FEAST OF TABERNACLES LITURGY FULFILLED BY JESUS IN JOHN 7:37–39! → Priests sang Isaiah 12:3 daily while drawing water from Siloam — until Jesus stood up and cried “Come unto Me, and drink”!",
+          "hebrew": "וּשְׁאַבְתֶּם־מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה (“With joy you shall draw water from the springs of salvation [ha-Yeshu’ah]”)",
+          "lxx_greek": "καὶ ἀντλήσετε ὕδωρ μετ᾽ εὐφροσύνης ἐκ τῶν πηγῶν τοῦ σωτηρίου (“And you shall draw water with gladness out of the springs of salvation”)",
+          "nt_key": "John 7:37–39; John 4:10–14; John 2:9; Revelation 22:17; Psalm 18:16",
+          "note": "Every morning during the Feast of Tabernacles (Sukkot) in Second Temple Jerusalem, the High Priest marched down to the Pool of Siloam with a golden pitcher, drew living water, and poured it beside the altar while the whole crowd sang Isaiah 12:3 (“With joy shall ye draw water out of the wells of Yeshua!”). On the final eighth day when no water was poured, Jesus stood up in the Temple and cried: “If any man thirst, let him come unto Me, and drink... out of his belly shall flow rivers of living water” (John 7:37–38)—claiming Isaiah 12:3’s wells directly for Himself and the outpoured Holy Spirit!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa12_wells_yeshua"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the wells of salvation.",
+          "greek": "τῶν πηγῶν τοῦ σωτηρίου",
+          "tag": "NT Link",
+          "tip": "Sung daily during the Temple Water-Libation Ceremony at Sukkot — fulfilled directly when Jesus cried out in John 7:37–39!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And in that day thou shalt say, Sing to the Lord, call aloud upon his name, proclaim his glorious [deeds] among the Gentiles; make mention that his name is exalted.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Sing praise to the name of the Lord; for he has done great [things]: declare this in all the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Exalt and rejoice, ye that dwell in Sion: for the Holy One of Israel is exalted in the midst of her.",
+      "highlights": [
+        {
+          "phrase": "Exalt and rejoice, ye that dwell in Sion: for the Holy One of Israel is exalted in the midst of her.",
+          "type": "legal_covenant",
+          "preview": "“THE HOLY ONE OF ISRAEL IN THE MIDST OF HER” → Seals the entire Book of Immanuel (Isa 7–12) with God physically dwelling in Zion again (Zeph 3:15–17; Zech 2:10; Rev 21:3)!",
+          "hebrew": "צַהֲלִי וָרֹנִּי יוֹשֶׁבֶת צִיּוֹן כִּי־גָדוֹל בְּקִרְבֵּךְ קְדוֹשׁ יִשְׂרָאֵל (“Shout and sing for joy, O inhabitant of Zion, for great in your midst is the Holy One of Israel”)",
+          "lxx_greek": "ἀγαλλιᾶσθε καὶ εὐφραίνεσθε, οἱ κατοικοῦντες ἐν Σιων, ὅτι ὑψώθη ὁ ἅγιος τοῦ Ισραηλ ἐν μέσῳ αὐτῆς (“Exult and rejoice, you who dwell in Zion, because the Holy One of Israel has been exalted in her midst”)",
+          "nt_key": "Zechariah 2:10; Zephaniah 3:14–17; Revelation 21:3",
+          "note": "Isaiah 7–12 forms one unified “Book of Immanuel”: it began with a trembling Jerusalem facing invasion and the promise “God with us” (7:14), and it finishes right here in 12:6 with anger turned away (v. 1), salvation proclaimed to all the nations (vv. 4–5), and the Holy One of Israel visibly enthroned right in Zion’s midst!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa12_wells_yeshua"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 12,
+  "lxx_structural_note": "MT 12 = LXX 12 (exact 6-verse alignment). Look at MT vv. 2–3: the Hebrew noun יְשׁוּעָה (Yeshu’ah, “Salvation”—the very root of Jesus’ Hebrew name Yeshua!) rings out THREE times in two verses, and v. 2b quotes Exodus 15:2 verbatim—binding the First Exodus at the Red Sea to the Second Exodus of Isaiah 11–12 and Revelation 15:3’s Song of Moses and the Lamb!",
+  "exhibits": [
+    {
+      "id": "isa12_wells_yeshua",
+      "type": "table",
+      "title": "Isaiah 12 — Three Exoduses, One Song of Yeshua",
+      "subtitle": "How Isaiah 12 connects Moses’ Red Sea Song, Jesus at Tabernacles (John 7), and the Sea of Glass (Rev 15).",
+      "verses": [
+        2,
+        3,
+        6
+      ],
+      "columns": [
+        "Isaiah 12 Verse",
+        "Exodus / Temple Liturgy",
+        "New Testament Fulfillment"
+      ],
+      "rows": [
+        [
+          "v. 2",
+          "Quotes Exodus 15:2 (“Yah YHWH... has become my Yeshua”)",
+          "Song of Moses & the Lamb beside the Sea of Glass (Rev 15:3)"
+        ],
+        [
+          "v. 3",
+          "Sukkot Water-Drawing from Siloam (“wells of Yeshua”)",
+          "Jesus cries “Come unto Me, and drink!” — the Holy Spirit (John 7:37–39)"
+        ],
+        [
+          "vv. 4–6",
+          "Proclaim God’s Name to Gentiles; Holy One in Zion’s midst",
+          "Great Commission & God tabernacling among humanity (Rev 21:3)"
+        ]
+      ]
+    }
+  ]
+}

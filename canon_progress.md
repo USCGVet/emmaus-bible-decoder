@@ -1,8 +1,9 @@
 # EMMAUS — Bible Decoder · Codex Build Tracker
 
-**Current Progress:** **104 / 1,189 Chapters Decoded** (OT: 91 / 929 in Brenton LXX · NT: 13 / 260 in KJV)  
+**Current Progress:** **138 / 1,189 Chapters Decoded** (OT: 125 / 929 in Brenton LXX · NT: 13 / 260 in KJV)  
 **Integrated Study Archive (`notes/my_notes.json` & `notes/my_highlights.json`):** **100% OF ALL 66 BOOKS / 1,189 CHAPTERS** — **1,958 Study Notes** & **13,380 Highlighted Verse-Versions / 46,606 Merged Color Segments** across 970 chapters.  
 **Milestones Completed:**
+- **FULL BOOK MILESTONE — THE ENTIRE BOOK OF ISAIAH (Isaiah 1–66 · 185+ Personal Notes Integrated):** **COMPLETE (66 / 66 — First Complete Major Prophet in EMMAUS!)**
 - **Milestone 1 (`lens.md` Core Anchor Spine — OT & NT):** **COMPLETE (25 / 25)** + **Annotated Chapters (+2: Ezekiel 34, John 1)**
 - **Wave 2 (Genesis Opening Arc — Primeval History, Creation → Babel):** **COMPLETE (11 / 11 — Genesis 1–11)**
 - **Wave 3 Core Pillars (Patriarchs & Covenant Mechanics):** **COMPLETE (6 / 6 — Genesis 12, 14, 15, 22, 28, 49)**
@@ -11,9 +12,36 @@
 - **Joseph Charter, Remnant & LXX Falling-Wall / Little Sanctuary Cluster:** **COMPLETE (10 / 10 — Psalm 94, Zechariah 1, Isaiah 24 & 47, Jeremiah 31, Ezekiel 11 & 13, 1 Corinthians 3, John 2, Revelation 7)**
 - **Personal Notes Priority Wave 1 (Top 5 Heaviest-Noted Chapters — 90 Notes):** **COMPLETE (5 / 5 — Jeremiah 4, Psalm 18, Daniel 7, Jeremiah 51, Revelation 17)**
 - **Personal Notes Priority Wave 2 (Next Top 5 Heaviest-Noted Chapters — 73 Notes):** **COMPLETE (5 / 5 — Matthew 24, Revelation 18, Jeremiah 6, Isaiah 10, Revelation 6)**
-- **Latter Isaiah Complete (Isaiah 40–66 — The Book of Comfort, Suffering Servant & New Creation · 101+ Notes):** **COMPLETE (27 / 27 — Isaiah 40–66, adding 25 chapters alongside Isa 47 & 65)**
 
 **Ethos:** Solo chapter-by-chapter analysis (no auto-generated filler, strict 4–10 high-signal cap, exact MT/LXX/DSS verification, mandatory English translations under every Hebrew & Greek Decoder box).
+
+---
+
+## Book of Isaiah Part I Complete: Isaiah 1–39 (39 / 39 Chapters · 34 Newly Decoded + Isa 10, 24, 26, 28, 34)
+- [x] **Isaiah 1** (`chapters/isaiah_1.json`) — Deut 32:1 covenant lawsuit (`v. 2`), strangers devouring land (`v. 7` + Justin Martyr *Trypho* ch. 139), **verbatim LXX `v. 9` *"left us a seed"* (`Rom 9:29`)**, water-washing (`vv. 16–18` → `Matt 3:11`), faithful *metropolis* Sion (`v. 26`)
+- [x] **Isaiah 2** (`chapters/isaiah_2.json`) — Verbatim `Micah 4:1–3` exalted Temple-Mountain & plowshares (`vv. 2–4`), **verbatim LXX `v. 19` *"glory of His might"* (`2 Thess 1:9`)** & caves of the rocks (`Rev 6:15`; LXX omits MT `v. 22`)
+- [x] **Isaiah 3** (`chapters/isaiah_3.json`) — Leadership collapse (`vv. 1–5`), Sodom-sin (`v. 9`), **blockbuster LXX `v. 10` *"Let us bind the Just One"* (`Wisdom 2:12`; `Acts 3:14; 7:52`)**, proud daughters stripped (`vv. 16–24`)
+- [x] **Isaiah 4** (`chapters/isaiah_4.json`) — Seven women & one man (`v. 1` + Victorinus’ 7 Churches!), **MT *"Branch of YHWH"* vs. LXX *"God shines in glory"* (`v. 2`)**, written for life (`v. 3`), Exodus Shekinah *chuppah* bridal canopy over Zion (`vv. 5–6`)
+- [x] **Isaiah 5** (`chapters/isaiah_5.json`) — **Exact LXX Vineyard Parable blueprint (`v. 2` → `Matt 21:33; Mark 12:1`)**, Hades opening wide (`v. 14`), Six Woes & calling evil good (`v. 20`), swift signal-strike (`vv. 26–30`)
+- [x] **Isaiah 6** (`chapters/isaiah_6.json`) — **Enthroned Christ (`v. 1` → `John 12:41`)**, 6-winged Seraphim *"Holy, holy, holy"* (`v. 3` → `Rev 4:8`), altar coal (`v. 7`), **6× NT hardening quote attributed to YHWH, Jesus & the Holy Spirit (`vv. 9–10` → `Acts 28:25–27`)**, MT holy-seed stump (`v. 13`)
+- [x] **Isaiah 7** (`chapters/isaiah_7.json`) — 65-yr Ephraim countdown (`v. 8`), **crown-jewel LXX `v. 14` *"a virgin [ἡ παρθένος] shall conceive... Emmanuel"* (`Matt 1:23`)**, hired Assyrian razor (`v. 20`)
+- [x] **Isaiah 8** (`chapters/isaiah_8.json`) — *Maher-shalal-hash-baz* (`v. 1`), Sanctuary vs. Stumbling-Stone (`v. 14` → `1 Pet 2:8; Rom 9:33`), **verbatim LXX `vv. 17–18` (`Heb 2:13`)**, rebuke of consulting the dead (`v. 19`), **`v. 23` (= KJV `9:1`!) *"Galilee of the Gentiles"* (`Matt 4:15`)**
+- [x] **Isaiah 9** (`chapters/isaiah_9.json`) — **LXX `-1` verse offset (20v)!** Great Light (`LXX v. 1 / KJV v. 2` → `Matt 4:16`), **Incarnation Summit (`LXX v. 5 / KJV v. 6` — MT *"Mighty God"* `אֵל גִּבּוֹר` · LXX *"Messenger of Great Counsel"*)**, eternal Davidic throne (`LXX v. 6` → `Luke 1:32–33`), LXX Babel-tower defiance (`LXX v. 9`)
+- [x] **Isaiah 10** (`chapters/isaiah_10.json`) — *Previously decoded* — Assyrian rod under woe, verbatim LXX `Rom 9:27–28`
+- [x] **Isaiah 11** (`chapters/isaiah_11.json`) — **MT *Netzer* Branch (`v. 1` → `Matt 2:23` Nazarene!)**, **LXX Sevenfold Spirit (`vv. 2–3a` → `Rev 5:6`)**, **slaying the Antichrist by His breath (`v. 4` → `2 Thess 2:8`)**, wolf & lamb (`v. 6`), **verbatim LXX `v. 10` (`Rom 15:12`)**, 2nd Exodus highway (`vv. 11–16`)
+- [x] **Isaiah 12** (`chapters/isaiah_12.json`) — *Yeshua* 3× & Exodus 15:2 Song (`v. 2` → `Rev 15:3`), **Sukkot *"wells of salvation"* (`v. 3` → `John 7:37–39`)**, Holy One in Zion’s midst (`v. 6`)
+- [x] **Isaiah 13** (`chapters/isaiah_13.json`) — **LXX `v. 3` *"Giants [γίγαντες] coming to fulfil My wrath"***, `Shod mi-Shaddai` (`v. 6`), **cosmic blackout (`v. 10` → `Matt 24:29; Rev 6:12`)**, scarce survivors (`v. 12`), Medes (`v. 17`), Sodom-ruin & dancing demons (`vv. 19–21` → `Rev 18:2`)
+- [x] **Isaiah 14** (`chapters/isaiah_14.json`) — Grafted strangers (`v. 1`), **Triple Identity of Evil — King of Babylon (`v. 4`), Lucifer / *Helel* & Five *"I Will"*s (`vv. 12–15` → `Luke 10:18; 2 Thess 2:4`), AND the Assyrian trampled on Israel’s mountains AFTER Babylon (`v. 25`!)**
+- [x] **Isaiah 15–16** (`chapters/isaiah_15.json`, `chapters/isaiah_16.json`) — Overnight fall of Moab (`15:1`), compassionate weeping (`15:5`), Sela/Petra outcasts shelter (`16:4`), **Messiah’s Throne in the Tabernacle of David (`16:5` → `Acts 15:16`)**, 3-year hireling clock (`16:14`)
+- [x] **Isaiah 17–18** (`chapters/isaiah_17.json`, `chapters/isaiah_18.json`) — Damascus unfulfilled ruin watchpoint (`17:1`), shaken olive remnant (`17:6`), overnight defeat (`17:12–14`), mountain banner & trumpet (`18:3`), birds’ supper (`18:6`), Cushite gifts to Mount Zion (`18:7` → `Acts 8:27–39`)
+- [x] **Isaiah 19** (`chapters/isaiah_19.json`) — YHWH riding a swift cloud into Egypt (`v. 1`), **3-way textual witness `v. 18` (MT Destruction / DSS `1QIsa^a` Sun [Heliopolis] / LXX *Asedec* [Righteousness]!)**, Savior sent to Egypt (`v. 20`), **Millennial Highway uniting Egypt, Assyria & Israel (`vv. 23–25`)**
+- [x] **Isaiah 20–21** (`chapters/isaiah_20.json`, `chapters/isaiah_21.json`) — Sargon II archaeology lock (`20:1`), 3-year barefoot sign (`20:3`), Elam/Persia storming Belshazzar’s feast (`21:2, 5`), **verbatim LXX `21:9` *"Babylon is fallen, is fallen!"* (`Rev 14:8; 18:2`)**, watchman in Seir (`21:11–12`)
+- [x] **Isaiah 22–23** (`chapters/isaiah_22.json`, `chapters/isaiah_23.json`) — Hezekiah’s tunnel & Broad Wall (`22:9–11`), **verbatim LXX `22:13` (`1 Cor 15:32`)**, **Eliakim & Key of David (`22:20–25` → claimed verbatim by Jesus in `Rev 3:7`!)**, Tyre/Carthage *"merchants were princes"* (`23:8` → `Rev 18:23`) & *"Holiness to YHWH"* (`23:18`)
+- [x] **Isaiah 24, 26, 28, 34** — *Previously decoded* — Little Apocalypse (`24, 26`), Cornerstone & Covenant with Hades (`28`), Scroll Sky (`34`)
+- [x] **Isaiah 25 & 27** (`chapters/isaiah_25.json`, `chapters/isaiah_27.json`) — Zion Banquet for all nations (`25:6`), **MT vs. LXX *"Swallowing Death Forever"* (`25:8` → `1 Cor 15:54` & `Rev 21:4`!)**, **slaying Leviathan the Sea-Dragon (`27:1` → `Rev 12:9; 20:2`)**, **verbatim `27:9` spliced into `Rom 11:27`**, **Great Trumpet gathering one-by-one (`27:12–13` → `Matt 24:31`)**
+- [x] **Isaiah 29–30** (`chapters/isaiah_29.json`, `chapters/isaiah_30.json`) — Ariel siege (`29:1–8`), **4 verbatim NT quotes in ch. 29 (`29:10` `Rom 11:8`; `29:13` `Mark 7:6–7`; `29:14` `1 Cor 1:19`; `29:16` `Rom 9:20`)**, Jacob’s pale shame erased (`29:22`), quiet trust (`30:15`), sevenfold sun (`30:26` → `Rev 16:8`), Assyrian cast into sulfur-lit Tophet (`30:31–33`)
+- [x] **Isaiah 31–33** (`chapters/isaiah_31.json`, `chapters/isaiah_32.json`, `chapters/isaiah_33.json`) — Egypt flesh not spirit (`31:3`), Lion & Passover-wings over Zion (`31:4–5` → `Matt 23:37`), no human sword (`31:8`), Righteous King & Spirit poured from on high (`32:1, 15` → `Luke 24:49`), consuming fire (`33:14` → `Heb 12:29`), King in beauty & `1 Cor 1:20` (`33:17–18`), **Judge/Lawgiver/King triad (`33:22`)**
+- [x] **Isaiah 35–39** (`chapters/isaiah_35.json`..`chapters/isaiah_39.json`) — **Heb 12:12 (`35:3`), Jesus’ proof to John (`35:5–6` → `Matt 11:5`), Highway of Holiness & `Rev 21:4` (`35:8–10`)**, Rabshakeh’s counterfeit peace at Upper Pool (`36:2, 16`), **Hezekiah’s prayer, nose-hook (`Ezek 38:4`) & 185,000 slain by 1 Angel (`37:14, 29, 36`)**, 10-degree sundial reversal & Hades-gates psalm (`38:8, 10, 17`), **100-year early Babylon exile & Daniel eunuch prophecy (`39:6–7`) hinging into Isaiah 40!**
 
 ---
 
