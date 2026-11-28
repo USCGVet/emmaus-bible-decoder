@@ -42,6 +42,7 @@
   --border-gold: rgba(229, 185, 92, 0.28);
 
   --accent-gold: #e5b95c;
+  --cluster-tint: rgba(229, 185, 92, 0.2);
   --accent-gold-bg: rgba(229, 185, 92, 0.12);
   --accent-gold-glow: rgba(229, 185, 92, 0.28);
 
@@ -94,6 +95,7 @@
   --border-gold: rgba(163, 110, 24, 0.34);
 
   --accent-gold: #a56e12;
+  --cluster-tint: rgba(165, 110, 18, 0.16);
   --accent-gold-bg: rgba(186, 128, 24, 0.12);
   --accent-gold-glow: rgba(186, 128, 24, 0.26);
 
@@ -2185,6 +2187,40 @@ body.has-trail {
 
 .vref-pop-line:last-child {
   margin-bottom: 0;
+}
+
+/* Wording cluster: the words of the previewed verse that the note around the link is quoting */
+.vref-cluster {
+  background: rgba(229, 185, 92, 0.2);
+  color: #fff6df;
+  border-radius: 3px;
+  padding: 0 1px;
+  box-shadow: inset 0 -1.5px 0 rgba(229, 185, 92, 0.85);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Greek line under the English when the note quotes Greek (shown only when that wording is found) */
+.vref-pop-greek {
+  margin: -3px 0 8px;
+  padding-left: 1.6em;
+  font-family: var(--font-greek);
+  font-size: calc(14px * var(--text-scale));
+  line-height: 1.5;
+  color: #cfc6b4;
+}
+
+.vref-pop-greek:last-child {
+  margin-bottom: 0;
+}
+
+/* …and the matching quotation in the parent note, tinted while the preview is open (CSS Custom Highlight API) */
+::highlight(emmaus-cluster) {
+  background-color: var(--cluster-tint);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-gold);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
 }
 
 .vref-pop-vnum {

@@ -47,6 +47,9 @@ Writing convention for notes:
 - In chapters numbered like Brenton’s LXX, a small **Eng.** number under each verse number gives its English (KJV) verse.
 - Brenton’s *lettered* verses (e.g. Tobit 4:7a–l, 3 Kingdoms 12:24a–z, Proverbs 24:22a–t) are not yet in the chapter files; references to them say so in the popover.
 
+**Wording highlights:** hovering a reference inside a note softly highlights, in the verse preview, the words the note is quoting next to that link (English “…” quotations, and Greek wording matched against the verse’s Greek, shown on its own line) — and tints the matching quotation in the note while the preview is open. It only appears when the match is confident (`wording-match.js`).
+
 Tools:
+- `python tools/build_greek.py` — rebuilds `greek/<chapter>.json` (Brenton’s Greek LXX aligned to the codex verse numbers; Textus Receptus for the NT, both public domain), loaded on demand for Greek wording highlights.
 - `python tools/build_versification.py` — rebuilds the verse map in `versification.js` (run after adding or re-numbering OT chapters; downloads public-domain Brenton/KJV texts into `tools/versification_src/` once).
 - `node tools/audit_verse_refs.js` — audits every reference exactly as the app links it and lists `LXX`-prefixed refs worth a second look.

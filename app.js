@@ -4769,7 +4769,122 @@
     dom.vrefPopover.style.top = `${top}px`;
   }
 
-  function renderVerseRefPopoverBody(data, startVerse, endVerse) {
+  /* ---- Wording clusters: highlight in a verse preview the words the note around the link is quoting ---- */
+  const GREEK_LETTER_RE = /[Ͱ-Ͽἀ-῿]/g;
+  const greekChapterCache = {};
+  const greekChapterFetches = {};
+
+  function isMostlyGreek(str = '') {
+    const greek = (str.match(GREEK_LETTER_RE) || []).length;
+    const latin = (str.match(/[A-Za-z]/g) || []).length;
+    return greek > latin;
+  }
+
+  /** Greek text of a codex chapter (greek/<chapterId>.json, built by tools/build_greek.py), fetched on demand */
+  function fetchGreekChapter(chapterId) {
+    if (Object.prototype.hasOwnProperty.call(greekChapterCache, chapterId)) return Promise.resolve(greekChapterCache[chapterId]);
+    if (!greekChapterFetches[chapterId]) {
+      greekChapterFetches[chapterId] = fetch(`greek/${chapterId}.json`, { cache: 'no-cache' })
+        .then((res) => (res.ok ? res.json() : null))
+        .catch(() => null)
+        .then((d) => {
+          greekChapterCache[chapterId] = d && d.v ? d.v : null;
+          delete greekChapterFetches[chapterId];
+          return greekChapterCache[chapterId];
+        });
+    }
+    return greekChapterFetches[chapterId];
+  }
+
+  /**
+   * Quoted wording near a verse link: English “…” quotations and runs of ≥2 Greek words, from about 120 characters
+   * before to 240 after the link inside its text block. Returns { block, quotes: [{ text, start, end, greek }] }.
+   */
+  function collectNearbyQuotes(anchor) {
+    let block = anchor.parentElement;
+    while (block && block !== document.body && /^(inline|contents)$/.test(getComputedStyle(block).display)) {
+      block = block.parentElement;
+    }
+    if (!block || block === document.body) return null;
+    const full = block.textContent || '';
+    const pre = document.createRange();
+    pre.setStart(block, 0);
+    pre.setEndBefore(anchor);
+    const at = pre.toString().length;
+    const lo = Math.max(0, at - 120);
+    const hi = Math.min(full.length, at + (anchor.textContent || '').length + 240);
+    const quotes = [];
+    const push = (text, start, greek) => {
+      const end = start + text.length;
+      if (end < lo || start > hi || text.trim().length < 5) return;
+      quotes.push({ text, start, end, greek, dist: start >= at ? start - at : at - end });
+    };
+    let m;
+    const enRe = /[“"]([^”"]{5,240})[”"]/g;
+    while ((m = enRe.exec(full))) if (!isMostlyGreek(m[1])) push(m[1], m.index + 1, false);
+    const gw = '[\\u0370-\\u03FF\\u1F00-\\u1FFF][\\u0370-\\u03FF\\u1F00-\\u1FFF\\u0300-\\u036f’\'᾽ʼ]*';
+    const grRe = new RegExp(`${gw}(?:[\\s,·;.]+${gw})+`, 'g');
+    while ((m = grRe.exec(full))) push(m[0], m.index, true);
+    quotes.sort((a, b) => a.dist - b.dist);
+    return quotes.length ? { block, quotes: quotes.slice(0, 8) } : null;
+  }
+
+  /** Best wording match across the previewed verses: { verse, start, end, quoteIndex, score } or null */
+  function bestClusterInVerses(verses, quotes) {
+    const M = window.EmmausWordingMatch;
+    if (!M || !quotes.length) return null;
+    let best = null;
+    for (const v of verses) {
+      if (!v.text) continue;
+      const r = M.findCluster(v.text, quotes.map((q) => q.text));
+      if (r && (!best || r.score > best.score)) best = { ...r, verse: v.verse };
+    }
+    return best;
+  }
+
+  function markedVerseHtml(text, match) {
+    if (!match) return renderLetteredMarkers(escapeHtml(text));
+    return renderLetteredMarkers(
+      `${escapeHtml(text.slice(0, match.start))}<mark class="vref-cluster">${escapeHtml(
+        text.slice(match.start, match.end)
+      )}</mark>${escapeHtml(text.slice(match.end))}`
+    );
+  }
+
+  /** Tint the quoted words in the parent note that the preview matched (CSS Custom Highlight API; no DOM changes) */
+  function setParentClusterHighlight(block, quotes) {
+    if (typeof CSS === 'undefined' || !CSS.highlights || typeof Highlight === 'undefined') return;
+    CSS.highlights.delete('emmaus-cluster');
+    if (!block || !quotes.length || !block.isConnected) return;
+    const ranges = [];
+    for (const q of quotes) {
+      const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+      const range = document.createRange();
+      let pos = 0;
+      let started = false;
+      let node;
+      while ((node = walker.nextNode())) {
+        const len = node.nodeValue.length;
+        if (!started && q.start <= pos + len) {
+          range.setStart(node, q.start - pos);
+          started = true;
+        }
+        if (started && q.end <= pos + len) {
+          range.setEnd(node, q.end - pos);
+          ranges.push(range);
+          break;
+        }
+        pos += len;
+      }
+    }
+    if (ranges.length) CSS.highlights.set('emmaus-cluster', new Highlight(...ranges));
+  }
+
+  function clearParentClusterHighlight() {
+    if (typeof CSS !== 'undefined' && CSS.highlights) CSS.highlights.delete('emmaus-cluster');
+  }
+
+  function renderVerseRefPopoverBody(data, startVerse, endVerse, matches = {}) {
     if (!data || !Array.isArray(data.verses)) {
       return '<p class="vref-pop-line" style="color:#aba496;">Verse preview unavailable offline — click to open chapter.</p>';
     }
@@ -4782,11 +4897,18 @@
       }
       return `<p class="vref-pop-line"><span class="vref-pop-vnum">${fallback.verse}</span>${renderLetteredMarkers(escapeHtml(fallback.text))}</p>`;
     }
+    const { english, greek, greekText } = matches;
     const lines = matched
-      .map(
-        (v) =>
-          `<p class="vref-pop-line"><span class="vref-pop-vnum">${v.verse}</span>${renderLetteredMarkers(escapeHtml(v.text))}</p>`
-      )
+      .map((v) => {
+        let html = `<p class="vref-pop-line"><span class="vref-pop-vnum">${v.verse}</span>${markedVerseHtml(
+          v.text,
+          english && english.verse === v.verse ? english : null
+        )}</p>`;
+        if (greek && greek.verse === v.verse && greekText) {
+          html += `<p class="vref-pop-greek" lang="grc">${markedVerseHtml(greekText, greek)}</p>`;
+        }
+        return html;
+      })
       .join('');
     const remaining = Math.max(0, endVerse - maxRange);
     const moreHtml = remaining
@@ -4815,8 +4937,11 @@
     const vEnd = Math.max(vStart, Number(endVerse) || vStart);
     const refKey = `${chapterId}:${vStart}-${vEnd}`;
     const alreadySame = state.activeVerseRefKey === refKey && dom.vrefPopover.classList.contains('visible');
+    // mouseover repeats while the pointer moves inside the same link — nothing to redo
+    if (alreadySame && state.activeVerseRefAnchor === anchorEl) return;
 
     state.activeVerseRefKey = refKey;
+    state.activeVerseRefAnchor = anchorEl;
     state.activeVerseRefTarget = { chapterId, verseNum: vStart, label };
 
     const entry = getManifestById(chapterId);
@@ -4839,9 +4964,35 @@
     }
 
     const noteHtml = note ? `<p class="vref-pop-more">${escapeHtml(note)}</p>` : '';
-    const cached = state.cache[chapterId];
-    if (cached) {
-      dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverBody(cached, vStart, vEnd);
+    // Quoted wording around the link (inline links only; ref chips carry no quotations)
+    const cluster = anchorEl.classList.contains('inline-verse-ref') ? collectNearbyQuotes(anchorEl) : null;
+    const enQuotes = cluster ? cluster.quotes.filter((q) => !q.greek) : [];
+    const grQuotes = cluster ? cluster.quotes.filter((q) => q.greek) : [];
+    const isCurrent = () => state.activeVerseRefKey === refKey && state.activeVerseRefAnchor === anchorEl;
+    const paint = (data, greekVerses = null) => {
+      if (!data || !Array.isArray(data.verses)) {
+        dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverBody(data, vStart, vEnd);
+        return;
+      }
+      const shown = data.verses.filter((v) => v.verse >= vStart && v.verse <= Math.min(vEnd, vStart + 7));
+      const english = bestClusterInVerses(shown, enQuotes);
+      let greek = null;
+      let greekText = '';
+      if (greekVerses && grQuotes.length) {
+        greek = bestClusterInVerses(shown.map((v) => ({ verse: v.verse, text: greekVerses[v.verse] || '' })), grQuotes);
+        if (greek) greekText = greekVerses[greek.verse];
+      }
+      dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverBody(data, vStart, vEnd, { english, greek, greekText });
+      const matchedQuotes = [];
+      if (english) matchedQuotes.push(enQuotes[english.quoteIndex]);
+      if (greek) matchedQuotes.push(grQuotes[greek.quoteIndex]);
+      setParentClusterHighlight(cluster && cluster.block, matchedQuotes);
+    };
+
+    clearParentClusterHighlight();
+    let data = state.cache[chapterId];
+    if (data) {
+      paint(data);
     } else {
       dom.vrefPopScroll.innerHTML = noteHtml + '<p class="vref-pop-line" style="color:#aba496;">Loading verse…</p>';
     }
@@ -4851,10 +5002,17 @@
     dom.vrefPopover.setAttribute('aria-hidden', 'false');
     if (!alreadySame) positionVerseRefPopover(anchorEl);
 
-    if (!cached) {
-      const fetched = await fetchChapterDataForPreview(chapterId);
-      if (state.activeVerseRefKey !== refKey) return;
-      dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverBody(fetched, vStart, vEnd);
+    if (!data) {
+      data = await fetchChapterDataForPreview(chapterId);
+      if (!isCurrent()) return;
+      paint(data);
+      positionVerseRefPopover(anchorEl);
+    }
+    // Greek quote next to the link: add the verse’s Greek line with the quoted words highlighted
+    if (grQuotes.length && data && window.EmmausWordingMatch) {
+      const greekVerses = await fetchGreekChapter(chapterId);
+      if (!greekVerses || !isCurrent()) return;
+      paint(data, greekVerses);
       positionVerseRefPopover(anchorEl);
     }
   }
@@ -4872,7 +5030,9 @@
       state.vrefHideTimer = null;
     }
     state.activeVerseRefKey = null;
+    state.activeVerseRefAnchor = null;
     state.activeVerseRefTarget = null;
+    clearParentClusterHighlight();
     if (dom.vrefPopover) {
       dom.vrefPopover.classList.remove('visible');
       dom.vrefPopover.setAttribute('aria-hidden', 'true');
@@ -5285,6 +5445,7 @@
 
     // Floating Verse Reference Sub-Popup (inline verse links + Stage 03 .nt-chip hover previews)
     document.addEventListener('mouseover', (e) => {
+      if (!e.target || typeof e.target.closest !== 'function') return;
       const inlineRef = e.target.closest('.inline-verse-ref');
       if (inlineRef) {
         showVerseRefPopover(inlineRef, {
@@ -5311,6 +5472,7 @@
     });
 
     document.addEventListener('mouseout', (e) => {
+      if (!e.target || typeof e.target.closest !== 'function') return;
       const refLeaving = e.target.closest('.inline-verse-ref, .nt-chip[data-ref-jump]');
       if (!refLeaving) return;
       const nextEl = e.relatedTarget;
