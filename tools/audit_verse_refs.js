@@ -13,6 +13,7 @@
  *   node tools/audit_verse_refs.js                 # summary + review list
  *   node tools/audit_verse_refs.js --json out.json # also dump every resolved reference
  *   node tools/audit_verse_refs.js --file 1_john_1 # only chapters whose file name starts with this
+ *   node tools/audit_verse_refs.js --strict        # exit 1 if any link points at a chapter missing from the manifest (CI)
  */
 'use strict';
 const fs = require('fs');
@@ -188,6 +189,12 @@ for (const r of review) {
   const i = ctx.indexOf(r.text);
   const snip = ctx.slice(Math.max(0, i - 40), i + r.text.length + 60).replace(/\s+/g, ' ');
   console.log(`  ${r.file.padEnd(28)} ${r.label.padEnd(40)} … ${snip}`);
+}
+// --strict (used by CI): fail on links that cannot open — a chapter missing from the manifest
+if (args.includes('--strict') && missingChapter.length) {
+  console.error(`\nFAIL: ${missingChapter.length} reference(s) link to chapters missing from the manifest:`);
+  for (const r of missingChapter.slice(0, 40)) console.error(`  ${r.file} ${r.path}: “${r.text}” → ${r.chapterId}`);
+  process.exitCode = 1;
 }
 if (jsonOut) {
   const keepHtml = args.includes('--with-html');

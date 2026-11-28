@@ -1,0 +1,35 @@
+# Runs on every push and pull request: catches broken chapter JSON, missing English glosses,
+# verse references that cannot open, and regressions in the wording-highlight matcher.
+# (GitHub Pages deployment is unaffected; this only reports a ✓ / ✗ on each commit.)
+name: Codex checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: JavaScript syntax
+        run: for f in app.js versification.js wording-match.js; do node --check "$f"; done
+
+      - name: Validate chapter JSON and English glosses
+        run: python tools/chapter_tool.py validate > validate.log || (grep -v "bad=\[\]" validate.log; exit 1)
+
+      - name: Audit verse references (every link must open)
+        run: node tools/audit_verse_refs.js --strict
+
+      - name: Wording-match regression tests
+        run: node tools/test_wording_match.js
