@@ -1,0 +1,237 @@
+{
+  "book": "Genesis",
+  "chapter": 50,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Egyptian State Mourning (40 Days Embalming, 70 Days Mourning) & Royal Funeral Cavalcade Carrying Israel Home to Machpelah (`vv. 1–14`), Guilty Brothers Fearing Payback After Jacob’s Death (`vv. 15–18`), **THE SUPREME THEODICY & JOSEPH CHARTER CLIMAX OF GENESIS: “YE MEANT IT FOR EVIL, BUT GOD MEANT IT FOR GOOD — TO SAVE MUCH PEOPLE ALIVE!” (`vv. 19–21` ← `Rom 8:28; Acts 2:23`)**, and **Joseph’s Dying Prophetic Oath: “GOD WILL SURELY VISIT YOU — CARRY UP MY BONES!” Closing Genesis With “a Coffin in Egypt” (`vv. 22–26` → Verbatim `Hebrews 11:22; Exodus 13:19; Joshua 24:32`)** — Genesis, which opened in radiant Creation (`Gen 1:1`), closes intentionally on a **coffin in Egypt** waiting for God’s promised Exodus visitation — sealing the entire 50-chapter book on forgiving grace, sovereign providence, and resurrection hope!",
+  "anchors": [
+    "typology_clock",
+    "legal_covenant",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And Joseph fell upon his father's face, and wept on him, and kissed him.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Joseph commanded his servants the embalmers to embalm his father; and the embalmers embalmed Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And they fulfilled forty days for him, for so are the days of embalming numbered; and Egypt mourned for him seventy days.",
+      "highlights": [
+        {
+          "phrase": "And they fulfilled forty days for him, for so are the days of embalming numbered; and Egypt mourned for him seventy days.",
+          "type": "typology_clock",
+          "preview": "AUTHENTIC EGYPTIAN ROYAL FUNERAL PROTOCOL & JACOB CARRIED HOME TO CANAAN (`vv. 1–14` ← `GENESIS 23:19; 49:29–32`)! → Watch Moses’s pinpoint eyewitness familiarity with Egypt shine right off **`vv. 2–3`**: ancient Greek historians **Herodotus (`Histories 2.86`)** and **Diodorus Siculus (`1.91`)** independently confirm that royal Egyptian mummification involved **40 days** of natron dehydration and wrapping within a **70-day** official state mourning period (just two days shy of the 72 days granted to a Pharaoh!)! Imagine the awe-inspiring spectacle in **`vv. 7–11`**: Pharaoh’s entire royal cabinet, Egyptian elders, chariots, and horsemen escort an old Hebrew shepherd’s body all the way up to Canaan’s **Cave of Machpelah (`v. 13`)**, leaving Canaanites astonished at **`Abel-mizraim` (“The Mourning of Egypt,” `v. 11`)** — honoring Abraham’s covenant heir like a king!",
+          "hebrew": "וַיִּמְלְאוּ־לוֹ אַרְבָּעִים יוֹם ... וַיִּבְכּוּ אֹתוֹ מִצְרַיִם שִׁבְעִים יוֹם [Gen 50:3] (“Forty days were required for it ... and the Egyptians wept for him seventy days”)",
+          "lxx_greek": "καὶ ἐπλήρωσαν αὐτοῦ τεσσαράκοντα ἡμέρας ... καὶ ἐπένθησεν αὐτὸν Αἴγυπτος ἑβδομήκοντα ἡμέρας (“And they fulfilled forty days for him ... and Egypt mourned him seventy days”)",
+          "nt_key": "Genesis 23:19; 49:29–32; Acts 7:15–16",
+          "note": "Notice **`v. 10`**: Jacob’s funeral convoy circled east around the Dead Sea (**`beyond Jordan`** — the exact southern/eastern route Israel would later walk during the **Exodus under Moses and Joshua**!), making Jacob’s burial procession a **dress rehearsal for the Exodus!**",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "gen50_good_bones"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And when the days of mourning were past, Joseph spoke to the princes of Pharao, saying, If I have found favour in your sight, speak concerning me in the ears of Pharao, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "My father adjured me, saying, In the sepulchre which I dug for myself in the land of Chanaan, there thou shalt bury me; now then I will go up and bury my father, and return again.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Pharao said to Joseph, Go up, bury thy father, as he constrained thee to swear.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "So Joseph went up to bury his father; and all the servants of Pharao went up with him, and the elders of his house, and all the elders of the land of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And all the household of Joseph, and his brethren, and all the house of his father, and his kindred; and they left behind the sheep and the oxen in the land of Gesem.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And there went up with him also chariots and horsemen; and there was a very great company.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they came to the threshing-floor of Atad, which is beyond Jordan; and they bewailed him with a great and very sore lamentation; and he made a mourning for his father seven days.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the inhabitants of the land of Chanaan saw the mourning at the floor of Atad, and said, This is a great mourning to the Egyptians; therefore he called its name, The mourning of Egypt, which is beyond Jordan.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And thus his sons did to him.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "So his sons carried him up into the land of Chanaan, and buried him in the double cave, which cave Abraam bought for possession of a burying place, of Ephrom the Chettite, before Mambre.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Joseph returned to Egypt, he and his brethren, and those that had gone up with him to bury his father.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And when the brethren of Joseph saw that their father was dead, they said, [Let us take heed], lest at any time Joseph remember evil against us, and recompense to us all the evils which we have done against him.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And they came to Joseph, and said, Thy father adjured [us] before his death, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Thus say ye to Joseph, Forgive them their injustice and their sin, forasmuch as they have done thee evil; and now pardon the injustice of the servants of the God of thy father. And Joseph wept while they spoke to him.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And they came to him and said, We, these [persons], are thy servants.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Joseph said to them, Fear not, for I am God's.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And Joseph said to them, Fear not, for I am God's.",
+          "greek": "καὶ εἶπεν αὐτοῖς Ἰωσήφ· Μὴ φοβεῖσθε· τοῦ γὰρ θεοῦ εἰμι ἐγώ",
+          "tag": "MT “Am I in God’s Place?” vs. LXX “I Belong to God!”",
+          "tip": "Where Hebrew asks humbly *“Am I in the place of God?”* (leaving vengeance to YHWH alone, `Rom 12:19`), Brenton LXX renders it as a breathtaking creed of identity: **`“Fear not — FOR I AM GOD’S!”`** (`Acts 27:23`!)"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Ye took counsel against me for evil, but God took counsel for me for good, that [the matter] might be as [it is] to-day, and much people might be fed.",
+      "highlights": [
+        {
+          "phrase": "Ye took counsel against me for evil, but God took counsel for me for good, that [the matter] might be as [it is] to-day, and much people might be fed.",
+          "type": "legal_covenant",
+          "preview": "THE ROMANS 8:28 OF THE OLD TESTAMENT — CROWN JEWEL OF THE JOSEPH CHARTER! (`vv. 15–21` ← `GENESIS 45:5–8; ACTS 2:23; 4:27–28; ROMANS 8:28; 11:11–15, 28–32`)! → Stand in awe before **Genesis 50:19–21** — one of the highest mountain peaks in the entire Bible! After Jacob’s burial, guilty fear creeps back into the ten brothers’ hearts (`v. 15`: *“Now that Dad is gone, Joseph will finally get revenge!”*). They invent a nervous deathbed message from Jacob (`vv. 16–17`) and fall flat on their faces calling themselves **`“thy slaves”` (`v. 18`)**. And **Joseph WEEPS (`v. 17`)** — heartbroken that after seventeen years of love they still doubt his grace! Then Joseph speaks the **single greatest sentence of biblical providence and forgiveness in the Old Testament (`vv. 19–20`)**: **(1)** **`“Fear not — am I in the place of God? (`LXX: FOR I AM GOD’S!`)”`** (refusing vengeance because judgment belongs ONLY to God, `Rom 12:19`!); **(2)** **`“YOU meant (`חֲשַׁבְתֶּם` — deliberately plotted!) evil against me — BUT GOD meant (`חֲשָׁבָהּ` — the EXACT SAME HEBREW VERB!) it FOR GOOD, to save MUCH PEOPLE ALIVE!”`** Notice how **Genesis 50:20** illuminates **CALVARY ITSELF (`Acts 2:23; 4:27–28`)**: wicked human hands truly chose evil, YET Almighty God simultaneously wove that exact betrayal into the **salvation of both Israel AND the nations!** And in **`v. 21`**, Joseph doesn’t merely forgive — **`“he comforted them, and SPOKE TO THEIR HEARTS (`עַל־לִבָּם` — exact phrase of `Isaiah 40:2`!)”`** — the beating heartbeat of **EMMAUS’s Joseph Charter!**",
+          "hebrew": "וְאַתֶּם חֲשַׁבְתֶּם עָלַי רָעָה אֱלֹהִים חֲשָׁבָהּ לְטֹבָה לְמַעַן עֲשֹׂה כַּיּוֹם הַזֶּה לְהַחֲיֹת עַם־רָב [Gen 50:20] (“As for you, you meant evil against me, but God meant it for good, to bring it about that many people should be kept alive, as they are today”)",
+          "lxx_greek": "ὑμεῖς ἐβουλεύσασθε κατ’ ἐμοῦ εἰς πονηρά, ὁ δὲ θεὸς ἐβουλεύσατο περὶ ἐμοῦ εἰς ἀγαθά, ὅπως ἂν γενηθῇ ὡς σήμερον, ἵνα διατραφῇ λαὸς πολύς (“You took counsel against me for evil, but God took counsel concerning me for good, that it might turn out as today, so that many people might be kept alive/fed”)",
+          "nt_key": "Genesis 45:5–8; Isaiah 40:2; Acts 2:23; 4:27–28; Romans 8:28; 11:11–15, 28–32; 12:19",
+          "note": "Notice the **twin twin-verbs in BOTH Hebrew and Greek**: **`you plotted (`חֲשַׁבְתֶּם / ἐβουλεύσασθε`)` evil — GOD plotted (`חֲשָׁבָהּ / ἐβουλεύσατο`) GOOD!** God didn’t merely scramble to fix Plan A after humans broke it — His sovereign grace was actively turning every pit, prison, and betrayal into global salvation all along!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "gen50_good_bones"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And he said to them, Fear not, I will maintain you, and your families: and he comforted them, and spoke kindly to them.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Joseph dwelt in Egypt, he and his brethren, and all the family of his father; and Joseph lived a hundred and ten years.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And Joseph saw the children of Ephraim to the third generation; and the sons of Machir the son of Manasse were borne on the sides of Joseph.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And Joseph spoke to his brethren, saying, I die, and God will surely visit you, and will bring you out of this land to the land concerning which God sware to our fathers, Abraam, Isaac, and Jacob.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And Joseph adjured the sons of Israel, saying, At the visitation with which God shall visit you, then ye shall carry up my bones hence with you.",
+      "highlights": [
+        {
+          "phrase": "At the visitation with which God shall visit you, then ye shall carry up my bones hence with you.",
+          "type": "lxx_bridge",
+          "preview": "THE COFFIN IN EGYPT — JOSEPH’S DYING FAITH CELEBRATED IN `HEBREWS 11:22`! (`vv. 22–26` ← `EXODUS 13:19; JOSHUA 24:32; HEBREWS 11:22; 1 THESSALONIANS 4:16`)! → Think about **HOW `Hebrews 11:22` chooses ONE single moment out of Joseph’s entire dazzling 110-year life** (`110 years` was the classic Egyptian ideal of a perfectly blessed lifespan!) to put in the **Hall of Faith**! It does NOT pick fleeing Potiphar’s wife, interpreting Pharaoh’s dream, or saving the world from famine — it picks **`Genesis 50:24–25`**: **`“By faith Joseph, when he died, made mention of the departing of the children of Israel, and gave commandment concerning his BONES!”`** Why? Because even after ruling Egypt for **80 years (`age 30 → 110`)**, Joseph refused a golden pharaonic tomb on the Nile! Instead, his embalmed coffin sat **unburied in Goshen (`v. 26`) for 350+ years** as a silent, unmistakable **sermon of resurrection hope** to every beaten Hebrew slave: *“Egypt is NOT our home — **`God WILL SURELY VISIT YOU (`פָּקֹד יִפְקֹד / ἐπισκοπῇ ἐπισκέψεται`, cf. `Luke 1:68; 7:16`!)`** and carry us home!”* Sure enough, four centuries later, **Moses grabbed Joseph’s coffin on Passover night (`Exod 13:19`)**, Israel carried it through the Red Sea and forty wilderness years, and **Joshua buried Joseph’s bones right inside Jacob’s purchased field at Shechem (`Josh 24:32`)**!",
+          "hebrew": "פָּקֹד יִפְקֹד אֱלֹהִים אֶתְכֶם וְהַעֲלִתֶם אֶת־עַצְמֹתַי מִזֶּה [Gen 50:25] (“God will surely visit you, and you shall carry up my bones from here”)",
+          "lxx_greek": "Ἐν τῇ ἐπισκοπῇ ᾗ ἐπισκέψεται ὑμᾶς ὁ θεός, καὶ συνανοίσετε τὰ ὀστᾶ μου ἐντεῦθεν μεθ’ ὑμῶν [cf. Heb 11:22 & Luke 1:68!] (“At the visitation with which God will visit you, you shall carry up my bones from here with you!”)",
+          "nt_key": "Exodus 13:19; Joshua 24:32; Luke 1:68; 7:16; Hebrews 11:22; 1 Thessalonians 4:16",
+          "note": "Look at the **jaw-dropping bookend of the entire Book of Genesis (`1:1 ↔ 50:26`)**: Genesis opens with **`“In the beginning GOD created the heaven and the earth”`** (`1:1`, life out of nothing!) and closes intentionally with **`“put him in a COFFIN in Egypt”`** (`50:26`, death waiting in exile!) — leaving the entire scroll leaning forward in breathless expectation for the **Book of Exodus** and the **Empty Tomb of Messiah**!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "gen50_good_bones"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "And Joseph died, aged an hundred and ten years; and they prepared his corpse, and put him in a coffin in Egypt.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and put him in a coffin in Egypt.",
+          "greek": "καὶ ἔθηκαν ἐν τῇ σορῷ ἐν Αἰγύπτῳ",
+          "tag": "Genesis 1:1 (`Creation`) → Genesis 50:26 (`Coffin in Egypt`)",
+          "tip": "The final four words of Genesis (**`“in a coffin in Egypt”`**) intentionally leave the story unfinished — an unburied casket waiting 350+ years for Passover night (`Exod 13:19`) and pointing ultimately to the **Resurrection**!"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Genesis 50 closes the **First Book of Moses** with **THREE unforgettable historical & Septuagint highlights**: **(1) `v. 3`** preserves exact Egyptian mummification chronology (**`40 days` embalming + `70 days` total state mourning**, independently verified by **Herodotus `2.86`** and **Diodorus Siculus `1.91`**!); **(2) `v. 19`** shows a striking MT ⇄ LXX rendering: Hebrew reads a humble rhetorical question (*“Am I in the place of God?”*), while Brenton LXX reads a radiant personal surrender (**`“Fear not, for I AM GOD’S (`τοῦ γὰρ θεοῦ εἰμι ἐγώ` — I belong to God!)”`**); and **(3) `v. 25`** supplies the exact Septuagint oath celebrated in **`Hebrews 11:22`** (*“God will surely visit you — carry up my bones!”*)!",
+  "exhibits": [
+    {
+      "id": "gen50_good_bones",
+      "type": "table",
+      "title": "Genesis 50 — Closing the Book of Beginnings on Forgiveness & Exodus Hope",
+      "subtitle": "How Joseph’s sovereign theology and unburied coffin complete Genesis (`50/50`) and point straight to Exodus and Christ.",
+      "verses": [
+        3,
+        19,
+        20,
+        25,
+        26
+      ],
+      "columns": [
+        "Genesis 50 Climax",
+        "OT / Historical / NT Witness",
+        "Eternal Anchor"
+      ],
+      "rows": [
+        [
+          "40-Day Embalm / 70-Day Mourning (vv. 2–13)",
+          "Herodotus `2.86`; Diodorus `1.91`; Machpelah burial",
+          "Verified Egyptian state honors; funeral route previews Israel’s Exodus"
+        ],
+        [
+          "You Meant Evil, God Meant Good (vv. 19–21)",
+          "`Gen 45:5–8`; **`Acts 2:23`**; **`Rom 8:28`**; `Isa 40:2`",
+          "Crown jewel of providence & the **Joseph Charter** — speaking comfort to Judah’s heart!"
+        ],
+        [
+          "Carry Up My Bones — Coffin in Egypt (vv. 24–26)",
+          "`Exod 13:19`; `Josh 24:32`; **`Heb 11:22`**; `Luke 1:68`",
+          "Unburied coffin preaches Exodus & Resurrection hope for 350+ years!"
+        ]
+      ]
+    }
+  ]
+}

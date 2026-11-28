@@ -1,0 +1,207 @@
+{
+  "book": "Genesis",
+  "chapter": 23,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Sarah’s Death at 127 in Hebron (`vv. 1–2`), **Abraham’s Pilgrim Confession: “I Am a Sojourner and a Stranger Among You” (`vv. 3–4` → Verbatim `Hebrews 11:13; 1 Peter 2:11`!)**, The Hittites Honoring Abraham as “A King From God” (`vv. 5–6`), Purchasing Ephron’s Field and the **Double Cave of Machpelah** at Full Merchant-Weighed Silver (`vv. 7–16` — Authentic Hittite Law!), and Burying Sarah in Canaan’s First Legally Deeded Patriarchal Foothold (`vv. 17–20`) — After a lifetime of walking the whole land by faith, Abraham buys one single field and burial cave in Hebron at full public price, anchoring his family’s bones to Canaan in quiet expectation of resurrection!",
+  "anchors": [
+    "legal_covenant",
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the life of Sarrha was an hundred and twenty-seven years.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Sarrha died in the city of Arboc, which is in the valley, this is Chebron in the land of Chanaan; and Abraam came to lament for Sarrha and to mourn.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Abraam stood up from before his dead; and Abraam spoke to the sons of Chet, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "I am a sojourner and a stranger among you, give me therefore possession of a burying-place among you, and I will bury my dead away from me.",
+      "highlights": [
+        {
+          "phrase": "I am a sojourner and a stranger among you, give me therefore possession of a burying-place among you,",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM `HEBREWS 11:13` & `1 PETER 2:11` — PILGRIMS HOLDING ONE FOOT IN ETERNITY (`vv. 1–4` ← `PSALM 39:12; 1 CHRONICLES 29:15; HEBREWS 11:9–16; 1 PETER 2:11`)! → Notice that **Sarah is the ONLY woman in the entire Bible whose exact lifespan (`127 years`, `v. 1`) is recorded** — honoring the Mother of Israel (`Isa 51:2; 1 Pet 3:6`)! Standing up from weeping over his wife of decades (`v. 2–3`), Abraham speaks two Greek Septuagint words that became the **permanent identity badge of every New Testament believer**: **`πάροικος καὶ παρεπίδημος` (`“a sojourner and a stranger”`)**! Both **`Hebrews 11:13`** (*“confessed that they were strangers and pilgrims on the earth ... seeking a heavenly country”*) and **`1 Peter 2:11`** (*“I beseech you as strangers and pilgrims”*) lift Abraham’s exact Hebron confession straight off **`LXX Genesis 23:4`**!",
+          "hebrew": "גֵּר־וְתוֹשָׁב אָנֹכִי עִמָּכֶם [Gen 23:4] (“I am a sojourner and foreigner among you”)",
+          "lxx_greek": "Πάροικος καὶ παρεπίδημος ἐγώ εἰμι μεθ’ ὑμῶν [verbatim Greek pair in Heb 11:13 & 1 Pet 2:11!] (“A sojourner and a temporary resident am I among you”)",
+          "nt_key": "1 Chronicles 29:15; Psalm 39:12; Isaiah 51:2; Hebrews 11:9–16; 1 Peter 2:11",
+          "note": "Notice **`v. 2`**: faith NEVER forbids real human tears! The mighty Father of the Faithful **`“came to lament for Sarrha and to mourn”`** — just as Jesus wept openly beside Lazarus’s cave (`John 11:35`)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "gen23_machpelah_deed"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And the sons of Chet answered to Abraam, saying, Not so, Sir,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "but hear us; thou art in the midst of us a king from God; bury thy dead in our choice sepulchres, for not one of us will by any means withhold his sepulchre from thee, so that thou shouldest not bury thy dead there.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "thou art in the midst of us a king from God;",
+          "greek": "βασιλεὺς παρὰ θεοῦ εἶ σὺ ἐν ἡμῖν",
+          "tag": "MT `Prince of God` vs. LXX `King From God`",
+          "tip": "Hebrew **`נְשִׂיא אֱלֹהִים`** (*mighty prince / prince of God*) becomes **`βασιλεὺς παρὰ θεοῦ` (*king from God*)** in LXX — showing how Abraham’s Christlike character earned royal respect among his pagan neighbors without conquering a single town!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And Abraam rose up and did obeisance to the people of the land, to the sons of Chet.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Abraam spoke to them, saying, If ye have it in your mind that I should bury my dead out of my sight, hearken to me, and speak for me to Ephron the son of Saar.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And let him give me the double cave which he has, which is in a part of his field, let him give it me for the money it is worth for possession of a burying-place among you.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now Ephron was sitting in the midst of the children of Chet, and Ephron the Chettite answered Abraam and spoke in the hearing of the sons of Chet, and of all who entered the city, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Attend to me, my lord, and hear me, I give to thee the field and the cave which is in it; I have given it thee before all my countrymen; bury thy dead.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Abraam did obeisance before the people of the land.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And he said in the ears of Ephron before the people of the land, Since thou art on my side, hear me; take the price of the field from me, and I will bury my dead there.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But Ephron answered Abraam, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Nay, my lord, I have heard indeed, the land [is worth] four hundred silver didrachms, but what can this be between me and thee? nay, do thou bury thy dead.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Abraam hearkened to Ephron, and Abraam rendered to Ephron the money, which he mentioned in the ears of the sons of Chet, four hundred didrachms of silver approved with merchants.",
+      "highlights": [
+        {
+          "phrase": "four hundred didrachms of silver approved with merchants.",
+          "type": "legal_covenant",
+          "preview": "AUTHENTIC ANCIENT HITTITE LAND LAW & REFUSING TO OWN GOD’S PROMISE BY MAN’S CHARITY (`vv. 7–18` ← `GENESIS 14:23; 2 SAMUEL 24:24; JEREMIAH 32:9–12`)! → Watch how **archaeology validates Genesis 23 down to the finest legal clause**! Why did **Ephron the Hittite (`sons of Heth`)** insist on selling BOTH the cave AND the whole field (`v. 11`) — and why did `v. 17` specifically itemize **`“every tree which was in the field”`**? Because **excavated Hittite Law Code tablets (`§§46–47`)** reveal that if a buyer bought only *part* of a parcel, the seller stayed stuck paying feudal crown taxes (`ilku`), whereas buying the *entire* field transferred feudal tax duty to the buyer — AND Hittite real-estate deeds ALWAYS counted **every standing tree** on the property! Notice Ephron’s polite Near Eastern haggling (*“What is **400 shekels** between friends?”* — a steep sky-high price, cf. Jeremiah’s field for 17 shekels in `Jer 32:9`!). Without flinching, Abraham weighs out **100% full commercial silver (`v. 16`) before witnesses at the city gate (`v. 18`)** — matching his refusal of Sodom’s riches (`Gen 14:23`) and David’s *“I will not offer what costs me nothing”* (`2 Sam 24:24`)!",
+          "hebrew": "אַרְבַּע מֵאוֹת שֶׁקֶל כֶּסֶף עֹבֵר לַסֹּחֵר [Gen 23:16] (“four hundred shekels of silver, according to the weights current among the merchants”)",
+          "lxx_greek": "τετρακόσια δίδραχμα ἀργυρίου δοκίμου ἐμπόροις (“four hundred silver didrachms approved among merchants”)",
+          "nt_key": "Genesis 14:23; 2 Samuel 24:24; Jeremiah 32:9–12; Acts 7:16",
+          "note": "Notice the **clean silver-weight note**: one Hebrew **`shekel`** equaled two Attic Greek **`didrachms`** in Ptolemaic Alexandria, so Brenton LXX routinely translates Hebrew `shekel` as `didrachm`!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "gen23_machpelah_deed"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And the field of Ephron, which was in Double Cave, which is opposite Mambre, the field and the cave, which was in it, and every tree which was in the field, and whatever is in its borders round about, were made sure",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and every tree which was in the field, and whatever is in its borders round about, were made sure",
+          "greek": "καὶ πᾶν δένδρον ὃ ἦν ἐν τῷ ἀγρῷ ... ἐκυρώθη",
+          "tag": "Exact Ancient Hittite Real-Estate Clause!",
+          "tip": "Excavated second-millennium BC **Hittite land contracts** explicitly enumerate every standing tree inside the parcel’s boundaries — an unmistakable historical fingerprint inside Moses’s record!"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "to Abraam for a possession, before the sons of Chet, and all that entered into the city.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "After this Abraam buried Sarrha his wife in the Double Cave of the field, which is opposite Mambre, this is Chebron in the land of Chanaan.",
+      "highlights": [
+        {
+          "phrase": "After this Abraam buried Sarrha his wife in the Double Cave of the field, which is opposite Mambre, this is Chebron in the land of Chanaan.",
+          "type": "typology_clock",
+          "preview": "THE DOUBLE CAVE OF MACHPELAH — A GRAVE AS THE DOWN PAYMENT OF RESURRECTION IN THE PROMISED LAND (`vv. 17–20` ← `GENESIS 25:9; 49:29–32; 50:13; HEBREWS 11:13–16`)! → Stop and ponder the profound irony of Abraham’s life: God promised him **ALL of Canaan forever (`Gen 13:15`)**, yet at the end of his earthly pilgrimage, the **ONLY square foot Abraham legally owned with a paid deed was a burial cave in Hebron (`Acts 7:5; Gen 23:20`)!** Yet that **Cave of Machpelah** (still standing under Herod’s monumental stone enclosure in Hebron today!) became the **sacred family anchor of Israel’s resurrection hope**: here were buried **Abraham & Sarah**, **Isaac & Rebekah**, and **Jacob & Leah (`Gen 49:31`)** — three generations of patriarchs staking their bones inside the Promised Land because they knew the God of the living (`Matt 22:32`) would raise them up on the soil He swore to give them!",
+          "hebrew": "בִּמְעָרַת שְׂדֵה הַמַּכְפֵּלָה עַל־פְּנֵי מַמְרֵא הִוא חֶבְרוֹן [Gen 23:19] (“in the cave of the field at Machpelah, to the east of Mamre, that is, Hebron”)",
+          "lxx_greek": "ἐν τῷ σπηλαίῳ τοῦ ἀγροῦ τῷ διπλῷ, ὅ ἐστιν ἀπέναντι Μαμβρή, αὕτη ἐστὶν Χεβρὼν ἐν γῇ Χανάαν (“in the Double Cave of the field which is opposite Mamre — that is Hebron in the land of Canaan”)",
+          "nt_key": "Genesis 25:9–10; 49:29–32; 50:13; Matthew 22:32; Acts 7:5; Hebrews 11:13–16",
+          "note": "Notice **`v. 6`** (`“thou art in the midst of us a KING/PRINCE from God!”`): even though Abraham had zero earthly throne or army, his quiet integrity won such deep awe among pagan Hittites that they bowed to him as royalty (`Prov 16:7`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "gen23_machpelah_deed"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "So the field and the cave which was in it were made sure to Abraam for possession of a burying place, by the sons of Chet.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Genesis 23 illuminates both **New Testament pilgrim vocabulary** and **ancient Near Eastern legal history**: **`v. 4`** supplies the **exact Greek pair `πάροικος καὶ παρεπίδημος` (*“sojourner and stranger”*)** quoted directly in **`Hebrews 11:13`** AND **`1 Peter 2:11`**! Notice also Brenton LXX renders Hebrew **`מַכְפֵּלָה` (`Machpelah`)** literally by its meaning (**`“the Double Cave”`**, `τὸ σπήλαιον τὸ διπλοῦν`, `v. 9, 17, 19`), and **`v. 6`** renders **`נְשִׂיא אֱלֹהִים`** (*prince of God*) as **`βασιλεὺς παρὰ θεοῦ` (*“a king from God”*)**!",
+  "exhibits": [
+    {
+      "id": "gen23_machpelah_deed",
+      "type": "table",
+      "title": "Genesis 23 — Pilgrim Identity & The Legal Deed to Machpelah",
+      "subtitle": "How Abraham’s paid purchase of Hebron’s Double Cave bridges authentic Hittite law and New Testament resurrection faith.",
+      "verses": [
+        4,
+        6,
+        16,
+        17,
+        19
+      ],
+      "columns": [
+        "Genesis 23 Detail",
+        "Legal / NT Connection",
+        "Eternal Message"
+      ],
+      "rows": [
+        [
+          "Sojourner & Stranger (v. 4)",
+          "**Verbatim `Heb 11:13` & `1 Pet 2:11`**",
+          "God’s people live faithfully on earth while seeking a heavenly homeland"
+        ],
+        [
+          "400 Silver & Every Tree (vv. 15–18)",
+          "Hittite Law Code §§46–47; `2 Sam 24:24`",
+          "Undisputed public legal deed — zero debt to Canaanite patronage"
+        ],
+        [
+          "Double Cave of Machpelah (vv. 19–20)",
+          "Tomb of Abraham, Sarah, Isaac, Rebekah, Jacob, Leah (`Matt 22:32`)",
+          "A paid grave inside Canaan becomes Israel’s first down-payment of resurrection!"
+        ]
+      ]
+    }
+  ]
+}
