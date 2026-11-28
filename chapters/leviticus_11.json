@@ -1,0 +1,347 @@
+{
+  "book": "Leviticus",
+  "chapter": 11,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Clean & Unclean Creatures, Desert Hygiene & God’s Sovereign Call to Holiness — Split-Hoof & Cud-Chewing Land Beasts (`vv. 1–8`), Finned & Scaled Fish (`vv. 9–12`), Birds of Prey & **Kosher Locusts (`vv. 13–23` ← John the Baptist’s Wilderness Diet, `Matt 3:4; Mark 1:6`!)**, Carcass Sanitation & **Flowing Springs Undefiled by Death (`vv. 24–40` ← `Mark 1:41`)**, and **YOUR PERSONAL NOTE ANCHOR — “YE SHALL BE HOLY, FOR I AM HOLY!” (`vv. 44–45` → QUOTED VERBATIM IN `1 PETER 1:15–16` + YOUR FULL FIVE-SCRIPTURE CHAIN LINKING `JOB 9:20–22`, `LEV 11:44–45`, `LEV 19:2`, `MATT 5:48` & `1 PET 1:15–16`!)**!",
+  "anchors": [
+    "legal_covenant",
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Lord spoke to Moses and Aaron, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Speak ye to the sons of Israel, saying, These are the beasts which ye shall eat of all beasts that are upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Every beast parting the hoof and making divisions of two claws, and chewing the cud among beasts, these ye shall eat.",
+      "highlights": [
+        {
+          "phrase": "Every beast parting the hoof and making divisions of two claws, and chewing the cud among beasts, these ye shall eat.",
+          "type": "typology_clock",
+          "preview": "THE KOSHER DIETARY CODE & PETER’S JOPPA ROOFTOP VISION (`vv. 1–23` ← `LEVITICUS 20:24–26; MARK 7:19; ACTS 10:9–16; ROMANS 14:14; COLOSSIANS 2:16–17; 1 TIMOTHY 4:4–5`)! → Why did God draw a bold line between clean and unclean animals across land (`vv. 3–8`), sea (`vv. 9–12`), and sky (`vv. 13–23`)? Notice **THREE interlocking reasons**: **(1) Covenant Identity at Every Table (`Lev 20:24–26`):** Three times a day, every meal reminded Israel they belonged to YHWH and were called to stay distinct from pagan idol-feasts; **(2) Ancient Public Health:** Avoiding blood-eating raptors, carrion scavengers (`vultures, pigs, rats`), and bottom-feeding filter-scavengers shielded a wilderness nation centuries before microbiology; **(3) Prophetic Tutor Fulfilled in Christ (`Acts 10:9–16; Mark 7:19`):** When Heaven lowered a sheet packed with `Leviticus 11` creatures before Peter (`Acts 10:11–15`), God didn’t merely declare all foods clean (`Mark 7:19; 1 Tim 4:4`) — He revealed the deeper point: **the wall dividing clean Jews from “unclean” Gentiles was torn down in Christ (`Acts 10:28; Eph 2:14`)!**",
+          "hebrew": "כֹּל מַפְרֶסֶת פַּרְסָה וְשֹׁסַעַת שֶׁסַע פְּרָסֹת מַעֲלַת גֵּרָה בַּבְּהֵמָה אֹתָהּ תֹּאכֵלוּ [Lev 11:3] (“Whatever parts the hoof and is cloven-footed and chews the cud, among the animals, you may eat”)",
+          "lxx_greek": "Πᾶν κτῆνος διχηλοῦν ὁπλὴν καὶ ὀνυχιστῆρας ὀνυχίζον δύο χηλῶν, καὶ ἀνάγον μηρυκισμὸν ἐν τοῖς κτήνεσι, ταῦτα φάγεσθε (“Every beast parting the hoof and dividing two claws and bringing up the cud among beasts, these you shall eat”)",
+          "nt_key": "Leviticus 20:24–26; Mark 7:19; Acts 10:9–16, 28; Romans 14:14; Colossians 2:16–17; 1 Timothy 4:4–5",
+          "note": "**Second Temple Witness (`Letter of Aristeas §§144–169` & `Epistle of Barnabas 10`):** Ancient Jewish & early Christian readers delighted in the spiritual symbolism of `v. 3`: **“chewing the cud”** pictured meditating deeply on God’s Word (`Ps 1:2`), while **“parting the hoof”** pictured a clean, discerning walk in the world!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "lev11_holiness_chain"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "But of these ye shall not eat, of those that chew the cud, and of those that part the hoofs, and divide claws; the camel, because it chews the cud, but does not divide the hoof, this is unclean to you.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the rabbit, because it chews the cud, but does not divide the hoof, this is unclean to you.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the hare, because it does not chew the cud, and does not divide the hoof, this is unclean to you.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the swine, because this [animal] divides the hoof, and makes claws of the hoof, and it does not chew the cud, is unclean to you.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Ye shall not eat of their flesh, and ye shall not touch their carcases; these are unclean to you.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And these [are] what ye shall eat of all that are in the waters: all things that have fins and scales in the waters, and in the seas, and in the brooks, these ye shall eat.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And all things which have not fins or scales in the water, or in the seas, and in the brooks, of all which the waters produce, and of every soul living in the water, are an abomination; and they shall be abominations to you.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Ye shall not eat of their flesh, and ye shall abhor their carcases.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And all things that have not fins or scales of those that are in the waters, these are an abomination to you.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And these are the things which ye shall abhor of birds, and they shall not be eaten, they are an abomination: the eagle and the ossifrage, and the sea-eagle.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the vulture, and the kite, and the like to it;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and the sparrow, and the owl, and the sea-mew, and the like to it:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and every raven, and the birds like it, and the hawk and his like,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "and the night-raven and the cormorant and the stork,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and the red-bill, and pelican, and swan,",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "and the heron, and the lapwing, and the like to it, and the hoopoe and the bat.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And all winged creatures that creep, which go upon four feet, are abominations to you.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "But these ye shall eat of the creeping winged animals, which go upon four feet, which have legs above their feet, to leap with on the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And these of them ye shall eat: the caterpillar and his like, and the attacus and his like, and the cantharus and his like, and the locust and his like.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and the locust and his like.",
+          "greek": "καὶ τὴν ἀκρίδα καὶ τὰ ὅμοια αὐτῇ",
+          "tag": "Kosher Locusts — Why John the Baptist Ate Locusts (`Matt 3:4; Mark 1:6`)!",
+          "tip": "Locusts (`ἀκρίδας`) were the **ONLY insects Torah declared clean to eat** — proving John the Baptist lived strictly inside kosher Torah boundaries in the Judean wilderness!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "Every creeping thing from among the birds, which has four feet, is an abomination to you.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And by these ye shall be defiled; every one that touches their carcases shall be unclean till the evening.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And every one that takes of their dead bodies shall wash his garments, and shall be unclean till the evening.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And whichever among the beasts divides the hoof and makes claws, and does not chew the cud, shall be unclean to you; every one that touches their dead bodies shall be unclean till evening.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And every one among all the wild beasts that moves upon its fore feet, which goes on all four, is unclean to you; every one that touches their dead bodies shall be unclean till evening.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And he that takes of their dead bodies shall wash his garments, and shall be unclean till evening: these are unclean to you.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And these [are] unclean to you of reptiles upon the earth, the weasel, and the mouse, and the lizard,",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "the ferret, and the chameleon, and the evet, and the newt, and the mole.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "These are unclean to you of all the reptiles which are on the earth; every one who touches their carcases shall be unclean till evening.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And on whatsoever one of their dead bodies shall fall it shall be unclean; whatever wooden vessel, or garment, or skin, or sack it may be, every vessel in which work should be done, shall be dipped in water, and shall be unclean till evening; and [then] it shall be clean.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And every earthen vessel into which one of these things shall fall, whatsoever is inside it, shall be unclean, and it shall be broken.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And all food that is eaten, on which water shall come [from such a vessel], shall be unclean; and every beverage which is drunk in any [such] vessel, shall be unclean.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And every thing on which there shall fall of their dead bodies shall be unclean; ovens and stands for jars shall be broken down: these are unclean, and they shall be unclean to you.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Only [if the water be] of fountains of water, or a pool, or confluence of water, it shall be clean; but he that touches their carcases shall be unclean.",
+      "highlights": [
+        {
+          "phrase": "Only [if the water be] of fountains of water, or a pool, or confluence of water, it shall be clean;",
+          "type": "typology_clock",
+          "preview": "LIVING SPRINGS CANNOT BE DEFILED BY DEATH — PREFIGURING JESUS TOUCHING LEPERS & THE DEAD! (`vv. 32–38` ← `MARK 1:41; LUKE 7:14; JOHN 4:14; 7:38`)! → **STOP AND SAVOR THIS HIDDEN GOSPEL JEWEL IN `v. 36`!** If an unclean carcass fell into a stagnant clay jar (`v. 33`) or baked oven (`v. 35`), the vessel became hopelessly polluted and had to be smashed! **YET LOOK AT THE ONE BREATHTAKING EXCEPTION IN `v. 36`:** if death fell into a **FLOWING SPRING OR LIVING FOUNTAIN (`מַעְיָן / πηγῶν ὑδάτων`)**, **DEATH COULD NOT DEFILE THE FOUNTAIN — THE SPRING REMAINED 100% CLEAN!** Now watch **Jesus Christ (`the Living Fountain, John 4:14; 7:38`)** walk straight through the Gospels: He touches a rotting **leper (`Mark 1:41`)**, touches a **dead boy’s coffin (`Luke 7:14`)**, and is touched by a **bleeding woman (`Mark 5:27`)** — yet impurity NEVER contaminates Him; **His unstoppable Living Water swallows up uncleanness and makes sinners clean!**",
+          "hebrew": "אַךְ מַעְיָן וּבוֹר מִקְוֵה־מַיִם יִהְיֶה טָהוֹר [Lev 11:36] (“Nevertheless, a spring or a cistern holding water shall be clean”)",
+          "lxx_greek": "πλὴν πηγῶν ὑδάτων καὶ λάκκου καὶ συναγωγῆς ὕδατος, ἔσται καθαρόν (“except springs of water and a cistern and a gathering of water — it shall be clean”)",
+          "nt_key": "Mark 1:41; 5:27–29; Luke 7:14; John 4:14; 7:38; Zechariah 13:1",
+          "note": "Notice ALSO **`v. 37`** (`dry sowing seed remains clean` even if touched by a carcass — while soaked seed `v. 38` absorbs defilement): God’s **Word-seed (`Luke 8:11`)** stays incorruptible (`1 Pet 1:23`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "lev11_holiness_chain"
+        }
+      ]
+    },
+    {
+      "verse": 37,
+      "text": "And if one of their carcases should fall upon any sowing seed which shall be sown, it shall be clean.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "But if water be poured on any seed, and one of their dead bodies fall upon it, it is unclean to you.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And if one of the cattle die, which it is lawful for you to eat, he that touches their carcases shall be unclean till evening.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And he that eats of their carcases shall wash his garments, and be unclean till evening; and he that carries any of their carcases shall wash his garments, and bathe himself in water, and be unclean till evening.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And every reptile that creeps on the earth, this shall be an abomination to you; it shall not be eaten.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And every [animal] that creeps on its belly, and every one that goes on four [feet] continually, which abounds with feet among all the reptiles creeping upon the earth—ye shall not eat it, for it is an abomination to you.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And ye shall not defile your souls with any of the reptiles that creep upon the earth, and ye shall not be polluted with them, and ye shall not be unclean by them.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "For I am the Lord your God; and ye shall be sanctified, and ye shall be holy, because I the Lord your God am holy; and ye shall not defile your souls with any of the reptiles creeping upon the earth.",
+      "highlights": [
+        {
+          "phrase": "For I am the Lord your God; and ye shall be sanctified, and ye shall be holy, because I the Lord your God am holy;",
+          "type": "lxx_bridge",
+          "preview": "“BE YE HOLY, FOR I AM HOLY!” — QUOTED VERBATIM IN `1 PETER 1:15–16` + YOUR FIVE-SCRIPTURE PERFECTION & HOLINESS CHAIN! (`vv. 44–45` ← `JOB 9:20–22; LEVITICUS 19:2; MATTHEW 5:48; 1 PETER 1:15–16; HEBREWS 10:14`)! → **HUGE PERSONAL NOTE MASTERPIECE!** Look at the breathtaking **FIVE-PASSAGE CHAIN** you linked right on `Leviticus 11:44`: **`Job 9:20–22` → `Leviticus 11:44–45` → `Leviticus 19:2` → `Matthew 5:48` → `1 Peter 1:15–16`**! Put all five side-by-side and feel the entire Gospel lock into place: **(1) Honest Self-Assessment (`Job 9:20–22`):** Even blameless Job admits *“If I justify myself, mine own mouth shall condemn me: if I say I am perfect, it shall prove me perverse!”* — ZERO human beings reach God’s holiness by self-effort! **(2) Unchanging Divine Standard (`Lev 11:44; 19:2; Matt 5:48; 1 Pet 1:15–16`):** Yet God NEVER lowers His bar to grade on a curve — **`“Be ye holy, for I am holy!”`** (`quoted word-for-word from LXX Lev 11:44–45 in 1 Peter 1:16!`) & **`“Be ye therefore perfect (`τέλειοι` = whole/mature in love!), even as your Father in heaven is perfect!”` (`Matt 5:48`)**! **(3) The Gospel Answer Right in `v. 45`:** Notice HOW God grounds holiness — **`“For I am the LORD who BROUGHT YOU UP OUT OF EGYPT to be your God!”`** **Redemption comes FIRST, holiness flows SECOND!** Christ’s once-for-all blood **`“hath PERFECTED for ever them that are SANCTIFIED”` (`Heb 10:14`)**, empowering us by the Spirit to reflect our Father’s family likeness!",
+          "hebrew": "כִּי אֲנִי יְהוָה אֱלֹהֵיכֶם וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם קְדֹשִׁים כִּי קָדוֹשׁ אָנִי [Lev 11:44] (“For I am YHWH your God. Consecrate yourselves therefore, and be holy, for I am holy”)",
+          "lxx_greek": "Ὅτι ἐγώ εἰμι Κύριος ὁ Θεὸς ὑμῶν· καὶ ἁγιασθήσεσθε, καὶ ἅγιοι ἔσεσθε, ὅτι ἅγιός εἰμι ἐγὼ Κύριος ὁ Θεὸς ὑμῶν [VERBATIM quote in 1 Peter 1:15–16!] (“For I am the Lord your God; and you shall be sanctified and be holy, because I the Lord your God am holy”)",
+          "nt_key": "Job 9:20–22; Leviticus 19:2; Matthew 5:48; 1 Corinthians 1:30; Hebrews 10:14; 12:14; 1 Peter 1:15–16",
+          "note": "**Why Peter Quotes `Leviticus 11:44` Directly to Gentile Believers (`1 Pet 1:16`):** While the ceremonial food menu (`vv. 1–43`) passed away in Christ (`Acts 10:15`), the **moral foundation beneath it (`vv. 44–45`: reflecting God’s holy character after redemption!)** remains 100% eternal for every child of God!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "lev11_holiness_chain"
+        }
+      ]
+    },
+    {
+      "verse": 45,
+      "text": "For I am the Lord who brought you up out of the land of Egypt to be your God; and ye shall be holy, for I the Lord am holy.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "For I am the Lord who brought you up out of the land of Egypt to be your God; and ye shall be holy, for I the Lord am holy.",
+          "greek": "ὅτι ἐγώ εἰμι Κύριος ὁ ἀναγαγὼν ὑμᾶς ἐκ γῆς Αἰγύπτου εἶναι ὑμῶν Θεός· καὶ ἔσεσθε ἅγιοι, ὅτι ἅγιός εἰμι ἐγὼ Κύριος",
+          "tag": "Grace Precedes Law — Rescued First, Sanctified Second!",
+          "tip": "God NEVER said *“Make yourselves holy so I will rescue you from Egypt”* — He declared **`“I BROUGHT YOU OUT OF EGYPT ... THEREFORE be holy!”`** True obedience is always the grateful fruit of grace (`1 Pet 1:15–19`)!"
+        }
+      ]
+    },
+    {
+      "verse": 46,
+      "text": "This is the law concerning beasts and birds and every living creature moving in the water, and every living creature creeping on the earth;",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "to distinguish between the unclean and the clean; and between those that bring forth alive, such as should be eaten, and those that bring forth alive, such as should not be eaten.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Leviticus 11 (`47 vv`)** verse-for-verse — preserving the **exact Greek holiness imperative of `vv. 44–45` (`ἅγιοι ἔσεσθε, ὅτι ἅγιός εἰμι ἐγὼ Κύριος`)** that the Apostle Peter quotes **word-for-word in `1 Peter 1:16`**, right beside the ceremonial menu Jesus & Peter later reinterpret at Joppa (`Mark 7:19; Acts 10:9–16`)!",
+  "exhibits": [
+    {
+      "id": "lev11_holiness_chain",
+      "type": "table",
+      "title": "Leviticus 11 — Your Five-Scripture Holiness & Perfection Chain + Clean/Unclean Keys",
+      "subtitle": "Connecting `Job 9:20–22`, `Lev 11:44–45`, `Lev 19:2`, `Matt 5:48`, and `1 Pet 1:15–16` with Living Springs & Acts 10.",
+      "verses": [
+        3,
+        22,
+        36,
+        44,
+        45
+      ],
+      "columns": [
+        "Scripture / Theme",
+        "Key Textual Insight",
+        "Unified Gospel Resolution"
+      ],
+      "rows": [
+        [
+          "`Job 9:20–22` (Personal Note!)",
+          "*“If I say I am perfect, it shall prove me perverse”*",
+          "Honest humility: ZERO mortals attain sinless perfection by self-effort"
+        ],
+        [
+          "`Lev 11:44–45` & `19:2` (Personal Note!)",
+          "**“Be ye holy, for I am holy”** grounded in Exodus rescue (`v. 45`)",
+          "Redemption comes FIRST; God’s own holy character sets the eternal family pattern"
+        ],
+        [
+          "`Matt 5:48` & `1 Pet 1:15–16` (Personal Note!)",
+          "*“Be ye perfect”* (`whole/mature`) + **Verbatim `1 Pet 1:16`**",
+          "**`Heb 10:14`**: Christ’s blood perfects forever those being sanctified!"
+        ],
+        [
+          "Dietary Code & Living Springs (vv. 3, 22, 36)",
+          "Kosher locusts (`Matt 3:4`); springs undefiled by death (`v. 36`)",
+          "`Acts 10:9–16` (Jew/Gentile wall torn down); `Mark 1:41` (Christ’s Living Water!)"
+        ]
+      ]
+    }
+  ]
+}
