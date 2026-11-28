@@ -424,8 +424,9 @@
   // “; 17:7” / “, 13” right after a reference continues it with the same book (and chapter for a bare verse).
   // A bare 1–4 followed by a word is a numbered book (“, 2 Sam 7:12”), and “1,000” is a number — neither continues.
   const REF_CONTINUATION_RE = /^(\s*[;,]\s*)(?:(\d{1,3}):)?(\d{1,3})(?:\s*([-–—])\s*(\d{1,3}))?(?![\d:])(?!,\d)/;
-  // “v. 5” / “vv. 6–8” — a verse of the chapter being read (its own notes are written against its verses)
-  const LOCAL_VERSE_RE = /\b(vv?)\.\s?(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?(?![\d:])/g;
+  // “v. 5” / “vv. 6–8” — a verse of the chapter being read (its own notes are written against its verses).
+  // A colon right after is punctuation (“vv. 6–7: …”) unless a digit follows (“v. 3:16”).
+  const LOCAL_VERSE_RE = /\b(vv?)\.\s?(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?(?!\d|:\d)/g;
 
   function isBookNumberPrefix(match, rest) {
     return !match[2] && /^[1-4]$/.test(match[3]) && /^\s+[A-Za-z]/.test(rest);
