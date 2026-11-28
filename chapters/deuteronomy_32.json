@@ -61,7 +61,12 @@
           "note": "Here the medieval Masoretic Text smoothed 'sons of God' into 'children of Israel'—obscuring the cosmic geometry of Scripture. Both Qumran (4QDeut^j) and the ~200 BC LXX prove the original text described the Most High dividing the Babel nations according to the Divine Council while taking Jacob as His own inheritance (v. 9). Christ's Cross disarms those rebel powers (Col 2:15) to reclaim the nations.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
-          "exhibit_id": "deut32_witness_matrix"
+          "exhibit_id": "deut32_witness_matrix",
+          "dss_witness": {
+            "scroll": "4QDeutʲ (Cave 4 Deuteronomy)",
+            "date": "Cave 4 · ~50 BC",
+            "text": "Preserves **`לְמִסְפַּר בְּנֵי אֱלוֹהִים`** (*“according to the number of the **sons of God**”*)—confirming the older pre-MT Hebrew Vorlage behind **Rahlfs LXX (`ἀγγέλων θεοῦ`, “angels of God”)** over medieval MT's *“sons of Israel”*!"
+          }
         }
       ],
       "glosses": [

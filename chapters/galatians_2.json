@@ -127,7 +127,21 @@
           "note": "Notice Paul’s phrase **`πίστις Ἰησοῦ Χριστοῦ`**: whether read as **our faith IN Christ** (explicitly clarified in the middle clause: *“even we have believed in Christ Jesus!”*) or also echoing **Christ’s own faithful covenant obedience** (`Rom 5:19`), both point 100% away from human self-merit to **Jesus alone**!",
           "confidence": "locked",
           "anchor": "legal_covenant",
-          "exhibit_id": "gal2_crucified"
+          "exhibit_id": "gal2_crucified",
+          "dss_witness": {
+            "scroll": "4QMMT (4Q394–399)",
+            "date": "Cave 4 · ~150 BC",
+            "text": "The **only** pre-Pauline Hebrew text containing the literal phrase **מַעֲשֵׂי הַתּוֹרָה** (*ma'ase ha-Torah* = Greek `ἔργα νόμου`, **“works of the law”**)! At Qumran, *works of the law* meant purity and food-separation boundary rules separating insiders from outsiders—directly explaining Paul's confrontation at Antioch right before v. 16 (Galatians 2:11–14) and Romans 3:20, 28!"
+          }
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "works of the law",
+          "hebrew": "מַעֲשֵׂי הַתּוֹרָה (4QMMT C 27 — Qumran Cave 4!)",
+          "greek": "ἐξ ἔργων νόμου (SBLGNT Gal 2:16)",
+          "tag": "4QMMT Exact Hebrew",
+          "tip": "For 2,000 years this exact phrase never appeared in the Hebrew Old Testament—until **4QMMT** (*Miqsat Ma'ase ha-Torah*, Cave 4) revealed **`מַעֲשֵׂי הַתּוֹרָה`** (*works of the law*), used for boundary-marker halakha separating Qumran insiders from other Jews! Paul insists no human—Jew or Gentile—is declared righteous by boundary deeds, only through faith in Christ!"
         }
       ]
     },
@@ -209,6 +223,37 @@
           "Crucified With Christ (vv. 20–21)",
           "Χριστῷ συνεσταύρωμαι · Isa 53:12 · δωρεάν",
           "Christ lives in the believer; adding Law-merit declares Christ died for nothing"
+        ]
+      ]
+    },
+    {
+      "id": "dss_4qmmt_works",
+      "type": "table",
+      "title": "Dead Sea Scroll 4QMMT & Paul's 'Works of the Law' (Galatians 2:16; Romans 3:20)",
+      "subtitle": "How Qumran Cave 4 unlocked the exact pre-Pauline Hebrew phrase behind Greek erga nomou",
+      "verses": [
+        16
+      ],
+      "columns": [
+        "Witness",
+        "Exact Original Text",
+        "Why It Unlocks Galatians & Romans"
+      ],
+      "rows": [
+        [
+          "Qumran **4QMMT** (4Q398 frg. 14–17 ii 3 · ~150 BC)",
+          "`מִקְצָת מַעֲשֵׂי הַתּוֹרָה` (*some of the works of the Torah*) — claimed to be *“reckoned to you as righteousness”* (echoing Genesis 15:6 & Psalm 106:31!).",
+          "Proves *works of the law* was a real 1st-century Jewish sectarian phrase defining covenant boundary markers (table fellowship, purity, calendar) separating *us* from *them*."
+        ],
+        [
+          "SBLGNT **Galatians 2:16**",
+          "`οὐ δικαιοῦται ἄνθρωπος ἐξ ἔργων νόμου ἐὰν μὴ διὰ πίστεως Ἰησοῦ Χριστοῦ`",
+          "Right after Peter withdrew from Gentile meals (vv. 11–14), Paul flips 4QMMT upside down: **not** boundary works, only faith in Messiah justifies!"
+        ],
+        [
+          "SBLGNT **Romans 3:20, 28**",
+          "`ἐξ ἔργων νόμου οὐ δικαιωθήσεται πᾶσα σὰρξ ἐνώπιον αὐτοῦ` (echoing Psalm 143:2).",
+          "Broadens the verdict to all humanity: the Torah diagnoses sin; only Christ's blood reconciles Jew and Gentile alike."
         ]
       ]
     }

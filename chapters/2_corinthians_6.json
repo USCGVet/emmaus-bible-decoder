@@ -116,7 +116,24 @@
     {
       "verse": 15,
       "text": "And what concord hath Christ with Belial? or what part hath he that believeth with an infidel?",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "And what concord hath Christ with Belial? or what part hath he that believeth with an infidel?",
+          "type": "second_temple",
+          "preview": "QUMRAN VOCABULARY CLUSTER IN 2 COR 6:14–16 -> 'Light vs. Darkness', 'Beliar' (only time in the NT!), and 'Living Temple' straight from 1QS & 1QM!",
+          "hebrew": "בְּנֵי אוֹר / בְּנֵי חוֹשֶׁךְ · בְּלִיַּעַל (1QS & 1QM — “Sons of Light / Sons of Darkness · Beliar”)",
+          "lxx_greek": "τίς δὲ συμφώνησις Χριστοῦ πρὸς Βελιάρ (SBLGNT 2 Cor 6:15 — “What harmony has Christ with Beliar?”)",
+          "nt_key": "John 1:5; John 12:36; 1 Thessalonians 5:5; Ephesians 5:8; 1 Corinthians 3:16",
+          "note": "Notice that **2 Corinthians 6:15** is the **ONLY verse in the entire New Testament** that calls Satan **Beliar (`Βελιάρ`)**—paired immediately with *righteousness vs. lawlessness*, *light vs. darkness* (v. 14), and *the community as God's living Temple* (v. 16)! All four motifs sit side by side in Qumran's **Community Rule (`1QS`)** and **War Scroll (`1QM`)**, showing Paul drawing on recognizable Second Temple spiritual-warfare language while replacing Qumran's cloistered desert monastery with Christ's Spirit-filled church!",
+          "confidence": "locked",
+          "dss_witness": {
+            "scroll": "1QS (Community Rule) & 1QM (War Scroll)",
+            "date": "Cave 1 · ~100 BC",
+            "text": "Every single phrase in **2 Corinthians 6:14–16** rings with Qumran's signature vocabulary: **Light vs. Darkness** (`בְּנֵי אוֹר / בְּנֵי חוֹשֶׁךְ`, 1QS iii 13–iv 26), **Beliar** (`בְּלִיַּעַל`, the Scrolls' #1 name for Satan—used nowhere else in the entire New Testament!), and the community itself as the **living Temple of God** (1QS viii 5–9)!"
+          },
+          "exhibit_id": "dss_1qs_light_beliar"
+        }
+      ],
       "glosses": [
         {
           "phrase": "And what concord hath Christ with Belial?",
@@ -192,6 +209,39 @@
           "v. 18 ('Sons & daughters')",
           "2 Samuel 7:14 + Isaiah 43:6",
           "David’s royal sonship widened to ALL believing men & women in Christ!"
+        ]
+      ]
+    },
+    {
+      "id": "dss_1qs_light_beliar",
+      "type": "table",
+      "title": "Dead Sea Scrolls 1QS (Community Rule) & 1QM (War Scroll) in 2 Corinthians 6:14–16 & John 1",
+      "subtitle": "Why Paul's only use of 'Beliar' appears right next to Light vs. Darkness and the Living Temple",
+      "verses": [
+        14,
+        15,
+        16
+      ],
+      "columns": [
+        "Qumran Motif (1QS / 1QM)",
+        "Exact Hebrew Term",
+        "New Testament Appearance"
+      ],
+      "rows": [
+        [
+          "Sons of Light vs. Sons of Darkness",
+          "`בְּנֵי אוֹר` vs. `בְּנֵי חוֹשֶׁךְ` (1QS iii 13; 1QM i 1)",
+          "**2 Corinthians 6:14**, **John 1:5**, **John 12:36** (*sons of light*), **1 Thessalonians 5:5**."
+        ],
+        [
+          "**Beliar** (Satan's chief name at Qumran)",
+          "`בְּלִיַּעַל` (*Belial / Beliar*, 1QS i 18; 1QM i 1)",
+          "**2 Corinthians 6:15** (the *only* occurrence in the entire NT!) & **Testaments of the Twelve Patriarchs 3:131**."
+        ],
+        [
+          "Community as a Living Temple",
+          "`בֵּית קֹדֶשׁ לְיִשְׂרָאֵל` (*house of holiness*, 1QS viii 5)",
+          "**2 Corinthians 6:16** (*“we are the temple of the living God”*) & **1 Peter 2:5**."
         ]
       ]
     }

@@ -142,7 +142,32 @@
     {
       "verse": 20,
       "text": "Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "by the deeds of the law there shall no flesh be justified in his sight",
+          "type": "second_temple",
+          "preview": "4QMMT DEAD SEA SCROLL LOCK -> Paul directly answers Qumran's 'works of the law' (מַעֲשֵׂי הַתּוֹרָה) with Psalm 143:2!",
+          "hebrew": "מַעֲשֵׂי הַתּוֹרָה · כִּי לֹא־יִצְדַּק לְפָנֶיךָ כָל־חָי (4QMMT & Ps 143:2 — “works of the Torah · no living person is righteous before You”)",
+          "lxx_greek": "διότι ἐξ ἔργων νόμου οὐ δικαιωθήσεται πᾶσα σὰρξ ἐνώπιον αὐτοῦ (SBLGNT Rom 3:20 — “because by works of law no flesh will be justified before Him”)",
+          "nt_key": "Psalm 143:2; Galatians 2:16; Romans 3:28; Romans 4:3",
+          "note": "Notice how **4QMMT** (Cave 4, ~150 BC) promised that keeping specific *works of the Torah* (`מַעֲשֵׂי הַתּוֹרָה`) would be *“reckoned to you as righteousness.”* Paul confronts that exact Second Temple assumption head-on in **Romans 3:20, 28** and **Galatians 2:16**: no checklist of law-deeds justifies any mortal—only trusting in Christ the true Mercy Seat (`ἱλαστήριον`, Romans 3:25)!",
+          "confidence": "locked",
+          "dss_witness": {
+            "scroll": "4QMMT (4Q394–399)",
+            "date": "Cave 4 · ~150 BC",
+            "text": "Directly counters Qumran's **4QMMT**, which wrote that observing **מַעֲשֵׂי הַתּוֹרָה** (*“works of the law”*) would be *“reckoned to you as righteousness.”* Paul replies in Romans 3:20 & Galatians 2:16 using Psalm 143:2: by `ἔργα νόμου` *no flesh shall be justified*!"
+          }
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "deeds of the law",
+          "hebrew": "מַעֲשֵׂי הַתּוֹרָה (4QMMT Cave 4)",
+          "greek": "ἐξ ἔργων νόμου",
+          "tag": "4QMMT DSS Link",
+          "tip": "Exact Hebrew counterpart **`מַעֲשֵׂי הַתּוֹרָה`** (*works of the Torah*) was discovered in Dead Sea Scroll **4QMMT**! See also the full 4QMMT Study Exhibit on **Galatians 2:16**."
+        }
+      ]
     },
     {
       "verse": 21,

@@ -161,7 +161,12 @@
           "note": "What an extraordinary triumph of textual witnesses! Notice the three-fold convergence: (1) LXX (c. 200 BC) renders ὤρυξαν (“they dug/pierced”), (2) the Dead Sea Scroll from Nahal Hever (5/6HevPs, 1st century AD) preserves the verb כארו (*ka’aru*, “they pierced”) with a waw instead of a yod, and (3) two verses later in v. 18, John 19:24 quotes LXX Psalm 21:19 verbatim (“They parted my raiment among them, and for my vesture they did cast lots”)!",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
-          "exhibit_id": "psa22_calvary_matrix"
+          "exhibit_id": "psa22_calvary_matrix",
+          "dss_witness": {
+            "scroll": "5/6ḤevPs (Nahal Hever Psalms)",
+            "date": "Judean Desert · 1st c. AD",
+            "text": "Reads the verb **`כארו`** (*“they pierced/dug”* my hands and feet)—directly matching pre-Christian **LXX `ὤρυξαν`** against late medieval MT's `כָּאֲרִי` (*“like a lion”*)!"
+          }
         }
       ],
       "lxx_verse": 17,

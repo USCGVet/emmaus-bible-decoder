@@ -53,7 +53,23 @@
     {
       "verse": 5,
       "text": "For unto which of the angels said he at any time, Thou art my Son, this day have I begotten thee? And again, I will be to him a Father, and he shall be to me a Son?",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Thou art my Son, this day have I begotten thee? And again, I will be to him a Father, and he shall be to me a Son?",
+          "type": "second_temple",
+          "preview": "4Q174 QUMRAN MESSIANIC CHAIN -> Hebrews 1:5 links Psalm 2:7 + 2 Samuel 7:14 in the exact pattern of Dead Sea Scroll 4Q174!",
+          "hebrew": "אֲנִי אֶהְיֶה־לּוֹ לְאָב וְהוּא יִהְיֶה־לִּי לְבֵן (2 Sam 7:14 — “I will be to him a father, and he shall be to me a son”)",
+          "lxx_greek": "υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε· καὶ πάλιν· ἐγὼ ἔσομαι αὐτῷ εἰς πατέρα, καὶ αὐτὸς ἔσται μοι εἰς υἱόν (SBLGNT Heb 1:5 — “You are My Son, today I have begotten You; and again, I will be to Him a Father, and He shall be to Me a Son”)",
+          "nt_key": "Psalm 2:7; 2 Samuel 7:14; Acts 13:33; Hebrews 5:5",
+          "note": "Notice that **4Q174** (*Florilegium*, Qumran Cave 4) ALREADY read **2 Samuel 7:14** alongside **Psalm 2** as referring not merely to Solomon, but to the coming **Branch of David (Messiah)**—proving the author of Hebrews was arguing straight out of recognized 1st-century Jewish Messianic exegesis!",
+          "confidence": "locked",
+          "dss_witness": {
+            "scroll": "4Q174 (Florilegium)",
+            "date": "Cave 4 · ~50 BC",
+            "text": "Hebrews 1:5 chains **Psalm 2:7** directly with **2 Samuel 7:14** (*“I will be to Him a Father, and He shall be to Me a Son”*)—mirroring Qumran's **4Q174** (Florilegium), which already paired 2 Samuel 7:14 with Psalm 2 as a pre-Christian Messianic proof-text chain!"
+          }
+        }
+      ]
     },
     {
       "verse": 6,

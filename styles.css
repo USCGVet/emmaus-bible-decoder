@@ -57,6 +57,10 @@
   --accent-emerald-bg: rgba(68, 212, 157, 0.11);
   --accent-emerald-glow: rgba(68, 212, 157, 0.26);
 
+  --accent-dss: #e29354;
+  --accent-dss-bg: rgba(226, 147, 84, 0.13);
+  --accent-dss-glow: rgba(226, 147, 84, 0.28);
+
   /* Personal Bible Gateway 4-Color Highlight Code */
   --bg-hl-red: #f06e6e;
   --bg-hl-red-bg: rgba(240, 110, 110, 0.16);
@@ -103,6 +107,10 @@
 
   --accent-emerald: #147c58;
   --accent-emerald-bg: rgba(20, 124, 88, 0.10);
+
+  --accent-dss: #a84e14;
+  --accent-dss-bg: rgba(168, 78, 20, 0.10);
+  --accent-dss-glow: rgba(168, 78, 20, 0.24);
 
   /* Personal Bible Gateway 4-Color Highlight Code (Parchment) */
   --bg-hl-red: #b82d2d;
@@ -871,6 +879,128 @@ body.has-trail {
 
 .st-witness-banner strong {
   color: var(--accent-purple);
+}
+
+.dss-witness-banner {
+  margin: 4px 0 14px;
+  padding: 10px 13px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(226, 147, 84, 0.36);
+  border-left: 3px solid var(--accent-dss);
+  background: var(--accent-dss-bg);
+  font-size: calc(13px * var(--text-scale));
+  line-height: 1.52;
+  color: var(--ink-secondary);
+}
+
+.dss-witness-banner strong {
+  color: var(--accent-dss);
+}
+
+.lens-btn.is-dss-tab {
+  color: var(--accent-dss);
+}
+
+.lens-btn.is-dss-tab.active {
+  background: var(--accent-dss-bg);
+  color: var(--accent-dss);
+  border-color: rgba(226, 147, 84, 0.45);
+}
+
+.dss-vault-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(290px * var(--text-scale))), 1fr));
+  gap: 11px;
+  margin-bottom: 18px;
+}
+
+.dss-vault-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 12px 13px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(226, 147, 84, 0.28);
+  border-left: 3px solid var(--accent-dss);
+  background: var(--bg-elevated);
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.dss-vault-card:hover {
+  border-color: rgba(226, 147, 84, 0.62);
+  transform: translateY(-1px);
+}
+
+.dss-vault-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dss-siglum-badge {
+  font-family: var(--font-mono);
+  font-size: calc(11.5px * var(--text-scale));
+  font-weight: 700;
+  color: var(--accent-dss);
+  background: var(--accent-dss-bg);
+  border: 1px solid rgba(226, 147, 84, 0.38);
+  border-radius: 5px;
+  padding: 2px 7px;
+}
+
+.dss-date-tag {
+  font-family: var(--font-mono);
+  font-size: calc(10px * var(--text-scale));
+  color: var(--ink-muted);
+}
+
+.dss-vault-title {
+  font-family: var(--font-display);
+  font-size: calc(17px * var(--text-scale));
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.25;
+}
+
+.dss-vault-script {
+  font-family: var(--font-hebrew);
+  font-size: calc(14px * var(--text-scale));
+  color: var(--accent-gold);
+  line-height: 1.4;
+}
+
+.dss-vault-summary {
+  font-size: calc(12.5px * var(--text-scale));
+  line-height: 1.48;
+  color: var(--ink-secondary);
+}
+
+.dss-jump-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.dss-jump-chip {
+  font-family: var(--font-mono);
+  font-size: calc(11px * var(--text-scale));
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(226, 147, 84, 0.44);
+  background: var(--accent-dss-bg);
+  color: var(--accent-dss);
+  cursor: pointer;
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.dss-jump-chip:hover {
+  background: rgba(226, 147, 84, 0.24);
+  transform: translateY(-1px);
 }
 
 .lens-btn.is-st-tab {
@@ -2605,6 +2735,39 @@ body.desktop-drawer-collapsed .drawer-pull-tab {
 .pipe-node.node-hebrew { border-left: 3px solid var(--ink-muted); }
 .pipe-node.node-lxx { border-left: 3px solid var(--accent-gold); }
 .pipe-node.node-2t { border-left: 3px solid var(--accent-purple); background: color-mix(in srgb, var(--accent-purple-bg) 45%, var(--bg-canvas)); }
+.pipe-node.node-dss { border-left: 3px solid var(--accent-dss); background: color-mix(in srgb, var(--accent-dss-bg) 52%, var(--bg-canvas)); }
+.pipe-dss-text {
+  font-size: calc(13px * var(--text-scale));
+  line-height: 1.55;
+  color: var(--ink-primary);
+  margin-top: 4px;
+}
+.dss-mini-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: calc(10px * var(--text-scale));
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(226, 147, 84, 0.42);
+  background: var(--accent-dss-bg);
+  color: var(--accent-dss);
+}
+.tooltip-dss-line {
+  margin-top: 8px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  border-left: 2.5px solid var(--accent-dss);
+  background: rgba(226, 147, 84, 0.11);
+  font-size: calc(12.2px * var(--text-scale));
+  line-height: 1.48;
+  color: #f3dfd0;
+}
+.tooltip-dss-line strong {
+  color: var(--accent-dss);
+}
 .pipe-node.node-nt { border-left: 3px solid var(--accent-emerald); }
 
 .pipe-label {

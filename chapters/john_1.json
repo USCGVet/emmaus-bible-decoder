@@ -58,7 +58,24 @@
     {
       "verse": 5,
       "text": "And the light shineth in darkness; and the darkness comprehended it not.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "And the light shineth in darkness; and the darkness comprehended it not.",
+          "type": "second_temple",
+          "preview": "1QS COMMUNITY RULE LOCK -> Proves John's 'Light vs. Darkness' theology is rooted in 1st-century Jewish Scripture & Qumran, NOT late Greek Gnosticism!",
+          "hebrew": "בְּנֵי אוֹר / בְּנֵי חוֹשֶׁךְ (1QS iii 13 — “Sons of Light / Sons of Darkness”)",
+          "lxx_greek": "καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν (SBLGNT John 1:5 — “and the light shines in the darkness, and the darkness has not overcome/grasped it”)",
+          "nt_key": "Genesis 1:3–4; Isaiah 9:2; John 8:12; John 12:36; 2 Corinthians 6:14; 1 John 1:5",
+          "note": "The discovery of the **Dead Sea Scrolls (`1QS` Community Rule)** revolutionized Johannine scholarship! Far from being a late 2nd-century Hellenistic invention, John's vivid contrast of **Light vs. Darkness**, **Truth vs. Falsehood**, and **walking in the light** (1 John 1:7) matches 1st-century Judean Jewish vocabulary—with one massive Gospel upgrade: at Qumran, Light was an abstract spiritual realm; in **John 1:4–9**, the **Light is a Person**, the incarnate Word!",
+          "confidence": "locked",
+          "dss_witness": {
+            "scroll": "1QS (Community Rule · Col. iii 13–iv 26)",
+            "date": "Cave 1 · ~100 BC",
+            "text": "Scholars once claimed John's **Light vs. Darkness** and **Spirit of Truth vs. Spirit of Deceit** language came from late Greek Gnosticism—until Qumran's **Community Rule (`1QS` iii–iv)** proved those exact antitheses were thoroughly **First-Century Palestinian Jewish** decades before John's Gospel!"
+          },
+          "exhibit_id": "dss_john1_light"
+        }
+      ]
     },
     {
       "verse": 6,
@@ -351,5 +368,38 @@
       ]
     }
   ],
-  "lxx_structural_note": "NT Theological Cornerstone: John 1 re-opens Genesis 1:1 verbatim via the Septuagint (Ἐν ἀρχῇ), decodes the Incarnation as God ‘tabernacling’ (ἐσκήνωσεν) among humanity (v. 14), identifies Christ as Deuteronomy 18’s Prophet (v. 21) and the Passover/Isaiah 53 Lamb (v. 29), and lifts LXX Genesis 28:12 (Jacob’s Ladder) verbatim in v. 51."
+  "lxx_structural_note": "NT Theological Cornerstone: John 1 re-opens Genesis 1:1 verbatim via the Septuagint (Ἐν ἀρχῇ), decodes the Incarnation as God ‘tabernacling’ (ἐσκήνωσεν) among humanity (v. 14), identifies Christ as Deuteronomy 18’s Prophet (v. 21) and the Passover/Isaiah 53 Lamb (v. 29), and lifts LXX Genesis 28:12 (Jacob’s Ladder) verbatim in v. 51.",
+  "exhibits": [
+    {
+      "id": "dss_john1_light",
+      "type": "table",
+      "title": "Dead Sea Scroll 1QS & the Gospel of John: Palestinian Jewish Roots of Light vs. Darkness",
+      "subtitle": "How Qumran Cave 1 overturned 19th-century claims that John's Gospel was late Greek Gnosticism",
+      "verses": [
+        5
+      ],
+      "columns": [
+        "Johannine Phrase",
+        "Dead Sea Scroll 1QS (~100 BC)",
+        "How John Transforms It"
+      ],
+      "rows": [
+        [
+          "Light vs. Darkness (John 1:5; 8:12)",
+          "1QS iii 19–21: *Prince of Lights* vs. *Angel of Darkness*.",
+          "In John, Light is not an angel or cosmic force—it is **Jesus the Creator-Word** (`John 1:1–4`)."
+        ],
+        [
+          "Sons of Light (John 12:36)",
+          "1QS i 9; iii 13: `בְּנֵי אוֹר` (*Sons of Light*).",
+          "Qumran restricted *Sons of Light* to desert initiates; Jesus opens it to *“all who received Him”* (`John 1:12`)."
+        ],
+        [
+          "Spirit of Truth (John 14:17; 1 John 4:6)",
+          "1QS iii 18–19: `רוּחַ אֱמֶת` (*Spirit of Truth*) vs. `רוּחַ עָוֶל` (*Spirit of Deceit*).",
+          "John identifies the Spirit of Truth directly as the indwelling **Holy Spirit (Paraclete)** sent by Christ."
+        ]
+      ]
+    }
+  ]
 }

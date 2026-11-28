@@ -44,7 +44,21 @@
           "note": "Notice the breathtaking **Dead Sea Scrolls `4Q521`** corroboration! Decades BEFORE Jesus walked Galilee, Qumran Jews copied `4Q521` listing the exact signs of God’s Messiah: **“healing the wounded, raising the dead, preaching good news to the poor”**! Jesus wasn’t inventing new criteria — He was checking off every prophetic box in front of John’s own disciples!",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
-          "exhibit_id": "matt11_malachi_rest"
+          "exhibit_id": "matt11_malachi_rest",
+          "dss_witness": {
+            "scroll": "4Q521 (Messianic Apocalypse)",
+            "date": "Cave 4 · ~100 BC",
+            "text": "Isaiah 61:1 NEVER mentions raising the dead—yet **4Q521** (frg. 2 ii 8–12) fuses Psalm 146:7–8 with Isaiah 61:1 in the EXACT sequence Jesus sends back to imprisoned John the Baptist: **opening blind eyes, lifting the bowed, healing the wounded, reviving the dead (`וּמֵתִים יְחַיֶּה`), and preaching good news to the poor (`עֲנָוִים יְבַשֵּׂר`)**!"
+          }
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the dead are raised up, and the poor have the gospel preached to them",
+          "hebrew": "וּמֵתִים יְחַיֶּה עֲנָוִים יְבַשֵּׂר (4Q521 frg. 2 ii 12!)",
+          "greek": "νεκροὶ ἐγείρονται καὶ πτωχοὶ εὐαγγελίζονται",
+          "tag": "4Q521 Coded Reply",
+          "tip": "Why did Jesus pair *raising the dead* right next to *preaching good news to the poor* when Isaiah 61:1 doesn't mention raising the dead? Because **Dead Sea Scroll 4Q521** literally lists **`וּמֵתִים יְחַיֶּה עֲנָוִים יְבַשֵּׂר`** (*“He will revive the dead, He will bring good news to the poor”*) as the unmistakable signature of God's Messiah—answering John in the exact desert Scripture-code he knew!"
         }
       ]
     },
@@ -268,6 +282,38 @@
           "vv. 27–30 (Easy Yoke)",
           "Exodus 33:14 & Jeremiah 6:16 ('rest for your souls')",
           "The Sovereign Son offers gentle Sabbath rest to every weary sinner"
+        ]
+      ]
+    },
+    {
+      "id": "dss_4q521_john",
+      "type": "table",
+      "title": "Dead Sea Scroll 4Q521 & Jesus' Coded Answer to John the Baptist (Matt 11:5; Luke 7:22)",
+      "subtitle": "Why Jesus added 'the dead are raised' right before 'the poor hear good news' — matching Cave 4's Messianic Apocalypse",
+      "verses": [
+        4,
+        5
+      ],
+      "columns": [
+        "Messianic Sign",
+        "Old Testament Texts",
+        "Dead Sea Scroll 4Q521 (~100 BC) & Matthew 11:5"
+      ],
+      "rows": [
+        [
+          "Blind receive sight",
+          "Isaiah 35:5; Psalm 146:8",
+          "**4Q521** line 8 (*“opening the eyes of the blind”*) -> **Matthew 11:5** (*“the blind receive their sight”*)."
+        ],
+        [
+          "Dead are raised (`מֵתִים יְחַיֶּה`)",
+          "*Not in Isaiah 35 or Isaiah 61!*",
+          "**4Q521** line 12 explicitly adds: ***“He will heal the wounded and revive the dead”***—right before preaching to the poor!"
+        ],
+        [
+          "Good news to the poor (`עֲנָוִים יְבַשֵּׂר`)",
+          "Isaiah 61:1",
+          "**4Q521** line 12 immediately concludes: ***“and to the poor He will proclaim good news!”***—the exact final climax of Matthew 11:5 & Luke 7:22!"
         ]
       ]
     }

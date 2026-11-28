@@ -32,7 +32,22 @@
           "hebrew": "גָּלְיָת שְׁמוֹ מִגַּת גָּבְהוֹ שֵׁשׁ אַמּוֹת וָזָרֶת [4QSam^a reads ‘four cubits and a span’!] — Golyat shemo mi-Gat govho shesh ammot va-zaret (“Goliath by name, from Gath, his height six cubits and a span”)",
           "lxx_greek": "Γολιὰθ ὄνομα αὐτῷ ἐκ Γὲθ, ὕψος αὐτοῦ τεσσάρων πηχῶν καὶ σπιθαμῆς — Goliath onoma autō ek Geth, hypsos autou tessarōn pēchōn kai spithamēs (“Goliath by name out of Gath, his height four cubits and a span”)",
           "nt_anchor": "Josh 11:22; 2 Sam 21:19–22; 1 Chr 20:5",
-          "plain_english": "A blockbuster MT ⇄ LXX ⇄ Qumran discovery! Joshua 11:22 specifically recorded that surviving Anakim giants remained ONLY in Gaza, Ashdod, and GATH—and sure enough, Goliath hails from Gath (where excavations at Tell es-Safi even unearthed a 10th-century BC pottery sherd inscribed with the cognate Philistine names ALWT/WLT!). Even more fascinating: standard Hebrew MT gives Goliath’s height as ‘six cubits and a span’ (~9 ft 9 in), whereas Brenton’s Septuagint, Dead Sea Scroll 4QSam^a, AND Josephus (Ant. 6.9.1) all read ‘four cubits and a span’ (~6 ft 9 in—towering well over a foot and a half above Iron Age soldiers who averaged 5 ft 3 in!). Both ancient witnesses testify to a terrifying real giant."
+          "plain_english": "A blockbuster MT ⇄ LXX ⇄ Qumran discovery! Joshua 11:22 specifically recorded that surviving Anakim giants remained ONLY in Gaza, Ashdod, and GATH—and sure enough, Goliath hails from Gath (where excavations at Tell es-Safi even unearthed a 10th-century BC pottery sherd inscribed with the cognate Philistine names ALWT/WLT!). Even more fascinating: standard Hebrew MT gives Goliath’s height as ‘six cubits and a span’ (~9 ft 9 in), whereas Brenton’s Septuagint, Dead Sea Scroll 4QSam^a, AND Josephus (Ant. 6.9.1) all read ‘four cubits and a span’ (~6 ft 9 in—towering well over a foot and a half above Iron Age soldiers who averaged 5 ft 3 in!). Both ancient witnesses testify to a terrifying real giant.",
+          "dss_witness": {
+            "scroll": "4QSamᵃ (Cave 4 Samuel)",
+            "date": "Cave 4 · ~50 BC",
+            "text": "Reads Goliath's height as **אַרְבַּע אַמּוֹת וָזָרֶת** (*“four cubits and a span”* ≈ 6 ft 9 in) — matching **Brenton's Septuagint (`τεσσάρων πήχεων καὶ σπιθαμῆς`)** and **Josephus** against the medieval MT's *“six cubits and a span”* (`שֵׁשׁ אַמּוֹת וָזָרֶת`, ≈ 9 ft 9 in), proving the LXX was faithfully translating an older Hebrew manuscript!"
+          },
+          "exhibit_id": "dss_4qsama_goliath"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "four cubits and a span",
+          "hebrew": "4QSamᵃ: אַרְבַּע אַמּוֹת וָזָרֶת (4 cubits + span ≈ 6'9\") · MT: שֵׁשׁ (6 cubits ≈ 9'9\")",
+          "greek": "τεσσάρων πήχεων καὶ σπιθαμῆς (LXX 1 Kgdms 17:4)",
+          "tag": "4QSamᵃ + LXX Match",
+          "tip": "Dead Sea Scroll **4QSamᵃ** agrees directly with **Brenton's Septuagint** and **Josephus** (*4 cubits and a span*, ~6'9\" — still towering nearly 18 inches over the average ~5'3\" Iron Age Israelite soldier!), proving the LXX didn't shrink Goliath—it translated an older Hebrew text!"
         }
       ]
     },
@@ -343,6 +358,37 @@
     {
       "title": "Why Brenton’s Septuagint of 1 Samuel 17–18 Looks Different From KJV/MT",
       "body": "Look closely at Brenton’s brackets in vv. 12–31 and the missing verse numbers (vv. 41, 50, 55–58, and 18:1–5, 9–11, 17–19, 30): the oldest Greek Codex Vaticanus preserves a tight, unified edition of 1 Samuel 17–18 that is ~45% shorter than the Masoretic Hebrew! (Brenton printed vv. 12–31 in brackets from Codex Alexandrinus to help readers compare.) Remarkably, the shorter LXX eliminates the famous puzzle of why Saul didn’t seem to know who David was in MT 17:55–58 even though David had already played the harp in Saul’s palace in chapter 16—showing how two authentic early Hebrew editions circulated in antiquity before the fuller MT edition became standard."
+    },
+    {
+      "id": "dss_4qsama_goliath",
+      "type": "table",
+      "title": "Goliath's Height: Tri-Witness Audit (4QSam-a + LXX vs. Masoretic Text)",
+      "subtitle": "How Qumran Cave 4 vindicated the Septuagint's older Hebrew source in 1 Samuel 17:4",
+      "verses": [
+        4
+      ],
+      "columns": [
+        "Witness",
+        "Height Reading",
+        "Historical & Textual Note"
+      ],
+      "rows": [
+        [
+          "**4QSamᵃ** (Qumran · ~50 BC)",
+          "`אַרְבַּע אַמּוֹת וָזָרֶת` — **4 cubits and a span** (~6 ft 9 in / 2.06 m).",
+          "Oldest surviving Hebrew witness to 1 Samuel 17:4!"
+        ],
+        [
+          "**Septuagint LXX** & **Josephus** (*Ant.* 6.171)",
+          "`τεσσάρων πήχεων καὶ σπιθαμῆς` — **4 cubits and a span** (~6 ft 9 in).",
+          "Matches 4QSamᵃ verbatim—massive compared to an average ~5'3\" ancient Near Eastern man."
+        ],
+        [
+          "Masoretic Text (**WLC MT**)",
+          "`שֵׁשׁ אַמּוֹת וָזָרֶת` — **6 cubits and a span** (~9 ft 9 in / 2.97 m).",
+          "Likely arose from accidental assimilation to the *six hundred* shekels of iron in v. 7 or *six* fingers/toes in 2 Samuel 21:20."
+        ]
+      ]
     }
   ]
 }

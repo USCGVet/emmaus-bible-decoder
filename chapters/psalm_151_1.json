@@ -23,7 +23,12 @@
           "nt_key": "1 Samuel 16:11–13; 1 Samuel 17:40–51; John 10:11; 1 Corinthians 1:27",
           "note": "Included at the close of the Greek Septuagint Psalter with the honest heading *“outside the number [of 150],”* **Psalm 151** celebrates God choosing the overlooked youngest shepherd-boy (**1 Samuel 16:7–13**) over his tall brothers—echoing **1 Corinthians 1:27** (*“God chose what is weak in the world to shame the strong”*) and the **Good Shepherd** motif (**John 10:11**).",
           "confidence": "locked",
-          "exhibit_id": "ps151_qumran_david"
+          "exhibit_id": "ps151_qumran_david",
+          "dss_witness": {
+            "scroll": "11QPsᵃ (11Q5 · Col. xxviii)",
+            "date": "Cave 11 · ~50 AD",
+            "text": "Rediscovered **Psalm 151 in original Hebrew** (`קטן הייתי מאחי וצעיר מבני אבי`) after 2,000 years of surviving only in Greek Septuagint manuscripts—split into two Hebrew poems (151A on David's shepherd-anointing, 151B on Goliath)!"
+          }
         }
       ],
       "glosses": [

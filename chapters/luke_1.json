@@ -205,7 +205,22 @@
           "nt_key": "Luke 1:35; 2 Samuel 7:12-16; Daniel 7:14; Psalm 2:7",
           "note": "ONE OF THE MOST ELECTRIFYING DEAD SEA SCROLLS PARALLELS TO THE NEW TESTAMENT! Aramaic fragment 4Q246 from Qumran Cave 4 (dated ~25 BC — just two decades before Gabriel visited Nazareth!) describes a coming royal figure using the EXACT sequence of phrases found in Luke 1:32–35: 'He will be called GREAT ... He will be called SON OF GOD, and they will call him SON OF THE MOST HIGH ... His kingdom will be an everlasting kingdom, and all his paths in truth!' Critics once claimed 'Son of God' was a late pagan Greek invention — Qumran 4Q246 proves it was 100% authentic pre-Christian Jewish messianic language rooted in 2 Samuel 7:14 and Daniel 7:14!",
           "confidence": "locked",
-          "anchor": "lxx_bridge"
+          "anchor": "lxx_bridge",
+          "dss_witness": {
+            "scroll": "4Q246 (Aramaic Apocryphon of Daniel)",
+            "date": "Cave 4 · ~25 BC",
+            "text": "Pre-Christian Aramaic Qumran scroll proclaiming of a coming royal figure: **בְּרֵהּ דִּי אֵל יִתְאֲמַר וּבַר עֶלְיוֹן יִקְרוֹנֵהּ** (*“He shall be called **Son of God**, and they shall call him **Son of the Most High**”*) and *“His kingdom shall be an eternal kingdom”*—matching Gabriel's exact words to Mary in **Luke 1:32–35**!"
+          },
+          "exhibit_id": "dss_4q246_son_of_god"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Son of the Highest",
+          "hebrew": "בַּר עֶלְיוֹן / בְּרֵהּ דִּי אֵל (4Q246 Col. ii 1 · Aramaic!)",
+          "greek": "υἱὸς ὑψίστου (v. 32) · υἱὸς θεοῦ (v. 35)",
+          "tag": "4Q246 Verbatim Match",
+          "tip": "Before 4Q246 was published from Qumran Cave 4, skeptics claimed *“Son of God”* was a late Greek pagan invention! **4Q246** (~25 BC) proves First-Century Aramaic-speaking Jews ALREADY awaited a Davidic/Daniel-7 king called both **`Son of God`** (`v. 35`) and **`Son of the Most High`** (`v. 32`) with an *everlasting kingdom* (`v. 33`)!"
         }
       ]
     },
@@ -538,6 +553,43 @@
           "Zechariah’s Benedictus (vv. 68–79)",
           "Gen 22:16; Ps 132:17; LXX Jer 23:5 Anatole; Isa 9:2",
           "Salvation first via forgiveness of sins (v. 77), then full Kingdom rescue"
+        ]
+      ]
+    },
+    {
+      "id": "dss_4q246_son_of_god",
+      "type": "table",
+      "title": "Dead Sea Scroll 4Q246 & Gabriel's Annunciation to Mary (Luke 1:32–35)",
+      "subtitle": "Pre-Christian Aramaic Qumran proof that 'Son of God' and 'Son of the Most High' were Jewish Messianic titles before Jesus was born",
+      "verses": [
+        32,
+        35
+      ],
+      "columns": [
+        "Gabriel's Words (Luke 1:32–35)",
+        "Dead Sea Scroll 4Q246 (Aramaic · ~25 BC)",
+        "Historical Payoff"
+      ],
+      "rows": [
+        [
+          "*“He shall be **great**”* (v. 32a)",
+          "Col. i 9: *“**Great** shall he be called upon the earth.”*",
+          "Identical royal opening cadence rooted in 2 Samuel 7:9."
+        ],
+        [
+          "*“called **Son of the Most High**”* (v. 32b)",
+          "Col. ii 1: `וּבַר עֶלְיוֹן יִקְרוֹנֵהּ` (*“and **Son of the Most High** they will call him”*).",
+          "Exact Aramaic-to-Greek match (`υἱὸς ὑψίστου`)."
+        ],
+        [
+          "*“called the **Son of God**”* (v. 35)",
+          "Col. ii 1: `בְּרֵהּ דִּי אֵל יִתְאֲמַר` (*“**Son of God** he shall be called”*).",
+          "Refutes the claim that *Son of God* was borrowed from Roman emperor worship!"
+        ],
+        [
+          "*“of His **kingdom** there shall be **no end**”* (v. 33)",
+          "Col. ii 5, 9: *“His **kingdom** shall be an **eternal kingdom**… His dominion an eternal dominion.”*",
+          "Fuses **2 Samuel 7:13** & **Daniel 7:14** into the exact framework of Luke 1:32–33!"
         ]
       ]
     }

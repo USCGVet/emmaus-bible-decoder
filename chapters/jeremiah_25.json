@@ -75,7 +75,12 @@
           "confidence": "locked",
           "clock": "outer_7",
           "anchor": "nested_clocks",
-          "exhibit_id": "jer25_70yrs_and_cup"
+          "exhibit_id": "jer25_70yrs_and_cup",
+          "dss_witness": {
+            "scroll": "4QJerᵇ & 4QJerᵈ (Cave 4 Jeremiah)",
+            "date": "Cave 4 · ~200 BC",
+            "text": "Solves one of the biggest textual mysteries in the entire Old Testament! Why is **Brenton's Septuagint Jeremiah** roughly 1/7 shorter than the MT and places the Oracles Against the Nations right here after **25:13** (instead of chapters 46–51)? Qumran Cave 4 unearthed **BOTH** Hebrew editions side by side: `4QJerᵃ,ᶜ` match the longer MT, while **`4QJerᵇ,ᵈ`** match the shorter **LXX** edition in Hebrew!"
+          }
         }
       ]
     },
@@ -323,6 +328,39 @@
           "vv. 30–38 (LXX 32)",
           "Roar like winepress-treaders; lawsuit on wicked; shepherds howl",
           "Isaiah 63:3; 1 Thessalonians 5:3; Revelation 14:20; 19:15"
+        ]
+      ]
+    },
+    {
+      "id": "dss_4qjer_editions",
+      "type": "table",
+      "title": "Dead Sea Scrolls 4QJer-b & 4QJer-d: Solving the Mystery of Shorter LXX Jeremiah",
+      "subtitle": "Why Brenton's Septuagint shifts Jeremiah's chapter numbers right at Jeremiah 25:13 — proven in Hebrew at Qumran",
+      "verses": [
+        1,
+        11,
+        13
+      ],
+      "columns": [
+        "Jeremiah Edition",
+        "Qumran Hebrew Scrolls",
+        "Structure & Significance"
+      ],
+      "rows": [
+        [
+          "Edition 1 (Shorter · LXX Vorlage)",
+          "**4QJerᵇ** & **4QJerᵈ** (~200 BC)",
+          "Roughly 1/7 shorter; places the Oracles Against the Nations right after **25:13** (explaining EMMAUS's `⇄ LXX` chapter-shift badge from ch. 25 to 51!)."
+        ],
+        [
+          "Edition 2 (Expanded · MT)",
+          "**4QJerᵃ** & **4QJerᶜ** (~200–50 BC)",
+          "Adds fuller prose titles and moves the Nations Oracles to the end (**chs. 46–51**). Compare **Jeremiah 36:32** (Baruch rewriting Jeremiah's burned scroll *“and many similar words were added to them”*!)."
+        ],
+        [
+          "Why It Matters for EMMAUS",
+          "Both existed in Hebrew before Christ!",
+          "Proves the Greek Septuagint translators did **not** chop up or rearrange Jeremiah—they faithfully translated an authentic ancient Hebrew edition!"
         ]
       ]
     }

@@ -2024,6 +2024,200 @@
     return { entry, verseNum: vNum };
   }
 
+  const DSS_VAULT_SECTIONS = [
+    {
+      name: 'Major Biblical Scrolls (MT ⇄ DSS ⇄ LXX)',
+      items: [
+        {
+          siglum: '1QIsaᵃ',
+          date: 'Cave 1 · ~125 BC',
+          title: 'Great Isaiah Scroll — “He Shall See Light”',
+          script: 'יִרְאֶה אוֹר יִשְׂבָּע (Isa 53:11)',
+          summary: 'Complete 24-foot Isaiah scroll proving Isaiah 53 predates Christ by >125 years — and preserving the word “light” (אוֹר) matching LXX φῶς!',
+          jumps: [{ id: 'isaiah_53', v: 11, label: 'Isaiah 53:11' }]
+        },
+        {
+          siglum: '4QDeutʲ',
+          date: 'Cave 4 · ~50 BC',
+          title: 'Deuteronomy 32:8 — “Sons of God” Divine Council',
+          script: 'לְמִסְפַּר בְּנֵי אֱלוֹהִים (Deut 32:8)',
+          summary: 'Confirms the older Hebrew Vorlage behind LXX “angels of God” (over MT “sons of Israel”) — nations allotted at Babel until reclaimed at Pentecost!',
+          jumps: [{ id: 'deuteronomy_32', v: 8, label: 'Deut 32:8' }, { id: 'acts_2', v: 5, label: 'Acts 2:5' }]
+        },
+        {
+          siglum: '4QSamᵃ',
+          date: 'Cave 4 · ~50 BC',
+          title: 'Cave 4 Samuel — Nahash’s Missing Paragraph & Goliath’s Height',
+          script: 'אַרְבַּע אַמּוֹת וָזָרֶת (1 Sam 17:4)',
+          summary: 'Restores the lost opening paragraph explaining Nahash gouging out right eyes (1 Sam 11:1) and reads Goliath as 4 cubits & a span (~6’9”), matching LXX & Josephus!',
+          jumps: [{ id: '1_samuel_11', v: 1, label: '1 Sam 11:1' }, { id: '1_samuel_17', v: 4, label: '1 Sam 17:4' }]
+        },
+        {
+          siglum: '5/6ḤevPs',
+          date: 'Nahal Hever · 1st c. AD',
+          title: 'Psalm 22:16 — “They Pierced My Hands and Feet”',
+          script: 'כארו ידי ורגלי (Ps 22:17)',
+          summary: 'Reads verb “they pierced” (כארו) matching pre-Christian LXX ὤρυξαν, settling the medieval MT “like a lion” (כָּאֲרִי) debate!',
+          jumps: [{ id: 'psalm_22', v: 16, label: 'Psalm 22:16' }]
+        },
+        {
+          siglum: '11QPsᵃ (11Q5)',
+          date: 'Cave 11 · ~50 AD',
+          title: 'Great Psalms Scroll — Missing Nun-Verse & Hebrew Psalm 151',
+          script: 'נֶאֱמָן אֱלוֹהִים בִּדְבָרָיו (Ps 145:13b)',
+          summary: 'Restores the missing Hebrew nun-line in alphabetical Psalm 145 (matching LXX) AND rediscovered Psalm 151 in original Hebrew after 2,000 years!',
+          jumps: [{ id: 'psalm_145', v: 13, label: 'Psalm 145:13' }, { id: 'psalm_151_1', v: 1, label: 'Psalm 151:1' }]
+        },
+        {
+          siglum: '4QJerᵇ,ᵈ',
+          date: 'Cave 4 · ~200 BC',
+          title: 'Cave 4 Jeremiah — Solving Why LXX Jeremiah Is Shorter',
+          script: 'Shorter Hebrew Edition · Nations Oracles at ch. 25',
+          summary: 'Proves the Septuagint did NOT shorten or scramble Jeremiah — two distinct ancient Hebrew editions circulated side by side at Qumran!',
+          jumps: [{ id: 'jeremiah_25', v: 11, label: 'Jeremiah 25:11' }]
+        }
+      ]
+    },
+    {
+      name: 'Messianic & Apostolic Game-Changers',
+      items: [
+        {
+          siglum: '4QMMT',
+          date: 'Cave 4 · ~150 BC',
+          title: 'Miqsat Ma’ase ha-Torah — “Works of the Law”',
+          script: 'מִקְצָת מַעֲשֵׂי הַתּוֹרָה (4Q394–399)',
+          summary: 'The ONLY pre-Pauline Hebrew text containing the literal phrase “works of the law” (ἔργα νόμου) — directly unlocking Galatians 2:16 & Romans 3:20!',
+          jumps: [{ id: 'galatians_2', v: 16, label: 'Galatians 2:16' }, { id: 'romans_3', v: 20, label: 'Romans 3:20' }]
+        },
+        {
+          siglum: '4Q521',
+          date: 'Cave 4 · ~100 BC',
+          title: 'Messianic Apocalypse — Messiah Raises the Dead',
+          script: 'יְרַפֵּא חֲלָלִים וּמֵתִים יְחַיֶּה עֲנָוִים יְבַשֵּׂר',
+          summary: 'Isaiah 61 never mentions raising the dead — 4Q521 DOES! Explains Jesus’ exact coded reply to John the Baptist in Matthew 11:5 & Luke 7:22.',
+          jumps: [{ id: 'matthew_11', v: 5, label: 'Matthew 11:5' }, { id: 'luke_7', v: 22, label: 'Luke 7:22' }]
+        },
+        {
+          siglum: '4Q246',
+          date: 'Cave 4 · ~25 BC',
+          title: 'Aramaic “Son of God” & “Son of the Most High” Scroll',
+          script: 'בְּרֵהּ דִּי אֵל יִתְאֲמַר וּבַר עֶלְיוֹן יִקְרוֹנֵהּ',
+          summary: 'Pre-Christian Aramaic scroll calling a coming royal ruler “Son of God” and “Son of the Most High” with an eternal kingdom — verbatim Gabriel’s words in Luke 1:32–35!',
+          jumps: [{ id: 'luke_1', v: 32, label: 'Luke 1:32' }, { id: 'luke_1', v: 35, label: 'Luke 1:35' }]
+        },
+        {
+          siglum: '11Q13',
+          date: 'Cave 11 · ~100 BC',
+          title: '11QMelchizedek — Heavenly Jubilee & 490-Year Atonement',
+          script: 'מַלְכִּי־צֶדֶק · יוֹבֵל הָעֲשִׂירִי (10th Jubilee)',
+          summary: 'Identifies Melchizedek as a heavenly divine deliverer proclaiming Isaiah 61 Jubilee atonement at the close of the 10th Jubilee (490 years = Daniel 9)!',
+          jumps: [{ id: 'hebrews_7', v: 3, label: 'Hebrews 7:3' }, { id: 'psalm_82', v: 1, label: 'Psalm 82:1' }, { id: 'isaiah_61', v: 1, label: 'Isaiah 61:1' }]
+        },
+        {
+          siglum: '4Q174 & 4Q175',
+          date: 'Cave 4 · ~50 BC',
+          title: 'Florilegium & Testimonia — Qumran Messianic Proof-Texts',
+          script: '2 Sam 7:14 + Ps 2:1 + Amos 9:11 + Deut 18:18 + Num 24:17',
+          summary: 'Pre-Christian Qumran “cheat-sheets” chaining together the exact same Messianic verses the Apostles quote in Hebrews 1:5 & Acts 15:16!',
+          jumps: [{ id: '2_samuel_7', v: 14, label: '2 Sam 7:14' }, { id: 'hebrews_1', v: 5, label: 'Hebrews 1:5' }]
+        },
+        {
+          siglum: '1QpHab',
+          date: 'Cave 1 · ~50 BC',
+          title: 'Habakkuk Pesher — “This Is That” & Faithfulness',
+          script: 'פִּשְׁרוֹ (pishro — “its interpretation”) · בֶּאֱמוּנָתוֹ',
+          summary: 'Reveals Qumran’s prophetic pesher method on Habakkuk 2:4 (“the righteous shall live by faith”) — illuminating Paul’s gospel manifesto in Romans 1:17!',
+          jumps: [{ id: 'habakkuk_2', v: 4, label: 'Habakkuk 2:4' }, { id: 'romans_1', v: 17, label: 'Romans 1:17' }]
+        },
+        {
+          siglum: '1QS & 1QM',
+          date: 'Cave 1 · ~100 BC',
+          title: 'Community Rule & War Scroll — Sons of Light vs. Beliar',
+          script: 'בְּנֵי אוֹר / בְּנֵי חוֹשֶׁךְ · בְּלִיַּעַל (Beliar)',
+          summary: 'Unlocks why John 1:5 and 2 Corinthians 6:14–16 suddenly speak of “Light vs. Darkness,” “Christ vs. Beliar,” and a living Temple of God!',
+          jumps: [{ id: '2_corinthians_6', v: 15, label: '2 Cor 6:15' }, { id: 'john_1', v: 5, label: 'John 1:5' }]
+        }
+      ]
+    },
+    {
+      name: 'Full Qumran Cave Books Readable Inside EMMAUS',
+      items: [
+        {
+          siglum: '4Q201–212',
+          date: '11 Aramaic MSS · Cave 4',
+          title: '1 Enoch — Watchers, Mount Hermon & Sheol’s Chambers',
+          script: 'Aramaic Book of the Watchers & Book of Dreams',
+          summary: 'Read all 108 Public Domain chapters directly inside EMMAUS — including the Mount Hermon oath (ch. 6), Demon origins (ch. 15), and Sheol map (ch. 22)!',
+          jumps: [{ id: '1_enoch_22', v: 7, label: '1 Enoch 22:7' }, { id: '1_enoch_6', v: 6, label: '1 Enoch 6:6' }]
+        },
+        {
+          siglum: '4Q216–224',
+          date: '14+ Hebrew MSS · Caves 1–4',
+          title: 'Book of Jubilees — Mastema, 364-Day Calendar & 22 Works',
+          script: 'Original Hebrew fragments across 5 Qumran caves',
+          summary: 'Read all 50 Public Domain chapters inside EMMAUS — unlocking Mastema/Satan’s 9/10 Abyss binding (ch. 10) and Qumran Sabbath fencing (ch. 50)!',
+          jumps: [{ id: 'jubilees_10', v: 11, label: 'Jubilees 10:11' }, { id: 'jubilees_2', v: 23, label: 'Jubilees 2:23' }]
+        }
+      ]
+    }
+  ];
+
+  function renderDssVaultHtml(ql = '') {
+    const sections = DSS_VAULT_SECTIONS.map((sec) => {
+      const matched = sec.items.filter((it) => {
+        if (!ql) return true;
+        const hay = `${it.siglum} ${it.date} ${it.title} ${it.script} ${it.summary} ${it.jumps.map((j) => j.label).join(' ')} qumran dead sea dss`.toLowerCase();
+        return hay.includes(ql);
+      });
+      if (!matched.length) return '';
+      const cards = matched
+        .map(
+          (it) => `
+          <article class="dss-vault-card">
+            <div class="dss-vault-head">
+              <span class="dss-siglum-badge">⛨ ${escapeHtml(it.siglum)}</span>
+              <span class="dss-date-tag">${escapeHtml(it.date)}</span>
+            </div>
+            <div class="dss-vault-title">${escapeHtml(it.title)}</div>
+            <div class="dss-vault-script">${escapeHtml(it.script)}</div>
+            <p class="dss-vault-summary">${escapeHtml(it.summary)}</p>
+            <div class="dss-jump-row">
+              ${it.jumps
+                .map(
+                  (j) =>
+                    `<button type="button" class="dss-jump-chip" data-canon-jump="${escapeHtml(j.id)}" data-canon-verse="${j.v}">${escapeHtml(j.label)} →</button>`
+                )
+                .join('')}
+            </div>
+          </article>
+        `
+        )
+        .join('');
+      return `
+        <section>
+          <h3 class="canon-section-title" style="color:var(--accent-dss);">${escapeHtml(sec.name)}</h3>
+          <div class="dss-vault-grid">${cards}</div>
+        </section>
+      `;
+    })
+      .filter(Boolean)
+      .join('');
+    return sections;
+  }
+
+  function normalizeDssWitness(raw) {
+    if (!raw) return null;
+    if (typeof raw === 'string') return { scroll: 'Qumran Scroll', date: 'Dead Sea Scrolls', text: raw };
+    if (typeof raw === 'object' && raw.text) {
+      return {
+        scroll: raw.scroll || 'Qumran Scroll',
+        date: raw.date || 'Dead Sea Scrolls',
+        text: raw.text
+      };
+    }
+    return null;
+  }
+
   function renderCanonModal() {
     const noteChSet = new Set(state.personalNotes.map((n) => n.chapterId));
     const noteBookSet = new Set(state.personalNotes.map((n) => n.book));
@@ -2145,13 +2339,24 @@
         ? '2D Book → Chapter Navigator · 66 Canon + 23 Second Temple Witnesses'
         : '2D Book → Chapter Navigator · 66 Books';
     }
-    $('#canonModalTitle').textContent = state.canonFilter === 'ST' ? 'Second Temple & Apocrypha' : 'Select a Book';
-    dom.canonProgressLine.innerHTML = stChCount
-      ? `<strong>${canonChCount.toLocaleString()}</strong> canonical chapters + <strong>${stChCount.toLocaleString()}</strong> non-canonical Second Temple witness chapters decoded`
-      : `<strong>${state.manifest.length.toLocaleString()}</strong> chapters decoded · Tap a book to expand its aligned MT ⇄ LXX chapter grid`;
+    $('#canonModalTitle').textContent =
+      state.canonFilter === 'DSS'
+        ? 'Dead Sea Scrolls · Qumran Vault'
+        : state.canonFilter === 'ST'
+        ? 'Second Temple & Apocrypha'
+        : 'Select a Book';
+    dom.canonProgressLine.innerHTML =
+      state.canonFilter === 'DSS'
+        ? '<strong>15</strong> landmark Qumran scroll discoveries wired directly into the Decoder pipeline · 100% copyright-clean original synthesis &amp; ancient Hebrew/Aramaic excerpts'
+        : stChCount
+        ? `<strong>${canonChCount.toLocaleString()}</strong> canonical chapters + <strong>${stChCount.toLocaleString()}</strong> non-canonical Second Temple witness chapters decoded`
+        : `<strong>${state.manifest.length.toLocaleString()}</strong> chapters decoded · Tap a book to expand its aligned MT ⇄ LXX chapter grid`;
 
     if (dom.pickerSearchInput) {
-      dom.pickerSearchInput.placeholder = 'Filter book or jump (e.g. Ps 23, Wis 2, 1 Enoch 1, Rev 11)…';
+      dom.pickerSearchInput.placeholder =
+        state.canonFilter === 'DSS'
+          ? 'Search scroll siglum or topic (e.g. 4QMMT, 4Q521, 11Q13, Melchizedek, Isaiah 53)…'
+          : 'Filter book, scroll, or jump (e.g. Ps 23, 4Q521, 1 Enoch 22, Rev 11)…';
     }
 
     document.querySelectorAll('[data-canon-filter]').forEach((btn) => {
@@ -2170,6 +2375,15 @@
     const q = (state.pickerSearch || '').trim();
     const ql = q.toLowerCase();
     const quickJump = parsePickerQuickJump(q);
+
+    if (state.canonFilter === 'DSS') {
+      const vaultHtml = renderDssVaultHtml(ql);
+      const dssBanner = `<div class="dss-witness-banner"><strong>⛨ Dead Sea Scrolls · Qumran Witness Vault (250 BC – AD 68):</strong> Tap any verse pill below to jump straight to the exact Scripture chapter, inspect the terracotta <strong>DSS · Qumran Scroll</strong> node inside the Decoder pipeline, and open its Tri-Witness Study Exhibit (MT ⇄ DSS ⇄ LXX ⇄ NT).</div>`;
+      dom.canonBody.innerHTML =
+        dssBanner +
+        (vaultHtml || '<div style="color:var(--ink-muted);font-size:13px;padding:12px 0;">No Dead Sea Scrolls match that search.</div>');
+      return;
+    }
 
     const quickHtml = quickJump
       ? `<button type="button" class="picker-quick-jump" data-canon-jump="${escapeHtml(quickJump.entry.id)}" ${
@@ -2234,9 +2448,16 @@
       .filter(Boolean)
       .join('');
 
+    const dssSearchHtml =
+      ql && state.canonFilter === 'all' && /4q|1q|11q|5\/6|qumran|dead sea|dss|mmt|melchizedek|pesher|beliar|florilegium|testimonia/i.test(ql)
+        ? renderDssVaultHtml(ql)
+        : '';
+
     dom.canonBody.innerHTML =
       quickHtml +
-      (sectionsHtml || '<div style="color:var(--ink-muted);font-size:13px;padding:12px 0;">No books match that filter.</div>');
+      sectionsHtml +
+      dssSearchHtml +
+      (!sectionsHtml && !dssSearchHtml ? '<div style="color:var(--ink-muted);font-size:13px;padding:12px 0;">No books or Dead Sea Scrolls match that filter.</div>' : '');
   }
 
   function populateChapterSelector() {
@@ -2968,17 +3189,28 @@
         const bodyHtml = showBoth
           ? `<p class="popup-panel-lead">${formatInlineMarkdown(previewTxt)}</p><p class="popup-panel-note">${formatInlineMarkdown(noteTxt)}</p>`
           : `<p class="gloss-panel-body">${formatInlineMarkdown(noteTxt || previewTxt)}</p>`;
+        const dssInfo = normalizeDssWitness(hl.dss_witness);
+        const dssBadgeHtml = dssInfo
+          ? `<span class="dss-mini-pill" title="Includes Dead Sea Scrolls Witness">⛨ ${escapeHtml(dssInfo.scroll)}</span>`
+          : '';
+        const dssBodyHtml = dssInfo
+          ? `<div class="tooltip-dss-line" style="color:var(--ink-primary);"><strong>⛨ DSS (${escapeHtml(dssInfo.scroll)} · ${escapeHtml(dssInfo.date)}):</strong> ${formatInlineMarkdown(dssInfo.text)}</div>`
+          : '';
         return `
           <article class="popup-panel-card type-${escapeHtml(hl.type)} ${isSel ? 'is-selected' : ''} ${isFocused ? 'is-focused' : ''}" data-popup-signal-id="${escapeHtml(sig.uid)}" data-select-signal="${escapeHtml(sig.uid)}">
             <div class="gloss-panel-head">
-              <span class="type-badge type-${escapeHtml(hl.type)}" style="padding:2px 8px;font-size:calc(10px * var(--text-scale));">
-                <span class="badge-glyph">${cat.glyph}</span>
-                <span>${escapeHtml(cat.label)}</span>
-              </span>
+              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                <span class="type-badge type-${escapeHtml(hl.type)}" style="padding:2px 8px;font-size:calc(10px * var(--text-scale));">
+                  <span class="badge-glyph">${cat.glyph}</span>
+                  <span>${escapeHtml(cat.label)}</span>
+                </span>
+                ${dssBadgeHtml}
+              </div>
               <span class="signal-verse-tag">v.${sig.verseNum} · Full Card →</span>
             </div>
             <h3 class="gloss-panel-phrase">“${escapeHtml(hl.phrase)}”</h3>
             ${bodyHtml}
+            ${dssBodyHtml}
           </article>
         `;
       })
@@ -3094,6 +3326,20 @@
       .map((s) => s.trim())
       .filter(Boolean);
 
+    const dssInfo = normalizeDssWitness(hl.dss_witness);
+    const dssBlock = dssInfo
+      ? `
+        <div class="pipe-connector">Dead Sea Scrolls Witness (${escapeHtml(dssInfo.date)})</div>
+        <div class="pipe-node node-dss">
+          <div class="pipe-label">
+            <span>⛨ DSS · ${escapeHtml(dssInfo.scroll)}</span>
+            <span style="color:var(--accent-dss);">${escapeHtml(dssInfo.date)}</span>
+          </div>
+          <div class="pipe-dss-text">${formatInlineMarkdown(dssInfo.text)}</div>
+        </div>
+      `
+      : '';
+
     const secondTempleBlock = hl.second_temple_bridge
       ? `
         <div class="pipe-connector">Intertestamental Development</div>
@@ -3205,6 +3451,8 @@
           ${heb.gloss ? `<div class="pipe-translit">${escapeHtml(heb.gloss)}</div>` : ''}
         </div>
 
+        ${!isNT ? dssBlock : ''}
+
         <div class="pipe-connector">${conn1Text}</div>
 
         <div class="pipe-node node-lxx">
@@ -3216,6 +3464,7 @@
           ${lxx.gloss ? `<div class="pipe-translit">${escapeHtml(lxx.gloss)}</div>` : ''}
         </div>
 
+        ${isNT ? dssBlock : ''}
         ${secondTempleBlock}
 
         <div class="pipe-connector">${conn2Text}</div>
@@ -4058,7 +4307,10 @@
     dom.tooltip.classList.remove('type-lxx_bridge', 'type-legal_covenant', 'type-second_temple', 'type-typology_clock');
     dom.tooltip.classList.add(`type-${sig.hl.type}`);
 
-    dom.tooltipType.innerHTML = `<span style="color:${cat.colorVar};">${cat.glyph}</span> <span style="color:${cat.colorVar};">${escapeHtml(cat.label)}</span>`;
+    const dssTip = normalizeDssWitness(sig.hl.dss_witness);
+    dom.tooltipType.innerHTML = `<span style="color:${cat.colorVar};">${cat.glyph}</span> <span style="color:${cat.colorVar};">${escapeHtml(cat.label)}</span>${
+      dssTip ? ` <span class="dss-mini-pill" style="margin-left:5px;">⛨ ${escapeHtml(dssTip.scroll)}</span>` : ''
+    }`;
     dom.tooltipConf.textContent = `v.${sig.verseNum} · ${conf.label}`;
 
     if (dom.tooltipPhrase) {
@@ -4073,8 +4325,11 @@
 
     if (dom.tooltipNote) {
       const hasExtraNote = Boolean(noteTxt && noteTxt !== previewTxt);
-      dom.tooltipNote.hidden = !hasExtraNote;
-      dom.tooltipNote.innerHTML = hasExtraNote ? formatInlineMarkdown(noteTxt) : '';
+      const dssTipHtml = dssTip
+        ? `<div class="tooltip-dss-line"><strong>⛨ DSS (${escapeHtml(dssTip.scroll)} · ${escapeHtml(dssTip.date)}):</strong> ${formatInlineMarkdown(dssTip.text)}</div>`
+        : '';
+      dom.tooltipNote.hidden = !hasExtraNote && !dssTipHtml;
+      dom.tooltipNote.innerHTML = (hasExtraNote ? formatInlineMarkdown(noteTxt) : '') + dssTipHtml;
     }
 
     if (!alreadyOpenSame && dom.tooltipScroll) {

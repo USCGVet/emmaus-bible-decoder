@@ -164,7 +164,12 @@
           "note": "Read vv. 10–11 right after His death and burial (vv. 8–9): He is offered as an asham (“guilt/trespass offering,” MT v. 10), YET IMMEDIATELY AFTER DEATH He “prolongs His days,” “sees His seed,” and “SEES LIGHT” (DSS 1QIsa^a + LXX φῶς)—justifying the many (Rom 5:19)! Resurrection is baked straight into Isaiah 53!",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
-          "exhibit_id": "isa53_triwitness_cross"
+          "exhibit_id": "isa53_triwitness_cross",
+          "dss_witness": {
+            "scroll": "1QIsaᵃ & 1QIsaᵇ (Great Isaiah Scrolls)",
+            "date": "Cave 1 · ~125 BC",
+            "text": "Over 1,000 years older than the Leningrad Codex! Both **1QIsaᵃ** and **1QIsaᵇ** (plus 4QIsaᵈ) explicitly preserve the missing Hebrew word **אוֹר** (*“light”* — `יִרְאֶה אוֹר יִשְׂבָּע`, *“Out of the anguish of His soul He shall see **light** and be satisfied”*)—vindicating the **Septuagint (`δεῖξαι αὐτῷ φῶς`)** and proving Isaiah 53's resurrection promise predated Jesus by over a century!"
+          }
         }
       ],
       "glosses": [
@@ -247,6 +252,37 @@
           "v. 12: Numbered with transgressors; bore sins of many",
           "ἐν τοῖς ἀνόμοις ἐλογίσθη + MT intercession",
           "Luke 22:37 (quoted by Jesus Himself!); Heb 7:25; 9:28"
+        ]
+      ]
+    },
+    {
+      "id": "dss_1qisa_light",
+      "type": "table",
+      "title": "The Great Isaiah Scroll (1QIsa-a, ~125 BC): Vindicating Isaiah 53:11 ('See Light')",
+      "subtitle": "Tri-Witness audit proving Isaiah 53 was intact long before Calvary and restoring the resurrection word 'light' (or)",
+      "verses": [
+        11
+      ],
+      "columns": [
+        "Manuscript Witness",
+        "Date",
+        "Exact Reading in Isaiah 53:11"
+      ],
+      "rows": [
+        [
+          "**1QIsaᵃ**, **1QIsaᵇ**, **4QIsaᵈ** (Qumran)",
+          "~125–50 BC (Pre-Christian!)",
+          "`מעמל נפשו יראה אור ישבע` — ***“Out of the anguish of His soul He shall see LIGHT (`אוֹר`) and be satisfied!”***"
+        ],
+        [
+          "**Septuagint (LXX)** (Brenton)",
+          "~150 BC",
+          "`δεῖξαι αὐτῷ φῶς` — ***“to show Him LIGHT!”*** (Matches all three Qumran scrolls word-for-word!)"
+        ],
+        [
+          "Masoretic Text (**WLC MT**)",
+          "AD 1008 (Leningrad)",
+          "`מֵעֲמַל נַפְשׁוֹ יִרְאֶה יִשְׂבָּע` — drops the object `אוֹר` (*“He shall see [?], He shall be satisfied”*), leaving the verb hanging until Qumran restored it!"
         ]
       ]
     }

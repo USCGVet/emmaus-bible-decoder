@@ -17,7 +17,13 @@
           "hebrew": "וַיַּעַל נָחָשׁ הָעַמּוֹנִי וַיִּחַן עַל־יָבֵשׁ גִּלְעָד [4QSam^a prefixes a 4-line paragraph on Nahash gouging eyes across Gad and Reuben] — vayya‘al Nachash ha-‘Ammoni vayyichan ‘al-Yavesh Gil‘ad (“and Nahash [‘Serpent’] the Ammonite came up and encamped against Jabesh-Gilead”)",
           "lxx_greek": "Καὶ ἐγενήθη ὡς μετὰ μῆνα, καὶ ἀνέβη Ναὰς ὁ Ἀμμανίτης, καὶ παρεμβάλλει ἐπὶ Ἰαβὶς Γαλαάδ — Kai egenēthē hōs meta mēna, kai anebē Naas ho Ammanitēs, kai paremballei epi Iabis Galaad (“And it came to pass about a month after this, that Naas the Ammonite went up, and encamped against Jabesh-Gilead”)",
           "nt_anchor": "Luke 19:43; Judg 21:8–14; 1 Sam 31:11–13",
-          "plain_english": "Two huge insights converge right at v. 1: (1) Study Note Connection: Nahash (‘Serpent’) surrounding Jabesh-Gilead and hedging them in on every side echoes Jesus’s tearful prophecy over Jerusalem in Luke 19:43 (‘thine enemies shall cast a trench about thee, and compass thee round, and keep thee in on every side’). (2) Dead Sea Scroll Bombshell: Qumran scroll 4QSam^a (matching Josephus, Antiquities 6.5.1!) preserves a four-line paragraph right before v. 1 explaining that Nahash had already been terrorizing Gad and Reuben by gouging out every right eye, and 7,000 Israelite refugees had fled into Jabesh-Gilead! Notice Brenton’s LXX preserves the opening bridge ‘about a month after this’ (missing in MT). Also remember the blood-bond from Judges 21:12: Benjamite Saul is rescuing his own maternal kinfolk—a debt Jabesh-Gilead will repay with their lives in 1 Sam 31:11–13!"
+          "plain_english": "Two huge insights converge right at v. 1: (1) Study Note Connection: Nahash (‘Serpent’) surrounding Jabesh-Gilead and hedging them in on every side echoes Jesus’s tearful prophecy over Jerusalem in Luke 19:43 (‘thine enemies shall cast a trench about thee, and compass thee round, and keep thee in on every side’). (2) Dead Sea Scroll Bombshell: Qumran scroll 4QSam^a (matching Josephus, Antiquities 6.5.1!) preserves a four-line paragraph right before v. 1 explaining that Nahash had already been terrorizing Gad and Reuben by gouging out every right eye, and 7,000 Israelite refugees had fled into Jabesh-Gilead! Notice Brenton’s LXX preserves the opening bridge ‘about a month after this’ (missing in MT). Also remember the blood-bond from Judges 21:12: Benjamite Saul is rescuing his own maternal kinfolk—a debt Jabesh-Gilead will repay with their lives in 1 Sam 31:11–13!",
+          "dss_witness": {
+            "scroll": "4QSamᵃ (Cave 4 Samuel)",
+            "date": "Cave 4 · ~50 BC",
+            "text": "Restores an entire **50-word opening paragraph** dropped by accidental scribe eye-skip in the MT (and preserved by Josephus, *Ant.* 6.68–71!): King Nahash had ALREADY been gouging out the right eyes of Gadites and Reubenites across the Jordan until 7,000 refugees fled into Jabesh-Gilead—explaining WHY Nahash's bizarre right-eye demand in v. 2 comes out of nowhere in the MT!"
+          },
+          "exhibit_id": "dss_4qsama_nahash"
         }
       ]
     },
@@ -138,6 +144,33 @@
     {
       "title": "Dead Sea Scroll 4QSam^a Restores the Missing Opening of 1 Samuel 11",
       "body": "In standard Bibles, Nahash’s shocking demand to gouge out every right eye in Jabesh-Gilead appears abruptly in 1 Sam 11:1–2. In 1952, Cave 4 at Qumran yielded 4QSam^a (dated ~50 BC), containing a 4-line paragraph right before v. 1 that matches the Jewish historian Josephus (Antiquities 6.5.1): ‘And Nahash, king of the Ammonites, grievously oppressed the Gadites and the Reubenites, and gouged out all their right eyes and struck terror and dread in Israel... except seven thousand men fled from the Ammonites and entered Jabesh-Gilead.’ A copyist’s eye likely jumped past this paragraph in the proto-MT line—and Qumran gave it back to us two thousand years later!"
+    },
+    {
+      "id": "dss_4qsama_nahash",
+      "type": "table",
+      "title": "Dead Sea Scroll 4QSam-a: The Restored Opening Paragraph of 1 Samuel 11",
+      "subtitle": "How Cave 4 and Josephus explain why Nahash demanded the right eyes of Jabesh-Gilead",
+      "verses": [
+        1,
+        2
+      ],
+      "columns": [
+        "Witness",
+        "Textual State Before 1 Samuel 11:1",
+        "Why It Matters"
+      ],
+      "rows": [
+        [
+          "Masoretic Text (**MT**)",
+          "Opens abruptly with Nahash besieging Jabesh and demanding to gouge out every man's right eye (v. 2).",
+          "Readers wondered for centuries why Nahash made such a strangely specific cruelty demand."
+        ],
+        [
+          "**4QSamᵃ** (Qumran Cave 4 · ~50 BC) & Josephus (*Ant.* 6.68–71)",
+          "Preserves a full preceding paragraph: Nahash had been terrorizing Gad and Reuben by gouging out right eyes, and 7,000 survivors escaped into Jabesh-Gilead—about a month later, Nahash came after them!",
+          "Classic scribal *homoioteleuton* (eye-skip) in MT; modern translations like the NRSV/NET now restore this Qumran paragraph!"
+        ]
+      ]
     }
   ]
 }
