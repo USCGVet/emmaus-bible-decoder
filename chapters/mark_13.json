@@ -1,0 +1,311 @@
+{
+  "book": "Mark",
+  "chapter": 13,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The Olivet Discourse (`Matt 24 / Mark 13 / Luke 21`) — Temple Stones Cast Down (`vv. 1–4`), Birth Pangs of Messiah (`vv. 5–13`), Daniel’s “Abomination of Desolation” Standing as a Male Usurper (`vv. 14–23` ← `Dan 9:27; 11:31; 12:1, 11`), The Cosmic Shaking & Son of Man Coming in Clouds to Gather the Elect (`vv. 24–27` ← `Dan 7:13; Deut 30:4; Zech 2:6`), and Humble Watchfulness Because Only the Father Knows That Day & Hour (`vv. 31–37`) — Seated directly across from Herod’s massive gleaming Temple on the Mount of Olives, Jesus answers four apostles’ urgent question with a panoramic prophecy spanning AD 70’s destruction and the final End-Time Tribulation, sealing the chapter with one timeless command to every generation: *“Watch!”*",
+  "anchors": [
+    "typology_clock",
+    "lxx_bridge",
+    "second_temple"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And as he went out of the temple, one of his disciples saith unto him, Master, see what manner of stones and what buildings are here!",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Jesus answering said unto him, Seest thou these great buildings? there shall not be left one stone upon another, that shall not be thrown down.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And as he sat upon the mount of Olives over against the temple, Peter and James and John and Andrew asked him privately,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Tell us, when shall these things be? and what shall be the sign when all these things shall be fulfilled?",
+      "highlights": [
+        {
+          "phrase": "Tell us, when shall these things be? and what shall be the sign when all these things shall be fulfilled?",
+          "type": "typology_clock",
+          "preview": "THE SYNOPTIC OLIVET PROPHECY MAP (`MATTHEW 24 / MARK 13 / LUKE 21`) — NEAR HORIZON (AD 70) & FAR HORIZON (SECOND COMING) (`vv. 1–8` ← `ZECHARIAH 14:4; LUKE 21:20; MATTHEW 24:3`)! → Your study note cleanly aligns the entire **Olivet Discourse triptych (`Matthew 24` · `Mark 13` · `Luke 21`)**! Seated on the **Mount of Olives** (`the exact peak Messiah’s feet will stand upon in Zech 14:4!`) gazing straight across Kidron at Herod’s breathtaking marble-and-gold Temple (`huge stones 40 feet long!`), Peter, James, John, and Andrew are stunned when Jesus predicts **`“not one stone left upon another”` (`v. 2` — literally fulfilled in AD 70 when Roman troops pried apart the burned ashlar masonry for melted gold!)**. Because the apostles assumed the Temple’s ruin and the end of the age must be the SAME event (`Matt 24:3`), Jesus weaves **prophetic mountain-peak perspective** across all three Gospels: the **near shadow (`AD 70`, spotlighted sharply in `Luke 21:20–24`)** foreshortens directly into the **final global Tribulation and bodily Return of the Son of Man (`vv. 19–27`)**!",
+          "hebrew": "וְעָמְדוּ רַגְלָיו בַּיּוֹם־הַהוּא עַל־הַר הַזֵּתִים [Zech 14:4] (“On that day His feet shall stand on the Mount of Olives”)",
+          "lxx_greek": "Εἰπὸν ἡμῖν πότε ταῦτα ἔσται, καὶ τί τὸ σημεῖον ὅταν μέλλῃ ταῦτα συντελεῖσθαι πάντα (“Tell us, when will these things be, and what will be the sign when all these things are about to be accomplished?”)",
+          "nt_key": "Zechariah 14:4; Matthew 24:1–51; Luke 19:43–44; 21:5–36; 1 Thessalonians 5:1–6",
+          "note": "Notice Jesus’s **FIRST warning (`v. 5`)** before giving ANY sign: **`“Take heed lest any man DECEIVE you!”`** End-time readiness starts NOT with panic over headlines (`v. 7`), but with unshakable discernment rooted in Scripture!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "mark13_olivet_timeline"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And Jesus answering them began to say, Take heed lest any man deceive you:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For many shall come in my name, saying, I am Christ; and shall deceive many.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And when ye shall hear of wars and rumours of wars, be ye not troubled: for such things must needs be; but the end shall not be yet.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For nation shall rise against nation, and kingdom against kingdom: and there shall be earthquakes in divers places, and there shall be famines and troubles: these are the beginnings of sorrows.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "these are the beginnings of sorrows.",
+          "greek": "ἀρχὴ ὠδίνων ταῦτα",
+          "tag": "Birth Pangs of Messiah",
+          "tip": "Greek `ὠδίνων` literally means **labor / birth pangs** (NOT generic sadness!) — the exact Second Temple Jewish expression *Hevlei Mashiach* ('Birth Pangs of Messiah'): wars, quakes, and famines intensify in frequency and pain right before the Kingdom is born (`Rom 8:22`)!"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "But take heed to yourselves: for they shall deliver you up to councils; and in the synagogues ye shall be beaten: and ye shall be brought before rulers and kings for my sake, for a testimony against them.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the gospel must first be published among all nations.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But when they shall lead you, and deliver you up, take no thought beforehand what ye shall speak, neither do ye premeditate: but whatsoever shall be given you in that hour, that speak ye: for it is not ye that speak, but the Holy Ghost.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Now the brother shall betray the brother to death, and the father the son; and children shall rise up against their parents, and shall cause them to be put to death.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And ye shall be hated of all men for my name’s sake: but he that shall endure unto the end, the same shall be saved.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But when ye shall see the abomination of desolation, spoken of by Daniel the prophet, standing where it ought not, (let him that readeth understand,) then let them that be in Judaea flee to the mountains:",
+      "highlights": [
+        {
+          "phrase": "But when ye shall see the abomination of desolation, spoken of by Daniel the prophet, standing where it ought not, (let him that readeth understand,) then let them that be in Judaea flee to the mountains:",
+          "type": "typology_clock",
+          "preview": "DANIEL’S ABOMINATION OF DESOLATION — THE MASCULINE PARTICIPLE CLUE & AD 66 PELLA ESCAPE (`vv. 14–20` ← `DANIEL 9:27; 11:31; 12:1, 11; 1 MACCABEES 1:54; 2 THESSALONIANS 2:4`)! → Look at **THREE electric layers** locked inside **`v. 14`**! **(1) Historical Prototype:** In 167 BC, Antiochus IV Epiphanes set up a pagan Zeus altar inside the Temple (`1 Macc 1:54`, using the exact phrase *“abomination of desolation”* from `Dan 11:31`). **(2) AD 70 Near Fulfillment:** Church historian **Eusebius (`Church History 3.5.3`)** records that when Roman armies encircled Jerusalem (`Luke 21:20`), believing Jewish Christians remembered Jesus’s exact words right here and **fled eastward across the Jordan to Pella** — escaping AD 70’s catastrophic siege! **(3) The Final Male Usurper (`2 Thess 2:4`):** Look at Mark’s jaw-dropping Greek grammar: **`βδέλυγμα` (*abomination*)** is **NEUTER**, yet Mark deliberately breaks grammar to write **`ἑστηκότα` (*STANDING*)** as a **MASCULINE PARTICIPLE** — unmasking a **living male Antichrist** standing inside God’s sanctuary right before **`Daniel 12:1`’s unequaled Great Tribulation (`v. 19`)**!",
+          "hebrew": "וְעַל כְּנַף שִׁקּוּצִים מְשֹׁמֵם [Dan 9:27] · שִׁקּוּץ שֹׁמֵם [Dan 12:11] (“And on the wing of abominations shall come one who makes desolate ... the abomination that makes desolate”)",
+          "lxx_greek": "ὅταν δὲ ἴδητε τὸ βδέλυγμα τῆς ἐρημώσεως ἑστηκότα [MASCULINE!] ὅπου οὐ δεῖ, ὁ ἀναγινώσκων νοείτω (“When you see the abomination of desolation standing [masculine: HE standing!] where he ought not — let the reader understand!”)",
+          "second_temple_bridge": "1 Maccabees 1:54 (167 BC) used Daniel’s exact LXX term `βδέλυγμα ἐρημώσεως` for Antiochus IV’s Zeus altar — proving First-Century Jewish readers immediately recognized Jesus was pointing forward from Antiochus’s shadow to an even greater desecration!",
+          "nt_key": "Daniel 9:27; 11:31; 12:1, 11; Matthew 24:15–22; Luke 21:20–24; 2 Thessalonians 2:3–4; Revelation 13:14–15",
+          "note": "Notice **`v. 20`**’s tender mercy right inside **`Daniel 12:1`’s** darkest hour: **`“for the elect’s sake, whom He hath chosen, He hath shortened the days”`** — God holds the stopwatch on evil!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "mark13_olivet_timeline"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And let him that is on the housetop not go down into the house, neither enter therein, to take any thing out of his house:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And let him that is in the field not turn back again for to take up his garment.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But woe to them that are with child, and to them that give suck in those days!",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And pray ye that your flight be not in the winter.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "For in those days shall be affliction, such as was not from the beginning of the creation which God created unto this time, neither shall be.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And except that the Lord had shortened those days, no flesh should be saved: but for the elect’s sake, whom he hath chosen, he hath shortened the days.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And then if any man shall say to you, Lo, here is Christ; or, lo, he is there; believe him not:",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "For false Christs and false prophets shall rise, and shall shew signs and wonders, to seduce, if it were possible, even the elect.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "But take ye heed: behold, I have foretold you all things.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "But in those days, after that tribulation, the sun shall be darkened, and the moon shall not give her light,",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And the stars of heaven shall fall, and the powers that are in heaven shall be shaken.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And then shall they see the Son of man coming in the clouds with great power and glory.",
+      "highlights": [
+        {
+          "phrase": "And then shall they see the Son of man coming in the clouds with great power and glory.",
+          "type": "lxx_bridge",
+          "preview": "THE SON OF MAN ON HEAVEN’S CLOUDS — `DANIEL 7:13` & `DEUTERONOMY 30:4` GATHERING OF THE ELECT (`vv. 24–27` ← `ISAIAH 13:10; 34:4; DANIEL 7:13–14; DEUTERONOMY 30:4; ZECHARIAH 2:6; 1 THESSALONIANS 4:16–17`)! → After the Tribulation (`v. 24`), the cosmos itself dims like a theater curtain before the King’s entrance (fusing **`Isaiah 13:10`** & **`Isaiah 34:4`** verbatim!). Then every eye beholds **LXX `Daniel 7:13`** fulfilled visibly in the sky: **`“the Son of Man coming in the clouds with great power and glory!”`** Immediately (`v. 27`), Messiah dispatches His angels to **`“gather together His elect from the four winds, from the uttermost part of the earth to the uttermost part of heaven”`** — echoing **`Deuteronomy 30:4`** (*YHWH gathering scattered Israel from the uttermost part of heaven!*) and **`Zechariah 2:6`** (*“from the four winds of heaven”*)!",
+          "hebrew": "עִם־עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ אָתֵה הֲוָה [Dan 7:13 Aramaic] · מִקְצֵה הַשָּׁמַיִם [Deut 30:4] (“With the clouds of heaven one like a Son of Man came ... from the uttermost parts of heaven”)",
+          "lxx_greek": "καὶ τότε ὄψονται τὸν υἱὸν τοῦ ἀνθρώπου ἐρχόμενον ἐν νεφέλαις μετὰ δυνάμεως πολλῆς καὶ δόξης (“And then they will see the Son of Man coming in clouds with great power and glory”)",
+          "nt_key": "Deuteronomy 30:4; Isaiah 13:10; 34:4; Daniel 7:13–14; Zechariah 2:6; Matthew 24:29–31; 1 Thessalonians 4:16–17; Revelation 1:7",
+          "note": "Notice why **`v. 27`** says **“from the uttermost part of earth to the uttermost part of heaven”**: BOTH living saints on earth AND departed saints returning from heaven (`1 Thess 4:14–17`) are united in ONE glorious gathering!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "mark13_olivet_timeline"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "And then shall he send his angels, and shall gather together his elect from the four winds, from the uttermost part of the earth to the uttermost part of heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Now learn a parable of the fig tree; When her branch is yet tender, and putteth forth leaves, ye know that summer is near:",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "So ye in like manner, when ye shall see these things come to pass, know that it is nigh, even at the doors.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Verily I say unto you, that this generation shall not pass, till all these things be done.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Heaven and earth shall pass away: but my words shall not pass away.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Heaven and earth shall pass away: but my words shall not pass away.",
+          "greek": "ὁ οὐρανὸς καὶ ἡ γῆ παρελεύσονται, οἱ δὲ λόγοι μου οὐ μὴ παρελεύσονται",
+          "tag": "Emphatic Double-Negative Deity Claim",
+          "tip": "Greek `οὐ μὴ` is the strongest possible negation ('shall NEVER EVER pass away!') — putting Jesus’s own spoken sentences directly on the indestructible throne of YHWH’s Word (`Isa 40:8; Ps 119:89`)!"
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "But of that day and that hour knoweth no man, no, not the angels which are in heaven, neither the Son, but the Father.",
+      "highlights": [
+        {
+          "phrase": "But of that day and that hour knoweth no man, no, not the angels which are in heaven, neither the Son, but the Father.",
+          "type": "legal_covenant",
+          "preview": "NO DATE-SETTERS ALLOWED — HUMBLE FILIAL DEPENDENCE & TIMELESS WATCHFULNESS (`vv. 31–37` ← `ISAIAH 40:8; ACTS 1:7; PHILIPPIANS 2:6–8; 1 THESSALONIANS 5:1–6`)! → Two towering truths sit right side by side in **`vv. 31–32`**! **(1) `v. 31` Supreme Authority:** Echoing **`Isaiah 40:8`** (*“the word of our God shall stand forever”*), Jesus says **`“Heaven and earth shall pass away, but MY WORDS shall NOT pass away!”`** **(2) `v. 32` Humble Incarnational Kenosis:** How can the omniscient divine Son say *“neither the Son, but the Father”*? In His voluntary incarnational humility (`Phil 2:6–8`), Jesus chose not to access independent divine prerogatives outside the Father’s appointed disclosure — mirroring First-Century Galilean betrothal custom where **ONLY the Father** announces the exact hour for the Bridegroom to fetch His bride! Result: **every date-setter who ever claimed to pinpoint the exact day contradicts Jesus’s own plain words** — our calling is **`v. 37`**: **`“WATCH (`Γρηγορεῖτε`)!”`**",
+          "hebrew": "וּדְבַר־אֱלֹהֵינוּ יָקוּם לְעוֹלָם [Isa 40:8] · הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ [Deut 29:29] (“The word of our God will stand forever ... The secret things belong to YHWH our God”)",
+          "lxx_greek": "Περὶ δὲ τῆς ἡμέρας ἐκείνης ἢ τῆς ὥρας οὐδεὶς οἶδεν, οὐδὲ οἱ ἄγγελοι ἐν οὐρανῷ οὐδὲ ὁ υἱός, εἰ μὴ ὁ πατήρ (“But concerning that day or that hour, no one knows, not even the angels in heaven, nor the Son, but only the Father”)",
+          "nt_key": "Deuteronomy 29:29; Isaiah 40:8; Matthew 24:35–42; Acts 1:7; Philippians 2:6–8; 1 Thessalonians 5:1–6; 2 Peter 3:10",
+          "note": "Remember **`v. 30` (`“this generation shall not pass”`)**: Greek **`γενεά`** cleanly anchors BOTH the AD 70 near fulfillment within ~40 years (`one generation from ~AD 30!`) AND the final prophetic generation that witnesses the Fig Tree bud (`vv. 28–29`)!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "mark13_olivet_timeline"
+        }
+      ]
+    },
+    {
+      "verse": 33,
+      "text": "Take ye heed, watch and pray: for ye know not when the time is.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "For the Son of man is as a man taking a far journey, who left his house, and gave authority to his servants, and to every man his work, and commanded the porter to watch.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Watch ye therefore: for ye know not when the master of the house cometh, at even, or at midnight, or at the cockcrowing, or in the morning:",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Lest coming suddenly he find you sleeping.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And what I say unto you I say unto all, Watch.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Mark 13 is the **Synoptic Olivet Discourse** (`parallel Matthew 24 & Luke 21`) — directly wired into **LXX Daniel (`9:27; 11:31; 12:1, 11; 7:13`)**! Watch Mark’s electrifying Greek grammatical clue in **`v. 14`**: although **`τὸ βδέλυγμα` (*abomination*)** is grammatically **NEUTER**, Mark deliberately shifts **`ἑστηκότα` (*standing*)** into the **MASCULINE PARTICIPLE** — revealing a **personal male Antichrist (`2 Thess 2:4`)** behind the final desecration!",
+  "exhibits": [
+    {
+      "id": "mark13_olivet_timeline",
+      "type": "table",
+      "title": "Mark 13 — Olivet Discourse Map (`Matt 24 / Mark 13 / Luke 21`)",
+      "subtitle": "How Jesus weaves near-horizon AD 70 judgment and far-horizon Danielic Tribulation into sober watchfulness.",
+      "verses": [
+        4,
+        8,
+        14,
+        26,
+        32
+      ],
+      "columns": [
+        "Olivet Stage",
+        "OT / Historical Root",
+        "Watchful Application"
+      ],
+      "rows": [
+        [
+          "Temple Ruin & Birth Pangs (vv. 1–13)",
+          "Zech 14:4; `ἀρχὴ ὠδίνων` (Birth Pangs)",
+          "AD 70 stones torn down; don’t panic or be deceived — preach gospel to all nations (`v. 10`)!"
+        ],
+        [
+          "Abomination of Desolation (vv. 14–23)",
+          "Dan 9:27; 11:31; 12:1, 11; 1 Macc 1:54",
+          "Near: Pella flight (AD 66–70); Far: masculine `ἑστηκότα` usurper (`2 Thess 2:4`)"
+        ],
+        [
+          "Son of Man in Clouds (vv. 24–27)",
+          "Isa 13:10; 34:4; Dan 7:13; Deut 30:4; Zech 2:6",
+          "Visible Return in glory; angels gather elect from earth & heaven"
+        ],
+        [
+          "Day & Hour Unknown (vv. 31–37)",
+          "Isa 40:8; Deut 29:29; Galilean wedding",
+          "No date-setting — stay awake, faithful, and watching (`Γρηγορεῖτε`)!"
+        ]
+      ]
+    }
+  ]
+}

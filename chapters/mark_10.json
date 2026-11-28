@@ -1,0 +1,384 @@
+{
+  "book": "Mark",
+  "chapter": 10,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Genesis Creation Marriage Over Hard-Heart Divorce (`vv. 1–12` ← `Gen 1:27; 2:24`), Blessing Children & the Rich Young Ruler (`vv. 13–31`), Servant of All (`v. 44` — Paul’s Living Example!), The Theological Summit of Mark: “A Ransom for Many” (`v. 45` ← `Job 33:23–28; Isa 53:10–12`), and Blind Bartimaeus at Twin-City Jericho (`vv. 46–52` ← `Matt 20; Luke 18; John 1:51`) — Striding courageously ahead of His terrified disciples up the road to Jerusalem (`v. 32`), Jesus restores marriage to Eden’s design, shatters wealth-idolatry, crowns His mission as Job 33 & Isaiah 53’s Substitutionary Ransom, and halts the entire Passover crowd to heal a shouting blind beggar outside Jericho!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "legal_covenant",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And he arose from thence, and cometh into the coasts of Judaea by the farther side of Jordan: and the people resort unto him again; and, as he was wont, he taught them again.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the Pharisees came to him, and asked him, Is it lawful for a man to put away his wife? tempting him.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he answered and said unto them, What did Moses command you?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And they said, Moses suffered to write a bill of divorcement, and to put her away.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And Jesus answered and said unto them, For the hardness of your heart he wrote you this precept.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But from the beginning of the creation God made them male and female.",
+      "highlights": [
+        {
+          "phrase": "But from the beginning of the creation God made them male and female.",
+          "type": "legal_covenant",
+          "preview": "BACK TO EDEN — CREATION MARRIAGE OVERRIDES HARD-HEART CONCESSIONS (`vv. 2–9` ← `GENESIS 1:27; 2:24; DEUTERONOMY 24:1; MALACHI 2:14–16`)! → When Pharisees test Jesus over First-Century rabbinic divorce debates (`Hillel’s any-cause divorce vs. Shammai’s strict view` on `Deut 24:1`), Jesus bypasses legalistic loopholes and walks straight back to **Genesis 1:27 & 2:24**! Notice TWO enduring anchors: **(1)** Moses’s divorce certificate (`Deut 24:1`) was NEVER God’s ideal — it was a protective concession regulating **`“the hardness of your heart”` (`v. 5`)**; and **(2)** Jesus affirms the historical Genesis creation of **`“male and female”`** joined into **`“one flesh”`** by God Himself — **`“What therefore God hath joined together, let not man put asunder!”` (`v. 9`)**!",
+          "hebrew": "זָכָר וּנְקֵבָה בָּרָא אֹתָם [Gen 1:27] · וְהָיוּ לְבָשָׂר אֶחָד [Gen 2:24] (“Male and female He created them ... and they shall become one flesh”)",
+          "lxx_greek": "ἀπὸ δὲ ἀρχῆς κτίσεως ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς [LXX Gen 1:27 verbatim!] (“But from the beginning of creation, ‘God made them male and female’”)",
+          "nt_key": "Genesis 1:27; 2:24; Deuteronomy 24:1–4; Malachi 2:14–16; Matthew 19:3–9; 1 Corinthians 7:10–15; Ephesians 5:31–32",
+          "note": "Notice also **`v. 12`** (`“if a woman shall put away her husband”`): writing primarily for a **Roman audience**, Mark adds the Gentile legal scenario where wives (like Herodias!) could initiate divorce — holding men and women to equal covenant fidelity!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "mark10_ransom_jericho"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "For this cause shall a man leave his father and mother, and cleave to his wife;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they twain shall be one flesh: so then they are no more twain, but one flesh.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "What therefore God hath joined together, let not man put asunder.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And in the house his disciples asked him again of the same matter.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And he saith unto them, Whosoever shall put away his wife, and marry another, committeth adultery against her.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And if a woman shall put away her husband, and be married to another, she committeth adultery.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And they brought young children to him, that he should touch them: and his disciples rebuked those that brought them.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But when Jesus saw it, he was much displeased, and said unto them, Suffer the little children to come unto me, and forbid them not: for of such is the kingdom of God.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Verily I say unto you, Whosoever shall not receive the kingdom of God as a little child, he shall not enter therein.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And he took them up in his arms, put his hands upon them, and blessed them.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And when he was gone forth into the way, there came one running, and kneeled to him, and asked him, Good Master, what shall I do that I may inherit eternal life?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Jesus said unto him, Why callest thou me good? there is none good but one, that is, God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Why callest thou me good? there is none good but one, that is, God.",
+          "greek": "Τί με λέγεις ἀγαθόν; οὐδεὶς ἀγαθὸς εἰ μὴ εἷς ὁ θεός",
+          "tag": "Probing Casual Flattery",
+          "tip": "Jesus is NOT denying His own sinlessness or Deity (`John 8:46; 10:11`)! He challenges the rich young ruler’s casual polite compliment: *“Do you realize what you’re saying when you call Me ‘Good’? Only GOD is truly good — so either stop flattering Me as a mere rabbi, or recognize WHO is standing in front of you!”*"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Thou knowest the commandments, Do not commit adultery, Do not kill, Do not steal, Do not bear false witness, Defraud not, Honour thy father and mother.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And he answered and said unto him, Master, all these have I observed from my youth.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Then Jesus beholding him loved him, and said unto him, One thing thou lackest: go thy way, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, take up the cross, and follow me.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And he was sad at that saying, and went away grieved: for he had great possessions.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And Jesus looked round about, and saith unto his disciples, How hardly shall they that have riches enter into the kingdom of God!",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the disciples were astonished at his words. But Jesus answereth again, and saith unto them, Children, how hard is it for them that trust in riches to enter into the kingdom of God!",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "It is easier for a camel to go through the eye of a needle, than for a rich man to enter into the kingdom of God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "It is easier for a camel to go through the eye of a needle,",
+          "greek": "εὐκοπώτερόν ἐστιν κάμηλον διὰ τῆς τρυμαλιᾶς τῆς ῥαφίδος διελθεῖν",
+          "tag": "No Small-Gate Myth!",
+          "tip": "Skip the medieval myth about a tiny 'Needle’s Eye' wall-gate in Jerusalem (no such gate ever existed in First-Century archaeology)! Jesus deliberately chose the largest familiar animal in Judea (`camel`) and the tiniest opening (`sewing needle`) to prove salvation is **100% impossible by human wealth/merit — and 100% possible ONLY by God’s grace (`v. 27`)**!"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "And they were astonished out of measure, saying among themselves, Who then can be saved?",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And Jesus looking upon them saith, With men it is impossible, but not with God: for with God all things are possible.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Then Peter began to say unto him, Lo, we have left all, and have followed thee.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And Jesus answered and said, Verily I say unto you, There is no man that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my sake, and the gospel’s,",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "But he shall receive an hundredfold now in this time, houses, and brethren, and sisters, and mothers, and children, and lands, with persecutions; and in the world to come eternal life.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "But many that are first shall be last; and the last first.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And they were in the way going up to Jerusalem; and Jesus went before them: and they were amazed; and as they followed, they were afraid. And he took again the twelve, and began to tell them what things should happen unto him,",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Saying,Behold, we go up to Jerusalem; and the Son of man shall be delivered unto the chief priests, and unto the scribes; and they shall condemn him to death, and shall deliver him to the Gentiles:",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And they shall mock him, and shall scourge him, and shall spit upon him, and shall kill him: and the third day he shall rise again.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And James and John, the sons of Zebedee, come unto him, saying, Master, we would that thou shouldest do for us whatsoever we shall desire.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And he said unto them, What would ye that I should do for you?",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "They said unto him, Grant unto us that we may sit, one on thy right hand, and the other on thy left hand, in thy glory.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "But Jesus said unto them, Ye know not what ye ask: can ye drink of the cup that I drink of? and be baptized with the baptism that I am baptized with?",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And they said unto him, We can. And Jesus said unto them, Ye shall indeed drink of the cup that I drink of; and with the baptism that I am baptized withal shall ye be baptized:",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "But to sit on my right hand and on my left hand is not mine to give; but it shall be given to them for whom it is prepared.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And when the ten heard it, they began to be much displeased with James and John.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "But Jesus called them to him, and saith unto them, Ye know that they which are accounted to rule over the Gentiles exercise lordship over them; and their great ones exercise authority upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "But so shall it not be among you: but whosoever will be great among you, shall be your minister:",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And whosoever of you will be the chiefest, shall be servant of all.",
+      "highlights": [
+        {
+          "phrase": "And whosoever of you will be the chiefest, shall be servant of all.",
+          "type": "typology_clock",
+          "preview": "“SERVANT OF ALL” — KINGDOM GREATNESS & YOUR “IS THIS PAUL?” INSIGHT (`vv. 42–44` ← `1 CORINTHIANS 9:19; 15:9–10; EPHESIANS 3:8`)! → Right after ambitious James and John lobby for the top cabinet seats on Messiah’s right and left (`vv. 35–40`), Jesus flips Gentile power-pyramids upside down: **`“Whosoever of you will be FIRST (`πρῶτος`), shall be SLAVE OF ALL (`πάντων δοῦλος`)!”`** Now look at your personal study question on **`v. 44`**: **`“Is this Paul?”`** While the **Locked Text** states a universal law for ALL disciples (`“whosoever of you”`), **Paul of Tarsus** is the single most striking New Testament embodiment of this exact verse! Listen to Paul consciously echoing **`Mark 10:44`** verbatim in **`1 Corinthians 9:19`**: **`“Though I be free from all men, yet have I made myself SERVANT UNTO ALL (`πᾶσιν ἐμαυτὸν ἐδούλωσα`), that I might gain the more!”`** — calling himself *“less than the least of all saints”* (`Eph 3:8`) while outworking every apostle (`1 Cor 15:9–10`)!",
+          "hebrew": "עֶבֶד יְהוָה [Isa 42:1] (“Servant of YHWH”)",
+          "lxx_greek": "καὶ ὃς ἂν θέλῃ ἐν ὑμῖν εἶναι πρῶτος, ἔσται πάντων δοῦλος [cf. 1 Cor 9:19 πᾶσιν ἐμαυτὸν ἐδούλωσα] (“And whoever would be first among you must be slave of all”)",
+          "nt_key": "Matthew 20:25–27; Luke 22:25–27; John 13:14–16; 1 Corinthians 9:19; 15:9–10; 2 Corinthians 4:5; Ephesians 3:8",
+          "note": "Notice the escalating Greek ladder of humility between **`v. 43`** and **`v. 44`**: *“great”* = **`διάκονος` (table-waiter/minister)**; *“chiefest/first”* = **`δοῦλος` (bondservant of all)** — Paul’s favorite opening title in almost every Epistle (`Rom 1:1; Phil 1:1; Titus 1:1`)!",
+          "confidence": "echo",
+          "anchor": "typology_clock",
+          "exhibit_id": "mark10_ransom_jericho"
+        }
+      ]
+    },
+    {
+      "verse": 45,
+      "text": "For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.",
+      "highlights": [
+        {
+          "phrase": "For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.",
+          "type": "hebrews_9_trigger",
+          "preview": "THE SUMMIT OF MARK — “A RANSOM FOR MANY” ANSWERING `JOB 33:23–28` & `ISAIAH 53` (`v. 45` ← `JOB 33:23–28; PSALM 49:7–8; ISAIAH 53:10–12; DANIEL 7:13–14; 1 TIMOTHY 2:6`)! → Your personal study note surfaces one of the most thrilling **Old Testament Ransom prophecies** in Scripture — **`Job 33:23–28`**! Remember Elihu’s astonishing vision in **`Job 33:23–24`**: **`“If there be a Messenger with him, an Interpreter, ONE AMONG A THOUSAND ... then He is gracious unto him, and saith, Deliver him from going down to the pit: I HAVE FOUND A RANSOM (`כֹּפֶר`, kopher)!”`** Now hear Jesus fuse **THREE towering OT figures** into ONE breathtaking mission statement (`Anchor B`): **(1) Daniel 7:13’s glorious `Son of Man`**, **(2) Isaiah 53:10–12’s `Suffering Servant` poured out for “the many”**, and **(3) Job 33:24’s `One-in-a-Thousand Mediator-Ransom`** — giving His own life (**`λύτρον ἀντὶ πολλῶν`**, *a purchase-price paid IN SUBSTITUTION FOR many*) to deliver captive sinners from going down into the Pit!",
+          "hebrew": "פְּדָעֵהוּ מֵרֶדֶת שַׁחַת מָצָאתִי כֹפֶר [Job 33:24] · אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ [Isa 53:10] (“Deliver him from going down into the pit; I have found a ransom ... when His soul makes an offering for guilt”)",
+          "lxx_greek": "καὶ γὰρ ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν (“For even the Son of Man came not to be served but to serve, and to give His life as a ransom in place of many”)",
+          "nt_key": "Job 33:23–28; Psalm 49:7–8; Isaiah 53:10–12; Daniel 7:13–14; 1 Timothy 2:5–6; Titus 2:14; Hebrews 9:12; 1 Peter 1:18–19",
+          "note": "Look closely at the Greek preposition **`ἀντί` (`anti` = *“instead of / in exchange for”*)**: in First-Century Greek, **`λύτρον`** was the literal cash price paid to buy a slave or war-captive out of bondage! Jesus paid our redemption debt with His own lifeblood!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "mark10_ransom_jericho"
+        }
+      ]
+    },
+    {
+      "verse": 46,
+      "text": "And they came to Jericho: and as he went out of Jericho with his disciples and a great number of people, blind Bartimaeus, the son of Timaeus, sat by the highway side begging.",
+      "highlights": [
+        {
+          "phrase": "And they came to Jericho: and as he went out of Jericho with his disciples and a great number of people, blind Bartimaeus, the son of Timaeus, sat by the highway side begging.",
+          "type": "typology_clock",
+          "preview": "BLIND BARTIMAEUS, TWIN-CITY JERICHO HARMONY (`MATT 20 / MARK 10 / LUKE 18`), & UNIQUE `VV. 49–50` + `JOHN 1:51` ECHO (`vv. 46–52`)! → Your personal study note carefully compares **all three Synoptic Jericho healings** AND catches **Mark’s unique gem (`vv. 49–50`)**! Look how cleanly archaeology and Gospel reporting harmonize every detail you listed: **(1) “Into” vs. “Out of” Jericho:** First-Century Jericho actually consisted of **TWO adjacent cities ~1 mile apart** — ancient **Old Testament Jericho** and gleaming **Herodian New Jericho** (confirmed by Josephus, *Jewish War 4.8.3*, & modern excavations)! As Jesus walked along the road between them, He was simultaneously **leaving Old Jericho (`Mark 10:46; Matt 20:29`)** and **approaching Herodian Jericho (`Luke 18:35`)**! **(2) 1 Man vs. 2 Men:** Matthew (`20:30`) notes two blind beggars sat together; Mark & Luke zoom in on the outspoken spokesman **Bartimaeus** (*Aramaic “Son of Timaeus”* — likely named because he became a well-known believer in the early church!). **(3) ONLY Mark preserves `vv. 49–50`**: the crowd’s tender call (**`“Be of good comfort, rise; He calleth thee!”`**) AND Bartimaeus **flinging away his beggar’s outer cloak** (his bed, blanket, and sole livelihood!) in total faith before even seeing! **(4) Your `John 1:51` “In / Out” Echo:** Crossing Jericho’s threshold as the royal **`“Son of David”`** (`v. 47` — first public Messianic title in Mark!), Jesus is Jacob’s open heaven (`John 1:51`) pouring sight onto the blind right before Palm Sunday!",
+          "hebrew": "פֹּקֵחַ עִוְרִים [Ps 146:8] · בֶּן־דָּוִד [Messianic title] (“[YHWH] opens the eyes of the blind ... Son of David”)",
+          "lxx_greek": "Θάρσει, ἔγειρε, φωνεῖ σε. ὁ δὲ ἀποβαλὼν τὸ ἱμάτιον αὐτοῦ ἀναπηδήσας ἦλθεν πρὸς τὸν Ἰησοῦν (“Take heart; get up, He is calling you! And throwing off his cloak, he sprang up and came to Jesus”)",
+          "nt_key": "Psalm 146:8; Isaiah 35:5; Matthew 20:29–34; Luke 18:35–43; John 1:51",
+          "note": "Notice the poignant bookend in **Mark 8–10**: right BEFORE the road to Jerusalem (`8:22`), Jesus heals a blind man in two stages; right AT THE END of the road (`10:46–52`), Bartimaeus receives instant clear sight and immediately **`“followed Jesus IN THE WAY (`ἐν τῇ ὁδῷ`)”`** — straight up to Jerusalem and Calvary!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "mark10_ransom_jericho"
+        }
+      ]
+    },
+    {
+      "verse": 47,
+      "text": "And when he heard that it was Jesus of Nazareth, he began to cry out, and say, Jesus, thou Son of David, have mercy on me.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "And many charged him that he should hold his peace: but he cried the more a great deal, Thou Son of David, have mercy on me.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "And Jesus stood still, and commanded him to be called. And they call the blind man, saying unto him, Be of good comfort, rise; he calleth thee.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "And he, casting away his garment, rose, and came to Jesus.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "And Jesus answered and said unto him, What wilt thou that I should do unto thee? The blind man said unto him, Lord, that I might receive my sight.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "And Jesus said unto him, Go thy way; thy faith hath made thee whole. And immediately he received his sight, and followed Jesus in the way.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Mark 10 houses the **single most important theological verse in the entire Gospel (`v. 45`)**: **`δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν`** (*“to give His life as a RANSOM in place of many”*) — fusing **Daniel 7:13** (*Son of Man*), **Isaiah 53:10–12** (*guilt-offering for the many*), and **`Job 33:24`** (*“I have found a RANSOM [`כֹּפֶר`]”* — Anchor B!).",
+  "exhibits": [
+    {
+      "id": "mark10_ransom_jericho",
+      "type": "table",
+      "title": "Mark 10 — Eden Marriage, Substitutionary Ransom & Jericho Harmony",
+      "subtitle": "How Christ defines His mission as Job 33 & Isaiah 53’s Ransom before entering Jerusalem.",
+      "verses": [
+        6,
+        44,
+        45,
+        46
+      ],
+      "columns": [
+        "Mark 10 Milestone",
+        "OT / Synoptic Key",
+        "Takeaway"
+      ],
+      "rows": [
+        [
+          "Marriage Restored (vv. 2–9)",
+          "Gen 1:27; 2:24 over Deut 24:1",
+          "Creation’s male-female one-flesh design outranks hard-heart loopholes"
+        ],
+        [
+          "First = Servant of All (v. 44)",
+          "1 Cor 9:19; 15:9–10; Eph 3:8",
+          "Universal Kingdom law — strikingly lived out by Apostle Paul!"
+        ],
+        [
+          "Ransom for Many (v. 45)",
+          "Job 33:23–28 (`כֹּפֶר`); Isa 53:10–12; Dan 7:13",
+          "Son of Man pays substitutionary redemption price (`λύτρον ἀντί`)"
+        ],
+        [
+          "Bartimaeus at Jericho (vv. 46–52)",
+          "Matt 20 / Mark 10 / Luke 18 twin Jericho; John 1:51",
+          "Leaving Old Jericho / entering Herodian Jericho; sheds beggar’s cloak to follow!"
+        ]
+      ]
+    }
+  ]
+}

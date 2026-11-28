@@ -3400,6 +3400,138 @@
       "subtitle": "The Gospel’s Opening Trumpet — Malachi 3:1 + Isaiah 40:3 (“Prepare the Way of YHWH!”), Trans"
     },
     {
+      "id": "mark_2",
+      "file": "chapters/mark_2.json",
+      "book": "Mark",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 2",
+      "lxxLabel": "GNT",
+      "subtitle": "The Roof-Lowering Paralytic & Forgiving Sins as `Son of Man` (`vv. 1–12` ← `Ps 103:3; Isa 43"
+    },
+    {
+      "id": "mark_3",
+      "file": "chapters/mark_3.json",
+      "book": "Mark",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 3",
+      "lxxLabel": "GNT",
+      "subtitle": "The Withered Hand & Pharisees Plotting With Herodians (`vv. 1–6`), Ascending the Mountain to"
+    },
+    {
+      "id": "mark_4",
+      "file": "chapters/mark_4.json",
+      "book": "Mark",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 4",
+      "lxxLabel": "GNT",
+      "subtitle": "The Parable of the Sower & `Isaiah 6:9–10` Mystery (`vv. 1–20`), Mark’s Unique Growing Seed "
+    },
+    {
+      "id": "mark_5",
+      "file": "chapters/mark_5.json",
+      "book": "Mark",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 5",
+      "lxxLabel": "GNT",
+      "subtitle": "The Gerasene Demoniac “Legion” Among Tombs & Swine (`vv. 1–20` ← `Isa 65:4; 1 Enoch 15–16`),"
+    },
+    {
+      "id": "mark_6",
+      "file": "chapters/mark_6.json",
+      "book": "Mark",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 6",
+      "lxxLabel": "GNT",
+      "subtitle": "Rejection in Nazareth & Naming Jesus’s Brothers (`vv. 1–6`), Sending the Twelve Two-by-Two ("
+    },
+    {
+      "id": "mark_7",
+      "file": "chapters/mark_7.json",
+      "book": "Mark",
+      "chapter": 7,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 7",
+      "lxxLabel": "GNT",
+      "subtitle": "Scripture vs. Human Tradition & Verbatim `LXX Isaiah 29:13` (`vv. 1–13`), True Heart-Defilem"
+    },
+    {
+      "id": "mark_8",
+      "file": "chapters/mark_8.json",
+      "book": "Mark",
+      "chapter": 8,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 8",
+      "lxxLabel": "GNT",
+      "subtitle": "Feeding 4,000 Gentiles & the Two-Basket Mystery (`vv. 1–21`: 12 Jewish `Kophinoi` vs. 7 Gent"
+    },
+    {
+      "id": "mark_9",
+      "file": "chapters/mark_9.json",
+      "book": "Mark",
+      "chapter": 9,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 9",
+      "lxxLabel": "GNT",
+      "subtitle": "The Transfiguration With Moses & Elijah on the High Mountain (`vv. 1–13` ← `Exod 24:16; Deut"
+    },
+    {
+      "id": "mark_10",
+      "file": "chapters/mark_10.json",
+      "book": "Mark",
+      "chapter": 10,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 10",
+      "lxxLabel": "GNT",
+      "subtitle": "Genesis Creation Marriage Over Hard-Heart Divorce (`vv. 1–12` ← `Gen 1:27; 2:24`), Blessing "
+    },
+    {
+      "id": "mark_11",
+      "file": "chapters/mark_11.json",
+      "book": "Mark",
+      "chapter": 11,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 11",
+      "lxxLabel": "GNT",
+      "subtitle": "Palm Sunday Triumphal Entry on the Unridden Colt (`vv. 1–11` ← `Zech 9:9; Ps 118:25–26`), Th"
+    },
+    {
+      "id": "mark_12",
+      "file": "chapters/mark_12.json",
+      "book": "Mark",
+      "chapter": 12,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 12",
+      "lxxLabel": "GNT",
+      "subtitle": "The Wicked Tenants & Rejected Cornerstone (`vv. 1–12` ← `Isa 5:1–7; Ps 118:22–23`), Caesar’s"
+    },
+    {
+      "id": "mark_13",
+      "file": "chapters/mark_13.json",
+      "book": "Mark",
+      "chapter": 13,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 13",
+      "lxxLabel": "GNT",
+      "subtitle": "The Olivet Discourse (`Matt 24 / Mark 13 / Luke 21`) — Temple Stones Cast Down (`vv. 1–4`), "
+    },
+    {
       "id": "mark_14",
       "file": "chapters/mark_14.json",
       "book": "Mark",
@@ -3409,6 +3541,28 @@
       "label": "Mark 14",
       "lxxLabel": "GNT",
       "subtitle": "Bethany Burial Anointing, The New Covenant Cup, Zechariah 13:7’s Struck Shepherd & The Supre"
+    },
+    {
+      "id": "mark_15",
+      "file": "chapters/mark_15.json",
+      "book": "Mark",
+      "chapter": 15,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 15",
+      "lxxLabel": "GNT",
+      "subtitle": "Trial Before Pilate & Barabbas (“Son of the Father”) Freed (`vv. 1–15`), Simon of Cyrene — F"
+    },
+    {
+      "id": "mark_16",
+      "file": "chapters/mark_16.json",
+      "book": "Mark",
+      "chapter": 16,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Mark 16",
+      "lxxLabel": "GNT",
+      "subtitle": "The Rolled-Away Stone & Angelic Message “Tell His Disciples AND PETER!” (`vv. 1–8`), Transpa"
     },
     {
       "id": "luke_1",
@@ -3532,6 +3686,39 @@
       "subtitle": "NT Decoder Key — Feeding the 5,000, Walking on the Sea as YHWH Alone (Job 9:8; Ps 107:28–30!"
     },
     {
+      "id": "john_7",
+      "file": "chapters/john_7.json",
+      "book": "John",
+      "chapter": 7,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 7",
+      "lxxLabel": "GNT",
+      "subtitle": "The Feast of Tabernacles (`Sukkot`!), Hidden Messianic Origin & Irenaeus’s Dan Clue (`v. 27`"
+    },
+    {
+      "id": "john_8",
+      "file": "chapters/john_8.json",
+      "book": "John",
+      "chapter": 8,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 8",
+      "lxxLabel": "GNT",
+      "subtitle": "Writing in the Dust (`vv. 6–8` ← `Jer 17:13`), “I AM the Light of the World!” (`v. 12` ← `Ps"
+    },
+    {
+      "id": "john_9",
+      "file": "chapters/john_9.json",
+      "book": "John",
+      "chapter": 9,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 9",
+      "lxxLabel": "GNT",
+      "subtitle": "“The Night Cometh When No Man Can Work” (`v. 4`), Re-Creating Sight From Clay Like Genesis 2"
+    },
+    {
       "id": "john_10",
       "file": "chapters/john_10.json",
       "book": "John",
@@ -3543,6 +3730,17 @@
       "subtitle": "The Good Shepherd of Ezekiel 34, “Other Sheep” Welded Into ONE Flock, Hanukkah’s “I and My F"
     },
     {
+      "id": "john_11",
+      "file": "chapters/john_11.json",
+      "book": "John",
+      "chapter": 11,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 11",
+      "lxxLabel": "GNT",
+      "subtitle": "Waiting Two Days (`v. 6` ← `Hos 6:2`), Walking in Scripture’s Light (`v. 10` ← `Isa 8:20`), "
+    },
+    {
       "id": "john_12",
       "file": "chapters/john_12.json",
       "book": "John",
@@ -3552,6 +3750,105 @@
       "label": "John 12",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Mary’s Anointing, Palm Sunday (Ps 118:26; Zech 9:9), Seeking Greeks Trigger"
+    },
+    {
+      "id": "john_13",
+      "file": "chapters/john_13.json",
+      "book": "John",
+      "chapter": 13,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 13",
+      "lxxLabel": "GNT",
+      "subtitle": "Opening the Upper Room Discourse (`chs. 13–17`)! The Sovereign King Kneeling to Wash Dusty F"
+    },
+    {
+      "id": "john_14",
+      "file": "chapters/john_14.json",
+      "book": "John",
+      "chapter": 14,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 14",
+      "lxxLabel": "GNT",
+      "subtitle": "The Father’s House & Bridegroom’s Return (`vv. 1–3`), “I Am the Way, the Truth, and the Life"
+    },
+    {
+      "id": "john_15",
+      "file": "chapters/john_15.json",
+      "book": "John",
+      "chapter": 15,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 15",
+      "lxxLabel": "GNT",
+      "subtitle": "The Seventh `I AM` — “I Am the True Vine” Answering Ezekiel 15 (`vv. 1–8`), Servants vs. Fri"
+    },
+    {
+      "id": "john_16",
+      "file": "chapters/john_16.json",
+      "book": "John",
+      "chapter": 16,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 16",
+      "lxxLabel": "GNT",
+      "subtitle": "The Spirit’s Threefold Courtroom Conviction (`vv. 7–15`), The Travailing Woman & Birth-Joy E"
+    },
+    {
+      "id": "john_17",
+      "file": "chapters/john_17.json",
+      "book": "John",
+      "chapter": 17,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 17",
+      "lxxLabel": "GNT",
+      "subtitle": "The High Priestly Prayer (`vv. 1–26`) — Eternal Life as Knowing the True God & Messiah (`v. "
+    },
+    {
+      "id": "john_18",
+      "file": "chapters/john_18.json",
+      "book": "John",
+      "chapter": 18,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 18",
+      "lxxLabel": "GNT",
+      "subtitle": "Crossing Kidron Like Betrayed David (`v. 1` ← `2 Sam 15:23`), Roman Soldiers Knocked Flat by"
+    },
+    {
+      "id": "john_19",
+      "file": "chapters/john_19.json",
+      "book": "John",
+      "chapter": 19,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 19",
+      "lxxLabel": "GNT",
+      "subtitle": "The Passover Preparation & Trilingual King (`vv. 14–22`), Seamless High-Priestly Coat & Verb"
+    },
+    {
+      "id": "john_20",
+      "file": "chapters/john_20.json",
+      "book": "John",
+      "chapter": 20,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 20",
+      "lxxLabel": "GNT",
+      "subtitle": "The Empty Tomb & Folded Napkin (`vv. 1–10`), Mary at the Garden Tomb & the **`Ruth 1:16–17`*"
+    },
+    {
+      "id": "john_21",
+      "file": "chapters/john_21.json",
+      "book": "John",
+      "chapter": 21,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "John 21",
+      "lxxLabel": "GNT",
+      "subtitle": "Breakfast by the Sea of Tiberias & the 153 Fish in an Unbroken Net (`vv. 1–14` ← `Ezek 47:9–"
     },
     {
       "id": "acts_1",
