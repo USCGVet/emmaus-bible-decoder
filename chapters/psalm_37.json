@@ -82,7 +82,7 @@
           "type": "lxx_bridge",
           "preview": "Quoted verbatim by Jesus in `Matthew 5:5` — the third beatitude (`v. 11` = `LXX 36:11` ← `Matthew 5:5; Romans 4:13; 2 Peter 3:13; Revelation 21:1–7`) → Look at the exact Septuagint words **`οἱ δὲ πραεῖς κληρονομήσουσιν γῆν` (*“But the meek shall inherit the earth!”*)**: **Jesus lifted this line word-for-word into the Sermon on the Mount (`Matthew 5:5`)**. Notice the **fivefold land-inheritance refrain** pulsing across Psalm 37 (`vv. 9, 11, 22, 29, 34` — echoed in the Qumran Dead Sea Scrolls *Pesher* `4Q171`). Ruthless predators grab territory by violence and vanish like smoke (`vv. 10, 20, 35–36`), while the **humble, God-tethered meek** inherit the renewed earth in **abundant `shalom`** (`2 Pet 3:13; Rev 21:7`).",
           "hebrew": "וַעֲנָוִים יִירְשׁוּ־אָרֶץ וְהִתְעַנְּגוּ עַל־רֹב שָׁלוֹם [Ps 37:11] (“But the meek shall inherit the land/earth and delight themselves in abundant peace”)",
-          "lxx_greek": "οἱ δὲ πραεῖς κληρονομήσουσιν γῆν καὶ κατατρυφήσουσιν ἐπὶ πλήθει εἰρήνης [LXX 36:11 — verbatim Matt 5:5!] (“But the meek shall inherit the earth and delight themselves in abundance of peace”)",
+          "lxx_greek": "οἱ δὲ πραεῖς κληρονομήσουσιν γῆν καὶ κατατρυφήσουσιν ἐπὶ πλήθει εἰρήνης [LXX 36:11 — near-verbatim Matt 5:5!] (“But the meek shall inherit the earth and delight themselves in abundance of peace”)",
           "nt_key": "Matthew 5:5; Romans 4:13; 2 Peter 3:13; Revelation 21:7",
           "note": "**Qumran Dead Sea Scrolls Witness (`4Q171`):** The `Pesher on Psalm 37` from Cave 4 already read *“inherit the land/earth”* eschatologically of the faithful end-time congregation.",
           "confidence": "locked",
@@ -227,7 +227,7 @@
         {
           "phrase": "The law of his God is in his heart; and his steps shall not slide.",
           "type": "typology_clock",
-          "preview": "Torah written inside the heart — New Covenant preview (`vv. 30–31` = `LXX 36:30–31` ← `Psalm 40:8; Jeremiah 31:33; Hebrews 8:10; 10:16`) → Why do the righteous man’s footsteps hold steady even when enemies watch to kill him (`v. 32`)? Because **`ὁ νόμος τοῦ θεοῦ αὐτοῦ ἐν καρδίᾳ αὐτοῦ` (*the Torah of his God lives inside his heart*)** — anticipating **`Jeremiah 31:33`**, Christ’s own heart (`Ps 40:8; Heb 10:7`), and the New Covenant Spirit writing God’s Word onto living hearts (`Heb 8:10`).",
+          "preview": "Torah written inside the heart — _New Covenant preview_ (`vv. 30–31` = `LXX 36:30–31` ← `Psalm 40:8; Jeremiah 31:33; Hebrews 8:10; 10:16`) → Why do the righteous man’s footsteps hold steady even when enemies watch to kill him (`v. 32`)? Because **`ὁ νόμος τοῦ θεοῦ αὐτοῦ ἐν καρδίᾳ αὐτοῦ` (*the Torah of his God lives inside his heart*)** — anticipating **`Jeremiah 31:33`**, Christ’s own heart (`Ps 40:8; Heb 10:7`), and the New Covenant Spirit writing God’s Word onto living hearts (`Heb 8:10`).",
           "hebrew": "תּוֹרַת אֱלֹהָיו בְּלִבּוֹ לֹא תִמְעַד אֲשֻׁרָיו [Ps 37:31] (“The law [Torah] of his God is in his heart; his steps do not slip”)",
           "lxx_greek": "ὁ νόμος τοῦ θεοῦ αὐτοῦ ἐν καρδίᾳ αὐτοῦ, καὶ οὐχ ὑποσκελισθήσεται τὰ διαβήματα αὐτοῦ [LXX 36:31] (“The law of his God is in his heart, and his steps shall not be tripped up/slide”)",
           "nt_key": "Hebrews 8:10; 10:7, 16; 2 Corinthians 3:3",
@@ -293,7 +293,7 @@
     }
   ],
   "lxx_chapter": 36,
-  "lxx_structural_note": "Brenton LXX tracks **Psalm 37 (`LXX 36:1–40`, offset `0`)**, a full 22-stanza Hebrew **alphabetic wisdom acrostic** (`Aleph`–`Tav`) tackling the timeless test of watching wicked men prosper. **`LXX 36:11`** (**`οἱ δὲ πραεῖς κληρονομήσουσιν γῆν`**) is quoted **word-for-word by Jesus in the Beatitudes (`Matthew 5:5`)**, and Qumran’s **`4QpPs^a` (`4Q171`)** preserves a famous Dead Sea Scrolls *Pesher* interpreting Psalm 37 eschatologically of the faithful end-time remnant inheriting the renewed earth.",
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 37 (`LXX 36:1–40`, offset `0`)**, a full 22-stanza Hebrew **alphabetic wisdom acrostic** (`Aleph`–`Tav`) tackling the timeless test of watching wicked men prosper. **`LXX 36:11`** (**`οἱ δὲ πραεῖς κληρονομήσουσιν γῆν`**) is quoted **word-for-word by Jesus in the Beatitudes (`Matthew 5:5`)**, _and_ Qumran’s **`4QpPs^a` (`4Q171`)** preserves a famous Dead Sea Scrolls *Pesher* interpreting Psalm 37 eschatologically of the faithful end-time remnant inheriting the renewed earth.",
   "exhibits": [
     {
       "id": "psa37_meek_famine_heart_law",

@@ -3,7 +3,7 @@
   "chapter": 38,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "Hezekiah’s Mortal Illness, 15 Years Added, the Sundial Shadow Turned Back Ten Steps (v. 8) & His Psalm of Deliverance From the Gates of Hades (vv. 10–19 → Shadow of Christ’s Resurrection): Stricken with a fatal boil during the Assyrian crisis, King Hezekiah weeps to the wall and receives a striking answer: fifteen extra years of life, deliverance for Jerusalem, and a cosmic sign—the sun’s shadow retreats backward ten degrees on Ahaz’s staircase dial (vv. 1–8). Hezekiah’s unique thanksgiving psalm (found only here in Isaiah, not in 2 Kings 20) descends into “the gates of Hades,” cries out as one delivered up to a lion until morning, celebrates being revived from the pit with all sins cast behind God’s back (vv. 10–17), and vows to praise God among the living (vv. 18–20)—casting a radiant prophetic shadow of the crucified and risen Son of David.",
+  "chapter_summary": "Hezekiah’s Mortal Illness, 15 Years Added, the Sundial Shadow Turned Back Ten Steps (v. 8) & His Psalm of Deliverance From the Gates of Hades (vv. 10–19 → Shadow of Christ’s Resurrection): Stricken with a fatal boil during the Assyrian crisis, King Hezekiah weeps to the wall and receives a striking answer: fifteen extra years of life, deliverance for Jerusalem, and a cosmic sign—the sun’s shadow retreats _backward_ ten degrees on Ahaz’s staircase dial (vv. 1–8). Hezekiah’s unique thanksgiving psalm (found _only_ here in Isaiah, not in 2 Kings 20) descends into “the gates of Hades,” cries out as one delivered up to a lion until morning, celebrates being revived from the pit with all sins cast behind God’s back (vv. 10–17), and vows to praise God among the living (vv. 18–20)—casting a radiant prophetic shadow of the crucified and risen Son of David.",
   "anchors": [
     "politeia_commonwealth",
     "hebrews_9_trigger",
@@ -75,7 +75,7 @@
         {
           "phrase": "I said in the end of my days, I shall go to the gates of the grave: I shall part with the remainder of my years.",
           "type": "typology_clock",
-          "preview": "Descending to “the gates of Hades” (vv. 10–14) → Historically Hezekiah cut off in the prime of life (39 years old, echoing Psalm 102:24) — and prophetically a shadow of the Son of David entering and overcoming the Gates of Hades (Matt 16:18; Acts 2:27, 31).",
+          "preview": "Descending to “_the gates of Hades_” (vv. 10–14) → Historically Hezekiah cut off in the prime of life (39 years old, echoing Psalm 102:24) — _and_ prophetically a shadow of the Son of David entering and overcoming the Gates of Hades (Matt 16:18; Acts 2:27, 31).",
           "hebrew": "אֲנִי אָמַרְתִּי בִּדְמִי יָמַי אֵלֵכָה בְּשַׁעֲרֵי שְׁאוֹל פֻּקַּדְתִּי יֶתֶר שְׁנוֹתָי (“I said, ‘In the middle/quiet of my days I must depart; I am consigned to the gates of Sheol for the rest of my years’”)",
           "lxx_greek": "Ἐγὼ εἶπα ἐν τῷ ὕψει τῶν ἡμερῶν μου Ἐν πύλαις ᾅδου καταλείψω τὰ ἔτη τὰ ἐπίλοιπα (“I said in the prime/height of my days, ‘In the gates of Hades I shall leave behind my remaining years’”)",
           "nt_key": "Matthew 16:18; Acts 2:27, 31; Revelation 1:18; Psalm 102:24",
@@ -135,7 +135,7 @@
           "hebrew": "וְאַתָּה חָשַׁקְתָּ נַפְשִׁי מִשַּׁחַת בְּלִי כִּי הִשְׁלַכְתָּ אַחֲרֵי גֵוְךָ כָּל־חֲטָאָי (“In love You have held back my life from the pit of destruction, for You have cast all my sins behind Your back”)",
           "lxx_greek": "σὺ γὰρ εἵλου μου τὴν ψυχὴν ἵνα μὴ ἀπόληται, καὶ ἀπέρριψας ὀπίσω μου πάσας τὰς ἁμαρτίας (“For You chose my soul that it should not perish, and cast behind me [MT: behind Your back] all sins”)",
           "nt_key": "Micah 7:19; Psalm 103:12; Acts 2:27–32; Colossians 2:13–14",
-          "note": "What a remarkable Gospel declaration in the heart of Isaiah. Notice MT’s tender verb חָשַׁקְתָּ (“You embraced/loved my soul out of the pit of nothingness”) and the total erasure of guilt (“cast all my sins behind Your back”—where an omniscient God chooses never to look at them again), crowned by v. 16’s resurrection cry: “Thou hast revived my breath; and I am comforted, and live!”",
+          "note": "What a remarkable Gospel declaration in the heart of Isaiah. Notice MT’s tender verb חָשַׁקְתָּ (“You embraced/loved my soul out of the pit of nothingness”) and the total erasure of guilt (“cast _all_ my sins behind Your back”—where an omniscient God chooses never to look at them again), crowned by v. 16’s resurrection cry: “Thou hast revived my breath; and I am comforted, and _live_!”",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa38_gates_hades"
@@ -146,7 +146,7 @@
           "phrase": "cast all [my] sins behind me.",
           "greek": "ἀπέρριψας ὀπίσω μου πάσας τὰς ἁμαρτίας",
           "tag": "LXX ⇄ MT",
-          "tip": "MT reads 'behind thy back' (acharei gev-kha) — God permanently puts forgiven sins out of His sight (Mic 7:19; Ps 103:12)."
+          "tip": "MT reads 'behind _thy_ back' (acharei gev-kha) — God permanently puts forgiven sins out of His sight (Mic 7:19; Ps 103:12)."
         }
       ]
     },

@@ -16,7 +16,7 @@
         {
           "phrase": "O Lord, rebuke me not in thy wrath, neither chasten me in thine anger.",
           "type": "typology_clock",
-          "preview": "First of the seven Penitential Psalms — discipline in love, not wrath (`vv. 1–2` ← `Psalm 38:1; Jeremiah 10:24; 1 Corinthians 11:32; Hebrews 12:6`) → Launching the classic seven Penitential Psalms (`Ps 6, 32, 38, 51, 102, 130, 143`), David does not ask to escape loving correction — he begs **not to be corrected in burning wrath (`be-appekha / ἐν τῷ θυμῷ σου`)**. Echoed verbatim in `Ps 38:1` and `Jer 10:24` (*“correct me, but with judgment; not in Thine anger”*), this distinction defines the Gospel: **because Jesus absorbed God’s wrath at Calvary (`Rom 5:9`), believers receive only fatherly love-discipline (`1 Cor 11:32; Heb 12:6`)**.",
+          "preview": "First of the seven Penitential Psalms — discipline in love, _not wrath_ (`vv. 1–2` ← `Psalm 38:1; Jeremiah 10:24; 1 Corinthians 11:32; Hebrews 12:6`) → Launching the classic seven Penitential Psalms (`Ps 6, 32, 38, 51, 102, 130, 143`), David does _not_ ask to escape loving correction — he begs **_not_ to be corrected in burning wrath (`be-appekha / ἐν τῷ θυμῷ σου`)**. Echoed verbatim in `Ps 38:1` and `Jer 10:24` (*“correct me, but with judgment; not in Thine anger”*), this distinction defines the Gospel: **because Jesus absorbed God’s wrath at Calvary (`Rom 5:9`), believers receive _only_ fatherly love-discipline (`1 Cor 11:32; Heb 12:6`)**.",
           "hebrew": "יְהוָה אַל־בְּאַפְּךָ תוֹכִיחֵנִי וְאַל־בַּחֲמָתְךָ תְיַסְּרֵנִי [Ps 6:1] (“O YHWH, do not rebuke me in Your anger, nor discipline me in Your burning wrath”)",
           "lxx_greek": "Κύριε, μὴ τῷ θυμῷ σου ἐλέγξῃς με μηδὲ τῇ ὀργῇ σου παιδεύσῃς με [LXX 6:2] (“O Lord, do not rebuke me in Your wrath, nor chasten me in Your anger”)",
           "nt_key": "Romans 5:9; 1 Corinthians 11:32; Hebrews 12:5–11",
@@ -66,7 +66,7 @@
         {
           "phrase": "For in death no man remembers thee: and who will give thee thanks in Hades?",
           "type": "lxx_bridge",
-          "preview": "The silence of Sheol/Hades before resurrection dawn (`v. 5` ← `Psalm 30:9; 115:17; Isaiah 38:18; 2 Timothy 1:10`) → David appeals to God’s own glory: a silent corpse in the grave cannot lead Israel’s public sanctuary praise (`Isa 38:18–19` — Hezekiah’s exact argument in your `Job 33:24` note). Notice this is not denying conscious afterlife (`contrast Ps 16:10–11; 73:24; Luke 23:43; 2 Cor 5:8`) — it reflects Old Testament earthly worship perspective *before* Christ shattered Hades’s bars and brought **`“life and immortality to light”` (`2 Tim 1:10; Rev 1:18`)**.",
+          "preview": "The silence of Sheol/Hades before resurrection dawn (`v. 5` ← `Psalm 30:9; 115:17; Isaiah 38:18; 2 Timothy 1:10`) → David appeals to God’s own glory: a silent corpse in the grave cannot lead Israel’s public sanctuary praise (`Isa 38:18–19` — Hezekiah’s exact argument in your `Job 33:24` note). Notice this is _not_ denying conscious afterlife (`contrast Ps 16:10–11; 73:24; Luke 23:43; 2 Cor 5:8`) — it reflects Old Testament earthly worship perspective *before* Christ shattered Hades’s bars and brought **`“life and immortality to light”` (`2 Tim 1:10; Rev 1:18`)**.",
           "hebrew": "כִּי אֵין בַּמָּוֶת זִכְרֶךָ בִּשְׁאוֹל מִי יוֹדֶה־לָּךְ [Ps 6:5] (“For in death there is no remembrance of You; in Sheol who will give You praise?”)",
           "lxx_greek": "ὅτι οὐκ ἔστιν ἐν τῷ θανάτῳ ὁ μνημονεύων σου· ἐν δὲ τῷ ᾅδῃ τίς ἐξομολογήσεταί σοι; [LXX 6:6] (“For in death there is none remembering You; and in Hades who will give thanks to You?”)",
           "nt_key": "Luke 23:43; 2 Corinthians 5:8; 2 Timothy 1:10; Revelation 1:18",
@@ -131,7 +131,7 @@
     }
   ],
   "lxx_chapter": 6,
-  "lxx_structural_note": "Brenton LXX tracks **Psalm 6 (`LXX 6:2–11` = `MT 6:1–10`, offset `+1`)** (`LXX 6:1` holds the superscription: *“For the end, a Psalm of David among the Hymns for the eighth [`Sheminith` / ὀγδόης]”* — which early Fathers linked to **the Eighth Day of Resurrection & New Creation**). Look at **two direct echoes on Jesus’s own lips**: **`v. 3` (`LXX 6:4`) → `John 12:27`** and **`v. 8` (`LXX 6:9`) → `Matthew 7:23 / Luke 13:27`**.",
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 6 (`LXX 6:2–11` = `MT 6:1–10`, offset `+1`)** (`LXX 6:1` holds the superscription: *“For the end, a Psalm of David among the Hymns for the eighth [`Sheminith` / ὀγδόης]”* — which early Fathers linked to **the Eighth Day of Resurrection & New Creation**). Look at **_two_ direct echoes on Jesus’s own lips**: **`v. 3` (`LXX 6:4`) → `John 12:27`** _and_ **`v. 8` (`LXX 6:9`) → `Matthew 7:23 / Luke 13:27`**.",
   "exhibits": [
     {
       "id": "psa6_john1227_matt723",

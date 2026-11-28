@@ -3,7 +3,7 @@
   "chapter": 49,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "The Second Servant Song — Sharp-Sword Mouth (Rev 1:16), “Light of the Gentiles” (Acts 13:47), “Day of Salvation” (2 Cor 6:2), Lamb Leading by Fountains (Rev 7:16–17) & Zion Engraved on God’s Hands: Called from Mary’s womb with a sharp-sword mouth (vv. 1–2), Messiah is faithful “Israel” sent to restore the tribes of Jacob and serve as Light to the Gentiles (vv. 3–6 → verbatim Acts 13:47), answers Paul’s “now is the day of salvation” (v. 8 → verbatim 2 Cor 6:2), shepherds the redeemed where heat and sun never strike (v. 10 → verbatim Rev 7:16–17), engraves Zion’s walls onto His own hands (vv. 15–16), and rescues captives from the “giant” (vv. 24–25 → Matt 12:29).",
+  "chapter_summary": "The Second Servant Song — Sharp-Sword Mouth (Rev 1:16), “Light of the Gentiles” (Acts 13:47), “Day of Salvation” (2 Cor 6:2), Lamb Leading by Fountains (Rev 7:16–17) & Zion Engraved on God’s Hands: Called from Mary’s womb with a sharp-sword mouth (vv. 1–2), Messiah _is_ faithful “Israel” sent to restore the tribes of Jacob _and_ serve as Light to the Gentiles (vv. 3–6 → verbatim Acts 13:47), answers Paul’s “now is the day of salvation” (v. 8 → verbatim 2 Cor 6:2), shepherds the redeemed where heat and sun never strike (v. 10 → verbatim Rev 7:16–17), engraves Zion’s walls onto His own hands (vv. 15–16), and rescues captives from the “giant” (vv. 24–25 → Matt 12:29).",
   "anchors": [
     "politeia_commonwealth",
     "hebrews_9_trigger",
@@ -22,11 +22,11 @@
         {
           "phrase": "and he has made my mouth as a sharp sword, and he has hid me under the shadow of his hand;",
           "type": "lxx_bridge",
-          "preview": "Mouth as a sharp sword (ὡς μάχαιραν ὀξεῖαν) + called from the womb as “Israel” (vv. 1–3) → Direct OT source of Revelation 1:16 & 19:15 (“out of His mouth went a sharp sword”).",
+          "preview": "Mouth as a sharp sword (ὡς μάχαιραν ὀξεῖαν) + called from the womb as “_Israel_” (vv. 1–3) → Direct OT source of Revelation 1:16 & 19:15 (“out of His mouth went a sharp sword”).",
           "hebrew": "וַיָּשֶׂם פִּי כְּחֶרֶב חַדָּה ... v. 3: עַבְדִּי־אָתָּה יִשְׂרָאֵל אֲשֶׁר־בְּךָ אֶתְפָּאָר (“And He made My mouth like a sharp sword” ... v. 3: “You are My servant, Israel, in whom I will be glorified”)",
           "lxx_greek": "καὶ ἔθηκεν τὸ στόμα μου ὡς μάχαιραν ὀξεῖαν ... v. 3: Δοῦλός μου εἶ σύ, Ισραηλ, καὶ ἐν σοὶ δοξασθήσομαι (“And He made My mouth as a sharp sword” ... v. 3: “You are My servant, O Israel, and in You I will be glorified”)",
           "nt_key": "Revelation 1:16; Revelation 19:15; Matthew 1:21; Hebrews 4:12",
-          "note": "Read vv. 1–5 carefully: this Servant is formed in His mother’s womb (v. 1, Mary), called “Israel” (v. 3), and commissioned to “gather Jacob and Israel back to God” (v. 5)—proving this Servant is an individual (Messiah) who embodies true Israel in order to rescue fallen national Israel, wielding the sharp sword of the Word from His mouth (Rev 1:16; 19:15).",
+          "note": "Read vv. 1–5 carefully: this Servant is formed in His mother’s womb (v. 1, Mary), called “_Israel_” (v. 3), _and_ commissioned to “gather Jacob and Israel back to God” (v. 5)—proving this Servant is an _individual_ (Messiah) who embodies true Israel in order to rescue fallen national Israel, wielding the sharp sword of the Word from His mouth (Rev 1:16; 19:15).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa49_servant_nt_locks"
@@ -55,11 +55,11 @@
         {
           "phrase": "to establish the tribes of Jacob, and to recover the dispersion of Israel: behold, I have given thee for the covenant of a race, for a light of the Gentiles, that thou shouldest be for salvation to the end of the earth.",
           "type": "lxx_bridge",
-          "preview": "Quoted verbatim by Paul & Barnabas in Acts 13:47 → Messiah’s twin mandate never pits Gentiles against Israel: He both restores the diaspora tribes of Jacob and shines as salvation to the ends of the earth.",
+          "preview": "Quoted verbatim by Paul & Barnabas in Acts 13:47 → Messiah’s twin mandate _never_ pits Gentiles against Israel: He _both_ restores the diaspora tribes of Jacob _and_ shines as salvation to the ends of the earth.",
           "hebrew": "לְהָקִים אֶת־שִׁבְטֵי יַעֲקֹב וּנְצוּרֵי יִשְׂרָאֵל לְהָשִׁיב וּנְתַתִּיךָ לְאוֹר גּוֹיִם לִהְיוֹת יְשׁוּעָתִי עַד־קְצֵה הָאָרֶץ (“to raise up the tribes of Jacob and bring back the preserved of Israel; I will also make You as a light for the nations, that My salvation [Yeshu’ati] may reach to the end of the earth”)",
           "lxx_greek": "τοῦ στῆσαι τὰς φυλὰς Ιακωβ καὶ τὴν διασπορὰν τοῦ Ισραηλ ἐπιστρέψαι· ἰδοὺ τέθεικά σε εἰς διαθήκην γένους, εἰς φῶς ἐθνῶν τοῦ εἶναί σε εἰς σωτηρίαν ἕως ἐσχάτου τῆς γῆς (“to establish the tribes of Jacob and turn back the dispersion of Israel; behold, I have set You for a covenant of a race, for a light of the Gentiles, that You should be for salvation to the end of the earth”)",
           "nt_key": "Acts 13:47; Luke 2:32; Romans 11:25–26; Acts 1:8",
-          "note": "Here is the deathblow to Replacement Theology: God tells Messiah that restoring only the tribes of Jacob and the diaspora of Israel (τὴν διασπορὰν τοῦ Ισραηλ) is too small a crown for His glory—so He adds the Gentile nations to Him (“a light of the Gentiles... salvation [Heb. Yeshu’ati!] to the end of the earth,” quoted verbatim by Paul and Barnabas in Acts 13:47). Both Israel’s restoration and Gentile salvation belong together in the same verse.",
+          "note": "Here is the deathblow to Replacement Theology: God tells Messiah that restoring _only_ the tribes of Jacob and the diaspora of Israel (τὴν διασπορὰν τοῦ Ισραηλ) is too small a crown for His glory—so He _adds_ the Gentile nations to Him (“a light of the Gentiles... salvation [Heb. Yeshu’ati!] to the end of the earth,” quoted verbatim by Paul and Barnabas in Acts 13:47). Both Israel’s restoration _and_ Gentile salvation belong together in the same verse.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "isa49_servant_nt_locks"
@@ -78,11 +78,11 @@
         {
           "phrase": "In an acceptable time have I heard thee, and in a day of salvation have I succoured thee: and I have formed thee, and given thee for a covenant of the nations, to establish the earth, and to cause to inherit the desert heritages:",
           "type": "lxx_bridge",
-          "preview": "Verbatim LXX quote in 2 Corinthians 6:2 → Paul lifts v. 8 word-for-word (“behold, now is the accepted time; now is the day of salvation”)—linking v. 4’s “not in vain” (2 Cor 6:1) directly to Messiah’s covenant.",
+          "preview": "Verbatim LXX quote in 2 Corinthians 6:2 → Paul lifts v. 8 word-for-word (“behold, _now_ is the accepted time; _now_ is the day of salvation”)—linking v. 4’s “not in vain” (2 Cor 6:1) directly to Messiah’s covenant.",
           "hebrew": "בְּעֵת רָצוֹן עֲנִיתִיךָ וּבְיוֹם יְשׁוּעָה עֲזַרְתִּיךָ ... לְהָקִים אֶרֶץ לְהַנְחִיל נְחָלוֹת שֹׁמֵמוֹת (“In a time of favor I have answered You; in a day of salvation I have helped You ... to establish the land, to apportion the desolate heritages”)",
           "lxx_greek": "Καιρῷ δεκτῷ ἐπήκουσά σου καὶ ἐν ἡμέρᾳ σωτηρίας ἐβοήθησά σοι καὶ ἔδωκά σε εἰς διαθήκην ἐθνῶν τοῦ καταστῆσαι τὴν γῆν καὶ κληρονομῆσαι κληρονομίας ἐρήμους (“In an acceptable time I have heard You, and in a day of salvation I have helped You, and given You for a covenant of nations, to establish the earth and inherit desolate heritages”)",
           "nt_key": "2 Corinthians 6:1–2; Isaiah 61:2; Luke 4:19; Romans 8:19–22",
-          "note": "In 2 Corinthians 6:1–2, Paul quotes LXX Isaiah 49:8 word for word—right after echoing v. 4 (“receive not the grace of God in vain”). Notice the two-horizon beauty: the Father answered the Servant at the Cross and Resurrection, opening the “Day of Salvation” right now for Jew and Gentile alike—culminating in the renewal of earth’s “desolate heritages” (v. 8b) after end-times desolation.",
+          "note": "In 2 Corinthians 6:1–2, Paul quotes LXX Isaiah 49:8 _word for word_—right after echoing v. 4 (“receive not the grace of God in vain”). Notice the two-horizon beauty: the Father answered the Servant at the Cross and Resurrection, opening the “Day of Salvation” right _now_ for Jew and Gentile alike—culminating in the renewal of earth’s “desolate heritages” (v. 8b) after end-times desolation.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa49_servant_nt_locks"
@@ -105,7 +105,7 @@
           "hebrew": "לֹא יִרְעָבוּ וְלֹא יִצְמָאוּ וְלֹא־יַכֵּם שָׁרָב וָשָׁמֶשׁ כִּי־מְרַחֲמָם יְנַהֲגֵם וְעַל־מַבּוּעֵי מַיִם יְנַהֲלֵם (“They shall not hunger or thirst, neither scorching wind nor sun shall strike them, for He who has pity on them will lead them, and by springs of water will guide them”)",
           "lxx_greek": "οὐ πεινάσουσιν οὐδὲ διψήσουσιν, οὐδὲ πατάξει αὐτοὺς καύσων οὐδὲ ὁ ἥλιος, ἀλλὰ ὁ ἐλεῶν αὐτοὺς παρακαλέσει καὶ διὰ πηγῶν ὑδάτων ἄξει αὐτούς (“They shall not hunger nor thirst, nor shall scorching heat or sun strike them; but He who has mercy on them shall comfort them and lead them by fountains of waters”)",
           "nt_key": "Revelation 7:16–17; Psalm 23:2; Isaiah 43:2; John 4:14",
-          "note": "Open Revelation 7:16–17 beside Isaiah 49:10 and read them side by side: “They shall hunger no more, neither thirst any more; neither shall the sun light on them, nor any heat. For the Lamb... shall lead them unto living fountains of waters!” Isaiah’s Second-Exodus shepherd is the Slain Lamb sheltering His redeemed out of tribulation.",
+          "note": "Open Revelation 7:16–17 beside Isaiah 49:10 and read them side by side: “They shall hunger no more, neither thirst any more; neither shall the sun light on them, nor any heat. For the Lamb... shall lead them unto living fountains of waters!” Isaiah’s Second-Exodus shepherd _is_ the Slain Lamb sheltering His redeemed out of tribulation.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa49_servant_nt_locks"
@@ -156,7 +156,7 @@
           "hebrew": "הֵן עַל־כַּפַּיִם חַקֹּתִיךְ חוֹמֹתַיִךְ נֶגְדִּי תָּמִיד (“Behold, I have engraved/inscribed you on the palms of My hands; your walls are continually before Me”)",
           "lxx_greek": "ἰδοὺ ἐπὶ τῶν χειρῶν μου ἐζωγράφησά σου τὰ τείχη, καὶ ἐνώπιόν μου εἶ διὰ παντός (“Behold, upon My hands I have painted/drawn your walls, and you are continually before Me”)",
           "nt_key": "Romans 11:1–2; John 20:27; Zechariah 12:10; Ezekiel 11:16",
-          "note": "Whenever anyone claims God has permanently abandoned Israel, open Isaiah 49:14–16: Zion cries “The Lord hath forsaken me” (v. 14), and God answers that even if a nursing mother could forget her infant, “Yet will I not forget thee—behold, I have engraved thee upon the palms of My hands!” (and notice v. 17’s curious LXX reading: “thou shalt soon be built by those by whom thou wert destroyed”).",
+          "note": "Whenever anyone claims God has permanently abandoned Israel, open Isaiah 49:14–16: Zion cries “The Lord hath forsaken me” (v. 14), and God answers that even if a nursing mother could forget her infant, “Yet will I _not forget thee_—behold, I have engraved thee upon the palms of My hands!” (and notice v. 17’s curious LXX reading: “thou shalt soon be built by those by whom thou wert destroyed”).",
           "confidence": "locked",
           "anchor": "politeia_commonwealth"
         }
@@ -212,7 +212,7 @@
         {
           "phrase": "Will any one take spoils from a giant? and if one should take [a man] captive unjustly, shall he be delivered?",
           "type": "lxx_bridge",
-          "preview": "Taking spoils from the “giant” (γίγαντος, vv. 24–25) → Jesus’ exact parable of “binding the strong man and spoiling his house” (Matt 12:29; Luke 11:21–22).",
+          "preview": "Taking spoils from the “_giant_” (γίγαντος, vv. 24–25) → Jesus’ exact parable of “binding the strong man and spoiling his house” (Matt 12:29; Luke 11:21–22).",
           "hebrew": "הֲיֻקַּח מִגִּבּוֹר מַלְקוֹחַ ... v. 25: גַּם־שְׁבִי גִבּוֹר יֻקָּח (“Can the prey be taken from the mighty [gibbor]?” ... v. 25: “Even the captives of the mighty shall be taken”)",
           "lxx_greek": "μὴ λήμψεταί τις παρὰ γίγαντος σκῦλα; ... v. 25: ἐάν τις αἰχμαλωτεύσῃ γίγαντα, λήμψεται σκῦλα (“Shall anyone take spoils from a giant?” ... v. 25: “If one take a giant captive, he shall take spoils”)",
           "nt_key": "Matthew 12:29; Luke 11:21–22; Colossians 2:15; Genesis 6:4",
@@ -279,7 +279,7 @@
         [
           "v. 10: No hunger, thirst, sun/heat; led by fountains",
           "οὐ πεινάσουσιν οὐδὲ διψήσουσιν ... διὰ πηγῶν ὑδάτων",
-          "Revelation 7:16–17 (verbatim Lamb shepherding the redeemed)"
+          "Revelation 7:16–17 (near-verbatim Lamb shepherding the redeemed)"
         ]
       ]
     }

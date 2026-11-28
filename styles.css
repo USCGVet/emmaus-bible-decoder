@@ -1265,6 +1265,13 @@ body.has-trail {
   font-variant-numeric: tabular-nums;
 }
 
+/* The author's stress on a word in a note (formerly written in capitals): italic, a touch larger */
+em.stress {
+  font-style: italic;
+  font-size: 1.07em;
+  letter-spacing: 0.005em;
+}
+
 /* Brenton’s lettered LXX verse marker (e.g. ⁷ᵃ) inside a verse */
 .lxx-lettered {
   font-family: var(--font-mono);

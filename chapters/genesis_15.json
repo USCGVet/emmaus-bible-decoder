@@ -3,7 +3,7 @@
   "chapter": 15,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "The Self-Maledictory Blood Covenant: The visible Word of Yahweh leads Abram outside (vv. 1–5), credits Abram’s faith as righteousness (LXX ἐλογίσθη → quoted verbatim 4× in Rom 4, Gal 3, Jas 2), sets the 400-year Egypt / Amorite-iniquity threshold clock (vv. 13–16), puts Abram into an Adamic trance (ἔκστασις), and walks alone as fire and smoke through the severed pieces—swearing on His own life to bear the covenant curse (Anchor B).",
+  "chapter_summary": "The Self-Maledictory Blood Covenant: The visible Word of Yahweh leads Abram outside (vv. 1–5), credits Abram’s faith as righteousness (LXX ἐλογίσθη → quoted verbatim 4× in Rom 4, Gal 3, Jas 2), sets the 400-year Egypt / Amorite-iniquity threshold clock (vv. 13–16), puts Abram into an Adamic trance (ἔκστασις), and walks _alone_ as fire and smoke through the severed pieces—swearing on His own life to bear the covenant curse (Anchor B).",
   "anchors": [
     "hebrews_9_trigger",
     "nested_clocks",
@@ -60,7 +60,7 @@
           "lxx_greek": "καὶ ἐπίστευσεν Αβραμ τῷ θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην (elogisthē — “And Abram believed God, and it was reckoned to him for righteousness”; passive verb)",
           "second_temple_bridge": "1 Maccabees 2:52 cites Gen 15:6 right beside Gen 22 (“Was not Abraham found faithful when tested, and it was reckoned to him as righteousness?”)—anticipating James 2:21–23.",
           "nt_key": "Romans 4:3, 9, 22; Galatians 3:6; James 2:23",
-          "note": "Watch the subtle, unmistakable proof that both Paul and James quoted Genesis 15:6 from the Septuagint: MT Hebrew uses an active verb (“and He [Yahweh] reckoned it to him as righteousness”), whereas the ~200 BC LXX renders it with the divine passive verb ἐλογίσθη (“and it was credited to him for righteousness”). Every single time the New Testament quotes Gen 15:6 (Rom 4:3, 22; Gal 3:6; Jas 2:23), it reproduces LXX’s exact Greek wording—ἐπίστευσεν ... τῷ θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην. Crucially, Abram is declared righteous before circumcision (Gen 17) and 430 years before Sinai (Gal 3:17).",
+          "note": "Watch the subtle, unmistakable proof that both Paul and James quoted Genesis 15:6 from the Septuagint: MT Hebrew uses an _active_ verb (“and He [Yahweh] reckoned it to him as righteousness”), whereas the ~200 BC LXX renders it with the divine _passive_ verb ἐλογίσθη (“and it was credited to him for righteousness”). Every single time the New Testament quotes Gen 15:6 (Rom 4:3, 22; Gal 3:6; Jas 2:23), it reproduces LXX’s exact Greek wording—ἐπίστευσεν ... τῷ θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην. Crucially, Abram is declared righteous _before_ circumcision (Gen 17) and 430 years _before_ Sinai (Gal 3:17).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen15_covenant_cut_table"
@@ -99,11 +99,11 @@
         {
           "phrase": "And about sunset a trance fell upon Abram, and lo! a great gloomy terror falls upon him.",
           "type": "lxx_bridge",
-          "preview": "תַּרְדֵּמָה / ἔκστασις → Exact Adamic “deep sleep” of Gen 2:21—Abram is incapacitated so God alone swears the blood oath.",
+          "preview": "תַּרְדֵּמָה / ἔκστασις → Exact Adamic “deep sleep” of Gen 2:21—Abram is incapacitated so God _alone_ swears the blood oath.",
           "hebrew": "וְתַרְדֵּמָה נָפְלָה עַל־אַבְרָם (tardemah — “And a deep sleep fell upon Abram”; identical supernatural sleep as Adam in Gen 2:21)",
           "lxx_greek": "ἔκστασις ἐπέπεσεν τῷ Αβραμ, καὶ ἰδοὺ φόβος σκοτεινὸς μέγας ἐπιπίπτει αὐτῷ (ekstasis — “A trance/ecstasy fell upon Abram, and behold, a great dark dread fell upon him”)",
           "nt_key": "Genesis 2:21; Acts 10:10; Hebrews 6:13–18; Hebrews 9:15–17",
-          "note": "God deliberately puts Abram into the exact same supernatural sleep (תַּרְדֵּמָה / ἔκστασις) He placed upon Adam in Genesis 2:21—making Abram a helpless spectator rather than a co-signer. Why? So that in v. 17 Abram cannot walk between the severed animal halves; the entire legal burden of the covenant falls unilaterally on Yahweh alone.",
+          "note": "God deliberately puts Abram into the exact same supernatural sleep (תַּרְדֵּמָה / ἔκστασις) He placed upon Adam in Genesis 2:21—making Abram a helpless spectator rather than a co-signer. Why? So that in v. 17 Abram _cannot_ walk between the severed animal halves; the entire legal burden of the covenant falls unilaterally on Yahweh alone.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen15_covenant_cut_table"
@@ -129,7 +129,7 @@
           "hebrew": "גֵּר יִהְיֶה זַרְעֲךָ בְּאֶרֶץ לֹא לָהֶם ... וְעִנּוּ אֹתָם אַרְבַּע מֵאוֹת שָׁנָה (“Your seed shall be a sojourner in a land not theirs ... and they shall afflict them 400 years”)",
           "lxx_greek": "πάροικον ἔσται τὸ σπέρμα σου ἐν γῇ οὐκ ἰδίᾳ ... τετρακόσια ἔτη (paroikon — “Your seed shall be a resident alien in a land not their own ... 400 years”)",
           "nt_key": "Acts 7:6; Galatians 3:17 (430 years from Abraham to Sinai!); Exodus 12:40 (LXX)",
-          "note": "Stephen quotes LXX Gen 15:13’s exact 400-year round number in Acts 7:6 (and notice πάροικον, “resident alien,” Anchor A). Meanwhile, how does Gen 15:13’s 400 years harmonize with Exodus 12:40’s 430 years and Paul’s statement in Galatians 3:17 that Sinai came 430 years after God’s promise to Abraham? The Septuagint solves it instantly: LXX Exodus 12:40 (backed by the Samaritan Pentateuch and Josephus) explicitly reads “the sojourning of the children of Israel in the land of Egypt and in the land of Canaan was 430 years”—matching Paul’s Galatians 3:17 math to the year.",
+          "note": "Stephen quotes LXX Gen 15:13’s exact 400-year round number in Acts 7:6 (and notice πάροικον, “resident alien,” Anchor A). Meanwhile, how does Gen 15:13’s 400 years harmonize with Exodus 12:40’s 430 years _and_ Paul’s statement in Galatians 3:17 that Sinai came 430 years after God’s promise to Abraham? The Septuagint solves it instantly: LXX Exodus 12:40 (backed by the Samaritan Pentateuch and Josephus) explicitly reads “the sojourning of the children of Israel in the land of Egypt and in the land of Canaan was 430 years”—matching Paul’s Galatians 3:17 math to the year.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "gen15_covenant_cut_table"
@@ -170,11 +170,11 @@
         {
           "phrase": "behold a smoking furnace and lamps of fire, which passed between these divided pieces.",
           "type": "legal_covenant",
-          "preview": "Unilateral Self-Maledictory Blood Oath → Yahweh alone walks the torn-animal corridor, swearing on His own life (fulfilled at Calvary, Heb 9:15–17).",
+          "preview": "Unilateral Self-Maledictory Blood Oath → Yahweh _alone_ walks the torn-animal corridor, swearing on His own life (fulfilled at Calvary, Heb 9:15–17).",
           "hebrew": "וְהִנֵּה תַנּוּר עָשָׁן וְלַפִּיד אֵשׁ אֲשֶׁר עָבַר בֵּין הַגְּזָרִים הָאֵלֶּה (tannur ashan ve-lappid esh — “and behold, a smoking furnace and a flaming torch that passed between these pieces”)",
           "lxx_greek": "καὶ ἰδοὺ κλίβανος καπνιζόμενος καὶ λαμπάδες πυρός, αἳ διῆλθον ἀνὰ μέσον τῶν διχοτομημάτων τούτων (“and behold, a smoking furnace and torches of fire, which passed between these divided pieces”)",
           "nt_key": "Jeremiah 34:18–19; Exodus 13:21; Exodus 19:18; Hebrews 9:15–17; Galatians 3:13",
-          "note": "In ancient Near Eastern treaty law (explicitly explained in Jeremiah 34:18–19), “cutting a covenant” (כָּרַת בְּרִית, v. 18) meant slicing sacrificial animals in half and walking down the bloody aisle declaring: “May I be torn apart like these animals if I violate this oath!” Here Abram is fast asleep—Yahweh alone passes down the blood-corridor as a smoking clay oven (תַּנּוּר, tannur) and fiery torch (exact smoke-and-fire theophany of Sinai and the Wilderness Pillar, Ex 13:21; 19:18). God legally places both sides of the death penalty upon Himself—a striking Anchor B preview of Christ’s flesh torn on the Cross to ratify the New Testament (διαθήκη, Heb 9:15–17).",
+          "note": "In ancient Near Eastern treaty law (explicitly explained in Jeremiah 34:18–19), “cutting a covenant” (כָּרַת בְּרִית, v. 18) meant slicing sacrificial animals in half and walking down the bloody aisle declaring: “May I be torn apart like these animals if I violate this oath!” Here Abram is fast asleep—Yahweh _alone_ passes down the blood-corridor as a smoking clay oven (תַּנּוּר, tannur) and fiery torch (exact smoke-and-fire theophany of Sinai and the Wilderness Pillar, Ex 13:21; 19:18). God legally places _both_ sides of the death penalty upon Himself—a striking Anchor B preview of Christ’s flesh torn on the Cross to ratify the New Testament (διαθήκη, Heb 9:15–17).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen15_covenant_cut_table"
@@ -203,7 +203,7 @@
     }
   ],
   "lxx_chapter": 15,
-  "lxx_structural_note": "Genesis 15 supplies two foundational New Testament Septuagint locks: (1) In v. 6, where MT uses an active verb (“He reckoned it to him”), LXX renders it passive—ἐλογίσθη αὐτῷ εἰς δικαιοσύνην (“it was credited to him for righteousness”)—the exact Greek wording quoted verbatim by Paul (Rom 4:3, 22; Gal 3:6) and James (Jas 2:23). (2) In v. 12, LXX translates Abram’s deep sleep as ἔκστασις (identical to Adam’s deep sleep in Gen 2:21), and v. 18 uses διέθετο διαθήκην (“cut/disposed a covenant/testament”).",
+  "lxx_structural_note": "Genesis 15 supplies two foundational New Testament Septuagint locks: (1) In v. 6, where MT uses an active verb (“He reckoned it to him”), LXX renders it passive—ἐλογίσθη αὐτῷ εἰς δικαιοσύνην (“it was credited to him for righteousness”)—the _exact_ Greek wording quoted verbatim by Paul (Rom 4:3, 22; Gal 3:6) and James (Jas 2:23). (2) In v. 12, LXX translates Abram’s deep sleep as ἔκστασις (identical to Adam’s deep sleep in Gen 2:21), and v. 18 uses διέθετο διαθήκην (“cut/disposed a covenant/testament”).",
   "exhibits": [
     {
       "id": "gen15_covenant_cut_table",

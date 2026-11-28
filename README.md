@@ -34,7 +34,7 @@ python -m http.server 8765 --bind 127.0.0.1
 
 Open `http://127.0.0.1:8765/` (or validate all chapter JSON files and mandatory English glosses with `python tools/chapter_tool.py validate`).
 
-**Auto-update (no Ctrl+F5):** `index.html` loads `styles.css`, `versification.js` and `app.js` through a small loader that versions each file by its live server ETag, and reloads a stale cached page once — so visitors get a new deploy on their next normal visit. No `?v=` numbers to bump; if you add a new CSS/JS file, list it in the loader’s `ASSETS`.
+**Auto-update (no Ctrl+F5):** `index.html` loads `styles.css`, `versification.js`, `wording-match.js`, `references.js` and `app.js` through a small loader that versions each file by its live server ETag, and reloads a stale cached page once — so visitors get a new deploy on their next normal visit. No `?v=` numbers to bump; if you add a new CSS/JS file, list it in the loader’s `ASSETS`.
 
 ### Verse references & LXX numbering
 OT chapter files mix numbering systems (Psalms, Malachi and Jeremiah follow English/KJV numbers; Micah 5, Isaiah 9, Hosea, Joel, Genesis 32, Numbers 16–17, Daniel 3 … follow Brenton’s LXX numbers). Every inline reference and chip is resolved through `versification.js`, so the hover/jump opens the verse the point is actually made from (e.g. `Micah 5:2` → codex Micah 5 v. 1, shown as “Micah 5:2 (LXX 5:1)”).
@@ -45,11 +45,13 @@ Writing convention for notes:
 - `Psalm 15:10 [KJV 16:10]`, `Micah 5:2 (LXX 5:1)`, `Exod 22:17 MT / KJV 22:18` — a bracketed or labelled alternate is honoured automatically. Use `MT` only for true Hebrew numbering (Hebrew counts Psalm titles as verses) and `KJV` for English numbering.
 - `Deut 13:6; 17:7; 19:19` / `Jer 51:7, 13` — every item in a list links; a bare `v. 5` / `vv. 6–8` links to the chapter being read (`KJV v. 3` = English numbering).
 - In chapters numbered like Brenton’s LXX, a small **Eng.** number under each verse number gives its English (KJV) verse.
-- Brenton’s *lettered* verses (e.g. Tobit 4:7a–l, 3 Kingdoms 12:24a–z, Proverbs 24:22a–t) are not yet in the chapter files; references to them say so in the popover.
+- Brenton’s *lettered* verses (e.g. 3 Kingdoms 12:24a–z, Proverbs 24:22a–t, Tobit 4:7a–l) sit inline in the verse they follow, marked `⟦24a⟧`, and references to them open that verse.
+- `_word_` marks the author’s spoken stress inside prose (shown in slightly larger italics); keep true capitals such as I AM, YHWH and LORD as capitals.
 
 **Wording highlights:** hovering a reference inside a note softly highlights, in the verse preview, the words the note is quoting next to that link (English “…” quotations, and Greek wording matched against the verse’s Greek, shown on its own line) — and tints the matching quotation in the note while the preview is open. It only appears when the match is confident (`wording-match.js`).
 
 Tools:
+- `python tools/check_verbatim.py` — checks every “verbatim” / “word-for-word” claim against the Greek (LXX vs NT) and lists the ones the Greek doesn’t bear out (best run of identical words: ≥4 verbatim, 2–3 close, ≤1 weak).
 - `python tools/build_greek.py` — rebuilds `greek/<chapter>.json` (Brenton’s Greek LXX aligned to the codex verse numbers; Textus Receptus for the NT, both public domain), loaded on demand for Greek wording highlights.
 - `python tools/build_versification.py` — rebuilds the verse map in `versification.js` (run after adding or re-numbering OT chapters; downloads public-domain Brenton/KJV texts into `tools/versification_src/` once).
 - `node tools/audit_verse_refs.js` — audits every reference exactly as the app links it and lists `LXX`-prefixed refs worth a second look.

@@ -75,7 +75,7 @@
           "hebrew": "DSS 4QDeutʲ: בני אלוהים (sons of God) · MT: בְּנֵי יִשְׂרָאֵל (sons of Israel)",
           "greek": "κατὰ ἀριθμὸν ἀγγέλων θεοῦ (Rahlfs LXX Deut 32:8)",
           "tag": "Qumran + LXX -> Acts 2",
-          "tip": "Verified Tri-Witness Notable point. At Babel (**Genesis 10–11**), 70 nations were scattered *before Israel even existed*. Both **Qumran scroll `4QDeutʲ`** (*“sons of God”*) and **Rahlfs LXX** (`ἀγγέλων θεοῦ`, *“angels of God”*) preserve the older cosmic reading: God allotted the 70 nations under Divine Council princes (**Daniel 10:13; Psalm 82**) and took Jacob as His own inheritance (v. 9)—until Jesus reclaimed all nations at **Pentecost (Acts 2)**."
+          "tip": "Verified Tri-Witness Notable point. At Babel (**Genesis 10–11**), 70 nations were scattered *before Israel even existed*. Both **Qumran scroll `4QDeutʲ`** (*“sons of God”*) and **Rahlfs LXX** (`ἀγγέλων θεοῦ`, *“angels of God”*) preserve the older cosmic reading: God allotted the 70 nations under Divine Council princes (**Daniel 10:13; Psalm 82**) and took Jacob as His own inheritance (v. 9)—until Jesus reclaimed _all_ nations at **Pentecost (Acts 2)**."
         }
       ]
     },
@@ -126,11 +126,11 @@
         {
           "phrase": "They sacrificed to devils, and not to God",
           "type": "lxx_bridge",
-          "preview": "ἔθυσαν δαιμονίοις καὶ οὐ θεῷ → Quoted verbatim by Paul in 1 Corinthians 10:20",
+          "preview": "ἔθυσαν δαιμονίοις καὶ οὐ θεῷ → Quoted nearly verbatim by Paul in 1 Corinthians 10:20",
           "hebrew": "יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַּ (yizbechu la-shedim lo eloah — “They sacrificed to demons, not God”)",
           "lxx_greek": "ἔθυσαν δαιμονίοις καὶ οὐ θεῷ (ethysan daimoniois kai ou theō — “They sacrificed to demons and not to God”)",
           "nt_key": "1 Corinthians 10:20; Isaiah 26:14; Revelation 9:20",
-          "note": "Hebrew shedim refers to territorial spirit-lords—directly tying back to the fallen cosmic rulers of v. 8. Paul quotes this exact LXX clause verbatim in 1 Corinthians 10:20 ('what pagans sacrifice they offer to demons and not to God') to show that idolatry is never empty wood or stone—it is covenant commerce with rebel spiritual powers.",
+          "note": "Hebrew shedim refers to territorial spirit-lords—directly tying back to the fallen cosmic rulers of v. 8. Paul quotes this LXX clause almost verbatim in 1 Corinthians 10:20 ('what pagans sacrifice they offer to demons and not to God') to show that idolatry is never empty wood or stone—it is covenant commerce with rebel spiritual powers.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth"
         }
@@ -259,7 +259,7 @@
           "hebrew": "לִי נָקָם וְשִׁלֵּם (li naqam ve-shillem — “Vengeance is Mine, and recompense”)",
           "lxx_greek": "ἐν ἡμέρᾳ ἐκδικήσεως ἀνταποδώσω (en hēmera ekdikēseōs antapodōsō — “In the day of vengeance I will recompense”)",
           "nt_key": "Hebrews 10:30; Romans 12:19; Isaiah 34:8; Isaiah 26:21; Romans 12:19; Hebrews 10:30",
-          "note": "Notice how the author of Hebrews stacks Deuteronomy 32:35–36 (Heb 10:30) right before quoting LXX Isaiah 26:20's μικρὸν ὅσον ὅσον (Heb 10:37)—treating the Song of Moses' Day of Recompense and Isaiah 26's emergence from the Holy Place as the exact same final wrath event. Extra textual gold Nugget: Notice a striking three-way textual witness here. Hebrew MT reads 'Mine is vengeance and recompense' (noun + noun); Brenton LXX reads 'In the day of vengeance I will repay' (reading Hebrew לְיוֹם instead of לִי). Yet both Paul (Rom 12:19) and the Epistle to the Hebrews (Heb 10:30) quote the identical hybrid form: 'Vengeance is mine; I will repay' (Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω) — matching the Samaritan Pentateuch and Targum Onkelos ('Mine is vengeance, and I will repay') word-for-word. That proves early Christian writers knew a wide living stream of pre-Masoretic Hebrew and Targumic texts alongside the Septuagint.",
+          "note": "Notice how the author of Hebrews stacks Deuteronomy 32:35–36 (Heb 10:30) right before quoting LXX Isaiah 26:20's μικρὸν ὅσον ὅσον (Heb 10:37)—treating the Song of Moses' Day of Recompense and Isaiah 26's emergence from the Holy Place as the exact same final wrath event. _Extra textual gold Nugget_: Notice a striking three-way textual witness here. Hebrew MT reads 'Mine is vengeance and recompense' (noun + noun); Brenton LXX reads 'In the day of vengeance I will repay' (reading Hebrew לְיוֹם instead of לִי). _Yet_ both Paul (Rom 12:19) and the Epistle to the Hebrews (Heb 10:30) quote the identical hybrid form: 'Vengeance is mine; I _will repay_' (Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω) — matching the Samaritan Pentateuch and Targum Onkelos ('Mine is vengeance, and I will repay') word-for-word. That proves early Christian writers knew a wide living stream of pre-Masoretic Hebrew and Targumic texts alongside the Septuagint.",
           "confidence": "locked",
           "clock": "wrath_1",
           "anchor": "nested_clocks"
@@ -334,12 +334,12 @@
         {
           "phrase": "Rejoice, ye heavens, with him, and let all the angels of God worship him; rejoice ye Gentiles, with his people",
           "type": "second_temple",
-          "preview": "DSS 4QDeut^q + LXX → Verbatim quotes in Hebrews 1:6 ('let all God's angels worship him') & Romans 15:10 ('rejoice, Gentiles, with his people')",
+          "preview": "DSS 4QDeut^q + LXX → Verbatim quotes in Hebrews 1:6 ('let all God's angels worship him') & Romans 15:10 ('rejoice, Gentiles, _with_ his people')",
           "hebrew": "MT: הַרְנִינוּ גוֹיִם עַמּוֹ · DSS 4QDeut^q adds: הרנינו שמים עמו והשתחוו לו כל אלהים ('Rejoice, O heavens, with him; bow down to him, all gods/angels')",
           "lxx_greek": "Εὐφράνθητε, οὐρανοί, ἅμα αὐτῷ, καὶ προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ· εὐφράνθητε, ἔθνη, μετὰ τοῦ λαοῦ αὐτοῦ (“Rejoice, O heavens, with Him, and let all the angels of God worship Him; rejoice, O Gentiles, with His people”)",
           "second_temple_bridge": "Dead Sea Scroll 4QDeut^q (4Q44) vindicates the expanded 8-line LXX stanza that was shortened in the medieval Masoretic Text",
           "nt_key": "Hebrews 1:6; Romans 15:10; Revelation 19:2; Isaiah 26:21",
-          "note": "Two seismic Luke 24 keys sit side by side here: (1) Hebrews 1:6 quotes the DSS/LXX line 'Let all God's angels worship him' verbatim to prove Christ's supremacy over the Divine Council powers of v. 8; (2) Paul quotes 'Rejoice, Gentiles, with His people' verbatim in Romans 15:10—sealing non-supersessionism as both Israel and naturalized nations celebrate the cleansing of the land.",
+          "note": "Two seismic Luke 24 keys sit side by side here: (1) Hebrews 1:6 quotes the DSS/LXX line 'Let all God's angels worship him' verbatim to prove Christ's supremacy over the Divine Council powers of v. 8; (2) Paul quotes 'Rejoice, Gentiles, _with_ His people' verbatim in Romans 15:10—sealing non-supersessionism as both Israel and naturalized nations celebrate the cleansing of the land.",
           "confidence": "locked",
           "clock": "wrath_1",
           "anchor": "politeia_commonwealth",
@@ -478,7 +478,7 @@
         {
           "marker": "Climax · v. 39–43",
           "title": "‘I AM’ Makes Alive, Avenges Blood & Cleanses the Land",
-          "detail": "The angelic council worships the Son (Heb 1:6), martyrs' blood is avenged (Isa 26:21; Rev 19:2), and Gentiles rejoice with Israel (Rom 15:10).",
+          "detail": "The angelic council worships the Son (Heb 1:6), martyrs' blood is avenged (Isa 26:21; Rev 19:2), and Gentiles rejoice _with_ Israel (Rom 15:10).",
           "verse": 43
         }
       ]

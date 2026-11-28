@@ -435,7 +435,9 @@
   function resolveLocalVerseRef(vStart, vEnd, before, after) {
     const d = state.chapterData;
     if (!d || !d.book || !Array.isArray(d.verses) || !state.currentId) return null;
-    if (/^\s+(?:of|in|from)\s/i.test(after)) return null; // “v. 3 of Psalm 22” is about another passage
+    // “v. 3 of Psalm 22” is about another passage — but “v. 9 in Ephesians 5:2” (a full chapter:verse) still means this chapter
+    const away = /^\s+(?:of|in|from)\s+(.*)/i.exec(after);
+    if (away && !/^(?:[1-4]\s*)?[A-Za-z][A-Za-z.]*(?:\s[A-Za-z][A-Za-z.]*)?\s+\d+:\d+/.test(away[1])) return null;
     const book = d.book;
     const ch = Number(d.chapter);
     const slug = book.toLowerCase().replace(/\s+/g, '_');
@@ -548,9 +550,15 @@
     return out + part.slice(at);
   }
 
+  /** `_word_` marks the author's stress on a word (it used to be written in capitals): italic, a touch larger */
+  const STRESS_RE = /(^|[^\p{L}\p{N}])_([^_\n]+?)_(?![\p{L}\p{N}])/gu;
+
   function formatInlineMarkdown(str = '') {
     const mdHtml = escapeHtml(str)
       .replace(/`([^`]+)`/g, '<code>$1</code>')
+      .split(/(<code>[\s\S]*?<\/code>)/)
+      .map((part) => (part.startsWith('<code>') ? part : part.replace(STRESS_RE, '$1<em class="stress">$2</em>')))
+      .join('')
       .replace(/\*\*((?:[^*\n]|\*(?!\*))+)\*\*/g, '<strong>$1</strong>')
       .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
     return linkifyVerseRefsInHtml(mdHtml);
@@ -650,31 +658,31 @@
   }
 
   const api = {
-    BOOK_ALIASES,
-    PATRIARCH_CHAPTER_MAP,
-    CANON_66,
-    SECOND_TEMPLE_23,
-    ALL_BOOKS,
-    BOOK_META_BY_NAME,
-    SINGLE_CHAPTER_BOOK_SET,
-    escapeHtml,
-    formatInlineMarkdown,
-    linkifyVerseRefsInHtml,
-    parseVerseReference,
-    englishVerseNumber,
-    chapterUsesLxxVerseNumbers,
-    mapToCodexVerse,
-    resolveInlineVerseMatch,
-    buildInlineVerseRefRegex,
-    INLINE_VERSE_REF_REGEX,
-    decodeBasicEntities,
-    textBeforePart,
-    textAfterPart,
-    verseRefAnchor,
-    REF_CONTINUATION_RE,
-    LOCAL_VERSE_RE,
-    isBookNumberPrefix,
-    resolveLocalVerseRef,
+    BOOK_ALIASES,
+    PATRIARCH_CHAPTER_MAP,
+    CANON_66,
+    SECOND_TEMPLE_23,
+    ALL_BOOKS,
+    BOOK_META_BY_NAME,
+    SINGLE_CHAPTER_BOOK_SET,
+    escapeHtml,
+    formatInlineMarkdown,
+    linkifyVerseRefsInHtml,
+    parseVerseReference,
+    englishVerseNumber,
+    chapterUsesLxxVerseNumbers,
+    mapToCodexVerse,
+    resolveInlineVerseMatch,
+    buildInlineVerseRefRegex,
+    INLINE_VERSE_REF_REGEX,
+    decodeBasicEntities,
+    textBeforePart,
+    textAfterPart,
+    verseRefAnchor,
+    REF_CONTINUATION_RE,
+    LOCAL_VERSE_RE,
+    isBookNumberPrefix,
+    resolveLocalVerseRef,
     linkifyTextPart,
     setContext
   };

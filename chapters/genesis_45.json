@@ -17,11 +17,11 @@
         {
           "phrase": "and no one stood near Joseph, when he made himself known to his brethren.",
           "type": "lxx_bridge",
-          "preview": "LXX ἀναγνωρίζεσθαι → Quoted verbatim by Stephen in Acts 7:13: “On the second time Joseph was made known to his brothers!”",
+          "preview": "LXX ἀναγνωρίζεσθαι → Quoted verbatim by Stephen in Acts 7:13: “On the _second_ time Joseph was made known to his brothers!”",
           "hebrew": "בְּהִתְוַדַּע יוֹסֵף אֶל־אֶחָיו (be-hitvadda Yosef — “while Joseph made himself known to his brothers”)",
           "lxx_greek": "ἐν τῷ ἀναγνωρίζεσθαι Ιωσηφ τοῖς ἀδελφοῖς αὐτοῦ (anagnōrizesthai — “while Joseph was making himself known to his brothers”)",
           "nt_key": "Acts 7:13 (καὶ ἐν τῷ δευτέρῳ ἀνεγνωρίσθη Ἰωσὴφ τοῖς ἀδελφοῖς αὐτοῦ); Zechariah 12:10; Romans 11:25–26",
-          "note": "Stephen explicitly decodes Genesis 42–45 as a two-coming Christological pattern in Acts 7:9–13: on the first encounter (Gen 42), his brothers stood right in front of Joseph—dressed as an Egyptian ruler over the Gentile world—and failed to recognize him. Only on the second visit (ἐν τῷ δευτέρῳ, Acts 7:13, lifting LXX Gen 45:1’s exact verb ἀναγνωρίζω) does Joseph dismiss the Gentile attendants and unveil himself privately to his brothers, directly prefiguring Zechariah 12:10 when Judah finally recognizes the pierced Messiah.",
+          "note": "Stephen explicitly decodes Genesis 42–45 as a two-coming Christological pattern in Acts 7:9–13: on the _first_ encounter (Gen 42), his brothers stood right in front of Joseph—dressed as an Egyptian ruler over the Gentile world—and failed to recognize him. Only on the _second_ visit (ἐν τῷ δευτέρῳ, Acts 7:13, lifting LXX Gen 45:1’s exact verb ἀναγνωρίζω) does Joseph dismiss the Gentile attendants and unveil himself privately to his brothers, directly prefiguring Zechariah 12:10 when Judah finally recognizes the pierced Messiah.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "gen45_joseph_christ_table"
@@ -90,7 +90,7 @@
           "hebrew": "לָשׂוּם לָכֶם שְׁאֵרִית בָּאָרֶץ וּלְהַחֲיוֹת לָכֶם לִפְלֵיטָה גְּדֹלָה (she’erit ... li-fleitah gedolah — “to preserve for you a remnant on earth and to keep you alive for a great deliverance”)",
           "lxx_greek": "ὑπολείπεσθαι ὑμῶν κατάλειμμα ἐπὶ τῆς γῆς καὶ ἐκθρέψαι ὑμῶν κατάλειψιν μεγάλην (kataleimma — “to leave a remnant of you upon the earth and to nourish a great surviving remnant of you”)",
           "nt_key": "Romans 9:27 (τὸ ὑπόλειμμα); Romans 11:5 (λεῖμμα κατ᾽ ἐκλογὴν χάριτος); Zechariah 13:8–9; Isaiah 10:20–22",
-          "note": "Genesis 45:7 introduces the Bible’s very first occurrence of the prophetic Remnant term שְׁאֵרִית (she’erit) / LXX κατάλειμμα—the exact Greek root Paul uses in Romans 9:27 and 11:5 for Israel’s preserved remnant. Notice also the nested clock in v. 6: two years of the 7-year famine have elapsed with five remaining (Anchor E’s 7-year outer frame); right when human strength runs dry (Deut 32:36), Joseph shelters his brothers in Goshen (v. 10—the very sanctuary zone later shielded from the Exodus plagues in Ex 9:26).",
+          "note": "Genesis 45:7 introduces the Bible’s _very first_ occurrence of the prophetic Remnant term שְׁאֵרִית (she’erit) / LXX κατάλειμμα—the exact Greek root Paul uses in Romans 9:27 and 11:5 for Israel’s preserved remnant. Notice also the nested clock in v. 6: two years of the 7-year famine have elapsed with five remaining (Anchor E’s 7-year outer frame); right when human strength runs dry (Deut 32:36), Joseph shelters his brothers in Goshen (v. 10—the very sanctuary zone later shielded from the Exodus plagues in Ex 9:26).",
           "confidence": "locked",
           "clock": "outer_7",
           "anchor": "nested_clocks",
@@ -238,7 +238,7 @@
     }
   ],
   "lxx_chapter": 45,
-  "lxx_structural_note": "Genesis 45 supplies two exact Septuagint bridges quoted directly in the New Testament: (1) v. 1 uses ἀναγνωρίζεσθαι (“made known/recognized”), lifted verbatim by Stephen in Acts 7:13 (“and on the second visit [ἐν τῷ δευτέρῳ] Joseph was made known [ἀνεγνωρίσθη] to his brothers”) to frame Messiah’s rejected first coming versus recognized second coming; and (2) v. 7 renders Scripture’s very first occurrence of “remnant” (שְׁאֵרִית) as κατάλειμμα—the exact Greek noun Paul cites in Romans 9:27 and 11:5 for Israel’s preserved remnant.",
+  "lxx_structural_note": "Genesis 45 supplies two exact Septuagint bridges quoted directly in the New Testament: (1) v. 1 uses ἀναγνωρίζεσθαι (“made known/recognized”), lifted verbatim by Stephen in Acts 7:13 (“and on the _second_ visit [ἐν τῷ δευτέρῳ] Joseph was made known [ἀνεγνωρίσθη] to his brothers”) to frame Messiah’s rejected first coming versus recognized second coming; and (2) v. 7 renders Scripture’s very first occurrence of “remnant” (שְׁאֵרִית) as κατάλειμμα—the exact Greek noun Paul cites in Romans 9:27 and 11:5 for Israel’s preserved remnant.",
   "exhibits": [
     {
       "id": "gen45_joseph_christ_table",
@@ -275,7 +275,7 @@
         ],
         [
           "2nd Visit: “I Am Joseph!” (45:1–3)",
-          "LXX ἀναγνωρίζεσθαι → quoted in Acts 7:13 (“on the second time”)",
+          "LXX ἀναγνωρίζεσθαι → quoted in Acts 7:13 (“on the _second_ time”)",
           "Judah beholds & mourns the Pierced One at His return (Zech 12:10)"
         ],
         [

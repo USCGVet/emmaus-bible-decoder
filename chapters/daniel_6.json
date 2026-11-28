@@ -79,7 +79,7 @@
           "hebrew": "וְכַוִּין פְּתִיחָן לֵהּ בְּעִלִּיתֵהּ נֶגֶד יְרוּשְׁלֶם וְזִמְנִין תְּלָתָה בְיוֹמָא הוּא בָּרֵךְ עַל־בִּרְכוֹהִי וּמְצַלֵּא וּמוֹדֵא קֳדָם אֱלָהֵהּ (“He had windows in his upper chamber open toward Jerusalem; he got down on his knees three times a day and prayed and gave thanks before his God” — MT 6:11 / KJV 6:10 Aramaic)",
           "lxx_greek": "καὶ θυρίδες ἀνεῳγμέναι αὐτῷ ἐν τοῖς ὑπερῴοις αὐτοῦ κατέναντι Ιερουσαλημ, καὶ καιροὺς τρεῖς τῆς ἡμέρας ἦν κάμπτων ἐπὶ τὰ γόνατα αὐτοῦ καὶ προσευχόμενος καὶ ἐξομολογούμενος ἐναντίον τοῦ θεοῦ αὐτοῦ (“And his windows were opened in his upper rooms toward Jerusalem, and three times a day he was bending upon his knees and praying and giving thanks before his God”)",
           "nt_key": "1 Kings 8:46–49; Acts 5:29; Psalm 55:17; Revelation 13:15",
-          "note": "Remember the +1 verse shift: LXX 6:11 = KJV 6:10. Notice Daniel didn’t suddenly put on a theatrical protest—he simply kept doing “as he used to do before,” praying with thanksgiving toward Solomon’s ruined Temple site in faithful obedience to 1 Kings 8:48, even when it carried an immediate death sentence.",
+          "note": "Remember the +1 verse shift: LXX 6:11 = KJV 6:10. Notice Daniel didn’t suddenly put on a theatrical protest—he simply kept doing “as he used to do before,” praying with _thanksgiving_ toward Solomon’s ruined Temple site in faithful obedience to 1 Kings 8:48, even when it carried an immediate death sentence.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "dan6_tomb_resurrection"
@@ -165,7 +165,7 @@
           "hebrew": "אֱלָהִי שְׁלַח מַלְאֲכֵהּ וּסְגַר פֻּם אַרְיָוָתָא וְלָא חַבְּלוּנִי (“My God sent His angel and shut the lions’ mouths, and they have not harmed me” — MT 6:23 / KJV 6:22 Aramaic)",
           "lxx_greek": "ὁ θεός μου ἀπέστειλεν τὸν ἄγγελον αὐτοῦ καὶ ἐνέφραξεν τὰ στόματα τῶν λεόντων, καὶ οὐκ ἐλυμήναντό με (“My God sent His angel and stopped the mouths of the lions, and they did not harm me”)",
           "nt_key": "Hebrews 11:33; 2 Timothy 4:17; 1 Peter 5:8; Daniel 6:27",
-          "note": "Hebrews 11:33 lifts this exact Greek phrase—ἔφραξαν στόματα λεόντων (“stopped mouths of lions”)—straight from LXX Daniel 6:23, while Paul echoes it in 2 Timothy 4:17 (“I was delivered out of the mouth of the lion”). And look at LXX v. 25 (= KJV 6:24): the moment Daniel’s accusers hit the pit, the starving lions crush them before they reach the floor—proving the lions weren’t full, their jaws were supernaturally locked by the Angel of the Lord.",
+          "note": "Hebrews 11:33 lifts _this exact_ Greek phrase—ἔφραξαν στόματα λεόντων (“stopped mouths of lions”)—straight from LXX Daniel 6:23, while Paul echoes it in 2 Timothy 4:17 (“I was delivered out of the mouth of the lion”). And look at LXX v. 25 (= KJV 6:24): the moment Daniel’s accusers hit the pit, the starving lions crush them before they reach the floor—proving the lions weren’t full, their jaws were supernaturally locked by the Angel of the Lord.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "dan6_tomb_resurrection"
@@ -212,7 +212,7 @@
     }
   ],
   "lxx_chapter": 6,
-  "lxx_structural_note": "Critical +1 Verse Offset in Daniel 6. Both Hebrew/Aramaic MT and Brenton LXX place KJV Daniel 5:31 (“And Darius the Mede succeeded to the kingdom, being sixty-two years old”) as Daniel 6:1 (29 verses total), shifting every verse of KJV Daniel 6 (28 verses) up by +1 in LXX: LXX 6:11 = KJV 6:10 (praying toward Jerusalem); LXX 6:18 = KJV 6:17 (sealed stone); LXX 6:23 = KJV 6:22 (angel shutting lions’ mouths).",
+  "lxx_structural_note": "Critical +1 Verse Offset in Daniel 6. Both Hebrew/Aramaic MT and Brenton LXX place KJV Daniel 5:31 (“And Darius the Mede succeeded to the kingdom, being sixty-two years old”) as Daniel 6:1 (29 verses total), shifting _every_ verse of KJV Daniel 6 (28 verses) up by +1 in LXX: LXX 6:11 = KJV 6:10 (praying toward Jerusalem); LXX 6:18 = KJV 6:17 (sealed stone); LXX 6:23 = KJV 6:22 (angel shutting lions’ mouths).",
   "exhibits": [
     {
       "id": "dan6_tomb_resurrection",

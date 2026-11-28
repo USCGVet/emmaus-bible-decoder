@@ -3,7 +3,7 @@
   "chapter": 25,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "The Pivot of the Entire Book of Jeremiah — The Famous 70-Year Babylonian Captivity Clock (vv. 11–12 → Dan 9:2; 2 Chr 36:21), the Cup of Unmixed Wine of Wrath Poured Out Starting at Jerusalem Before All Nations (vv. 15–18, 29 → Rev 14:10; 16:19; 1 Pet 4:17), MT’s Cryptographic Atbash Cipher “Sheshach = Babel” (v. 26), YHWH’s Roar & Global Controversy With All Flesh (vv. 30–31 → 1 Thess 5:3; Rev 19:15), and the Judgment of False Shepherds (vv. 34–38): Delivered in 605 BC (the exact year Nebuchadnezzar first invaded Judah and took Daniel captive), Jeremiah 25 sets two monumental prophetic clocks in motion: (1) the exact 70-year exile decree (vv. 11–12) that Daniel later searched in Daniel 9:2 to unlock the 70 Weeks of Messiah, and (2) the Cup of Unmixed Wrath (vv. 15–38 — placed at LXX Jeremiah 32 after the Oracles Against the Nations) drunk first by Jerusalem and then by every kingdom on earth, ending with Babylon (“Sheshach”) and the global controversy of the Day of the Lord.",
+  "chapter_summary": "The Pivot of the Entire Book of Jeremiah — The Famous 70-Year Babylonian Captivity Clock (vv. 11–12 → Dan 9:2; 2 Chr 36:21), the Cup of Unmixed Wine of Wrath Poured Out Starting at Jerusalem Before All Nations (vv. 15–18, 29 → Rev 14:10; 16:19; 1 Pet 4:17), MT’s Cryptographic Atbash Cipher “Sheshach = Babel” (v. 26), YHWH’s Roar & Global Controversy With All Flesh (vv. 30–31 → 1 Thess 5:3; Rev 19:15), and the Judgment of False Shepherds (vv. 34–38): Delivered in 605 BC (the exact year Nebuchadnezzar first invaded Judah and took Daniel captive), Jeremiah 25 sets _two_ monumental prophetic clocks in motion: (1) the exact 70-year exile decree (vv. 11–12) that Daniel later searched in Daniel 9:2 to unlock the 70 Weeks of Messiah, and (2) the Cup of Unmixed Wrath (vv. 15–38 — placed at LXX Jeremiah 32 after the Oracles Against the Nations) drunk _first_ by Jerusalem and then by every kingdom on earth, ending with Babylon (“Sheshach”) and the global controversy of the Day of the Lord.",
   "anchors": [
     "nested_clocks",
     "hebrews_9_trigger",
@@ -67,11 +67,11 @@
         {
           "phrase": "And all the land shall be a desolation; and they shall serve among the Gentiles seventy years.",
           "type": "typology_clock",
-          "preview": "The 70-year exile clock that launched Daniel 9’s 70 weeks (490 years) → Look at v. 1 (4th year of Jehoiakim = 605 BC, Daniel 1:1) and vv. 11–12: YHWH fixes Judah’s Babylonian servitude at exactly 70 years (70 missed Sabbatical years — 2 Chr 36:21) and then vows to judge Babylon itself — the exact scroll Daniel held open in Daniel 9:2 when Gabriel revealed the 70-Weeks Messianic timeline.",
+          "preview": "The 70-year exile clock that launched Daniel 9’s 70 _weeks_ (490 _years_) → Look at v. 1 (4th year of Jehoiakim = 605 BC, Daniel 1:1) and vv. 11–12: YHWH fixes Judah’s Babylonian servitude at exactly 70 years (70 missed Sabbatical years — 2 Chr 36:21) and then vows to judge Babylon itself — the exact scroll Daniel held open in Daniel 9:2 when Gabriel revealed the 70-Weeks Messianic timeline.",
           "hebrew": "וְהָיְתָה כָּל־הָאָרֶץ הַזֹּאת לְחָרְבָּה לְשַׁמָּה וְעָבְדוּ הַגּוֹיִם הָאֵלֶּה אֶת־מֶלֶךְ בָּבֶל שִׁבְעִים שָׁנָה (“This whole land shall become a ruin and a waste, and these nations shall serve the king of Babylon seventy years”)",
           "lxx_greek": "καὶ ἔσται πᾶσα ἡ γῆ εἰς ἀφανισμόν, καὶ δουλεύσουσιν ἐν τοῖς ἔθνεσιν ἑβδομήκοντα ἔτη (“And all the land shall be for desolation, and they shall serve among the nations seventy years”)",
           "nt_key": "2 Chronicles 36:21; Jeremiah 29:10; Daniel 9:2, 24–27; Zechariah 1:12; Revelation 18:22–23",
-          "note": "Catch two massive bridges packed into vv. 10–12. First, v. 10 (“destroy... the voice of the bridegroom and the bride, and the light of a candle [MT adds: sound of the millstones!]”) is lifted virtually verbatim into **Revelation 18:22–23** for final Babylon’s hush. Second, v. 11’s **70-year captivity** (`שִׁבְעִים שָׁנָה` / `ἑβδομήκοντα ἔτη`) is explicitly cited by name in **Daniel 9:2** as the launching key for Gabriel’s 70×7 = 490-year Messianic clock.",
+          "note": "Catch _two_ massive bridges packed into vv. 10–12. First, v. 10 (“destroy... the voice of the bridegroom and the bride, and the light of a candle [MT adds: sound of the millstones!]”) is lifted virtually verbatim into **Revelation 18:22–23** for final Babylon’s hush. Second, v. 11’s **70-year captivity** (`שִׁבְעִים שָׁנָה` / `ἑβδομήκοντα ἔτη`) is explicitly cited by name in **Daniel 9:2** as the launching key for Gabriel’s 70×7 = 490-year Messianic clock.",
           "confidence": "locked",
           "clock": "outer_7",
           "anchor": "nested_clocks",
@@ -96,11 +96,11 @@
         {
           "phrase": "[even] all things that are written in this book.",
           "type": "lxx_bridge",
-          "preview": "Dead Sea Scrolls 4QJer^b & 4QJer^d vindicate LXX Jeremiah's shorter edition → Right at 25:13, LXX Jeremiah [~1/8 shorter than MT] inserts all Oracles Against the Nations — proven at Qumran to rest on an authentic shorter Hebrew scroll.",
+          "preview": "Dead Sea Scrolls 4QJer^b & 4QJer^d vindicate LXX Jeremiah's shorter edition → Right at 25:13, LXX Jeremiah [~1/8 shorter than MT] inserts all Oracles Against the Nations — proven at Qumran to rest on an authentic shorter _Hebrew_ scroll.",
           "hebrew": "אֵת כָּל־הַכָּתוּב בַּסֵּפֶר הַזֶּה (“all that is written in this book”)",
           "lxx_greek": "πάντα τὰ γεγραμμένα ἐν τῷ βιβλίῳ τούτῳ (“all things written in this book”)",
           "nt_key": "Jeremiah 36:32; Revelation 14:8; 18:2",
-          "note": "One of the greatest Dead Sea Scrolls breakthroughs of the 20th century. Right after these words in Jer 25:13, Greek LXX Jeremiah diverges dramatically from Hebrew MT: it omits v. 14, shifts the entire collection of Oracles Against the Nations right into the center of the book (LXX 25:14–32:1 vs. MT chs. 46–51), and runs roughly one-eighth shorter (~2,700 words fewer) overall. For generations critics assumed the Greek translator carelessly abridged Jeremiah — until Qumran Cave 4 uncovered 4QJer^b and 4QJer^d, actual Hebrew fragments exhibiting the exact shorter text and arrangement of the LXX. Two authentic Hebrew editions of Jeremiah (echoing Jer 36:32, where Jeremiah and Baruch rewrote and expanded the scroll) circulated side by side in Second Temple Israel.",
+          "note": "One of the greatest Dead Sea Scrolls breakthroughs of the 20th century. Right after these words in Jer 25:13, Greek LXX Jeremiah diverges dramatically from Hebrew MT: it omits v. 14, shifts the entire collection of Oracles Against the Nations right into the center of the book (LXX 25:14–32:1 vs. MT chs. 46–51), and runs roughly _one-eighth shorter_ (~2,700 words fewer) overall. For generations critics assumed the Greek translator carelessly abridged Jeremiah — until Qumran Cave 4 uncovered 4QJer^b and 4QJer^d, actual _Hebrew_ fragments exhibiting the exact shorter text and arrangement of the LXX. Two authentic Hebrew editions of Jeremiah (echoing Jer 36:32, where Jeremiah and Baruch rewrote and expanded the scroll) circulated side by side in Second Temple Israel.",
           "confidence": "locked",
           "anchor": "lxx_bridge"
         }
@@ -118,11 +118,11 @@
         {
           "phrase": "Thus said the Lord God of Israel; Take the cup of this unmixed wine from mine hand, and thou shalt cause all the nations to drink, to whom I send thee.",
           "type": "lxx_bridge",
-          "preview": "Verbatim LXX source of Revelation 14:10 (“unmixed wine” — οἴνου ἀκράτου) & judgment starting at Jerusalem (v. 18 → 1 Pet 4:17) → LXX Jeremiah 32:15 coins the exact Greek phrase “cup of this unmixed wine” (τὸ ποτήριον τοῦ οἴνου τοῦ ἀκράτου) lifted straight into Revelation 14:10 (“wine of the wrath of God, poured out unmixed into the cup”) — handed first to Jerusalem and Judah (v. 18) before every Gentile empire on earth.",
+          "preview": "Verbatim LXX source of Revelation 14:10 (“unmixed wine” — οἴνου ἀκράτου) & _judgment starting at Jerusalem_ (v. 18 → 1 Pet 4:17) → LXX Jeremiah 32:15 coins the exact Greek phrase “cup of this _unmixed_ wine” (τὸ ποτήριον τοῦ οἴνου τοῦ ἀκράτου) lifted straight into Revelation 14:10 (“wine of the wrath of God, poured out _unmixed_ into the cup”) — handed _first_ to Jerusalem and Judah (v. 18) before every Gentile empire on earth.",
           "hebrew": "קַח אֶת־כּוֹס הַיַּיִן הַחֵמָה הַזֹּאת מִיָּדִי וְהִשְׁקִיתָה אֹתוֹ אֶת־כָּל־הַגּוֹיִם (“Take from My hand this cup of the wine of wrath, and make all the nations drink it”)",
           "lxx_greek": "Λαβὲ τὸ ποτήριον τοῦ οἴνου τοῦ ἀκράτου τούτου ἐκ χειρός μου καὶ ποτιεῖς πάντα τὰ ἔθνη (“Take the cup of this unmixed wine [akratou] from My hand, and you shall make all the nations drink”)",
           "nt_key": "Revelation 14:10; 16:19; 1 Peter 4:17; Isaiah 51:17; Matthew 26:39",
-          "note": "Look at the exact lexical fingerprint linking LXX Jeremiah 25:15 [LXX 32:15] to Revelation 14:10. Ancient wine was normally diluted with water; **ἄκρατος** (*akratos*, “undiluted / full-strength”) means wrath with zero dilution. And notice your v. 18 & v. 29 observation: the cup begins **first with Jerusalem and Judah (`v. 18` & `v. 29`: “I am beginning to afflict the city whereon My Name is called”)** — establishing Peter’s exact principle in **1 Peter 4:17** (*“judgment must begin at the house of God: and if it first begin at us, what shall the end be of them that obey not the gospel?”*)",
+          "note": "Look at the exact lexical fingerprint linking LXX Jeremiah 25:15 [LXX 32:15] to Revelation 14:10. Ancient wine was normally diluted with water; **ἄκρατος** (*akratos*, “undiluted / full-strength”) means wrath with _zero_ dilution. And notice your v. 18 & v. 29 observation: the cup begins **_first_ with Jerusalem and Judah (`v. 18` & `v. 29`: “I am beginning to afflict the city whereon My Name is called”)** — establishing Peter’s exact principle in **1 Peter 4:17** (*“judgment must begin at the house of God: and if it first begin at us, what shall the end be of them that obey not the gospel?”*)",
           "confidence": "locked",
           "clock": "wrath_1",
           "anchor": "nested_clocks",
@@ -210,11 +210,11 @@
         {
           "phrase": "For I am beginning to afflict the city whereon my name is called, and ye shall by no means be held guiltless: for I am calling a sword upon all that dwell upon the earth.",
           "type": "legal_covenant",
-          "preview": "Judgment begins at God’s House (1 Pet 4:17) + MT’s Atbash cipher “Sheshach = Babel” (v. 26) → After MT v. 26 encodes Babylon’s final doom in Hebrew Atbash cryptography (שֵׁשַׁךְ = בָּבֶל, reverse alphabet), v. 29 delivers the courtroom hammer: if YHWH does not spare even His own Name-bearing city Jerusalem when she rebels, no nation on earth escapes the coming sword.",
+          "preview": "Judgment begins at God’s House (1 Pet 4:17) + MT’s Atbash cipher “Sheshach = _Babel_” (v. 26) → After MT v. 26 encodes Babylon’s final doom in Hebrew Atbash cryptography (שֵׁשַׁךְ = בָּבֶל, reverse alphabet), v. 29 delivers the courtroom hammer: if YHWH does not spare even His own Name-bearing city Jerusalem when she rebels, _no_ nation on earth escapes the coming sword.",
           "hebrew": "כִּי הִנֵּה בָעִיר אֲשֶׁר־נִקְרָא שְׁמִי עָלֶיהָ אָנֹכִי מֵחֵל לְהָרַע וְאַתֶּם הִנָּקֵה תִנָּקוּ לֹא תִנָּקוּ כִּי חֶרֶב אֲנִי קֹרֵא עַל־כָּל־יֹשְׁבֵי הָאָרֶץ (“For behold, I begin to work disaster at the city that is called by My Name, and shall you go unpunished? You shall not go unpunished, for I am summoning a sword against all the inhabitants of the earth”)",
           "lxx_greek": "ὅτι ἐν πόλει, ἐν ᾗ ὠνομάσθη τὸ ὄνομά μου ἐπ᾽ αὐτήν, ἐγὼ ἄρχομαι κακῶσαι, καὶ ὑμεῖς καθάρσει οὐ μὴ καθαρισθῆτε, ὅτι μάχαιραν ἐγὼ καλῶ ἐπὶ πάντας τοὺς καθημένους ἐπὶ τῆς γῆς (“For in the city upon which My Name is called I am beginning to afflict, and you shall by no means be cleared; for I am calling a sword upon all who dwell on the earth”)",
           "nt_key": "1 Peter 4:17–18; Luke 23:31; Ezekiel 9:6; Jeremiah 51:41; Revelation 6:4",
-          "note": "Catch two gems right here (your vv. 26 & 29 notes): (1) In MT v. 26 (omitted in LXX), Jeremiah hides Babylon’s doom in ancient Hebrew **Atbash cipher** — reversing the 22-letter alphabet (`Aleph↔Tav`, `Bet↔Shin`, `Lamed↔Kaf`) turns **`בָּבֶל` (Babel)** into **`שֵׁשַׁךְ` (Sheshach)** (used again in Jer 51:41), signaling that even the superpower currently used as God’s hammer will drink the cup last. (2) Verse 29 is echoed by both Jesus (`Luke 23:31`: “if they do these things in a green tree, what shall be done in the dry?”) and Peter (`1 Peter 4:17`).",
+          "note": "Catch _two_ gems right here (your vv. 26 & 29 notes): (1) In MT v. 26 (omitted in LXX), Jeremiah hides Babylon’s doom in ancient Hebrew **Atbash cipher** — reversing the 22-letter alphabet (`Aleph↔Tav`, `Bet↔Shin`, `Lamed↔Kaf`) turns **`בָּבֶל` (Babel)** into **`שֵׁשַׁךְ` (Sheshach)** (used again in Jer 51:41), signaling that even the superpower currently used as God’s hammer will drink the cup _last_. (2) Verse 29 is echoed by both Jesus (`Luke 23:31`: “if they do these things in a green tree, what shall be done in the dry?”) and Peter (`1 Peter 4:17`).",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "jer25_70yrs_and_cup"
@@ -237,7 +237,7 @@
           "hebrew": "בָּא שָׁאוֹן עַד־קְצֵה הָאָרֶץ כִּי רִיב לַיהוָה בַּגּוֹיִם נִשְׁפָּט הוּא לְכָל־בָּשָׂר הָרְשָׁעִים נְתָנָם לַחֶרֶב (“The clamor will resound to the ends of the earth, for YHWH has an indictment [riv] against the nations; He is entering into judgment with all flesh, and the wicked He has given to the sword”)",
           "lxx_greek": "ἐπὶ μέρος τῆς γῆς, ὅτι κρίσις τῷ κυρίῳ ἐν τοῖς ἔθνεσιν, κρίνεται αὐτὸς πρὸς πᾶσαν σάρκα, οἱ δὲ ἀσεβεῖς ἐδόθησαν εἰς μάχαιραν, λέγει κύριος (“Upon the ends of the earth, for the Lord has a judgment [krisis] among the nations; He Himself enters judgment with all flesh, and the ungodly are given to the sword, says the Lord”)",
           "nt_key": "Jeremiah 10:24–25; Isaiah 63:3; 66:16; 1 Thessalonians 5:2–9; Revelation 14:20; 19:15–21",
-          "note": "Notice the sharp moral precision your v. 31 note caught. Even in global judgment spanning “from one end of the earth to the other” (v. 33), God’s sword is not indiscriminate chaos — **“the ungodly (`הָרְשָׁעִים` / `οἱ ἀσεβεῖς`) are given to the sword”** (matching Jer 10:24–25 and 1 Thess 5:9), while v. 34 summons corrupt “shepherds” (`Ezek 34; Zech 11`) to howl because their days of exploiting the flock are finally completed (MT `וּתְפוֹצוֹתֵיכֶם`, “your dispersions/shatterings”).",
+          "note": "Notice the sharp moral precision your v. 31 note caught. Even in global judgment spanning “from one end of the earth to the other” (v. 33), God’s sword is _not_ indiscriminate chaos — **“the ungodly (`הָרְשָׁעִים` / `οἱ ἀσεβεῖς`) are given to the sword”** (matching Jer 10:24–25 and 1 Thess 5:9), while v. 34 summons corrupt “shepherds” (`Ezek 34; Zech 11`) to howl because their days of exploiting the flock are finally completed (MT `וּתְפוֹצוֹתֵיכֶם`, “your dispersions/shatterings”).",
           "confidence": "locked",
           "clock": "wrath_1",
           "anchor": "nested_clocks",
@@ -316,8 +316,8 @@
         ],
         [
           "vv. 15–18 (LXX 32)",
-          "Cup of unmixed wine (οἴνου ἀκράτου) starts at Jerusalem",
-          "Revelation 14:10 (verbatim LXX); 16:19; 1 Peter 4:17"
+          "Cup of _unmixed_ wine (οἴνου ἀκράτου) starts at Jerusalem",
+          "Revelation 14:10 (echoing LXX); 16:19; 1 Peter 4:17"
         ],
         [
           "vv. 26, 29 (LXX 32)",

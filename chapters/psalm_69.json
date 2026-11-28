@@ -3,7 +3,7 @@
   "chapter": 69,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "Top Messianic Crucifixion Psalm — Quoted Verbatim Seven Times Across All Four Gospels, Acts & Romans (Directly From LXX Psalm 68): Second only to Psalm 22 in Passion prophecies, David’s lament in deep waters (note +1 LXX verse offset: KJV 69:n = LXX 68:n+1) maps Jesus’s entire ministry and Cross with razor precision: “hated without a cause” while restoring what He never stole (LXX v. 5 / KJV v. 4 → quoted verbatim in John 15:25), “the zeal of Thine house has eaten Me up” and “reproaches fell upon Me” (LXX v. 10 / KJV v. 9 → both halves quoted in John 2:17 & Rom 15:3), deserted with no comforter (LXX v. 21 → Mark 14:50; Hippolytus), fed gall and given vinegar to drink on the Cross (LXX v. 22 / KJV v. 21 → all four Gospels), “table become a snare” and LXX-only “bow down their back continually” (LXX vv. 23–24 / KJV vv. 22–23 → key LXX proof quoted verbatim by Paul in Romans 11:9–10), Judas’s desolate estate (LXX v. 26 / KJV v. 25 → Acts 1:20), and the Book of the Living (LXX v. 29 → Rev 3:5) — closing not in permanent rejection, but in the triumphant Joseph-Charter finale: “For God will save Zion, and the cities of Judea shall be built!” (LXX vv. 36–37).",
+  "chapter_summary": "Top Messianic Crucifixion Psalm — Quoted Verbatim Seven Times Across All Four Gospels, Acts & Romans (Directly From LXX Psalm 68): Second only to Psalm 22 in Passion prophecies, David’s lament in deep waters (note +1 LXX verse offset: KJV 69:n = LXX 68:n+1) maps Jesus’s entire ministry and Cross with razor precision: “hated without a cause” while restoring what He never stole (LXX v. 5 / KJV v. 4 → quoted verbatim in John 15:25), “the zeal of Thine house has eaten Me up” _and_ “reproaches fell upon Me” (LXX v. 10 / KJV v. 9 → _both_ halves quoted in John 2:17 & Rom 15:3), deserted with no comforter (LXX v. 21 → Mark 14:50; Hippolytus), fed gall and given vinegar to drink on the Cross (LXX v. 22 / KJV v. 21 → all four Gospels), “table become a snare” and _LXX-only_ “bow down their back continually” (LXX vv. 23–24 / KJV vv. 22–23 → key LXX proof quoted verbatim by Paul in Romans 11:9–10), Judas’s desolate estate (LXX v. 26 / KJV v. 25 → Acts 1:20), and the Book of the Living (LXX v. 29 → Rev 3:5) — closing _not_ in permanent rejection, but in the triumphant Joseph-Charter finale: “For God will save Zion, and the cities of Judea shall be built!” (LXX vv. 36–37).",
   "anchors": [
     "hebrews_9_trigger",
     "politeia_commonwealth",
@@ -37,7 +37,7 @@
         {
           "phrase": "They that hate me without a cause are more than the hairs of my head: my enemies that persecute me unrighteously are strengthened: then I restored that which I took not away.",
           "type": "lxx_bridge",
-          "preview": "Quoted verbatim by Jesus in John 15:25 (“they hated me without a cause” — ἐμίσησάν με δωρεάν) + pure substitutionary atonement (“I restored that which I took not away”) → In LXX v. 5 (KJV 69:4), Jesus calls the Psalms “their Law” and applies David’s causeless hatred directly to Himself—while paying back a sin-debt He never incurred (2 Cor 5:21).",
+          "preview": "Quoted closely by Jesus in John 15:25 (“they hated me without a cause” — ἐμίσησάν με δωρεάν) + pure substitutionary atonement (“I restored that which I _took not away_”) → In LXX v. 5 (KJV 69:4), Jesus calls the Psalms “their Law” and applies David’s causeless hatred directly to Himself—while paying back a sin-debt He _never_ incurred (2 Cor 5:21).",
           "hebrew": "רַבּוּ מִשַּׂעֲרוֹת רֹאשִׁי שֹׂנְאַי חִנָּם ... אֲשֶׁר לֹא־גָזַלְתִּי אָז אָשִׁיב (“More than the hairs of my head are those who hate me without cause [chinnam] ... what I did not steal, then I must restore”)",
           "lxx_greek": "ἐπληθύνθησαν ὑπὲρ τὰς τρίχας τῆς κεφαλῆς μου οἱ μισοῦντές με δωρεάν ... ἃ οὐχ ἥρπασα, τότε ἀπετίννυον (“Multiplied beyond the hairs of my head are those hating me without cause [dorean] ... what I did not seize, then I paid back”)",
           "nt_key": "John 15:25; Psalm 35:19; 2 Corinthians 5:21; Romans 3:24; Revelation 21:6",
@@ -75,7 +75,7 @@
         {
           "phrase": "For the zeal of thine house has eaten me up; and the reproaches of them that reproached thee are fallen upon me.",
           "type": "lxx_bridge",
-          "preview": "Both halves quoted verbatim in the New Testament — John 2:17 (temple cleansing) & Romans 15:3 (Christ bearing our reproach) → Rarely does a single OT verse split cleanly across two separate NT authors, yet John quotes line 10a at the start of Jesus’s ministry while Paul quotes line 10b to show why Messiah refused to please Himself.",
+          "preview": "Both halves quoted verbatim in the New Testament — John 2:17 (temple cleansing) & Romans 15:3 (_Christ bearing our reproach_) → Rarely does a single OT verse split cleanly across two separate NT authors, yet John quotes line 10a at the start of Jesus’s ministry while Paul quotes line 10b to show why Messiah refused to please Himself.",
           "hebrew": "כִּי־קִנְאַת בֵּיתְךָ אֲכָלָתְנִי וְחֶרְפּוֹת חוֹרְפֶיךָ נָפְלוּ עָלָי (“For zeal for Your house has consumed me, and the insults of those who insult You have fallen upon me”)",
           "lxx_greek": "ὅτι ὁ ζῆλος τοῦ οἴκου σου κατέφαγέν με, καὶ οἱ ὀνειδισμοὶ τῶν ὀνειδιζόντων σε ἐπέπεσαν ἐπ᾽ ἐμέ (“Because the zeal of Your house devoured me, and the reproaches of those reproaching You fell upon me”)",
           "nt_key": "John 2:17; Romans 15:3; Hebrews 11:26; 13:13",
@@ -176,7 +176,7 @@
           "phrase": "Let their table before them be for a snare, and for a recompence, and for a stumbling-block.",
           "greek": "γενηθήτω ἡ τράπεζα αὐτῶν ἐνώπιον αὐτῶν εἰς παγίδα καὶ εἰς ἀνταπόδοσιν καὶ εἰς σκάνδαλον",
           "tag": "LXX ⇄ MT",
-          "tip": "KJV 69:22 — MT reads 'for their peace/welfare' (לִשְׁלוֹמִים), whereas LXX reads 'for a recompence' (εἰς ἀνταπόδοσιν) — and Paul quotes LXX 'recompence' verbatim in Romans 11:9."
+          "tip": "KJV 69:22 — MT reads 'for their peace/welfare' (לִשְׁלוֹמִים), whereas LXX reads 'for a recompence' (εἰς ἀνταπόδοσιν) — _and Paul quotes LXX_ 'recompence' verbatim in Romans 11:9."
         }
       ]
     },
@@ -187,11 +187,11 @@
         {
           "phrase": "Let their eyes be darkened that they should not see; and bow down their back continually.",
           "type": "lxx_bridge",
-          "preview": "Key LXX proof quoted verbatim by Paul in Romans 11:9–10 → Look at the unmistakable MT vs. LXX delta your study note nailed: MT reads “make their loins continually shake” [מָתְנֵיהֶם הַמְעַד], whereas LXX reads “bow down their back continually” [τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον] — and Paul quotes the LXX word for word in Romans 11:10.",
+          "preview": "Key LXX proof quoted verbatim by Paul in Romans 11:9–10 → Look at the unmistakable MT vs. LXX delta your study note nailed: MT reads “make their _loins_ continually _shake_” [מָתְנֵיהֶם הַמְעַד], whereas LXX reads “_bow down their back_ continually” [τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον] — and Paul quotes the LXX word for word in Romans 11:10.",
           "hebrew": "תֶּחְשַׁכְנָה עֵינֵיהֶם מֵרְאוֹת וּמָתְנֵיהֶם תָּמִיד הַמְעַד (“Let their eyes grow dark from seeing, and make their loins continually totter/shake”)",
           "lxx_greek": "σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ βλέπειν, καὶ τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον (“Let their eyes be darkened so as not to see, and bow down their back continually”)",
           "nt_key": "Romans 11:9–11, 25–29; Isaiah 6:9–10; 29:10; Deuteronomy 29:4",
-          "note": "Here is both a strong Septuagint lock and a vital Joseph-Christian safeguard. First, Paul in Romans 11:9–10 quotes both LXX v. 23 (“table a snare, recompence, stumbling-block”) and LXX v. 24 (“bow down their back continually” — never in MT). Second, whereas Hippolytus (cited in your note) took “always” to mean unending servitude, Paul himself immediately refutes permanent replacement in the very next verse (Rom 11:11, 25–26): “Have they stumbled that they should fall? God forbid! Blindness in part has happened to Israel until the fullness of the Gentiles comes in, and so all Israel shall be saved!” — confirmed by this very Psalm’s own closing verses (LXX vv. 36–37).",
+          "note": "Here is both a strong Septuagint lock _and_ a vital Joseph-Christian safeguard. First, Paul in Romans 11:9–10 quotes _both LXX_ v. 23 (“table a snare, recompence, stumbling-block”) and LXX v. 24 (“bow down their back continually” — _never_ in MT). Second, whereas Hippolytus (cited in your note) took “always” to mean unending servitude, Paul himself _immediately_ refutes permanent replacement in the _very next verse_ (Rom 11:11, 25–26): “Have they stumbled that they should fall? God forbid! Blindness _in part_ has happened to Israel _until_ the fullness of the Gentiles comes in, and so all Israel shall be saved!” — confirmed by this very Psalm’s own closing verses (LXX vv. 36–37).",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "ps69_seven_nt_quotes"
@@ -210,11 +210,11 @@
         {
           "phrase": "Let their habitation be made desolate; and let there be no inhabitant in their tents:",
           "type": "lxx_bridge",
-          "preview": "Quoted by Peter about Judas Iscariot in Acts 1:20 (paired with Psalm 109:8) → Notice how Peter adapts LXX Psalm 68:26’s plural “their habitation” (ἡ ἔπαυλις αὐτῶν) to singular “his habitation” (ἡ ἔπαυλις αὐτοῦ) for Judas’s Field of Blood (*Akeldama*), while v. 29 (“blotted out of the book of the living”) directly echoes Exodus 32:32 & Revelation 3:5.",
+          "preview": "Quoted by Peter about Judas Iscariot in Acts 1:20 (paired with Psalm 109:8) → Notice how Peter adapts LXX Psalm 68:26’s plural “their habitation” (ἡ ἔπαυλις αὐτῶν) to singular “_his_ habitation” (ἡ ἔπαυλις αὐτοῦ) for Judas’s Field of Blood (*Akeldama*), while v. 29 (“blotted out of the book of the living”) directly echoes Exodus 32:32 & Revelation 3:5.",
           "hebrew": "תְּהִי־טִירָתָם נְשַׁמָּה בְּאָהֳלֵיהֶם אַל־יְהִי יֹשֵׁב (“Let their encampment be desolate; in their tents let there be no dweller”)",
           "lxx_greek": "γενηθήτω ἡ ἔπαυλις αὐτῶν ἠρημωμένη, καὶ ἐν τοῖς σκηνώμασιν αὐτῶν μὴ ἔστω ὁ κατοικῶν (“Let their homestead become desolated, and in their tents let there be no one dwelling”)",
           "nt_key": "Acts 1:16–20; Matthew 23:38; Psalm 109:8; Revelation 3:5; 20:12",
-          "note": "Compare Peter’s exact Greek in Acts 1:20 (Γενηθήτω ἡ ἔπαυλις αὐτοῦ ἔρημος καὶ μὴ ἔστω ὁ κατοικῶν ἐν αὐτῇ) straight against LXX Psalm 68:26. Together with Jesus’s lament in Matthew 23:38 (“Behold, your house is left unto you desolate”), this verse spans both Judas’s personal field and Jerusalem’s 70 AD desolation — yet never erases the final promise waiting ten verses later in vv. 36–37.",
+          "note": "Compare Peter’s exact Greek in Acts 1:20 (Γενηθήτω ἡ ἔπαυλις αὐτοῦ ἔρημος καὶ μὴ ἔστω ὁ κατοικῶν ἐν αὐτῇ) straight against LXX Psalm 68:26. Together with Jesus’s lament in Matthew 23:38 (“Behold, your house is left unto you desolate”), this verse spans both Judas’s personal field and Jerusalem’s 70 AD desolation — yet _never_ erases the final promise waiting ten verses later in vv. 36–37.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "ps69_seven_nt_quotes"
@@ -240,7 +240,7 @@
           "phrase": "Let them be blotted out of the book of the living,",
           "greek": "ἐξαλειφθήτωσαν ἐκ βίβλου ζώντων",
           "tag": "NT Link",
-          "tip": "KJV 69:28 — exact Greek verb ἐξαλείφω ('blot out') mirrored in Jesus's Sardis promise 'I will not blot out his name out of the book of life' (Rev 3:5)."
+          "tip": "KJV 69:28 — exact Greek verb ἐξαλείφω ('blot out') mirrored in Jesus's Sardis promise 'I will _not_ blot out his name out of the book of life' (Rev 3:5)."
         }
       ]
     },
@@ -299,7 +299,7 @@
     }
   ],
   "lxx_chapter": 68,
-  "lxx_structural_note": "Exact +1 LXX verse offset: Because Brenton’s Septuagint numbers the superscription (“For the end, of David...”) as v. 1, every verse in LXX Psalm 68 is 1 number higher than KJV Psalm 69 (KJV 69:4 = LXX 68:5; KJV 69:9 = LXX 68:10; KJV 69:21 = LXX 68:22; KJV 69:22–23 = LXX 68:23–24; KJV 69:25 = LXX 68:26; KJV 69:35–36 = LXX 68:36–37).",
+  "lxx_structural_note": "Exact +1 _LXX verse offset_: Because Brenton’s Septuagint numbers the superscription (“For the end, of David...”) as v. 1, _every_ verse in LXX Psalm 68 is 1 number higher than KJV Psalm 69 (KJV 69:4 = LXX 68:5; KJV 69:9 = LXX 68:10; KJV 69:21 = LXX 68:22; KJV 69:22–23 = LXX 68:23–24; KJV 69:25 = LXX 68:26; KJV 69:35–36 = LXX 68:36–37).",
   "exhibits": [
     {
       "id": "ps69_seven_nt_quotes",

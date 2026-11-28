@@ -23,7 +23,7 @@ jobs:
           node-version: '20'
 
       - name: JavaScript syntax
-        run: for f in app.js versification.js wording-match.js; do node --check "$f"; done
+        run: for f in app.js versification.js wording-match.js references.js; do node --check "$f"; done
 
       - name: Validate chapter JSON and English glosses
         run: python tools/chapter_tool.py validate > validate.log || (grep -v "bad=\[\]" validate.log; exit 1)
@@ -33,3 +33,8 @@ jobs:
 
       - name: Wording-match regression tests
         run: node tools/test_wording_match.js
+
+      # Report only (never fails the build): "verbatim" claims the Greek does not bear out need a human eye
+      - name: Verbatim-claim report
+        continue-on-error: true
+        run: python tools/check_verbatim.py | head -60

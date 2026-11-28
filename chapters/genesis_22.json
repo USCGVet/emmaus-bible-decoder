@@ -3,7 +3,7 @@
   "chapter": 22,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "The Akedah on Mount Moriah — The Supreme Old Testament Blueprint of Calvary: First occurrence of “love” (a Father’s beloved/only son, ἀγαπητόν / μονογενῆ, v. 2), a 3rd-day figurative resurrection (v. 4 → Heb 11:19), the son carrying his own wood (ξύλα, v. 6), “God will provide Himself the lamb” (v. 8 → John 1:29), LXX “did not spare” lifted verbatim into Romans 8:32 (v. 12), and “On the mountain the Lord shall be seen” (v. 14).",
+  "chapter_summary": "The Akedah on Mount Moriah — The Supreme Old Testament Blueprint of Calvary: First occurrence of “love” (a Father’s beloved/only son, ἀγαπητόν / μονογενῆ, v. 2), a 3rd-day figurative resurrection (v. 4 → Heb 11:19), the son carrying his own wood (ξύλα, v. 6), “God will provide Himself the lamb” (v. 8 → John 1:29), LXX “did not spare” lifted verbatim into Romans 8:32 (v. 12), and “On the mountain the Lord shall be _seen_” (v. 14).",
   "anchors": [
     "hebrews_9_trigger",
     "nested_clocks",
@@ -26,7 +26,7 @@
           "hebrew": "אֶת־בִּנְךָ אֶת־יְחִידְךָ אֲשֶׁר־אָהַבְתָּ ... אֶל־אֶרֶץ הַמֹּרִיָּה (yachid; ahavta; Moriah — “your son, your only one, whom you love ... to the land of Moriah”)",
           "lxx_greek": "τὸν υἱόν σου τὸν ἀγαπητόν, ὃν ἠγάπησας ... εἰς τὴν γῆν τὴν ὑψηλήν (ton hyion sou ton agapēton — “your beloved son, whom you have loved ... to the high land”)",
           "nt_key": "Matthew 3:17; Mark 9:7; John 3:16; Hebrews 11:17 (τὸν μονογενῆ); 2 Chronicles 3:1",
-          "note": "Remarkably, the very first appearance of the word “love” (אָהַב) in the entire Bible is not romantic love—it is a Father’s love for His “only/unique son” (יְחִידְךָ). The LXX translates it τὸν υἱόν σου τὸν ἀγαπητόν (“your beloved son”), the exact phrase spoken from heaven over Jesus (Matt 3:17; Mark 9:7), while Hebrews 11:17 translates yachid as μονογενής (“only-begotten,” John 3:16). Even the geography locks tight: 2 Chronicles 3:1 explicitly identifies Mount Moriah as Jerusalem’s Temple ridge—the very mountain range where Calvary stands.",
+          "note": "Remarkably, the _very first_ appearance of the word “love” (אָהַב) in the entire Bible is not romantic love—it is a Father’s love for His “only/unique son” (יְחִידְךָ). The LXX translates it τὸν υἱόν σου τὸν ἀγαπητόν (“your beloved son”), the exact phrase spoken from heaven over Jesus (Matt 3:17; Mark 9:7), while Hebrews 11:17 translates yachid as μονογενής (“only-begotten,” John 3:16). Even the geography locks tight: 2 Chronicles 3:1 explicitly identifies Mount Moriah as Jerusalem’s Temple ridge—the very mountain range where Calvary stands.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen22_akedah_calvary_table"
@@ -57,7 +57,7 @@
           "hebrew": "בַּיּוֹם הַשְּׁלִישִׁי (ba-yom ha-shelishi — “on the third day”)",
           "lxx_greek": "τῇ ἡμέρᾳ τῇ τρίτῃ (tē hēmera tē tritē — “on the third day”)",
           "nt_key": "Hebrews 11:17–19 (ἐν παραβολῇ); Hosea 6:2; Luke 24:46; 1 Corinthians 15:4",
-          "note": "From the moment God issued the command until they reached Moriah, Isaac was legally dead in Abraham’s heart for three full days—yet in v. 5 Abraham tells the servants in the plural: “We will worship and we will come back to you!” Hebrews 11:19 unlocks the Luke 24 blueprint explicitly: Abraham “considered that God was able even to raise him from the dead, from which, figuratively speaking (ἐν παραβολῇ—in a living parable!), he did receive him back”—on the third day.",
+          "note": "From the moment God issued the command until they reached Moriah, Isaac was legally dead in Abraham’s heart for three full days—yet in v. 5 Abraham tells the servants in the plural: “_We_ will worship and _we_ will come back to you!” Hebrews 11:19 unlocks the Luke 24 blueprint explicitly: Abraham “considered that God was able even to raise him from the dead, from which, figuratively speaking (ἐν παραβολῇ—in a living parable!), he did receive him back”—on the _third day_.",
           "confidence": "locked",
           "clock": "macro_2000",
           "anchor": "nested_clocks",
@@ -101,11 +101,11 @@
         {
           "phrase": "God will provide himself a sheep for a whole-burnt-offering, [my] son.",
           "type": "typology_clock",
-          "preview": "אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה → “God will provide for Himself the lamb”—unanswered by v. 13’s ram until John 1:29 (“Behold, the Lamb of God!”)",
+          "preview": "אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה → “God will provide for Himself _the_ lamb”—unanswered by v. 13’s ram until John 1:29 (“Behold, the Lamb of God!”)",
           "hebrew": "אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה לְעֹלָה בְּנִי (Elohim yir’eh-lo ha-seh — “God will see/provide for Himself the lamb for a burnt offering, my son”)",
           "lxx_greek": "Ὁ θεὸς ὄψεται ἑαυτῷ πρόβατον εἰς ὁλοκάρπωσιν, τέκνον (ho theos opsetai heautō probaton — “God will look out for Himself a sheep for a whole burnt offering, child”)",
           "nt_key": "John 1:29 (Ἴδε ὁ ἀμνὸς τοῦ θεοῦ); Isaiah 53:7; 1 Peter 1:19; Revelation 5:6",
-          "note": "Notice the deliberate prophetic tension left unresolved in Genesis 22 itself: in v. 8 Abraham prophesies that God will provide a lamb (הַשֶּׂה / πρόβατον)—yet in v. 13 God substitutes a ram (אַיִל / κριός) caught by its horns in a thicket of thorns. The promised “Lamb of God” remained a standing promissory note on Mount Moriah for two millennia until John the Baptist pointed at Jesus and declared: “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29).",
+          "note": "Notice the deliberate prophetic tension left unresolved in Genesis 22 itself: in v. 8 Abraham prophesies that God will provide a _lamb_ (הַשֶּׂה / πρόβατον)—yet in v. 13 God substitutes a _ram_ (אַיִל / κριός) caught by its horns in a thicket of thorns. The promised “Lamb of God” remained a standing promissory note on Mount Moriah for two millennia until John the Baptist pointed at Jesus and declared: “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen22_akedah_calvary_table"
@@ -134,7 +134,7 @@
         {
           "phrase": "for my sake thou hast not spared thy beloved son.",
           "type": "lxx_bridge",
-          "preview": "LXX οὐκ ἐφείσω τοῦ υἱοῦ σου (“did not spare your son”) → Lifted verbatim by Paul in Romans 8:32 for God the Father at Calvary.",
+          "preview": "LXX οὐκ ἐφείσω τοῦ υἱοῦ σου (“did _not_ spare your son”) → Echoed by Paul in Romans 8:32 for God the Father at Calvary.",
           "hebrew": "וְלֹא חָשַׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידְךָ מִמֶּנִּי (lo chasakhta et-binkha — “and you have not withheld your son, your only one, from Me”)",
           "lxx_greek": "καὶ οὐκ ἐφείσω τοῦ υἱοῦ σου τοῦ ἀγαπητοῦ δι᾽ ἐμέ (ouk epheisō tou hyiou sou — “and you have not spared your beloved son for My sake”)",
           "nt_key": "Romans 8:32 (ὅς γε τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο); John 3:16",
@@ -157,11 +157,11 @@
         {
           "phrase": "that they might say to-day, In the mount the Lord was seen.",
           "type": "lxx_bridge",
-          "preview": "MT יֵרָאֶה / LXX κύριος ὤφθη → Literally “On Yahweh’s mountain, he shall be seen!” (same verb as Ps 102:16 & Heb 9:28)",
+          "preview": "MT יֵרָאֶה / LXX κύριος ὤφθη → Literally “On Yahweh’s mountain, _he shall be seen_!” (same verb as Ps 102:16 & Heb 9:28)",
           "hebrew": "בְּהַר יְהוָה יֵרָאֶה (be-har YHWH yera’eh — Niphal passive: “He shall be SEEN!”)",
           "lxx_greek": "Ἐν τῷ ὄρει κύριος ὤφθη (En tō orei kyrios ōphthē — “On the mountain the Lord APPEARED!”)",
           "nt_key": "Psalm 102:16 (LXX 101:17 ὀφθήσεται); Hebrews 9:28 (ὀφθήσεται); 2 Chronicles 3:1",
-          "note": "English “it will be provided” obscures a striking Hebrew Niphal pun made crystal clear in the Septuagint: the name YHWH-Yireh (“Yahweh will see/provide”) flips in the proverb to passive yera’eh (“will be seen”), which LXX translates explicitly: “On the mountain the LORD appeared (κύριος ὤφθη)!” It prophesies that on Mount Moriah/Zion, Yahweh Himself would visibly appear as the provision—echoed by ὀφθήσεται in Psalm 102:16 and Hebrews 9:28’s Second Emergence.",
+          "note": "English “it will be provided” obscures a striking Hebrew Niphal pun made crystal clear in the Septuagint: the name YHWH-Yireh (“Yahweh will see/provide”) flips in the proverb to passive yera’eh (“will be _seen_”), which LXX translates explicitly: “On the mountain the _LORD appeared_ (κύριος ὤφθη)!” It prophesies that on Mount Moriah/Zion, Yahweh Himself would visibly appear as the provision—echoed by ὀφθήσεται in Psalm 102:16 and Hebrews 9:28’s Second Emergence.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen22_akedah_calvary_table"
@@ -192,7 +192,7 @@
           "hebrew": "בִּי נִשְׁבַּעְתִּי נְאֻם־יְהוָה ... וְיִרַשׁ זַרְעֲךָ אֵת שַׁעַר אֹיְבָיו (v. 17: singular “his enemies”)",
           "lxx_greek": "Κατ᾽ ἐμαυτοῦ ὤμοσα, λέγει κύριος ... Ἦ μὴν εὐλογῶν εὐλογήσω σε ... καὶ κληρονομήσει τὸ σπέρμα σου τὰς πόλεις τῶν ὑπεναντίων (“By Myself I have sworn, says the Lord ... Surely blessing I will bless you ... and your seed shall inherit the cities of their adversaries”)",
           "nt_key": "Hebrews 6:13–18; Galatians 3:16; Matthew 16:18 (“gates of Hades shall not prevail”); Acts 3:25",
-          "note": "Hebrews 6:13–18 quotes LXX Genesis 22:16–17 word-for-word to prove the immutability of God’s promise: because God could swear by no one greater, He swore by Himself. Notice also two hidden singular pronouns in vv. 17–18: “your Seed shall possess the gate of his enemies” (singular suffix in MT—echoed by Jesus in Matt 16:18, “the gates of Hades shall not prevail”), and “by your Seed (singular, Gal 3:16) all the nations of the earth shall be blessed.”",
+          "note": "Hebrews 6:13–18 quotes LXX Genesis 22:16–17 word-for-word to prove the immutability of God’s promise: because God could swear by no one greater, He swore by Himself. Notice also two hidden singular pronouns in vv. 17–18: “your Seed shall possess the gate of _his_ enemies” (singular suffix in MT—echoed by Jesus in Matt 16:18, “the gates of Hades shall not prevail”), and “by your Seed (singular, Gal 3:16) all the nations of the earth shall be blessed.”",
           "confidence": "locked",
           "anchor": "politeia_commonwealth"
         }
@@ -240,7 +240,7 @@
     }
   ],
   "lxx_chapter": 22,
-  "lxx_structural_note": "Genesis 22 is saturated with exact Septuagint phrases quoted across the Gospels, Romans, and Hebrews: (1) v. 2 renders “your only son whom you love” as τὸν υἱόν σου τὸν ἀγαπητόν (“your beloved son”), echoed verbatim by the Father’s voice at Jesus’ Baptism & Transfiguration (Matt 3:17; Mark 9:7); (2) vv. 12 & 16 use οὐκ ἐφείσω (“you did not spare”), lifted directly by Paul in Romans 8:32 (τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο); (3) v. 14 reads “On the mountain the Lord appeared/was seen” (κύριος ὤφθη); and (4) vv. 16–17’s divine self-oath is quoted word-for-word in Hebrews 6:13–14.",
+  "lxx_structural_note": "Genesis 22 is saturated with exact Septuagint phrases quoted across the Gospels, Romans, and Hebrews: (1) v. 2 renders “your only son whom you love” as τὸν υἱόν σου τὸν ἀγαπητόν (“your beloved son”), echoed verbatim by the Father’s voice at Jesus’ Baptism & Transfiguration (Matt 3:17; Mark 9:7); (2) vv. 12 & 16 use οὐκ ἐφείσω (“you did not spare”), lifted directly by Paul in Romans 8:32 (τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο); (3) v. 14 reads “On the mountain the Lord _appeared_/_was seen_” (κύριος ὤφθη); and (4) vv. 16–17’s divine self-oath is quoted word-for-word in Hebrews 6:13–14.",
   "exhibits": [
     {
       "id": "gen22_akedah_calvary_table",

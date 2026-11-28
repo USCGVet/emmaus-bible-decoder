@@ -60,12 +60,12 @@
         {
           "phrase": "Hast thou not sinned if thou hast brought it rightly, but not rightly divided it? be still, to thee shall be his submission, and thou shalt rule over him.",
           "type": "lxx_bridge",
-          "preview": "Major MT vs. LXX Delta → MT “sin crouches at the door” vs. LXX “if you offered rightly, yet did not rightly divide (ὀρθῶς διέλῃς), you sinned”",
+          "preview": "Major MT vs. LXX Delta → MT “sin crouches at the door” vs. LXX “if you offered rightly, yet did _not_ rightly divide (ὀρθῶς διέλῃς), you sinned”",
           "hebrew": "הֲלוֹא אִם־תֵּיטִיב שְׂאֵת וְאִם לֹא תֵיטִיב לַפֶּתַח חַטָּאת רֹבֵץ (la-petach chattat rovets — “If you do well, will you not be accepted? And if you do not do well, sin is crouching at the door”)",
           "lxx_greek": "οὐκ, ἐὰν ὀρθῶς προσενέγκῃς, ὀρθῶς δὲ μὴ διέλῃς, ἥμαρτες; ἡσύχασον· πρὸς σὲ ἡ ἀποστροφὴ αὐτοῦ, καὶ σὺ ἄρξεις αὐτοῦ (“Have you not sinned if you have brought it rightly, but not rightly divided it? Be still; to you shall be his return, and you shall rule over him”)",
           "second_temple_bridge": "Philo (On the Sacrifices of Cain and Abel 52–88) and early Christian writers expound LXX Gen 4:7 as a liturgical flaw in priestly division of the sacrifice.",
           "nt_key": "Hebrews 11:4; 2 Timothy 2:15 (ὀρθοτομοῦντα); 1 Peter 5:8; 1 John 3:12",
-          "note": "One of the sharpest MT vs. LXX divergences in Genesis: MT Hebrew is famously compact—either “sin crouches like a predator at the door” or “a sin-offering (חַטָּאת can mean both sin and sin-offering!) lies ready at the doorway.” By contrast, the ~200 BC LXX translated a slightly different Hebrew consonantal reading (taking לַפֶּתַח as dividing/apportioning): “If you offered rightly, yet did not rightly divide (ὀρθῶς διέλῃς), have you not sinned? Be still!” Both witnesses reinforce why Cain’s worship failed—an inward disorder of heart and sacrificial fidelity, echoed in Paul’s charge to “rightly divide” (ὀρθοτομοῦντα) the word of truth (2 Tim 2:15).",
+          "note": "One of the sharpest MT vs. LXX divergences in Genesis: MT Hebrew is famously compact—either “sin crouches like a predator at the door” or “a sin-offering (חַטָּאת can mean both sin and sin-offering!) lies ready at the doorway.” By contrast, the ~200 BC LXX translated a slightly different Hebrew consonantal reading (taking לַפֶּתַח as dividing/apportioning): “If you offered rightly, yet did _not_ rightly divide (ὀρθῶς διέλῃς), have you not sinned? Be still!” Both witnesses reinforce why Cain’s worship failed—an inward disorder of heart and sacrificial fidelity, echoed in Paul’s charge to “rightly divide” (ὀρθοτομοῦντα) the word of truth (2 Tim 2:15).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen4_mt_lxx_cain_table"
@@ -91,7 +91,7 @@
           "hebrew": "וַיֹּאמֶר קַיִן אֶל־הֶבֶל אָחִיו [lacuna in MT] וַיְהִי בִּהְיוֹתָם בַּשָּׂדֶה (“And Cain spoke to Abel his brother [missing words in MT]; and it came to pass when they were in the field”)",
           "lxx_greek": "Καὶ εἶπεν Καιν πρὸς Αβελ τὸν ἀδελφὸν αὐτοῦ Διέλθωμεν εἰς τὸ πεδίον (Dielthōmen eis to pedion — “And Cain said to Abel his brother, ‘Let us go out into the plain/field’”)",
           "nt_key": "Matthew 23:35; 1 John 3:12; Jude 11",
-          "note": "Textbook proof of why the Septuagint matters alongside the Masoretic Text: in MT Gen 4:8, the Hebrew literally breaks off in mid-air (“And Cain said to Abel his brother. And when they were in the field...”), missing Cain’s actual speech due to an ancient scribal drop. The ~200 BC LXX—corroborated by the Samaritan Pentateuch, Syriac Peshitta, Targums, and Vulgate—preserves the exact missing words: Διέλθωμεν εἰς τὸ πεδίον (“Let us go out into the field”). Nearly every modern English Bible (WEB, ESV, NIV, NLT) silently relies on the LXX here to complete the sentence.",
+          "note": "Textbook proof of why the Septuagint matters alongside the Masoretic Text: in MT Gen 4:8, the Hebrew literally breaks off in mid-air (“And Cain said to Abel his brother. And when they were in the field...”), missing Cain’s actual speech due to an ancient scribal drop. The ~200 BC LXX—corroborated by the Samaritan Pentateuch, Syriac Peshitta, Targums, and Vulgate—preserves the exact missing words: Διέλθωμεν εἰς τὸ πεδίον (“Let us go out into the field”). Nearly every modern English Bible (WEB, ESV, NIV, _NLT_) silently relies on the LXX here to complete the sentence.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen4_mt_lxx_cain_table"
@@ -123,7 +123,7 @@
           "lxx_greek": "Φωνὴ αἵματος τοῦ ἀδελφοῦ σου βοᾷ πρός με ἐκ τῆς γῆς (Phōnē haimatos ... boa — “The voice of your brother’s blood cries out to Me from the earth”)",
           "second_temple_bridge": "1 Enoch 22:5–7 pictures Abel’s spirit filing a courtroom accusation from Sheol until Cain’s violent line is judged.",
           "nt_key": "Hebrews 12:24; Matthew 23:35; Revelation 6:9–10",
-          "note": "Hebrew places blood in the plural—דְּמֵי (“bloods”) with a plural participle (“are crying out”)—signifying violent bloodshed and every unborn generation severed with Abel. This establishes the biblical courtroom principle echoed by the slain martyrs under the altar in Revelation 6:10 (“How long until you avenge our blood?”). Hebrews 12:24 supplies the decisive Anchor B reversal: Abel’s blood cried out from the ground for vengeance, whereas Jesus’ sprinkled blood of the New Covenant (διαθήκη) “speaks a better word than the blood of Abel”—legal pardon and probate justification.",
+          "note": "Hebrew places blood in the _plural_—דְּמֵי (“bloods”) with a plural participle (“are crying out”)—signifying violent bloodshed and every unborn generation severed with Abel. This establishes the biblical courtroom principle echoed by the slain martyrs under the altar in Revelation 6:10 (“How long until you avenge our blood?”). Hebrews 12:24 supplies the decisive Anchor B reversal: Abel’s blood cried out from the ground for vengeance, whereas Jesus’ sprinkled blood of the New Covenant (διαθήκη) “speaks a better word than the blood of Abel”—legal pardon and probate justification.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger"
         }
@@ -217,7 +217,7 @@
           "hebrew": "כִּי שִׁבְעָתַיִם יֻקַּם־קָיִן וְלֶמֶךְ שִׁבְעִים וְשִׁבְעָה (shiv’im ve-shiv’ah — “If Cain is avenged sevenfold, then Lamech seventy-sevenfold”)",
           "lxx_greek": "ὅτι ἑπτάκις ἐκδεδίκηται ἐκ Καιν, ἐκ δὲ Λαμεχ ἑβδομηκοντάκις ἑπτά (hebdomēkontakis hepta — “Because vengeance has been exacted seven times for Cain, but for Lamech seventy times seven”)",
           "nt_key": "Matthew 18:22 (οὐ λέγω σοι ἕως ἑπτάκις ἀλλὰ ἕως ἑβδομηκοντάκις ἑπτά)",
-          "note": "One of the most striking Luke 24 reversals hidden inside the Septuagint: in Matthew 18:21–22, when Peter asks whether to forgive “seven times” (ἑπτάκις), Jesus answers: “not seven times, but seventy times seven (ἑβδομηκοντάκις ἑπτά).” That exact Greek phrase—ἑβδομηκοντάκις ἑπτά—appears in only one verse in the entire Greek Old Testament: LXX Genesis 4:24, Lamech’s boast of limitless blood-revenge. Jesus intentionally lifts the exact vocabulary of Cain’s 7th-generation tyrant (contrast Seth’s 7th generation, Enoch) and turns limitless vengeance upside down into limitless forgiveness.",
+          "note": "One of the most striking Luke 24 reversals hidden inside the Septuagint: in Matthew 18:21–22, when Peter asks whether to forgive “seven times” (ἑπτάκις), Jesus answers: “not seven times, but seventy times seven (ἑβδομηκοντάκις ἑπτά).” That exact Greek phrase—ἑβδομηκοντάκις ἑπτά—appears in _only one_ verse in the entire Greek Old Testament: LXX Genesis 4:24, Lamech’s boast of limitless blood-revenge. Jesus intentionally lifts the exact vocabulary of Cain’s 7th-generation tyrant (contrast Seth’s 7th generation, Enoch) and turns limitless vengeance upside down into limitless forgiveness.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "gen4_mt_lxx_cain_table"
@@ -248,7 +248,7 @@
           "hebrew": "אָז הוּחַל לִקְרֹא בְּשֵׁם יְהוָה (az huchal li-qro — “Then men began to call upon the name of YHWH”)",
           "lxx_greek": "οὗτος ἤλπισεν ἐπικαλεῖσθαι τὸ ὄνομα κυρίου τοῦ θεοῦ (ēlpisēn epikaleisthai — “This man hoped to call upon the name of the Lord God”)",
           "nt_key": "Joel 2:32 (LXX 3:5); Acts 2:21; Romans 10:13; 1 Corinthians 1:2",
-          "note": "Right after Seth (“appointed/substituted seed”, v. 25) restores the threatened Gen 3:15 line, his son Enosh (“mortal man”) launches corporate covenant worship. Watch the LXX Delta: where MT passive הוּחַל means “it was begun” (and rabbinic Targums even worried it meant “profaned”), the LXX reads Hebrew root יחל (“to hope”): “this one hoped (ἤλπισεν) to call upon the name of the Lord God!” The resulting Greek liturgical formula—ἐπικαλεῖσθαι τὸ ὄνομα κυρίου—becomes the apostolic title of the redeemed remnant in Joel 2:32, Acts 2:21, Romans 10:13, and 1 Corinthians 1:2.",
+          "note": "Right after Seth (“appointed/substituted seed”, v. 25) restores the threatened Gen 3:15 line, his son Enosh (“mortal man”) launches corporate covenant worship. Watch the LXX Delta: where MT passive הוּחַל means “it was begun” (and rabbinic Targums even worried it meant “profaned”), the LXX reads Hebrew root יחל (“to hope”): “this one _hoped_ (ἤλπισεν) to call upon the name of the Lord God!” The resulting Greek liturgical formula—ἐπικαλεῖσθαι τὸ ὄνομα κυρίου—becomes the apostolic title of the redeemed remnant in Joel 2:32, Acts 2:21, Romans 10:13, and 1 Corinthians 1:2.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "gen4_mt_lxx_cain_table"
@@ -257,7 +257,7 @@
     }
   ],
   "lxx_chapter": 4,
-  "lxx_structural_note": "Genesis 4 is a masterclass in why the Septuagint is essential for biblical study: (1) In v. 7, where MT reads “sin crouches at the door,” LXX reads a different Hebrew Vorlage—“If you offered rightly, yet did not rightly divide (ὀρθῶς διέλῃς), have you not sinned? Be still!” (2) In v. 8, MT accidentally dropped Cain’s spoken quotation after “Cain said to Abel his brother,” while LXX (backed by Samaritan Pentateuch & Peshitta) preserves “Let us go out into the field” (Διέλθωμεν εἰς τὸ πεδίον)—which almost every modern English Bible silently borrows. (3) In v. 24, LXX renders Lamech’s boast ἑβδομηκοντάκις ἑπτά (“seventy times seven”), the exact phrase Jesus lifts and reverses in Matthew 18:22. (4) In v. 26, LXX reads “he hoped (ἤλπισεν) to call upon the name of the Lord.”",
+  "lxx_structural_note": "Genesis 4 is a masterclass in why the Septuagint is essential for biblical study: (1) In v. 7, where MT reads “sin crouches at the door,” LXX reads a different Hebrew Vorlage—“If you offered rightly, yet did not rightly divide (ὀρθῶς διέλῃς), have you not sinned? Be still!” (2) In v. 8, MT accidentally dropped Cain’s spoken quotation after “Cain said to Abel his brother,” while LXX (backed by Samaritan Pentateuch & Peshitta) preserves “Let us go out into the field” (Διέλθωμεν εἰς τὸ πεδίον)—which almost every modern English Bible silently borrows. (3) In v. 24, LXX renders Lamech’s boast ἑβδομηκοντάκις ἑπτά (“seventy times seven”), the _exact_ phrase Jesus lifts and reverses in Matthew 18:22. (4) In v. 26, LXX reads “he _hoped_ (ἤλπισεν) to call upon the name of the Lord.”",
   "exhibits": [
     {
       "id": "gen4_mt_lxx_cain_table",
@@ -287,7 +287,7 @@
         [
           "4:7",
           "“If not, sin crouches at the door”",
-          "“If you offered rightly, yet did not rightly divide (ὀρθῶς διέλῃς), you sinned”",
+          "“If you offered rightly, yet did _not_ rightly divide (ὀρθῶς διέλῃς), you sinned”",
           "Frames worship fidelity (Heb 11:4; cf. 2 Tim 2:15 ὀρθοτομοῦντα)."
         ],
         [
@@ -305,7 +305,7 @@
         [
           "4:26",
           "“Then it was begun to call on YHWH’s name”",
-          "“This one hoped (ἤλπισεν) to call upon the name of the Lord God”",
+          "“This one _hoped_ (ἤλπισεν) to call upon the name of the Lord God”",
           "ἐπικαλεῖσθαι τὸ ὄνομα κυρίου → Acts 2:21; Rom 10:13; 1 Cor 1:2."
         ]
       ]

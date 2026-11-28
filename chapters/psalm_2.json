@@ -48,11 +48,11 @@
         {
           "phrase": "cast away their yoke from us",
           "type": "lxx_bridge",
-          "preview": "τὸν ζυγὸν αὐτῶν → LXX translates 'cords' as 'yoke', directly bridging into Jeremiah 28:13–14",
+          "preview": "τὸν ζυγὸν αὐτῶν → LXX translates 'cords' as '_yoke_', directly bridging into Jeremiah 28:13–14",
           "hebrew": "וְנַשְׁלִיכָה מִמֶּנּוּ עֲבֹתֵימוֹ (avoteimo — 'their cords')",
           "lxx_greek": "καὶ ἀπορρίψωμεν ἀφ᾽ ἡμῶν τὸν ζυγὸν αὐτῶν (ton zygon autōn — 'their yoke')",
           "nt_key": "Jeremiah 28:13; Jeremiah 28:14; Matthew 11:29–30",
-          "note": "Where modern MT-based English Bibles say 'cords,' the ~200 BC Septuagint explicitly renders the rebellion as throwing off God's yoke (ζυγόν). That Greek bridge links the nations' rebellion here directly to Hananiah snapping Jeremiah's wooden yoke (Jer 28:10–13) and Jesus offering His easy yoke (Matt 11:29–30).",
+          "note": "Where modern MT-based English Bibles say 'cords,' the ~200 BC Septuagint explicitly renders the rebellion as throwing off God's _yoke_ (ζυγόν). That Greek bridge links the nations' rebellion here directly to Hananiah snapping Jeremiah's wooden yoke (Jer 28:10–13) and Jesus offering His easy yoke (Matt 11:29–30).",
           "confidence": "locked",
           "clock": "macro_2000",
           "anchor": "jeremiah_28_blueprint"
@@ -103,11 +103,11 @@
         {
           "phrase": "Thou shalt rule them with a rod of iron",
           "type": "lxx_bridge",
-          "preview": "Ποιμανεῖς ἐν ῥάβδῳ σιδηρᾷ → LXX reads 'shepherd with a rod of iron', quoted 3× in Revelation & linking Jer 28:14",
+          "preview": "Ποιμανεῖς ἐν ῥάβδῳ σιδηρᾷ → LXX reads '_shepherd_ with a rod of iron', quoted 3× in Revelation & linking Jer 28:14",
           "hebrew": "תְּרֹעֵם בְּשֵׁבֶט בַּרְזֶל (tero'em / tir'em be-shevet barzel)",
           "lxx_greek": "Ποιμανεῖς αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ (Poimaneis autous — “You shall shepherd/rule them with a rod of iron”)",
           "nt_key": "Revelation 19:15; Revelation 12:5; Revelation 2:27; Jeremiah 28:14",
-          "note": "Classic MT vs. LXX vowel shift: the unpointed Hebrew consonants תרעם can be vocalized either tero'em ('break them,' MT) or tir'em ('shepherd them,' LXX ποιμανεῖς). Revelation 2:27, 12:5, and 19:15 all follow the Septuagint ('shepherd them with a rod of iron')—connecting directly to Jeremiah 28:14's unbreakable Iron Yoke.",
+          "note": "Classic MT vs. LXX vowel shift: the unpointed Hebrew consonants תרעם can be vocalized either tero'em ('break them,' MT) or tir'em ('shepherd them,' LXX ποιμανεῖς). Revelation 2:27, 12:5, and 19:15 _all_ follow the Septuagint ('shepherd them with a rod of iron')—connecting directly to Jeremiah 28:14's unbreakable Iron Yoke.",
           "confidence": "locked",
           "clock": "outer_7",
           "anchor": "jeremiah_28_blueprint"

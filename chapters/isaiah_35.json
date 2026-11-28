@@ -27,7 +27,7 @@
         {
           "phrase": "Be strong, ye relaxed hands and palsied knees.",
           "type": "lxx_bridge",
-          "preview": "Quoted directly from LXX in Hebrews 12:12 → Strength for weary believers waiting for v. 4’s promise: “Behold, our God... He will come and save us”.",
+          "preview": "Quoted directly from LXX in Hebrews 12:12 → Strength for weary believers waiting for v. 4’s promise: “Behold, our God... _He_ will come and save us”.",
           "hebrew": "חַזְּקוּ יָדַיִם רָפוֹת וּבִרְכַּיִם כֹּשְׁלוֹת אַמֵּצוּ (“Strengthen the weak hands, and make firm the feeble knees”)",
           "lxx_greek": "ἰσχύσατε, χεῖρες ἀνειμέναι καὶ γόνατα παραλελυμένα (“Be strong, slackened hands and paralyzed knees”)",
           "nt_key": "Hebrews 12:12; Job 4:3–4; Isaiah 35:4",
@@ -54,7 +54,7 @@
           "hebrew": "אָז תִּפָּקַחְנָה עֵינֵי עִוְרִים וְאָזְנֵי חֵרְשִׁים תִּפָּתַחְנָה (“Then the eyes of the blind shall be opened, and the ears of the deaf unstopped”)",
           "lxx_greek": "τότε ἀνοιχθήσονται ὀφθαλμοὶ τυφλῶν, καὶ ὦτα κωφῶν ἀκούσονται (“Then the eyes of the blind shall be opened, and the ears of the deaf shall hear”)",
           "nt_key": "Matthew 11:4–5; Luke 7:22; Mark 7:32–37; John 9:32",
-          "note": "When John the Baptist asked from prison “Art thou He that should come?” (Matt 11:3), Jesus didn’t offer a theological debate—He simply pointed straight to Isaiah 35:5–6. Even more staggering: v. 4 says those exact miracles happen when “God Himself comes to save you”—proving Jesus’ healings were God’s personal calling card in human flesh.",
+          "note": "When John the Baptist asked from prison “Art thou He that should come?” (Matt 11:3), Jesus didn’t offer a theological debate—He simply pointed straight to Isaiah 35:5–6. Even more staggering: v. 4 says _those exact miracles_ happen when “_God Himself_ comes to save you”—proving Jesus’ healings were God’s personal calling card in human flesh.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa35_highway_joy"
@@ -121,7 +121,7 @@
           "hebrew": "וּפְדוּיֵי יְהוָה יְשֻׁבוּן וּבָאוּ צִיּוֹן בְּרִנָּה וְשִׂמְחַת עוֹלָם עַל־רֹאשָׁם ... וְנָסוּ יָגוֹן וַאֲנָחָה (“And the ransomed of YHWH shall return and come to Zion with singing; everlasting joy shall be upon their heads ... and sorrow and sighing shall flee away”)",
           "lxx_greek": "καὶ ἀποστραφήσονται καὶ ἥξουσιν εἰς Σιων μετ᾽ εὐφροσύνης, καὶ εὐφροσύνη αἰώνιος ὑπὲρ κεφαλῆς αὐτῶν ... ἀπέδρα ὀδύνη καὶ λύπη καὶ στεναγμός (“And they shall return and come to Zion with joy, and everlasting joy over their head ... pain and grief and groaning have fled away”)",
           "nt_key": "Revelation 21:4; Isaiah 51:11; Job 33:24; Mark 10:45",
-          "note": "As your study note recalls from Job 33:24 (“I have found a ransom!”), the travelers on Zion’s Highway aren’t self-made heroes—they are “the ransomed of YHWH” (פְּדוּיֵי יְהוָה, bought by Christ’s ransom in Mark 10:45), crowned with eternal joy while Revelation 21:4’s exact LXX trio of pain, grief, and groaning flees forever.",
+          "note": "As your study note recalls from Job 33:24 (“I have found a ransom!”), the travelers on Zion’s Highway aren’t self-made heroes—they are “the _ransomed_ of YHWH” (פְּדוּיֵי יְהוָה, bought by Christ’s ransom in Mark 10:45), crowned with eternal joy while Revelation 21:4’s exact LXX trio of pain, grief, and groaning flees forever.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa35_highway_joy"
@@ -130,7 +130,7 @@
     }
   ],
   "lxx_chapter": 35,
-  "lxx_structural_note": "MT 35 = LXX 35 (exact 10-verse alignment). Look at three direct LXX-to-NT fingerprints in ten short verses: (1) v. 3’s “relaxed hands and palsied knees” (χεῖρες ἀνειμέναι καὶ γόνατα παραλελυμένα) is quoted verbatim in Hebrews 12:12; (2) vv. 5–6’s four healing miracles directly answer John the Baptist in Matthew 11:5; and (3) v. 10’s exact LXX triad ὀδύνη καὶ λύπη καὶ στεναγμός (“pain, grief, and groaning”) flows straight into Revelation 21:4.",
+  "lxx_structural_note": "MT 35 = LXX 35 (exact 10-verse alignment). Look at _three_ direct LXX-to-NT fingerprints in ten short verses: (1) v. 3’s “relaxed hands and palsied knees” (χεῖρες ἀνειμέναι καὶ γόνατα παραλελυμένα) is quoted verbatim in Hebrews 12:12; (2) vv. 5–6’s four healing miracles directly answer John the Baptist in Matthew 11:5; and (3) v. 10’s exact LXX triad ὀδύνη καὶ λύπη καὶ στεναγμός (“pain, grief, and groaning”) flows straight into Revelation 21:4.",
   "exhibits": [
     {
       "id": "isa35_highway_joy",
@@ -152,7 +152,7 @@
         [
           "vv. 3–4",
           "Strengthen weak hands & palsied knees; God Himself comes to save",
-          "Quoted verbatim from LXX in Hebrews 12:12"
+          "Adapted from LXX in Hebrews 12:12"
         ],
         [
           "vv. 5–6",

@@ -46,7 +46,7 @@
           "hebrew": "הֲלוֹא זֶה צוֹם אֶבְחָרֵהוּ פַּתֵּחַ חַרְצֻבּוֹת רֶשַׁע הַתֵּר אֲגֻדּוֹת מוֹטָה וְשַׁלַּח רְצוּצִים חָפְשִׁים (“Is not this the fast that I choose: to loose the bonds of wickedness, to undo the straps of the yoke, to let the oppressed/crushed go free?”)",
           "lxx_greek": "ἀλλὰ λῦε πάντα σύνδεσμον ἀδικίας, διάλυε στραγγαλιὰς βιαίων συναλλαγμάτων, ἀπόστειλον τεθραυσμένους ἐν ἀφέσει καὶ πᾶσαν συγγραφὴν ἄδικον διάσπα (“But loose every bond of injustice, untie the knots of coercive contracts, send away the crushed in release, and tear up every unjust document”)",
           "nt_key": "Luke 4:18; Matthew 6:16–18; Job 31:16–22; James 1:27",
-          "note": "Read Luke 4:18 side-by-side with Isaiah 61:1 and Isaiah 58:6. Isaiah 61:1 does not contain the clause “to set at liberty them that are bruised” (ἀποστεῖλαι τεθραυσμένους ἐν ἀφέσει)—Jesus deliberately fused Isaiah 58:6 LXX straight into Isaiah 61:1 using the rabbinic gezerah shavah rule (linking both texts via ἄφεσις, “Jubilee release”). And as your note observes, Isaiah 58:6–7 mirrors Job 31’s covenant ethic: God rejects hungry stomachs coupled with clenched fists, choosing instead sacrificial mercy that breaks oppression.",
+          "note": "Read Luke 4:18 side-by-side with Isaiah 61:1 and Isaiah 58:6. Isaiah 61:1 does _not_ contain the clause “to set at liberty them that are bruised” (ἀποστεῖλαι τεθραυσμένους ἐν ἀφέσει)—Jesus deliberately fused Isaiah 58:6 LXX straight into Isaiah 61:1 using the rabbinic gezerah shavah rule (linking both texts via ἄφεσις, “Jubilee release”). And as your note observes, Isaiah 58:6–7 mirrors Job 31’s covenant ethic: God rejects hungry stomachs coupled with clenched fists, choosing instead sacrificial mercy that breaks oppression.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa58_true_fast"
@@ -68,7 +68,7 @@
         {
           "phrase": "Break thy bread to the hungry, and lead the unsheltered poor to thy house: if thou seest one naked, clothe [him], and thou shalt not disregard the relations of thine own seed.",
           "type": "legal_covenant",
-          "preview": "The sheep & goats Rubric of Matthew 25:35–40 → Hungry fed, homeless welcomed, naked clothed — exact criteria of Messiah’s judgment of the nations and Job 31:16–20.",
+          "preview": "The sheep & goats Rubric of Matthew 25:35–40 → Hungry fed, homeless welcomed, naked clothed — exact criteria of Messiah’s judgment of the nations _and_ Job 31:16–20.",
           "hebrew": "הֲלוֹא פָרֹס לָרָעֵב לַחְמֶךָ וַעֲנִיִּים מְרוּדִים תָּבִיא בָיִת כִּי־תִרְאֶה עָרֹם וְכִסִּיתוֹ וּמִבְּשָׂרְךָ לֹא תִתְעַלָּם (“Is it not to share your bread with the hungry and bring the homeless poor into your house; when you see the naked, to cover him, and not to hide yourself from your own flesh?”)",
           "lxx_greek": "διάθρυπτε πεινῶντι τὸν ἄρτον σου καὶ πτωχοὺς ἀστέγους εἴσαγε εἰς τὸν οἶκόν σου· ἐὰν ἴδῃς γυμνόν, περίβαλε, καὶ ἀπὸ τῶν οἰκείων τοῦ σπέρματός σου οὐχ ὑπερόψῃ (“Break your bread to the hungry, and bring unsheltered poor into your house; if you see someone naked, clothe him, and you shall not disregard those of your own kin”)",
           "nt_key": "Matthew 25:35–40; Job 31:16–20; 1 John 3:17–18; James 2:15–16",

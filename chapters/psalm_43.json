@@ -57,11 +57,11 @@
         {
           "phrase": "And I will go in to the altar of God, to God who gladdens my youth: I will give thanks to thee on the harp, O God, my God.",
           "type": "lxx_bridge",
-          "preview": "God who gladdens my youth (`LXX`) / my exceeding joy (`MT`) (`v. 4` = `LXX 42:4` ← `Psalm 16:11; Nehemiah 8:10; Hebrews 13:10; 1 Peter 1:8`) → Look at the radiant **MT⇄LXX pairing** on the goal of worship. Coming to **`the altar of God`** is never an end in itself — the altar brings you straight **`“to GOD, the gladness of my joy!”` (`אֵל שִׂמְחַת גִּילִי` in MT)**, which **LXX** translates tenderly as **`πρὸς τὸν θεὸν τὸν εὐφραίνοντα τὴν νεότητά μου` (*“to God who gladdens my youth!”*)** — entering historic Christian worship as **`Introibo ad altare Dei`**. In Christ our true Altar (`Heb 13:10`), believers meet God as **`joy unspeakable and full of glory` (`1 Pet 1:8`)**.",
+          "preview": "God who gladdens my youth (`LXX`) / my exceeding joy (`MT`) (`v. 4` = `LXX 42:4` ← `Psalm 16:11; Nehemiah 8:10; Hebrews 13:10; 1 Peter 1:8`) → Look at the radiant **MT⇄LXX pairing** on the goal of worship. Coming to **`the altar of God`** is _never_ an end in itself — the altar brings you straight **`“to GOD, the gladness of my joy!”` (`אֵל שִׂמְחַת גִּילִי` in MT)**, which **LXX** translates tenderly as **`πρὸς τὸν θεὸν τὸν εὐφραίνοντα τὴν νεότητά μου` (*“to God who gladdens my youth!”*)** — entering historic Christian worship as **`Introibo ad altare Dei`**. In Christ our true Altar (`Heb 13:10`), believers meet God as **`joy unspeakable and full of glory` (`1 Pet 1:8`)**.",
           "hebrew": "וְאָבוֹאָה אֶל־מִזְבַּח אֱלֹהִים אֶל־אֵל שִׂמְחַת גִּילִי וְאוֹדְךָ בְכִנּוֹר אֱלֹהִים אֱלֹהָי [Ps 43:4] (“Then I will go to the altar of God, to God my exceeding joy [gladness of my exultation], and I will praise You with the lyre, O God, my God”)",
           "lxx_greek": "καὶ εἰσελεύσομαι πρὸς τὸ θυσιαστήριον τοῦ θεοῦ, πρὸς τὸν θεὸν τὸν εὐφραίνοντα τὴν νεότητά μου· ἐξομολογήσομαί σοι ἐν κιθάρᾳ, ὁ θεὸς ὁ θεός μου [LXX 42:4] (“And I will enter unto the altar of God, unto God who gladdens my youth; I will give thanks to You on the harp, O God, my God”)",
           "nt_key": "Hebrews 13:10; 1 Peter 1:8; Philippians 4:4",
-          "note": "**MT `גִּילִי` (*Exultation*) vs. LXX `νεότητά μου` (*My Youth*):** Notice Hebrew `גִּיל` can mean *age/generation* or *exultant joy* — giving us both overflowing joy and renewed spiritual youth (`Ps 103:5`).",
+          "note": "**MT `גִּילִי` (*Exultation*) vs. LXX `νεότητά μου` (*My Youth*):** Notice Hebrew `גִּיל` can mean *age/generation* _or_ *exultant joy* — giving us _both_ overflowing joy _and_ renewed spiritual youth (`Ps 103:5`).",
           "confidence": "locked",
           "anchor": "lxx_bridge",
           "exhibit_id": "psa43_light_truth_altar"
@@ -83,7 +83,7 @@
     }
   ],
   "lxx_chapter": 42,
-  "lxx_structural_note": "Brenton LXX tracks **Psalm 43 (`LXX 42:1–5`, offset `0`)** and supplies **`A Psalm of David`** inline in `v. 1`, whereas **MT has no superscription** (and over 40 medieval Hebrew manuscripts merge `Psalms 42–43` into **one unified three-stanza poem** marked by the triple refrain in `42:5`, `42:11`, and `43:5`). Notice how `Ps 43:3` answers the dark exile of `Ps 42` by asking God to dispatch two angelic-like royal escorts: **`Thy Light and Thy Truth`**.",
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 43 (`LXX 42:1–5`, offset `0`)** and supplies **`A Psalm of David`** inline in `v. 1`, whereas **MT has _no_ superscription** (and over 40 medieval Hebrew manuscripts merge `Psalms 42–43` into **_one_ unified three-stanza poem** marked by the triple refrain in `42:5`, `42:11`, and `43:5`). Notice how `Ps 43:3` answers the dark exile of `Ps 42` by asking God to dispatch two angelic-like royal escorts: **`Thy Light and Thy Truth`**.",
   "exhibits": [
     {
       "id": "psa43_light_truth_altar",

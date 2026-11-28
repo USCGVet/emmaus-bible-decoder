@@ -3,7 +3,7 @@
   "chapter": 36,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "Sennacherib’s Siege of Jerusalem (701 BC), the Exact Upper-Pool Test (v. 2), Rabshakeh’s Psychological Warfare & His Seductive Counterfeit Peace Offer (vv. 16–20): Opening Isaiah’s four-chapter historical hinge (Isa 36–39, matching 2 Kings 18–20), Assyrian emperor Sennacherib overruns every fortified city of Judah and sends his chief spokesman Rabshakeh straight to the exact conduit of the upper pool where Ahaz had failed his faith test in Isaiah 7:3 (v. 2). Speaking loudly in Hebrew to terrify the citizens on the wall, Rabshakeh mocks Egypt as a splintering reed (v. 6), dangles a deceptive “make peace with me... eat from your own vine and fig tree” surrender deal (vv. 16–17 — a classic counterfeit covenant of death), and crosses the fatal red line by comparing Israel’s Living God to the powerless wooden idols of conquered nations (vv. 18–20).",
+  "chapter_summary": "Sennacherib’s Siege of Jerusalem (701 BC), the Exact Upper-Pool Test (v. 2), Rabshakeh’s Psychological Warfare & His Seductive Counterfeit Peace Offer (vv. 16–20): Opening Isaiah’s four-chapter historical hinge (Isa 36–39, matching 2 Kings 18–20), Assyrian emperor Sennacherib overruns every fortified city of Judah and sends his chief spokesman Rabshakeh straight to the _exact_ conduit of the upper pool where Ahaz had failed his faith test in Isaiah 7:3 (v. 2). Speaking loudly in Hebrew to terrify the citizens on the wall, Rabshakeh mocks Egypt as a splintering reed (v. 6), dangles a deceptive “make peace with me... eat from your own vine and fig tree” surrender deal (vv. 16–17 — a classic counterfeit covenant of death), and crosses the fatal red line by comparing Israel’s Living God to the powerless wooden idols of conquered nations (vv. 18–20).",
   "anchors": [
     "politeia_commonwealth",
     "hebrews_9_trigger",
@@ -22,11 +22,11 @@
         {
           "phrase": "and he stood by the conduit of the upper pool in the way of the fuller's field.",
           "type": "typology_clock",
-          "preview": "Exact geographic replay of Isaiah 7:3 → Thirty years earlier, faithless Ahaz failed the trust test at this very spot and invited Assyria in; now faithful Hezekiah faces the consequence at the exact same pool.",
+          "preview": "Exact geographic replay of Isaiah 7:3 → Thirty years earlier, faithless Ahaz failed the trust test at this _very_ spot and invited Assyria in; now faithful Hezekiah faces the consequence at the exact same pool.",
           "hebrew": "וַיַּעֲמֹד בִּתְעָלַת הַבְּרֵכָה הָעֶלְיוֹנָה בִּמְסִלַּת שְׂדֵה כוֹבֵס (“And he stood by the conduit of the upper pool on the highway to the Washer’s Field”)",
           "lxx_greek": "καὶ ἔστη ἐν τῷ ὑδραγωγῷ τῆς κολυμβήθρας τῆς ἄνω ἐν τῇ ὁδῷ τοῦ ἀγροῦ τοῦ γναφέως (“And he stood by the aqueduct of the upper pool on the road of the fuller’s field”)",
           "nt_key": "Isaiah 7:3; 2 Kings 18:17; Isaiah 22:20–22",
-          "note": "What remarkable narrative symmetry. In Isaiah 7:3, Isaiah met King Ahaz at this exact aqueduct begging him to trust God rather than Assyria—Ahaz refused and hired Assyria instead. Now Assyria’s general stands on that identical spot taunting Ahaz’s godly son Hezekiah—and notice in v. 3 that Isaiah 22:20’s prophecy has already come true: Eliakim is now prime minister and humbled Shebna is demoted to secretary.",
+          "note": "What remarkable narrative symmetry. In Isaiah 7:3, Isaiah met King Ahaz at _this exact_ aqueduct begging him to trust God rather than Assyria—Ahaz refused and hired Assyria instead. Now Assyria’s general stands on that identical spot taunting Ahaz’s godly son Hezekiah—and notice in v. 3 that Isaiah 22:20’s prophecy has _already_ come true: Eliakim is now prime minister and humbled Shebna is demoted to secretary.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "isa36_rabshakeh_propaganda"
@@ -177,7 +177,7 @@
     }
   ],
   "lxx_chapter": 36,
-  "lxx_structural_note": "MT 36 = LXX 36 (exact 22-verse alignment, parallel to 2 Kings 18:13–37). Notice v. 3 & v. 22: Eliakim son of Hilkiah—whom Isaiah 22:20–22 prophesied would replace Shebna as royal steward holding David’s Key—is already wearing the steward’s office while demoted Shebna serves underneath him as mere scribe.",
+  "lxx_structural_note": "MT 36 = LXX 36 (exact 22-verse alignment, parallel to 2 Kings 18:13–37). Notice v. 3 & v. 22: Eliakim son of Hilkiah—whom Isaiah 22:20–22 prophesied would replace Shebna as royal steward holding David’s Key—is _already_ wearing the steward’s office while demoted Shebna serves underneath him as mere scribe.",
   "exhibits": [
     {
       "id": "isa36_rabshakeh_propaganda",

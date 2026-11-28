@@ -3,7 +3,7 @@
   "chapter": 2,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "The Four Horns & Four Craftsmen (LXX vv. 1–4 = KJV 1:18–21), the Measuring Line Over Wall-Less Jerusalem, God as a Wall of Fire (LXX v. 9), “Flee From Babylon / Four Winds” (LXX vv. 10–11), “Apple of His Eye” & YHWH Sending YHWH to Dwell in Zion (LXX vv. 12–16): Opening with the Four Horns that scattered Judah/Israel shattered by Four Smiths, Zechariah sees an angel measuring Jerusalem (LXX v. 5 → Rev 21:15) only to be stopped—Jerusalem will overflow all walls because God Himself becomes “a wall of fire round about, and the glory in the midst of her” (LXX vv. 8–9). Then rings the urgent summons “Flee from the land of the north... deliver yourselves, ye that dwell with the daughter of Babylon” (LXX vv. 10–11 → Jer 51:6; Rev 18:4; Matt 24:31), followed by a striking Trinitarian lock: “the Lord Almighty has sent me” (LXX vv. 12–15—YHWH sending YHWH to dwell personally in Zion as many nations join Him, and Judah is called “the holy land,” LXX v. 16).",
+  "chapter_summary": "The Four Horns & Four Craftsmen (LXX vv. 1–4 = KJV 1:18–21), the Measuring Line Over Wall-Less Jerusalem, God as a Wall of Fire (LXX v. 9), “Flee From Babylon / Four Winds” (LXX vv. 10–11), “Apple of His Eye” & YHWH Sending YHWH to Dwell in Zion (LXX vv. 12–16): Opening with the Four Horns that scattered Judah/Israel shattered by Four Smiths, Zechariah sees an angel measuring Jerusalem (LXX v. 5 → Rev 21:15) only to be stopped—Jerusalem will overflow all walls because God Himself becomes “a wall of fire round about, and the glory in the midst of her” (LXX vv. 8–9). Then rings the urgent summons “Flee from the land of the north... deliver yourselves, ye that dwell with the daughter of Babylon” (LXX vv. 10–11 → Jer 51:6; Rev 18:4; Matt 24:31), followed by a striking Trinitarian lock: “the Lord Almighty has sent _me_” (LXX vv. 12–15—YHWH sending YHWH to dwell personally in Zion as many nations join Him, and Judah is called “the holy land,” LXX v. 16).",
   "anchors": [
     "politeia_commonwealth",
     "hebrews_9_trigger",
@@ -83,11 +83,11 @@
         {
           "phrase": "Ho, ho, flee from the land of the north, saith the Lord: for I will gather you from the four winds of heaven, saith the Lord,",
           "type": "lxx_bridge",
-          "preview": "Urgent call out of Babylon & four-wind gathering (LXX 2:10–11 = KJV 2:6–7) → Notice LXX’s bold “I will gather you from the four winds” (συνάξω ὑμᾶς ἐκ τῶν τεσσάρων ἀνέμων — matching Matthew 24:31 verbatim) alongside “Flee Babylon” (Jer 51:6; Rev 18:4).",
+          "preview": "Urgent call out of Babylon & four-wind gathering (LXX 2:10–11 = KJV 2:6–7) → Notice LXX’s bold “I will _gather_ you from the four winds” (συνάξω ὑμᾶς ἐκ τῶν τεσσάρων ἀνέμων — matching Matthew 24:31 verbatim) alongside “Flee Babylon” (Jer 51:6; Rev 18:4).",
           "hebrew": "הוֹי הוֹי וְנֻסוּ מֵאֶרֶץ צָפוֹן נְאֻם־יְהוָה כִּי כְּאַרְבַּע רוּחוֹת הַשָּׁמַיִם פֵּרַשְׂתִּי אֶתְכֶם (“Up! Up! Flee from the land of the north, declares YHWH; for I have spread you abroad as the four winds of the heavens” — MT 2:10 / KJV 2:6)",
           "lxx_greek": "Ὦ ὦ φεύγετε ἀπὸ γῆς βορρᾶ, λέγει κύριος, διότι ἐκ τῶν τεσσάρων ἀνέμων τοῦ οὐρανοῦ συνάξω ὑμᾶς, λέγει κύριος (“Ho, ho, flee from the land of the north, says the Lord, because from the four winds of heaven I will gather you, says the Lord”)",
           "nt_key": "Matthew 24:31; Revelation 18:4; Jeremiah 50:8; Jeremiah 51:6; Jeremiah 6:1",
-          "note": "Look at that startling LXX ⇄ MT gem your study notes link straight into Matthew 24:31 and Jeremiah 51:6. MT recalls God’s past scattering (“I spread you as the four winds”), while LXX jumps directly to the climactic rescue: “from the four winds of heaven I will gather you [συνάξω ὑμᾶς]!” Coupled with LXX v. 11 (= KJV 2:7, “Deliver yourselves, ye that dwell with the daughter of Babylon”), this became the exact template for Revelation 18:4 (“Come out of her, My people”) and Matthew 24:31’s four-wind gathering.",
+          "note": "Look at that startling LXX ⇄ MT gem your study notes link straight into Matthew 24:31 and Jeremiah 51:6. MT recalls God’s past scattering (“I spread you as the four winds”), while LXX jumps directly to the climactic rescue: “from the four winds of heaven I will _gather_ you [συνάξω ὑμᾶς]!” Coupled with LXX v. 11 (= KJV 2:7, “Deliver yourselves, ye that dwell with the daughter of Babylon”), this became the exact template for Revelation 18:4 (“Come out of her, My people”) and Matthew 24:31’s four-wind gathering.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "zech2_offset_triune"
@@ -98,7 +98,7 @@
           "phrase": "I will gather you from the four winds of heaven",
           "greek": "ἐκ τῶν τεσσάρων ἀνέμων τοῦ οὐρανοῦ συνάξω ὑμᾶς",
           "tag": "LXX ⇄ MT",
-          "tip": "MT reads 'I spread you abroad as the four winds'; LXX reads 'I will gather you from the four winds' — matching Matthew 24:31 verbatim."
+          "tip": "MT reads 'I spread you abroad as the four winds'; LXX reads 'I will _gather_ you from the four winds' — matching Matthew 24:31 verbatim."
         }
       ]
     },
@@ -114,11 +114,11 @@
         {
           "phrase": "After the glory has he sent me to the nations that spoiled you: for he that touches you is as one that touches the apple of his eye.",
           "type": "legal_covenant",
-          "preview": "The Joseph-Charter guardrail & YHWH sending YHWH (LXX 2:12–13 = KJV 2:8–9) → Touching Israel pokes the pupil of God’s own eye (Deut 32:10) — and the One speaking as YHWH declares “the Lord Almighty has sent me”.",
+          "preview": "The Joseph-Charter guardrail & YHWH sending YHWH (LXX 2:12–13 = KJV 2:8–9) → Touching Israel pokes the pupil of God’s own eye (Deut 32:10) — _and_ the One speaking as YHWH declares “the Lord Almighty has sent _me_”.",
           "hebrew": "כִּי כֹה אָמַר יְהוָה צְבָאוֹת אַחַר כָּבוֹד שְׁלָחַנִי אֶל־הַגּוֹיִם הַשֹּׁלְלִים אֶתְכֶם כִּי הַנֹּגֵעַ בָּכֶם נֹגֵעַ בְּבָבַת עֵינוֹ (“For thus said YHWH of hosts, after His glory sent Me to the nations who plundered you: ‘For he who touches you touches the apple [pupil] of His eye’” — MT 2:12 / KJV 2:8)",
           "lxx_greek": "διότι τάδε λέγει κύριος παντοκράτωρ Ὀπίσω δόξης ἀπέσταλκέν με ἐπὶ τὰ ἔθνη τὰ σκυλεύσαντα ὑμᾶς, διότι ὁ ἁπτόμενος ὑμῶν ὡς ἁπτόμενος τῆς κόρης τοῦ ὀφθαλμοῦ αὐτοῦ (“For thus says the Lord Almighty: ‘After glory He has sent Me against the nations that plundered you, for he who touches you is as one touching the pupil of His eye’”)",
           "nt_key": "Deuteronomy 32:10; Acts 9:4; Zechariah 1:15; Romans 11:28–29",
-          "note": "Two gigantic truths collide here. First, Israel’s discipline under Babylon never gave hostile nations a license to abuse her—to strike God’s covenant people is to poke the delicate pupil of God’s own eye (בָּבַת עֵינוֹ / κόρης τοῦ ὀφθαλμοῦ). Second, look at the speaker’s identity in vv. 12–15: “the Lord Almighty” speaks in v. 12, yet says “He has sent me... and you shall know that the Lord Almighty has sent me”—YHWH the Father sending YHWH the Son.",
+          "note": "Two gigantic truths collide here. First, Israel’s discipline under Babylon _never_ gave hostile nations a license to abuse her—to strike God’s covenant people is to poke the delicate pupil of God’s own eye (בָּבַת עֵינוֹ / κόρης τοῦ ὀφθαλμοῦ). Second, look at the speaker’s identity in vv. 12–15: “the Lord Almighty” speaks in v. 12, yet says “He has sent _me_... and you shall know that the Lord Almighty has sent _me_”—YHWH the Father sending YHWH the Son.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "zech2_offset_triune"
@@ -137,11 +137,11 @@
         {
           "phrase": "Rejoice and be glad, O daughter of Sion: for, behold, I come, and will dwell in the midst of thee, saith the Lord.",
           "type": "lxx_bridge",
-          "preview": "“Behold, I come and will dwell [tabernacle] in thy midst” (LXX 2:14–16 = KJV 2:10–12) → Direct OT source of Revelation 21:3 (“the tabernacle of God is with men”), uniting “many nations” (Rev 5:9; 7:9) and calling Judah “the holy land”.",
+          "preview": "“Behold, I come and will dwell [tabernacle] in thy midst” (LXX 2:14–16 = KJV 2:10–12) → Direct OT source of Revelation 21:3 (“the tabernacle of God is with men”), uniting “many nations” (Rev 5:9; 7:9) _and_ calling Judah “the holy land”.",
           "hebrew": "רָנִּי וְשִׂמְחִי בַּת־צִיּוֹן כִּי הִנְנִי־בָא וְשָׁכַנְתִּי בְתוֹכֵךְ נְאֻם־יְהוָה (“Sing and rejoice, O daughter of Zion, for behold, I come and I will dwell [shakhanti] in your midst, declares YHWH” — MT 2:14 / KJV 2:10)",
           "lxx_greek": "Τέρπου καὶ εὐφραίνου, θύγατερ Σιων, διότι ἰδοὺ ἐγὼ ἔρχομαι καὶ κατασκηνώσω ἐν μέσῳ σου, λέγει κύριος (“Delight and rejoice, daughter of Zion, for behold I come and will tabernacle in your midst, says the Lord”)",
           "nt_key": "Revelation 21:3; John 1:14; Revelation 5:9; Revelation 7:9; Zechariah 8:3",
-          "note": "Check the exact LXX verb κατασκηνώσω (“I will pitch My tent / tabernacle,” matching John 1:14 ἐσκήνωσεν and Revelation 21:3 ἡ σκηνὴ τοῦ θεοῦ). And notice how LXX vv. 15–16 hold both halves of Scripture’s promise together in zero tension: “many nations” join themselves to the Lord as His people (Rev 5:9; 7:9), and “the Lord shall inherit Judah His portion in the holy land [the only OT verse using this exact phrase!], and will yet choose Jerusalem” (again, a second time).",
+          "note": "Check the exact LXX verb κατασκηνώσω (“I will pitch My tent / tabernacle,” matching John 1:14 ἐσκήνωσεν and Revelation 21:3 ἡ σκηνὴ τοῦ θεοῦ). And notice how LXX vv. 15–16 hold _both_ halves of Scripture’s promise together in zero tension: “many nations” join themselves to the Lord as His people (Rev 5:9; 7:9), _and_ “the Lord shall inherit Judah His portion in the _holy land_ [the _only OT_ verse using this exact phrase!], and will _yet_ choose Jerusalem” (again, a second time).",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "zech2_offset_triune"
@@ -162,7 +162,7 @@
           "phrase": "his portion in the holy [land]",
           "greek": "τὴν μερίδα αὐτοῦ ἐπὶ τὴν ἁγίαν",
           "tag": "Hebrew Root",
-          "tip": "KJV 2:12 — Hebrew admat ha-qodesh ('the Holy Land'), the only place in the entire Old Testament that exact phrase appears."
+          "tip": "KJV 2:12 — Hebrew admat ha-qodesh ('the Holy Land'), the _only_ place in the entire Old Testament that exact phrase appears."
         }
       ]
     },
@@ -173,7 +173,7 @@
     }
   ],
   "lxx_chapter": 2,
-  "lxx_structural_note": "Critical +4 Verse Offset in Zechariah 2. Both Hebrew MT and Brenton LXX attach KJV 1:18–21 (Four Horns & Four Smiths) as Zechariah 2:1–4 (17 verses total), shifting every verse of KJV Zechariah 2 (+4) in LXX: LXX 2:5 = KJV 2:1 (measuring line); LXX 2:9 = KJV 2:5 (wall of fire); LXX 2:10–11 = KJV 2:6–7 (flee Babylon / four winds — note LXX reads “I will gather you from the four winds,” whereas MT reads “I have spread you abroad as the four winds”); LXX 2:12 = KJV 2:8 (“apple of His eye”); LXX 2:14–16 = KJV 2:10–12 (dwelling in Zion / “holy land”).",
+  "lxx_structural_note": "Critical +4 Verse Offset in Zechariah 2. Both Hebrew MT and Brenton LXX attach KJV 1:18–21 (Four Horns & Four Smiths) as Zechariah 2:1–4 (17 verses total), shifting _every_ verse of KJV Zechariah 2 (+4) in LXX: LXX 2:5 = KJV 2:1 (measuring line); LXX 2:9 = KJV 2:5 (wall of fire); LXX 2:10–11 = KJV 2:6–7 (flee Babylon / four winds — note LXX reads “I will _gather_ you from the four winds,” whereas MT reads “I have spread you abroad as the four winds”); LXX 2:12 = KJV 2:8 (“apple of His eye”); LXX 2:14–16 = KJV 2:10–12 (dwelling in Zion / “holy land”).",
   "exhibits": [
     {
       "id": "zech2_offset_triune",
