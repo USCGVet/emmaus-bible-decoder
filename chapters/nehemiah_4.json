@@ -1,0 +1,208 @@
+{
+  "book": "Nehemiah",
+  "chapter": 4,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "As Jerusalem's wall rises, ridicule escalates into an armed coalition of Samaritans, Ammonites, Arabians, and Ashdodites. Nehemiah answers neither with paralyzing fear nor prayerless bravado: he prays to God and posts day-and-night watchmen, arms every family by its clan, and puts a trowel in one hand and a weapon in the other. The builders learn the timeless posture of God's kingdom — earnest prayer joined to fearless vigilance, trusting that 'our God shall fight for us.'",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now it came to pass, when Sanaballat heard that we were building the wall, that it was grievous to him, and he was very angry, and railed against the Jews.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he said before his brethren (that [is] the army of the Samaritans) [Is it true] that these Jews are building their city? do they indeed offer sacrifices? will they prevail? and will they this day restore the stones, after they have been burnt and made a heap of rubbish?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Tobias the Ammanite came near to him, and said to them, Do they sacrifice or eat in their place? shall not a fox go up and pull down their wall of stones?",
+      "highlights": [
+        {
+          "phrase": "shall not a fox go up and pull down their wall of stones?",
+          "note": "Tobiah the Ammonite sneers that even a light jackal/fox leaping onto Jerusalem's recycled fire-scorched masonry would collapse it. Yet ridicule is always the first weapon of enemies who lack authority to stop a God-ordained work (cf. Ps 123:3-4; 1 Cor 1:27). Notice Nehemiah does not waste a single hour debating Tobiah on social terms — he hands the mockery straight to God in prayer (vv. 4-5) and keeps stacking stones until the wall reaches half its height (v. 6 MT).",
+          "tag": "Mockery & Faith",
+          "hebrew": "שׁוּעָל ... וּפָרַץ חוֹמַת אַבְנֵיהֶם (“a fox/jackal ... would break down their stone wall”)",
+          "lxx_greek": "ἀλώπηξ ... καὶ καθελεῖ τὸ τεῖχος λίθων αὐτῶν (“a fox ... shall pull down their wall of stones”)",
+          "nt_echo": "Luke 13:32; 1 Cor 1:27-29; 1 Pet 2:4-8",
+          "sources": [
+            "LXX omits the MT transition sentence in v. 6 ['So we built the wall ... for the people had a mind to work'] — a famous Hebrew phrase [וַיְהִי לֵב לָעָם לַעֲשׂוֹת, 'the people had a heart to work'] preserved in MT.",
+            "Archaeological excavations on Jerusalem's eastern ridge [City of David, Area G] uncovered Nehemiah's hastily built Broad Wall repairs utilizing reused ashlar and rubble stones directly over Babylonian destruction debris."
+          ]
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Tobias the Ammanite",
+          "note": "Head of the wealthy Tobiad clan centered east of the Jordan at Iraq el-Amir (ancient Tyros); his Hebrew name ('YHWH is good') masks fierce political hostility toward Jerusalem's autonomy.",
+          "hebrew": "טוֹבִיָּה הָעַמֹּנִי (“Tobiah the Ammonite”)",
+          "lxx_greek": "Τωβίας ὁ Ἀμμανίτης (“Tobias the Ammonite”)"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Hear, O our God, for we have become a scorn; and return thou their reproach upon their head, and make them a scorn in a land of captivity,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "and do not cover [their] iniquity.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "But it came to pass, when Sanaballat and Tobia, and the Arabians, and the Ammanites, heard that the building of the walls of Jerusalem was advancing, [and] that the breaches began to be stopped, that it appeared very grievous to them.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And all of them assembled together, to come to fight against Jerusalem, and to destroy it utterly.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "So we prayed to our God and set watchmen against them day and night, because of them.",
+      "highlights": [
+        {
+          "phrase": "So we prayed to our God and set watchmen against them day and night",
+          "note": "One of the finest single-sentence summaries of biblical spirituality in Scripture: 'We prayed to our God AND set a guard.' Genuine faith never uses prayer as an excuse for negligence, nor treats human strategy as a substitute for prayer. Jesus echoes this exact pairing on the night of Gethsemane: 'Watch and pray, that ye enter not into temptation' (Matt 26:41; cf. Col 4:2; 1 Pet 5:8).",
+          "tag": "Prayer & Vigilance",
+          "hebrew": "וַנִּתְפַּלֵּל אֶל־אֱלֹהֵינוּ וַנַּעֲמִיד מִשְׁמָר (“and we prayed to our God and set a watch/guard”)",
+          "lxx_greek": "καὶ προσηυξάμεθα πρὸς τὸν θεὸν ἡμῶν καὶ ἐστήσαμεν προφύλακας (“and we prayed to our God and stationed advance-guards”)",
+          "nt_echo": "Matt 26:41; Eph 6:18; Col 4:2; 1 Pet 5:8",
+          "sources": [
+            "Notice the four-point encircling coalition in v. 7 [MT v. 1]: Samaritans [north], Ammonites [east], Arabs [south], and Ashdodites [west, in MT] — Jerusalem surrounded on all four compass points just as in Ps 83:5-8."
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And Juda said, The strength of the enemies is broken, yet [there is] much rubbish, and we shall not be able to build the wall.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And they that afflicted us said, They shall not know, and they shall not see, until we come into the midst of them, and slay them, and cause the work to cease.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And it came to pass, when the Jews who lived near them came, that they said to us, They are coming up against us from every quarter.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "So I set [men] in the lowest part of the place behind the wall in the lurking-places, I even set the people according to their families, with their swords, their spears, and their bows.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And I looked, and arose, and said to the nobles, and to the captains, and to the rest of the people, Be not afraid of them: remember our great and terrible God, and fight for your brethren, your sons, your daughters, your wives, and your houses.",
+      "highlights": [
+        {
+          "phrase": "remember our great and terrible God, and fight for your brethren, your sons, your daughters, your wives, and your houses.",
+          "note": "Facing exhaustion and terror ('much rubbish' and enemy threats from every side, vv. 10-12), Nehemiah re-centers the builders' eyes on WHO stands behind them: 'Remember the Lord, great and awesome!' When God grows large in the believer's sight, threats shrink to scale. Defending one's family and covenant inheritance under God's shield becomes an act of worship rather than panic (cf. 1 Tim 5:8; Jude 3).",
+          "tag": "Courage in God",
+          "hebrew": "אֶת־אֲדֹנָי הַגָּדוֹל וְהַנּוֹרָא זְכֹרוּ (“remember the Lord, the great and awesome One”)",
+          "lxx_greek": "μνήσθητε τοῦ θεοῦ ἡμῶν τοῦ μεγάλου καὶ φοβεροῦ (“remember our God, the great and awesome One”)",
+          "nt_echo": "Rom 8:31; 1 Cor 16:13; Heb 12:28-29",
+          "sources": [
+            "Judas Maccabeus quotes the exact spirit of Neh 4:14 before battle in 1 Macc 3:21-22 and 2 Macc 13:14 ['fight courageously ... for the laws, the temple, the city, the country, and the commonwealth']."
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And it came to pass, when our enemies heard that it was made known to us, and God had frustrated their counsel, that we all returned to the wall, [every] man to his work.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And it came to pass from that day [that] half of them that had been driven forth, wrought the work, and half of them kept guard; and [there were] spears, and shields, and bows, and breast-plates, and rulers behind the whole house of Juda,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "even of them that were building the wall:—and those who carried the burdens [were] under arms: [each] with one hand wrought his work, and with the other held his dart.",
+      "highlights": [
+        {
+          "phrase": "[each] with one hand wrought his work, and with the other held his dart.",
+          "note": "The iconic 'sword and trowel' image of Scripture. In a fallen world, building God's house and defending it against spiritual and ideological assault happen simultaneously — never one without the other. Paul gives the New Covenant counterpart: edifying the body of Christ in love (Eph 4:12-16) while wearing the full armor of God and wielding the sword of the Spirit (Eph 6:10-17; 2 Tim 4:2-5; Jude 3).",
+          "tag": "Sword & Trowel",
+          "hebrew": "בְּאַחַת יָדוֹ עֹשֶׂה בַמְּלָאכָה וְאַחַת מַחֲזֶקֶת הַשָּׁלַח (“with one hand doing the work and one grasping the weapon/javelin”)",
+          "lxx_greek": "ἐν μιᾷ χειρὶ αὐτοῦ ἐποίει αὐτὸ τὸ ἔργον καὶ ἐν μιᾷ ἐκράτει τὴν σιβύνην (“with one hand he did the work and with the other held the spear/dart”)",
+          "nt_echo": "2 Cor 10:4-5; Eph 4:12; 6:13-17; Jude 3",
+          "sources": [
+            "LXX σιβύνη [sibyne, 'hunting spear/javelin'] translates Hebrew שֶׁלַח [shelach, 'missile/dart'] — light enough to hold ready while carrying mortar baskets with the other hand."
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And the builders [wrought] each man having his sword girt upon his loins, and so they built: and the trumpeter with his trumpet next to him.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "his sword girt upon his loins",
+          "note": "Masons needed both hands free to lay dressed stones, so they belted short swords at their waists while burden-bearers carried javelins in one hand.",
+          "hebrew": "חַרְבּוֹ אֲסוּרִים עַל־מָתְנָיו (“his sword strapped upon his loins”)",
+          "lxx_greek": "ῥομφαίαν αὐτοῦ ἐζωσμένος ἐπὶ τὴν ὀσφὺν αὐτοῦ (“girt with his sword upon his waist”)"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And I said to the nobles, and to the rulers, and to the rest of the people, The work [is] great and abundant, and we are dispersed upon the wall, each at a great distance from his brother.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "In whatsoever place ye shall hear the sound of the cornet, thither gather yourselves together to us; and our God shall fight for us.",
+      "highlights": [
+        {
+          "phrase": "our God shall fight for us.",
+          "note": "The trumpet rally-cry echoes Israel's foundational Exodus confession at the Red Sea ('The LORD shall fight for you,' Exod 14:14; Deut 1:30; Josh 10:14; 2 Chr 20:17). Because the scattered builders were stretched thin around a two-mile perimeter, the trumpet bound them into one body — and guaranteed that the ultimate Defender on the wall was YHWH Himself.",
+          "tag": "Divine Warrior",
+          "hebrew": "אֱלֹהֵינוּ יִלָּחֶם לָנוּ (“our God will fight for us”)",
+          "lxx_greek": "ὁ θεὸς ἡμῶν πολεμήσει περὶ ἡμῶν (“our God shall fight on our behalf”)",
+          "nt_echo": "Exod 14:14; Rom 8:31-37; 1 Cor 14:8",
+          "sources": [
+            "In 1QM [the War Scroll from Qumran], trumpets serve the identical covenant rallying function so the scattered divisions move as one army trusting the God of Israel to strike for them."
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "So we [continued] labouring at the work: and half of them held the spears from the rising of the morning until the stars appeared.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And at that time I said to the people, Lodge ye every man with his servant in the midst of Jerusalem, and let the night be a watch-time to you, and the day a work-time.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And I was [there], and the watchmen behind me, and there was not a man of us that put off his garments.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why MT Nehemiah 4 Has 23 Verses While Hebrew Ch. 3 Ends at 3:38",
+      "body": "English Bibles [and Brenton LXX] begin Nehemiah 4 at Sanballat's fury [MT 3:33–38], creating a six-verse offset in Hebrew Bibles where MT 4:1 begins at English 4:7. Brenton's Vaticanus text also skips English v. 6 ['for the people had a mind to work'] because a Greek scribe's eye jumped between two similar clauses [homoioteleuton]. Comparing MT and LXX together preserves both the Hebrew 'heart to work' motto and the Greek military vocabulary of Jerusalem's defense."
+    }
+  ]
+}

@@ -91,7 +91,7 @@ BRENTON_BOOK_CODE = {
     "Genesis": "GEN", "Exodus": "EXO", "Leviticus": "LEV", "Numbers": "NUM", "Deuteronomy": "DEU",
     "Joshua": "JOS", "Judges": "JDG", "Ruth": "RUT", "1 Samuel": "1SA", "2 Samuel": "2SA",
     "1 Kings": "1KI", "2 Kings": "2KI", "1 Chronicles": "1CH", "2 Chronicles": "2CH",
-    "Ezra": "EZR", "Nehemiah": "NEH", "Esther": "EST", "Job": "JOB", "Psalm": "PSA",
+    "Ezra": "EZR", "Nehemiah": "NEH", "Esther": "ESG", "Job": "JOB", "Psalm": "PSA",
     "Proverbs": "PRO", "Ecclesiastes": "ECC", "Song of Solomon": "SOL", "Isaiah": "ISA",
     "Jeremiah": "JER", "Lamentations": "LAM", "Ezekiel": "EZE", "Daniel": "DNG",
     "Hosea": "HOS", "Joel": "JOE", "Amos": "AMO", "Obadiah": "OBA", "Jonah": "JON",
@@ -116,9 +116,15 @@ def load_brenton_index() -> dict[tuple[str, int], dict[int, str]]:
         raise FileNotFoundError(f"Brenton LXX source not found at {BRENTON_VPL}")
     idx: dict[tuple[str, int], dict[int, str]] = {}
     for line in BRENTON_VPL.read_text(encoding="utf-8").splitlines():
-        m = re.match(r"^([A-Z0-9]+)\s+(\d+):(\d+)\s+(.*)$", line)
+        m = re.match(r"^([A-Z0-9]+)\s+(\d+):(\d+)([a-z]?)\s+(.*)$", line)
         if m:
-            idx.setdefault((m.group(1), int(m.group(2))), {})[int(m.group(3))] = m.group(4).strip()
+            code, ch, vnum, suffix, txt = m.group(1), int(m.group(2)), int(m.group(3)), m.group(4), m.group(5).strip()
+            if suffix:
+                if code == "ESG":
+                    ch_map = idx.setdefault((code, ch), {})
+                    ch_map[vnum] = (ch_map[vnum] + " " + txt) if vnum in ch_map else txt
+            else:
+                idx.setdefault((code, ch), {})[vnum] = txt
     _BRENTON_CACHE = idx
     return idx
 

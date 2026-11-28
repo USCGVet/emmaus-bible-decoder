@@ -1,0 +1,189 @@
+{
+  "book": "Esther",
+  "chapter": 1,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "In Brenton's Greek Septuagint, Esther opens with Addition A — Mordecai's prophetic dream of two raging serpents, global war against the righteous nation, and a tiny spring swelling into a mighty river of deliverance — before launching into the lavish 180-day imperial banquet of Susa (483 BC). When drunken King Artaxerxes (Hebrew: Ahasuerus/Xerxes I) summons Queen Vashti (LXX: Astin) to display her beauty before his feasting princes, her dignified refusal sparks an absurdly pompous royal panic — and an irrevocable 'law of the Medes and Persians' that quietly clears the throne for an unseen Jewish orphan girl.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[In the second year of the reign of Artaxerxes the great king, on the first [day] of Nisan, Mardochæus the [son] of Jairus, the [son] of Semeias, the [son] of Cisæus, of the tribe of Benjamin, a Jew dwelling in the city Susa, a great man, serving in the king's palace, saw a vision. Now he was of the captivity which Nabuchodonosor king of Babylon had carried captive from Jerusalem, with Jechonias the king of Judea. And this [was] his dream: Behold, voices and a noise, thunders and earthquake, tumult upon the earth. And, behold, two great serpents came forth, both ready for conflict, and there came from them a great voice, and by their voice every nation was prepared for battle, even to fight against the nation of the just. And, behold, a day of darkness and blackness, tribulation and anguish, affliction and great tumult upon the earth. And all the righteous nation was troubled, fearing their own afflictions; and they prepared to die, and cried to God: and from their cry there came as it were a great river from a little fountain, [even] much water. And light and the sun arose, and the lowly were exalted, and devoured the honourable. And Mardochæus who had seen this vision and what God designed to do, having awoke, kept it in his heart, and desired by all means to interpret it, even till night. And Mardochæus rested quiet in the palace with Gabatha and Tharrha the king's two chamberlains, eunuchs who guarded the palace. And he heard their reasonings and searched out their plans, and learnt that they were preparing to lay hands on king Artaxerxes: and he informed the king concerning them. And the king examined the two chamberlains, and they confessed, and were executed. And the king wrote these things for a memorial; also Mardochæus wrote concerning these matters. And the king commanded Mardochæus to attend in the palace, and gave him gifts for this service. And Aman the son of Amadathes the Bugæan was honourable in the sight of the king, and he endeavoured to hurt Mardochæus and his people, because of the two chamberlains of the king.] And it came to pass after these things in the days of Artaxerxes,—(this Artaxerxes ruled over a hundred and twenty-seven provinces from India)—",
+      "highlights": [
+        {
+          "phrase": "from their cry there came as it were a great river from a little fountain, [even] much water.",
+          "note": "GREEK LXX ADDITION A — PROPHETIC FRAME! While Hebrew MT Esther famously NEVER ONCE mentions God's Name (teaching His hidden providence behind secular politics), the ancient Greek Septuagint wraps the entire story inside Mordecai's apocalyptic dream (Addition A here, interpreted in Addition F at 10:3a–l)! Two dragons (Mordecai and Haman) clash; nations mobilize against 'the nation of the just'; Israel cries to God; and a tiny fountain (humble Esther!) swells into a mighty river of deliverance, light, and sun — echoing Luke 1:52 ('He hath put down the mighty ... and exalted them of low degree') and Revelation 12's cosmic dragon-war against the woman's seed!",
+          "tag": "LXX Addition A",
+          "hebrew": "מֵעַיִן קָטָן לְנָהָר גָּדוֹל (“[Greek-only Addition A — no MT parallel; Aramaic/Hebrew concept: from a little spring to a great river]”)",
+          "lxx_greek": "ἀπὸ μικρᾶς πηγῆς ποταμὸς μέγας, ὕδωρ πολύ (“from a little fountain a great river, much water”)",
+          "nt_echo": "Luke 1:52; John 7:38; Rev 12:13-17",
+          "sources": [
+            "Greek Esther preserves six major passages [Additions A–F, totaling 107 verses] attested in the earliest Greek manuscripts and Josephus [Ant. 11.6], making the hidden theological architecture of Esther explicit."
+          ]
+        },
+        {
+          "phrase": "this Artaxerxes ruled over a hundred and twenty-seven provinces from India",
+          "note": "HISTORICAL ANCHOR & ROYAL NAME NOTE: Hebrew MT names the king Ahasuerus (אֲחַשְׁוֵרוֹשׁ — Hebrew spelling of Old Persian Khshayarsha, known in Greek history as Xerxes I, reigned 486–465 BC), while the LXX renders him Artaxerxes (a common royal throne-name swap in Greek Jewish tradition). Herodotus (Histories 7.8) independently describes Xerxes holding a massive multi-month war-planning assembly of Persian satraps and princes in his third year (483 BC) right before his famous invasion of Greece (Thermopylae and Salamis) — matching Esther 1:3–4 to the exact year!",
+          "tag": "History & Archaeology",
+          "hebrew": "הַמֹּלֵךְ מֵהֹדּוּ וְעַד־כּוּשׁ שֶׁבַע וְעֶשְׂרִים וּמֵאָה מְדִינָה (“who reigned from India even to Cush [Ethiopia], 127 provinces”)",
+          "lxx_greek": "οὗτος ὁ Ἀρταξέρξης ἀπὸ τῆς Ἰνδικῆς ἑκατὸν εἴκοσι ἑπτὰ χωρῶν ἐκράτησεν (“this Artaxerxes ruled over 127 provinces from India”)",
+          "nt_echo": "Dan 6:1; 11:2; Acts 17:26",
+          "sources": [
+            "Excavations at Susa [Shushan] by Marcel Dieulafoy and Roman Ghirshman uncovered Darius/Xerxes' monumental Apadana palace — complete with glazed brick reliefs, marble columns, and the exact paved royal garden court described in v. 6."
+          ]
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "two great serpents came forth",
+          "note": "In Addition A, the two dragons (Greek δράκοντες, drakontes) foreshadow Mordecai and Haman locked in existential collision (explained in 10:3d).",
+          "hebrew": "שְׁנֵי תַנִּינִים גְּדוֹלִים (“[Greek Addition A concept: two great dragons/serpents]”)",
+          "lxx_greek": "δύο δράκοντες μεγάλοι (“two great dragons/serpents”)"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "in those days, when king Artaxerxes was on the throne in the city of Susa,",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "in the city of Susa",
+          "note": "Winter capital of the Achaemenid Persian Empire in southwestern Iran (modern Shush), where both Daniel (Dan 8:2) and Nehemiah (Neh 1:1) also served.",
+          "hebrew": "בְּשׁוּשַׁן הַבִּירָה (“in Susa the citadel/fortress”)",
+          "lxx_greek": "ἐν Σούσοις τῇ πόλει (“in Susa the city”)"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "in the third year of his reign, he made a feast to his friends, and the other nations, and to the nobles of the Persians and Medes, and the chief of the satraps.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And after this, after he had shewn to them the wealth of his kingdom, and the abundant glory of his wealth during a hundred and eighty days,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "when, [I say], the days of the marriage feast were completed, the king made a banquet to the nations who were present in the city six days, in the court of the king's house,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "[which was] adorned with [hangings] of fine linen and flax on cords of fine linen and purple, fastened to golden and silver studs, on pillars of Parian marble and stone: [there were] golden and silver couches on a pavement of emerald stone, and of pearl, and of Parian stone, and open-worked coverings variously flowered, [having] roses worked round about;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "gold and silver cups, and a small cup of carbuncle set out of the value of thirty thousand talents, abundant and sweet wine, which the king himself drank.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And this banquet was not according to the appointed law; but so the king would have it: and he charged the stewards to perform his will and that of the company.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Also Astin the queen made a banquet for the women in the palace where king Artaxerxes [dwelt].",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now on the seventh day the king, being merry, told Aman, and Bazan, and Tharrha, and Barazi, and Zatholtha, and Abataza, and Tharaba, the seven chamberlains, servants of king Artaxerxes,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "to bring in the queen to him, to enthrone her, and crown her with the diadem, and to shew her to the princes, and her beauty to the nations: for she was beautiful.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "But queen Astin hearkened not to him to come with the chamberlains: so the king was grieved and angered.",
+      "highlights": [
+        {
+          "phrase": "But queen Astin hearkened not to him to come with the chamberlains: so the king was grieved and angered.",
+          "note": "Look at the biting biblical satire: the mighty emperor who commands 127 provinces from India to Ethiopia cannot command his own wife when he tries to parade her like a trophy before drunken courtiers! Queen Vashti (LXX: Astin) refuses to demean herself, exposing the hollow vanity of absolute pagan power — yet behind Xerxes' bruised ego, the Sovereign King of Heaven is quietly clearing the royal chair for Esther's future intercession (cf. Prov 16:9; 21:1).",
+          "tag": "Providence & Satire",
+          "hebrew": "וַתְּמָאֵן הַמַּלְכָּה וַשְׁתִּי לָבוֹא בִּדְבַר הַמֶּלֶךְ (“but Queen Vashti refused to come at the king's word”)",
+          "lxx_greek": "καὶ οὐκ εἰσήκουσεν αὐτοῦ Ἀστὶν ἡ βασίλισσα ἐλθεῖν μετὰ τῶν εὐνούχων (“and Queen Astin did not listen to him to come with the chamberlains”)",
+          "nt_echo": "Prov 16:9; 21:1; 1 Pet 3:4-7",
+          "sources": [
+            "The Babylonian Talmud [Megillah 12b] highlights the sharp irony of Persian hubris: Xerxes boasted of his wife's beauty while drunk, yet God used a single domestic scandal to set the rescue of Israel in motion years before Haman even rose to power."
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And he said to his friends, Thus has Astin spoken: pronounce therefore upon this [case] law and judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "So Arkesæus, and Sarsathæus, and Malisear, the princes of the Persians and Medes, who were near the king, who sat chief [in rank] by the king, drew near to him,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and reported to him according to the laws how it was proper to do to queen Astin, because she had not done the things commanded of the king by the chamberlains.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Muchæus said to the king and to the princes, Queen Astin has not wronged the king only, but also all the king's rulers and princes:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "for he has told them the words of the queen, and how she disobeyed the king. As then, [said he], she refused [to obey] king Artaxerxes,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "so this day shall the other ladies of the chiefs of the Persians and Medes, having heard what she said to the king, dare in the same way to dishonour their husbands.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "If then it seem good to the king, let him make a royal decree, and let it be written according to the laws of the Medes and Persians, and let him not alter [it]: and let not the queen come in to him any more; and let the king give her royalty to a woman better than she.",
+      "highlights": [
+        {
+          "phrase": "let it be written according to the laws of the Medes and Persians, and let him not alter [it]: and let not the queen come in to him any more; and let the king give her royalty to a woman better than she.",
+          "note": "PLANTED PLOT ENGINE! Notice the exact legal phrase 'the laws of the Medes and Persians, which cannot be altered' — identical to the trap that forced Darius to cast Daniel into the lions' den (Dan 6:8, 12, 15)! This comic-tragic first chapter introduces the very legal mechanism that will create the life-or-death crisis of chapters 3 and 8: once a Persian decree is sealed, it CANNOT be erased — only overcome by a higher counter-decree (a stunning shadow of Rom 8:2, where the law of the Spirit of life overcomes the law of sin and death!).",
+          "tag": "Unalterable Law",
+          "hebrew": "וְיִכָּתֵב בְּדָתֵי פָרַס־וּמָדַי וְלֹא יַעֲבוֹר (“and let it be written in the laws of Persia and Media, so that it cannot be repealed”)",
+          "lxx_greek": "καὶ γραφήτω κατὰ τοὺς νόμους Μήδων καὶ Περσῶν, καὶ μὴ ἄλλως χρησάσθω (“and let it be written according to the laws of the Medes and Persians, and let him not alter it”)",
+          "nt_echo": "Dan 6:8, 12; Rom 8:2; Gal 3:19-24",
+          "sources": [
+            "Notice the Hebrew acrostic spotted by ancient Jewish scribes in MT 1:20 ['הִיא וְכָל הַנָּשִׁים יִתְּנוּ', reading the initial letters backwards spells YHWH] — the first of four hidden Name-signatures rabbinic tradition traces through Hebrew Esther!"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And let the law of the king which he shall have made, be widely proclaimed, in his kingdom: and so shall all the women give honour to their husbands, from the poor even to the rich.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the saying pleased the king and the princes; and the king did as Muchæus had said,",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and sent into all his kingdom through the several provinces, according to their language, in order that men might be feared in their own houses.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Two Witnesses to Esther: Hidden God (Hebrew MT) & Praying God (Greek LXX Additions A–F)",
+      "body": "Hebrew MT Esther is a masterpiece of veiled providence — NEVER ONCE writing the Name of God, challenging believers to see YHWH's unseen hand steering ordinary history [insomnia, banquets, forgotten scrolls]. Brenton's Greek Septuagint [ESG] preserves six dramatic Additions [A–F] integrated directly into the chapters: Mordecai's apocalyptic dream [Ch. 1], Haman's genocide edict [Ch. 3], Mordecai's and Esther's fervent prayers explicitly invoking YHWH [Ch. 4], God softening the king's furious heart [Ch. 5], the counter-decree declaring Israel 'sons of the living God' [Ch. 8], and the dream's interpretation plus a 114 BC translation colophon [Ch. 10]. Reading both together yields the richest portrait of Esther in existence."
+    }
+  ]
+}

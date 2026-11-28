@@ -1,0 +1,418 @@
+{
+  "book": "Ezra",
+  "chapter": 2,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The immortal roll call of courage—honoring nearly fifty thousand returning exiles who left comfortable Babylonian estates to reclaim Zion’s ruins! Led by Zerubbabel and High Priest Joshua alongside twelve representative chiefs for all twelve tribes, the census cherishes returning clans, faithful priests, loyal Gentile-heritage ‘Nethinim’ Temple servants, and generous freewill givers—while closing with a poignant Messianic longing as unverified priests wait ‘until a priest should arise with URIM AND THUMMIM (Lights and Perfections)!’",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And these [are] the people of the land that went up, of the number of prisoners who were removed, whom Nabuchodonosor king of Babylon carried away to Babylon, and they returned to Juda and Jerusalem, every man to his city;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "who came with Zorobabel: Jesus, Neemias, Saraias, Reelias, Mardochæus, Balasan, Masphar, Baguai, Reum, Baana. The number of the people of Israel:",
+      "highlights": [
+        {
+          "phrase": "who came with Zorobabel: Jesus, Neemias",
+          "tag": "TWELVE LEADERS FOR ALL TWELVE TRIBES · ZERUBBABEL & HIGH PRIEST JOSHUA!",
+          "confidence": "locked",
+          "hebrew": "אֲשֶׁר־בָּאוּ עִם־זְרֻבָּבֶל יֵשׁוּעַ נְחֶמְיָה — asher-ba’u ‘im-Zerubbavel Yeshua‘ Nechemyah (“who came with Zerubbabel: Jeshua, Nehemiah...”)",
+          "lxx_greek": "οἳ ἦλθον μετὰ Ζοροβάβελ, Ἰησοῦς, Νεεμίας — hoi ēlthon meta Zorobabel, Iēsous, Neemias (“who came with Zerubbabel: Jeshua [Jesus], Nehemiah...”)",
+          "nt_anchor": "Neh 7:7; Zech 3:1; Zech 4:6; Matt 1:12; Luke 3:27",
+          "plain_english": "Count the leadership roster in v. 2 alongside its twin list in Nehemiah 7:7 (which restores the 12th name Nahamani): TWELVE chiefs representing ALL TWELVE TRIBES of Israel—headlined by Davidic prince ZERUBBABEL (ancestor of Jesus in Matt 1:12 & Luke 3:27!) and High Priest JOSHUA (‘Yeshua’ / LXX ‘Iēsous,’ crowned symbolically as the ‘Branch’ in Zech 6:11–13!)! (Note: the ‘Nehemiah’ and ‘Mordecai’ here are earlier men sharing those popular names, 80+ years before the famous Nehemiah!)"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "The children of Phares, two thousand one hundred and seventy-two.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "The children of Saphatia, three hundred and seventy-two.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "The children of Ares, seven hundred and seventy-five.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "The children of Phaath Moab, belonging to the sons of Jesue [and] Joab, two thousand eight hundred and twelve.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The children of Ælam, a thousand two hundred and fifty-four.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The children of Zatthua, nine hundred and forty-five.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "The children of Zacchu, seven hundred and sixty.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "The children of Banui, six hundred and forty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "The children of Babai, six hundred and twenty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "The children of Asgad, a thousand two hundred and twenty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The children of Adonicam, six hundred and sixty-six.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The children of Adonicam, six hundred and sixty-six.",
+          "note": "Healthy hermeneutical balance: ‘666’ appears here simply as the faithful headcount of Adonikam’s returning clan (‘My Lord Has Arisen’ — 667 in Neh 7:18!), reminding us numbers aren’t intrinsically ‘cursed’ outside specific prophetic symbolism like Revelation 13:18!"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "The children of Bague, two thousand and fifty-six.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "The children of Addin, four hundred and fifty-four.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "The children of Ater [the son] of Ezekias, ninety-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The children of Bassu, three hundred and twenty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "The children of Jora, a hundred and twelve.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "The children of Asum, two hundred and twenty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "The children of Gaber, ninety-five.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "The children of Bethlaem, a hundred and twenty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "The children of Netopha, fifty-six.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "The children of Anathoth, a hundred and twenty-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "The children of Azmoth, forty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "The children of Cariathiarim, Chaphira, and Beroth, seven hundred and forty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "The children of Rama and Gabaa, six hundred and twenty-one.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "The men of Machmas, a hundred and twenty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "The men of Bæthel and Aia, four hundred and twenty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "The children of Nabu, fifty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "The children of Magebis, a hundred and fifty-six.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "The children of Elamar, a thousand two hundred and fifty-four.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "The children of Elam, three hundred and twenty.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "The children of Lodadi and Ono, seven hundred and twenty-five.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "The children of Jericho, three hundred and forty-five.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "The children of Senaa, three thousand six hundred and thirty.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And the priests, the sons of Jedua, [belonging to] the house of Jesus, [were] nine hundred and seventy-three.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "nine hundred and seventy-three.",
+          "note": "Startling ratio: 4,289 priests returned (vv. 36–39), yet ONLY 74 Levites (v. 40) plus 128 Asaphite singers and 139 gatekeepers—explaining why Ezra later had to plead for more Levites in Ezra 8:15–20!"
+        }
+      ]
+    },
+    {
+      "verse": 37,
+      "text": "The children of Emmer, a thousand [and] fifty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "The children of Phassur, a thousand two hundred [and] forty-seven.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "The children of Erem, a thousand [and] seven.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And the Levites, the sons of Jesus and Cadmiel, belonging to the sons of Oduia, seventy-four.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "The sons of Asaph, singers, a hundred [and] twenty-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "The children of the porters, the children of Sellum, the children of Ater, the children of Telmon, the children of Acub, the children of Atita, the children of Sobai, [in] all a hundred [and] thirty-nine.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "The Nathinim: the children of Suthia, the children of Asupha, the children of Tabaoth,",
+      "highlights": [
+        {
+          "phrase": "The Nathinim",
+          "tag": "GENTILE-HERITAGE ‘GIVEN ONES’ RETURNING VOLUNTARILY FOR GOD’S HOUSE!",
+          "confidence": "locked",
+          "hebrew": "הַנְּתִינִים — ha-Netinim (“the Nethinim [‘the Given Ones’ / Temple servants]”)",
+          "lxx_greek": "οἱ Ναθινίμ — hoi Nathinim (“the Nethinim”)",
+          "nt_anchor": "Josh 9:27; Ezra 8:20; 1 Chr 9:2; Isa 56:6–7",
+          "plain_english": "WHAT A HEARTWARMING TRIUMPH OF GRACE! Who were the ‘Nethinim’ (‘the Given Ones,’ vv. 43–58)? Descendants of the ancient Gibeonites (Josh 9:27) and Gentile prisoners assigned by David to assist Levites (Ezra 8:20)! After Babylon destroyed the Temple, they were completely free to blend into Mesopotamia and walk away forever—yet 392 of them CHOSE to march 900 desert miles back to Jerusalem purely to serve Israel’s God! (Look at v. 53: even descendants of ancient Canaanite general SISERA returned as humble Temple servants!)"
+        }
+      ]
+    },
+    {
+      "verse": 44,
+      "text": "the sons of Cades, the children of Siaa, the children of Phadon,",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "the children of Labano, the children of Agaba, the sons of Acub,",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "the children of Agab, the children of Selami, the children of Anan,",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "the children of Geddel, the children of Gaar, the children of Raia,",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "the children of Rason, the children of Necoda, the children of Gazem,",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "the children of Azo, the children of Phase, the children of Basi,",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "the children of Asena, the children of Moünim, the children of Nephusim,",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "the children of Bacbuc, the children of Acupha, the children of Arur,",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "the children of Basaloth, the children of Mauda, the children of Arsa,",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "the children of Barcos, the children of Sisara, the children of Thema,",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "the children of Nasthie, the children of Atupha.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "The children of the servants of Solomon: the children of Sotai, the children of Sephera, the children of Phadura,",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "the children of Jeela, the children of Darcon, the children of Gedel,",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "the children of Saphatia, the children of Atil, the children of Phacherath, the children of Aseboim, the children of Emei.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "All the Nathanim, and the sons of Abdeselma [were] three hundred and ninety-two.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "And these [are] they that went up from Thelmelech, Thelaresa, Cherub, Hedan, Emmer: and they were not able to tell the house of their fathers, and their seed, whether they were of Israel:",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "the children of Dalæa, the children of Bua, the children of Tobias, the children of Necoda, six hundred [and] fifty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "And of the children of the priests, the children of Labeia, the children of Akkus, the children of Berzellai, who took a wife of the daughter of Berzellai the Galaadite, and was called by their name.",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "These sought their genealogy [as though] they had been reckoned, but they were not found; and they were removed, [as polluted], from the priesthood.",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "And the Athersastha told them that they should not eat of the most holy things, until a priest should arise with Lights and Perfections.",
+      "highlights": [
+        {
+          "phrase": "until a priest should arise with Lights and Perfections.",
+          "tag": "URIM & THUMMIM (‘LIGHTS & PERFECTIONS’) · ACHING MESSIANIC LONGING!",
+          "confidence": "locked",
+          "hebrew": "עַד עֲמֹד כֹּהֵן לְאוּרִים וּלְתֻמִּים — ‘ad ‘amod kohen le-Urim u-le-Tummim (“until a priest should arise to consult Urim and Thummim”)",
+          "lxx_greek": "ἕως ἀναστῇ ἱερεὺς τοῖς φωτίζουσι καὶ τοῖς τελείοις — heōs anastē hiereus tois phōtizousi kai tois teleiois (“until a priest should arise with Lights and Perfections”)",
+          "nt_anchor": "Exod 28:30; Num 27:21; John 1:9; Heb 7:26–28",
+          "plain_english": "FEEL THE POIGNANT HUNGER IN THAT SENTENCE! Notice how Brenton LXX translates Hebrew ‘Urim and Thummim’ straight into dazzling English: ‘LIGHTS AND PERFECTIONS!’ Because the sacred breastplate oracles vanished in 586 BC, Governor Zerubbabel (‘the Tirshatha’) suspends unverified priestly claims waiting ‘UNTIL A PRIEST SHOULD ARISE WITH LIGHTS AND PERFECTIONS!’ Five centuries later, the TRUE Great High Priest arose—the Light of the World perfected forevermore (John 8:12; Heb 7:28)!"
+        }
+      ]
+    },
+    {
+      "verse": 64,
+      "text": "And all the congregation together [were] about forty-two thousand three hundred and sixty;",
+      "highlights": []
+    },
+    {
+      "verse": 65,
+      "text": "besides their men-servants and maid-servants, [and] these were seven thousand three hundred [and] thirty-seven: and [among] these were two hundred singing men and singing women.",
+      "highlights": []
+    },
+    {
+      "verse": 66,
+      "text": "Their horses [were] seven hundred [and] thirty-six, their mules, two hundred [and] forty-five.",
+      "highlights": []
+    },
+    {
+      "verse": 67,
+      "text": "Their camels, four hundred [and] thirty-five; their asses, six thousand seven hundred [and] twenty.",
+      "highlights": []
+    },
+    {
+      "verse": 68,
+      "text": "And [some] of the chiefs of families, when they went into the house of the Lord that was in Jerusalem, offered willingly for the house of God, to establish it on its prepared place.",
+      "highlights": [
+        {
+          "phrase": "offered willingly for the house of God, to establish it on its prepared place.",
+          "tag": "GENEROUS PIONEER FAITH · BUILDING ON MOUNT MORIAH’S FOUNDATION!",
+          "confidence": "locked",
+          "hebrew": "הִתְנַדְּבוּ לְבֵית הָאֱלֹהִים לְהַעֲמִידוֹ עַל־מְכוֹנוֹ — hitnaddevu le-veit ha-Elohim le-ha‘amido ‘al-mekhono (“made freewill offerings for the house of God, to erect it on its exact site”)",
+          "lxx_greek": "ἡκουσιάσαντο εἰς οἶκον τοῦ Θεοῦ τοῦ στῆσαι αὐτὸν ἐπὶ τὴν ἑτοιμασίαν αὐτοῦ — hēkousiasanto eis oikon tou Theou tou stēsai auton epi tēn hetoimasian autou (“offered willingly for the house of God, to establish it on its prepared site”)",
+          "nt_anchor": "1 Chr 29:9; 2 Cor 8:1–5; Ezra 2:64–69",
+          "plain_english": "Imagine standing amid seventy-year-old charred stones and weeds—yet immediately digging deep into your pockets to give 61,000 gold darics, 5,000 silver minas, and 100 priestly robes (v. 69) ‘according to their ability’! Just like David’s assembly (1 Chr 29) and the Macedonian believers (2 Cor 8:3), joyful generosity turns ruins into sanctuaries!"
+        }
+      ]
+    },
+    {
+      "verse": 69,
+      "text": "According to their power they gave into the treasury of the work pure gold sixty-one thousand pieces, and five thousand pounds of silver, and one hundred priests' garments.",
+      "highlights": []
+    },
+    {
+      "verse": 70,
+      "text": "So the priests, and the Levites, and some of the people, and the singers, and the porters, and the Nathinim, dwelt in their cities, and all Israel in their cities.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why Ezra 2:64 Counts 42,360 Total While the Itemized Lines Add to ~29,818",
+      "body": "Ever added up the family rows in Ezra 2:3–60 (~29,818) or Nehemiah 7:8–62 (~31,089) and wondered why BOTH Ezra 2:64 and Nehemiah 7:66 give the EXACT SAME grand total of ‘42,360’?! Ancient Jewish historians explained cleanly: the itemized clans specifically registered Judah, Benjamin, and Levi, while the remaining ~12,000 included returning families from the OTHER NORTHERN TRIBES (Ephraim, Manasseh, Asher, etc. — cf. 1 Chr 9:3; Ezra 6:17!) joining the united caravan home!"
+    }
+  ]
+}

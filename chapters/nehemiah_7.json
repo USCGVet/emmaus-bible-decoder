@@ -1,0 +1,445 @@
+{
+  "book": "Nehemiah",
+  "chapter": 7,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "A stone wall alone does not make a living city. Having hung the gates, Nehemiah appoints two God-fearing stewards to govern Jerusalem's security, surveys the wide yet sparsely inhabited capital, and — moved by God's prompting — retrieves the original census roll of the pioneers who returned under Zerubbabel (echoing Ezra 2). The roll preserves both the covenant families and the longing for a priest who will 'stand up to give light' with Urim and Thummim, preparing the stage for Jerusalem's spiritual revival and repopulation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass, when the wall was built, and I had set up the doors, and the porters and the singers and the Levites were appointed,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "that I gave charge to Ananias my brother, and Ananias the ruler of the palace, over Jerusalem: for he was a true man, and one that feared God beyond many.",
+      "highlights": [
+        {
+          "phrase": "for he was a true man, and one that feared God beyond many.",
+          "note": "Nehemiah's leadership standard in one razor-sharp sentence: not charisma, wealth, or noble pedigree, but faithfulness ('a true/trustworthy man') and deep reverence for God ('feared God beyond many'). Hanani — the very brother who wept with Nehemiah over Jerusalem's ruins back in Susa (1:2) — and citadel commander Hananiah are chosen because integrity in private qualifies a steward for public trust (cf. Exod 18:21; Luke 16:10; 1 Cor 4:2; 1 Tim 3:2-7).",
+          "tag": "Faithful Stewards",
+          "hebrew": "כִּי־הוּא כְּאִישׁ אֱמֶת וְיָרֵא אֶת־הָאֱלֹהִים מֵרַבִּים (“for he was a man of truth/faithfulness and feared God more than many”)",
+          "lxx_greek": "ὅτι αὐτὸς ὡς ἀνὴρ ἀληθὴς καὶ φοβούμενος τὸν θεὸν παρὰ πολλούς (“for he was as a true man and fearing God beyond many”)",
+          "nt_echo": "Luke 16:10; 1 Cor 4:2; 2 Tim 2:2",
+          "sources": [
+            "Notice the rare Hebrew phrase אִישׁ אֱמֶת [ish emet, 'man of truth/faithfulness'] — identical to Jethro's qualification for Israel's judges in Exod 18:21 ['men of truth, fearing God']."
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And I said to them, The gates of Jerusalem shall not be opened till sunrise; and while they are still watching, let the doors be shut, and bolted; and set watches of them that dwell in Jerusalem, [every] man at his post, and [every] man over against his house.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Now the city [was] wide and large; and the people [were] few in it, and the houses were not built.",
+      "highlights": [
+        {
+          "phrase": "Now the city [was] wide and large; and the people [were] few in it, and the houses were not built.",
+          "note": "A profound spiritual diagnostic: Jerusalem's outer walls were restored, yet inside the walls the city stood largely empty! Nehemiah refuses to celebrate mere masonry when God's city still lacks living worshipers. The rest of the book solves this exact vacancy — first by gathering the people around God's Word (chs. 8–10), then by moving willing families into the Holy City (ch. 11). Likewise, Messiah builds not dead stone monuments, but a city filled with living stones (1 Pet 2:5; Rev 21:2-3).",
+          "tag": "Living City",
+          "hebrew": "וְהָעִיר רַחֲבַת יָדַיִם וּגְדֹלָה וְהָעָם מְעַט בְּתוֹכָהּ (“and the city was wide on both hands and great, yet the people were few inside it”)",
+          "lxx_greek": "καὶ ἡ πόλις πλατεῖα καὶ μεγάλη, καὶ ὁ λαὸς ὀλίγος ἐν αὐτῇ (“and the city was broad and large, and the people were few in it”)",
+          "nt_echo": "Matt 22:9-10; 1 Pet 2:5; Rev 21:2-3",
+          "sources": [
+            "Persian-period Yehud's total population has been estimated archaeologically at roughly 30,000–50,000, matching the scale of the 42,360 assembly recorded in v. 66."
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And God put [it] into my heart, and I gathered the nobles, and the rulers, and the people, into companies: and I found a register of the company that came up first, and I found written in it as follows:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "God put [it] into my heart",
+          "note": "Nehemiah's repeated acknowledgment of quiet divine guidance inside the believer's mind (cf. 2:12; Phil 2:13).",
+          "hebrew": "וַיִּתֵּן אֱלֹהַי אֶל־לִבִּי (“and my God put into my heart”)",
+          "lxx_greek": "καὶ ἔδωκεν ὁ θεὸς εἰς τὴν καρδίαν μου (“and God gave into my heart”)"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Now these [are] the children of the country, that came up from captivity, of the number which Nabuchodonosor king of Babylon carried away, and they returned to Jerusalem and to Juda, [every] man to his city;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "with Zorobabel, and Jesus, and Neemia, Azaria, and Reelma, Naemani, Mardochaeus, Balsan, Maspharath, Esdra, Boguia, Inaum, Baana, Masphar, men of the people of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The children of Phoros, two thousand one hundred and seventy-two.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "The children of Saphatia, three hundred and seventy-two.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "The children of Era, six hundred and fifty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "The children of Phaath Moab, with the children of Jesus and Joab, two thousand six hundred and eighteen.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "The children of Aelam, a thousand two hundred and fifty-four.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The children of Zathuia, eight hundred and forty-five.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "The children of Zacchu, seven hundred and sixty.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "The children of Banui, six hundred and forty-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "The children of Bebi, six hundred and twenty-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The children of Asgad, two thousand three hundred and twenty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "The children of Adonicam, six hundred and sixty-seven.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "The children of Bagoi, two thousand and sixty-seven.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "The children of Edin, six hundred and fifty-five.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "The children of Ater, [the son] of Ezekias, ninety-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "The children of Esam, three hundred and twenty-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "The children of Besei, three hundred and twenty-four.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "The children of Ariph, a hundred and twelve: the children of Asen, two hundred and twenty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "The children of Gabaon, ninety-five.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "The children of Baethalem, a hundred and twenty-three: the children of Atopha, fifty-six.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "The children of Anathoth, a hundred and twenty-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "The men of Bethasmoth, forty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "The men of Cariatharim, Caphira, and Beroth, seven hundred and forty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "The men of Arama and Gabaa, six hundred and twenty.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "The men of Machemas, a hundred and twenty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "The men of Baethel and Ai, a hundred and twenty-three.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "The men of Nabia, a hundred an fifty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "The men of Elamaar, one thousand two hundred and fifty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "The children of Eram, three hundred and twenty.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "The children of Jericho, three hundred and forty-five.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "The children of Lodadid and Ono, seven hundred and twenty-one.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "The children of Sanana, three thousand nine hundred and thirty.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "The priests; the sons of Jodae, [pertaining] to the house of Jesus, nine hundred and seventy-three.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "The children of Emmer, one thousand and fifty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "The children of Phaseur, one thousand two hundred and forty-seven.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "The children of Eram, a thousand and seventeen.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "The Levites; the children of Jesus the son of Cadmiel, with the children of Uduia, seventy-four.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "The singers; the children of Asaph, a hundred and forty-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "The porters; the children of Salum, the children of Ater, the children of Telmon, the children of Acub, the children of Atita, the children of Sabi, a hundred and thirty-eight.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "The Nathinim; the children of Sea, the children of Aspha, the children of Tabaoth,",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "the children of Kiras, the children of Asuia, the children of Phadon,",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "the children of Labana, the children of Agaba, the children of Selmei,",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "the children of Anan, the children of Gadel, the children of Gaar,",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "the children of Raaia, the children of Rasson, the children of Necoda,",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "the children of Gezam, the children of Ozi, the children of Phese,",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "the children of Besi, the children of Meinon, the children of Nephosasi,",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "the children of Bacbuc, the children of Achipha, the children of Arur,",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "the children of Basaloth, the children of Mida, the children of Adasan,",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "the children of Barcue, the children of Sisarath, the children of Thema,",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "the children of Nisia, the children of Atipha.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "The children of the servants of Solomon; the children of Sutei, the children of Sapharat, the children of Pherida,",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "the children of Jelel, the children of Dorcon, the children of Gadael,",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "the children of Saphatia, the children of Ettel, the children of Phacarath, the children of Sabaim, the children of Emim.",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "All the Nathinim, and children of the servants of Solomon, [were] three hundred and ninety-two.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "And these went up from Thelmeleth, Thelaresa, Charub, Eron, Jemer: but they could not declare the houses of their families, or their seed, whether they were of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "The children of Dalaia, the children of Tobia, the children of Necoda, six hundred and forty-two.",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "And of the priests; the children of Ebia, the children of Acos, the children of Berzelli, for they took wives of the daughters of Berzelli the Galaadite, and they were called by their name.",
+      "highlights": []
+    },
+    {
+      "verse": 64,
+      "text": "These sought the pedigree of their company, and it was not found, and they were removed [as polluted] from the priesthood.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "removed [as polluted] from the priesthood",
+          "note": "Priesthood demanded verifiable lineage (contrast Neh 13:1-2 where lay Gentile faith like Ruth's is welcomed into the congregation); only Messiah enters a higher eternal priesthood 'after the order of Melchizedek' (Heb 7:14-17).",
+          "hebrew": "וַיְגֹאֲלוּ מִן־הַכְּהֻנָּה (“and they were excluded as disqualified from the priesthood”)",
+          "lxx_greek": "καὶ ἀπεβλήθησαν ἀπὸ τῆς ἱερατείας (“and they were cast out from the priesthood”)"
+        }
+      ]
+    },
+    {
+      "verse": 65,
+      "text": "And the Athersastha said, that they should not eat of the most holy things, until a priest should stand up to give light.",
+      "highlights": [
+        {
+          "phrase": "until a priest should stand up to give light.",
+          "note": "Here is a stunning MT/LXX bridge! Where Hebrew MT reads 'until a priest should arise with Urim and Thummim' (אוּרִים וְתֻמִּים, 'Lights and Perfections'), Brenton LXX compresses it directly into 'until a priest should stand up to give light' (φωτίσων). Second Temple Israel keenly felt that the Ark, Shekinah fire, and Urim/Thummim were missing — creating an aching messianic expectation fulfilled when Jesus, the Great High Priest and Light of the World, stood up to reveal the Father (John 1:9; 8:12; Heb 4:14; 7:24-28).",
+          "tag": "MT / LXX & Messiah",
+          "hebrew": "עַד עֲמֹד הַכֹּהֵן לְאוּרִים וְתֻמִּים (“until the priest stands up for Urim and Thummim”)",
+          "lxx_greek": "ἕως ἀναστῇ ὁ ἱερεὺς φωτίσων (“until the priest arises to give light”)",
+          "nt_echo": "John 1:9; 8:12; Heb 4:14; 7:15-28",
+          "sources": [
+            "The Babylonian Talmud [Sotah 48b; Yoma 21b] explicitly lists the Urim and Thummim among the five sacred things present in Solomon's Temple that were absent from the Second Temple until the Messianic Age."
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 66,
+      "text": "And all the congregation was about forty-two thousand three hundred and sixty,",
+      "highlights": []
+    },
+    {
+      "verse": 67,
+      "text": "besides their men-servants and their maid-servants: these were seven thousand three hundred and thirty seven: and the singing-men and singing-women, two hundred and forty-five.",
+      "highlights": []
+    },
+    {
+      "verse": 68,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 69,
+      "text": "Two thousand seven hundred asses.",
+      "highlights": []
+    },
+    {
+      "verse": 70,
+      "text": "And part of the heads of families gave into the treasury to Neemias for the work a thousand pieces of gold, fifty bowls, and thirty priests' [garments].",
+      "highlights": [
+        {
+          "phrase": "gave into the treasury to Neemias for the work",
+          "note": "Notice that in Hebrew MT v. 70 reads 'the Tirshatha [Governor] gave to the treasury,' whereas the LXX explicitly identifies the donor as 'Neemias' (linking Zerubbabel's original dedication gifts with Nehemiah's own ongoing stewardship). In every era, God's covenant work is sustained not by extortion (5:15) but by cheerful, recorded generosity from leaders and ordinary people alike (vv. 70-72; cf. 2 Cor 9:7).",
+          "tag": "Cheerful Giving",
+          "hebrew": "הַתִּרְשָׁתָא נָתַן לָאוֹצָר (“the Governor gave to the treasury”)",
+          "lxx_greek": "ἔδωκαν εἰς τὸν θησαυρὸν τῷ Νεεμίᾳ εἰς τὸ ἔργον (“they gave into the treasury to Nehemiah for the work”)",
+          "nt_echo": "Mark 12:41-44; 2 Cor 8:1-5; 9:7",
+          "sources": [
+            "The gold coins mentioned here [Hebrew דַּרְכְּמֹנִים, darkemonim — Persian darics minted by Darius I] are among the earliest datable minted coins referenced in the Hebrew Bible."
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 71,
+      "text": "And [some] of the heads of families gave into the treasuries of the work, twenty thousand pieces of gold, and two thousand three hundred pounds of silver.",
+      "highlights": []
+    },
+    {
+      "verse": 72,
+      "text": "And the rest of the people gave twenty thousand pieces of gold, and two thousand two hundred pounds of silver, and sixty-seven priests' [garments].",
+      "highlights": []
+    },
+    {
+      "verse": 73,
+      "text": "And the priests, and Levites, and porters, and singers, and [some] of the people, and the Nathinim, and all Israel, dwelt in their cities.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why Ezra 2 and Nehemiah 7 Preserve the Same 42,360 Census Twice",
+      "body": "Like bookends framing the entire restoration era, the pioneer roll appears in Ezra 2 [538 BC] and again in Nehemiah 7 [445 BC]. Minor numerical shifts between individual clans while keeping the identical grand total [42,360] reflect normal administrative updates between initial enrollment in Babylon and final resettlement in Yehud — and testify that in God's ledger, individual faithfulness across generations is never forgotten [cf. Mal 3:16; Rev 20:12]."
+    }
+  ]
+}
