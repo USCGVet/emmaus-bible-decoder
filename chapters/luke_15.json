@@ -1,0 +1,272 @@
+{
+  "book": "Luke",
+  "chapter": 15,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The Crown Jewel of Luke — One Three-Part Parable (`v. 3`): The Lost Sheep (`vv. 4–7` ← `Ezek 34:11–16`), The Lost Silver Coin (`vv. 8–10`), The Prodigal Son & the Sprinting Father (`vv. 11–24`), and the Angry Elder Brother Outside the Banquet (`vv. 25–32`) — Answering grumbling Pharisees outraged that Jesus welcomes and dines with tax collectors and sinners, Messiah unveils the heart of God in three rising crescendos (`1 of 100 → 1 of 10 → 1 of 2`), picturing a patriarch who shatters Near Eastern dignity to sprint down the road and embrace his pig-pen son, then walks right back outside to plead tenderly with the self-righteous older brother!",
+  "anchors": [
+    "lxx_bridge",
+    "legal_covenant",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then drew near unto him all the publicans and sinners for to hear him.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the Pharisees and scribes murmured, saying, This man receiveth sinners, and eateth with them.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he spake this parable unto them, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "What man of you, having an hundred sheep, if he lose one of them, doth not leave the ninety and nine in the wilderness, and go after that which is lost, until he find it?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And when he hath found it, he layeth it on his shoulders, rejoicing.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And when he cometh home, he calleth together his friends and neighbours, saying unto them, Rejoice with me; for I have found my sheep which was lost.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "I say unto you, that likewise joy shall be in heaven over one sinner that repenteth, more than over ninety and nine just persons, which need no repentance.",
+      "highlights": [
+        {
+          "phrase": "I say unto you, that likewise joy shall be in heaven over one sinner that repenteth, more than over ninety and nine just persons, which need no repentance.",
+          "type": "lxx_bridge",
+          "preview": "HEAVEN’S ROARING PARTY OVER ONE LOST SINNER — `EZEKIEL 34:11–16` IN LIVING FLESH (`vv. 1–10` ← `EZEKIEL 34:11–16; ZEPHANIAH 3:17; 1 TIMOTHY 1:15`)! → Watch the rising urgency of Jesus’s triple crescendo: **1 out of 100 sheep**, **1 out of 10 silver coins**, **1 out of 2 sons**! Where smug scribes muttered **`“This man receiveth sinners, and eateth with them”` (`v. 2`)** — viewing table fellowship as moral contamination — Jesus steps directly into **`Ezekiel 34:11–16`** (where YHWH Himself swears **`“I, even I, will search for My sheep and seek them out!”`**) and pulls back the curtain on Heaven’s throne room: **God isn’t a reluctant bureaucrat grudgingly stamping pardons — He is a rejoicing Shepherd hoisting a rescued lamb across His shoulders and calling ALL the angels to celebrate (`vv. 7, 10; Zeph 3:17`)!**",
+          "hebrew": "הִנְנִי־אָנִי וְדָרַשְׁתִּי אֶת־צֹאנִי ... אֶת־הָאֹבֶדֶת אֲבַקֵּשׁ [Ezek 34:11, 16] (“Behold, I Myself will search for My sheep ... I will seek the lost”)",
+          "lxx_greek": "οὕτως χαρὰ ἐν τῷ οὐρανῷ ἔσται ἐπὶ ἑνὶ ἁμαρτωλῷ μετανοοῦντι (“Just so, there will be more joy in heaven over one sinner who repents”)",
+          "nt_key": "Psalm 119:176; Isaiah 53:6; Ezekiel 34:11–16; Zephaniah 3:17; Luke 19:10; 1 Timothy 1:15",
+          "note": "Notice the gentle irony in **`“ninety-nine just persons which need no repentance”` (`v. 7`)**: nobody is truly sinless (`Rom 3:23`) — Jesus meets the Pharisees on their own smug self-assessment to expose how cold their hearts are compared to Heaven’s joy!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "luke15_two_lost_sons"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Either what woman having ten pieces of silver, if she lose one piece, doth not light a candle, and sweep the house, and seek diligently till she find it?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "what woman having ten pieces of silver, if she lose one piece,",
+          "greek": "τίς γυνὴ δραχμὰς ἔχουσα δέκα, ἐὰν ἀπολέσῃ δραχμὴν μίαν",
+          "tag": "Bridal Dowry Headdress",
+          "tip": "Ten silver `drachmas` were traditionally woven into a Palestinian married woman’s **bridal headdress** (like a modern wedding ring!). Losing one coin wasn’t merely pocket change — it broke her cherished marital treasure, explaining why she lit a lamp and swept every corner!"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And when she hath found it, she calleth her friends and her neighbours together, saying, Rejoice with me; for I have found the piece which I had lost.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Likewise, I say unto you, there is joy in the presence of the angels of God over one sinner that repenteth.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And he said, A certain man had two sons:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the younger of them said to his father, Father, give me the portion of goods that falleth to me. And he divided unto them his living.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And not many days after the younger son gathered all together, and took his journey into a far country, and there wasted his substance with riotous living.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And when he had spent all, there arose a mighty famine in that land; and he began to be in want.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And he went and joined himself to a citizen of that country; and he sent him into his fields to feed swine.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And he would fain have filled his belly with the husks that the swine did eat: and no man gave unto him.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And when he came to himself, he said, How many hired servants of my father’s have bread enough and to spare, and I perish with hunger!",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And when he came to himself,",
+          "greek": "εἰς ἑαυτὸν δὲ ἐλθών",
+          "tag": "Waking Up From Sin’s Insanity",
+          "tip": "Literally *“coming back into himself”*: rebellion against God is spiritual madness — repentance begins the exact moment you wake up, stop blaming everyone else, and remember the Father’s table!"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "I will arise and go to my father, and will say unto him, Father, I have sinned against heaven, and before thee,",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And am no more worthy to be called thy son: make me as one of thy hired servants.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.",
+      "highlights": [
+        {
+          "phrase": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.",
+          "type": "legal_covenant",
+          "preview": "THE SPRINTING PATRIARCH — ABSORBING SHAME TO RESTORE A PIG-PEN SON (`vv. 11–24` ← `DEUTERONOMY 21:18–21; ISAIAH 61:10; ROMANS 5:8`)! → To First-Century Middle Eastern ears, EVERY line of **`vv. 12–24`** was jaw-dropping shock theater! **(1) The Ultimate Insult (`v. 12`):** Asking a living father for your inheritance early was virtually saying *“I wish you were already dead!”* **(2) Ultimate Defilement (`vv. 15–16`):** A Jewish son reduced to feeding unclean **Gentile swine** and envying carob pods! **(3) The Shocking Sprint (`v. 20`):** In ancient village honor-culture, a gray-haired landowner **NEVER ran in public** (hiking up his robes exposed bare legs to ridicule!), AND villages routinely staged a shaming ceremony (`kezazah`) to ostracize boys who squandered Jewish patrimony among Gentiles! **WHY DID THE FATHER RUN?** Because he had been watching the horizon every day — and he **sprinted out past the village gate to reach his boy BEFORE the mocking crowd could touch him**, taking the village’s shame onto HIS OWN shoulders, smothering him with kisses (`κατεφίλησεν`!), and restoring **Best Robe (`Isa 61:10`), Signet Ring (family authority), and Sandals (free son, NOT barefoot slave!)**!",
+          "hebrew": "בִּגְדֵי־יֶשַׁע מְעִיל צְדָקָה יְעָטָנִי [Isa 61:10] · בַּיּוֹם הַהוּא אֶעֱנֶה [Hos 2:21] (“He has clothed me with the garments of salvation; He has covered me with the robe of righteousness”)",
+          "lxx_greek": "ἔτι δὲ αὐτοῦ μακρὰν ἀπέχοντος εἶδεν αὐτὸν ὁ πατὴρ αὐτοῦ καὶ ἐσπλαγχνίσθη καὶ δραμὼν ἐπέπεσεν ἐπὶ τὸν τράχηλον αὐτοῦ καὶ κατεφίλησεν αὐτόν (“While he was still a long way off, his father saw him and felt compassion, and ran and embraced him and kissed him repeatedly”)",
+          "nt_key": "Isaiah 61:10; Jeremiah 31:20; Hosea 11:8–9; Romans 5:8; Ephesians 2:1–5",
+          "note": "Notice the boy’s rehearsed speech (`vv. 18–19` vs. `v. 21`): the father **cuts him off mid-sentence** before he can even finish asking *“Make me one of your hired servants!”* — grace never puts repentant sinners on probation as hired hands; it restores full sonship!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "luke15_two_lost_sons"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And the son said unto him, Father, I have sinned against heaven, and in thy sight, and am no more worthy to be called thy son.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "But the father said to his servants, Bring forth the best robe, and put it on him; and put a ring on his hand, and shoes on his feet:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And bring hither the fatted calf, and kill it; and let us eat, and be merry:",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "For this my son was dead, and is alive again; he was lost, and is found. And they began to be merry.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Now his elder son was in the field: and as he came and drew nigh to the house, he heard musick and dancing.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And he called one of the servants, and asked what these things meant.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And he said unto him, Thy brother is come; and thy father hath killed the fatted calf, because he hath received him safe and sound.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And he was angry, and would not go in: therefore came his father out, and intreated him.",
+      "highlights": [
+        {
+          "phrase": "And he was angry, and would not go in: therefore came his father out, and intreated him.",
+          "type": "typology_clock",
+          "preview": "THE REAL PUNCHLINE — BOTH SONS WERE LOST, AND THE FATHER WALKS OUTSIDE TO PLEAD WITH THE PHARISEES TOO! (`vv. 25–32` ← `JONAH 4:1–11; ROMANS 10:1–3`)! → Most sermons accidentally stop at **`v. 24`** — missing the ENTIRE point Jesus aimed straight at the grumbling Pharisees (`v. 2`)! Look at **`v. 11`**: *“A certain man had **TWO** sons!”* **BOTH sons were lost** — the younger via reckless rebellion (`far country`), the older via joyless, resentful **religious legalism RIGHT INSIDE THE FATHER’S HOUSE**! Listen to the older brother expose his own heart in **`vv. 29–30`**: **(1)** *“Lo, these many years I **SLAVE (`δουλεύω`)** for thee!”* (he didn’t love the father — he only wanted the father’s stuff, just like his brother!); **(2)** he refuses to say *“my brother,”* sneering **`“THIS THY SON”` (`v. 30`)** (echoing angry **Jonah 4:1–11** furious at God’s mercy to Nineveh!). Yet look at the staggering grace of **`v. 28 & 31`**: the Father walks **OUTSIDE** a SECOND time to plead lovingly with the angry older son (`“Child, everything I have is yours — come celebrate!”`) — leaving the story **OPEN-ENDED** so the Pharisees (and every proud religious heart!) must write their own ending!",
+          "hebrew": "וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה וַיִּחַר לוֹ [Jonah 4:1] (“But it displeased Jonah exceedingly, and he was angry”)",
+          "lxx_greek": "ὠργίσθη δὲ καὶ οὐκ ἤθελεν εἰσελθεῖν, ὁ δὲ πατὴρ αὐτοῦ ἐξελθὼν παρεκάλει αὐτόν (“But he was angry and refused to go in. His father came out and entreated him”)",
+          "nt_key": "Jonah 4:1–11; Matthew 20:11–15; Luke 18:9–14; Romans 10:1–3; 11:28–32",
+          "note": "Remember WHO is missing from the Prodigal Son story: an **older brother who SHOULD have gone into the far country at his own expense to bring his little brother home!** And WHO is telling this very story while eating with sinners on His way to Calvary? **JESUS — our TRUE Elder Brother (`Heb 2:11`)!**",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "luke15_two_lost_sons"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "And he answering said to his father, Lo, these many years do I serve thee, neither transgressed I at any time thy commandment: and yet thou never gavest me a kid, that I might make merry with my friends:",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "But as soon as this thy son was come, which hath devoured thy living with harlots, thou hast killed for him the fatted calf.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And he said unto him, Son, thou art ever with me, and all that I have is thine.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Notice **`v. 3`** uses the **SINGULAR** (`τὴν παραβολὴν ταύτην` — *“THIS PARABLE”*): all three stories (`Sheep · Coin · Two Sons`) form ONE unified portrait of the **Triune Seeking Heart of God** rooted directly in **`Ezekiel 34:11–16`** (YHWH personally hunting down His lost sheep!) and climaxing in the open-ended appeal to the **Elder Brother (`vv. 25–32`)** — the real mirror held up to the grumbling Pharisees (`v. 2`)!",
+  "exhibits": [
+    {
+      "id": "luke15_two_lost_sons",
+      "type": "table",
+      "title": "Luke 15 — One Three-Part Parable of the Seeking Father",
+      "subtitle": "How Jesus answers Pharisaic grumbling by revealing both the reckless rebel and the angry legalist need grace.",
+      "verses": [
+        7,
+        8,
+        17,
+        20,
+        28
+      ],
+      "columns": [
+        "Movement",
+        "Lost & Found Ratio",
+        "Spiritual Mirror"
+      ],
+      "rows": [
+        [
+          "Lost Sheep (vv. 4–7)",
+          "1 of 100 (`Ezek 34:11–16`)",
+          "Shepherd hunts down wandered lamb & throws Heaven’s party"
+        ],
+        [
+          "Lost Silver Coin (vv. 8–10)",
+          "1 of 10 (`bridal drachmas`)",
+          "Relentless diligent search for priceless treasure lost in the dark"
+        ],
+        [
+          "Younger Prodigal (vv. 11–24)",
+          "Lost via wild rebellion (`pig-pen`)",
+          "Father sprints to absorb shame & restore full Robe, Ring & Sandals!"
+        ],
+        [
+          "Older Legalist (vv. 25–32)",
+          "Lost via resentful ‘slaving’ (`Jonah 4`)",
+          "Father walks outside AGAIN pleading with Pharisees to join the banquet!"
+        ]
+      ]
+    }
+  ]
+}

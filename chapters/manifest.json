@@ -3576,6 +3576,28 @@
       "subtitle": "The Historical Prologue to Theophilus, Gabriel’s Twin Annunciations, Mary’s Magnificat & Zec"
     },
     {
+      "id": "luke_2",
+      "file": "chapters/luke_2.json",
+      "book": "Luke",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 2",
+      "lxxLabel": "GNT",
+      "subtitle": "Caesar Augustus’s World Tax Decree Fulfilling `Micah 5:2` & the `Daniel 11:20` “Raiser of Ta"
+    },
+    {
+      "id": "luke_3",
+      "file": "chapters/luke_3.json",
+      "book": "Luke",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 3",
+      "lxxLabel": "GNT",
+      "subtitle": "World-History Datestamp & `LXX Isaiah 40:3–5` Extended to “ALL FLESH Shall See God’s Salvati"
+    },
+    {
       "id": "luke_4",
       "file": "chapters/luke_4.json",
       "book": "Luke",
@@ -3585,6 +3607,160 @@
       "label": "Luke 4",
       "lxxLabel": "GNT",
       "subtitle": "The Second Adam’s Wilderness Victory With Deuteronomy (vv. 1–13 → Deut 8:3; 6:13, 16; Ps 91:"
+    },
+    {
+      "id": "luke_5",
+      "file": "chapters/luke_5.json",
+      "book": "Luke",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 5",
+      "lxxLabel": "GNT",
+      "subtitle": "The Miraculous Catch & Peter’s `Isaiah 6:5` Kneeling Confession (`vv. 1–11`), Touching the L"
+    },
+    {
+      "id": "luke_6",
+      "file": "chapters/luke_6.json",
+      "book": "Luke",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 6",
+      "lxxLabel": "GNT",
+      "subtitle": "Lord of the Sabbath & Withered Hand (`vv. 1–11`), All-Night Prayer & Choosing Twelve Apostle"
+    },
+    {
+      "id": "luke_7",
+      "file": "chapters/luke_7.json",
+      "book": "Luke",
+      "chapter": 7,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 7",
+      "lxxLabel": "GNT",
+      "subtitle": "The Capernaum Centurion Who Loved Israel & Built Their Synagogue (`vv. 1–10` ← `Acts 10:1–4`"
+    },
+    {
+      "id": "luke_8",
+      "file": "chapters/luke_8.json",
+      "book": "Luke",
+      "chapter": 8,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 8",
+      "lxxLabel": "GNT",
+      "subtitle": "The Women Who Funded Jesus’s Ministry — Including Joanna of Herod’s Palace (`vv. 1–3`), Para"
+    },
+    {
+      "id": "luke_9",
+      "file": "chapters/luke_9.json",
+      "book": "Luke",
+      "chapter": 9,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 9",
+      "lxxLabel": "GNT",
+      "subtitle": "Sending the Twelve & Feeding 5,000 (`vv. 1–17`), Peter’s Confession & Taking Up the Cross DA"
+    },
+    {
+      "id": "luke_10",
+      "file": "chapters/luke_10.json",
+      "book": "Luke",
+      "chapter": 10,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 10",
+      "lxxLabel": "GNT",
+      "subtitle": "Sending the Seventy (70/72) Across the `Genesis 10` Table of Nations (`vv. 1–16`), “The Labo"
+    },
+    {
+      "id": "luke_11",
+      "file": "chapters/luke_11.json",
+      "book": "Luke",
+      "chapter": 11,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 11",
+      "lxxLabel": "GNT",
+      "subtitle": "The Lord’s Prayer, Shameless Midnight Persistence & Asking for the Holy Spirit (`vv. 1–13`),"
+    },
+    {
+      "id": "luke_12",
+      "file": "chapters/luke_12.json",
+      "book": "Luke",
+      "chapter": 12,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 12",
+      "lxxLabel": "GNT",
+      "subtitle": "Fear God Alone & Numbered Hairs (`vv. 1–12`), Parable of the Rich Fool & Cure for Anxiety (`"
+    },
+    {
+      "id": "luke_13",
+      "file": "chapters/luke_13.json",
+      "book": "Luke",
+      "chapter": 13,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 13",
+      "lxxLabel": "GNT",
+      "subtitle": "Pilate’s Massacre, Siloam’s Tower & Urgent Repentance (`vv. 1–9`), Raising the Eighteen-Year"
+    },
+    {
+      "id": "luke_14",
+      "file": "chapters/luke_14.json",
+      "book": "Luke",
+      "chapter": 14,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 14",
+      "lxxLabel": "GNT",
+      "subtitle": "Sabbath Healing at a Chief Pharisee’s Table (`vv. 1–6`), `Proverbs 25:6–7` Seat Humility & I"
+    },
+    {
+      "id": "luke_15",
+      "file": "chapters/luke_15.json",
+      "book": "Luke",
+      "chapter": 15,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 15",
+      "lxxLabel": "GNT",
+      "subtitle": "The Crown Jewel of Luke — One Three-Part Parable (`v. 3`): The Lost Sheep (`vv. 4–7` ← `Ezek"
+    },
+    {
+      "id": "luke_16",
+      "file": "chapters/luke_16.json",
+      "book": "Luke",
+      "chapter": 16,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 16",
+      "lxxLabel": "GNT",
+      "subtitle": "The Shrewd Steward & Eternal Stewardship (“Cannot Serve God and Mammon”) (`vv. 1–13`), Heart"
+    },
+    {
+      "id": "luke_17",
+      "file": "chapters/luke_17.json",
+      "book": "Luke",
+      "chapter": 17,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 17",
+      "lxxLabel": "GNT",
+      "subtitle": "Sevenfold Daily Forgiveness & Mustard-Seed Duty (`vv. 1–10`), One Grateful Samaritan Foreign"
+    },
+    {
+      "id": "luke_18",
+      "file": "chapters/luke_18.json",
+      "book": "Luke",
+      "chapter": 18,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 18",
+      "lxxLabel": "GNT",
+      "subtitle": "The Persistent Widow & “Shall He Find Faith on the Earth?” (`vv. 1–8`), The Publican’s Yom K"
     },
     {
       "id": "luke_19",
@@ -3598,6 +3774,17 @@
       "subtitle": "NT Decoder Key — Zacchaeus’s Fourfold Restoration, the Parable of the Nobleman Departing for"
     },
     {
+      "id": "luke_20",
+      "file": "chapters/luke_20.json",
+      "book": "Luke",
+      "chapter": 20,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 20",
+      "lxxLabel": "GNT",
+      "subtitle": "Authority Challenged & John’s Heavenly Baptism Answering `Isaiah 1:16–20` (`vv. 1–8`), The W"
+    },
+    {
       "id": "luke_21",
       "file": "chapters/luke_21.json",
       "book": "Luke",
@@ -3607,6 +3794,28 @@
       "label": "Luke 21",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — Luke’s Olivet Discourse: Temple Stones, “Fearful Sights” (φόβητρα), Fleeing"
+    },
+    {
+      "id": "luke_22",
+      "file": "chapters/luke_22.json",
+      "book": "Luke",
+      "chapter": 22,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 22",
+      "lxxLabel": "GNT",
+      "subtitle": "Judas’s Satanic Betrayal & Passover Seder (`vv. 1–18`), The **`Anchor B`** New Covenant Cup "
+    },
+    {
+      "id": "luke_23",
+      "file": "chapters/luke_23.json",
+      "book": "Luke",
+      "chapter": 23,
+      "testament": "NT",
+      "section": "NT · Gospels & Acts",
+      "label": "Luke 23",
+      "lxxLabel": "GNT",
+      "subtitle": "Pilate’s Triple Acquittal & Herod’s Mockery (`vv. 1–25`), Daughters of Jerusalem — `Hosea 10"
     },
     {
       "id": "luke_24",

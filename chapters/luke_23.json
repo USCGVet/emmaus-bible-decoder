@@ -1,0 +1,405 @@
+{
+  "book": "Luke",
+  "chapter": 23,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Pilate’s Triple Acquittal & Herod’s Mockery (`vv. 1–25`), Daughters of Jerusalem — `Hosea 10:8` → `Revelation 6:15–16` Sixth Seal & the Green Tree vs. Dry Tree (`vv. 27–31`), “Father, Forgive Them!” & Pure Grace to the Penitent Thief (`vv. 34–43`), Torn Temple Veil & Committing His Spirit With `Psalm 31:5` (`vv. 44–49`), and Joseph of Arimathaea’s New Tomb (`vv. 50–56`) — Completing the entire Gospel of Luke (`24/24`!) at Calvary, Luke piles up three imperial declarations of Christ’s innocence, warns weeping Jerusalem with Hosea 10:8’s Sixth-Seal cry and the Green/Dry Tree riddle, opens Paradise to a dying rebel in one heartbeat, and watches the Righteous One breathe His last in peaceful bedtime trust straight out of Psalm 31:5!",
+  "anchors": [
+    "typology_clock",
+    "hebrews_9_trigger",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the whole multitude of them arose, and led him unto Pilate.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And they began to accuse him, saying, We found this fellow perverting the nation, and forbidding to give tribute to Caesar, saying that he himself is Christ a King.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Pilate asked him, saying, Art thou the King of the Jews? And he answered him and said, Thou sayest it.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Then said Pilate to the chief priests and to the people, I find no fault in this man.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And they were the more fierce, saying, He stirreth up the people, teaching throughout all Jewry, beginning from Galilee to this place.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "When Pilate heard of Galilee, he asked whether the man were a Galilaean.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And as soon as he knew that he belonged unto Herod’s jurisdiction, he sent him to Herod, who himself also was at Jerusalem at that time.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And when Herod saw Jesus, he was exceeding glad: for he was desirous to see him of a long season, because he had heard many things of him; and he hoped to have seen some miracle done by him.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Then he questioned with him in many words; but he answered him nothing.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the chief priests and scribes stood and vehemently accused him.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And Herod with his men of war set him at nought, and mocked him, and arrayed him in a gorgeous robe, and sent him again to Pilate.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the same day Pilate and Herod were made friends together: for before they were at enmity between themselves.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And the same day Pilate and Herod were made friends together: for before they were at enmity between themselves.",
+          "greek": "ἐγένοντο δὲ φίλοι ὅ τε Ἡρῴδης καὶ ὁ Πιλᾶτος ἐν αὐτῇ τῇ ἡμέρᾳ μετ’ ἀλλήλων",
+          "tag": "Psalm 2:1–2 Unholy Alliance",
+          "tip": "Bitter political enemies (`remember Luke 13:1 — Pilate had just massacred Herod’s Galilean subjects!`) suddenly became buddies on Good Friday over mocking Jesus — explicitly cited by the Jerusalem Church in **`Acts 4:25–27`** as the literal fulfillment of **`Psalm 2:1–2`**!"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And Pilate, when he had called together the chief priests and the rulers and the people,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Said unto them, Ye have brought this man unto me, as one that perverteth the people: and, behold, I, having examined him before you, have found no fault in this man touching those things whereof ye accuse him:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "No, nor yet Herod: for I sent you to him; and, lo, nothing worthy of death is done unto him.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "I will therefore chastise him, and release him.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "(For of necessity he must release one unto them at the feast.)",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And they cried out all at once, saying, Away with this man, and release unto us Barabbas:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "(Who for a certain sedition made in the city, and for murder, was cast into prison.)",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Pilate therefore, willing to release Jesus, spake again to them.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "But they cried, saying, Crucify him, crucify him.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And he said unto them the third time, Why, what evil hath he done? I have found no cause of death in him: I will therefore chastise him, and let him go.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And they were instant with loud voices, requiring that he might be crucified. And the voices of them and of the chief priests prevailed.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And Pilate gave sentence that it should be as they required.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And he released unto them him that for sedition and murder was cast into prison, whom they had desired; but he delivered Jesus to their will.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And as they led him away, they laid hold upon one Simon, a Cyrenian, coming out of the country, and on him they laid the cross, that he might bear it after Jesus.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And there followed him a great company of people, and of women, which also bewailed and lamented him.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "But Jesus turning unto them said, Daughters of Jerusalem, weep not for me, but weep for yourselves, and for your children.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "For, behold, the days are coming, in the which they shall say, Blessed are the barren, and the wombs that never bare, and the paps which never gave suck.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Then shall they begin to say to the mountains, Fall on us; and to the hills, Cover us.",
+      "highlights": [
+        {
+          "phrase": "Then shall they begin to say to the mountains, Fall on us; and to the hills, Cover us.",
+          "type": "typology_clock",
+          "preview": "THE SIXTH SEAL ON THE ROAD TO CALVARY — `HOSEA 10:8` → `LUKE 23:29–31` → `REVELATION 6:15–16`! → Your personal study note nails an electrifying three-way prophetic bridge! Bleeding beneath the crossbeam (`v. 26`), Jesus stops to comfort Jerusalem’s weeping daughters (`v. 28`: *“Weep NOT for Me, but weep for yourselves and your children!”*) and quotes **`Hosea 10:8`** verbatim: **`“say to the mountains, Fall on us; and to the hills, Cover us!”`** Look at the **double horizon** of this cry: **(1) Near Horizon (`AD 70`):** Historian **Josephus (`Jewish War 6.9.4`)** literally records terrified Jerusalem survivors hiding in subterranean caverns and rock-cut sewers beneath the burning city! **(2) Final Horizon (`The Sixth Seal — Revelation 6:15–16`):** John borrows Jesus’s EXACT cry here as kings, generals, and mighty men dive into mountain caves begging the rocks to **`“Fall on us, and hide us from the face of Him that sitteth on the throne, and from the WRATH OF THE LAMB!”`**",
+          "hebrew": "וְאָמְרוּ לֶהָרִים כַּסּוּנוּ וְלַגְּבָעוֹת נִפְלוּ עָלֵינוּ [Hos 10:8] (“And they shall say to the mountains, ‘Cover us,’ and to the hills, ‘Fall on us’”)",
+          "lxx_greek": "τότε ἄρξονται λέγειν τοῖς ὄρεσιν· Πέσετε ἐφ’ ἡμᾶς, καὶ τοῖς βουνοῖς· Καλύψατε ἡμᾶς [LXX Hos 10:8 → Rev 6:16!] (“Then they will begin to say to the mountains, ‘Fall on us,’ and to the hills, ‘Cover us’”)",
+          "nt_key": "Hosea 10:8; Isaiah 2:19; Matthew 24:19–21; Revelation 6:15–17",
+          "note": "Notice the awesome **paradox of `Luke 23` ↔ `Revelation 6`**: here the **Lamb** is dragged silent to slaughter while Rome laughs — at the Sixth Seal, earth’s proudest kings beg mountains to crush them before **`“the wrath of the Lamb”`**!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "luke23_calvary_paradise"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "For if they do these things in a green tree, what shall be done in the dry?",
+      "highlights": [
+        {
+          "phrase": "For if they do these things in a green tree, what shall be done in the dry?",
+          "type": "typology_clock",
+          "preview": "GREEN TREE vs. DRY TREE — AD 70 SHADOW & YOUR `EZEKIEL 37` END-TIME WORKING ECHO (`v. 31` ← `EZEKIEL 20:47; 37:1–14; MATTHEW 24:21; 1 PETER 4:17–18`)! → Look at BOTH layers of this haunting riddle (`echoing Ezekiel 20:47`, where judgment fire devours both the green tree and the dry!): **(1) Locked Proverbial Meaning:** Green wood resists fire; dry kindling explodes in seconds! If brutal Roman power crucifies **the innocent, living, fruitful Green Tree** (`Jesus Christ — declared spotless THREE TIMES by Pilate in vv. 4, 14, 22!`), what unthinkable fire awaits the rebellious, spiritually dry city when judgment strikes (`1 Pet 4:17–18`: *“if the righteous scarcely be saved...”*)?! **(2) Your Sharp `Ezekiel 37` / End-Time Working Echo:** Look how perceptively your note distinguishes **Jesus the living Green Tree** from the spiritually dry **`Ezekiel 37` dry-bones** state of unbelief — observing that horrific as **AD 70** was, the final **End-Time Tribulation (`Matt 24:21; Rev 6:15–17`)** facing a dry, Christ-rejecting world will be even fiercer — until God breathes His Spirit onto dry bones (`Ezek 37:9–14`)!",
+          "hebrew": "וְאָכְלָה בְךָ כָּל־עֵץ־לַח וְכָל־עֵץ יָבֵשׁ [Ezek 20:47] (“And it shall devour every green tree in you and every dry tree”)",
+          "lxx_greek": "ὅτι εἰ ἐν τῷ ὑγρῷ ξύλῳ ταῦτα ποιοῦσιν, ἐν τῷ ξηρῷ τί γένηται; (“For if they do these things when the wood is green, what will happen when it is dry?”)",
+          "nt_key": "Ezekiel 20:47; 37:1–14; Matthew 24:21; 1 Peter 4:17–18; Revelation 6:15–17",
+          "note": "Notice Pilate’s **threefold courtroom acquittal (`vv. 4, 14, 22`)** + Herod’s acquittal (`v. 15`) + the dying thief’s acquittal (`v. 41`) + the Roman Centurion’s verdict (`v. 47`: **`“Certainly this was a RIGHTEOUS man!”`**) — SIX witnesses certifying the Passover Lamb spotless (`Exod 12:5`)!",
+          "confidence": "echo",
+          "anchor": "typology_clock",
+          "exhibit_id": "luke23_calvary_paradise"
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "And there were also two others, malefactors, led with him to be put to death.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And when they were come to the place, which is called Calvary, there they crucified him, and the malefactors, one on the right hand, and the other on the left.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And when they were come to the place, which is called Calvary,",
+          "greek": "καὶ ὅτε ἦλθον ἐπὶ τὸν τόπον τὸν καλούμενον Κρανίον",
+          "tag": "The ONLY “Calvary” in KJV!",
+          "tip": "Greek **`Κρανίον`** (*Skull* = Aramaic *Golgotha*) was translated into Latin Vulgate as **`Calvaria`** — giving English the beloved word **Calvary**, which appears ONLY HERE (`Luke 23:33`) in the entire King James Bible!"
+        }
+      ]
+    },
+    {
+      "verse": 34,
+      "text": "Then said Jesus, Father, forgive them; for they know not what they do. And they parted his raiment, and cast lots.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And the people stood beholding. And the rulers also with them derided him, saying, He saved others; let him save himself, if he be Christ, the chosen of God.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And the soldiers also mocked him, coming to him, and offering him vinegar,",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And saying, If thou be the king of the Jews, save thyself.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And a superscription also was written over him in letters of Greek, and Latin, and Hebrew, THIS IS THE KING OF THE JEWS.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And one of the malefactors which were hanged railed on him, saying, If thou be Christ, save thyself and us.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "But the other answering rebuked him, saying, Dost not thou fear God, seeing thou art in the same condemnation?",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And we indeed justly; for we receive the due reward of our deeds: but this man hath done nothing amiss.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And he said unto Jesus, Lord, remember me when thou comest into thy kingdom.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And Jesus said unto him, Verily I say unto thee, To day shalt thou be with me in paradise.",
+      "highlights": [
+        {
+          "phrase": "And Jesus said unto him, Verily I say unto thee, To day shalt thou be with me in paradise.",
+          "type": "hebrews_9_trigger",
+          "preview": "PURE UNEARNED GRACE — “TODAY SHALT THOU BE WITH ME IN PARADISE!” (`vv. 34, 39–43` ← `GENESIS 2:8 LXX; ISAIAH 53:12; 2 CORINTHIANS 12:4; REVELATION 2:7`)! → Look at TWO breathtaking Lucan Calvary diamonds side by side! **(1) `v. 34` (`Isa 53:12` Intercession):** As Roman hammers pound nails through His wrists, Messiah prays **`“Father, forgive them; for they know not what they do!”`** *(Transparent manuscript note: omitted in `P75`/Vaticanus, yet preserved in Sinaiticus, early versions, and already cited by Irenaeus & Hegesippus ~AD 170–180 — echoed by Stephen in `Acts 7:60`!)* **(2) `vv. 39–43` (The Penitent Thief):** With ZERO time for baptism, church membership, or good deeds, a dying rebel confesses his own guilt (`v. 41`), defends Christ’s innocence, and begs **`“Lord, remember me when Thou comest into Thy Kingdom!”`** Jesus immediately hands him eternal assurance: **`“TODAY (`σήμερον`) shalt thou be with Me in PARADISE (`τῷ παραδείσῳ` — the exact LXX word for God’s Garden of Eden in `Gen 2:8` and Paul’s Third Heaven in `2 Cor 12:4`!)”`**!",
+          "hebrew": "גַּן־בְּעֵדֶן [Gen 2:8; LXX παράδεισον ἐν Ἐδέμ] · וְלַפֹּשְׁעִים יַפְגִּיעַ [Isa 53:12] (“A garden in Eden [LXX: Paradise] ... and made intercession for the transgressors”)",
+          "lxx_greek": "Ἀμήν σοι λέγω, σήμερον μετ’ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ (“Truly I say to you, TODAY you will be with Me in Paradise”)",
+          "nt_key": "Genesis 2:8; Isaiah 53:12; Acts 7:60; 2 Corinthians 5:8; 12:4; Philippians 1:23; Revelation 2:7",
+          "note": "Notice the **comma placement clarity**: throughout Luke’s Gospel (`2:11; 4:21; 19:9`), Jesus ALWAYS uses **`“Today (`σήμερον`)”`** to announce the *present immediacy* of salvation — guaranteeing conscious fellowship with Christ the very moment a believer leaves the body (`2 Cor 5:8; Phil 1:23`)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "luke23_calvary_paradise"
+        }
+      ]
+    },
+    {
+      "verse": 44,
+      "text": "And it was about the sixth hour, and there was a darkness over all the earth until the ninth hour.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "And the sun was darkened, and the veil of the temple was rent in the midst.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And when Jesus had cried with a loud voice, he said, Father, into thy hands I commend my spirit: and having said thus, he gave up the ghost.",
+      "highlights": [
+        {
+          "phrase": "Father, into thy hands I commend my spirit: and having said thus, he gave up the ghost.",
+          "type": "lxx_bridge",
+          "preview": "THE BEDTIME PRAYER OF `PSALM 31:5` — MESSIAH’S SERENE FINAL BREATH (`vv. 44–47` ← `PSALM 31:5; EXODUS 26:33; ACTS 7:59`)! → Your personal study note anchors Christ’s final words directly in **`Psalm 31:5`**: **`“Into thine hand I commit my spirit: thou hast redeemed me, O LORD God of truth!”`** Here is a moving detail from First-Century Jewish home life: every night before falling asleep, devout Jewish mothers taught their children to whisper **`Psalm 31:5`** as their bedtime prayer! After three hours of darkness (`v. 44`) and the Temple veil splitting down the middle (`v. 45` — Anchor B!), Jesus adds ONE tender word — **`“FATHER (`Πάτερ`)”`** — and quotes **LXX `Psalm 30:6` [MT `31:5`]** verbatim with a loud, victorious voice, peacefully laying His spirit into His Father’s keeping! (Notice in **`Acts 7:59`**, dying **Stephen** mirrors this EXACT prayer — addressing it directly to **JESUS**: **`“Lord Jesus, receive my spirit!”`**, proving the early Church prayed to Christ as YHWH of `Psalm 31:5`!)",
+          "hebrew": "בְּיָדְךָ אַפְקִיד רוּחִי פָּדִיתָ אוֹתִי יְהוָה אֵל אֱמֶת [Ps 31:5] (“Into Your hand I commit my spirit; You have redeemed me, O YHWH, faithful God”)",
+          "lxx_greek": "Πάτερ, εἰς χεῖράς σου παρατίθεμαι τὸ πνεῦμά μου [LXX Ps 30:6 verbatim!] (“Father, into Your hands I commit My spirit!”)",
+          "nt_key": "Psalm 31:5; John 10:18; Acts 7:59; 1 Peter 2:23; 4:19",
+          "note": "Look at the **completeness of Luke 1–24 (`24/24`!)**: Luke began inside the Temple with Zechariah praying (`1:9–10`), tears the Temple veil open at Calvary (`23:45`), and ends with the Risen Lord opening all the Scriptures on the **Road to Emmaus (`Luke 24:27, 44`)**!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "luke23_calvary_paradise"
+        }
+      ]
+    },
+    {
+      "verse": 47,
+      "text": "Now when the centurion saw what was done, he glorified God, saying, Certainly this was a righteous man.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "And all the people that came together to that sight, beholding the things which were done, smote their breasts, and returned.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "And all his acquaintance, and the women that followed him from Galilee, stood afar off, beholding these things.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "And, behold, there was a man named Joseph, a counsellor; and he was a good man, and a just:",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "(The same had not consented to the counsel and deed of them;) he was of Arimathaea, a city of the Jews: who also himself waited for the kingdom of God.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "This man went unto Pilate, and begged the body of Jesus.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "And he took it down, and wrapped it in linen, and laid it in a sepulchre that was hewn in stone, wherein never man before was laid.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "And that day was the preparation, and the sabbath drew on.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "And the women also, which came with him from Galilee, followed after, and beheld the sepulchre, and how his body was laid.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "And they returned, and prepared spices and ointments; and rested the sabbath day according to the commandment.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Luke 23 connects Calvary directly to **TWO monumental Old Testament pillars**: **`v. 30`** quotes **LXX `Hosea 10:8`** (*“say to the mountains, Fall on us; and to the hills, Cover us”*) — which John repeats directly at the **Sixth Seal (`Rev 6:15–16`)** — and **`v. 46`** quotes **LXX `Psalm 30:6` [MT `31:5`]** (*`εἰς χεῖράς σου παρατίθεμαι τὸ πνεῦμά μου`*) word-for-word as Messiah’s final breath!",
+  "exhibits": [
+    {
+      "id": "luke23_calvary_paradise",
+      "type": "table",
+      "title": "Luke 23 — Innocent King, Sixth-Seal Warning & Psalm 31:5 Victory",
+      "subtitle": "Completing the Gospel of Luke with Calvary’s prophetic warnings, instant Paradise grace, and serene surrender.",
+      "verses": [
+        12,
+        30,
+        31,
+        43,
+        46
+      ],
+      "columns": [
+        "Luke 23 Moment",
+        "OT / NT Link",
+        "Redemptive Payoff"
+      ],
+      "rows": [
+        [
+          "Pilate & Herod Unite (vv. 1–25)",
+          "Ps 2:1–2 → `Acts 4:25–27`; 3x acquittal",
+          "Six independent witnesses certify the Passover Lamb spotless!"
+        ],
+        [
+          "Mountains Fall & Green/Dry Tree (vv. 27–31)",
+          "Hos 10:8 → `Rev 6:15–16`; Ezek 20:47; 37 echo",
+          "AD 70 shadow foreshortens straight into Sixth Seal’s wrath of the Lamb!"
+        ],
+        [
+          "“Today in Paradise!” (vv. 34–43)",
+          "Isa 53:12; LXX Gen 2:8 (`παράδεισος`)",
+          "Pure unearned grace saves dying rebel in a single heartbeat!"
+        ],
+        [
+          "“Into Thy Hands My Spirit” (vv. 44–47)",
+          "LXX Ps 30:6 [MT 31:5] → `Acts 7:59`",
+          "Veil torn; bedtime Psalm of trust; Centurion hails the Righteous One!"
+        ]
+      ]
+    }
+  ]
+}

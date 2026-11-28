@@ -1,0 +1,357 @@
+{
+  "book": "Luke",
+  "chapter": 6,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Lord of the Sabbath & Withered Hand (`vv. 1–11`), All-Night Prayer & Choosing Twelve Apostles (`vv. 12–16`), The Sermon on the Plain — Four Covenant Blessings & Four Woes (`vv. 17–26` ← `Deut 28; Isa 61:1`), Radical Enemy-Love & Imitating the Merciful Father (`vv. 27–38`), Log-in-the-Eye Discernment (`vv. 39–45`), and Digging Deep to Build on Bedrock (`vv. 46–49`) — After praying through the night on a mountain and commissioning Twelve Apostles, Jesus steps down to a level plain thronged with Jewish and Gentile seekers from Judea to Tyre and Sidon, flipping worldly status upside-down with covenant blessings and woes, demanding enemy-love that mirrors the Most High, and warning that calling Him “Lord, Lord” without obedience collapses in the flood!",
+  "anchors": [
+    "legal_covenant",
+    "typology_clock",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass on the second sabbath after the first, that he went through the corn fields; and his disciples plucked the ears of corn, and did eat, rubbing them in their hands.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And certain of the Pharisees said unto them, Why do ye that which is not lawful to do on the sabbath days?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Jesus answering them said, Have ye not read so much as this, what David did, when himself was an hungred, and they which were with him;",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "How he went into the house of God, and did take and eat the shewbread, and gave also to them that were with him; which it is not lawful to eat but for the priests alone?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And he said unto them, That the Son of man is Lord also of the sabbath.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And it came to pass also on another sabbath, that he entered into the synagogue and taught: and there was a man whose right hand was withered.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the scribes and Pharisees watched him, whether he would heal on the sabbath day; that they might find an accusation against him.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But he knew their thoughts, and said to the man which had the withered hand, Rise up, and stand forth in the midst. And he arose and stood forth.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Then said Jesus unto them, I will ask you one thing; Is it lawful on the sabbath days to do good, or to do evil? to save life, or to destroy it?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And looking round about upon them all, he said unto the man, Stretch forth thy hand. And he did so: and his hand was restored whole as the other.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And they were filled with madness; and communed one with another what they might do to Jesus.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And it came to pass in those days, that he went out into a mountain to pray, and continued all night in prayer to God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "he went out into a mountain to pray, and continued all night in prayer to God.",
+          "greek": "ἐξῆλθεν εἰς τὸ ὄρος προσεύξασθαι, καὶ ἦν διανυκτερεύων ἐν τῇ προσευχῇ τοῦ θεοῦ",
+          "tag": "All-Night Prayer Before Choosing",
+          "tip": "Greek `διανυκτερεύων` ('spending the whole night awake'): before making one of the most consequential leadership choices in history (`picking the Twelve Apostles`, v. 13), the Son of God spent the entire dark night communing with His Father!"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And when it was day, he called unto him his disciples: and of them he chose twelve, whom also he named apostles;",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Simon, (whom he also named Peter,) and Andrew his brother, James and John, Philip and Bartholomew,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Matthew and Thomas, James the son of Alphaeus, and Simon called Zelotes,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Judas the brother of James, and Judas Iscariot, which also was the traitor.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he came down with them, and stood in the plain, and the company of his disciples, and a great multitude of people out of all Judaea and Jerusalem, and from the sea coast of Tyre and Sidon, which came to hear him, and to be healed of their diseases;",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And they that were vexed with unclean spirits: and they were healed.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the whole multitude sought to touch him: for there went virtue out of him, and healed them all.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And he lifted up his eyes on his disciples, and said, Blessed be ye poor: for yours is the kingdom of God.",
+      "highlights": [
+        {
+          "phrase": "Blessed be ye poor: for yours is the kingdom of God.",
+          "type": "legal_covenant",
+          "preview": "COVENANT BLESSINGS & WOES — THE KINGDOM’S GREAT REVERSAL (`vv. 20–26` ← `DEUTERONOMY 28; ISAIAH 61:1–3; JAMES 2:5; 5:1–6`)! → Standing on a level plain surrounded by crowds from Judea, Jerusalem, and pagan **Tyre and Sidon (`v. 17`)**, Jesus announces **Isaiah 61:1**’s Great Reversal using **Deuteronomy 28**’s paired blessing-and-woe structure! Notice He speaks directly to **`“His disciples”` (`v. 20`: *“Blessed are YE poor!”*)** — not claiming poverty automatically saves an unbeliever, nor that wealth automatically damns a generous saint (`like Joanna in 8:3 or Joseph of Arimathaea!`), but contrasting **humble disciples stripped of worldly privilege for Christ’s sake (`v. 22`)** against smug, self-satisfied elites (`vv. 24–26`) who already collected their entire temporary consolation on earth (`see Luke 16:25`)!",
+          "hebrew": "לְבַשֵּׂר עֲנָוִים [Isa 61:1] (“To bring good news to the poor/afflicted”)",
+          "lxx_greek": "Μακάριοι οἱ πτωχοί, ὅτι ὑμετέρα ἐστὶν ἡ βασιλεία τοῦ θεοῦ (“Blessed are you who are poor, for yours is the kingdom of God”)",
+          "nt_key": "Deuteronomy 28:1–19; Psalm 37:11; Isaiah 61:1–3; Matthew 5:3–12; Luke 1:52–53; 16:25; James 2:5; 5:1–6",
+          "note": "Look closely at **`v. 26`** (`“Woe unto you, when ALL men speak well of you! For so did their fathers to the FALSE PROPHETS!”`): universal applause from a fallen world is NEVER proof of faithfulness — true prophets always draw fire (`v. 23`)!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "luke6_plain_bedrock"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Blessed are ye that hunger now: for ye shall be filled. Blessed are ye that weep now: for ye shall laugh.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Blessed are ye, when men shall hate you, and when they shall separate you from their company, and shall reproach you, and cast out your name as evil, for the Son of man’s sake.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Rejoice ye in that day, and leap for joy: for, behold, your reward is great in heaven: for in the like manner did their fathers unto the prophets.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "But woe unto you that are rich! for ye have received your consolation.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Woe unto you that are full! for ye shall hunger. Woe unto you that laugh now! for ye shall mourn and weep.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Woe unto you, when all men shall speak well of you! for so did their fathers to the false prophets.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "But I say unto you which hear, Love your enemies, do good to them which hate you,",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Bless them that curse you, and pray for them which despitefully use you.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And unto him that smiteth thee on the one cheek offer also the other; and him that taketh away thy cloke forbid not to take thy coat also.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Give to every man that asketh of thee; and of him that taketh away thy goods ask them not again.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And as ye would that men should do to you, do ye also to them likewise.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "For if ye love them which love you, what thank have ye? for sinners also love those that love them.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And if ye do good to them which do good to you, what thank have ye? for sinners also do even the same.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And if ye lend to them of whom ye hope to receive, what thank have ye? for sinners also lend to sinners, to receive as much again.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "But love ye your enemies, and do good, and lend, hoping for nothing again; and your reward shall be great, and ye shall be the children of the Highest: for he is kind unto the unthankful and to the evil.",
+      "highlights": [
+        {
+          "phrase": "But love ye your enemies, and do good, and lend, hoping for nothing again; and your reward shall be great, and ye shall be the children of the Highest: for he is kind unto the unthankful and to the evil.",
+          "type": "legal_covenant",
+          "preview": "FAMILY RESEMBLANCE TO THE MOST HIGH — RADICAL ENEMY-LOVE (`vv. 27–36` ← `EXODUS 23:4–5; LEVITICUS 19:18; PROVERBS 25:21; ROMANS 12:19–21`)! → Even unbelievers love people who love them back and lend money when they expect full repayment (`vv. 32–34`)! What marks genuine **`“children of the Most High (`υἱοὶ Ὑψίστου`)”`**? Reflecting our Father’s astonishing **`kindness (`χρηστός`)`** even toward the **unthankful and wicked** — summarized in **`v. 36`**: **`“Be ye therefore MERCIFUL (`οἰκτίρμονες`), as your Father also is merciful!”`** (echoing Israel’s Sinai Name in **`Exod 34:6`** — *“YHWH, merciful and gracious”* — and **`Lev 19:2`**!). Notice also **`v. 31`**’s positive **Golden Rule**: whereas ancient rabbinic/pagan maxims only said *“Don’t do what you hate,”* Jesus commands active, initiative-taking love!",
+          "hebrew": "יְהוָה יְהוָה אֵל רַחוּם וְחַנּוּן [Exod 34:6] · אִם־רָעֵב שֹׂנַאֲךָ הַאֲכִלֵהוּ לָחֶם [Prov 25:21] (“YHWH, YHWH, a God merciful and gracious ... If your enemy is hungry, give him bread to eat”)",
+          "lxx_greek": "πλὴν ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν ... καὶ ἔσεσθε υἱοὶ ὑψίστου, ὅτι αὐτὸς χρηστός ἐστιν ἐπὶ τοὺς ἀχαρίστους καὶ πονηρούς (“But love your enemies ... and you will be sons of the Most High, for He is kind to the ungrateful and the evil”)",
+          "nt_key": "Exodus 23:4–5; 34:6; Proverbs 25:21–22; Matthew 5:43–48; Romans 5:8; 12:19–21; 1 Peter 3:9",
+          "note": "Why can believers love enemies without becoming naïve doormats? Because **God loved US while WE were still His enemies (`Rom 5:8–10`)** — and vengeance belongs safely in His sovereign hands (`Rom 12:19`)!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "luke6_plain_bedrock"
+        }
+      ]
+    },
+    {
+      "verse": 36,
+      "text": "Be ye therefore merciful, as your Father also is merciful.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Judge not, and ye shall not be judged: condemn not, and ye shall not be condemned: forgive, and ye shall be forgiven:",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Give, and it shall be given unto you; good measure, pressed down, and shaken together, and running over, shall men give into your bosom. For with the same measure that ye mete withal it shall be measured to you again.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "good measure, pressed down, and shaken together, and running over, shall men give into your bosom.",
+          "greek": "μέτρον καλὸν πεπιεσμένον σεσαλευμένον ὑπερεκχυννόμενον δώσουσιν εἰς τὸν κόλπον ὑμῶν",
+          "tag": "Overflowing Grain-Fold",
+          "tip": "Picture a First-Century grain merchant packing a generous measure: first **pressed down**, then **shaken** to settle air pockets, then **heaped overflowing** straight into the deep belted pocket (`κόλπον`, bosom-fold) of the buyer’s outer tunic! Spoken first about **mercy & forgiveness (`v. 37`)**, then generosity (`v. 38`)!"
+        }
+      ]
+    },
+    {
+      "verse": 39,
+      "text": "And he spake a parable unto them, Can the blind lead the blind? shall they not both fall into the ditch?",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "The disciple is not above his master: but every one that is perfect shall be as his master.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And why beholdest thou the mote that is in thy brother’s eye, but perceivest not the beam that is in thine own eye?",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "Either how canst thou say to thy brother, Brother, let me pull out the mote that is in thine eye, when thou thyself beholdest not the beam that is in thine own eye? Thou hypocrite, cast out first the beam out of thine own eye, and then shalt thou see clearly to pull out the mote that is in thy brother’s eye.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "For a good tree bringeth not forth corrupt fruit; neither doth a corrupt tree bring forth good fruit.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "For every tree is known by his own fruit. For of thorns men do not gather figs, nor of a bramble bush gather they grapes.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "A good man out of the good treasure of his heart bringeth forth that which is good; and an evil man out of the evil treasure of his heart bringeth forth that which is evil: for of the abundance of the heart his mouth speaketh.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And why call ye me, Lord, Lord, and do not the things which I say?",
+      "highlights": [
+        {
+          "phrase": "And why call ye me, Lord, Lord, and do not the things which I say?",
+          "type": "typology_clock",
+          "preview": "DIGGING DEEP TO BEDROCK — OBEDIENCE PROVES GENUINE FAITH (`vv. 46–49` ← `PROVERBS 10:25; ISAIAH 28:16; EZEKIEL 33:31–32; JAMES 1:22–25`)! → Notice ONLY Luke emphasizes the gritty sweat of the wise builder in **`v. 48`**: **`“he DIGGED DEEP (`ἔσκαψεν καὶ ἐβάθυνεν`), and laid the foundation on a ROCK!”`** Two houses look identical on sunny afternoons — both hear Jesus’s sermons, both call Him **`“Lord, Lord”`** (`v. 46` — claiming personal allegiance!). Only when the violent flash-flood slams into the walls (`judgment & trial!`) is the hidden foundation exposed! Hearing without obeying (`Ezek 33:31–32; Jas 1:22`) leaves a roof floating in the mud; **obeying Christ’s words anchors your house to unshakable bedrock (`Isa 28:16`)!**",
+          "hebrew": "וְצַדִּיק יְסוֹד עוֹלָם [Prov 10:25] · הִנְנִי יִסַּד בְּצִיּוֹן אָבֶן [Isa 28:16] (“The righteous is established forever ... Behold, I lay in Zion a tested cornerstone”)",
+          "lxx_greek": "Τί δέ με καλεῖτε· Κύριε κύριε, καὶ οὐ ποιεῖτε ἃ λέγω; (“Why do you call Me ‘Lord, Lord,’ and not do what I tell you?”)",
+          "nt_key": "Proverbs 10:25; Isaiah 28:16; Ezekiel 33:31–32; Matthew 7:21–27; 1 Corinthians 3:11; James 1:22–25",
+          "note": "Notice the quiet **Deity claim** embedded in **`vv. 46–49`**: survival in God’s final flood hinges entirely on **obeying JESUS’S WORDS** — putting His sayings on the exact authority level of Sinai’s Law!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "luke6_plain_bedrock"
+        }
+      ]
+    },
+    {
+      "verse": 47,
+      "text": "Whosoever cometh to me, and heareth my sayings, and doeth them, I will shew you to whom he is like:",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "He is like a man which built an house, and digged deep, and laid the foundation on a rock: and when the flood arose, the stream beat vehemently upon that house, and could not shake it: for it was founded upon a rock.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "But he that heareth, and doeth not, is like a man that without a foundation built an house upon the earth; against which the stream did beat vehemently, and immediately it fell; and the ruin of that house was great.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Luke 6 frames the **Sermon on the Plain (`vv. 20–49`)** in classic **Deuteronomy 27–28 Covenant Architecture**: four sharp **Blessings (`vv. 20–23`, echoing `Isa 61:1–3`)** stand directly opposite four sober **Woes (`vv. 24–26`)**, culminating in **Deuteronomy’s Two-Ways closing choice (`vv. 46–49`: digging deep to bedrock vs. sand-built ruin)**!",
+  "exhibits": [
+    {
+      "id": "luke6_plain_bedrock",
+      "type": "table",
+      "title": "Luke 6 — Sermon on the Plain: Reversal, Mercy & Bedrock",
+      "subtitle": "How Messiah calls His Twelve Apostles and charts a covenant life built to outlast the storm.",
+      "verses": [
+        12,
+        20,
+        35,
+        38,
+        46
+      ],
+      "columns": [
+        "Luke 6 Theme",
+        "OT Covenant Root",
+        "Discipleship Test"
+      ],
+      "rows": [
+        [
+          "4 Blessings vs. 4 Woes (vv. 20–26)",
+          "Deut 28; Isa 61:1–3",
+          "Rejoice when rejected for Christ; beware universal worldly applause!"
+        ],
+        [
+          "Love Your Enemies (vv. 27–38)",
+          "Exod 34:6; Prov 25:21; Lev 19:18",
+          "Merciful like the Most High; generous measure returned overflowing"
+        ],
+        [
+          "Speck, Log & Tree Fruit (vv. 39–45)",
+          "Heart-treasure speaks out loud",
+          "Examine your OWN log first; words expose what truly fills the heart"
+        ],
+        [
+          "Digging Deep to Rock (vv. 46–49)",
+          "Prov 10:25; Isa 28:16; Ezek 33:31",
+          "Obedience — not shouting ‘Lord, Lord’ — survives the coming flood!"
+        ]
+      ]
+    }
+  ]
+}

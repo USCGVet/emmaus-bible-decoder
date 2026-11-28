@@ -1,0 +1,377 @@
+{
+  "book": "Luke",
+  "chapter": 7,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The Capernaum Centurion Who Loved Israel & Built Their Synagogue (`vv. 1–10` ← `Acts 10:1–4`), Raising the Widow of Nain’s Only Son (`vv. 11–17`), Answering Imprisoned John With `Isaiah 35 / 61` & Qumran `4Q521` Signs (`vv. 18–23`), John as “More Than a Prophet” — God’s Sent Forerunner (`vv. 24–28` ← `Mal 3:1; 1 Cor 12:28`), Exposing the Deadly `Deuteronomy 21:19–21` “Glutton & Winebibber” Stoning Charge (`v. 34`), and the Weeping Sinful Woman Forgiven Much (`vv. 36–50`) — Honoring a Roman officer’s astonishing covenant love for Israel, stopping a funeral bier outside Nain, validating Messiahship straight out of Isaiah and Qumran’s Messianic checklist, exposing lethal Torah slanders, and pardoning a weeping outcast at a proud Pharisee’s dinner table!",
+  "anchors": [
+    "second_temple",
+    "legal_covenant",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now when he had ended all his sayings in the audience of the people, he entered into Capernaum.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And a certain centurion’s servant, who was dear unto him, was sick, and ready to die.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And when he heard of Jesus, he sent unto him the elders of the Jews, beseeching him that he would come and heal his servant.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And when they came to Jesus, they besought him instantly, saying, That he was worthy for whom he should do this:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For he loveth our nation, and he hath built us a synagogue.",
+      "highlights": [
+        {
+          "phrase": "For he loveth our nation, and he hath built us a synagogue.",
+          "type": "legal_covenant",
+          "preview": "BLESSING ISRAEL — CAPERNAUM’S CENTURION & CORNELIUS (`ACTS 10`) MODELING THE JOSEPH CHARTER (`vv. 1–10` ← `GENESIS 12:3; PSALM 122:6; ACTS 10:1–4`)! → Your personal study note pairs **Capernaum’s Roman Centurion (`Luke 7:2–5`)** right beside **Caesarea’s Roman Centurion Cornelius (`Acts 10:1–4`)** with a crystal-clear insight: **loving and blessing the Jewish people was warmly honored right when Jesus walked on earth!** Look at BOTH Gentile Roman officers: **(1)** Here in Capernaum (where modern visitors can STILL stand on the exact 1st-century black basalt foundation stones of this centurion’s synagogue!), the Jewish elders plead *“He loves our nation and built our synagogue”* — and Jesus doesn’t scold him; Jesus **MARVELS (`v. 9`)** at his humble, word-trusting faith (*“I have not found so great faith, no, not in Israel!”*) and heals his servant from afar! **(2)** In **`Acts 10:2–4`**, devout centurion **Cornelius** *“gave much alms to the [Jewish] people”* — and God’s angel declares his prayers and alms rose up **`“for a memorial before God”`**! Loving Israel out of reverence for Abraham’s God (`Gen 12:3; Ps 122:6`) while anchoring all salvation solely in Jesus Christ is the very heart of the **Joseph Christian Charter**!",
+          "hebrew": "וַאֲבָרְכָה מְבָרְכֶיךָ [Gen 12:3] · שַׁאֲלוּ שְׁלוֹם יְרוּשָׁלָ‍ִם [Ps 122:6] (“I will bless those who bless you ... Pray for the peace of Jerusalem”)",
+          "lxx_greek": "ἀγαπᾷ γὰρ τὸ ἔθνος ἡμῶν καὶ τὴν συναγωγὴν αὐτὸς ᾠκοδόμησεν ἡμῖν (“For he loves our nation, and he is the one who built us our synagogue”)",
+          "nt_key": "Genesis 12:3; Psalm 122:6; Matthew 8:5–13; Acts 10:1–4, 34–35; Romans 11:28–29; 15:27",
+          "note": "Notice the centurion’s **double humility (`vv. 6–8`)**: though wealthy enough to build an entire stone synagogue, he calls himself *“not worthy”* for Jesus to enter his home — recognizing Christ’s spoken **Word** commands sickness like a Roman general commands troops!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "luke7_messiah_proofs"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Then Jesus went with them. And when he was now not far from the house, the centurion sent friends to him, saying unto him, Lord, trouble not thyself: for I am not worthy that thou shouldest enter under my roof:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Wherefore neither thought I myself worthy to come unto thee: but say in a word, and my servant shall be healed.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For I also am a man set under authority, having under me soldiers, and I say unto one, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth it.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "When Jesus heard these things, he marvelled at him, and turned him about, and said unto the people that followed him, I say unto you, I have not found so great faith, no, not in Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they that were sent, returning to the house, found the servant whole that had been sick.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And it came to pass the day after, that he went into a city called Nain; and many of his disciples went with him, and much people.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Now when he came nigh to the gate of the city, behold, there was a dead man carried out, the only son of his mother, and she was a widow: and much people of the city was with her.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And when the Lord saw her, he had compassion on her, and said unto her, Weep not.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And he came and touched the bier: and they that bare him stood still. And he said, Young man, I say unto thee, Arise.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And he said, Young man, I say unto thee, Arise.",
+          "greek": "καὶ εἶπεν· Νεανίσκε, σοὶ λέγω, ἐγέρθητι",
+          "tag": "Elijah & Elisha Outshone",
+          "tip": "Nain sits right across the valley from **Shunem** (where Elisha raised a mother’s dead son, `2 Kgs 4`) and echoes **Elijah** restoring the widow of Zarephath’s only son (`1 Kgs 17:23` — Luke even reuses `LXX 1 Kgs 17:23` verbatim in `v. 15`: *“and He delivered him to his mother”*!)!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And he that was dead sat up, and began to speak. And he delivered him to his mother.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And there came a fear on all: and they glorified God, saying, That a great prophet is risen up among us; and, That God hath visited his people.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And this rumour of him went forth throughout all Judaea, and throughout all the region round about.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the disciples of John shewed him of all these things.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And John calling unto him two of his disciples sent them to Jesus, saying, Art thou he that should come? or look we for another?",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "When the men were come unto him, they said, John Baptist hath sent us unto thee, saying, Art thou he that should come? or look we for another?",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And in that same hour he cured many of their infirmities and plagues, and of evil spirits; and unto many that were blind he gave sight.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Then Jesus answering said unto them, Go your way, and tell John what things ye have seen and heard; how that the blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, to the poor the gospel is preached.",
+      "highlights": [
+        {
+          "phrase": "how that the blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, to the poor the gospel is preached.",
+          "type": "second_temple",
+          "preview": "DEAD SEA SCROLLS `4Q521` & `ISAIAH 35 / 61` — MESSIAH’S EXACT CREDENTIALS SENT TO JOHN (`vv. 18–23` ← `ISAIAH 29:18; 35:5–6; 61:1; QUMRAN 4Q521`)! → Sitting in Herod’s bleak desert dungeon (`Machaerus`), even mighty John the Baptist wonders why Messiah hasn’t yet dropped the judgment axe on Rome (`3:9, 17`)! Notice Jesus doesn’t scold John’s dark-prison question — He performs miracles on the spot (`v. 21`) and sends back a six-point prophetic telegram fusing **`Isaiah 35:5–6`** + **`Isaiah 61:1`** + **`“the dead are raised”`**! Astonishingly, Qumran’s **`4Q521` (*The Messianic Apocalypse*, ~100 BC)** lists THAT EXACT SAME combined checklist (*giving sight to the blind, raising up the bowed down, **raising the dead**, and **preaching good news to the poor**!*) as the unmistakable Messianic Era! And **`v. 23`** adds a tender word for John — and every doubting saint in a dark cell: **`“Blessed is he, whosoever shall not be offended in Me!”`**",
+          "hebrew": "אָז תִּפָּקַחְנָה עֵינֵי עִוְרִים ... לְבַשֵּׂר עֲנָוִים [Isa 35:5; 61:1] (“Then the eyes of the blind shall be opened ... to bring good news to the poor”)",
+          "lxx_greek": "τυφλοὶ ἀναβλέπουσιν, χωλοὶ περιπατοῦσιν, λεπροὶ καθαρίζονται ... νεκροὶ ἐγείρονται, πτωχοὶ εὐαγγελίζονται (“The blind receive their sight, the lame walk, lepers are cleansed ... the dead are raised up, the poor have good news preached to them”)",
+          "second_temple_bridge": "Dead Sea Scroll 4Q521 (Frag. 2, col. ii, lines 1–12) declares that when Messiah appears, heaven and earth obey Him and 'He will heal the wounded, MAKE THE DEAD LIVE, and PROCLAIM GOOD NEWS TO THE POOR' — matching Jesus’s exact reply in Luke 7:22!",
+          "nt_key": "Isaiah 29:18; 35:5–6; 61:1; Matthew 11:2–6; Luke 4:18; 7:11–23",
+          "note": "Remember right BEFORE John’s messengers arrived (`vv. 11–17`), Jesus had JUST stopped a funeral procession outside **Nain** and raised a widow’s only son — literally delivering **`“the dead are raised”`** right in front of witnesses!",
+          "confidence": "locked",
+          "anchor": "second_temple",
+          "exhibit_id": "luke7_messiah_proofs"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And blessed is he, whosoever shall not be offended in me.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And when the messengers of John were departed, he began to speak unto the people concerning John, What went ye out into the wilderness for to see? A reed shaken with the wind?",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "But what went ye out for to see? A man clothed in soft raiment? Behold, they which are gorgeously apparelled, and live delicately, are in kings courts.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "But what went ye out for to see? A prophet? Yea, I say unto you, and much more than a prophet.",
+      "highlights": [
+        {
+          "phrase": "But what went ye out for to see? A prophet? Yea, I say unto you, and much more than a prophet.",
+          "type": "typology_clock",
+          "preview": "MORE THAN A PROPHET — GOD’S DIRECTLY SENT FORERUNNER (`vv. 26–28` ← `MALACHI 3:1; 1 CORINTHIANS 12:28; JOHN 1:29`)! → Your personal study note catches a crisp lexical & ministry insight (`“John naming the Christ is more than a prophet — an Apostle: first apostles, secondarily prophets,” 1 Cor 12:28`)! Look straight at **`v. 27`** right underneath **`v. 26`** to see how Scripture confirms your instinct: Jesus quotes **`Malachi 3:1`**, **`“Behold, I SEND (`ἀποστέλλω` — the exact Greek verb behind `ἀπόστολος` / ‘Sent One / Apostle’!) My messenger before Thy face!”`** Unlike Moses, Isaiah, or Daniel who only peered at Messiah through centuries of mist, **John stood directly SENT at the threshold of the two covenants to point his finger face-to-face at the incarnate Lamb of God (`John 1:29`)**! *(AND catch the quiet Deity Lock in `v. 27`: in `Malachi 3:1`, YHWH says “prepare the way before **ME**” — yet Jesus quotes it as “prepare **THY** way before **THEE**,” placing Himself directly in YHWH’s shoes!)*",
+          "hebrew": "הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי [Mal 3:1] (“Behold, I send My messenger, and he will prepare the way before ME”)",
+          "lxx_greek": "Ναὶ λέγω ὑμῖν, καὶ περισσότερον προφήτου. οὗτός ἐστιν περὶ οὗ γέγραπται· Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου (“Yes, I tell you, and more than a prophet. This is he of whom it is written, ‘Behold, I send My messenger before Your face’”)",
+          "nt_key": "Malachi 3:1; Matthew 11:9–11; John 1:6, 29; 1 Corinthians 12:28",
+          "note": "And look at **`v. 28`**: even the *least* believer standing inside the **finished New Covenant** (`knowing Calvary, the Empty Tomb, and the indwelling Spirit!`) enjoys a privilege greater than even mighty John saw before the Cross!",
+          "confidence": "echo",
+          "anchor": "typology_clock",
+          "exhibit_id": "luke7_messiah_proofs"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "This is he, of whom it is written, Behold, I send my messenger before thy face, which shall prepare thy way before thee.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "For I say unto you, Among those that are born of women there is not a greater prophet than John the Baptist: but he that is least in the kingdom of God is greater than he.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And all the people that heard him, and the publicans, justified God, being baptized with the baptism of John.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "But the Pharisees and lawyers rejected the counsel of God against themselves, being not baptized of him.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And the Lord said, Whereunto then shall I liken the men of this generation? and to what are they like?",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "They are like unto children sitting in the marketplace, and calling one to another, and saying, We have piped unto you, and ye have not danced; we have mourned to you, and ye have not wept.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "For John the Baptist came neither eating bread nor drinking wine; and ye say, He hath a devil.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "The Son of man is come eating and drinking; and ye say, Behold a gluttonous man, and a winebibber, a friend of publicans and sinners!",
+      "highlights": [
+        {
+          "phrase": "The Son of man is come eating and drinking; and ye say, Behold a gluttonous man, and a winebibber, a friend of publicans and sinners!",
+          "type": "legal_covenant",
+          "preview": "DEADLY TORAH SLANDER EXPOSED — `DEUTERONOMY 21:19–21`’S CAPITAL “GLUTTON & DRUNKARD” STONING CHARGE! (`vv. 31–35` ← `DEUTERONOMY 21:18–21; MATTHEW 11:19`)! → Your personal study note uncovers a **CHILLING TORAH LEGAL WEAPON** that 99% of casual readers walk right past! When Jesus’s enemies mocked Him as **`“a gluttonous man, and a winebibber”`** (`Luke 7:34 / Matt 11:19`), that was NOT lighthearted dining-table gossip! Open **`Deuteronomy 21:18–21`**: **`“This our son is stubborn and rebellious ... he is A GLUTTON, AND A DRUNKARD (`זוֹלֵל וְסֹבֵא`) — and all the men of his city shall STONE HIM WITH STONES, THAT HE DIE!”`** Those two exact words were the **official capital indictment of a rebellious son deserving execution!** First they smeared ascetic John as *“demon-possessed”* (`v. 33`), then they slapped a **Deuteronomy 21 capital stoning charge** on joyful, sinner-befriending Jesus (`v. 34`) — proving stubborn unbelief ALWAYS invents an excuse to reject God’s wisdom (`v. 35`)!",
+          "hebrew": "בְּנֵנוּ זֶה סוֹרֵר וּמֹרֶה ... זוֹלֵל וְסֹבֵא וּרְגָמֻהוּ [Deut 21:20–21] (“This our son is stubborn and rebellious ... a glutton and a drunkard; then they shall stone him”)",
+          "lxx_greek": "ἐλήλυθεν ὁ υἱὸς τοῦ ἀνθρώπου ἐσθίων καὶ πίνων, καὶ λέγετε· Ἰδοὺ ἄνθρωπος φάγος καὶ οἰνοπότης, φίλος τελωνῶν καὶ ἁμαρτωλῶν (“The Son of Man has come eating and drinking, and you say, ‘Look at him! A glutton and a drunkard, a friend of tax collectors and sinners!’”)",
+          "nt_key": "Deuteronomy 21:18–21; Proverbs 23:20–21; Matthew 11:18–19; Luke 15:1–2",
+          "note": "What an incredible irony of grace: the slander they hurled as a death-warrant — **`“Friend of publicans and sinners!”`** — became one of the most beloved titles of Jesus across twenty centuries of redeemed sinners (like the weeping woman right below in `vv. 36–50`!)!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "luke7_messiah_proofs"
+        }
+      ]
+    },
+    {
+      "verse": 35,
+      "text": "But wisdom is justified of all her children.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And one of the Pharisees desired him that he would eat with him. And he went into the Pharisee’s house, and sat down to meat.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And, behold, a woman in the city, which was a sinner, when she knew that Jesus sat at meat in the Pharisee’s house, brought an alabaster box of ointment,",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And stood at his feet behind him weeping, and began to wash his feet with tears, and did wipe them with the hairs of her head, and kissed his feet, and anointed them with the ointment.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "Now when the Pharisee which had bidden him saw it, he spake within himself, saying, This man, if he were a prophet, would have known who and what manner of woman this is that toucheth him: for she is a sinner.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And Jesus answering said unto him, Simon, I have somewhat to say unto thee. And he saith, Master, say on.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "There was a certain creditor which had two debtors: the one owed five hundred pence, and the other fifty.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And when they had nothing to pay, he frankly forgave them both. Tell me therefore, which of them will love him most?",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "Simon answered and said, I suppose that he, to whom he forgave most. And he said unto him, Thou hast rightly judged.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And he turned to the woman, and said unto Simon, Seest thou this woman? I entered into thine house, thou gavest me no water for my feet: but she hath washed my feet with tears, and wiped them with the hairs of her head.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "Thou gavest me no kiss: but this woman since the time I came in hath not ceased to kiss my feet.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "My head with oil thou didst not anoint: but this woman hath anointed my feet with ointment.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "Wherefore I say unto thee, Her sins, which are many, are forgiven; for she loved much: but to whom little is forgiven, the same loveth little.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Her sins, which are many, are forgiven; for she loved much:",
+          "greek": "ἀφέωνται αἱ ἁμαρτίαι αὐτῆς αἱ πολλαί, ὅτι ἠγάπησεν πολύ",
+          "tag": "Forgiven First → Loves Much",
+          "tip": "Look at the Greek perfect passive **`ἀφέωνται`** (*“HAVE ALREADY BEEN forgiven”*) paired with the two-debtors parable (`vv. 41–43`) and `v. 50` (*“Thy FAITH hath saved thee”*): her tears didn’t BUY forgiveness — her overflowing love PROVED she had already been lavishly forgiven!"
+        }
+      ]
+    },
+    {
+      "verse": 48,
+      "text": "And he said unto her, Thy sins are forgiven.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "And they that sat at meat with him began to say within themselves, Who is this that forgiveth sins also?",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "And he said to the woman, Thy faith hath saved thee; go in peace.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Luke 7 features a sensational **Dead Sea Scrolls (`4Q521`) Messianic Bridge** in **`v. 22`**: Jesus replies to imprisoned John by combining **`Isaiah 35:5–6`** + **`Isaiah 61:1`** + **`“the dead are raised”`** — the EXACT same combined list preserved in Qumran’s **Messianic Apocalypse (`4Q521`)** describing what the Lord does through His Messiah! And **`v. 27`** shifts **LXX `Malachi 3:1`** (*“before My face”*) to **`“before THY face”`** — directly equating Jesus with YHWH!",
+  "exhibits": [
+    {
+      "id": "luke7_messiah_proofs",
+      "type": "table",
+      "title": "Luke 7 — Gentile Love for Israel, 4Q521 Proofs & Deut 21 Slander",
+      "subtitle": "How Luke 7 validates Messiah’s authority before Gentiles, grieving widows, doubting prisoners, and hostile Pharisees.",
+      "verses": [
+        5,
+        14,
+        22,
+        26,
+        34,
+        47
+      ],
+      "columns": [
+        "Luke 7 Scene",
+        "OT / Qumran / NT Link",
+        "Key Insight"
+      ],
+      "rows": [
+        [
+          "Capernaum Centurion (vv. 1–10)",
+          "Gen 12:3; Ps 122:6; Cornelius (`Acts 10:1–4`)",
+          "Loving Israel & honoring Christ’s Word wins Jesus’s rare marveling!"
+        ],
+        [
+          "Answer to John (vv. 18–23)",
+          "Isa 35:5–6; 61:1 + Dead Sea Scroll `4Q521`",
+          "Exact Messianic checklist (`blind, lame, dead raised, poor gospel`)!"
+        ],
+        [
+          "John: More Than Prophet (vv. 24–28)",
+          "Mal 3:1 (`ἀποστέλλω` Sent One) + `1 Cor 12:28`",
+          "Directly sent forerunner pointing straight to YHWH-Messiah"
+        ],
+        [
+          "“Glutton & Winebibber” (vv. 31–35)",
+          "Deut 21:18–21 capital stoning indictment!",
+          "Deadly legal slander turned into beloved title ‘Friend of Sinners’!"
+        ]
+      ]
+    }
+  ]
+}
