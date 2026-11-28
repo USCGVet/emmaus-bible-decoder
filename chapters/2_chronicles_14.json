@@ -1,0 +1,128 @@
+{
+  "book": "2 Chronicles",
+  "chapter": 14,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Good King Asa launches Judah’s first great reformation—smashing pagan altars and Asherah poles, calling Judah to seek YHWH’s Law, and wisely using ten years of God-given peace to fortify cities and train defenders before crisis arrives! When Zerah the Cushite marches north with an overwhelming horde and 300 chariots, Asa steps forward and prays one of Scripture’s greatest battlefield prayers (‘O Lord, it is NOTHING with Thee to help whether with many or with few—we rest on Thee, let not man prevail against Thee!’)—watching YHWH and His heavenly host crush the invaders!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And he did that which was good and right in the sight of the Lord his God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "he did that which was good and right",
+          "note": "VERSE-NUMBERING NOTE: Brenton LXX (following Hebrew MT!) appends KJV 14:1 (‘So Abijah slept with his fathers...’) to the end of 13:23, shifting chapter 14 verse numbers by -1 compared to KJV!"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And he removed the altars of the strange [gods], and the high places, and broke the pillars in pieces, and cut down the groves:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "and he told Juda to seek earnestly the Lord God of their fathers, and to perform the law and the commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And he removed from all the cities of Juda the altars and the idols, and established in quietness",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "fortified cities in the land of Juda; for the land was quiet, and he had no war in these years; for the Lord gave him rest.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And he said to Juda, Let us fortify these cities, and make walls, and towers, and gates, and bars: we shall prevail over the land, for as we have sought out the Lord our God, he has sought out us, and has given us rest round about, and prospered us.",
+      "highlights": [
+        {
+          "phrase": "for as we have sought out the Lord our God, he has sought out us, and has given us rest round about",
+          "tag": "USING PEACETIME WISELY · SEEKING GOD BEFORE THE STORM!",
+          "confidence": "locked",
+          "hebrew": "כִּי דָּרַשְׁנוּ אֶת־יְהוָה אֱלֹהֵינוּ דָּרַשְׁנוּ וַיָּנַח לָנוּ מִסָּבִיב — ki darashnu et-YHWH Eloheinu darashnu vayyanach lanu mi-saviv (“because we have sought YHWH our God; we have sought Him, and He has given us rest on every side”)",
+          "lxx_greek": "ὅτι καθὼς ἐξεζητήσαμεν Κύριον τὸν Θεὸν ἡμῶν, ἐξεζήτησεν ἡμᾶς, καὶ κατέπαυσεν ἡμᾶς κυκλόθεν — hoti kathōs exezētēsamen Kyrion ton Theon hēmōn, exezētēsen hēmas, kai katepausen hēmas kyklothen (“for as we have sought out the Lord our God, He has sought out us, and has given us rest round about”)",
+          "nt_anchor": "Matt 6:33; 1 Chr 28:9; Luke 19:10; 2 Chr 14:2–5",
+          "plain_english": "LOVE THAT SEPTUAGINT WARMTH! Where Hebrew repeats ‘we sought Him, we sought Him,’ the Septuagint reads ‘as WE sought out the Lord our God, HE SOUGHT OUT US!’—echoing the Shepherd who seeks the lost (Luke 19:10)! And watch Asa’s wisdom: instead of growing soft and complacent like Rehoboam during ten quiet years, Asa builds walls, gates, and spiritual strength BEFORE Zerah’s army ever appears!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And Asa had a force of armed men bearing shields and spears in the land of Juda, [even] three hundred thousand, and in the land of Benjamin two hundred and eighty thousand targeteers and archers: all these were mighty warriors.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Zare the Ethiopian went out against them, with a force of a million, and three hundred chariots; and came to Maresa.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Zare the Ethiopian",
+          "note": "Cushite/Nubian commander Zerah (likely leading an expeditionary corps for Egypt’s Pharaoh Osorkon I right after Shishak’s 925 BC campaign!)—Note Hebrew ‘elef alafim’ (‘a thousand thousands’ / vast army of ‘elef’ military units)."
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And Asa went out to meet him, and set the battle in array in the valley north of Maresa.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And Asa cried to the Lord his God, and said, O Lord, it is not impossible with thee to save by many or by few: strengthen us, O Lord our God; for we trust in thee, and in thy name have we come against this great multitude. O Lord our God, let not man prevail against thee.",
+      "highlights": [
+        {
+          "phrase": "O Lord, it is not impossible with thee to save by many or by few: strengthen us, O Lord our God; for we trust in thee, and in thy name have we come against this great multitude. O Lord our God, let not man prevail against thee.",
+          "tag": "ONE OF THE GREATEST BATTLEFIELD PRAYERS IN THE BIBLE (MT 14:11 / LXX 14:10)!",
+          "confidence": "locked",
+          "hebrew": "יְהוָה אֵין־עִמְּךָ לַעְזוֹר בֵּין רַב לְאֵין כֹּחַ עָזְרֵנוּ יְהוָה אֱלֹהֵינוּ כִּי־עָלֶיךָ נִשְׁעַנּוּ וּבְשִׁמְךָ בָאנוּ עַל־הֶהָמוֹן הַזֶּה יְהוָה אֱלֹהֵינוּ אַתָּה אַל־יַעְצֹר עִמְּךָ אֱנוֹשׁ — YHWH ein-‘immekha la‘zor bein rav le-ein koach ‘ozrenu YHWH Eloheinu ki-‘alekha nish‘annu u-ve-shimekha vanu ‘al-he-hamon ha-zeh YHWH Eloheinu attah al-ya‘tsor ‘immekha enosh (“O YHWH, there is none like You to help between the mighty and the powerless! Help us, O YHWH our God, for we LEAN on You, and in Your Name we have come against this multitude. O YHWH, You are our God; let not frail mortal man [enosh] prevail against You!”)",
+          "lxx_greek": "Κύριε, οὐκ ἀδυνατεῖ παρὰ σοὶ σώζειν ἐν πολλοῖς καὶ ἐν ὀλίγοις· κατίσχυσον ἡμᾶς, Κύριε ὁ Θεὸς ἡμῶν, ὅτι ἐπὶ σοὶ πεποίθαμεν, καὶ ἐπὶ τῷ ὀνόματί σου ἤλθομεν ἐπὶ τὸ πλῆθος τὸ πολὺ τοῦτο· Κύριε ὁ Θεὸς ἡμῶν, μὴ κατισχυσάτω πρὸς σὲ ἄνθρωπος — Kyrie, ouk adynatei para soi sōzein en pollois kai en oligois; katischyson hēmas, Kyrie ho Theos hēmōn, hoti epi soi pepoithamen, kai epi tō onomati sou ēlthomen epi to plēthos to poly touto; Kyrie ho Theos hēmōn, mē katischysatō pros se anthrōpos (“O Lord, it is not impossible with Thee to save by many or by few: strengthen us, O Lord our God, for we trust in Thee, and in Thy Name have we come against this great multitude. O Lord our God, let not man prevail against Thee!”)",
+          "nt_anchor": "1 Sam 14:6; 1 Sam 17:45; 2 Cor 12:9–10; Luke 1:37",
+          "plain_english": "FRAME THIS FOUR-LINE MASTERPIECE OF FAITH! Look at the Hebrew contrast: ‘ein koach’ (‘him who has NO strength!’) leaning on Almighty YHWH against frail ‘enosh’ (‘weak mortal man’)! Notice Asa doesn’t cry ‘Let not man prevail against US’—he cries ‘Let not frail mortal man prevail against THEE!’ Putting God’s honor on the line in humble dependence unlocks omnipotence!"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And the Lord smote the Ethiopians before Juda; and the Ethiopians fled.",
+      "highlights": [
+        {
+          "phrase": "And the Lord smote the Ethiopians before Juda; and the Ethiopians fled.",
+          "tag": "‘CRUSHED BEFORE YHWH AND BEFORE HIS HOST!’ (VV. 11–12)",
+          "confidence": "locked",
+          "hebrew": "וַיִּגֹּף יְהוָה אֶת־הַכּוּשִׁים לִפְנֵי אָסָא וְלִפְנֵי יְהוּדָה וַיָּנֻסוּ הַכּוּשִׁים — vayyiggof YHWH et-ha-Kushim lifnei Asa ve-lifnei Yehudah vayyanusu ha-Kushim (“So YHWH defeated the Cushites before Asa and before Judah, and the Cushites fled”)",
+          "lxx_greek": "Καὶ ἐπάταξε Κύριος τοὺς Αἰθίοπας ἔναντι Ἰούδα, καὶ ἔφυγον οἱ Αἰθίοπες — Kai epataxe Kyrios tous Aithiopas enanti Iouda, kai ephygon hoi Aithiopas (“And the Lord smote the Ethiopians before Judah; and the Ethiopians fled”)",
+          "nt_anchor": "2 Chr 14:12–13; 2 Kgs 6:17; Ps 34:7; 2 Chr 16:8",
+          "plain_english": "Look at verse 12’s breathtaking eyewitness footnote: the massive Cushite army was shattered ‘before YHWH, AND BEFORE HIS HOST [machanehu]!’—just as Elisha’s servant saw fiery mountain chariots in 2 Kings 6:17, heaven’s unseen army fought beside praying Asa, turning terror onto Israel’s foes and loading Judah with abundant spoils!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And Asa and his people pursued them to Gedor; and the Ethiopians fell, so that they could not recover themselves; for they were crushed before the Lord, and before his host; and they took many spoils.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And they destroyed their towns round about Gedor; for a terror of the Lord was upon them: and they spoiled all their cities, for they had much spoil.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Also they destroyed the tents of cattle, and the Alimazons, and took many sheep and camels, and returned to Jerusalem.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why Asa’s Triumph Here Makes His Tragedy in Chapter 16 So Heartbreaking",
+      "body": "Remember Asa’s shining prayer in 14:10 when you turn two pages to 16:7–9! In chapter 14, facing a MILLION-strong Cushite horde, Asa trusted YHWH completely and saw heaven’s army crush them. Twenty-five years later, facing a far smaller threat from northern King Baasha, aged Asa forgot his own greatest testimony and bribed pagan Syria instead—reminding us that yesterday’s victory never automatically guarantees tomorrow’s faith!"
+    }
+  ]
+}
