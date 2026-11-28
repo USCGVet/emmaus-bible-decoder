@@ -1,0 +1,241 @@
+{
+  "book": "Joshua",
+  "chapter": 22,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "A masterclass in peacemaking and covenant unity (`vv. 1–34`)! After seven loyal years fighting beside their brothers (`vv. 1–8`), Reuben, Gad, and half-Manasseh return east of Jordan and erect a massive replica **Altar of Witness (`Ed`)** by the river (`v. 10`). Fearing idolatrous rebellion against `Deuteronomy 12`’s single altar, the western tribes mobilize for war (`v. 12`) — yet wisely dispatch **Phinehas and ten tribal chiefs first to listen and verify (`vv. 13–20`)**! The eastern tribes swear by the majestic **Triple Divine Name (`El Elohim YHWH`, `v. 22` ↔ `Ps 50:1`!)** that the altar is NOT for rival sacrifices, but a permanent **“Witness” (`vv. 27, 34`)** ensuring Jordan will never divide Israel’s children from the worship of one God!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then Joshua called together the sons of Ruben, and the sons of Gad, and the half tribe of Manasse,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and said to them, Ye have heard all that Moses the servant of the Lord commanded you, and ye have hearkened to my voice in all that he commanded you.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Ye have not deserted your brethren these many days: until this day ye have kept the commandment of the Lord your God.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And now the Lord our God has given our brethren rest, as he told them: now then return and depart to your homes, and to the land of your possession, which Moses gave you on the other side Jordan.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "But take great heed to do the commands and the law, which Moses the servant of the Lord commanded you to do; to love the Lord our God, to walk in all his ways, to keep his commands, and to cleave to him, and serve him with all your mind, and with all your soul.",
+      "highlights": [
+        {
+          "phrase": "to love the Lord our God, to walk in all his ways, to keep his commands, and to cleave to him, and serve him with all your mind, and with all your soul.",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "Five Verbs of Wholehearted Devotion — Echoing the Great Shema (`Deut 6:5; Matt 22:37`)",
+          "hebrew": "לְאַהֲבָה אֶת־יְהוָה אֱלֹהֵיכֶם וְלָלֶכֶת בְּכָל־דְּרָכָיו וְלִשְׁמֹר מִצְוֺתָיו וּלְדָבְקָה־בוֹ וּלְעָבְדוֹ בְּכָל־לְבַבְכֶם וּבְכָל־נַפְשְׁכֶם (“To love YHWH your God, and to walk in all His ways and to keep His commandments and to cling to Him and to serve Him with all your heart and with all your soul!”)",
+          "lxx_greek": "ἀγαπᾶν κύριον τὸν θεὸν ἡμῶν, πορεύεσθαι πάσαις ταῖς ὁδοῖς αὐτοῦ, φυλάξασθαι τὰς ἐντολὰς αὐτοῦ καὶ προσκεῖσθαι αὐτῷ καὶ λατρεύειν αὐτῷ ἐξ ὅλης τῆς διανοίας ὑμῶν καὶ ἐξ ὅλης τῆς ψυχῆς ὑμῶν (“To love the Lord our God, to walk in all His ways, to guard His commandments and cleave to Him and serve Him with all your mind and with all your soul.”)",
+          "emmaus_note": "Before sending the eastern soldiers home across the Jordan with abundant spoil (`v. 8`), Joshua stacks **five Deuteronomic verbs** (`Deut 10:12; 11:22`): **love → walk → keep → cleave → serve** — notice the LXX uses **`ἐξ ὅλης τῆς διανοίας`** (*with all your MIND!*), the EXACT Greek word Jesus quotes in the Great Commandment (`Matt 22:37; Mark 12:30`)!",
+          "cross_refs": [
+            "Deuteronomy 6:5",
+            "Deuteronomy 11:22",
+            "Matthew 22:37",
+            "Mark 12:30"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And Joshua blessed them, and dismissed them; and they went to their homes.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And to [one] half the tribe of Manasse Moses gave a portion in the land of Basan, and to [the other] half Joshua gave a portion with his brethren on the other side of Jordan westward: and when Joshua sent them away to their homes, then he blessed them.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they departed with much wealth to their houses, and they divided the spoil of their enemies with their brethren; very much cattle, and silver, and gold, and iron, and much raiment.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "So the sons of Ruben, and the sons of Gad, and the half tribe of Manasse, departed from the children of Israel in Selo in the land of Chanaan, to go away into Galaad, into the land of their possession, which they inherited by the command of the Lord, by the hand of Moses.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they came to Galaad of Jordan, which is in the land of Chanaan: and the children of Ruben, and the children of Gad, and the half tribe of Manasse built there an altar by Jordan, a great altar to look at.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the children of Israel heard say, Behold, the sons of Ruben, and the sons of Gad, and the half tribe of Manasse have built an altar at the borders of the land of Chanaan at Galaad of Jordan, on the opposite side to the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And all the children of Israel gathered together to Selo, so as to go up and fight against them.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And the children of Israel sent to the sons of Ruben, and the sons of Gad, and to the sons of the half tribe of Manasse into the land of Galaad, both Phinees the son of Eleazar the son of Aaron the priest,",
+      "highlights": [
+        {
+          "phrase": "sent to the sons of Ruben, and the sons of Gad, and to the sons of the half tribe of Manasse into the land of Galaad, both Phinees the son of Eleazar",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "Talk Before Fighting — How Phinehas’s Fact-Finding Embassy Averted Civil War (`Prov 18:13`)",
+          "hebrew": "וַיִּשְׁלְחוּ בְנֵי־יִשְׂרָאֵל אֶל־בְּנֵי־רְאוּבֵן… אֶת־פִּינְחָס בֶּן־אֶלְעָזָר הַכֹּהֵן (“Then the people of Israel sent to the people of Reuben… Phinehas the son of Eleazar the priest, and with him ten chiefs.”)",
+          "lxx_greek": "καὶ ἀπέστειλαν οἱ υἱοὶ Ισραηλ πρὸς τοὺς υἱοὺς Ρουβην… τόν τε Φινεες υἱὸν Ελεαζαρ υἱοῦ Ααρων τοῦ ἀρχιερέως (“And the sons of Israel sent to the sons of Ruben… Phinees son of Eleazar son of Aaron the high priest.”)",
+          "emmaus_note": "What a timeless model for resolving church and family misunderstandings! Western Israel had every reason to be alarmed — they still remembered Baal-Peor (`v. 17`) and Achan (`v. 20`) and knew `Deuteronomy 12:13–14` strictly forbade rival altars! Yet instead of launching a hasty civil war on rumor, they sent **Phinehas** and ten elders to confront their brothers *face to face* and hear their explanation (`Prov 18:13`, “He that answereth a matter before he heareth it, it is folly”; `Matt 18:15; Jas 1:19`) — and even generously offered to share their own western land (`v. 19`)!",
+          "cross_refs": [
+            "Proverbs 18:13",
+            "Matthew 18:15",
+            "James 1:19",
+            "Deuteronomy 12:13-14"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "and ten of the chiefs with him; [there was] one chief of every household out of all the tribes of Israel; (the heads of families are the captains of thousands in Israel.)",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And they came to the sons of Ruben, and to the sons of Gad, and to the half tribe of Manasse into the land of Galaad; and they spoke to them, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Thus says the whole congregation of the Lord, What [is] this transgression that ye have transgressed before the God of Israel, to turn away today from the Lord, in that ye have built for yourselves an altar, so that ye should be apostates from the Lord?",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Is the sin of Phogor too little for you, whereas we have not been cleansed from it until this day, though there was a plague among the congregation of the Lord?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And ye have this day revolted from the Lord; and it shall come to pass if ye revolt this day from the Lord, that to-morrow there shall be wrath upon all Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And now if the land of your possession [be too] little, cross over to the land of the possession of the Lord, where the tabernacle of the Lord dwells, and receive ye an inheritance among us; and do not become apostates from God, neither do ye apostatize from the Lord, because of your having built an altar apart from the altar of the Lord our God.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Lo! did not Achar the [son] of Zara commit a trespass [taking] of the accursed thing, and there was wrath on the whole congregation of Israel? and he himself died alone in his own sin.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the sons of Ruben, and the sons of Gad, and the half tribe of Manasse answered, and spoke to the captains of the thousands of Israel, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "God [even] God is the Lord, and God [even] God himself knows, and Israel he shall know; if we have transgressed before the Lord by apostasy, let him not deliver us this day.",
+      "highlights": [
+        {
+          "phrase": "God [even] God is the Lord, and God [even] God himself knows, and Israel he shall know;",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "The Majestic Triple Divine Name (`El Elohim YHWH`) — Repeated Verbatim in Psalm 50:1!",
+          "hebrew": "אֵל אֱלֹהִים יְהוָה אֵל אֱלֹהִים יְהוָה הוּא יֹדֵעַ וְיִשְׂרָאֵל הוּא יֵדָע (“The Mighty One, God, YHWH! The Mighty One, God, YHWH — HE knows, and let Israel itself know!”)",
+          "lxx_greek": "Ὁ θεὸς θεός ἐστιν κύριος, καὶ ὁ θεὸς θεὸς αὐτὸς οἶδεν, καὶ Ισραηλ αὐτὸς γνώσεται (“God, even God, is the Lord — and God, even God, Himself knows, and Israel itself shall know!”)",
+          "emmaus_note": "Listen to the sheer solemn grandeur of this **doubled threefold Name** — **`El · Elohim · YHWH`** (*Mighty One · God · YHWH*, occurring ONLY here and at the opening of Asaph’s courtroom psalm **`Psalm 50:1`**!)! Far from rebelling, the eastern tribes were *terrified* that future generations west of Jordan would treat the river as a religious wall cutting them off from the Tabernacle (`vv. 24–25`). Their replica monument (`v. 28`) was strictly an **Altar of Witness** (`Ed`, `v. 34`) — **NOT** for rival sacrifices (`vv. 26, 29`), preserving BOTH the **one true Altar (`Christ’s single Cross`, `Heb 13:10`)** AND the **unity of all twelve tribes (`Ps 133:1`)**!",
+          "cross_refs": [
+            "Psalm 50:1",
+            "Hebrews 13:10",
+            "Psalm 133:1",
+            "Ephesians 4:3"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And if we have built to ourselves an altar, so as to apostatize from the Lord our God, so as to offer upon it a sacrifice of whole-burnt-offerings, so as to offer upon it a sacrifice of peace-offering,—the Lord shall require it.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "But we have done this for the sake of precaution [concerning this] thing, saying, Lest hereafter your sons should say to our sons, What have ye to do with the Lord God of Israel?",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Whereas the Lord has set boundaries between us and you, even Jordan, and ye have no portion in the Lord: so your sons shall alienate our sons, that they should not worship the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And we gave orders to do thus, to build this altar, not for burnt-offerings, nor for meat-offerings;",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "but that this may be a witness between you and us, and between our posterity after us, that we may do service to the Lord before him, with our burnt-offerings and our meat-offerings and our peace-offerings: so your sons shall not say to our sons, hereafter, Ye have no portion in the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And we said, If ever it should come to pass that they should speak [so] to us, or to our posterity hereafter; then shall they say, Behold the likeness of the altar of the Lord, which our fathers made, not for the sake of burnt-offerings, nor for the sake of meat-offerings, but it is a witness between you and us, and between our sons.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Far be it from us therefore that we should turn away from the Lord this day so as to apostatize from the Lord, so as that we should build an altar for burnt-offerings, and for peace-offerings, besides the altar of the Lord which is before his tabernacle.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And Phinees the priest and all the chiefs of the congregation of Israel who were with him heard the words which the children of Ruben, and the children of Gad, and the half tribe of Manasse spoke; and it pleased them.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And Phinees the priest said to the sons of Ruben, and to the sons of Gad, and to the half of the tribe of Manasse, To-day we know that the Lord [is] with us, because ye have not trespassed grievously against the Lord, and because ye have delivered the children of Israel out of the hand of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "So Phinees the priest and the princes departed from the children of Ruben, and from the children of Gad, and from the half tribe of Manasse out of Galaad into the land of Chanaan to the children of Israel; and reported the words to them.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And it pleased the children of Israel; and they spoke to the children of Israel, and blessed the God of the children of Israel, and told them to go up no more to war against the others to destroy the land of the children of Ruben, and the children of Gad, and the half tribe of Manasse: so they dwelt upon it.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And Joshua gave a name to the altar of the children of Ruben, and the children of Gad, and of the half tribe of Manasse; and said, It is a testimony in the midst of them, that the Lord is their God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "It is a testimony in the midst of them, that the Lord is their God.",
+          "note": "MT notes they called the altar **`Ed`** (*Witness* — “for it is a witness between us that YHWH is God!”), turning a moment that nearly triggered tribal civil war into a joyous celebration of national unity (`v. 33`)!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 22,
+  "exhibits": [
+    {
+      "title": "Joshua 22 — Zeal for Purity (`Deut 12`) Paired With Patience to Listen (`Prov 18:13`)",
+      "body": "`Joshua 22` captures a rare and precious balance in biblical history: the western tribes showed **fierce loyalty to God’s single altar** (`vv. 16–20`, refusing syncretism), AND **humble wisdom to investigate before fighting** (`vv. 13–15, 30–33`); while the eastern tribes responded without defensiveness (`vv. 21–29`), invoking `El Elohim YHWH` (`Ps 50:1`) to clarify their love for Israel’s unity. When godly zeal meets humble listening, potential schisms end in worship (`v. 33`)!"
+    }
+  ]
+}

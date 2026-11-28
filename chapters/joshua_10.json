@@ -1,0 +1,303 @@
+{
+  "book": "Joshua",
+  "chapter": 10,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The dramatic **Southern Campaign & the Long Day of Beth-Horon** (`vv. 1–43`)! When five Amorite kings led by **Jerusalem’s king `Adoni-zedek` (“Lord of Righteousness” — your Personal Note on `v. 3`!)** besiege Israel’s new Gibeonite allies, Joshua force-marches all night from Gilgal (`v. 9`), YHWH rains deadly **hailstones from heaven (`v. 11` ↔ `Rev 16:21`)**, and at Joshua’s audacious prayer **the sun and moon stand still over Gibeon and Aijalon (`vv. 12–14` ↔ `Sirach 46:4; Hab 3:11`)** until the victory is sealed and Israel’s captains plant their feet on the five kings’ necks (`v. 24` ↔ `Ps 110:1; Rom 16:20`)!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when Adoni-bezec king of Jerusalem heard that Joshua had taken Gai, and had destroyed it, as he did to Jericho and its king, even so they did to Gai and its king, and that the inhabitants of Gabaon had gone over to Joshua and Israel;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "then they were greatly terrified by them, for [the king] knew that Gabaon [was] a great city, as one of the chief cities, and all its men [were] mighty.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "So Adoni-bezec king of Jerusalem sent to Elam king of Hebron, and to Phidon king of Jerimuth, and to Jephtha king of Lachis, and to Dabin king of Odollam, saying,",
+      "highlights": [
+        {
+          "phrase": "So Adoni-bezec king of Jerusalem sent to Elam king of Hebron",
+          "category": "lexical",
+          "confidence": "Locked Text",
+          "headline": "MT “Adoni-Zedek” (“Lord/King of Righteousness”) vs. LXX “Adoni-Bezec” — Echoing Melchizedek!",
+          "hebrew": "וַיִּשְׁלַח אֲדֹנִי־צֶדֶק מֶלֶךְ יְרוּשָׁלִַם אֶל־הוֹהָם מֶלֶךְ־חֶבְרוֹן (“So Adoni-zedek [‘My Lord is Righteousness’] king of Jerusalem sent to Hoham king of Hebron...”)",
+          "lxx_greek": "καὶ ἀπέστειλεν Αδωνιβεζεκ βασιλεὺς Ιερουσαλημ πρὸς Αιλαμ βασιλέα Χεβρων (“And Adoni-bezek king of Jerusalem sent to Elam king of Hebron...”)",
+          "emmaus_note": "Your personal note highlights the exact Hebrew meaning of Jerusalem’s king in `Joshua 10:3`: **“King of righteousness”**! Look at the astonishing historical echo AND the MT⇄LXX textual twist: in Hebrew MT, this Jebusite king of Jerusalem bears the ancient dynastic title **`Adoni-zedek`** (*“My Lord is Righteousness”*), directly echoing Abraham’s righteous priest-king of Jerusalem **`Melchizedek`** (*“King of Righteousness,”* `Gen 14:18; Heb 7:2`) — whereas Brenton’s Septuagint writes `Adoni-bezek` (accidentally blending his name with the Canaanite tyrant of `Judges 1:5`)! What blazing prophetic irony: five centuries after righteous Melchizedek blessed Abraham in Salem, a degenerate pagan heir still wore the royal title *“Lord of Righteousness”* while leading a five-king coalition *against* **`Yeshua` (Joshua)** — until the true **King of Righteousness (`Jesus`, `Heb 7:2`)** came to reclaim Jerusalem forever!",
+          "cross_refs": [
+            "Genesis 14:18",
+            "Hebrews 7:1-2",
+            "Judges 1:5-7",
+            "Psalm 110:4"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Come up hither to me, and help me, and let us take Gabaon; for the Gabaonites have gone over to Joshua and to the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the five kings of the Jebusites went up, the king of Jerusalem, and the king of Chebron, and the king of Jerimuth, and the king of Lachis, and the king of Odollam, they and all their people; and encamped around Gabaon, and besieged it.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the inhabitants of Gabaon sent to Joshua into the camp to Galgala, saying, Slack not thy hands from thy servants: come up quickly to us, and help us, and rescue us; for all the kings of the Amorites who dwell in the hill country are gathered together against us.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And Joshua went up from Galgala, he and all the people of war with him, every one mighty in strength.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the Lord said to Joshua, Fear them not, for I have delivered them into thy hands; there shall not one of them be left before you.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And when Joshua came suddenly upon them, he [had] advanced all the night out of Galgala.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the Lord struck them with terror before the children of Israel; and the Lord destroyed them with a great slaughter at Gabaon; and they pursued them by the way of the going up of Oronin, and they smote them to Azeca and to Makeda.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And when they fled from the face of the children of Israel at the descent of Oronin, then the Lord cast upon them hailstones from heaven to Azeca; and they were more that died by the hailstones, than those whom the children of Israel slew with the sword in the battle.",
+      "highlights": [
+        {
+          "phrase": "then the Lord cast upon them hailstones from heaven to Azeca; and they were more that died by the hailstones, than those whom the children of Israel slew with the sword",
+          "category": "prophecy",
+          "confidence": "Locked Text",
+          "headline": "Heaven’s Hailstones — Job 38:22–23, Ezekiel 38:22 & Revelation 16:21",
+          "hebrew": "וַיהוָה הִשְׁלִיךְ עֲלֵיהֶם אֲבָנִים גְּדֹלוֹת מִן־הַשָּׁמַיִם עַד־עֲזֵקָה וַיָּמֻתוּ רַבִּים אֲשֶׁר־מֵתוּ בְּאַבְנֵי הַבָּרָד מֵאֲשֶׁר הָרְגוּ בְּנֵי יִשְׂרָאֵל בֶּחָרֶב (“YHWH threw down large stones from heaven on them as far as Azekah, and they died; there were more who died because of the hailstones than the sons of Israel killed with the sword!”)",
+          "lxx_greek": "καὶ κύριος ἔρριψεν αὐτοῖς λίθους χαλάζης ἐκ τοῦ οὐρανοῦ ἕως Αζηκα, καὶ ἐγένοντο πλείους οἱ ἀποθανόντες διὰ τοὺς λίθους τῆς χαλάζης ἢ οὓς ἀπέκτειναν οἱ υἱοὶ Ισραηλ μαχαίρᾳ (“And the Lord cast upon them stones of hail out of heaven as far as Azeka, and those who died through the hailstones were more than those whom the sons of Israel slew with the sword.”)",
+          "emmaus_note": "Echoing Egypt’s 7th plague (`Exod 9:23–25`) and God’s rhetorical question to Job (`Job 38:22–23`, “hast thou seen the treasures of the **hail**, which I have reserved against the time of trouble, against the **day of battle and war**?”), `Joshua 10:11` becomes the direct prophetic blueprint for God’s final interventions in **`Ezekiel 38:22`** (against Gog) and **`Revelation 16:21`** (talent-weight hailstones falling from heaven at the Seventh Bowl)! Notice again: **YHWH Himself** (`v. 14`, “for the Lord fought for Israel”) won the battle.",
+          "cross_refs": [
+            "Job 38:22-23",
+            "Ezekiel 38:22",
+            "Revelation 16:21",
+            "Isaiah 28:21"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Then Joshua spoke to the Lord, in the day in which the Lord delivered the Amorite into the power of Israel, when he destroyed them in Gabaon, and they were destroyed from before the children of Israel: and Joshua said, Let the sun stand over against Gabaon, and the moon over against the valley of Ælon.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And the sun and the moon stood still, until God executed vengeance on their enemies; and the sun stood still in the midst of heaven; it did not proceed to set till the end of one day.",
+      "highlights": [
+        {
+          "phrase": "And the sun and the moon stood still, until God executed vengeance on their enemies;",
+          "category": "cosmology",
+          "confidence": "Locked Text",
+          "headline": "The Long Day of Joshua — Sirach 46:4, Habakkuk 3:11 & the Lost “Book of Jashar”",
+          "hebrew": "וַיִּדֹּם הַשֶּׁמֶשׁ וְיָרֵחַ עָמָד עַד־יִקֹּם גּוֹי אֹיְבָיו הֲלֹא־הִיא כְתוּבָה עַל־סֵפֶר הַיָּשָׁר (“And the sun stood still [or ceased/grew silent, vayyiddom], and the moon stopped, until the nation took vengeance on its enemies. Is this not written in the Book of Jashar?”)",
+          "lxx_greek": "καὶ ἔστη ὁ ἥλιος καὶ ἡ σελήνη ἐν στάσει, ἕως ἠμύνατο ὁ θεὸς τοὺς ἐχθροὺς αὐτῶν (“And the sun and the moon stood in their station until God avenged their enemies.”)",
+          "emmaus_note": "One of the most awe-inspiring miracles in Scripture — explicitly recalled by **Habakkuk (`Hab 3:11`**, “The sun and moon stood still in their habitation!”) AND in the Second Temple book of **Sirach (`Sirach 46:4`**, *“Did not the sun go back by his means? and was not one day as long as two?”*)! Note two rich details: **(1)** MT cites a celebrated ancient Israelite poetic anthology — **“the Book of Jashar (`Sefer ha-Yashar` = *Book of the Upright*)”** (also cited in `2 Sam 1:18` for David’s lament over Saul & Jonathan; notice LXX omits the book title here!). **(2)** Canaanites worshipped *Shemesh* (Sun) and *Yareach* (Moon — `Jericho` literally means *Moon-City*!) as supreme deities; by arresting BOTH sun and moon over Gibeon and Aijalon in answer to one faithful man’s prayer (`v. 14`, echoing `Jas 5:16–18`!), YHWH publicly humiliated Canaan’s celestial gods!",
+          "cross_refs": [
+            "Habakkuk 3:11",
+            "Isaiah 28:21",
+            "2 Samuel 1:18",
+            "James 5:16-18"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And there was not such a day either before or after, so that God should hearken to a man, because the Lord fought on the side of Israel.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And there was not such a day either before or after, so that God should hearken to a man, because the Lord fought on the side of Israel.",
+          "note": "Underlines the staggering wonder of faithful prayer: the Almighty Creator of galaxies stooped to *hearken to the voice of a man* (`v. 14`, echoed in `Jas 5:17`) because Joshua prayed in alignment with God’s covenant purpose!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And these five kings fled, and hid themselves in a cave that is in Makeda.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And it was told Joshua, saying, The five kings have been found hid in the cave that is in Makeda.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Joshua said, Roll stones to the mouth of the cave, and set men to watch over them.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "But do not ye stand, but pursue after your enemies, and attack the rear of them, and do not suffer them to enter into their cities; for the Lord our God has delivered them into our hands.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And it came to pass when Joshua and all Israel ceased destroying them utterly with a very great slaughter, that they that escaped took refuge in the strong cities.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And all the people returned safe to Joshua to Makeda; and no one of the children of Israel murmured with his tongue.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Joshua said, Open the cave, and bring out these five kings out of the cave.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And they brought out the five kings out of the cave, the king of Jerusalem, and the king of Chebron, and the king of Jerimuth, and the king of Lachis, and the king of Odollam.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And when they brought them out to Joshua, then Joshua called together all Israel, and the chiefs of the army that went with him, saying to them, Come forward and set your feet on their necks; and they came and set their feet on their necks.",
+      "highlights": [
+        {
+          "phrase": "Come forward and set your feet on their necks; and they came and set their feet on their necks.",
+          "category": "messianic",
+          "confidence": "Locked Text",
+          "headline": "Feet on the Enemies’ Necks — Genesis 3:15, Psalm 110:1 & Romans 16:20!",
+          "hebrew": "קִרְבוּ שִׂימוּ אֶת־רַגְלֵיכֶם עַל־צַוְּארֵי הַמְּלָכִים הָאֵלֶּה (“Come near, put your feet on the necks of these kings!”)",
+          "lxx_greek": "Προσελθόντες ἐπίθετε τοὺς πόδας ὑμῶν ἐπὶ τοὺς τραχήλους αὐτῶν (“Coming forward, set your feet upon their necks.”)",
+          "emmaus_note": "Notice Joshua doesn’t keep the triumph to himself — he invites his faithful captains to share in planting their feet on the conquered tyrants’ necks! That exact royal posture directly illuminates **`Psalm 110:1`** (*“until I make Thine enemies Thy footstool”*), **`1 Corinthians 15:25`**, and Paul’s electrifying promise to believers in **`Romans 16:20`**: *“And the God of peace shall **bruise Satan under YOUR feet shortly**!”* Just as Joshua’s men shared `Yeshua`’s conquest, believers share in Christ’s total triumph over darkness (`Luke 10:19`)!",
+          "cross_refs": [
+            "Romans 16:20",
+            "Psalm 110:1",
+            "1 Corinthians 15:25",
+            "Luke 10:19"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And Joshua said to them, Do not fear them, neither be cowardly; be courageous and strong, for thus the Lord will do to all your enemies, against whom ye fight.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And Joshua slew them, and hanged them on five trees; and they hung upon the trees until the evening.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And it came to pass toward the setting of the sun, Joshua commanded, and they took them down from the trees, and cast them into the cave into which they [had] fled for refuge, and rolled stones to the cave, [which remain] till this day.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "they took them down from the trees, and cast them into the cave",
+          "note": "Again strictly obeying **`Deuteronomy 21:23`** before sundown (`Josh 8:29; Gal 3:13`), turning the kings’ chosen hiding cave (`v. 16`) into their sealed tomb — echoing the kings hiding in caves in `Revelation 6:15–17`!"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And they took Makeda on that day, and slew the inhabitants with the edge of the sword, and they utterly destroyed every living thing that was in it; and there was none left in it that was preserved and had escaped; and they did to the king of Makeda, as they did to the king of Jericho.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And Joshua and all Israel with him departed out of Makeda to Lebna, and besieged Lebna.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And the Lord delivered it into the hands of Israel: and they took it, and its king, and slew the inhabitants with the edge of the sword, and every thing breathing in it; and there was not left in it any that survived and escaped; and they did to its king, as they did to the king of Jericho.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And Joshua and all Israel with him departed from Lebna to Lachis, and he encamped about it, and besieged it.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And the Lord delivered Lachis into the hands of Israel; and they took it on the second day, and they put the inhabitants to death with the edge of the sword, and utterly destroyed it, as they had done to Lebna.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Then Elam the king of Gazer went up to help Lachis; and Joshua smote him and his people with the edge of the sword, until there was not left to him one that was preserved and escaped.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And Joshua and all Israel with him departed from Lachis to Odollam, and he besieged it and took it.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And the Lord delivered it into the hand of Israel; and he took it on that day, and slew the inhabitants with the edge of the sword, and slew every thing breathing in it, as they did to Lachis.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And Joshua and all Israel with him departed to Chebron, and encamped about it.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And he smote it with the edge of the sword, and all the living creatures that were in it; there was no one preserved: they destroyed it and all things in it, as they did to Odollam.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And Joshua and all Israel returned to Dabir; and they encamped about it;",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "and they took it, and its king, and its villages: and he smote it with the edge of the sword, and they destroyed it, and every thing breathing in it; and they did not leave in it any one that was preserved: as they did to Chebron and her king, so they did to Dabir and her king.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And Joshua smote all the land of the hill country, and Nageb and the plain country, and Asedoth, and her kings, they did not leave of them one that was saved: and they utterly destroyed every thing that had the breath of life, as the Lord God of Israel commanded,",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "from Cades Barne to Gaza, all Gosom, as far as Gabaon.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And Joshua smote, once for all, all their kings, and their land, because the Lord God of Israel fought on the side of Israel.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 10,
+  "exhibits": [
+    {
+      "title": "Adoni-Zedek (`v. 3`) & the Long Day of Joshua (`vv. 11–14`) — Prophetic Blueprint of Christ’s Victory",
+      "body": "`Joshua 10` weaves together four major Emmaus threads: **(1) Your Note on `v. 3` (`Adoni-zedek` = *Lord/King of Righteousness*)** exposes a pagan impostor holding Melchizedek’s ancient Jerusalem title while fighting `Yeshua`; **(2) `v. 11`** previews the hailstone judgment of `Ezek 38:22` & `Rev 16:21`; **(3) `vv. 12–14`** displays YHWH commanding sun and moon (`Hab 3:11; Sirach 46:4`); and **(4) `vv. 24–27`** anticipates `Rom 16:20` (crushing Satan under the saints’ feet) and `Rev 6:15` (kings hiding in caves before the Lamb’s wrath)."
+    }
+  ]
+}

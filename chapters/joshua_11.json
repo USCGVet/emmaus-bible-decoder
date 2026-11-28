@@ -1,0 +1,192 @@
+{
+  "book": "Joshua",
+  "chapter": 11,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The **Northern Campaign** against King Jabin of Hazor’s massive coalition — an army “as the sand of the sea” equipped with horses and iron chariots at the Waters of Merom (`vv. 1–9`)! YHWH commands Joshua to hamstring the horses and burn the chariots (`vv. 6, 9` ↔ `Ps 20:7; Deut 17:16`), burns royal **Hazor alone** (`vv. 10–13` — confirmed by archaeology at Tel Hazor!), explains the judicial hardening of unrepentant Canaanite monarchs (`v. 20` ↔ `Exod 9:16; Rom 9:17`), and cuts off the terrifying **Anakim giants** from the hill country (`vv. 21–22`) — leaving a tiny surviving remnant ONLY in **Gaza, Gath, and Ashdod**, explaining four centuries later exactly where **Goliath of Gath (`1 Sam 17`)** came from!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when Jabis the king of Asor heard, he sent to Jobab king of Maron, and to the king of Symoön, and to the king of Aziph,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and to the kings who were by the great Sidon, to the hill country and to Araba opposite Keneroth, and to the plain, and to Phenaeddor,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "and to the Chananites on the coast eastward, and to the Amorites on the coast, and the Chettites, and the Pherezites, and the Jebusites in the mountain, and the Evites, and those dwelling under [mount] Aermon in the land Massyma.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And they and their kings with them went forth, as the sand of the sea in multitude, and horses, and very many chariots.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And all the kings assembled in person, and came to the same place, and encamped at the waters of Maron to war with Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the Lord said to Joshua, Be not afraid of them, for to-morrow [at] this time I will put them to flight before Israel: thou shalt hough their horses, and burn their chariots with fire.",
+      "highlights": [
+        {
+          "phrase": "thou shalt hough their horses, and burn their chariots with fire.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "Burning the Enemy’s Chariots — Psalm 20:7 & Refusing Military Self-Reliance",
+          "hebrew": "אֶת־סוּסֵיהֶם תְּעַקֵּר וְאֶת־מַרְכְּבֹתֵיהֶם תִּשְׂרֹף בָּאֵשׁ (“You shall hamstring their horses and burn their chariots with fire!”)",
+          "lxx_greek": "τοὺς ἵππους αὐτῶν νευροκοπήσεις καὶ τὰ ἅρματα αὐτῶν κατακαύσεις ἐν πυρί (“Their horses you shall hamstring, and their chariots you shall burn up in fire.”)",
+          "emmaus_note": "Why did YHWH forbid Israel from keeping Canaan’s elite Bronze-Age tank corps (warhorses and iron-rimmed chariots, `v. 4`)? Look straight back at **`Deuteronomy 17:16`** (the king must NOT multiply horses!) and **`Psalm 20:7`** (*“Some trust in chariots, and some in horses: but we will remember the name of YHWH our God!”*)! God crippled the warhorses and burned the chariots (`v. 9`) so Israel would never attribute its survival to superior weapons instead of the Living God (`Zech 4:6; 2 Cor 10:4`)!",
+          "cross_refs": [
+            "Psalm 20:7",
+            "Deuteronomy 17:16",
+            "Psalm 46:9",
+            "Zechariah 4:6"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And Joshua and all the men of war came upon them at the water of Maron suddenly; and they attacked them in the hill country.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the Lord delivered them into the power of Israel; and they smote them and pursued them to great Sidon, and to Maseron, and to the plains of Massoch eastward; and they destroyed them till there was not one of them left that survived.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Joshua did to them, as the Lord commanded him: he houghed their horses, and burned their chariots with fire.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And Joshua returned at that time, and took Asor and her king; now Asor in former time was the chief of these kingdoms.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And they slew with the sword all that breathed in it, and utterly destroyed them all, and there was no living thing left in it; and they burnt Asor with fire.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Joshua took all the cities of the kingdoms, and their kings, and slew them with the edge of the sword; and utterly slew them, as Moses the servant of the Lord commanded.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "But all the walled cities Israel burnt not; but Israel burnt Asor only.",
+      "highlights": [
+        {
+          "phrase": "But all the walled cities Israel burnt not; but Israel burnt Asor only.",
+          "category": "archaeology",
+          "confidence": "Locked Text",
+          "headline": "“Israel Burnt Hazor ONLY!” — Confirmed by Excavation at Tel Hazor!",
+          "hebrew": "רַק כָּל־הֶעָרִים הָעֹמְדוֹת עַל־תִּלָּם לֹא שְׂרָפָם יִשְׂרָאֵל זוּלָתִי אֶת־חָצוֹר לְבַדָּהּ שָׂרַף יְהוֹשֻׁעַ (“Yet none of the cities that stood on their mounds [tells] did Israel burn, except Hazor alone; that Joshua burned!”)",
+          "lxx_greek": "ἀλλὰ πάσας τὰς πόλεις τὰς κεχωματισμένας οὐκ ἐνέπρησεν Ισραηλ, πλὴν Ασωρ μόνην ἐνέπρησεν Ισραηλ (“But all the cities built on mounds Israel did not burn; only Asor [Hazor] alone did Israel burn.”)",
+          "emmaus_note": "LOOK AT THIS REMARKABLE ARCHAEOLOGICAL CORROBORATION! In the entire Book of Joshua, Scripture records Israel burning ONLY **THREE** cities (`Jericho 6:24`, `Ai 8:28`, and **`Hazor 11:11, 13`**) — deliberately leaving the other mound-cities (`tells`) intact so Israel could live in “cities which ye did not build” (`Deut 6:10; Josh 24:13`)! When archaeologists (**Yigael Yadin** and later **Amnon Ben-Tor**) excavated massive **Tel Hazor** (at 200 acres, truly “the head of all those kingdoms,” `v. 10`, attested in the Mari and Amarna tablets as *Hasura* with a royal dynasty named *Ibni/Jabin*!), they uncovered a ferocious **1-meter-thick Late Bronze conflagration ash layer** across the royal acropolis and pagan temples — with decapitated Canaanite idol statues smashed deliberately!",
+          "cross_refs": [
+            "Deuteronomy 6:10-11",
+            "Joshua 24:13",
+            "Judges 4:2",
+            "Joshua 6:24"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And the children of Israel took all its spoils to themselves; and they slew all the men with the edge of the sword, until he destroyed them; they left not one of them breathing.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "As the Lord commanded his servant Moses, even so Moses commanded Joshua; and so Joshua did, he transgressed no precept of all that Moses commanded him.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Joshua took all the hill country, and all the land of Nageb, and all the land of Gosom, and the plain country, and that toward the west, and the mountain of Israel and the low country by the mountain;",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "from the mountain of Chelcha, and that which goes up to Seir, and as far as Balagad, and the plains of Libanus, under mount Aermon; and he took all their kings, and destroyed, and slew them.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And for many days Joshua waged war with these kings.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And there was no city which Israel took not; they took all in war.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For it was of the Lord to harden their hearts to go forth to war against Israel, that they might be utterly destroyed, that mercy should not be granted to them, but that they should be utterly destroyed, as the Lord said to Moses.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "For it was of the Lord to harden their hearts to go forth to war against Israel",
+          "note": "Exact parallel to Pharaoh (`Exod 9:16; Rom 9:17–18`): after 400 years of divine patience (`Gen 15:16`) and the open door of mercy Rahab and Gibeon took (`Josh 2; 9`), unrepentant Canaanite monarchs were judicially handed over to their own stubbornness so judgment would fall decisively."
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And Joshua came at that time, and utterly destroyed the Enakim out of the hill country, from Chebron and from Dabir, and from Anaboth, and from all the race of Israel, and from all the mountain of Juda with their cities; and Joshua utterly destroyed them.",
+      "highlights": [
+        {
+          "phrase": "And Joshua came at that time, and utterly destroyed the Enakim out of the hill country, from Chebron and from Dabir",
+          "category": "cosmology",
+          "confidence": "Locked Text",
+          "headline": "Conquering the Anakim Giants — Leaving the Exact Remnant in Gath (`Goliath`, `1 Sam 17`)!",
+          "hebrew": "וַיָּבֹא יְהוֹשֻׁעַ בָּעֵת הַהִיא וַיַּכְרֵת אֶת־הָעֲנָקִים מִן־הָהָר מִן־חֶבְרוֹן מִן־דְּבִר… לֹא־נוֹתַר עֲנָקִים בְּאֶרֶץ בְּנֵי יִשְׂרָאֵל רַק בְּעַזָּה בְּגַת וּבְאַשְׁדּוֹד נִשְׁאָרוּ (“And Joshua came at that time and cut off the Anakim from the hill country, from Hebron, from Debir… None of the Anakim were left in the land of the people of Israel; ONLY in Gaza, in Gath, and in Ashdod did some remain!”)",
+          "lxx_greek": "καὶ ἦλθεν Ἰησοῦς ἐν τῷ καιρῷ ἐκείνῳ καὶ ἐξωλέθρευσεν τοὺς Ενακιμ ἐκ τῆς ὀρεινῆς, ἐκ Χεβρων καὶ ἐκ Δαβιρ… πλὴν ἐν Γάζῃ καὶ ἐν Γεθ καὶ ἐν Ασεδωδ κατελείφθη (“And Joshua came at that time and utterly destroyed the Enakim from the hill country, from Hebron and Debir… only in Gaza and in Gath and in Ashdod were any left.”)",
+          "emmaus_note": "WHAT A HUGE BIBLICAL CONTINUITY LINK! Forty years earlier at Kadesh-Barnea, the ten cowardly spies panicked specifically because of the **Anakim giants** (`Num 13:33`, *“the sons of Anak, which come of the Nephilim!”*) in Hebron! Here Joshua (`Yeshua`) cuts off the Anakim from the entire Judean hill country (`v. 21`) — EXCEPT **`v. 22`** quietly records that surviving giant clans escaped west to the Philistine coast in **Gaza, Gath, and Ashdod (`Aseldo`)**! Four hundred years later, out of **`GATH`** marches **`Goliath of Gath`** (`1 Sam 17:4`) and his four giant relatives (`2 Sam 21:16–22`) — proving the unified historical fabric of Scripture from `Genesis 6` through `2 Samuel 21`!",
+          "cross_refs": [
+            "Numbers 13:33",
+            "1 Samuel 17:4",
+            "2 Samuel 21:16-22",
+            "Joshua 14:12-15"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "There was not [any one] left of the Enakim by the children of Israel, only there was left of them in Gaza, and in Gath, and in Aseldo.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "only there was left of them in Gaza, and in Gath, and in Aseldo.",
+          "note": "Direct historical foreshadowing of **`Goliath of Gath`** (`1 Sam 17:4`) and the Rephaim giants slain by David and his mighty men (`2 Sam 21:18–22`)!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And Joshua took all the land, as the Lord commanded Moses; and Joshua gave them for an inheritance to Israel by division according to their tribes; and the land ceased from war.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 11,
+  "exhibits": [
+    {
+      "title": "Hazor’s Ash Layer (`v. 13`) & the Surviving Giants of Gath (`v. 22`)",
+      "body": "`Joshua 11` closes the conquest narratives with two stunning historical signatures: **(1)** Tel Hazor’s real archaeological destruction layer matching `v. 13` (*“Israel burnt Hazor ONLY”*), and **(2)** `vv. 21–22` tracing the exact surviving Anakim giant clans from Hebron straight to **Gaza, Gath, and Ashdod** — setting the stage four centuries in advance for shepherd David’s showdown with Goliath of Gath (`1 Sam 17`)!"
+    }
+  ]
+}
