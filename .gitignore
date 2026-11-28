@@ -16,6 +16,7 @@ tools/lexicons/
 tools/gad_ms/
 tools/web_cache/
 tools/kjv_cache/
+tools/versification_src/
 tools/_*
 tools/bg_backup.py
 tools/compare_bg_backup.py

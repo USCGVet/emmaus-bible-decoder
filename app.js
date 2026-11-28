@@ -1225,7 +1225,28 @@
 
   const INLINE_VERSE_REF_REGEX = buildInlineVerseRefRegex();
 
-  function resolveInlineVerseMatch(rawBookStr, num1Str, num2Str, num3Str) {
+  /**
+   * Map a written OT reference onto the codex verse it actually points at. The codex mixes English (KJV)
+   * and Brenton LXX numbering per chapter, so e.g. “Micah 5:2” lives at micah_5 verse 1 (LXX 5:1).
+   * See versification.js. `before` / `after` are the plain-text surroundings of the reference
+   * (used to honour an “LXX …” prefix or a bracketed alternate such as “[MT 16:10]”).
+   */
+  function mapToCodexVerse(canonicalBook, chapter, startVerse, endVerse, ctx = {}) {
+    const slug = canonicalBook.toLowerCase().replace(/\s+/g, '_');
+    const V = window.EmmausVersification;
+    if (!V || !V.hasBook(slug)) return null;
+    return V.resolve({
+      slug,
+      book: canonicalBook,
+      chapter,
+      startVerse,
+      endVerse,
+      before: ctx.before || '',
+      after: ctx.after || ''
+    });
+  }
+
+  function resolveInlineVerseMatch(rawBookStr, num1Str, num2Str, num3Str, ctx = {}) {
     const cleanBk = String(rawBookStr || '').trim().toLowerCase().replace(/\./g, '').replace(/\s+/g, ' ');
     const n1 = parseInt(num1Str, 10);
     const n2 = num2Str ? parseInt(num2Str, 10) : null;
@@ -1271,11 +1292,20 @@
 
     if (chapter < 1 || chapter > meta.chapters || startVerse < 1) return null;
     const slug = canonicalBook.toLowerCase().replace(/\s+/g, '_');
-    const chapterId = `${slug}_${chapter}`;
-    const label =
+    let label =
       endVerse > startVerse
         ? `${canonicalBook} ${chapter}:${startVerse}–${endVerse}`
         : `${canonicalBook} ${chapter}:${startVerse}`;
+    let note = '';
+    const mapped = meta.testament === 'OT' ? mapToCodexVerse(canonicalBook, chapter, startVerse, endVerse, ctx) : null;
+    if (mapped) {
+      chapter = mapped.chapter;
+      startVerse = mapped.startVerse;
+      endVerse = mapped.endVerse;
+      label = mapped.label;
+      if (mapped.notInLxx) note = 'This verse has no exact counterpart in Brenton’s LXX; the closest codex verse is shown.';
+    }
+    const chapterId = `${slug}_${chapter}`;
     return {
       canonicalBook,
       chapterId,
@@ -1283,8 +1313,36 @@
       startVerse,
       endVerse,
       isST: meta.testament === 'ST',
-      label
+      label,
+      note
     };
+  }
+
+  function decodeBasicEntities(str = '') {
+    return String(str)
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/&amp;/g, '&');
+  }
+
+  /** Plain text of the HTML parts before index i (up to `max` chars, closest last) */
+  function textBeforePart(parts, i, max = 24) {
+    let out = '';
+    for (let j = i - 1; j >= 0 && out.length < max; j--) {
+      if (parts[j] && !parts[j].startsWith('<')) out = decodeBasicEntities(parts[j]) + out;
+    }
+    return out.slice(-max);
+  }
+
+  /** Plain text of the HTML parts after index i (up to `max` chars) */
+  function textAfterPart(parts, i, max = 64) {
+    let out = '';
+    for (let j = i + 1; j < parts.length && out.length < max; j++) {
+      if (parts[j] && !parts[j].startsWith('<')) out += decodeBasicEntities(parts[j]);
+    }
+    return out.slice(0, max);
   }
 
   function linkifyVerseRefsInHtml(html = '') {
@@ -1300,15 +1358,23 @@
         continue;
       }
       if (insideAnchor > 0) continue;
-      parts[i] = part.replace(INLINE_VERSE_REF_REGEX, (fullMatch, bk, n1, n2, n3) => {
-        const resolved = resolveInlineVerseMatch(bk, n1, n2, n3);
+      let beforeParts = null;
+      let afterParts = null;
+      parts[i] = part.replace(INLINE_VERSE_REF_REGEX, (fullMatch, bk, n1, n2, n3, offset) => {
+        // Plain-text surroundings (across <code>/<strong> tags) let the resolver honour “LXX …” and “[MT x:y]”
+        if (beforeParts === null) beforeParts = textBeforePart(parts, i);
+        if (afterParts === null) afterParts = textAfterPart(parts, i);
+        const before = (beforeParts + decodeBasicEntities(part.slice(0, offset))).slice(-24);
+        const after = (decodeBasicEntities(part.slice(offset + fullMatch.length)) + afterParts).slice(0, 64);
+        const resolved = resolveInlineVerseMatch(bk, n1, n2, n3, { before, after });
         if (!resolved) return fullMatch;
         const cls = resolved.isST ? 'inline-verse-ref is-st-ref' : 'inline-verse-ref';
+        const noteAttr = resolved.note ? ` data-ref-note="${escapeHtml(resolved.note)}"` : '';
         return `<a href="#${escapeHtml(resolved.chapterId)}:${resolved.startVerse}" class="${cls}" data-ref-chapter="${escapeHtml(
           resolved.chapterId
         )}" data-ref-start="${resolved.startVerse}" data-ref-end="${resolved.endVerse}" data-ref-label="${escapeHtml(
           resolved.label
-        )}">${fullMatch}</a>`;
+        )}"${noteAttr}>${fullMatch}</a>`;
       });
     }
     return parts.join('');
@@ -1387,7 +1453,10 @@
       };
     }
 
-    const m = clean.match(/^((?:[1-4]\s+)?[A-Za-z]+\.?(?:\s+[A-Za-z]+\.?){0,3})\s+(\d+)(?::(\d+))?(?:\s*[-\u2013\u2014]\s*(\d+))?/);
+    // \u201cLXX Psalm 117:22\u201d / \u201cBrenton LXX Jer 35:3\u201d \u2192 LXX numbering hint for the versification resolver
+    const lxxPrefix = clean.match(/^(?:Brenton\s+)?(?:LXX|Brenton)\s+/);
+    const body = lxxPrefix ? clean.slice(lxxPrefix[0].length) : clean;
+    const m = body.match(/^((?:[1-4]\s+)?[A-Za-z]+\.?(?:\s+[A-Za-z]+\.?){0,3})\s+(\d+)(?::(\d+))?(?:\s*[-\u2013\u2014]\s*(\d+))?/);
     if (!m) return null;
     const rawBook = m[1].trim().toLowerCase().replace(/\./g, '');
     const canonicalBook = BOOK_ALIASES[rawBook] || m[1].trim();
@@ -1402,9 +1471,40 @@
     }
     if (endVerse < verse) endVerse = verse;
     const slug = canonicalBook.toLowerCase().replace(/\s+/g, '_');
-    const chapterId = `${slug}_${chapter}`;
     const lookupKey = `${canonicalBook} ${chapter}:${verse}`;
-    return { canonicalBook, slug, chapter, verse, endVerse, chapterId, lookupKey, raw: String(raw).trim() };
+    let label = endVerse > verse ? `${canonicalBook} ${chapter}:${verse}\u2013${endVerse}` : `${canonicalBook} ${chapter}:${verse}`;
+    // chapter / verse / endVerse stay as written; codex* fields are where the verse really lives in the codex
+    let codexChapter = chapter;
+    let codexVerse = verse;
+    let codexEndVerse = endVerse;
+    if (BOOK_META_BY_NAME[canonicalBook]?.testament === 'OT' && m[3]) {
+      const rawStr = String(raw);
+      const refEnd = rawStr.indexOf(m[0]) >= 0 ? rawStr.indexOf(m[0]) + m[0].length : -1;
+      const mapped = mapToCodexVerse(canonicalBook, chapter, verse, endVerse, {
+        before: lxxPrefix ? lxxPrefix[0] : '',
+        after: refEnd >= 0 ? rawStr.slice(refEnd, refEnd + 64) : ''
+      });
+      if (mapped) {
+        codexChapter = mapped.chapter;
+        codexVerse = mapped.startVerse;
+        codexEndVerse = mapped.endVerse;
+        label = mapped.label;
+      }
+    }
+    const chapterId = `${slug}_${codexChapter}`;
+    return {
+      canonicalBook,
+      slug,
+      chapter,
+      verse,
+      endVerse,
+      chapterId,
+      codexVerse,
+      codexEndVerse,
+      label,
+      lookupKey,
+      raw: String(raw).trim()
+    };
   }
 
   function hasChapterInCodex(chapterId) {
@@ -1431,9 +1531,7 @@
           .filter(Boolean)
           .join(' ');
         const arrow = inCodex ? '↗' : isActivePeek ? '▾' : '▸';
-        const tip = inCodex
-          ? `Jump to ${parsed.canonicalBook} ${parsed.chapter}:${parsed.verse} in Decoder`
-          : `Peek ${parsed.canonicalBook} ${parsed.chapter}:${parsed.verse}`;
+        const tip = inCodex ? `Jump to ${parsed.label} in Decoder` : `Peek ${parsed.label}`;
         return `<button class="${cls}" data-ref-jump="${escapeHtml(ref)}" title="${escapeHtml(tip)}"><span>${escapeHtml(ref)}</span><span class="chip-arrow" aria-hidden="true">${arrow}</span></button>`;
       })
       .join('');
@@ -2004,7 +2102,7 @@
     const parsedRef = parseVerseReference(q);
     if (parsedRef) {
       const direct = getManifestById(parsedRef.chapterId);
-      if (direct) return { entry: direct, verseNum: q.includes(':') ? parsedRef.verse : null };
+      if (direct) return { entry: direct, verseNum: q.includes(':') ? parsedRef.codexVerse : null };
     }
     const m = q.match(/^([1-4]?\s*[a-zA-Z]+(?:\s+[a-zA-Z]+){0,3})\s+(\d+)(?::(\d+))?$/);
     if (!m) return null;
@@ -4536,7 +4634,7 @@
     return lines + moreHtml;
   }
 
-  async function showVerseRefPopover(anchorEl, { chapterId, startVerse = 1, endVerse = 1, label = '' }) {
+  async function showVerseRefPopover(anchorEl, { chapterId, startVerse = 1, endVerse = 1, label = '', note = '' }) {
     if (!dom.vrefPopover || !chapterId) return;
     if (state.vrefHideTimer) {
       clearTimeout(state.vrefHideTimer);
@@ -4579,11 +4677,12 @@
       dom.vrefPopGoBtn.textContent = `Open ${displayLabel} →`;
     }
 
+    const noteHtml = note ? `<p class="vref-pop-more">${escapeHtml(note)}</p>` : '';
     const cached = state.cache[chapterId] || EMBEDDED_CHAPTERS[chapterId];
     if (cached) {
-      dom.vrefPopScroll.innerHTML = renderVerseRefPopoverBody(cached, vStart, vEnd);
+      dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverBody(cached, vStart, vEnd);
     } else {
-      dom.vrefPopScroll.innerHTML = '<p class="vref-pop-line" style="color:#aba496;">Loading verse…</p>';
+      dom.vrefPopScroll.innerHTML = noteHtml + '<p class="vref-pop-line" style="color:#aba496;">Loading verse…</p>';
     }
 
     if (!alreadySame) dom.vrefPopScroll.scrollTop = 0;
@@ -4594,7 +4693,7 @@
     if (!cached) {
       const fetched = await fetchChapterDataForPreview(chapterId);
       if (state.activeVerseRefKey !== refKey) return;
-      dom.vrefPopScroll.innerHTML = renderVerseRefPopoverBody(fetched, vStart, vEnd);
+      dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverBody(fetched, vStart, vEnd);
       positionVerseRefPopover(anchorEl);
     }
   }
@@ -5031,7 +5130,8 @@
           chapterId: inlineRef.dataset.refChapter,
           startVerse: parseInt(inlineRef.dataset.refStart, 10) || 1,
           endVerse: parseInt(inlineRef.dataset.refEnd, 10) || 1,
-          label: inlineRef.dataset.refLabel || inlineRef.textContent.trim()
+          label: inlineRef.dataset.refLabel || inlineRef.textContent.trim(),
+          note: inlineRef.dataset.refNote || ''
         });
         return;
       }
@@ -5039,16 +5139,11 @@
       if (chipRef) {
         const parsed = parseVerseReference(chipRef.dataset.refJump);
         if (parsed && hasChapterInCodex(parsed.chapterId)) {
-          const vEnd = parsed.endVerse || parsed.verse;
-          const lbl =
-            vEnd > parsed.verse
-              ? `${parsed.canonicalBook} ${parsed.chapter}:${parsed.verse}–${vEnd}`
-              : `${parsed.canonicalBook} ${parsed.chapter}:${parsed.verse}`;
           showVerseRefPopover(chipRef, {
             chapterId: parsed.chapterId,
-            startVerse: parsed.verse,
-            endVerse: vEnd,
-            label: lbl
+            startVerse: parsed.codexVerse,
+            endVerse: parsed.codexEndVerse || parsed.codexVerse,
+            label: parsed.label
           });
         }
       }
@@ -5158,7 +5253,7 @@
         if (parsed && hasChapterInCodex(parsed.chapterId)) {
           navigateToVerseBookmark({
             chapterId: parsed.chapterId,
-            verseNum: parsed.verse,
+            verseNum: parsed.codexVerse,
             pushHistory: true
           });
         } else {

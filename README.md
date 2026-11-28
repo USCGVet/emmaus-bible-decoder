@@ -33,3 +33,15 @@ python -m http.server 8765 --bind 127.0.0.1
 ```
 
 Open `http://127.0.0.1:8765/` (or validate all chapter JSON files and mandatory English glosses with `python tools/chapter_tool.py validate`).
+
+### Verse references & LXX numbering
+OT chapter files mix numbering systems (Psalms, Malachi and Jeremiah follow English/KJV numbers; Micah 5, Isaiah 9, Hosea, Joel, Genesis 32, Numbers 16–17, Daniel 3 … follow Brenton’s LXX numbers). Every inline reference and chip is resolved through `versification.js`, so the hover/jump opens the verse the point is actually made from (e.g. `Micah 5:2` → codex Micah 5 v. 1, shown as “Micah 5:2 (LXX 5:1)”).
+
+Writing convention for notes:
+- `Micah 5:2` — plain refs use **English (KJV) numbering**.
+- `LXX Psalm 117:22` — an `LXX` (or `Brenton`) prefix means **LXX numbering**.
+- `Psalm 15:10 [MT 16:10]`, `Micah 5:2 (LXX 5:1)`, `Exod 22:17 MT / KJV 22:18` — a bracketed or labelled alternate is honoured automatically.
+
+Tools:
+- `python tools/build_versification.py` — rebuilds the verse map in `versification.js` (run after adding or re-numbering OT chapters; downloads public-domain Brenton/KJV texts into `tools/versification_src/` once).
+- `node tools/audit_verse_refs.js` — audits every reference exactly as the app links it and lists `LXX`-prefixed refs worth a second look.
