@@ -1,0 +1,218 @@
+{
+  "book": "Psalm",
+  "chapter": 77,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Sleepless Questions Answered by Red Sea Footprints (`vv. 1–20` = `LXX 76:2–21`) — **Six Midnight Questions About God’s Mercy (`vv. 7–9` ← `Rom 11:1–2`)**, **Pivoting From My Grief to God’s Mighty Wonders (`vv. 11–13`)**, **Redeeming the Sons of Jacob AND Joseph (`v. 15` — Joseph Charter!)**, and **SEA-WALKER FOOTPRINTS: “Thy Way Was in the Sea & Thy Footsteps Were Not Known!” (`vv. 16–20` ← `Job 9:8; Mark 6:48; John 6:19`)**!",
+  "anchors": [
+    "typology_clock",
+    "joseph_charter"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "I cried to the Lord with my voice, yea, my voice [was addressed] to God; and he gave heed to me.",
+      "highlights": [],
+      "lxx_verse": 2
+    },
+    {
+      "verse": 2,
+      "text": "In the day of mine affliction I earnestly sought the Lord; [even] with my hands by night before him, and I was not deceived; my soul refused to be comforted.",
+      "highlights": [],
+      "lxx_verse": 3
+    },
+    {
+      "verse": 3,
+      "text": "I remembered God, and rejoiced; I poured out my complaint, and my soul fainted. Pause.",
+      "highlights": [],
+      "lxx_verse": 4
+    },
+    {
+      "verse": 4,
+      "text": "All mine enemies set a watch [against me]: I was troubled, and spoke not.",
+      "highlights": [],
+      "lxx_verse": 5
+    },
+    {
+      "verse": 5,
+      "text": "I considered the days of old, and remembered ancient years.",
+      "highlights": [],
+      "lxx_verse": 6
+    },
+    {
+      "verse": 6,
+      "text": "And I meditated; I communed with my heart by night, and diligently searched my spirit, [saying],",
+      "highlights": [],
+      "lxx_verse": 7
+    },
+    {
+      "verse": 7,
+      "text": "Will the Lord cast off for ever? and will he be well pleased no more?",
+      "highlights": [
+        {
+          "phrase": "Will the Lord cast off for ever? and will he be well pleased no more?",
+          "type": "typology_clock",
+          "preview": "SIX RAW MIDNIGHT QUESTIONS — ANSWERED BY COVENANT MEMORY (`vv. 7–10` = `LXX 76:8–11` ← `LAMENTATIONS 3:31–32; ROMANS 11:1–2; 2 CORINTHIANS 4:8–9`)! → Lying awake unable to sleep (`v. 4`), Asaph dares to voice the six darkest fears any suffering saint has ever felt: *Has the Lord rejected forever? Has His `chesed` dried up permanently? Has His promise failed? Has God forgotten to be gracious?* Scripture preserves these raw questions so every hurting believer knows **honest wrestling is NOT apostasy** — and **`Lamentations 3:31`** & **`Romans 11:1–2`** shout the eternal **NO!** back across the centuries!",
+          "hebrew": "הַלְעוֹלָמִים יִזְנַח אֲדֹנָי וְלֹא־יֹסִיף לִרְצוֹת עוֹד [Ps 77:7] (“Will the Lord spurn/cast off forever, and never again be favorable?”)",
+          "lxx_greek": "μὴ εἰς τοὺς αἰῶνας ἀπώσεται κύριος καὶ οὐ προσθήσει τοῦ εὐδοκῆσαι ἔτι; [LXX 76:8] (“Will the Lord cast off forever, and will He not add to be well pleased anymore?”)",
+          "nt_key": "Romans 11:1–2; 2 Corinthians 4:8–9; Hebrews 13:5",
+          "note": "**The Hinge (`v. 11`):** Asaph stops analyzing his own mood and deliberately declares **`“I WILL REMEMBER (`אֶזְכֹּר`) the deeds of YHWH!”`**",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa77_midnight_sea_footprints"
+        }
+      ],
+      "lxx_verse": 8
+    },
+    {
+      "verse": 8,
+      "text": "Will he cut off his mercy for ever, even for ever and ever?",
+      "highlights": [],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 9,
+      "text": "Will God forget to pity? or will he shut up his compassions in his wrath? Pause.",
+      "highlights": [],
+      "lxx_verse": 10
+    },
+    {
+      "verse": 10,
+      "text": "And I said, Now I have begun; this is the change of the right hand of the Most High.",
+      "highlights": [],
+      "lxx_verse": 11
+    },
+    {
+      "verse": 11,
+      "text": "I remembered the works of the Lord; for I will remember thy wonders from the beginning.",
+      "highlights": [],
+      "lxx_verse": 12
+    },
+    {
+      "verse": 12,
+      "text": "And I will meditate on all thy works, and will consider thy doings.",
+      "highlights": [],
+      "lxx_verse": 13
+    },
+    {
+      "verse": 13,
+      "text": "O God, thy way is in the sanctuary; who is a great God as our God?",
+      "highlights": [],
+      "lxx_verse": 14
+    },
+    {
+      "verse": 14,
+      "text": "Thou art the God that doest wonders; thou hast made known thy power among the nations.",
+      "highlights": [],
+      "lxx_verse": 15
+    },
+    {
+      "verse": 15,
+      "text": "Thou hast with thine arm redeemed thy people, the sons of Jacob and Joseph. Pause.",
+      "highlights": [
+        {
+          "phrase": "Thou hast with thine arm redeemed thy people, the sons of Jacob and Joseph.",
+          "type": "joseph_charter",
+          "preview": "REDEEMING THE SONS OF JACOB & JOSEPH — ALL TWELVE TRIBES UNITED (`vv. 13–15` = `LXX 76:14–16` ← `GENESIS 48:15–16; EZEKIEL 37:16–19; ROMANS 11:26`)! → Right after declaring **`“Thy way, O God, is in holiness / the sanctuary”` (`v. 13`)**, Asaph names God’s redeemed covenant family with unmistakable **Joseph Charter** warmth: **`“the sons of JACOB and JOSEPH (`υἱοὺς Ιακωβ καὶ Ιωσηφ`)!”`** — refusing to split Israel’s two sticks (`Ezek 37:16–19`) and celebrating the mighty **`Arm of YHWH`** (`Isa 53:1` — Messiah Himself!) who redeems the whole family!",
+          "hebrew": "גָּאַלְתָּ בִּזְרוֹעַ עַמֶּךָ בְּנֵי־יַעֲקֹב וְיוֹסֵף סֶלָה [Ps 77:15] (“You with Your arm redeemed [ga’alta — Goel!] Your people, the children of Jacob and Joseph! Selah”)",
+          "lxx_greek": "ἐλυτρώσω ἐν τῷ βραχίονί σου τὸν λαόν σου, τοὺς υἱοὺς Ιακωβ καὶ Ιωσηφ [LXX 76:16] (“You redeemed with Your arm Your people, the sons of Jacob and Joseph”)",
+          "nt_key": "Luke 1:51, 68; Romans 11:26",
+          "note": "**Uniqueness:** Only here (`Ps 77:15`) does the Psalter pair **`Jacob and Joseph`** side by side as the collective title for ALL Israel!",
+          "confidence": "locked",
+          "anchor": "joseph_charter",
+          "exhibit_id": "psa77_midnight_sea_footprints"
+        }
+      ],
+      "lxx_verse": 16
+    },
+    {
+      "verse": 16,
+      "text": "The waters saw thee, O God, the waters saw thee, and feared; and the depths were troubled.",
+      "highlights": [],
+      "lxx_verse": 17
+    },
+    {
+      "verse": 17,
+      "text": "[There was] an abundant sound of waters: the clouds uttered a voice; for thine arrows went abroad.",
+      "highlights": [],
+      "lxx_verse": 18
+    },
+    {
+      "verse": 18,
+      "text": "The voice of thy thunder was abroad, and around thy lightnings appeared to the world; the earth trembled and quaked.",
+      "highlights": [],
+      "lxx_verse": 19
+    },
+    {
+      "verse": 19,
+      "text": "Thy way is in the sea, and thy paths in many waters, and thy footsteps cannot be known.",
+      "highlights": [
+        {
+          "phrase": "Thy way is in the sea, and thy paths in many waters, and thy footsteps cannot be known.",
+          "type": "typology_clock",
+          "preview": "GOD’S UNSEEN FOOTSTEPS ACROSS THE SEA — SEA-WALKER DEITY LOCK (`vv. 16–20` = `LXX 76:17–21` ← `EXODUS 14:21–22; JOB 9:8; MARK 6:48–50; JOHN 6:19; ROMANS 11:33`)! → Recalling the Red Sea parting in thunder and lightning (`vv. 16–18`), Asaph reaches a breathtaking mystery of providence: **`“Thy way was IN THE SEA, and Thy paths in great waters, AND THY FOOTSTEPS WERE NOT KNOWN (`τὰ ἴχνη σου οὐ γνωσθήσονται`)!”`** Two rich layers shine here: **(1) Providence:** God often leads His flock straight through impossible waters (`v. 20`) leaving NO visible footprints in advance so we learn to trust the **Shepherd’s hand** rather than our map (`Rom 11:33`); **(2) Christological Lock:** Paired with your **`Job 9:8` Sea-Walker Lock**, when **Jesus walked across the stormy Sea of Galilee (`Mark 6:48; John 6:19`)**, He literally placed His incarnate footsteps right onto the waters of **`Psalm 77:19`**!",
+          "hebrew": "בַּיָּם דַּרְכֶּךָ וּשְׁבִילְךָ בְּמַיִם רַבִּים וְעִקְּבוֹתֶיךָ לֹא נֹדָעוּ [Ps 77:19] (“Your way was through the sea, Your path through the great waters; yet Your footprints were unseen”)",
+          "lxx_greek": "ἐν τῇ θαλάσσῃ ἡ ὁδός σου, καὶ αἱ τρίβοι σου ἐν ὕδασι πολλοῖς, καὶ τὰ ἴχνη σου οὐ γνωσθήσονται [LXX 76:20] (“In the sea is Your way, and Your paths in many waters, and Your footsteps shall not be known”)",
+          "nt_key": "Mark 6:48–50; John 6:19; Romans 11:33",
+          "note": "**Gentle Shepherd Ending (`v. 20`):** After cosmic thunder and lightning (`vv. 16–19`), the psalm closes with quiet tenderness: **`“You led Your people LIKE A FLOCK by the hand of Moses and Aaron!”`**",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa77_midnight_sea_footprints"
+        }
+      ],
+      "lxx_verse": 20
+    },
+    {
+      "verse": 20,
+      "text": "Thou didst guide thy people as sheep by the hand of Moses and Aaron.",
+      "highlights": [],
+      "lxx_verse": 21,
+      "glosses": [
+        {
+          "phrase": "Thou didst guide thy people as sheep by the hand of Moses and Aaron.",
+          "greek": "ὡδήγησας ὡς πρόβατα τὸν λαόν σου ἐν χειρὶ Μωυσῆ καὶ Ααρων",
+          "tag": "Good Shepherd Through the Sea (`John 10:11; Heb 13:20`)",
+          "tip": "Notice Psalm 77 stops abruptly right here — no neat return to Asaph’s personal problem, because remembering the Shepherd who led Israel through the Red Sea ALREADY healed his heart!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 76,
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 77 (`LXX 76:2–21` = `MT 77:1–20`, offset `+1`)**, where `LXX 76:1` holds the superscription (*“For the end, for Idithun [Jeduthun], a Psalm of Asaph”*). Watch how **`v. 10`** pivots the entire psalm cleanly in half: `vv. 1–9` spiral inward with *“I / me / my”* (`17×`!) inside sleepless anxiety, until `vv. 11–20` shift completely outward to **`“YOU / YOUR wonders / YOUR arm / YOUR footsteps in the sea!”`**!",
+  "exhibits": [
+    {
+      "id": "psa77_midnight_sea_footprints",
+      "type": "table",
+      "title": "Psalm 77 — From Sleepless Anguish to God’s Unseen Footprints in the Sea",
+      "subtitle": "How remembering the Exodus heals midnight doubt and points straight to the Sea-Walking Christ.",
+      "verses": [
+        7,
+        15,
+        19,
+        20
+      ],
+      "columns": [
+        "Verse",
+        "Psalm 77 Witness",
+        "Canonical & NT Bridge"
+      ],
+      "rows": [
+        [
+          "`vv. 1–10`",
+          "Six midnight questions: *Will the Lord cast off forever?* → *I will remember!*",
+          "`Lam 3:31–32`; **`Rom 11:1–2`**"
+        ],
+        [
+          "`vv. 13–15`",
+          "Way in holiness; arm redeeming **`sons of Jacob & Joseph`**",
+          "`Ezek 37:16–19`; `Luke 1:51, 68`"
+        ],
+        [
+          "**`vv. 16–20`**",
+          "**Way in the sea, unseen footprints (`Job 9:8`), leading His flock like sheep**",
+          "**`Mark 6:48–50`**; **`John 6:19`**; `Rom 11:33`"
+        ]
+      ]
+    }
+  ]
+}

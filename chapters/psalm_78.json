@@ -1,0 +1,478 @@
+{
+  "book": "Psalm",
+  "chapter": 78,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Jesus Teaching in Parables (`v. 2` — Personal Note: `Matt 13:35`!), Angels’ Bread (`vv. 24–25` → `John 6:31`), Patient Compassion (`v. 38`) & Shepherd-King David (`vv. 68–72`) — **Personal Study Anchor (`v. 2` — `MATTHEW 13:35`!): “I Will Open My Mouth in Parables & Utter Secrets From the Beginning!”**, **Bread of Heaven / Angels’ Food (`vv. 24–25` ← `John 6:31–35`)**, **Compassionate Forgiveness Remembering We Are Fleeting Flesh (`vv. 38–39` — Linked in Your `Ps 44:20` Note!)**, **Destroying Angels in Egypt (`v. 49`)**, and **From Fallen Shiloh to Chosen Zion & Shepherd David (`vv. 60, 67–72` ← `John 10:11`)**!",
+  "anchors": [
+    "personal_note",
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[A Psalm] of instruction for Asaph. Give heed, O my people, to my law: incline your ear to the words of my mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "I will open my mouth in parables: I will utter dark sayings [which have been] from the beginning.",
+      "highlights": [
+        {
+          "phrase": "I will open my mouth in parables: I will utter dark sayings [which have been] from the beginning.",
+          "type": "personal_note",
+          "preview": "QUOTED DIRECTLY IN `MATTHEW 13:35` — WHY JESUS SPOKE IN PARABLES! (`vv. 1–4` = `LXX 77:1–4` — PERSONAL NOTE! ← `MATTHEW 13:34–35; 1 CORINTHIANS 2:7; EPHESIANS 3:9`)! → **Your personal study note on `Psalm 78:2` locks straight onto `Matthew 13:35`!** Notice Matthew explicitly titles Asaph **`“the prophet”`** (`2 Chr 29:30` calls him *“Asaph the seer”*!) and quotes LXX **`ἀνοίξω ἐν παραβολαῖς τὸ στόμα μου` (*“I will open My mouth in parables”*)** word-for-word, translating Hebrew **`מִנִּי־קֶדֶם` (*from of old*)** as **`“kept secret from the foundation of the world”`**! Just as Asaph retold Israel’s past as a living **parable (`mashal`)** to warn the coming generation (`vv. 4–7`), **Jesus unlocked hidden Kingdom mysteries (`Matt 13:11`) in parables so humble ears would hear while proud hearts remained veiled!**",
+          "hebrew": "אֶפְתְּחָה בְמָשָׁל פִּי אַבִּיעָה חִידוֹת מִנִּי־קֶדֶם [Ps 78:2] (“I will open my mouth in a parable [mashal]; I will utter dark sayings/riddles from of old”)",
+          "lxx_greek": "ἀνοίξω ἐν παραβολαῖς τὸ στόμα μου, φθέγξομαι προβλήματα ἀπ᾽ ἀρχῆς [LXX 77:2 — quoted in Matt 13:35!] (“I will open my mouth in parables; I will utter riddles/problems from the beginning”)",
+          "nt_key": "Matthew 13:34–35; 1 Corinthians 2:7; Ephesians 3:9",
+          "note": "**Personal Note Honored (`v. 2`):** Notice **`vv. 4–7`** right below give the sacred generational mandate: never hide God’s wonders from our children — tell the generation yet unborn!",
+          "confidence": "locked",
+          "anchor": "personal_note",
+          "exhibit_id": "psa78_parables_manna_shepherd"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "All which we have heard and known, and our fathers have declared to us.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "They were not hid from their children to a second generation; [the fathers] declaring the praises of the Lord, and his mighty acts, and his wonders which he wrought.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And he raised up a testimony in Jacob, and appointed a law in Israel, which he commanded our fathers, to make it known to their children:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "that another generation might know, even the sons which should be born; and they should arise and declare them to their children.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "That they might set their hope on God, and not forget the works of God, but diligently seek his commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "That they should not be as their fathers, a perverse and provoking generation; a generation which set not its heart aright, and its spirit was not steadfast with God.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "The children of Ephraim, bending and shooting [with] the bow, turned [back] in the day of battle.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "They kept not the covenant of God, and would not walk in his law.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And they forgot his benefits, and his miracles which he [had] shewed them;",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "the miracles which he wrought before their fathers, in the land of Egypt, in the plain of Tanes.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "He clave the sea, and led them through: he made the waters to stand as [in] a bottle.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And he guided them with a cloud by day, and all the night with a light of fire.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "He clave a rock in the wilderness, and made them drink as in a great deep.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And he brought water out of the rock, and caused waters to flow down as rivers.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And they sinned yet more against him; they provoked the Most High in the wilderness.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And they tempted God in their hearts, in asking meat for [the desire of] their souls.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "They spoke also against God, and said, Will God be able to prepare a table in the wilderness?",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Forasmuch as he smote the rock, and the waters flowed, and the torrents ran abundantly; will he be able also to give bread, or prepare a table for his people?",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Therefore the Lord heard, and was provoked: and fire was kindled in Jacob, and wrath went up against Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Because they believed not in God, and trusted not in his salvation.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Yet he commanded the clouds from above, and opened the doors of heaven,",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "and rained upon them manna to eat, and gave them the bread of heaven.",
+      "highlights": [
+        {
+          "phrase": "and rained upon them manna to eat, and gave them the bread of heaven.",
+          "type": "lxx_bridge",
+          "preview": "BREAD OF HEAVEN & ANGELS’ BREAD — `JOHN 6:31–35` & `WISDOM 16:20`! (`vv. 23–25` = `LXX 77:23–25` ← `EXODUS 16:4; WISDOM 16:20; JOHN 6:31–35, 51; 1 CORINTHIANS 10:3`)! → When Israel sneered *“Can God furnish a table in the wilderness?”* (`v. 19`), God flung open heaven’s doors and rained **`ἄρτον οὐρανοῦ` (*Bread of Heaven*, `v. 24`)** — called **`ἄρτον ἀγγέλων` (*Angels’ Bread*, `v. 25` — MT *bread of the mighty ones*, echoed directly in `Wisdom of Solomon 16:20`: *“You fed Your people with food of angels”*!)**! In **`John 6:31`**, the crowd quoted **`Psalm 78:24`** verbatim to Jesus — and Jesus replied: **`“My Father giveth you the TRUE BREAD FROM HEAVEN... I AM THE BREAD OF LIFE!”` (`John 6:32–35`)**!",
+          "hebrew": "וַיַּמְטֵר עֲלֵיהֶם מָן לֶאֱכֹל וּדְגַן־שָׁמַיִם נָתַן לָמוֹ לֶחֶם אַבִּירִים אָכַל אִישׁ [Ps 78:24–25a] (“And He rained down on them manna to eat and gave them the grain of heaven; man ate of the bread of the mighty/angels”)",
+          "lxx_greek": "καὶ ἔβρεξεν αὐτοῖς μαννα φαγεῖν καὶ ἄρτον οὐρανοῦ ἔδωκεν αὐτοῖς· ἄρτον ἀγγέλων ἔφαγεν ἄνθρωπος [LXX 77:24–25a — quoted in John 6:31!] (“And He rained manna for them to eat and gave them bread of heaven; man ate bread of angels”)",
+          "nt_key": "John 6:31–35, 51; 1 Corinthians 10:3",
+          "note": "**Second Temple Bridge (`Wisdom 16:20`):** Both LXX `Ps 77:25` and `Wisdom 16:20` call manna **`bread of angels`** — foreshadowing the spiritual food of Christ (`1 Cor 10:3`)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "psa78_parables_manna_shepherd"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "Man ate angels' bread; he sent them provision to the full.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "He removed the south wind from heaven; and by his might he brought in the south-west wind.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And he rained upon them flesh like dust, and feathered birds like the sand of the seas.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And they fell into the midst of their camp, round about their tents.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "So they ate, and were completely filled; and he gave them their desire.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "They were not disappointed of their desire: [but] when their food was yet in their mouth,",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "then the indignation of God rose up against them, and slew the fattest of them, and overthrew the choice men of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "In the midst of all this they sinned yet more, and believed not his miracles.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And their days were consumed in vanity, and their years with anxiety.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "When he slew them, they sought him: and they returned and called betimes upon God.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And they remembered that God was their helper, and the most high God was their redeemer.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Yet they loved him [only] with their mouth, and lied to him with their tongue.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "For their heart [was] not right with him, neither were they steadfast in his covenant.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "But he is compassionate, and will forgive their sins, and will not destroy [them]: yea, he will frequently turn away his wrath, and will not kindle all his anger.",
+      "highlights": [
+        {
+          "phrase": "But he is compassionate, and will forgive their sins, and will not destroy [them]: yea, he will frequently turn away his wrath, and will not kindle all his anger.",
+          "type": "typology_clock",
+          "preview": "COMPASSIONATE ATONEMENT REMEMBERING WE ARE PASSING FLESH (`vv. 38–39` = `LXX 77:38–39` ← `EXODUS 34:6; PSALM 44:20; 103:13–14; ROMANS 2:4; 2 PETER 3:9`)! → Highlighted directly in your **`Psalm 44:20` Personal Note** alongside `Ps 89:26–36` and `Job 33`, **`vv. 38–39`** unveil the tender heart behind God’s patience: even when Israel’s lips flattered while their hearts wandered (`vv. 36–37`), **`“He, being compassionate (`οἰκτίρμων`), atones/forgives (`ἱλάσεται`) their sins and destroys them NOT — remembering that they are flesh, a passing wind that returns not!”`** That exact mercy held back full wrath until Christ absorbed it at Calvary!",
+          "hebrew": "וְהוּא רַחוּם יְכַפֵּר עָו‍ֹן וְלֹא־יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא־יָעִיר כָּל־חֲמָתוֹ [Ps 78:38] (“Yet He, being compassionate, atoned for their iniquity and did not destroy them; He restrained His anger often and did not stir up all His wrath”)",
+          "lxx_greek": "αὐτὸς δέ ἐστιν οἰκτίρμων καὶ ἱλάσεται ταῖς ἁμαρτίαις αὐτῶν καὶ οὐ διαφθερεῖ καὶ πληθυνεῖ τοῦ ἀποστρέψαι τὸν θυμὸν αὐτοῦ [LXX 77:38] (“But He is compassionate and will be propitious to their sins and will not destroy, and will abundantly turn away His wrath”)",
+          "nt_key": "Romans 2:4; 2 Peter 3:9; 1 John 2:2",
+          "note": "**Cross-Link to Your `Ps 44:20` Study:** Pairs God’s real discipline (`vv. 31, 59–64`) with His astonishingly patient, forgiving mercy (`v. 38`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa78_parables_manna_shepherd"
+        }
+      ]
+    },
+    {
+      "verse": 39,
+      "text": "And he remembered that they are flesh; a wind that passes away, and returns not.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "How often did they provoke him in the wilderness, [and] anger him in a dry land!",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "Yea, they turned back, and tempted God, and provoked the Holy One of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "They remembered not his hand, the day in which he delivered them from the hand of the oppressor.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "How he had wrought his signs in Egypt, and his wonders in the field of Tanes:",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "and had changed their rivers into blood; and their streams, that they should not drink.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "He sent against them the dog-fly, and it devoured them; and the frog, and it spoiled them.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And he gave their fruit to the canker worm, and their labours to the locust.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "He killed their vines with hail, and their sycamores with frost.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "And he gave up their cattle to hail, and their substance to the fire.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "He sent out against them the fury of his anger, wrath, and indignation, and affliction, a message by evil angels.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "He sent out against them the fury of his anger, wrath, and indignation, and affliction, a message by evil angels.",
+          "greek": "ἐξαπέστειλεν εἰς αὐτοὺς ὀργὴν θυμοῦ αὐτοῦ, θυμὸν καὶ ὀργὴν καὶ θλῖψιν, ἀποστολὴν δι᾽ ἀγγέλων πονηρῶν",
+          "tag": "Destroying Angels (`Exod 12:23; Rev 16`)",
+          "tip": "Hebrew `מַלְאֲכֵי רָעִים` (*messengers of disaster/calamity*) — angels executing divine plagues (`Exod 12:23` Destroyer; `Rev 16` bowl-angels) under God’s sovereign command!"
+        }
+      ]
+    },
+    {
+      "verse": 50,
+      "text": "He made a way for his wrath; he spared not their souls from death, but consigned their cattle to death;",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "and smote every first-born in the land of Egypt; the first-fruits of their labours in the tents of Cham.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "And he removed his people like sheep; he led them as a flock in the wilderness.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "And he guided them with hope, and they feared not: but the sea covered their enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "And he brought them in to the mountain of his sanctuary, this mountain which his right hand had purchased.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "And he cast out the nations from before them, and made them to inherit by a line of inheritance, and made the tribes of Israel to dwell in their tents.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "Yet they tempted and provoked the most high God, and kept not his testimonies.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "And they turned back, and broke covenant, even as also their fathers: they became like a crooked bow.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "And they provoked him with their high places, and moved him to jealousy with their graven images.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "God heard and lightly regarded [them], and greatly despised Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "And he rejected the tabernacle of Selom, his tent where he dwelt among men.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "And he gave their strength into captivity, and their beauty into the enemy's hand.",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "And he gave his people to the sword; and disdained his inheritance.",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "Fire devoured their young men; and their virgins mourned not.",
+      "highlights": []
+    },
+    {
+      "verse": 64,
+      "text": "Their priests fell by the sword; and their widows shall not be wept for.",
+      "highlights": []
+    },
+    {
+      "verse": 65,
+      "text": "So the Lord awaked as one out of sleep, [and] as a mighty man who has been heated with wine.",
+      "highlights": []
+    },
+    {
+      "verse": 66,
+      "text": "And he smote his enemies in the hinder parts: he brought on them a perpetual reproach.",
+      "highlights": []
+    },
+    {
+      "verse": 67,
+      "text": "And he rejected the tabernacle of Joseph, and chose not the tribe of Ephraim;",
+      "highlights": []
+    },
+    {
+      "verse": 68,
+      "text": "but chose the tribe of Juda, the mount Sion which he loved.",
+      "highlights": []
+    },
+    {
+      "verse": 69,
+      "text": "And he built his sanctuary as [the place] of unicorns; he founded it for ever on the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 70,
+      "text": "He chose David also his servant, and took him up from the flocks of sheep.",
+      "highlights": [
+        {
+          "phrase": "He chose David also his servant, and took him up from the flocks of sheep.",
+          "type": "typology_clock",
+          "preview": "FROM FALLEN SHILOH TO MOUNT ZION & THE SHEPHERD-KING (`vv. 60, 67–72` = `LXX 77:60, 67–72` ← `1 SAMUEL 4:11; 16:11; 2 SAMUEL 7:8; JOHN 10:11; HEBREWS 13:20`)! → When rebellious Israel treated the Ark at **Shiloh** like a lucky charm (`1 Sam 4`), God let Shiloh fall (`v. 60` — echoed by Jeremiah in `Jer 7:12`!) and transferred covenant leadership from Ephraim/Shiloh (`v. 67`) to **Judah, Mount Zion (`v. 68`), and Shepherd-King David (`vv. 70–72`)** — tending Jacob with **`integrity of heart and skillful hands` (`v. 72`)** and foreshadowing the **Good Shepherd from Judah (`John 10:11; Rev 5:5`)**!",
+          "hebrew": "וַיִּבְחַר בְּדָוִד עַבְדּוֹ וַיִּקָּחֵהוּ מִמִּכְלְאֹת צֹאן [Ps 78:70] (“He chose David His servant and took him from the sheepfolds”)",
+          "lxx_greek": "καὶ ἐξελέξατο Δαυιδ τὸν δοῦλον αὐτοῦ καὶ ἀνέλαβεν αὐτὸν ἐκ τῶν ποιμνίων τῶν προβάτων [LXX 77:70] (“And He chose David His servant and took him up from the flocks of sheep”)",
+          "nt_key": "John 10:11; Hebrews 13:20; Revelation 5:5",
+          "note": "**Heart + Skill (`v. 72`):** True spiritual leadership unites **moral integrity of heart** AND **skillfulness of hands**!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa78_parables_manna_shepherd"
+        }
+      ]
+    },
+    {
+      "verse": 71,
+      "text": "He took him from following the ewes great with young, to be the shepherd of Jacob his servant, and Israel his inheritance.",
+      "highlights": []
+    },
+    {
+      "verse": 72,
+      "text": "So he tended them in the innocency of his heart; and guided them by the skilfulness of his hands.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 77,
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 78 (`LXX 77:1–72`, offset `0`)** with `[A Psalm] of instruction for Asaph` inline in `v. 1` — the second-longest psalm in the Bible (`72` verses!), retelling Israel’s full history from the **Exodus (`vv. 12–53`)** through **Shiloh’s fall (`vv. 60–64`)** to **Mount Zion and Shepherd-King David (`vv. 68–72`)**. **`LXX 77:2`** is quoted directly in **`Matthew 13:35`** (where Matthew honors Asaph as **`the prophet`**!), and **`LXX 77:24`** is quoted by the Galilean crowd in **`John 6:31`** (*“He gave them bread from heaven to eat”*)!",
+  "exhibits": [
+    {
+      "id": "psa78_parables_manna_shepherd",
+      "type": "table",
+      "title": "Psalm 78 — Parables (`Matt 13:35`), Angels’ Bread (`John 6:31`) & Shepherd-King David",
+      "subtitle": "Asaph’s 72-verse history sermon turning Israel’s past into Gospel warning and Messianic hope.",
+      "verses": [
+        2,
+        24,
+        38,
+        49,
+        70
+      ],
+      "columns": [
+        "Verse",
+        "Psalm 78 / Second Temple Witness",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "**`v. 2` (Note!)**",
+          "**Personal Note (`Matt 13:35`):** Opening mouth in **parables** (`ἐν παραβολαῖς`) to utter secrets from the beginning!",
+          "**`Matthew 13:34–35`**; `1 Cor 2:7`"
+        ],
+        [
+          "`vv. 24–25`",
+          "Bread of heaven / **`Angels’ Bread`** (`Wisdom 16:20`)",
+          "**`John 6:31–35`**; `1 Cor 10:3`"
+        ],
+        [
+          "`vv. 38–39, 49`",
+          "Compassionate atonement (`ἱλάσεται`) remembering mortal flesh; destroying angels in Egypt",
+          "`Rom 2:4`; `2 Pet 3:9`; `Rev 16`"
+        ],
+        [
+          "`vv. 60, 67–72`",
+          "Shiloh judged → Judah, Zion & Shepherd-King David chosen",
+          "`John 10:11`; `Heb 13:20`; `Rev 5:5`"
+        ]
+      ]
+    }
+  ]
+}
