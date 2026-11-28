@@ -5,7 +5,7 @@
   "st_category": "SECOND TEMPLE · ENOCHIC",
   "translation": "R. H. Charles (1912/1917 · Public Domain)",
   "manifest_badge": "1 En 91",
-  "chapter_summary": "Completes the **Apocalypse of Weeks (Weeks 8–10)**: a righteous Kingdom and eternal House built for the Great King (Week 8), universal judgment revealed to all mankind (Week 9), and **“the first heaven shall depart and pass away, and a new heaven shall appear”** (**v. 16 → Revelation 21:1**)!",
+  "chapter_summary": "Completes the **Apocalypse of Weeks (Weeks 8–10)**: a righteous Kingdom and eternal House built for the Great King (Week 8), universal judgment revealed to all mankind (Week 9), and **“the first heaven shall depart and pass away, and a new heaven shall appear”** (**v. 16 → Revelation 21:1**).",
   "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
   "anchors": [
     "nested_clocks"
@@ -44,11 +44,11 @@
         {
           "phrase": "first heaven shall depart and pass away, And a new heaven shall appear",
           "type": "typology_clock",
-          "preview": "Direct apocalyptic twin to Revelation 21:1 ('the first heaven and the first earth were passed away') & 2 Peter 3:13!",
+          "preview": "Direct apocalyptic twin to Revelation 21:1 ('the first heaven and the first earth were passed away') & 2 Peter 3:13.",
           "hebrew": "שָׁמַיִם חֲדָשִׁים (shamayim chadashim — “new heavens”, Isa 65:17; 66:22)",
           "lxx_greek": "ὁ πρῶτος οὐρανὸς ἀπῆλθεν… οὐρανὸς καινός (ho prōtos ouranos apēlthen… ouranos kainos — “the first heaven passed away… a new heaven”)",
           "nt_key": "Revelation 21:1; 2 Peter 3:10–13; Isaiah 65:17; Isaiah 30:26",
-          "note": "Look at the exact two-stage sequence matching Revelation 20–21: first an earthly Kingdom of righteousness with a glorious House for the Great King (vv. 12–13), and THEN the passing away of the first heaven and emergence of the New Heaven (v. 16)!",
+          "note": "Look at the exact two-stage sequence matching Revelation 20–21: first an earthly Kingdom of righteousness with a glorious House for the Great King (vv. 12–13), and then the passing away of the first heaven and emergence of the New Heaven (v. 16).",
           "confidence": "locked"
         }
       ]

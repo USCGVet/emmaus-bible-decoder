@@ -5,8 +5,8 @@
   "st_category": "SECOND TEMPLE · ENOCHIC",
   "translation": "R. H. Charles (1912/1917 · Public Domain)",
   "manifest_badge": "1 En 1",
-  "chapter_summary": "Enoch’s opening oracle of the **Holy Great One** descending upon Mount Sinai—containing **1 Enoch 1:9**, **quoted virtually verbatim by the Apostle Jude in Jude 14–15** (*“Behold, the Lord cometh with ten thousands of his saints, to execute judgment upon all…”*)!",
-  "lxx_structural_note": "1 Enoch 1:9 is preserved in Aramaic at Qumran (4Q204), in Greek (Codex Panopolitanus), and in Ethiopic—and is quoted directly by Jesus' half-brother Jude in Jude 1:14–15! Notice that quoting a true statement from a non-canonical book (just as Paul quotes Greek poets in Acts 17:28 & Titus 1:12) validates that historical witness without canonizing the entire anthology.",
+  "chapter_summary": "Enoch’s opening oracle of the **Holy Great One** descending upon Mount Sinai—containing **1 Enoch 1:9**, **quoted virtually verbatim by the Apostle Jude in Jude 14–15** (*“Behold, the Lord cometh with ten thousands of his saints, to execute judgment upon all…”*).",
+  "lxx_structural_note": "1 Enoch 1:9 is preserved in Aramaic at Qumran (4Q204), in Greek (Codex Panopolitanus), and in Ethiopic—and is quoted directly by Jesus' half-brother Jude in Jude 1:14–15. Notice that quoting a true statement from a non-canonical book (just as Paul quotes Greek poets in Acts 17:28 & Titus 1:12) validates that historical witness without canonizing the entire anthology.",
   "anchors": [],
   "verses": [
     {
@@ -16,7 +16,7 @@
         {
           "phrase": "blessed the elect and righteous, who will be living in the day of tribulation",
           "type": "second_temple",
-          "preview": "Opens with the exact eschatological vocabulary ('the elect' in 'the day of tribulation') echoed in Matthew 24:21–22!",
+          "preview": "Opens with the exact eschatological vocabulary ('the elect' in 'the day of tribulation') echoed in Matthew 24:21–22.",
           "hebrew": "בְּחִירִים בְּיוֹם צָרָה (bechirim be-yom tzarah — “the elect in the day of tribulation”)",
           "lxx_greek": "τοὺς ἐκλεκτοὺς καὶ δικαίους οἵτινες ἔσονται εἰς ἡμέραν ἀνάγκης (tous eklektous… eis hēmeran anankēs — “the elect and righteous for the day of distress/tribulation”)",
           "nt_key": "Matthew 24:21–22; Mark 13:20; Revelation 7:14; Jude 1:14",
@@ -78,11 +78,11 @@
         {
           "phrase": "He cometh with ten thousands of His holy ones To execute judgement upon all",
           "type": "lxx_bridge",
-          "preview": "VERBATIM QUOTED IN JUDE 1:14–15! One of the clearest direct Second Temple citations in the entire New Testament!",
+          "preview": "Verbatim quoted in Jude 1:14–15. One of the clearest direct Second Temple citations in the entire New Testament.",
           "hebrew": "וַאֲתָא עִם רִבְוָת קַדִּישׁוֹהִי (Aramaic 4Q204: va-ata im rivvat qaddishohi — “He comes with myriads of His holy ones”)",
           "lxx_greek": "ὅτι ἔρχεται σὺν ταῖς μυριάσιν αὐτοῦ καὶ τοῖς ἁγίοις αὐτοῦ ποιῆσαι κρίσιν κατὰ πάντων (hoti erchetai syn tais myriasin autou… poiēsai krisin kata pantōn — “He comes with His myriads of holy ones to execute judgment against all”)",
           "nt_key": "Jude 1:14–15; Deuteronomy 33:2; Zechariah 14:5; 1 Thessalonians 3:13; Revelation 19:14",
-          "note": "Compare Greek 1 Enoch 1:9 word-for-word with Jude 1:14–15: 'Behold, the Lord cometh with ten thousands of his saints, to execute judgment upon all, and to convince all that are ungodly among them of all their ungodly deeds which they have ungodly committed, and of all their hard speeches which ungodly sinners have spoken against him.' Crucially, Jude replaces 'God' with 'the Lord' (Κύριος = Jesus Christ!), transferring this Sinai-theophany (Deut 33:2) directly to Christ's Second Coming!",
+          "note": "Compare Greek 1 Enoch 1:9 word-for-word with Jude 1:14–15: 'Behold, the Lord cometh with ten thousands of his saints, to execute judgment upon all, and to convince all that are ungodly among them of all their ungodly deeds which they have ungodly committed, and of all their hard speeches which ungodly sinners have spoken against him.' Crucially, Jude replaces 'God' with 'the Lord' (Κύριος = Jesus Christ), transferring this Sinai-theophany (Deut 33:2) directly to Christ's Second Coming.",
           "confidence": "locked"
         }
       ],
@@ -91,7 +91,7 @@
           "phrase": "ten thousands of His holy ones",
           "greek": "μυριάσιν ἁγίων αὐτοῦ",
           "tag": "Jude 14 Quote",
-          "tip": "Quoted virtually verbatim by Jude 1:14–15 (drawing from Aramaic 4Q204 / Greek 1 Enoch 1:9, rooted in Deut 33:2)!"
+          "tip": "Quoted virtually verbatim by Jude 1:14–15 (drawing from Aramaic 4Q204 / Greek 1 Enoch 1:9, rooted in Deut 33:2)."
         }
       ]
     }

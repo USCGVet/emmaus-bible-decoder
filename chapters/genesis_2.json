@@ -3,7 +3,7 @@
   "chapter": 2,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "The First Temple-Sanctuary and the First Adam: God finishes creation on the SIXTH day in LXX (v. 2), forms Adam as a clay vessel animated by divine breath (v. 7 → John 20:22), stations him as priest-guardian in Paradise (παράδεισος, vv. 8–15), and draws Eve from his side (πλευρά) so “the two” (LXX οἱ δύο, v. 24) become one flesh.",
+  "chapter_summary": "The First Temple-Sanctuary and the First Adam: God finishes creation on the sixth day in LXX (v. 2), forms Adam as a clay vessel animated by divine breath (v. 7 → John 20:22), stations him as priest-guardian in Paradise (παράδεισος, vv. 8–15), and draws Eve from his side (πλευρά) so “the two” (LXX οἱ δύο, v. 24) become one flesh.",
   "anchors": [
     "hebrews_9_trigger",
     "jeremiah_28_blueprint",
@@ -23,12 +23,12 @@
         {
           "phrase": "And God finished on the sixth day his works which he made, and he ceased on the seventh day",
           "type": "lxx_bridge",
-          "preview": "Landmark MT vs. LXX Delta → LXX reads “on the SIXTH day God finished” (συνετέλεσεν → John 19:30 Τετέλεσται; Heb 4:4)",
+          "preview": "Landmark MT vs. LXX Delta → LXX reads “on the sixth day God finished” (συνετέλεσεν → John 19:30 Τετέλεσται; Heb 4:4)",
           "hebrew": "וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ ... וַיִּשְׁבֹּת בַּיּוֹם הַשְּׁבִיעִי (ba-yom ha-shevi’i — “And on the seventh day God finished His work ... and He rested on the seventh day”)",
           "lxx_greek": "καὶ συνετέλεσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ τὰ ἔργα αὐτοῦ ... καὶ κατέπαυσεν τῇ ἡμέρᾳ τῇ ἑβδόμῃ (tē hektē — “And God finished His works on the sixth day ... and rested on the seventh day”)",
-          "second_temple_bridge": "Jubilees 2:16, the Samaritan Pentateuch, and the Syriac Peshitta all agree with the LXX: God completed His work on the SIXTH day and rested on the seventh.",
+          "second_temple_bridge": "Jubilees 2:16, the Samaritan Pentateuch, and the Syriac Peshitta all agree with the LXX: God completed His work on the sixth day and rested on the seventh.",
           "nt_key": "Hebrews 4:4, 9–10; John 5:17; John 19:30 (Τετέλεσται)",
-          "note": "One of the most famous MT vs. LXX variants in the Torah: MT literally says God “finished on the seventh day,” whereas the LXX (backed by Jubilees 2:16 and the Samaritan Pentateuch) reads “on the SIXTH day” (τῇ ἕκτῃ)—avoiding any suggestion that God worked on the Sabbath. Look at the Luke 24 echo too: LXX uses συνετέλεσεν (root τελέω, brought to full completion) right before Sabbath rest, which Jesus echoes on the sixth day of Passion Week (Friday afternoon) with Τετέλεσται (“It is finished”, John 19:30) before resting in the tomb on the Sabbath. Hebrews 4:4 quotes LXX κατέπαυσεν verbatim to anchor the coming eschatological Sabbath-rest (σαββατισμός, Heb 4:9).",
+          "note": "One of the most famous MT vs. LXX variants in the Torah: MT literally says God “finished on the seventh day,” whereas the LXX (backed by Jubilees 2:16 and the Samaritan Pentateuch) reads “on the sixth day” (τῇ ἕκτῃ)—avoiding any suggestion that God worked on the Sabbath. Look at the Luke 24 echo too: LXX uses συνετέλεσεν (root τελέω, brought to full completion) right before Sabbath rest, which Jesus echoes on the sixth day of Passion Week (Friday afternoon) with Τετέλεσται (“It is finished”, John 19:30) before resting in the tomb on the Sabbath. Hebrews 4:4 quotes LXX κατέπαυσεν verbatim to anchor the coming eschatological Sabbath-rest (σαββατισμός, Heb 4:9).",
           "confidence": "locked",
           "clock": "macro_2000",
           "anchor": "nested_clocks",
@@ -60,7 +60,7 @@
           "hebrew": "אֵלֶּה תוֹלְדוֹת הַשָּׁמַיִם וְהָאָרֶץ (elleh toledot — “These are the generations of the heavens and the earth”)",
           "lxx_greek": "Αὕτη ἡ βίβλος γενέσεως οὐρανοῦ καὶ γῆς (hē biblos geneseōs — “This is the book of the generation of heaven and earth”)",
           "nt_key": "Matthew 1:1 (Βίβλος γενέσεως Ἰησοῦ Χριστοῦ); Genesis 5:1",
-          "note": "In Hebrew, אֵלֶּה תוֹלְדוֹת (“these are the generations”) is the 10-fold structural hinge dividing the entire book of Genesis. The LXX renders it βίβλος γενέσεως (“book of genesis/origin”) here and in Gen 5:1. Matthew opens the entire New Testament with those exact two Greek words—Βίβλος γενέσεως Ἰησοῦ Χριστοῦ (Matt 1:1)—signaling that the arrival of Jesus is literally the New Genesis of heaven and earth. Without the LXX, that verbal lock disappears in English!",
+          "note": "In Hebrew, אֵלֶּה תוֹלְדוֹת (“these are the generations”) is the 10-fold structural hinge dividing the entire book of Genesis. The LXX renders it βίβλος γενέσεως (“book of genesis/origin”) here and in Gen 5:1. Matthew opens the entire New Testament with those exact two Greek words—Βίβλος γενέσεως Ἰησοῦ Χριστοῦ (Matt 1:1)—signaling that the arrival of Jesus is literally the New Genesis of heaven and earth. Without the LXX, that verbal lock disappears in English.",
           "confidence": "locked",
           "anchor": "job_ezekiel_shadows"
         }
@@ -88,7 +88,7 @@
           "lxx_greek": "καὶ ἔπλασεν ὁ θεὸς τὸν ἄνθρωπον χοῦν ἀπὸ τῆς γῆς καὶ ἐνεφύσησεν εἰς τὸ πρόσωπον αὐτοῦ πνοὴν ζωῆς, καὶ ἐγένετο ὁ ἄνθρωπος εἰς ψυχὴν ζῶσαν (“And God formed man of dust from the earth, and breathed into his face the breath of life, and man became a living soul”)",
           "second_temple_bridge": "Wisdom of Solomon 15:11 echoes this exact verb pair—God as potter molding clay and breathing (ἐμφυσήσαντα) a living spirit into man.",
           "nt_key": "John 20:22 (ἐνεφύσησεν); 1 Corinthians 15:45; Romans 9:20–23",
-          "note": "Three locked LXX → NT bridges collide in one sentence: (1) Hebrew יָצַר (a potter shaping clay) becomes ἔπλασεν, which Paul cites in Romans 9:20–23 right beside Jeremiah’s clay vessels (σκεύη, Anchor C). (2) LXX ἐνεφύσησεν (“breathed into”) occurs ONLY ONCE in the entire New Testament—in John 20:22, when the resurrected Jesus breathes (ἐνεφύσησεν) on the apostles on Resurrection Sunday, launching New Creation. (3) Paul quotes LXX Gen 2:7 verbatim in 1 Corinthians 15:45 (“the first man Adam became εἰς ψυχὴν ζῶσαν”) to contrast the clay Adam with the Last Adam, a life-giving Spirit.",
+          "note": "Three locked LXX → NT bridges collide in one sentence: (1) Hebrew יָצַר (a potter shaping clay) becomes ἔπλασεν, which Paul cites in Romans 9:20–23 right beside Jeremiah’s clay vessels (σκεύη, Anchor C). (2) LXX ἐνεφύσησεν (“breathed into”) occurs only once in the entire New Testament—in John 20:22, when the resurrected Jesus breathes (ἐνεφύσησεν) on the apostles on Resurrection Sunday, launching New Creation. (3) Paul quotes LXX Gen 2:7 verbatim in 1 Corinthians 15:45 (“the first man Adam became εἰς ψυχὴν ζῶσαν”) to contrast the clay Adam with the Last Adam, a life-giving Spirit.",
           "confidence": "locked",
           "anchor": "jeremiah_28_blueprint",
           "exhibit_id": "gen2_eden_temple_table"
@@ -107,7 +107,7 @@
           "lxx_greek": "καὶ ἐφύτευσεν κύριος ὁ θεὸς παράδεισον ἐν Εδεμ κατὰ ἀνατολάς (paradeison — “And the Lord God planted a paradise in Eden toward the east”)",
           "second_temple_bridge": "1 Enoch 32:3 and 60:8 call Eden “the Garden of Righteousness / Paradise”; Ezekiel 36:35 LXX promises restored Israel will become ὡς παράδεισος τρυφῆς (“like the Paradise of Eden”).",
           "nt_key": "Luke 23:43; 2 Corinthians 12:4; Revelation 2:7; Ezekiel 36:35",
-          "note": "The LXX translators chose the royal Persian loanword παράδεισος (paradeisos—an enclosed royal sanctuary park) to render Hebrew גַּן (“garden”). Every New Testament mention of “Paradise”—Jesus’ promise to the thief (Luke 23:43), Paul’s ascent (2 Cor 12:4), and the overcomer’s reward (Rev 2:7)—traces directly to LXX Gen 2:8. Even more pointedly for Anchor A, Ezekiel 36:35 uses this exact Eden-Paradise phrase for Israel’s physically restored land right before Gog’s invasion!",
+          "note": "The LXX translators chose the royal Persian loanword παράδεισος (paradeisos—an enclosed royal sanctuary park) to render Hebrew גַּן (“garden”). Every New Testament mention of “Paradise”—Jesus’ promise to the thief (Luke 23:43), Paul’s ascent (2 Cor 12:4), and the overcomer’s reward (Rev 2:7)—traces directly to LXX Gen 2:8. Even more pointedly for Anchor A, Ezekiel 36:35 uses this exact Eden-Paradise phrase for Israel’s physically restored land right before Gog’s invasion.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "gen2_eden_temple_table"
@@ -242,7 +242,7 @@
           "hebrew": "וַיַּפֵּל יְהוָה אֱלֹהִים תַּרְדֵּמָה עַל־הָאָדָם ... וַיִּקַּח אַחַת מִצַּלְעֹתָיו (tardemah; tsela — “And YHWH God caused a deep sleep to fall upon the man ... and took one of his ribs/sides”)",
           "lxx_greek": "καὶ ἐπέβαλεν ὁ θεὸς ἔκστασιν ἐπὶ τὸν Αδαμ ... καὶ ἔλαβεν μίαν τῶν πλευρῶν αὐτοῦ (ekstasin; pleurōn — “And God cast a trance/ecstasy upon Adam ... and took one of his ribs/sides”)",
           "nt_key": "John 19:34 (ἔνυξεν αὐτοῦ τὴν πλευράν); Ephesians 5:25–32; Acts 10:10 (ἔκστασις)",
-          "note": "Hebrew צֵלָע (tsela) means “side” (the same architectural term used for the Tabernacle’s side frames in Ex 26:20, 26!), and the LXX translates it πλευρά (“side”). Strikingly, John 19:34 uses this exact Greek word πλευρά when the spear pierces the sleeping Last Adam’s side on the Cross, pouring forth blood and water—which apostolic typology (paired with Paul’s Gen 2:24 quote in Eph 5:30–32) reads as the birth of the New Eve (the Church) from Christ’s opened side. Notice also LXX ἔκστασιν (“trance/ecstasy”)—the identical word used for Abram’s covenant-cutting trance (Gen 15:12) and Peter’s rooftop vision (Acts 10:10).",
+          "note": "Hebrew צֵלָע (tsela) means “side” (the same architectural term used for the Tabernacle’s side frames in Ex 26:20, 26), and the LXX translates it πλευρά (“side”). Strikingly, John 19:34 uses this exact Greek word πλευρά when the spear pierces the sleeping Last Adam’s side on the Cross, pouring forth blood and water—which apostolic typology (paired with Paul’s Gen 2:24 quote in Eph 5:30–32) reads as the birth of the New Eve (the Church) from Christ’s opened side. Notice also LXX ἔκστασιν (“trance/ecstasy”)—the identical word used for Abram’s covenant-cutting trance (Gen 15:12) and Peter’s rooftop vision (Acts 10:10).",
           "confidence": "strong_echo",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen2_eden_temple_table"
@@ -274,11 +274,11 @@
         {
           "phrase": "Therefore shall a man leave his father and his mother and shall cleave to his wife, and they two shall be one flesh.",
           "type": "lxx_bridge",
-          "preview": "LXX-Only οἱ δύο (“the TWO”) → Absent from MT Hebrew, yet quoted verbatim by Jesus (Matt 19:5) & Paul (Eph 5:31–32)",
+          "preview": "LXX-Only οἱ δύο (“the two”) → Absent from MT Hebrew, yet quoted verbatim by Jesus (Matt 19:5) & Paul (Eph 5:31–32)",
           "hebrew": "וְדָבַק בְּאִשְׁתּוֹ וְהָיוּ לְבָשָׂר אֶחָד (ve-hayu le-vasar echad — NO word “two” in MT!)",
           "lxx_greek": "καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ, καὶ ἔσονται οἱ δύο εἰς σάρκα μίαν (hoi dyo eis sarka mian — “and shall cleave to his wife, and the two shall become one flesh”)",
           "nt_key": "Matthew 19:5; Mark 10:8; 1 Corinthians 6:16; Ephesians 5:31–32",
-          "note": "A textbook demonstration of the New Testament relying on the Septuagint: the Masoretic Hebrew literally reads “and they shall become one flesh”—the word “two” is completely absent from MT. Yet the ~200 BC LXX (alongside the Samaritan Pentateuch) reads οἱ δύο (“and THE TWO shall become one flesh”). Every single time Jesus (Matt 19:5; Mark 10:8) and Paul (1 Cor 6:16; Eph 5:31) quote Genesis 2:24, they quote the LXX wording with οἱ δύο—and Paul unlocks this verse as a concealed Luke 24 blueprint: “This mystery is profound, and I am saying that it refers to Christ and the Church” (Eph 5:32).",
+          "note": "A textbook demonstration of the New Testament relying on the Septuagint: the Masoretic Hebrew literally reads “and they shall become one flesh”—the word “two” is completely absent from MT. Yet the ~200 BC LXX (alongside the Samaritan Pentateuch) reads οἱ δύο (“and the two shall become one flesh”). Every single time Jesus (Matt 19:5; Mark 10:8) and Paul (1 Cor 6:16; Eph 5:31) quote Genesis 2:24, they quote the LXX wording with οἱ δύο—and Paul unlocks this verse as a concealed Luke 24 blueprint: “This mystery is profound, and I am saying that it refers to Christ and the Church” (Eph 5:32).",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "gen2_eden_temple_table"
@@ -300,7 +300,7 @@
     }
   ],
   "lxx_chapter": 2,
-  "lxx_structural_note": "Genesis 2 showcases two landmark MT vs. LXX divergences quoted directly across the New Testament: (1) In v. 2, MT states God finished His work “on the seventh day,” whereas the LXX (supported by the Samaritan Pentateuch, Syriac Peshitta, and Jubilees 2:16) reads “on the SIXTH day” (ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ), preserving strict Sabbath cessation and paralleling Christ’s Friday “Τετέλεσται.” (2) In v. 24, MT lacks the word “two” (“they shall become one flesh”), whereas LXX explicitly reads οἱ δύο (“the TWO shall become one flesh”)—the exact wording quoted by Jesus (Matt 19:5; Mark 10:8) and Paul (1 Cor 6:16; Eph 5:31).",
+  "lxx_structural_note": "Genesis 2 showcases two landmark MT vs. LXX divergences quoted directly across the New Testament: (1) In v. 2, MT states God finished His work “on the seventh day,” whereas the LXX (supported by the Samaritan Pentateuch, Syriac Peshitta, and Jubilees 2:16) reads “on the sixth day” (ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ), preserving strict Sabbath cessation and paralleling Christ’s Friday “Τετέλεσται.” (2) In v. 24, MT lacks the word “two” (“they shall become one flesh”), whereas LXX explicitly reads οἱ δύο (“the two shall become one flesh”)—the exact wording quoted by Jesus (Matt 19:5; Mark 10:8) and Paul (1 Cor 6:16; Eph 5:31).",
   "exhibits": [
     {
       "id": "gen2_eden_temple_table",

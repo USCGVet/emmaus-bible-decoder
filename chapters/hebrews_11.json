@@ -3,7 +3,7 @@
   "chapter": 11,
   "testament": "NT",
   "translation": "KJV",
-  "chapter_summary": "NT Decoder Key — The Hall of Faith Built Entirely on Septuagint Torah & Prophets: Defining faith as “the title-deed/substance of things hoped for, the evidence of things not seen” (v. 1 → 2 Cor 4:18!), Hebrews 11 marches chronologically through the entire Old Testament using unmistakable Septuagint wording at every turn: creation *ex nihilo* by God’s Word (v. 3), Abel’s gifts (v. 4 → LXX Gen 4:4), Enoch’s verbatim LXX Genesis 5:24 translation (“pleased God” & “translated,” v. 5!), Noah’s Ark rescuing his household (v. 7), Abraham seeking the God-built Heavenly City with foundations (vv. 8–16 → Rev 21:2, 14!), offering Isaac on Moriah counting on God to raise him from the dead “in a figure” (vv. 17–19 → Gen 22!), Jacob worshipping leaning on his STAFF (v. 21 — smoking-gun verbatim LXX Genesis 47:31 against MT’s “bed”!), Moses esteeming “the reproach of CHRIST” greater than Egypt’s treasures (v. 26 — proof OT saints looked directly forward to Messiah!), Passover blood & Rahab’s rescue (vv. 28–31), and faithful martyrs awaiting perfection TOGETHER with New Covenant believers (vv. 32–40)!",
+  "chapter_summary": "NT Decoder Key — The Hall of Faith Built Entirely on Septuagint Torah & Prophets: Defining faith as “the title-deed/substance of things hoped for, the evidence of things not seen” (v. 1 → 2 Cor 4:18), Hebrews 11 marches chronologically through the entire Old Testament using unmistakable Septuagint wording at every turn: creation *ex nihilo* by God’s Word (v. 3), Abel’s gifts (v. 4 → LXX Gen 4:4), Enoch’s verbatim LXX Genesis 5:24 translation (“pleased God” & “translated,” v. 5), Noah’s Ark rescuing his household (v. 7), Abraham seeking the God-built Heavenly City with foundations (vv. 8–16 → Rev 21:2, 14), offering Isaac on Moriah counting on God to raise him from the dead “in a figure” (vv. 17–19 → Gen 22), Jacob worshipping leaning on his staff (v. 21 — key verbatim LXX Genesis 47:31 against MT’s “bed”), Moses esteeming “the reproach of Christ” greater than Egypt’s treasures (v. 26 — proof OT saints looked directly forward to Messiah), Passover blood & Rahab’s rescue (vv. 28–31), and faithful martyrs awaiting perfection together with New Covenant believers (vv. 32–40).",
   "anchors": [
     "hebrews_9_trigger",
     "politeia_commonwealth",
@@ -19,7 +19,7 @@
           "phrase": "faith is the substance of things hoped for, the evidence of things not seen.",
           "greek": "πίστις ἐλπιζομένων ὑπόστασις, πραγμάτων ἔλεγχος οὐ βλεπομένων",
           "tag": "Greek Nuance",
-          "tip": "Greek ὑπόστασις ('title-deed / solid foundation') and ἔλεγχος ('legal proof / conviction') — Biblical faith is NEVER blind wishful thinking, but gripping God's unseen promises like a signed deed (2 Cor 4:18)!"
+          "tip": "Greek ὑπόστασις ('title-deed / solid foundation') and ἔλεγχος ('legal proof / conviction') — Biblical faith is never blind wishful thinking, but gripping God's unseen promises like a signed deed (2 Cor 4:18)."
         }
       ]
     },
@@ -40,11 +40,11 @@
         {
           "phrase": "God testifying of his gifts: and by it he being dead yet speaketh.",
           "type": "lxx_bridge",
-          "preview": "VERBATIM LXX GENESIS 4:4 'DORA' ('GIFTS') & LXX 4:7 'RIGHTLY DIVIDE'! → Hebrew MT uses the same word minchah for Cain and Abel; Greek LXX distinguishes Abel's accepted 'gifts' [dora], quoted verbatim by Hebrews!",
+          "preview": "Verbatim LXX Genesis 4:4 'Dora' ('gifts') & LXX 4:7 'rightly divide' → Hebrew MT uses the same word minchah for Cain and Abel; Greek LXX distinguishes Abel's accepted 'gifts' [dora], quoted verbatim by Hebrews.",
           "hebrew": "וַיִּשַׁע יְהוָה אֶל־הֶבֶל וְאֶל־מִנְחָתוֹ (“[MT Gen 4:4:] and YHWH looked with favor upon Abel and his offering [minchah]”)",
           "lxx_greek": "καὶ ἐπεῖδεν ὁ θεὸς ἐπὶ Ἅβελ καὶ ἐπὶ τοῖς δώροις αὐτοῦ (“[LXX Gen 4:4:] and God looked upon Abel and upon his GIFTS [dora] — quoted directly in Heb 11:4 ἐπὶ τοῖς δώροις αὐτοῦ”)",
           "nt_key": "Genesis 4:4-10; Matthew 23:35; Hebrews 12:24",
-          "note": "SUBTLE SEPTUAGINT FINGERPRINT! In Hebrew MT Genesis 4:3–5, both Cain's offering and Abel's offering are called by the exact same word, מִנְחָה (minchah). Yet the Greek Septuagint subtly distinguishes them: Cain's offering is called θυσία ('sacrifice'), while Abel's accepted offering is called δῶρα ('GIFTS' — echoed verbatim right here in Hebrews 11:4, 'God testifying of his GIFTS', τοῖς δώροις αὐτοῦ!) — and in LXX Genesis 4:7 God adds 'if you offer rightly yet do not RIGHTLY DIVIDE (ὀρθῶς διέλῃς), you have sinned!' Even more, Abel's speaking blood ('he being dead yet speaketh,' Gen 4:10) points straight forward to Hebrews 12:24's blood of Jesus that speaks better things than Abel's!",
+          "note": "Subtle Septuagint fingerprint. In Hebrew MT Genesis 4:3–5, both Cain's offering and Abel's offering are called by the exact same word, מִנְחָה (minchah). Yet the Greek Septuagint subtly distinguishes them: Cain's offering is called θυσία ('sacrifice'), while Abel's accepted offering is called δῶρα ('gifts' — echoed verbatim right here in Hebrews 11:4, 'God testifying of his gifts', τοῖς δώροις αὐτοῦ) — and in LXX Genesis 4:7 God adds 'if you offer rightly yet do not rightly divide (ὀρθῶς διέλῃς), you have sinned!' Even more, Abel's speaking blood ('he being dead yet speaketh,' Gen 4:10) points straight forward to Hebrews 12:24's blood of Jesus that speaks better things than Abel's.",
           "confidence": "locked",
           "anchor": "lxx_bridge"
         }
@@ -57,11 +57,11 @@
         {
           "phrase": "By faith Enoch was translated that he should not see death; and was not found, because God had translated him: for before his translation he had this testimony, that he pleased God.",
           "type": "lxx_bridge",
-          "preview": "SMOKING-GUN VERBATIM QUOTATION OF LXX GENESIS 5:24 (εὐηρέστησεν “PLEASED GOD” + μετέθηκεν “TRANSLATED”)! → Where MT reads “Enoch walked with God, and he was not, for God took him,” Brenton LXX reads “Enoch WAS WELL-PLEASING to God, and WAS NOT FOUND because God TRANSLATED him” — and Hebrews 11:5–6 builds its entire theology (“without faith it is impossible to PLEASE Him,” v. 6!) straight off the Greek Septuagint!",
+          "preview": "Key verbatim quotation of LXX Genesis 5:24 (εὐηρέστησεν “pleased God” + μετέθηκεν “translated”) → Where MT reads “Enoch walked with God, and he was not, for God took him,” Brenton LXX reads “Enoch was well-pleasing to God, and was not found because God translated him” — and Hebrews 11:5–6 builds its entire theology (“without faith it is impossible to please Him,” v. 6) straight off the Greek Septuagint.",
           "hebrew": "Πίστει Ἑνὼχ μετετέθη τοῦ μὴ ἰδεῖν θάνατον, καὶ οὐχ ηὑρίσκετο διότι μετέθηκεν αὐτὸν ὁ θεός· πρὸ γὰρ τῆς μεταθέσεως μεμαρτύρηται εὐαρεστηκέναι τῷ θεῷ (“By faith Enoch was translated so as not to see death, and was not found because God translated him; for before his translation he received testimony of having pleased God”)",
           "lxx_greek": "LXX Gen 5:24 [MT: וַיִּתְהַלֵּךְ “walked”]: καὶ εὐηρέστησεν Ενωχ τῷ θεῷ καὶ οὐχ ηὑρίσκετο, ὅτι μετέθηκεν αὐτὸν ὁ θεός (“And Enoch was well-pleasing to God, and was not found, because God translated him”)",
           "nt_key": "Genesis 5:24; Jude 14–15; 2 Kings 2:11; 1 Thessalonians 4:17; Hebrews 11:5–6",
-          "note": "Look at how tightly v. 5 and v. 6 lock together ONLY in the Septuagint! Because LXX Genesis 5:24 says Enoch “PLEASED [εὐηρέστησεν] God,” the author of Hebrews immediately deduces v. 6: “But without faith it is impossible to PLEASE [εὐαρεστῆσαι] Him: for he that cometh to God must believe that He IS, and that He is a rewarder of them that diligently seek Him” (as your note puts it: faith begins by rejecting atheism and trusting God’s goodness)!",
+          "note": "Look at how tightly v. 5 and v. 6 lock together only in the Septuagint. Because LXX Genesis 5:24 says Enoch “pleased [εὐηρέστησεν] God,” the author of Hebrews immediately deduces v. 6: “But without faith it is impossible to please [εὐαρεστῆσαι] Him: for he that cometh to God must believe that He is, and that He is a rewarder of them that diligently seek Him” (as your note puts it: faith begins by rejecting atheism and trusting God’s goodness).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "heb11_lxx_hall_of_faith"
@@ -125,11 +125,11 @@
         {
           "phrase": "But now they desire a better country, that is, an heavenly: wherefore God is not ashamed to be called their God: for he hath prepared for them a city.",
           "type": "lxx_bridge",
-          "preview": "ABRAHAM, ISAAC & JACOB LOOKED BEYOND EARTHLY TENTS TO NEW JERUSALEM WITH FOUNDATIONS (vv. 9–16 → REV 21:2, 10–14)! → Your note asks a sharp Emmaus question: did OT saints look only for local dirt, or for the Heavenly City? Hebrews 11:10 & 16 answer BOTH-AND: Abraham received the literal earthly land promise (v. 8–9) AND simultaneously knew its ultimate climax is God’s own descending New Jerusalem with 12 foundations (Rev 21:2, 14)!",
+          "preview": "Abraham, Isaac & Jacob looked beyond earthly tents to New Jerusalem with foundations (vv. 9–16 → Rev 21:2, 10–14) → Your note asks a sharp Emmaus question: did OT saints look only for local dirt, or for the Heavenly City? Hebrews 11:10 & 16 answer both-and: Abraham received the literal earthly land promise (v. 8–9) and simultaneously knew its ultimate climax is God’s own descending New Jerusalem with 12 foundations (Rev 21:2, 14).",
           "hebrew": "νῦν δὲ κρείττονος ὀρέγονται, τοῦτ᾽ ἔστιν ἐπουρανίου· διὸ οὐκ ἐπαισχύνεται αὐτοὺς ὁ θεὸς θεὸς ἐπικαλεῖσθαι αὐτῶν, ἡτοίμασεν γὰρ αὐτοῖς πόλιν (“But now they reach out for a better homeland, that is, a heavenly one; therefore God is not ashamed of them, to be called their God, for He has prepared a city for them”)",
           "lxx_greek": "LXX Gen 23:4; Exod 3:6; Ps 38:13 [KJV 39:12]: πάροικος καὶ παρεπίδημος ἐγώ εἰμι μεθ᾽ ὑμῶν · Ἐγώ εἰμι ὁ θεὸς ... Αβρααμ καὶ θεὸς Ισαακ καὶ θεὸς Ιακωβ (“A resident alien and stranger am I among you” · “I am the God of Abraham, Isaac, and Jacob”)",
           "nt_key": "Genesis 23:4; Exodus 3:6; Revelation 21:2, 10–14; Hebrews 12:22; 13:14; Philippians 3:20",
-          "note": "Notice how Revelation 21:2 resolves the earthly vs. heavenly tension completely! The Heavenly City Abraham longed for doesn’t stay floating off in space—it COMES DOWN from heaven onto the renewed earth with the Twelve Tribes of Israel carved onto its 12 pearl gates (Rev 21:12), fulfilling BOTH Abraham’s earthly inheritance AND his heavenly hope in one eternal reality!",
+          "note": "Notice how Revelation 21:2 resolves the earthly vs. heavenly tension completely. The Heavenly City Abraham longed for doesn’t stay floating off in space—it comes down from heaven onto the renewed earth with the Twelve Tribes of Israel carved onto its 12 pearl gates (Rev 21:12), fulfilling both Abraham’s earthly inheritance and his heavenly hope in one eternal reality.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "heb11_lxx_hall_of_faith"
@@ -153,11 +153,11 @@
         {
           "phrase": "Accounting that God was able to raise him up, even from the dead; from whence also he received him in a figure.",
           "type": "lxx_bridge",
-          "preview": "GENESIS 22 MORIAH AKEDAH DECODED AS RESURRECTION PARABLE (ἐν παραβολῇ) + SMOKING-GUN LXX GENESIS 47:31 IN v. 21 (“TOP OF HIS STAFF”!) → Two massive LXX/Genesis locks back-to-back: (1) Abraham knew God’s promise in Isaac (v. 18) could not fail, so he expected RESURRECTION on Day 3 (Gen 22:4–5!); (2) in v. 21 Jacob worships leaning on his STAFF (ἐπὶ τὸ ἄκρον τῆς ῥάβδου αὐτοῦ) — quoting LXX Genesis 47:31 verbatim against MT’s “head of his bed”!",
+          "preview": "Genesis 22 Moriah Akedah decoded as resurrection parable (ἐν παραβολῇ) + key LXX Genesis 47:31 in v. 21 (“top of his staff”) → Two massive LXX/Genesis locks back-to-back: (1) Abraham knew God’s promise in Isaac (v. 18) could not fail, so he expected resurrection on Day 3 (Gen 22:4–5); (2) in v. 21 Jacob worships leaning on his staff (ἐπὶ τὸ ἄκρον τῆς ῥάβδου αὐτοῦ) — quoting LXX Genesis 47:31 verbatim against MT’s “head of his bed”.",
           "hebrew": "λογισάμενος ὅτι καὶ ἐκ νεκρῶν ἐγείρειν δυνατὸς ὁ θεός, ὅθεν αὐτὸν καὶ ἐν παραβολῇ ἐκομίσατο (“Reckoning that God was able even to raise from the dead, from which also in a parable/figure he received him back”)",
           "lxx_greek": "LXX Gen 22:5; Gen 47:31 [MT: הַמִּטָּה “bed”]: διελευσόμεθα ἕως ὧδε καὶ προσκυνήσαντες ἀναστρέψωμεν πρὸς ὑμᾶς · καὶ προσεκύνησεν Ισραηλ ἐπὶ τὸ ἄκρον τῆς ῥάβδου αὐτοῦ (“We will go yonder, worship, and WE will return to you” · “Israel worshipped upon the top of his staff”)",
           "nt_key": "Genesis 22:4–14; 47:31; 48:14–20; Romans 4:17–21; James 2:21–23",
-          "note": "Look at why Abraham told his servants in Genesis 22:5 “I and the lad will go yonder, worship, and WE WILL COME AGAIN to you” — Abraham wasn’t bluffing; he genuinely counted on Resurrection! And catch the dazzling MT vs. LXX vowel difference in v. 21 (Gen 47:31): Hebrew consonants המטה read *ha-mittah* (“the bed” in MT) OR *ha-matteh* (“the staff” in LXX) — and Hebrews 11:21 follows LXX “staff” word-for-word!",
+          "note": "Look at why Abraham told his servants in Genesis 22:5 “I and the lad will go yonder, worship, and we will come again to you” — Abraham wasn’t bluffing; he genuinely counted on Resurrection. And catch the dazzling MT vs. LXX vowel difference in v. 21 (Gen 47:31): Hebrew consonants המטה read *ha-mittah* (“the bed” in MT) or *ha-matteh* (“the staff” in LXX) — and Hebrews 11:21 follows LXX “staff” word-for-word.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "heb11_lxx_hall_of_faith"
@@ -178,7 +178,7 @@
           "phrase": "and worshipped, leaning upon the top of his staff.",
           "greek": "καὶ προσεκύνησεν ἐπὶ τὸ ἄκρον τῆς ῥάβδου αὐτοῦ",
           "tag": "LXX ⇄ MT",
-          "tip": "Verbatim LXX Genesis 47:31! Hebrew consonants המטה can be vocalized 'bed' (MT ha-mittah) or 'staff' (LXX ha-matteh) — Hebrews 11:21 follows the Greek Septuagint word for word!"
+          "tip": "Verbatim LXX Genesis 47:31. Hebrew consonants המטה can be vocalized 'bed' (MT ha-mittah) or 'staff' (LXX ha-matteh) — Hebrews 11:21 follows the Greek Septuagint word for word."
         }
       ]
     },
@@ -209,11 +209,11 @@
         {
           "phrase": "Esteeming the reproach of Christ greater riches than the treasures in Egypt: for he had respect unto the recompence of the reward.",
           "type": "lxx_bridge",
-          "preview": "EXPLICIT PROOF MOSES HAD CONSCIOUS FAITH IN MESSIAH 1,500 YEARS BEFORE BETHLEHEM! → Your note nails this explosive Emmaus witness: Moses didn’t wait blindly for generic morality—he chose “the reproach of CHRIST [τὸν ὀνειδισμὸν τοῦ Χριστοῦ — exact echo of LXX Psalm 88:51 & 68:10!]” over Pharaoh’s golden palace, enduring “as seeing Him who is invisible” (v. 27) and keeping the Passover blood (v. 28)!",
+          "preview": "Explicit proof Moses had conscious faith in Messiah 1,500 years before Bethlehem → Your note nails this explosive Emmaus witness: Moses didn’t wait blindly for generic morality—he chose “the reproach of Christ [τὸν ὀνειδισμὸν τοῦ Χριστοῦ — exact echo of LXX Psalm 88:51 & 68:10!]” over Pharaoh’s golden palace, enduring “as seeing Him who is invisible” (v. 27) and keeping the Passover blood (v. 28).",
           "hebrew": "μείζονα πλοῦτον ἡγησάμενος τῶν Αἰγύπτου θησαυρῶν τὸν ὀνειδισμὸν τοῦ Χριστοῦ· ἀπέβλεπεν γὰρ εἰς τὴν μισθαποδοσίαν (“Considering the reproach of the Messiah greater wealth than the treasures of Egypt, for he was looking ahead to the reward”)",
           "lxx_greek": "LXX Ps 88:51–52 [KJV 89:50–51]; Ps 68:10 [KJV 69:9]; Exod 12:22: τοῦ ὀνειδισμοῦ ... οὗ ὠνείδισαν τὸ ἀντάλλαγμα τοῦ χριστοῦ σου (“The reproach with which they reproached the footsteps of Your Anointed [Christ]”)",
           "nt_key": "Psalm 89:50–51; 69:9; Exodus 2:11; 12:21–28; John 5:46; Hebrews 13:13",
-          "note": "Compare Jesus’s own words in John 5:46 (“Had ye believed Moses, ye would have believed Me: for he wrote of Me!”)! Moses looked forward to the coming Messiah just as we look back to Him—choosing suffering with God’s people over Egypt’s fleeting pleasure (v. 25) and applying Passover Lamb blood against the Destroyer (v. 28)!",
+          "note": "Compare Jesus’s own words in John 5:46 (“Had ye believed Moses, ye would have believed Me: for he wrote of Me!”) Moses looked forward to the coming Messiah just as we look back to Him—choosing suffering with God’s people over Egypt’s fleeting pleasure (v. 25) and applying Passover Lamb blood against the Destroyer (v. 28).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "heb11_lxx_hall_of_faith"
@@ -267,11 +267,11 @@
         {
           "phrase": "and others were tortured, not accepting deliverance; that they might obtain a better resurrection:",
           "type": "second_temple",
-          "preview": "DIRECT NEW TESTAMENT TRIBUTE TO THE MACCABEAN MARTYRS OF 2 MACCABEES 7! → Rare Greek verb etympanisthesan ['stretched on the drum-rack'] appears in 2 Macc 6:19, 28, pointing straight to the mother & seven sons refusing release for resurrection!",
+          "preview": "Direct New Testament tribute to the Maccabean martyrs of 2 Maccabees 7 → Rare Greek verb etympanisthesan ['stretched on the drum-rack'] appears in 2 Macc 6:19, 28, pointing straight to the mother & seven sons refusing release for resurrection.",
           "hebrew": "תְּחִיַּת הַמֵּתִים (“[resurrection of the dead — Dan 12:2]”)",
           "lxx_greek": "ἄλλοι δὲ ἐτυμπανίσθησαν, οὐ προσδεξάμενοι τὴν ἀπολύτρωσιν, ἵνα κρείττονος ἀναστάσεως τύχωσιν (“and others were stretched/beaten on the drum-rack [tympanon, cf. 2 Macc 6:19, 28; 7:9, 14], not accepting release, that they might obtain a better resurrection”)",
           "nt_key": "2 Maccabees 6:18-7:42; Daniel 12:2; Revelation 20:4-6",
-          "note": "UNMISTAKABLE SECOND TEMPLE HALL-OF-FAITH CITATION! Look at that ultra-rare Greek verb ἐτυμπανίσθησαν ('stretched on a wooden drum-frame and clubbed to death', from τύμπανον) — it occurs NOWHERE else in the entire New Testament, and its exact counterpart in Jewish Scripture is 2 Maccabees 6:19, 28 (aged scribe Eleazar walking freely to the drum-rack rather than pretending to eat pork!) followed immediately by 2 Maccabees 7 (the heroic mother and her seven sons refusing Antiochus Epiphanes' offer of deliverance, declaring 'The King of the world shall raise us up unto everlasting life,' 2 Macc 7:9, 14, 23)! Even though 2 Maccabees wasn't in the 39-book Hebrew canon, the Spirit-inspired author of Hebrews honors those intertestamental martyrs right inside God's Hall of Faith!",
+          "note": "Unmistakable Second Temple Hall-of-faith citation. Look at that ultra-rare Greek verb ἐτυμπανίσθησαν ('stretched on a wooden drum-frame and clubbed to death', from τύμπανον) — it occurs nowhere else in the entire New Testament, and its exact counterpart in Jewish Scripture is 2 Maccabees 6:19, 28 (aged scribe Eleazar walking freely to the drum-rack rather than pretending to eat pork) followed immediately by 2 Maccabees 7 (the heroic mother and her seven sons refusing Antiochus Epiphanes' offer of deliverance, declaring 'The King of the world shall raise us up unto everlasting life,' 2 Macc 7:9, 14, 23). Even though 2 Maccabees wasn't in the 39-book Hebrew canon, the Spirit-inspired author of Hebrews honors those intertestamental martyrs right inside God's Hall of Faith.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger"
         }
@@ -289,11 +289,11 @@
         {
           "phrase": "they were sawn asunder,",
           "type": "second_temple",
-          "preview": "DIRECT REFERENCE TO THE SECOND TEMPLE 'MARTYRDOM OF ISAIAH' (5:1-14)! → No canonical OT book records any prophet sawn in two — Hebrews honors the classic Jewish account of King Manasseh sawing Isaiah in half!",
+          "preview": "Direct reference to the Second Temple 'martyrdom of Isaiah' (5:1-14) → No canonical OT book records any prophet sawn in two — Hebrews honors the classic Jewish account of King Manasseh sawing Isaiah in half.",
           "hebrew": "נְסָרוּהוּ בְּמַסּוֹר שֶׁל עֵץ (“[Babylonian Talmud Yevamot 49b:] they sawed him [Isaiah] with a wooden saw”)",
           "lxx_greek": "ἐπρίσθησαν (“they were sawn asunder — directly recalling Martyrdom & Ascension of Isaiah 5:1-14”)",
           "nt_key": "2 Kings 21:16; Matthew 23:35-37; Acts 7:52",
-          "note": "SECOND TEMPLE HISTORICAL GEM! Search all 39 books of the Old Testament and you will never find a single prophet 'sawn asunder' — yet Hebrews 11:37 cites it as familiar sacred history! Where did it come from? Directly from the renowned Jewish account preserved in the Martyrdom and Ascension of Isaiah (5:1–14, 2nd–1st century BC) and independently attested in the Babylonian Talmud (Yevamot 49b), Justin Martyr (Dialogue with Trypho 120), and Origen — testifying that wicked King Manasseh (2 Kgs 21:16) had the aged prophet Isaiah sawn in two with a wooden saw while Isaiah never cried out or wept, continuing to speak by the Holy Spirit until the blade split him!",
+          "note": "Second Temple historical gem. Search all 39 books of the Old Testament and you will never find a single prophet 'sawn asunder' — yet Hebrews 11:37 cites it as familiar sacred history. Where did it come from? Directly from the renowned Jewish account preserved in the Martyrdom and Ascension of Isaiah (5:1–14, 2nd–1st century BC) and independently attested in the Babylonian Talmud (Yevamot 49b), Justin Martyr (Dialogue with Trypho 120), and Origen — testifying that wicked King Manasseh (2 Kgs 21:16) had the aged prophet Isaiah sawn in two with a wooden saw while Isaiah never cried out or wept, continuing to speak by the Holy Spirit until the blade split him.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger"
         }
@@ -316,11 +316,11 @@
         {
           "phrase": "God having provided some better thing for us, that they without us should not be made perfect.",
           "type": "lxx_bridge",
-          "preview": "ONE UNITED FAMILY OF FAITH — OT SAINTS & NT BELIEVERS PERFECTED TOGETHER IN CHRIST! → From Abel, Enoch, Noah, Abraham, and Moses down to Canaanite Rahab (v. 31 → Josh 2; Judg 1:24–25) and martyred prophets “of whom the world was not worthy” (vv. 35–38 — including Isaiah sawn in two!), God waited until Christ’s Cross so ALL Old and New Testament believers enter glory TOGETHER!",
+          "preview": "One united family of faith — OT saints & NT Believers Perfected Together in Christ → From Abel, Enoch, Noah, Abraham, and Moses down to Canaanite Rahab (v. 31 → Josh 2; Judg 1:24–25) and martyred prophets “of whom the world was not worthy” (vv. 35–38 — including Isaiah sawn in two), God waited until Christ’s Cross so all Old and New Testament believers enter glory together.",
           "hebrew": "τοῦ θεοῦ περὶ ἡμῶν κρεῖττόν τι προβλεψαμένου, ἵνα μὴ χωρὶς ἡμῶν τελειωθῶσιν (“Since God foresaw something better concerning us, so that apart from us they should not be made complete/perfect”)",
           "lxx_greek": "LXX Jer 38:31–34; Isa 53:11; Dan 12:2, 13: διαθήσομαι τῷ οἴκῳ Ισραηλ ... διαθήκην καινήν · ἀναστήσῃ εἰς τὸν κλῆρόν σου εἰς συντέλειαν ἡμερῶν (“I will make a new covenant” · “you shall stand in your allotted inheritance at the end of days”)",
           "nt_key": "Hebrews 10:14; 12:1, 22–24; Ephesians 2:14–22; Daniel 12:13; Revelation 6:11",
-          "note": "What a breathtaking capstone to the entire Hall of Faith! OT believers were NOT second-class citizens left in a separate track—they looked forward by faith to the exact same Messiah, and God orchestrated history so they and we stand perfected TOGETHER in the Resurrection (Heb 12:1, 22–24)!",
+          "note": "What a remarkable capstone to the entire Hall of Faith. OT believers were not second-class citizens left in a separate track—they looked forward by faith to the exact same Messiah, and God orchestrated history so they and we stand perfected together in the Resurrection (Heb 12:1, 22–24).",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "heb11_lxx_hall_of_faith"
@@ -332,7 +332,7 @@
     {
       "id": "heb11_lxx_hall_of_faith",
       "type": "table",
-      "title": "Hebrews 11 — The Septuagint DNA of the Hall of Faith",
+      "title": "Hebrews 11 — The Septuagint Dna of the Hall of Faith",
       "subtitle": "Every turning point in Hebrews 11 builds directly on Greek LXX Genesis, Exodus, and Psalms.",
       "verses": [
         5,
@@ -370,7 +370,7 @@
         [
           "Rahab & Martyrs (vv. 31–40)",
           "Joshua 2; Judges 1:24–25; Daniel 12:13",
-          "OT & NT saints perfected TOGETHER in Christ!"
+          "OT & NT saints perfected together in Christ"
         ]
       ]
     }

@@ -27,12 +27,12 @@
       "highlights": [
         {
           "phrase": "Goliath by name, out of Geth, his height [was] four cubits and a span",
-          "tag": "MT VS. LXX + 4QSam^a HEIGHT & GATH ANAKIM LINK",
+          "tag": "MT vs. LXX + 4QSam^a Height & Gath Anakim Link",
           "confidence": "locked",
           "hebrew": "גָּלְיָת שְׁמוֹ מִגַּת גָּבְהוֹ שֵׁשׁ אַמּוֹת וָזָרֶת [4QSam^a reads ‘four cubits and a span’!] — Golyat shemo mi-Gat govho shesh ammot va-zaret (“Goliath by name, from Gath, his height six cubits and a span”)",
           "lxx_greek": "Γολιὰθ ὄνομα αὐτῷ ἐκ Γὲθ, ὕψος αὐτοῦ τεσσάρων πηχῶν καὶ σπιθαμῆς — Goliath onoma autō ek Geth, hypsos autou tessarōn pēchōn kai spithamēs (“Goliath by name out of Gath, his height four cubits and a span”)",
           "nt_anchor": "Josh 11:22; 2 Sam 21:19–22; 1 Chr 20:5",
-          "plain_english": "A blockbuster MT ⇄ LXX ⇄ Qumran discovery! Joshua 11:22 specifically recorded that surviving Anakim giants remained ONLY in Gaza, Ashdod, and GATH—and sure enough, Goliath hails from Gath (where excavations at Tell es-Safi even unearthed a 10th-century BC pottery sherd inscribed with the cognate Philistine names ALWT/WLT!). Even more fascinating: standard Hebrew MT gives Goliath’s height as ‘six cubits and a span’ (~9 ft 9 in), whereas Brenton’s Septuagint, Dead Sea Scroll 4QSam^a, AND Josephus (Ant. 6.9.1) all read ‘four cubits and a span’ (~6 ft 9 in—towering well over a foot and a half above Iron Age soldiers who averaged 5 ft 3 in!). Both ancient witnesses testify to a terrifying real giant.",
+          "plain_english": "A major MT ⇄ LXX ⇄ Qumran discovery. Joshua 11:22 specifically recorded that surviving Anakim giants remained only in Gaza, Ashdod, and Gath—and sure enough, Goliath hails from Gath (where excavations at Tell es-Safi even unearthed a 10th-century BC pottery sherd inscribed with the cognate Philistine names Alwt/WLT). Even more fascinating: standard Hebrew MT gives Goliath’s height as ‘six cubits and a span’ (~9 ft 9 in), whereas Brenton’s Septuagint, Dead Sea Scroll 4QSam^a, and Josephus (Ant. 6.9.1) all read ‘four cubits and a span’ (~6 ft 9 in—towering well over a foot and a half above Iron Age soldiers who averaged 5 ft 3 in). Both ancient witnesses testify to a terrifying real giant.",
           "dss_witness": {
             "scroll": "4QSamᵃ (Cave 4 Samuel)",
             "date": "Cave 4 · ~50 BC",
@@ -47,7 +47,7 @@
           "hebrew": "4QSamᵃ: אַרְבַּע אַמּוֹת וָזָרֶת (4 cubits + span ≈ 6'9\") · MT: שֵׁשׁ (6 cubits ≈ 9'9\")",
           "greek": "τεσσάρων πήχεων καὶ σπιθαμῆς (LXX 1 Kgdms 17:4)",
           "tag": "4QSamᵃ + LXX Match",
-          "tip": "Dead Sea Scroll **4QSamᵃ** agrees directly with **Brenton's Septuagint** and **Josephus** (*4 cubits and a span*, ~6'9\" — still towering nearly 18 inches over the average ~5'3\" Iron Age Israelite soldier!), proving the LXX didn't shrink Goliath—it translated an older Hebrew text!"
+          "tip": "Dead Sea Scroll **4QSamᵃ** agrees directly with **Brenton's Septuagint** and **Josephus** (*4 cubits and a span*, ~6'9\" — still towering nearly 18 inches over the average ~5'3\" Iron Age Israelite soldier), proving the LXX didn't shrink Goliath—it translated an older Hebrew text."
         }
       ]
     },
@@ -238,12 +238,12 @@
       "highlights": [
         {
           "phrase": "chose for himself five smooth stones out of the brook",
-          "tag": "FIVE SMOOTH STONES · PREPARED FOR GOLIATH’S CLAN",
+          "tag": "Five Smooth Stones · Prepared for Goliath’s Clan",
           "confidence": "locked",
           "hebrew": "וַיִּבְחַר־לוֹ חֲמִשָּׁה חַלֻּקֵי־אֲבָנִים מִן־הַנַּחַל — vayyivchar-lo chamishah challuqei-avanim min-ha-nachal (“and he chose for himself five smooth stones from the wadi/brook”)",
           "lxx_greek": "καὶ ἐξελέξατο ἑαυτῷ πέντε λίθους λείους ἐκ τοῦ χειμάρρου — kai exelexato heautō pente lithous leious ek tou cheimarrou (“and he chose for himself five smooth stones out of the winter-torrent”)",
           "nt_anchor": "2 Sam 21:15–22; 1 Cor 1:27; Zech 4:6",
-          "plain_english": "Why did David pick up FIVE stones instead of one? Not because he doubted his aim—ancient slingers were deadly snipers (Judg 20:16)—but look at 2 Samuel 21:15–22: Goliath had FOUR giant kinsmen (‘born to the giant in Gath’)! David came ready for Goliath and all four brothers if they rushed the field—yet God gave him victory with the very first stone."
+          "plain_english": "Why did David pick up five stones instead of one? Not because he doubted his aim—ancient slingers were deadly snipers (Judg 20:16)—but look at 2 Samuel 21:15–22: Goliath had four giant kinsmen (‘born to the giant in Gath’). David came ready for Goliath and all four brothers if they rushed the field—yet God gave him victory with the very first stone."
         }
       ]
     },
@@ -273,12 +273,12 @@
       "highlights": [
         {
           "phrase": "I come to thee in the name of the Lord God of hosts",
-          "tag": "FAITH IN THE NAME OF YHWH OF HOSTS",
+          "tag": "Faith in the Name of YHWH of Hosts",
           "confidence": "locked",
           "hebrew": "וְאָנֹכִי בָא־אֵלֶיךָ בְּשֵׁם יְהוָה צְבָאוֹת — ve-anokhi va-eleikha be-shem YHWH Tseva’ot (“but I come to you in the name of YHWH of Hosts”)",
           "lxx_greek": "κἀγὼ πορεύομαι πρὸς σὲ ἐν ὀνόματι Κυρίου Θεοῦ Σαβαώθ — kagō poreuomai pros se en onomati Kyriou Theou Sabaōth (“and I come to you in the name of the Lord God of Sabaoth [Hosts]”)",
           "nt_anchor": "1 Sam 1:3; Ps 20:7; Acts 3:6; 4:12",
-          "plain_english": "The same royal title Hannah spoke in silence at Shiloh (1 Sam 1:3) now rings across the Valley of Elah! David reframes the entire duel: Goliath thought he was mocking Saul’s terrified army, but in reality he had defied the armies of the living God (v. 36). So David fights not for personal glory, but ‘that all the earth may know that there is a God in Israel’ (v. 46)."
+          "plain_english": "The same royal title Hannah spoke in silence at Shiloh (1 Sam 1:3) now rings across the Valley of Elah. David reframes the entire duel: Goliath thought he was mocking Saul’s terrified army, but in reality he had defied the armies of the living God (v. 36). So David fights not for personal glory, but ‘that all the earth may know that there is a God in Israel’ (v. 46)."
         }
       ]
     },
@@ -293,12 +293,12 @@
       "highlights": [
         {
           "phrase": "the Lord delivers not by sword or spear, for the battle [is] the Lord's",
-          "tag": "‘THE BATTLE IS THE LORD’S’",
+          "tag": "‘The Battle Is the LORD’s’",
           "confidence": "locked",
           "hebrew": "כִּי־לֹא בְּחֶרֶב וּבַחֲנִית יְהוֹשִׁיעַ יְהוָה כִּי לַיהוָה הַמִּלְחָמָה — ki-lo be-cherev u-va-chanit yehoshia‘ YHWH ki la-YHWH ha-milchamah (“that not by sword and spear does YHWH save, for the battle belongs to YHWH”)",
           "lxx_greek": "ὅτι οὐκ ἐν ῥομφαίᾳ καὶ δόρατι σώζει Κύριος, ὅτι τοῦ Κυρίου ὁ πόλεμος — hoti ouk en rhomphaia kai dorati sōzei Kyrios, hoti tou Kyriou ho polemos (“that the Lord does not save by sword and spear, for the battle is the Lord’s”)",
           "nt_anchor": "2 Chr 20:15; Ps 33:16–17; Ps 44:3; 2 Cor 10:4",
-          "plain_english": "Notice how David is NOT primarily an allegory telling us to ‘slay our own personal giants’—first and foremost, David is the ANOINTED REPRESENTATIVE CHAMPION fighting on behalf of a trembling, helpless Israel who could NOT defeat the giant themselves! When David wins, Israel inherits his victory—a breathtaking living picture of Jesus Christ, our greater Son of David, defeating sin, death, and Satan on our behalf (Heb 2:14–15)."
+          "plain_english": "Notice how David is not primarily an allegory telling us to ‘slay our own personal giants’—first and foremost, David is the anointed representative champion fighting on behalf of a trembling, helpless Israel who could not defeat the giant themselves. When David wins, Israel inherits his victory—a remarkable living picture of Jesus Christ, our greater Son of David, defeating sin, death, and Satan on our behalf (Heb 2:14–15)."
         }
       ]
     },
@@ -323,12 +323,12 @@
       "highlights": [
         {
           "phrase": "took his sword, and slew him, and cut off his head",
-          "tag": "CRUSHING THE SERPENT’S HEAD WITH HIS OWN WEAPON",
+          "tag": "Crushing the Serpent’s Head with his Own Weapon",
           "confidence": "locked",
           "hebrew": "וַיִּקַּח אֶת־חַרְבּוֹ... וַיִּכְרָת־בָּהּ אֶת־רֹאשׁוֹ — vayyiqqach et-charbo... vayyikhrot-bah et-rosho (“and he took his sword... and cut off his head with it”)",
           "lxx_greek": "καὶ ἔλαβε τὴν ῥομφαίαν αὐτοῦ, καὶ ἐθανάτωσεν αὐτόν, καὶ ἀφεῖλε τὴν κεφαλὴν αὐτοῦ — kai elabe tēn rhomphaian autou, kai ethanatōsen auton, kai apheile tēn kephalēn autou (“and he took his sword, and put him to death, and took off his head”)",
           "nt_anchor": "Gen 3:15; 1 Sam 5:4; Heb 2:14; Col 2:15",
-          "plain_english": "Just as Goliath’s god Dagon fell face-down and lost his head before the Ark (1 Sam 5:4), Goliath—clad in bronze ‘scale-armor’ (Hebrew qasqassim, literally reptilian scales!)—falls face-down and loses his head to his OWN sword! Hebrews 2:14 unveils the Gospel fulfillment: ‘that through death He might destroy him that had the power of death, that is, the devil.’"
+          "plain_english": "Just as Goliath’s god Dagon fell face-down and lost his head before the Ark (1 Sam 5:4), Goliath—clad in bronze ‘scale-armor’ (Hebrew qasqassim, literally reptilian scales)—falls face-down and loses his head to his own sword. Hebrews 2:14 unveils the Gospel fulfillment: ‘that through death He might destroy him that had the power of death, that is, the devil.’"
         }
       ]
     },
@@ -349,7 +349,7 @@
       "glosses": [
         {
           "phrase": "brought it to Jerusalem",
-          "note": "Wait—Jerusalem was still Jebusite until 2 Sam 5, so David brought the trophy either outside Jebusite Jerusalem as a prophetic warning or later deposited it there. Typologically, Christian readers since early times noted that Golgotha (‘Place of the Skull’ outside Jerusalem!) stands where David’s greater Son finally crushed the ultimate giant’s head!"
+          "note": "Wait—Jerusalem was still Jebusite until 2 Sam 5, so David brought the trophy either outside Jebusite Jerusalem as a prophetic warning or later deposited it there. Typologically, Christian readers since early times noted that Golgotha (‘Place of the Skull’ outside Jerusalem) stands where David’s greater Son finally crushed the ultimate giant’s head."
         }
       ]
     }
@@ -357,7 +357,7 @@
   "exhibits": [
     {
       "title": "Why Brenton’s Septuagint of 1 Samuel 17–18 Looks Different From KJV/MT",
-      "body": "Look closely at Brenton’s brackets in vv. 12–31 and the missing verse numbers (vv. 41, 50, 55–58, and 18:1–5, 9–11, 17–19, 30): the oldest Greek Codex Vaticanus preserves a tight, unified edition of 1 Samuel 17–18 that is ~45% shorter than the Masoretic Hebrew! (Brenton printed vv. 12–31 in brackets from Codex Alexandrinus to help readers compare.) Remarkably, the shorter LXX eliminates the famous puzzle of why Saul didn’t seem to know who David was in MT 17:55–58 even though David had already played the harp in Saul’s palace in chapter 16—showing how two authentic early Hebrew editions circulated in antiquity before the fuller MT edition became standard."
+      "body": "Look closely at Brenton’s brackets in vv. 12–31 and the missing verse numbers (vv. 41, 50, 55–58, and 18:1–5, 9–11, 17–19, 30): the oldest Greek Codex Vaticanus preserves a tight, unified edition of 1 Samuel 17–18 that is ~45% shorter than the Masoretic Hebrew (Brenton printed vv. 12–31 in brackets from Codex Alexandrinus to help readers compare.) Remarkably, the shorter LXX eliminates the famous puzzle of why Saul didn’t seem to know who David was in MT 17:55–58 even though David had already played the harp in Saul’s palace in chapter 16—showing how two authentic early Hebrew editions circulated in antiquity before the fuller MT edition became standard."
     },
     {
       "id": "dss_4qsama_goliath",
@@ -376,7 +376,7 @@
         [
           "**4QSamᵃ** (Qumran · ~50 BC)",
           "`אַרְבַּע אַמּוֹת וָזָרֶת` — **4 cubits and a span** (~6 ft 9 in / 2.06 m).",
-          "Oldest surviving Hebrew witness to 1 Samuel 17:4!"
+          "Oldest surviving Hebrew witness to 1 Samuel 17:4"
         ],
         [
           "**Septuagint LXX** & **Josephus** (*Ant.* 6.171)",

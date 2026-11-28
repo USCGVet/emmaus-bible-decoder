@@ -4,8 +4,8 @@
   "testament": "OT",
   "translation": "LXX (Brenton)",
   "lxx_chapter": 1,
-  "lxx_structural_note": "MT 1:1–17 = LXX 1:1–17; MT 1:18–21 (Four Horns & Four Artificers) open Chapter 2 in printed LXX/Brenton (LXX 2:1–4), aligned here to vv. 18–21 to match e-Sword Brenton and your personal Reflect notes on vv. 18–21. Notice LXX v. 15 strengthens MT’s “at ease” to “combine to attack her” (συνεπιτιθέμενα)!",
-  "chapter_summary": "The Divine Law Against Piling On Disciplined Israel: God testifies that while He was only “a little angry” with Israel, He is “VERY angry” (ὀργὴν μεγάλην) with the nations that combined to attack her for evil (v. 15)—promising He is fiercely jealous for Zion (v. 14), will yet choose Jerusalem (v. 17), and dispatches four craftsmen to shatter the four imperial horns that scattered Judah, Israel, and Jerusalem (vv. 18–21 / LXX 2:1–4).",
+  "lxx_structural_note": "MT 1:1–17 = LXX 1:1–17; MT 1:18–21 (Four Horns & Four Artificers) open Chapter 2 in printed LXX/Brenton (LXX 2:1–4), aligned here to vv. 18–21 to match e-Sword Brenton and your personal Reflect notes on vv. 18–21. Notice LXX v. 15 strengthens MT’s “at ease” to “combine to attack her” (συνεπιτιθέμενα).",
+  "chapter_summary": "The Divine Law Against Piling On Disciplined Israel: God testifies that while He was only “a little angry” with Israel, He is “very angry” (ὀργὴν μεγάλην) with the nations that combined to attack her for evil (v. 15)—promising He is fiercely jealous for Zion (v. 14), will yet choose Jerusalem (v. 17), and dispatches four craftsmen to shatter the four imperial horns that scattered Judah, Israel, and Jerusalem (vv. 18–21 / LXX 2:1–4).",
   "anchors": [
     "politeia_commonwealth",
     "nested_clocks",
@@ -74,11 +74,11 @@
         {
           "phrase": "O Lord Almighty, how long wilt thou have no mercy on Jerusalem, and the cities of Juda, which thou hast disregarded these seventy years?",
           "type": "typology_clock",
-          "preview": "70-YEAR CLOCK INTERCESSION → The Angel of the Lord pleads directly over Jerusalem at the end of Jeremiah’s 70 years (Dan 9:2; Jer 29:10)!",
+          "preview": "70-year clock intercession → The Angel of the Lord pleads directly over Jerusalem at the end of Jeremiah’s 70 years (Dan 9:2; Jer 29:10).",
           "hebrew": "עַד־מָתַי אַתָּה לֹא־תְרַחֵם אֶת־יְרוּשָׁלִַם ... זֶה שִׁבְעִים שָׁנָה (“How long will You have no mercy on Jerusalem ... these seventy years?”)",
           "lxx_greek": "κύριε παντοκράτωρ, ἕως τίνος οὐ μὴ ἐλεήσῃς τὴν Ιερουσαλημ ... τοῦτο ἑβδομηκοστὸν ἔτος; (“O Lord Almighty, how long will You not have mercy on Jerusalem ... this seventieth year?”)",
           "nt_key": "Daniel 9:2; Jeremiah 28:3; Luke 21:24; Romans 11:25–26",
-          "note": "Notice who intercedes for disciplined Jerusalem: the Angel of the Lord Himself! Just as Daniel 9:2 tracks Jeremiah’s 70-year desolation clock before Gabriel unveils the 70-Weeks macro-clock (Dan 9:24–27), Zechariah 1:12 anchors Jerusalem’s judgment inside a strictly bounded prophetic timer—never permanent rejection.",
+          "note": "Notice who intercedes for disciplined Jerusalem: the Angel of the Lord Himself. Just as Daniel 9:2 tracks Jeremiah’s 70-year desolation clock before Gabriel unveils the 70-Weeks macro-clock (Dan 9:24–27), Zechariah 1:12 anchors Jerusalem’s judgment inside a strictly bounded prophetic timer—never permanent rejection.",
           "confidence": "locked",
           "clock": "seventy_weeks",
           "anchor": "nested_clocks",
@@ -98,7 +98,7 @@
         {
           "phrase": "I have been jealous for Jerusalem and Sion with great jealousy.",
           "type": "legal_covenant",
-          "preview": "Ζῆλον μέγαν (“GREAT JEALOUSY”) → God’s covenant passion for Zion never cooled during exile—matching Ezekiel 36:5–6 & Romans 11:28–29!",
+          "preview": "Ζῆλον μέγαν (“great jealousy”) → God’s covenant passion for Zion never cooled during exile—matching Ezekiel 36:5–6 & Romans 11:28–29.",
           "hebrew": "קִנֵּאתִי לִירוּשָׁלִַם וּלְצִיּוֹן קִנְאָה גְדוֹלָה (qin’ah gedolah — “I am jealous for Jerusalem and for Zion with a great jealousy”)",
           "lxx_greek": "ἐζήλωκα τὴν Ιερουσαλημ καὶ τὴν Σιων ζῆλον μέγαν (“I have been jealous for Jerusalem and Zion with great jealousy”)",
           "nt_key": "Ezekiel 36:5; Ezekiel 39:25; Romans 11:28–29; Jeremiah 31:35–37",
@@ -116,11 +116,11 @@
         {
           "phrase": "And I am very angry with the heathen that combine to attack [her]: forasmuch as I indeed was a little angry, but they combined to attack [her] for evil.",
           "type": "lxx_bridge",
-          "preview": "THE “DON’T PILE ON” LAW → God was only “a little angry” with Israel, yet is FURIOUS (ὀργὴν μεγάλην) with Gentiles who pile on for evil (Isa 47:6; Ps 94:3–5; Rom 11:18)!",
+          "preview": "The “don’t pile on” law → God was only “a little angry” with Israel, yet is furious (ὀργὴν μεγάλην) with Gentiles who pile on for evil (Isa 47:6; Ps 94:3–5; Rom 11:18).",
           "hebrew": "אֲנִי קָצַפְתִּי מְּעָט וְהֵמָּה עָזְרוּ לְרָעָה (“I was a little angry, and they helped forward the affliction”)",
           "lxx_greek": "καὶ ὀργὴν μεγάλην ἐγὼ ὀργίζομαι ἐπὶ τὰ ἔθνη τὰ συνεπιτιθέμενα, ἀνθ᾽ ὧν ἐγὼ μὲν ὠργίσθην ὀλίγα, αὐτοὶ δὲ συνεπέθεντο εἰς κακά (“And I am very angry with the nations that combine to attack her; forasmuch as I was a little angry, but they combined together for evil”)",
           "nt_key": "Isaiah 47:6; Psalm 94:3–5; Romans 11:18–22; Obadiah 1:10–15; Ezekiel 35:5",
-          "note": "This is one of the sharpest biblical firewalls against Christian anti-Israel ideology: God Himself reserves the right to chasten Israel (“I indeed was a little angry”), and He turns FURIOUS (“great wrath,” ὀργὴν μεγάλην) against Gentile nations—or boastful Gentile movements—who exploit Israel’s chastisement and combine to attack her for evil (συνεπέθεντο εἰς κακά)! Compare Isaiah 47:6, Psalm 94:3–14, Obadiah 1:12–15, and Paul’s Rome restraining order in Romans 11:18–22.",
+          "note": "This is one of the sharpest biblical firewalls against Christian anti-Israel ideology: God Himself reserves the right to chasten Israel (“I indeed was a little angry”), and He turns furious (“great wrath,” ὀργὴν μεγάλην) against Gentile nations—or boastful Gentile movements—who exploit Israel’s chastisement and combine to attack her for evil (συνεπέθεντο εἰς κακά). Compare Isaiah 47:6, Psalm 94:3–14, Obadiah 1:12–15, and Paul’s Rome restraining order in Romans 11:18–22.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "zech1_piling_on_law"
@@ -153,11 +153,11 @@
         {
           "phrase": "and the Lord shall yet have mercy upon Sion, and shall choose Jerusalem.",
           "type": "legal_covenant",
-          "preview": "αἱρετιεῖ ἔτι τὴν Ιερουσαλημ (“SHALL YET CHOOSE JERUSALEM”) → Election is irrevocable (Rom 11:29) even after exile!",
+          "preview": "αἱρετιεῖ ἔτι τὴν Ιερουσαλημ (“shall yet choose Jerusalem”) → Election is irrevocable (Rom 11:29) even after exile.",
           "hebrew": "וּבָחַר עוֹד בִּירוּשָׁלִָם (u-bahar od bi-Yerushalayim — “and shall YET choose Jerusalem”)",
           "lxx_greek": "καὶ ἐλεήσει κύριος ἔτι τὴν Σιων καὶ αἱρετιεῖ ἔτι τὴν Ιερουσαλημ (“And the Lord shall yet have mercy upon Zion, and shall yet choose Jerusalem”)",
           "nt_key": "Romans 11:28–29; Psalm 102:13–16; Zechariah 12:8–10; Jeremiah 31:35–37",
-          "note": "Notice the double “YET” (ἔτι ... ἔτι): God will YET have mercy on Zion and YET choose Jerusalem. Paul’s declaration in Romans 11:28–29 (“beloved for the fathers’ sakes, for the gifts and calling of God are without repentance”) stands directly on this unbreakable prophetic oath.",
+          "note": "Notice the double “yet” (ἔτι ... ἔτι): God will yet have mercy on Zion and yet choose Jerusalem. Paul’s declaration in Romans 11:28–29 (“beloved for the fathers’ sakes, for the gifts and calling of God are without repentance”) stands directly on this unbreakable prophetic oath.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "zech1_piling_on_law"
@@ -192,7 +192,7 @@
         {
           "phrase": "These are the horns that have scattered Juda, and Israel, and Jerusalem.",
           "type": "typology_clock",
-          "preview": "FOUR IMPERIAL HORNS (LXX 2:1–4) → Empires permitted to scatter Israel/Judah are themselves shattered by four divine craftsmen (Dan 2 & 7)!",
+          "preview": "Four imperial horns (LXX 2:1–4) → Empires permitted to scatter Israel/Judah are themselves shattered by four divine craftsmen (Dan 2 & 7).",
           "hebrew": "אֵלֶּה הַקְּרָנוֹת אֲשֶׁר זֵרוּ אֶת־יְהוּדָה אֶת־יִשְׂרָאֵל וִירוּשָׁלִָם (“These are the horns that have scattered Judah, Israel, and Jerusalem”)",
           "lxx_greek": "LXX 2:2: Ταῦτα τὰ κέρατα τὰ διασκορπίσαντα τὸν Ιουδαν καὶ τὸν Ισραηλ καὶ τὴν Ιερουσαλημ (“These are the horns that have scattered Judah, Israel, and Jerusalem”)",
           "nt_key": "Daniel 4:15; Daniel 12:7 (διασκορπισμόν); Luke 21:24; Ezekiel 35:5",
@@ -213,7 +213,7 @@
           "phrase": "four artificers",
           "greek": "τέσσαρας τέκτονας",
           "tag": "Greek Nuance",
-          "tip": "Greek tektones ('craftsmen / carpenters') — the exact word used of Jesus in Mark 6:3 (ὁ τέκτων)!"
+          "tip": "Greek tektones ('craftsmen / carpenters') — the exact word used of Jesus in Mark 6:3 (ὁ τέκτων)."
         }
       ]
     },
@@ -228,7 +228,7 @@
       "id": "zech1_piling_on_law",
       "type": "table",
       "title": "The Divine “Don’t Pile On” Law Across the Prophets & Paul",
-      "subtitle": "How God’s measured chastening of Israel NEVER grants Gentiles—or the Church—permission to gloat, hate, or claim replacement.",
+      "subtitle": "How God’s measured chastening of Israel never grants Gentiles—or the Church—permission to gloat, hate, or claim replacement.",
       "verses": [
         12,
         14,
@@ -245,22 +245,22 @@
         [
           "Zechariah 1:14–15 (LXX)",
           "“I indeed was a little angry (ὀλίγα)”",
-          "“I am VERY angry (ὀργὴν μεγάλην) with the nations that combine to attack her for evil!”"
+          "“I am very angry (ὀργὴν μεγάλην) with the nations that combine to attack her for evil!”"
         ],
         [
           "Isaiah 47:6–9 (LXX)",
           "“I have been provoked with My people; I gave them into thy hand”",
-          "“Thou didst NOT extend mercy to them” → Sudden widowhood & fall (quoted in Rev 18:7–8!)."
+          "“Thou didst not extend mercy to them” → Sudden widowhood & fall (quoted in Rev 18:7–8)."
         ],
         [
           "Psalm 94:3–14 (LXX 93)",
           "Chastened & taught out of God’s law (v. 12)",
-          "Boasters (καυχήσονται) who crush Thy people will be cut off; God will NOT cast off His people!"
+          "Boasters (καυχήσονται) who crush Thy people will be cut off; God will not cast off His people"
         ],
         [
           "Romans 11:1–2, 18–22",
           "Broken off for unbelief temporarily (vv. 17, 25)",
-          "“Boast NOT against the branches... otherwise thou also shalt be cut off!”"
+          "“Boast not against the branches... otherwise thou also shalt be cut off!”"
         ]
       ]
     }

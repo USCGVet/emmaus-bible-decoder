@@ -5,7 +5,7 @@
   "st_category": "APOCRYPHA · 4 EZRA",
   "translation": "World English Bible (Public Domain · 4 Ezra)",
   "manifest_badge": "4 Ezra 14",
-  "chapter_summary": "Famous First-Century witness to the exact **24-book Hebrew Bible Canon** (our 39 OT books counted as 24 scrolls, published openly for everyone) distinctly separated from **70 hidden apocalyptic writings** (**vv. 44–47**)!",
+  "chapter_summary": "Famous First-Century witness to the exact **24-book Hebrew Bible Canon** (our 39 OT books counted as 24 scrolls, published openly for everyone) distinctly separated from **70 hidden apocalyptic writings** (**vv. 44–47**).",
   "lxx_structural_note": "Also known as 4 Ezra (core chs. 3–14 written ~AD 90–100 after Jerusalem's destruction, framed by chs. 1–2 and 15–16). Parallel contemporary to Revelation & Paul: souls crying 'How long?' (4:35 → Rev 6:10), creation groaning (6:55 → Rom 8:22), and the Man rising on clouds with fire from His mouth (13:3–10 → Rev 19:15).",
   "anchors": [],
   "verses": [
@@ -258,12 +258,12 @@
         {
           "phrase": "The first books that you have written, publish openly, and let the worthy and unworthy read them",
           "type": "legal_covenant",
-          "preview": "OLDEST EXPLICIT WITNESS TO THE 24-BOOK HEBREW CANON (= OUR 39 PROTESTANT OT BOOKS) VS. 70 HIDDEN APOCALYPTIC BOOKS!",
+          "preview": "Oldest explicit witness to the 24-book Hebrew canon (= our 39 Protestant OT books) vs. 70 hidden apocalyptic books.",
           "hebrew": "כ״ד סְפָרִים (24 sefarim — “twenty-four canonical scrolls of the Hebrew Tanakh”)",
           "lxx_greek": "τὰ εἴκοσι τέσσαρα βιβλία (ta eikosi tessara biblia — “the twenty-four canonical Old Testament books”)",
-          "second_temple_bridge": "Look at the arithmetic in vv. 44–46: Ezra dictates 94 books; 70 are set aside as hidden apocalyptic books, leaving EXACTLY 24 open public books — the traditional Jewish Tanakh canon (identical to the 39 Protestant OT books when Samuel, Kings, Chronicles, Ezra-Nehemiah, and the 12 Minor Prophets are counted as single scrolls)!",
+          "second_temple_bridge": "Look at the arithmetic in vv. 44–46: Ezra dictates 94 books; 70 are set aside as hidden apocalyptic books, leaving exactly 24 open public books — the traditional Jewish Tanakh canon (identical to the 39 Protestant OT books when Samuel, Kings, Chronicles, Ezra-Nehemiah, and the 12 Minor Prophets are counted as single scrolls).",
           "nt_key": "Luke 24:44; Romans 3:2; 2 Timothy 3:16",
-          "note": "**2 Esdras 14:44–46** (c. AD 100) draws a crystal-clear line right inside Second Temple literature itself! Out of 94 scrolls, **24 books** are published openly for everyone (**the exact Hebrew Bible / Protestant Old Testament canon**!), while the remaining **70 apocalyptic books** (like 2 Esdras itself!) occupy a separate secondary tier—the very distinction EMMAUS preserves between the 66-book Canon and the 23 Second Temple witnesses!",
+          "note": "**2 Esdras 14:44–46** (c. AD 100) draws a crystal-clear line right inside Second Temple literature itself. Out of 94 scrolls, **24 books** are published openly for everyone (**the exact Hebrew Bible / Protestant Old Testament canon**), while the remaining **70 apocalyptic books** (like 2 Esdras itself) occupy a separate secondary tier—the very distinction Emmaus preserves between the 66-book Canon and the 23 Second Temple witnesses.",
           "confidence": "locked",
           "exhibit_id": "2esdras14_canon_24"
         }
@@ -276,8 +276,8 @@
       "glosses": [
         {
           "phrase": "keep the last seventy",
-          "tag": "94 − 70 = 24 Canon!",
-          "tip": "94 total scrolls (v. 44) minus 70 esoteric books (v. 46) = **24 open canonical books**—the oldest explicit numeric witness to the exact **24-book Hebrew Tanakh** (= all 39 Protestant Old Testament books)!"
+          "tag": "94 − 70 = 24 Canon",
+          "tip": "94 total scrolls (v. 44) minus 70 esoteric books (v. 46) = **24 open canonical books**—the oldest explicit numeric witness to the exact **24-book Hebrew Tanakh** (= all 39 Protestant Old Testament books)."
         }
       ]
     },
@@ -312,17 +312,17 @@
         [
           "24 Open Books (2 Esdras 14:44–46 & Talmud)",
           "Torah (5) + Prophets (8: Josh, Judg, Sam, Kgs, Isa, Jer, Ezek, Twelve) + Writings (11).",
-          "**Exact same 39 Old Testament books** as modern Protestant Bibles!"
+          "**Exact same 39 Old Testament books** as modern Protestant Bibles"
         ],
         [
           "22 Books (Josephus, Against Apion 1.8 & Jubilees 2:23)",
           "Same 24 scrolls, pairing Ruth with Judges and Lamentations with Jeremiah (matching the 22 Hebrew letters).",
-          "**Exact same 39 Old Testament books** — zero books added or lost!"
+          "**Exact same 39 Old Testament books** — zero books added or lost"
         ],
         [
           "70 Secondary Books (2 Esdras 14:46)",
           "Apocalyptic & wisdom writings (like 2 Esdras, 1 Enoch, Jubilees) valued for historical insight, distinct from public Scripture.",
-          "Mirrors EMMAUS's **Canon vs. Second Temple** separation!"
+          "Mirrors EMMAUS's **Canon vs. Second Temple** separation"
         ]
       ]
     }

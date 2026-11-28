@@ -92,11 +92,11 @@
         {
           "phrase": "commanded his servants to bring ashes, and those they strewed throughout all the temple in the presence of the king alone",
           "type": "second_temple",
-          "preview": "WORLD'S FIRST LOCKED-ROOM FORENSIC MYSTERY -> Daniel scatters fine ash to catch corrupt priests sneaking through hidden trapdoors!",
+          "preview": "World's first locked-room forensic mystery -> Daniel scatters fine ash to catch corrupt priests sneaking through hidden trapdoors.",
           "hebrew": "אֵפֶר (epher — “fine ash”)",
           "lxx_greek": "κατασῆσαι ὅλον τὸν ναὸν σποδῷ (“to sift/scatter fine ash over the entire temple floor”)",
           "nt_key": "1 Kings 18:27; Isaiah 44:9–20; Acts 19:24–27",
-          "note": "Before Sherlock Holmes ever existed, **Bel and the Dragon** (LXX Daniel ch. 14) presented the oldest locked-room detective story in literature! King Cyrus seals the temple door with his signet ring, convinced Bel eats 40 sheep and 6 jars of wine nightly—until Daniel sifts fine ash (`σποδῷ`) across the floor, revealing footprints of 70 priests, wives, and children entering through secret trapdoors beneath the altar (v. 21)!",
+          "note": "Before Sherlock Holmes ever existed, **Bel and the Dragon** (LXX Daniel ch. 14) presented the oldest locked-room detective story in literature. King Cyrus seals the temple door with his signet ring, convinced Bel eats 40 sheep and 6 jars of wine nightly—until Daniel sifts fine ash (`σποδῷ`) across the floor, revealing footprints of 70 priests, wives, and children entering through secret trapdoors beneath the altar (v. 21).",
           "confidence": "strong_echo",
           "exhibit_id": "bel_dragon_forensics"
         }
@@ -106,7 +106,7 @@
           "phrase": "strewed throughout all the temple",
           "greek": "κατασῆσαι ὅλον τὸν ναὸν σποδῷ",
           "tag": "Ancient Forensics",
-          "tip": "Greek **`κατασήθω`** means *“to sift fine powder evenly”*—creating an invisible footprint trap that exposed the hidden trapdoors beneath Bel's table (v. 21)!"
+          "tip": "Greek **`κατασήθω`** means *“to sift fine powder evenly”*—creating an invisible footprint trap that exposed the hidden trapdoors beneath Bel's table (v. 21)."
         }
       ]
     },
@@ -233,11 +233,11 @@
         {
           "phrase": "angel of the Lord took him by the crown, and bare him by the hair of his head, and through the vehemency of his spirit set him in Babylon over the den",
           "type": "lxx_bridge",
-          "preview": "HABAKKUK SNATCHED BY THE SPIRIT -> Bridges Ezekiel 8:3 ('by a lock of my head') to Philip transported in Acts 8:39!",
+          "preview": "Habakkuk snatched by the Spirit -> Bridges Ezekiel 8:3 ('by a lock of my head') to Philip transported in Acts 8:39.",
           "hebrew": "וַיִּקָּחֵנִי בְּצִיצִת רֹאשִׁי (Ezek 8:3 — “took me by a lock of my head”)",
           "lxx_greek": "ἐπιλαβόμενος αὐτοῦ ὁ ἄγγελος κυρίου τοῦ Αμβακουμ τῆς κόμης αὐτοῦ τῆς κεφαλῆς (“the angel of the Lord took Habakkuk by the hair of his head”)",
           "nt_key": "1 Kings 18:12; Ezekiel 8:3; Daniel 6:16–22; Acts 8:39",
-          "note": "Directly echoing **Ezekiel 8:3** (the Spirit lifting Ezekiel by a lock of hair from Babylon to Jerusalem), the angel whisks the prophet **Habakkuk** from Judea to Babylon to feed Daniel in the lions' den—part of the exact prophetic *Spirit-transport* tradition behind **Acts 8:39** (*“the Spirit of the Lord caught Philip away”*)!",
+          "note": "Directly echoing **Ezekiel 8:3** (the Spirit lifting Ezekiel by a lock of hair from Babylon to Jerusalem), the angel whisks the prophet **Habakkuk** from Judea to Babylon to feed Daniel in the lions' den—part of the exact prophetic *Spirit-transport* tradition behind **Acts 8:39** (*“the Spirit of the Lord caught Philip away”*).",
           "confidence": "strong_echo",
           "exhibit_id": "bel_dragon_forensics"
         }

@@ -5,7 +5,7 @@
   "st_category": "LXX APOCRYPHA · HISTORY",
   "translation": "LXX (Brenton 1851 · Public Domain)",
   "manifest_badge": "LXX 2",
-  "chapter_summary": "Preserves the famous Second Temple tradition that **Jeremiah sealed the tabernacle, ark, and altar on Mount Nebo “until the time that God gather His people again together (ἐπισυναγωγή), and receive them unto mercy”** (**vv. 4–8**)—illuminating **Jeremiah 28**, **2 Thessalonians 2:1**, and **Revelation 11:19**!",
+  "chapter_summary": "Preserves the famous Second Temple tradition that **Jeremiah sealed the tabernacle, ark, and altar on Mount Nebo “until the time that God gather His people again together (ἐπισυναγωγή), and receive them unto mercy”** (**vv. 4–8**)—illuminating **Jeremiah 28**, **2 Thessalonians 2:1**, and **Revelation 11:19**.",
   "lxx_structural_note": "Theological abridgment of Jason of Cyrene's history. Directly illuminates Hebrews 11:35 ('tortured, not accepting deliverance, that they might obtain a better resurrection' — 2 Macc 7), creation ex nihilo (2 Macc 7:28 → Heb 11:3), and Jeremiah hiding the Ark/vessels until God's episynagōgē gathering (2 Macc 2:4–8 → 2 Thess 2:1).",
   "anchors": [
     "jeremiah_28_blueprint"
@@ -59,11 +59,11 @@
         {
           "phrase": "until the time that God gather his people again together, and receive them unto mercy",
           "type": "second_temple",
-          "preview": "ἕως ἂν συναγάγῃ ὁ θεὸς ἐπισυναγωγὴν τοῦ λαοῦ καὶ ἵλεως γένηται → Exact Greek ἐπισυναγωγή Paul uses in 2 Thess 2:1!",
+          "preview": "ἕως ἂν συναγάγῃ ὁ θεὸς ἐπισυναγωγὴν τοῦ λαοῦ καὶ ἵλεως γένηται → Exact Greek ἐπισυναγωγή Paul uses in 2 Thess 2:1.",
           "hebrew": "קִבּוּץ גָּלֻיּוֹת וְרַחֲמִים (qibbutz galuyot — “gathering of the exiles and mercy”)",
           "lxx_greek": "ἕως ἂν συναγάγῃ ὁ θεὸς ἐπισυναγωγὴν τοῦ λαοῦ καὶ ἵλεως γένηται (episynagōgēn tou laou kai hileōs genētai — “until God gathers the assembly of His people and shows mercy”)",
           "nt_key": "2 Thessalonians 2:1; Jeremiah 28:3; Romans 9:23; Revelation 11:19",
-          "note": "Look at that rare Greek noun ἐπισυναγωγή (episynagōgē — 'final eschatological gathering'): in the entire New Testament it occurs ONLY in 2 Thessalonians 2:1 ('our gathering together unto him') and Hebrews 10:25! Paired with 'vessels' (σκεύη) in Jeremiah 28 / Romans 9:23 and the Ark reappearing in heaven's Temple in Revelation 11:19, 2 Maccabees 2:4–8 is a master-key intertestamental bridge!",
+          "note": "Look at that rare Greek noun ἐπισυναγωγή (episynagōgē — 'final eschatological gathering'): in the entire New Testament it occurs only in 2 Thessalonians 2:1 ('our gathering together unto him') and Hebrews 10:25. Paired with 'vessels' (σκεύη) in Jeremiah 28 / Romans 9:23 and the Ark reappearing in heaven's Temple in Revelation 11:19, 2 Maccabees 2:4–8 is a master-key intertestamental bridge.",
           "confidence": "locked",
           "anchor": "jeremiah_28_blueprint"
         }
@@ -73,7 +73,7 @@
           "phrase": "gather his people again together",
           "greek": "ἐπισυναγωγὴν τοῦ λαοῦ",
           "tag": "2 Thess 2:1 Key",
-          "tip": "Rare Greek noun ἐπισυναγωγή—the exact word Paul uses for our final gathering unto Christ in 2 Thessalonians 2:1!"
+          "tip": "Rare Greek noun ἐπισυναγωγή—the exact word Paul uses for our final gathering unto Christ in 2 Thessalonians 2:1."
         }
       ]
     },
@@ -84,7 +84,7 @@
         {
           "phrase": "glory of the Lord shall appear, and the cloud also",
           "type": "typology_clock",
-          "preview": "The Shekinah Glory & Cloud—absent from the Second Temple—will return when God gathers His people!",
+          "preview": "The Shekinah Glory & Cloud—absent from the Second Temple—will return when God gathers His people.",
           "hebrew": "כְּבוֹד יְהוָה וְהֶעָנָן (kevod YHWH ve-he’anan — “glory of YHWH and the cloud”)",
           "lxx_greek": "ὀφθήσεται ἡ δόξα τοῦ κυρίου καὶ ἡ νεφέλη (ophthēsetai hē doxa tou kyriou kai hē nephelē — “the glory of the Lord and the cloud shall appear”)",
           "nt_key": "Matthew 17:5; Matthew 24:30; Revelation 11:19; Revelation 15:8",

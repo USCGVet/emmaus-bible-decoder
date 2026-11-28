@@ -5,7 +5,7 @@
   "st_category": "SECOND TEMPLE · ENOCHIC",
   "translation": "R. H. Charles (1912/1917 · Public Domain)",
   "manifest_badge": "1 En 93",
-  "chapter_summary": "Opens the **Apocalypse of Weeks** (continued seamlessly in **1 Enoch 91:11–17**!), dividing all of world history from Creation to New Creation into **ten prophetic weeks**—with Enoch as the **“seventh from Adam”** (**v. 3 → Jude 14**!) and the **“eternal plant of righteousness”** elected at the close of Week 7.",
+  "chapter_summary": "Opens the **Apocalypse of Weeks** (continued seamlessly in **1 Enoch 91:11–17**), dividing all of world history from Creation to New Creation into **ten prophetic weeks**—with Enoch as the **“seventh from Adam”** (**v. 3 → Jude 14**) and the **“eternal plant of righteousness”** elected at the close of Week 7.",
   "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
   "anchors": [
     "nested_clocks"
@@ -23,11 +23,11 @@
         {
           "phrase": "I was born the seventh in the first week",
           "type": "second_temple",
-          "preview": "Direct source of Jude 1:14's exact designation 'Enoch also, the seventh from Adam'!",
+          "preview": "Direct source of Jude 1:14's exact designation 'Enoch also, the seventh from Adam'.",
           "hebrew": "שְׁבִיעִי לְאָדָם (shevi’i le-Adam — “seventh from Adam”)",
           "lxx_greek": "ἕβδομος ἀπὸ Ἀδάμ (hebdomos apo Adam — “seventh from Adam”)",
           "nt_key": "Jude 1:14; Genesis 5:3–18; 1 Enoch 60:8",
-          "note": "Genesis 5 never explicitly counts 'seventh from Adam'—1 Enoch 60:8 and 93:3 highlight Enoch's sacred seventh-generation position, which Jude 1:14 quotes straight alongside 1 Enoch 1:9!",
+          "note": "Genesis 5 never explicitly counts 'seventh from Adam'—1 Enoch 60:8 and 93:3 highlight Enoch's sacred seventh-generation position, which Jude 1:14 quotes straight alongside 1 Enoch 1:9.",
           "confidence": "locked"
         }
       ]
@@ -80,7 +80,7 @@
         {
           "phrase": "elect righteous of the eternal plant of righteousness",
           "type": "typology_clock",
-          "preview": "Remnant 'Plant of Righteousness' motif bridging Isaiah 60:21 / 61:3 into Romans 11's Olive Tree!",
+          "preview": "Remnant 'Plant of Righteousness' motif bridging Isaiah 60:21 / 61:3 into Romans 11's Olive Tree.",
           "hebrew": "מַטַּע עוֹלָם / נֵצֶר צֶדֶק (matta olam — “eternal planting of righteousness”, Isa 60:21)",
           "lxx_greek": "φυτὸν δικαιοσύνης αἰώνιον (phyton dikaiosynēs aiōnion — “eternal plant of righteousness”)",
           "nt_key": "Romans 11:17–24; Isaiah 60:21; Isaiah 61:3; Matthew 15:13",

@@ -5,8 +5,8 @@
   "st_category": "SECOND TEMPLE · MESSIANIC",
   "translation": "G. B. Gray / R. H. Charles (1913 · Public Domain)",
   "manifest_badge": "Ps Sol 17",
-  "chapter_summary": "The crown jewel of pre-Christian **Davidic Messianism (~63–40 BC)**: pleads for God to raise up **“their king, the son of David”** to shatter unrighteous rulers **“as a potter’s vessel” (Ps 2:9)**, subdue the nations, and reign as **“the anointed of the Lord” (`χριστὸς κύριος` = “Christ the Lord” → Luke 2:11)**!",
-  "lxx_structural_note": "Psalms of Solomon 17:32 (v. 36 in Charles's versification) contains the EARLIEST extant Greek occurrence of the exact title χριστὸς κύριος ('Christ the Lord')—proclaimed verbatim by the angels over Bethlehem in Luke 2:11!",
+  "chapter_summary": "The crown jewel of pre-Christian **Davidic Messianism (~63–40 BC)**: pleads for God to raise up **“their king, the son of David”** to shatter unrighteous rulers **“as a potter’s vessel” (Ps 2:9)**, subdue the nations, and reign as **“the anointed of the Lord” (`χριστὸς κύριος` = “Christ the Lord” → Luke 2:11)**.",
+  "lxx_structural_note": "Psalms of Solomon 17:32 (v. 36 in Charles's versification) contains the earliest extant Greek occurrence of the exact title χριστὸς κύριος ('Christ the Lord')—proclaimed verbatim by the angels over Bethlehem in Luke 2:11.",
   "anchors": [],
   "verses": [
     {
@@ -138,11 +138,11 @@
         {
           "phrase": "raise up unto them their king, the son of David",
           "type": "lxx_bridge",
-          "preview": "τὸν βασιλέα αὐτῶν υἱὸν Δαυιδ → Earliest pre-Christian use of the exact Messianic title 'Son of David' (Matt 1:1; 9:27; 21:9)!",
+          "preview": "τὸν βασιλέα αὐτῶν υἱὸν Δαυιδ → Earliest pre-Christian use of the exact Messianic title 'Son of David' (Matt 1:1; 9:27; 21:9).",
           "hebrew": "בֶּן־דָּוִד מַלְכָּם (ben-David malkam — “Son of David, their king”)",
           "lxx_greek": "τὸν βασιλέα αὐτῶν υἱὸν Δαυιδ (ton basilea autōn huion Dauid — “their king, the Son of David”)",
           "nt_key": "Matthew 1:1; Matthew 21:9; Luke 1:32–33; Romans 1:3",
-          "note": "Remarkably, the exact title 'Son of David' as a standalone Messianic title never appears in the OT—Psalms of Solomon 17:21/23 is its earliest surviving Jewish usage, explaining why blind beggars and Passover crowds instantly cried out 'Son of David!' when Jesus entered Jerusalem!",
+          "note": "Remarkably, the exact title 'Son of David' as a standalone Messianic title never appears in the OT—Psalms of Solomon 17:21/23 is its earliest surviving Jewish usage, explaining why blind beggars and Passover crowds instantly cried out 'Son of David!' when Jesus entered Jerusalem.",
           "confidence": "locked"
         }
       ]
@@ -164,11 +164,11 @@
         {
           "phrase": "destroy the pride of the sinner as a potter's vessel",
           "type": "typology_clock",
-          "preview": "Directly invokes LXX Psalm 2:9 (potter's vessel + rod of iron) → Revelation 2:27 & 19:15!",
+          "preview": "Directly invokes LXX Psalm 2:9 (potter's vessel + rod of iron) → Revelation 2:27 & 19:15.",
           "hebrew": "כִּכְלִי יוֹצֵר תְּנַפְּצֵם (ki-khli yotzer tenappetsem — “dash them in pieces like a potter’s vessel”, Ps 2:9)",
           "lxx_greek": "ὡς σκεύη κεραμέως συντρίψαι (hōs skeuē kerameōs syntripsai — “to shatter like potter’s vessels”)",
           "nt_key": "Revelation 2:27; Revelation 19:15; Psalm 2:9; Isaiah 11:4",
-          "note": "Just as in 2 Esdras 13 and Revelation 19:15, this King shatters the ungodly nations with 'the word of his mouth' (Isa 11:4) and 'a rod of iron' (Ps 2:9)—purely by divine righteousness, not cavalry or war-horses!",
+          "note": "Just as in 2 Esdras 13 and Revelation 19:15, this King shatters the ungodly nations with 'the word of his mouth' (Isa 11:4) and 'a rod of iron' (Ps 2:9)—purely by divine righteousness, not cavalry or war-horses.",
           "confidence": "locked"
         }
       ]
@@ -220,11 +220,11 @@
         {
           "phrase": "their king the anointed of the Lord",
           "type": "lxx_bridge",
-          "preview": "βασιλεὺς αὐτῶν χριστὸς κύριος ('Christ the Lord') → Verbatim Greek title announced by the angels in Luke 2:11!",
+          "preview": "βασιλεὺς αὐτῶν χριστὸς κύριος ('Christ the Lord') → Verbatim Greek title announced by the angels in Luke 2:11.",
           "hebrew": "מְשִׁיחַ יְהוָה (Meshiach YHWH — “Anointed of the LORD”)",
           "lxx_greek": "βασιλεὺς αὐτῶν χριστὸς κύριος (basileus autōn christos kyrios — “their king, Christ the Lord”)",
           "nt_key": "Luke 2:11; Acts 2:36; 1 Corinthians 12:3; Lamentations 4:20",
-          "note": "In the Greek manuscripts of Psalms of Solomon 17:32/36, the text literally reads χριστὸς κύριος ('Christ the Lord' — also in 18:7)! Half a century later, Luke 2:11 announces in the fields of Bethlehem: 'Unto you is born this day in the city of David a Saviour, which is Χριστὸς Κύριος — Christ the Lord!'",
+          "note": "In the Greek manuscripts of Psalms of Solomon 17:32/36, the text literally reads χριστὸς κύριος ('Christ the Lord' — also in 18:7). Half a century later, Luke 2:11 announces in the fields of Bethlehem: 'Unto you is born this day in the city of David a Saviour, which is Χριστὸς Κύριος — Christ the Lord!'",
           "confidence": "locked"
         }
       ],
@@ -233,7 +233,7 @@
           "phrase": "anointed of the Lord",
           "greek": "χριστὸς κύριος (Christos Kyrios)",
           "tag": "Luke 2:11 Key",
-          "tip": "Literally 'Christ the Lord' in the Greek manuscripts—the exact rare title proclaimed by the angel to the shepherds in Luke 2:11!"
+          "tip": "Literally 'Christ the Lord' in the Greek manuscripts—the exact rare title proclaimed by the angel to the shepherds in Luke 2:11."
         }
       ]
     },

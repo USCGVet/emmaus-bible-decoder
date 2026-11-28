@@ -3,7 +3,7 @@
   "chapter": 70,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "Urgent Five-Verse Emergency Cry — “O Lord, Delay Not!” (`vv. 1–5` = `LXX 69:2–6`) — **Re-Sung From `Psalm 40:13–17` for Urgent Rescue (`vv. 1–3`)**, **“Let God Be Magnified!” (`v. 4` ← `Luke 1:46; Phil 1:20`)**, and **“I Am Poor & Needy — O Lord, Make No Tarrying!” (`v. 5` ← `Heb 10:37; Rev 22:20`)**!",
+  "chapter_summary": "Urgent Five-Verse Emergency Cry — “O Lord, Delay Not!” (`vv. 1–5` = `LXX 69:2–6`) — **Re-Sung From `Psalm 40:13–17` for Urgent Rescue (`vv. 1–3`)**, **“Let God Be Magnified!” (`v. 4` ← `Luke 1:46; Phil 1:20`)**, and **“I Am Poor & Needy — O Lord, Make No Tarrying!” (`v. 5` ← `Heb 10:37; Rev 22:20`)**.",
   "anchors": [
     "typology_clock",
     "lxx_bridge"
@@ -16,11 +16,11 @@
         {
           "phrase": "Draw nigh, O God, to my help.",
           "type": "typology_clock",
-          "preview": "THE SHORTEST EMERGENCY PRAYER IN THE PSALTER (`vv. 1–3` = `LXX 69:2–4` ← `PSALM 40:13–15; MATTHEW 14:30; HEBREWS 4:16`)! → Right after the towering Passion lament of **`Psalm 69`**, **Psalm 70** trims prayer down to a five-verse emergency flare — zero elaborate speeches, just sinking Peter’s instant cry (**`“Lord, save me!”`**, `Matt 14:30`) asking God to turn back mockers who taunt **`“Aha, aha!”` (`v. 3`)**!",
+          "preview": "The shortest emergency Prayer in the Psalter (`vv. 1–3` = `LXX 69:2–4` ← `Psalm 40:13–15; Matthew 14:30; Hebrews 4:16`) → Right after the towering Passion lament of **`Psalm 69`**, **Psalm 70** trims prayer down to a five-verse emergency flare — zero elaborate speeches, just sinking Peter’s instant cry (**`“Lord, save me!”`**, `Matt 14:30`) asking God to turn back mockers who taunt **`“Aha, aha!”` (`v. 3`)**.",
           "hebrew": "אֱלֹהִים לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה [Ps 70:1] (“Make haste, O God, to deliver me! O YHWH, make haste to help me!”)",
           "lxx_greek": "ὁ θεός, εἰς τὴν βοήθειάν μου πρόσχες· κύριε, εἰς τὸ βοηθῆσαί μοι σπεῦσον [LXX 69:2] (“O God, attend to my help; O Lord, make haste to help me”)",
           "nt_key": "Matthew 14:30; Hebrews 4:16",
-          "note": "**LXX Compression:** Notice Brenton places the first half (*that the Lord may save me*) inside `LXX 69:1`’s heading — matching the ancient monastic opening cry of every hour of prayer!",
+          "note": "**LXX Compression:** Notice Brenton places the first half (*that the Lord may save me*) inside `LXX 69:1`’s heading — matching the ancient monastic opening cry of every hour of prayer.",
           "confidence": "locked",
           "anchor": "typology_clock",
           "exhibit_id": "psa70_haste_magnified"
@@ -44,7 +44,7 @@
           "phrase": "Let them that say to me, Aha, aha, be turned back and put to shame immediately.",
           "greek": "ἀποστραφείησαν παραυτίκα αἰσχυνόμενοι οἱ λέγοντές μοι Εὖγε εὖγε",
           "tag": "Mocking Scorn Silenced (`Ps 35:21; 40:15`)",
-          "tip": "Greek `Εὖγε εὖγε` (*Aha! Aha! Well done!*) captures sarcastic jeering over a believer’s affliction — silenced the moment God intervenes!"
+          "tip": "Greek `Εὖγε εὖγε` (*Aha. Aha. Well done*) captures sarcastic jeering over a believer’s affliction — silenced the moment God intervenes."
         }
       ]
     },
@@ -55,11 +55,11 @@
         {
           "phrase": "Let all that seek thee exult and be glad in thee: and let those that love thy salvation say continually, Let God be magnified.",
           "type": "typology_clock",
-          "preview": "“LET GOD BE MAGNIFIED!” — JOY OF THOSE WHO LOVE HIS SALVATION (`v. 4` = `LXX 69:5` ← `LUKE 1:46; PHILIPPIANS 1:20`)! → Even in crisis, David prays NOT merely for private relief, but that every believer watching God rescue him will burst out **`“Let God be magnified (`μεγαλυνθήτω ὁ θεός`)!”`** — echoed in Mary’s *Magnificat* (`Luke 1:46`) and Paul’s prison creed (`Phil 1:20`: *that Christ shall be magnified in my body, whether by life or by death*)!",
+          "preview": "“Let God be magnified!” — joy of those who love his salvation (`v. 4` = `LXX 69:5` ← `Luke 1:46; Philippians 1:20`) → Even in crisis, David prays not merely for private relief, but that every believer watching God rescue him will burst out **`“Let God be magnified (`μεγαλυνθήτω ὁ θεός`)!”`** — echoed in Mary’s *Magnificat* (`Luke 1:46`) and Paul’s prison creed (`Phil 1:20`: *that Christ shall be magnified in my body, whether by life or by death*).",
           "hebrew": "יָשִׂישׂוּ וְיִשְׂמְחוּ בְּךָ כָּל־מְבַקְשֶׁיךָ וְיֹאמְרוּ תָמִיד יִגְדַּל אֱלֹהִים אֹהֲבֵי יְשׁוּעָתֶךָ [Ps 70:4] (“May all who seek You rejoice and be glad in You! May those who love Your salvation [Yeshuah] say evermore, God is great!”)",
           "lxx_greek": "ἀγαλλιάσθωσαν καὶ εὐφρανθήτωσαν ἐπὶ σοὶ πάντες οἱ ζητοῦντές σε, καὶ λεγέτωσαν διὰ παντός Μεγαλυνθήτω ὁ θεός, οἱ ἀγαπῶντες τὸ σωτήριόν σου [LXX 69:5] (“Let all who seek You exult and be glad in You, and let those who love Your salvation say continually, Let God be magnified”)",
           "nt_key": "Luke 1:46; Philippians 1:20",
-          "note": "**Loving His `Yeshuah`:** To *“love Thy salvation”* is to love **Jesus (`Yeshua`) Himself**!",
+          "note": "**Loving His `Yeshuah`:** To *“love Thy salvation”* is to love **Jesus (`Yeshua`) Himself**.",
           "confidence": "locked",
           "anchor": "typology_clock",
           "exhibit_id": "psa70_haste_magnified"
@@ -74,11 +74,11 @@
         {
           "phrase": "But I am poor and needy; O God, help me: thou art my helper and deliverer, O Lord, delay not.",
           "type": "typology_clock",
-          "preview": "POOR & NEEDY — “O LORD, DELAY NOT!” (`MARANATHA`!) (`v. 5` = `LXX 69:6` ← `MATTHEW 5:3; 2 CORINTHIANS 8:9; HEBREWS 10:37; REVELATION 22:20`)! → David’s lone credential before heaven is humble emptiness (**`“I am poor and needy (`πτωχὸς καὶ πένης`)”`**, echoing Christ who became poor for our sakes, `2 Cor 8:9`!), closing with the urgent Advent plea **`κύριε, μὴ χρονίσῃς` (*“O Lord, DELAY NOT!”*)** — answered directly in **`Hebrews 10:37`** (**`“He that shall come will come, and WILL NOT TARRY (`οὐ χρονίσει`)!”`**) and **`Revelation 22:20`** (*“Even so, come, Lord Jesus!”*)!",
+          "preview": "Poor & needy — “O LORD, delay not!” (`MARANATHA`) (`v. 5` = `LXX 69:6` ← `Matthew 5:3; 2 Corinthians 8:9; Hebrews 10:37; Revelation 22:20`) → David’s lone credential before heaven is humble emptiness (**`“I am poor and needy (`πτωχὸς καὶ πένης`)”`**, echoing Christ who became poor for our sakes, `2 Cor 8:9`), closing with the urgent Advent plea **`κύριε, μὴ χρονίσῃς` (*“O Lord, delay not!”*)** — answered directly in **`Hebrews 10:37`** (**`“He that shall come will come, and WILL NOT TARRY (`οὐ χρονίσει`)!”`**) and **`Revelation 22:20`** (*“Even so, come, Lord Jesus!”*)",
           "hebrew": "וַאֲנִי עָנִי וְאֶבְיוֹן אֱלֹהִים חוּשָׁה־לִּי עֶזְרִי וּמְפַלְטִי אַתָּה יְהוָה אַל־תְּאַחַר [Ps 70:5] (“But I am poor and needy; hasten to me, O God! You are my help and my deliverer; O YHWH, do not delay!”)",
           "lxx_greek": "ἐγὼ δὲ πτωχὸς καὶ πένης· ὁ θεός, βοήθησόν μοι. βοηθός μου καὶ ῥύστης μου εἶ σύ· κύριε, μὴ χρονίσῃς [LXX 69:6] (“But I am poor and needy; O God, help me; my helper and deliverer are You; O Lord, delay not!”)",
           "nt_key": "Matthew 5:3; 2 Corinthians 8:9; Hebrews 10:37; Revelation 22:20",
-          "note": "**Verbatim Greek Echo (`χρονίζω`):** LXX `μὴ χρονίσῃς` (*delay not*) connects straight to `Hab 2:3 / Heb 10:37` (*He will NOT delay*)!",
+          "note": "**Verbatim Greek Echo (`χρονίζω`):** LXX `μὴ χρονίσῃς` (*delay not*) connects straight to `Hab 2:3 / Heb 10:37` (*He will not delay*).",
           "confidence": "locked",
           "anchor": "typology_clock",
           "exhibit_id": "psa70_haste_magnified"
@@ -88,7 +88,7 @@
     }
   ],
   "lxx_chapter": 69,
-  "lxx_structural_note": "Brenton LXX tracks **Psalm 70 (`LXX 69:2–6` = `MT 70:1–5`, offset `+1`)**, where `LXX 69:1` merges the superscription with the first clause of `MT 70:1` (*“For the end, by David for a remembrance, that the Lord may save me”*), leaving `LXX 69:2` with the urgent core plea *“Draw nigh, O God, to my help.”* Almost identical to the closing five verses of **`Psalm 40:13–17`** (adapted for Book II’s Elohistic Psalter), **Psalm 70** became the opening invocation of daily Christian prayer (*`Deus in adjutorium meum intende`* — *“O God, make speed to save us; O Lord, make haste to help us!”*)!",
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 70 (`LXX 69:2–6` = `MT 70:1–5`, offset `+1`)**, where `LXX 69:1` merges the superscription with the first clause of `MT 70:1` (*“For the end, by David for a remembrance, that the Lord may save me”*), leaving `LXX 69:2` with the urgent core plea *“Draw nigh, O God, to my help.”* Almost identical to the closing five verses of **`Psalm 40:13–17`** (adapted for Book II’s Elohistic Psalter), **Psalm 70** became the opening invocation of daily Christian prayer (*`Deus in adjutorium meum intende`* — *“O God, make speed to save us; O Lord, make haste to help us!”*)",
   "exhibits": [
     {
       "id": "psa70_haste_magnified",

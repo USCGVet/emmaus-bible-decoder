@@ -5,7 +5,7 @@
   "st_category": "LXX APOCRYPHA",
   "translation": "LXX (Brenton 1851 · Public Domain)",
   "manifest_badge": "LXX 12",
-  "chapter_summary": "The angel Raphael reveals his identity as **“one of the seven holy angels, which present the prayers of the saints, and which go in and out before the glory of the Holy One”**—the exact pre-Christian parallel to **Revelation 8:2–4**!",
+  "chapter_summary": "The angel Raphael reveals his identity as **“one of the seven holy angels, which present the prayers of the saints, and which go in and out before the glory of the Holy One”**—the exact pre-Christian parallel to **Revelation 8:2–4**.",
   "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
   "anchors": [],
   "verses": [
@@ -86,12 +86,12 @@
         {
           "phrase": "one of the seven holy angels, which present the prayers of the saints, and which go in and out before the glory of the Holy One",
           "type": "second_temple",
-          "preview": "SEVEN HOLY ANGELS PRESENTING THE PRAYERS OF THE SAINTS -> Direct Second Temple parallel to Revelation 8:2–4!",
+          "preview": "Seven Holy Angels Presenting the Prayers of the Saints -> Direct Second Temple parallel to Revelation 8:2–4.",
           "hebrew": "שִׁבְעַת מַלְאֲכֵי הַפָּנִים (shivat mal'akhei ha-panim — “seven angels of the Presence”)",
           "lxx_greek": "ἐγώ εἰμι Ραφαηλ εἷς ἐκ τῶν ἑπτὰ ἁγίων ἀγγέλων οἳ προσαναφέρουσιν τὰς προσευχὰς τῶν ἁγίων (“I am Raphael, one of the seven holy angels who present the prayers of the saints”)",
-          "second_temple_bridge": "Verified verbatim in Rahlfs LXX Tobit 12:15 (and attested in Aramaic/Hebrew fragments at Qumran, 4Q196–200)! Mirrors Revelation 8:2 ('the seven angels who stand before God') and 8:3–4 (offering the prayers of all the saints before the throne).",
+          "second_temple_bridge": "Verified verbatim in Rahlfs LXX Tobit 12:15 (and attested in Aramaic/Hebrew fragments at Qumran, 4Q196–200). Mirrors Revelation 8:2 ('the seven angels who stand before God') and 8:3–4 (offering the prayers of all the saints before the throne).",
           "nt_key": "Zechariah 4:10; Luke 1:19; Revelation 1:4; Revelation 5:8; Revelation 8:2–4",
-          "note": "Read **Tobit 12:15** right next to **Revelation 8:2–4**! Long before John wrote on Patmos, Second Temple Jewish worship already spoke of **seven holy angels** standing in God's glory who carry the **prayers of the saints** before the throne—and compare **Luke 1:19** (*“I am Gabriel, who stands in the presence of God”*).",
+          "note": "Read **Tobit 12:15** right next to **Revelation 8:2–4**. Long before John wrote on Patmos, Second Temple Jewish worship already spoke of **seven holy angels** standing in God's glory who carry the **prayers of the saints** before the throne—and compare **Luke 1:19** (*“I am Gabriel, who stands in the presence of God”*).",
           "confidence": "locked",
           "exhibit_id": "tobit_angels_new_jerusalem"
         }
@@ -101,7 +101,7 @@
           "phrase": "seven holy angels, which present the prayers of the saints",
           "greek": "τῶν ἑπτὰ ἁγίων ἀγγέλων οἳ προσαναφέρουσιν τὰς προσευχὰς τῶν ἁγίων",
           "tag": "Rev 8:2–4 Mirror",
-          "tip": "Exact Rahlfs LXX Greek! Matches **Revelation 8:2–4** (*the seven angels who stand before God* + incense rising with *the prayers of the saints*) and **Luke 1:19** (*Gabriel standing before God*)."
+          "tip": "Exact Rahlfs LXX Greek. Matches **Revelation 8:2–4** (*the seven angels who stand before God* + incense rising with *the prayers of the saints*) and **Luke 1:19** (*Gabriel standing before God*)."
         }
       ]
     },
@@ -164,12 +164,12 @@
         [
           "Tobit 12:15",
           "`εἷς ἐκ τῶν ἑπτὰ ἁγίων ἀγγέλων οἳ προσαναφέρουσιν τὰς προσευχὰς τῶν ἁγίων`",
-          "**Luke 1:19** (Gabriel standing before God) & **Revelation 8:2–4** (seven angels + prayers of the saints!)."
+          "**Luke 1:19** (Gabriel standing before God) & **Revelation 8:2–4** (seven angels + prayers of the saints)."
         ],
         [
           "Tobit 13:16–17",
           "`οἰκοδομηθήσεται Ιερουσαλημ σαπφείρῳ καὶ σμαράγδῳ… ἐν χρυσίῳ καθαρῷ… βηρύλλῳ`",
-          "**Revelation 21:18–21** (New Jerusalem walls & foundations of jasper, sapphire, emerald, beryl, and pure gold!)."
+          "**Revelation 21:18–21** (New Jerusalem walls & foundations of jasper, sapphire, emerald, beryl, and pure gold)."
         ]
       ]
     }

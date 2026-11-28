@@ -3,7 +3,7 @@
   "chapter": 32,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "Paul’s Justification Pillar (`Rom 4:7–8`) & “For THIS” Immediate Forgiveness (`v. 6` — Personal Note!) — **VERBATIM LXX QUOTE IN `ROMANS 4:7–8`: Blessed Is the Man to Whom YHWH Will NOT Impute Sin (`vv. 1–2`)**, **Agony of Concealed Sin vs. Instant Mercy Upon Confession (`vv. 3–5` ← `1 John 1:9`)**, **Personal Study Anchor (`v. 6`): “For THIS (`Ps 32:5` Forgiveness!) Every Godly One Shall Pray While God May Be Found!” (`Isa 55:6; 2 Cor 6:2`)**, and **Willing Spirit-Led Guidance vs. Stubborn Horse & Mule (`vv. 8–9`)**!",
+  "chapter_summary": "Paul’s Justification Pillar (`Rom 4:7–8`) & “For This” Immediate Forgiveness (`v. 6` — Personal Note) — **Verbatim LXX Quote in `Romans 4:7–8`: Blessed Is the Man to Whom YHWH Will Not Impute Sin (`vv. 1–2`)**, **Agony of Concealed Sin vs. Instant Mercy Upon Confession (`vv. 3–5` ← `1 John 1:9`)**, **Personal Study Anchor (`v. 6`): “For This (`Ps 32:5` Forgiveness!) Every Godly One Shall Pray While God May Be Found!” (`Isa 55:6; 2 Cor 6:2`)**, and **Willing Spirit-Led Guidance vs. Stubborn Horse & Mule (`vv. 8–9`)**.",
   "anchors": [
     "personal_note",
     "lxx_bridge",
@@ -17,11 +17,11 @@
         {
           "phrase": "Blessed [are they] whose transgressions are forgiven, and whose sins are covered.",
           "type": "lxx_bridge",
-          "preview": "QUOTED VERBATIM BY PAUL IN `ROMANS 4:7–8` — JUSTIFICATION BY NON-IMPUTATION! (`vv. 1–2` = `LXX 31:1–2` ← `GENESIS 15:6; ROMANS 4:6–8; 2 CORINTHIANS 5:19`)! → Look at Paul’s exact Greek citation in **`Romans 4:7–8`**: **`Μακάριοι ὧν ἀφέθησαν αἱ ἀνομίαι καὶ ὧν ἐπεκαλύφθησαν αἱ ἁμαρτίαι· μακάριος ἀνὴρ οὗ οὐ μὴ λογίσηται κύριος ἁμαρτίαν`** — matching **LXX `Psalm 31:1–2a` LETTER FOR LETTER!** Three Hebrew words for sin (*rebellion/transgression, missing the mark, crooked iniquity*) are answered by three verbs of total grace: **(1) lifted off/forgiven**, **(2) covered out of sight (atonement!)**, and **(3) NOT imputed/counted to one’s ledger (`οὐ μὴ λογίσηται`)** — because in **`2 Corinthians 5:19, 21`**, God imputed our sin to Christ so Christ’s righteousness is credited to us!",
+          "preview": "Quoted verbatim by Paul in `Romans 4:7–8` — justification by non-imputation (`vv. 1–2` = `LXX 31:1–2` ← `Genesis 15:6; Romans 4:6–8; 2 Corinthians 5:19`) → Look at Paul’s exact Greek citation in **`Romans 4:7–8`**: **`Μακάριοι ὧν ἀφέθησαν αἱ ἀνομίαι καὶ ὧν ἐπεκαλύφθησαν αἱ ἁμαρτίαι· μακάριος ἀνὴρ οὗ οὐ μὴ λογίσηται κύριος ἁμαρτίαν`** — matching **LXX `Psalm 31:1–2a` Letter for letter**. Three Hebrew words for sin (*rebellion/transgression, missing the mark, crooked iniquity*) are answered by three verbs of total grace: **(1) lifted off/forgiven**, **(2) covered out of sight (atonement)**, and **(3) not imputed/counted to one’s ledger (`οὐ μὴ λογίσηται`)** — because in **`2 Corinthians 5:19, 21`**, God imputed our sin to Christ so Christ’s righteousness is credited to us.",
           "hebrew": "אַשְׁרֵי נְשׂוּי־פֶּשַׁע כְּסוּי חֲטָאָה אַשְׁרֵי אָדָם לֹא יַחְשֹׁב יְהוָה לוֹ עָו‍ֹן [Ps 32:1–2] (“Blessed is the one whose transgression is lifted/forgiven, whose sin is covered; blessed is the man against whom YHWH counts/imputes no iniquity”)",
           "lxx_greek": "μακάριοι ὧν ἀφέθησαν αἱ ἀνομίαι καὶ ὧν ἐπεκαλύφθησαν αἱ ἁμαρτίαι· μακάριος ἀνήρ, οὗ οὐ μὴ λογίσηται κύριος ἁμαρτίαν [LXX 31:1–2 — verbatim Rom 4:7–8!] (“Blessed are they whose lawlessnesses are forgiven and whose sins are covered; blessed is the man to whom the Lord will by no means reckon/impute sin”)",
           "nt_key": "Romans 4:6–8; 2 Corinthians 5:19, 21",
-          "note": "**Verbatim LXX Accounting Term (`λογίσηται`):** Paul bridges **`Gen 15:6`** (*counted/imputed for righteousness*, `ἐλογίσθη`) directly to **`Ps 32:2`** (*will NOT impute sin*, `οὐ μὴ λογίσηται`) via this exact shared Septuagint verb!",
+          "note": "**Verbatim LXX Accounting Term (`λογίσηται`):** Paul bridges **`Gen 15:6`** (*counted/imputed for righteousness*, `ἐλογίσθη`) directly to **`Ps 32:2`** (*will not impute sin*, `οὐ μὴ λογίσηται`) via this exact shared Septuagint verb.",
           "confidence": "locked",
           "anchor": "lxx_bridge",
           "exhibit_id": "psa32_rom4_confession"
@@ -37,7 +37,7 @@
           "phrase": "Blessed is the man to whom the Lord will not impute sin, and in whose mouth there is no guile.",
           "greek": "μακάριος ἀνήρ, οὗ οὐ μὴ λογίσηται κύριος ἁμαρτίαν, οὐδέ ἐστιν ἐν τῷ στόματι αὐτοῦ δόλος",
           "tag": "Verbatim `Romans 4:8` + Nathanael (`John 1:47`)",
-          "tip": "Part `a` is quoted verbatim in `Rom 4:8`; part `b` (`no guile`, `οὐδέ... δόλος`) echoes Jesus praising Nathanael (`John 1:47`) and Peter describing sinless Christ (`1 Pet 2:22`)!"
+          "tip": "Part `a` is quoted verbatim in `Rom 4:8`; part `b` (`no guile`, `οὐδέ... δόλος`) echoes Jesus praising Nathanael (`John 1:47`) and Peter describing sinless Christ (`1 Pet 2:22`)."
         }
       ]
     },
@@ -55,7 +55,7 @@
           "phrase": "I became thoroughly miserable while a thorn was fastened in [me].",
           "greek": "ἐστράφην εἰς ταλαιπωρίαν ἐν τῷ ἐμπαγῆναί μοι ἄκανθαν",
           "tag": "LXX *Thorn Fastened in Me* (`ἄκανθαν`)",
-          "tip": "Where MT reads *drought of summer*, LXX reads a piercing *thorn* (`ἄκανθαν`) — capturing the stab of unconfessed guilt before grace pulls it out!"
+          "tip": "Where MT reads *drought of summer*, LXX reads a piercing *thorn* (`ἄκανθαν`) — capturing the stab of unconfessed guilt before grace pulls it out."
         }
       ]
     },
@@ -66,11 +66,11 @@
         {
           "phrase": "I acknowledged my sin, and hid not mine iniquity: I said, I will confess mine iniquity to the Lord against myself; and thou forgavest the ungodliness of my heart.",
           "type": "typology_clock",
-          "preview": "SILENT COVER-UP CRUSHES BONES; HONEST CONFESSION RECEIVES INSTANT FORGIVENESS (`vv. 3–5` = `LXX 31:3–5` ← `2 SAMUEL 12:13; PROVERBS 28:13; LUKE 15:18–20; 1 JOHN 1:9`)! → When David tried to hide his sin after Bathsheba and Uriah (`vv. 3–4`), his bones wasted away under God’s loving, heavy hand — like a barbed **`thorn` (`ἄκανθαν`, LXX `v. 4`)** lodged deep in his side! The very second David dropped every excuse and confessed **`“against myself”` (`v. 5`)**, God responded instantaneously (`2 Sam 12:13`: *“The LORD ALSO hath put away thy sin!”*) — laying the exact Old Testament foundation for **`1 John 1:9`** (*“If we confess our sins, He is faithful and just to forgive us”*) and the Prodigal Son’s homecoming (`Luke 15:18–20`)!",
+          "preview": "Silent cover-up crushes bones; honest confession receives instant forgiveness (`vv. 3–5` = `LXX 31:3–5` ← `2 Samuel 12:13; Proverbs 28:13; Luke 15:18–20; 1 John 1:9`) → When David tried to hide his sin after Bathsheba and Uriah (`vv. 3–4`), his bones wasted away under God’s loving, heavy hand — like a barbed **`thorn` (`ἄκανθαν`, LXX `v. 4`)** lodged deep in his side. The very second David dropped every excuse and confessed **`“against myself”` (`v. 5`)**, God responded instantaneously (`2 Sam 12:13`: *“The LORD also hath put away thy sin!”*) — laying the exact Old Testament foundation for **`1 John 1:9`** (*“If we confess our sins, He is faithful and just to forgive us”*) and the Prodigal Son’s homecoming (`Luke 15:18–20`).",
           "hebrew": "חַטָּאתִי אוֹדִיעֲךָ וַעֲו‍ֹנִי לֹא־כִסִּיתִי אָמַרְתִּי אוֹדֶה עֲלֵי פְשָׁעַי לַיהוָה וְאַתָּה נָשָׂאתָ עֲו‍ֹן חַטָּאתִי סֶלָה [Ps 32:5] (“I acknowledged my sin to You, and I did not cover my iniquity; I said, I will confess my transgressions to YHWH, and You lifted/forgave the iniquity of my sin. Selah”)",
           "lxx_greek": "τὴν ἁμαρτίαν μου ἐγνώρισα καὶ τὴν ἀνομίαν μου οὐκ ἐκάλυψα· εἶπα Ἐξαγορεύσω κατ᾽ ἐμοῦ τὴν ἀνομίαν μου τῷ κυρίῳ· καὶ σὺ ἀφῆκας τὴν ἀσέβειαν τῆς καρδίας μου [LXX 31:5] (“I made known my sin and did not cover my lawlessness; I said, I will confess my lawlessness against myself to the Lord; and You forgave the ungodliness of my heart”)",
           "nt_key": "Luke 15:18–20; 1 John 1:9",
-          "note": "**Cover vs. Uncover:** Notice the wordplay across `vv. 1 & 5`: when *we* hide/cover our sin (`v. 5`), God uncovers it in conviction (`v. 4`); when we **uncover** our sin in confession (`v. 5`), **God Himself covers it forever (`v. 1`)**!",
+          "note": "**Cover vs. Uncover:** Notice the wordplay across `vv. 1 & 5`: when *we* hide/cover our sin (`v. 5`), God uncovers it in conviction (`v. 4`); when we **uncover** our sin in confession (`v. 5`), **God Himself covers it forever (`v. 1`)**.",
           "confidence": "locked",
           "anchor": "typology_clock",
           "exhibit_id": "psa32_rom4_confession"
@@ -84,11 +84,11 @@
         {
           "phrase": "Therefore shall every holy one pray to thee in a fit time: only in the deluge of many waters they shall not come nigh to him.",
           "type": "personal_note",
-          "preview": "“FOR THIS (`PSALM 32:5`!) EVERY GODLY ONE SHALL PRAY WHILE YOU MAY BE FOUND!” (`v. 6` = `LXX 31:6` — PERSONAL NOTE! ← `ISAIAH 55:6; 2 CORINTHIANS 6:2; HEBREWS 4:16`)! → **Your personal study note on `Psalm 32:6` nails the exact logical hinge of the entire psalm:** **`For “this” (`עַל־זֹאת / ὑπὲρ ταύτης` = “Therefore”) points straight back to `Psalm 32:5` — “I acknowledged my sin unto Thee... and Thou forgavest the iniquity of my sin!”`** Because God’s mercy responds IMMEDIATELY to honest confession (`v. 5`), **every godly person (`חָסִיד / ὅσιος`)** dares to run straight TO God in prayer **`in a time when Thou mayest be found` (`לְעֵת מְצֹא` / `ἐν καιρῷ εὐθέτῳ` — `Isa 55:6; 2 Cor 6:2` *“behold, NOW is the accepted time!”*)**! And when the judgment **`deluge of many waters`** (`κατακλυσμῷ` — Noah’s Flood word!) rushes over the earth, those hidden inside Christ’s forgiveness (`v. 7` *“Thou art my refuge!”*) stay completely safe!",
+          "preview": "“For this (`Psalm 32:5`!) every godly one shall pray while you may be found!” (`v. 6` = `LXX 31:6` — personal note ← `Isaiah 55:6; 2 Corinthians 6:2; Hebrews 4:16`) → **Your personal study note on `Psalm 32:6` nails the exact logical hinge of the entire psalm:** **`For “this” (`עַל־זֹאת / ὑπὲρ ταύτης` = “Therefore”) points straight back to `Psalm 32:5` — “I acknowledged my sin unto Thee... and Thou forgavest the iniquity of my sin!”`** Because God’s mercy responds immediately to honest confession (`v. 5`), **every godly person (`חָסִיד / ὅσιος`)** dares to run straight to God in prayer **`in a time when Thou mayest be found` (`לְעֵת מְצֹא` / `ἐν καιρῷ εὐθέτῳ` — `Isa 55:6; 2 Cor 6:2` *“behold, now is the accepted time!”*)** And when the judgment **`deluge of many waters`** (`κατακλυσμῷ` — Noah’s Flood word) rushes over the earth, those hidden inside Christ’s forgiveness (`v. 7` *“Thou art my refuge!”*) stay completely safe.",
           "hebrew": "עַל־זֹאת יִתְפַּלֵּל כָּל־חָסִיד אֵלֶיךָ לְעֵת מְצֹא רַק לְשֵׁטֶף מַיִם רַבִּים אֵלָיו לֹא יַגִּיעוּ [Ps 32:6] (“Therefore [For this!] let everyone who is godly offer prayer to You at a time when You may be found; surely in the rush of great waters, they shall not reach him”)",
           "lxx_greek": "ὑπὲρ ταύτης προσεύξεται πᾶς ὅσιος πρὸς σὲ ἐν καιρῷ εὐθέτῳ· πλὴν ἐν κατακλυσμῷ ὑδάτων πολλῶν πρὸς αὐτὸν οὐκ ἐγγιοῦσιν [LXX 31:6] (“On account of this every holy one shall pray to You in a fit time; surely in a deluge of many waters they shall not draw near to him”)",
           "nt_key": "2 Corinthians 6:2; Hebrews 3:15; 4:16",
-          "note": "**Personal Note Honored (`v. 6`):** Notice LXX **`ὑπὲρ ταύτης`** (*“on account of THIS [forgiveness in `v. 5`]”*) confirms your exact insight — the promise of mercy in `v. 5` is the magnet that draws every penitent heart to pray before the flood arrives!",
+          "note": "**Personal Note Honored (`v. 6`):** Notice LXX **`ὑπὲρ ταύτης`** (*“on account of this [forgiveness in `v. 5`]”*) confirms your exact insight — the promise of mercy in `v. 5` is the magnet that draws every penitent heart to pray before the flood arrives.",
           "confidence": "locked",
           "anchor": "personal_note",
           "exhibit_id": "psa32_rom4_confession"
@@ -107,7 +107,7 @@
         {
           "phrase": "I will instruct thee and guide thee in this way wherein thou shalt go: I will fix mine eyes upon thee.",
           "type": "typology_clock",
-          "preview": "GUIDED BY GOD’S EYE — NOT DRAGGED LIKE A STUBBORN MULE (`vv. 8–10` = `LXX 31:8–10` ← `JOHN 16:13; JAMES 3:3`)! → Forgiveness (`vv. 1–7`) leads directly into **discipleship (`vv. 8–10`)**: God Himself speaks tenderly — **`“I will fix Mine eyes upon thee”`** — offering intimate, glance-led guidance rather than the harsh **bit and bridle (`v. 9`)** required for stubborn mules! Those who trust YHWH find **`mercy (`chesed`) surrounding them on every side` (`v. 10`)**, turning confession into exuberant joy (`v. 11`)!",
+          "preview": "Guided by God’s eye — not dragged like a stubborn mule (`vv. 8–10` = `LXX 31:8–10` ← `John 16:13; James 3:3`) → Forgiveness (`vv. 1–7`) leads directly into **discipleship (`vv. 8–10`)**: God Himself speaks tenderly — **`“I will fix Mine eyes upon thee”`** — offering intimate, glance-led guidance rather than the harsh **bit and bridle (`v. 9`)** required for stubborn mules. Those who trust YHWH find **`mercy (`chesed`) surrounding them on every side` (`v. 10`)**, turning confession into exuberant joy (`v. 11`).",
           "hebrew": "אַשְׂכִּילְךָ וְאוֹרְךָ בְּדֶרֶךְ־זוּ תֵלֵךְ אִיעֲצָה עָלֶיךָ עֵינִי [Ps 32:8] (“I will instruct you and teach you in the way you should go; I will counsel you with My eye upon you”)",
           "lxx_greek": "συνετιῶ σε καὶ συμβιβῶ σε ἐν ὁδῷ ταύτῃ, ᾗ πορεύσῃ, ἐπιστηριῶ ἐπὶ σὲ τοὺς ὀφθαλμούς μου [LXX 31:8] (“I will instruct you and guide you in this way wherein you shall go; I will fix My eyes upon you”)",
           "nt_key": "John 10:27; 16:13; James 3:3",
@@ -135,7 +135,7 @@
     }
   ],
   "lxx_chapter": 31,
-  "lxx_structural_note": "Brenton LXX tracks **Psalm 32 (`LXX 31:1–11`, offset `0`)** with `[A Psalm] of instruction [Maskil] by David` inline in `v. 1`. **`LXX 31:1–2a` IS QUOTED WORD-FOR-WORD BY PAUL IN `ROMANS 4:7–8`** as David’s own OT proof of **justification by faith apart from works** — pairing David (`Ps 32`) directly with Abraham (`Gen 15:6`)! Notice also **`v. 4`**, where Hebrew MT reads *“my moisture was turned into the drought of summer,”* while LXX paints a sharp physical torment: **`ἐστράφην εἰς ταλαιπωρίαν ἐν τῷ ἐμπαγῆναί μοι ἄκανθαν` (*“while a THORN was fastened in me!”*)** — echoing Paul’s *thorn in the flesh* (`2 Cor 12:7`)!",
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 32 (`LXX 31:1–11`, offset `0`)** with `[A Psalm] of instruction [Maskil] by David` inline in `v. 1`. **`LXX 31:1–2a` is quoted word-for-word by Paul in `Romans 4:7–8`** as David’s own OT proof of **justification by faith apart from works** — pairing David (`Ps 32`) directly with Abraham (`Gen 15:6`). Notice also **`v. 4`**, where Hebrew MT reads *“my moisture was turned into the drought of summer,”* while LXX paints a sharp physical torment: **`ἐστράφην εἰς ταλαιπωρίαν ἐν τῷ ἐμπαγῆναί μοι ἄκανθαν` (*“while a thorn was fastened in me!”*)** — echoing Paul’s *thorn in the flesh* (`2 Cor 12:7`).",
   "exhibits": [
     {
       "id": "psa32_rom4_confession",
@@ -158,7 +158,7 @@
       "rows": [
         [
           "**`vv. 1–2`**",
-          "**Verbatim LXX `οὐ μὴ λογίσηται` (*will NOT impute sin*)** + no guile",
+          "**Verbatim LXX `οὐ μὴ λογίσηται` (*will not impute sin*)** + no guile",
           "**`Romans 4:7–8`**; `2 Cor 5:19`; `John 1:47`"
         ],
         [
@@ -167,8 +167,8 @@
           "`Luke 15:18–20`; **`1 John 1:9`**"
         ],
         [
-          "**`v. 6` (Note!)**",
-          "**Personal Note (`For THIS = Ps 32:5`):** Instant forgiveness draws every godly soul to pray while God may be found before the flood!",
+          "**`v. 6` (Note)**",
+          "**Personal Note (`For THIS = Ps 32:5`):** Instant forgiveness draws every godly soul to pray while God may be found before the flood",
           "`Isa 55:6`; **`2 Cor 6:2`**; `Heb 4:16`"
         ],
         [

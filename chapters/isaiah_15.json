@@ -3,7 +3,7 @@
   "chapter": 15,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "The Sudden Midnight Fall of Moab & the Prophet’s Weeping Heart: Turning east across the Dead Sea to Lot’s descendants in Moab (modern central Jordan), Isaiah announces a shocking overnight collapse—Ar and Kir of Moab fall “in a night” (v. 1). Panic sweeps from Dibon and Mount Nebo to Heshbon and Zoar (vv. 2–5), green streams dry up (v. 6), waters of Dimon run red with blood (v. 9), and yet—unlike vindictive human enemies—Isaiah’s own heart weeps in genuine sorrow over a pagan neighbor’s suffering (v. 5), modeling God’s own grief over judgment (Ezek 33:11)!",
+  "chapter_summary": "The Sudden Midnight Fall of Moab & the Prophet’s Weeping Heart: Turning east across the Dead Sea to Lot’s descendants in Moab (modern central Jordan), Isaiah announces a shocking overnight collapse—Ar and Kir of Moab fall “in a night” (v. 1). Panic sweeps from Dibon and Mount Nebo to Heshbon and Zoar (vv. 2–5), green streams dry up (v. 6), waters of Dimon run red with blood (v. 9), and yet—unlike vindictive human enemies—Isaiah’s own heart weeps in genuine sorrow over a pagan neighbor’s suffering (v. 5), modeling God’s own grief over judgment (Ezek 33:11).",
   "anchors": [
     "politeia_commonwealth",
     "hebrews_9_trigger",
@@ -17,11 +17,11 @@
         {
           "phrase": "By night the land of Moab shall be destroyed; for by night the wall of the land of Moab shall be destroyed.",
           "type": "typology_clock",
-          "preview": "SUDDEN OVERNIGHT COLLAPSE OF MOAB’S FORTRESSES → Repeated twice (“by night... by night”), mirroring Jeremiah 48’s fuller Moab oracle & the suddenness of divine judgment (1 Thess 5:2)!",
+          "preview": "Sudden overnight collapse of Moab’s fortresses → Repeated twice (“by night... by night”), mirroring Jeremiah 48’s fuller Moab oracle & the suddenness of divine judgment (1 Thess 5:2).",
           "hebrew": "כִּי בְּלֵיל שֻׁדַּד עָר מוֹאָב נִדְמָה כִּי בְּלֵיל שֻׁדַּד קִיר־מוֹאָב נִדְמָה (“Because in a night Ar of Moab is laid waste and undone; because in a night Kir of Moab is laid waste and undone”)",
           "lxx_greek": "Νυκτὸς ἀπολεῖται ἡ Μωαβῖτις, νυκτὸς γὰρ ἀπολεῖται τὸ τεῖχος τῆς Μωαβίτιδος (“By night Moab shall perish; for by night the wall of Moab shall perish”)",
           "nt_key": "Jeremiah 48:1–47; Zephaniah 2:8–9; 1 Thessalonians 5:2",
-          "note": "Ar and Kir-hareseth (modern Kerak in Jordan) were Moab’s two seemingly impregnable clifftop fortresses—yet Isaiah foretells their fall in a single night, a prophecy Jeremiah later expands verbatim across Jeremiah 48!",
+          "note": "Ar and Kir-hareseth (modern Kerak in Jordan) were Moab’s two seemingly impregnable clifftop fortresses—yet Isaiah foretells their fall in a single night, a prophecy Jeremiah later expands verbatim across Jeremiah 48.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "isa15_moab_map"
@@ -50,11 +50,11 @@
         {
           "phrase": "The heart of the region of Moab cries within her to Segor; for it is [as] a heifer of three years old:",
           "type": "legal_covenant",
-          "preview": "MT “MY HEART CRIES OUT FOR MOAB” (לִבִּי לְמוֹאָב יִזְעָק) → Even while pronouncing righteous judgment on Israel’s ancient rival, the prophet (and God!) weeps in compassion—never gloating over ruined Gentiles!",
+          "preview": "MT “my heart cries out for Moab” (לִבִּי לְמוֹאָב יִזְעָק) → Even while pronouncing righteous judgment on Israel’s ancient rival, the prophet (and God) weeps in compassion—never gloating over ruined Gentiles.",
           "hebrew": "לִבִּי לְמוֹאָב יִזְעָק בְּרִיחֶהָ עַד־צֹעַר עֶגְלַת שְׁלִשִׁיָּה (“My heart cries out for Moab; her fugitives flee to Zoar, to Eglath-shelishiyah”)",
           "lxx_greek": "ἡ καρδία τῆς Μωαβίτιδος βοᾷ ἐν αὐτῇ ἕως Σηγωρ, δάμαλις γάρ ἐστιν τριετής (“The heart of Moab cries within her to Segor, for she is a three-year-old heifer”)",
           "nt_key": "Luke 19:41; Ezekiel 33:11; Jeremiah 48:31, 36; Genesis 19:22",
-          "note": "Look at the contrast between MT and LXX here! MT has the prophet (and God through him) personally weeping: “MY heart cries out for Moab” (continued in 16:9, 11)—as refugees flee south to Zoar (Segor, the exact little town where Moab’s ancestor Lot fled from Sodom in Genesis 19:22!)!",
+          "note": "Look at the contrast between MT and LXX here. MT has the prophet (and God through him) personally weeping: “My heart cries out for Moab” (continued in 16:9, 11)—as refugees flee south to Zoar (Segor, the exact little town where Moab’s ancestor Lot fled from Sodom in Genesis 19:22).",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "isa15_moab_map"
@@ -65,7 +65,7 @@
           "phrase": "The heart of the region of Moab cries",
           "greek": "ἡ καρδία τῆς Μωαβίτιδος βοᾷ",
           "tag": "LXX ⇄ MT",
-          "tip": "MT reads 'MY heart cries out for Moab' — showing God's own grief over Gentile suffering even in judgment!"
+          "tip": "MT reads 'my heart cries out for Moab' — showing God's own grief over Gentile suffering even in judgment."
         }
       ]
     },
@@ -91,11 +91,11 @@
         {
           "phrase": "And the water of Dimon shall be filled with blood: for I will bring Arabians upon Dimon, and I will take away the seed of Moab,",
           "type": "lxx_bridge",
-          "preview": "WORDPLAY ON “DIMON / DAM (BLOOD)” + LXX’S “ARABIANS” → MT pun turns Dibon into Dimon (from dam, “blood”) and warns of a lion on survivors; LXX updates “lion” to “Arabians” (Nabateans)!",
+          "preview": "Wordplay on “Dimon / dam (blood)” + LXX’s “Arabians” → MT pun turns Dibon into Dimon (from dam, “blood”) and warns of a lion on survivors; LXX updates “lion” to “Arabians” (Nabateans).",
           "hebrew": "כִּי מֵי דִימוֹן מָלְאוּ דָם כִּי־אָשִׁית עַל־דִּימוֹן נוֹסָפוֹת לִפְלֵיטַת מוֹאָב אַרְיֵה (“For the waters of Dimon are full of blood [dam]; yet I will bring even more upon Dimon—a lion for those of Moab who escape”)",
           "lxx_greek": "τὸ δὲ ὕδωρ τὸ Διμων πλησθήσεται αἵματος· ἐπάξω γὰρ ἐπὶ Διμων Ἄραβας καὶ ἀρῶ τὸ σπέρμα Μωαβ (“And the water of Dimon shall be filled with blood; for I will bring Arabians upon Dimon and take away the seed of Moab”)",
           "nt_key": "Revelation 16:4; Jeremiah 48:47; Isaiah 16:5",
-          "note": "Isaiah deliberately alters the Moabite capital’s name from Dibon (v. 2) to Dimon so it chimes with Hebrew דָם (dam, “blood”)! Notice too that God’s severity against Moab’s pride is never the last word—Chapter 16 immediately offers Moab refuge under “a throne established in mercy in the Tabernacle of David” (16:5)!",
+          "note": "Isaiah deliberately alters the Moabite capital’s name from Dibon (v. 2) to Dimon so it chimes with Hebrew דָם (dam, “blood”). Notice too that God’s severity against Moab’s pride is never the last word—Chapter 16 immediately offers Moab refuge under “a throne established in mercy in the Tabernacle of David” (16:5).",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "isa15_moab_map"
@@ -112,7 +112,7 @@
     }
   ],
   "lxx_chapter": 15,
-  "lxx_structural_note": "MT 15 = LXX 15 (exact 9-verse alignment). Look at a striking LXX geographical detail in vv. 7 and 9: where MT reads “the brook of the willows” (v. 7) and “a lion upon those who escape” (v. 9), LXX translates “I will bring the Arabians [τοὺς Ἄραβας] upon the valley / upon Dimon”—reflecting the later Nabatean Arab takeover of Moabite territory!",
+  "lxx_structural_note": "MT 15 = LXX 15 (exact 9-verse alignment). Look at a striking LXX geographical detail in vv. 7 and 9: where MT reads “the brook of the willows” (v. 7) and “a lion upon those who escape” (v. 9), LXX translates “I will bring the Arabians [τοὺς Ἄραβας] upon the valley / upon Dimon”—reflecting the later Nabatean Arab takeover of Moabite territory.",
   "exhibits": [
     {
       "id": "isa15_moab_map",
@@ -137,7 +137,7 @@
         ],
         [
           "Segor / Zoar (v. 5)",
-          "“MY heart cries out for Moab” as fugitives flee to Lot’s town",
+          "“My heart cries out for Moab” as fugitives flee to Lot’s town",
           "Connects Moab back to Lot’s escape from Sodom (Gen 19:22)"
         ],
         [

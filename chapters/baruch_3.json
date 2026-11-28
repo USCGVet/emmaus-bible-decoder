@@ -5,7 +5,7 @@
   "st_category": "LXX APOCRYPHA",
   "translation": "LXX (Brenton 1851 · Public Domain)",
   "manifest_badge": "LXX 3",
-  "chapter_summary": "Echoes **Deuteronomy 30:12–13** (*“Who hath gone up into heaven… Who hath gone over the sea?”*) and crowns it with the breathtaking climax: **“Afterward did He shew Himself upon earth, and conversed with men”** (**v. 37**)—bridging Moses straight into **Romans 10:6–8** and **John 1:14**!",
+  "chapter_summary": "Echoes **Deuteronomy 30:12–13** (*“Who hath gone up into heaven… Who hath gone over the sea?”*) and crowns it with the remarkable climax: **“Afterward did He shew Himself upon earth, and conversed with men”** (**v. 37**)—bridging Moses straight into **Romans 10:6–8** and **John 1:14**.",
   "lxx_structural_note": "Attributed to Jeremiah's scribe Baruch during the Babylonian exile; weaves Daniel 9's penitential prayer, Deuteronomy 30's heavenly Wisdom ('who has gone up to heaven?', Bar 3:29 → Rom 10:6), and Isaiah's comfort of Zion into Second Temple liturgy.",
   "anchors": [],
   "verses": [
@@ -167,11 +167,11 @@
         {
           "phrase": "Who hath gone up into heaven, and taken her, and brought her down from the clouds?",
           "type": "lxx_bridge",
-          "preview": "Echoes Deuteronomy 30:12 & directly parallels Paul's Christ-exegesis in Romans 10:6–7!",
+          "preview": "Echoes Deuteronomy 30:12 & directly parallels Paul's Christ-exegesis in Romans 10:6–7.",
           "hebrew": "מִי יַעֲלֶה־לָּנוּ הַשָּׁמַיְמָה (Deut 30:12 — “Who will ascend into heaven for us?”)",
           "lxx_greek": "τίς ἀνέβη εἰς τὸν οὐρανὸν καὶ ἔλαβεν αὐτὴν καὶ κατεβίβασεν αὐτὴν ἐκ τῶν νεφελῶν (“Who ascended into heaven and took her and brought her down from the clouds?”)",
           "nt_key": "Deuteronomy 30:12–14; Proverbs 30:4; John 3:13; Romans 10:6–8",
-          "note": "Baruch re-reads **Deuteronomy 30:12** (*“Who will go up to heaven to fetch the commandment?”*) in terms of divine **Wisdom** descending to earth—the exact interpretive move Paul makes for **Christ** in **Romans 10:6–7** (*“Who will ascend into heaven?—that is, to bring Christ down”*)!",
+          "note": "Baruch re-reads **Deuteronomy 30:12** (*“Who will go up to heaven to fetch the commandment?”*) in terms of divine **Wisdom** descending to earth—the exact interpretive move Paul makes for **Christ** in **Romans 10:6–7** (*“Who will ascend into heaven?—that is, to bring Christ down”*).",
           "confidence": "locked",
           "exhibit_id": "baruch3_wisdom_incarnation"
         }
@@ -219,12 +219,12 @@
         {
           "phrase": "Afterward did he shew himself upon earth, and conversed with men",
           "type": "second_temple",
-          "preview": "FAMOUS EARLY-CHURCH INCARNATION BRIDGE -> 'Appeared on earth and lived among humans' (John 1:14!)",
+          "preview": "Famous early-Church Incarnation bridge -> 'Appeared on earth and lived among humans' (John 1:14).",
           "hebrew": "וַיִּשְׁכֹּן בְּתוֹכֵנוּ (va-yishkon be-tokhenu — “tabernacling and dwelling among humanity”)",
           "lxx_greek": "μετὰ τοῦτο ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη (Rahlfs Bar 3:38 — “After this she/He appeared on earth and lived among humans”)",
-          "second_temple_bridge": "Quoted constantly by Irenaeus, Clement of Alexandria, and Athanasius alongside John 1:14 ('the Word became flesh and dwelt among us')!",
+          "second_temple_bridge": "Quoted constantly by Irenaeus, Clement of Alexandria, and Athanasius alongside John 1:14 ('the Word became flesh and dwelt among us').",
           "nt_key": "Deuteronomy 30:12; Proverbs 8:31; John 1:14; Philippians 2:7; 1 Timothy 3:16",
-          "note": "In Baruch's original Jewish setting, v. 37 describes **God's Wisdom / Torah** appearing on earth and dwelling among humanity (`ἐν τοῖς ἀνθρώποις συνανεστράφη`, *lived/conversed among mortals*). Early Christians saw in this verse an astonishing linguistic anticipation of **John 1:14** (*“the Word became flesh and tabernacled among us”*) and **1 Timothy 3:16** (*“manifested in the flesh”*)!",
+          "note": "In Baruch's original Jewish setting, v. 37 describes **God's Wisdom / Torah** appearing on earth and dwelling among humanity (`ἐν τοῖς ἀνθρώποις συνανεστράφη`, *lived/conversed among mortals*). Early Christians saw in this verse a striking linguistic anticipation of **John 1:14** (*“the Word became flesh and tabernacled among us”*) and **1 Timothy 3:16** (*“manifested in the flesh”*).",
           "confidence": "locked",
           "exhibit_id": "baruch3_wisdom_incarnation"
         }
@@ -234,7 +234,7 @@
           "phrase": "shew himself upon earth, and conversed with men",
           "greek": "ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη",
           "tag": "John 1:14 Echo",
-          "tip": "Rahlfs LXX Baruch 3:38! Note `ὤφθη` (*appeared/was seen*, same aorist passive as 1 Timothy 3:16!) + `συνανεστράφη` (*walked/dwelt alongside mortals*). Early Fathers prized this as a Second Temple bridge to **John 1:14**."
+          "tip": "Rahlfs LXX Baruch 3:38. Note `ὤφθη` (*appeared/was seen*, same aorist passive as 1 Timothy 3:16) + `συνανεστράφη` (*walked/dwelt alongside mortals*). Early Fathers prized this as a Second Temple bridge to **John 1:14**."
         }
       ]
     }
@@ -269,7 +269,7 @@
         [
           "v. 37 (LXX 3:38 · Appeared on earth)",
           "`ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη`",
-          "**John 1:14** (*dwelt among us*) & **1 Timothy 3:16** (*manifested in the flesh*, same verb `ὤφθη`!)."
+          "**John 1:14** (*dwelt among us*) & **1 Timothy 3:16** (*manifested in the flesh*, same verb `ὤφθη`)."
         ]
       ]
     }

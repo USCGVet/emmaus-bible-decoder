@@ -5,7 +5,7 @@
   "st_category": "APOCRYPHA · 4 EZRA",
   "translation": "World English Bible (Public Domain · 4 Ezra)",
   "manifest_badge": "4 Ezra 4",
-  "chapter_summary": "The archangel Uriel humbles Ezra with creation riddles and reveals the heavenly chambers where **the souls of the righteous cry, “How long?”** and are told to wait **“until the number is fulfilled of those who are like you”** (**vv. 35–37**) — an astonishing parallel to **Revelation 6:10–11**!",
+  "chapter_summary": "The archangel Uriel humbles Ezra with creation riddles and reveals the heavenly chambers where **the souls of the righteous cry, “How long?”** and are told to wait **“until the number is fulfilled of those who are like you”** (**vv. 35–37**) — a striking parallel to **Revelation 6:10–11**.",
   "lxx_structural_note": "Also known as 4 Ezra (core chs. 3–14 written ~AD 90–100 after Jerusalem's destruction, framed by chs. 1–2 and 15–16). Parallel contemporary to Revelation & Paul: souls crying 'How long?' (4:35 → Rev 6:10), creation groaning (6:55 → Rom 8:22), and the Man rising on clouds with fire from His mouth (13:3–10 → Rev 19:15).",
   "anchors": [],
   "verses": [
@@ -208,11 +208,11 @@
         {
           "phrase": "souls of the righteous ask about these things in their chambers, saying, ‘How long will we be here",
           "type": "second_temple",
-          "preview": "Direct late-1st-century apocalyptic twin to the martyrs under the altar crying 'How long?' in Revelation 6:10!",
+          "preview": "Direct late-1st-century apocalyptic twin to the martyrs under the altar crying 'How long?' in Revelation 6:10.",
           "hebrew": "עַד־מָתַי אֲדֹנָי (ad-matai Adonai — “How long, O Lord?”)",
           "lxx_greek": "ἕως πότε, ὁ δεσπότης (heōs pote, ho despotēs — “How long, O Sovereign Lord?”)",
           "nt_key": "Revelation 6:10–11; Luke 18:7; Zechariah 1:12",
-          "note": "Written in the very same decade as the Book of Revelation (~AD 90–100), 2 Esdras 4:35–37 mirrors Revelation 6:10–11 almost line-for-line: waiting souls asking 'How long?', answered that God will not move the clock until the exact predetermined number of the righteous is completed!",
+          "note": "Written in the very same decade as the Book of Revelation (~AD 90–100), 2 Esdras 4:35–37 mirrors Revelation 6:10–11 almost line-for-line: waiting souls asking 'How long?', answered that God will not move the clock until the exact predetermined number of the righteous is completed.",
           "confidence": "locked"
         }
       ]
@@ -224,7 +224,7 @@
         {
           "phrase": "When the number is fulfilled of those who are like you",
           "type": "typology_clock",
-          "preview": "Fixed heavenly fullness-count mirroring Revelation 6:11 & Romans 11:25 ('until the fullness of the Gentiles be come in')!",
+          "preview": "Fixed heavenly fullness-count mirroring Revelation 6:11 & Romans 11:25 ('until the fullness of the Gentiles be come in').",
           "hebrew": "עַד מְלֹאת הַמִּסְפָּר (ad melot ha-mispar — “until the appointed number is filled”)",
           "lxx_greek": "ἕως πληρωθῇ ὁ ἀριθμός (heōs plērōthē ho arithmos — “until the number be fulfilled”)",
           "nt_key": "Revelation 6:11; Romans 11:25; Hebrews 11:40",

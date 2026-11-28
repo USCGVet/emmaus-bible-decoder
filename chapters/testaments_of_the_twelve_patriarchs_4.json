@@ -5,7 +5,7 @@
   "st_category": "SECOND TEMPLE · PATRIARCHAL",
   "translation": "Ante-Nicene Fathers Vol. 8 (1885 · Public Domain)",
   "manifest_badge": "T. Judah",
-  "chapter_summary": "**Testament of Judah (Ch. 4)**: Foretells the **resurrection of Abraham, Isaac, Jacob, and the twelve tribes** as **one people**, Beliar cast into eternal fire, and the great **Beatitudes reversal**—those who died in grief rising in joy, the poor made rich, the hungry filled (**vv. 130–132 → Luke 6:20–21; Matt 8:11**)!",
+  "chapter_summary": "**Testament of Judah (Ch. 4)**: Foretells the **resurrection of Abraham, Isaac, Jacob, and the twelve tribes** as **one people**, Beliar cast into eternal fire, and the great **Beatitudes reversal**—those who died in grief rising in joy, the poor made rich, the hungry filled (**vv. 130–132 → Luke 6:20–21; Matt 8:11**).",
   "lxx_structural_note": "Twelve deathbed addresses modeled on Genesis 49 (with Aramaic Levi & Hebrew Naphtali roots found at Qumran, later transmitted and glossed by early Christians). Rich witness to Second Temple ethics of heart-forgiveness (T. Gad 6 → Luke 17:3–4), Joseph-Christ typology, and Levi/Judah priest-king messianism (T. Levi 18 → Matt 3:16; Heb 7).",
   "anchors": [],
   "verses": [
@@ -663,11 +663,11 @@
         {
           "phrase": "a Star arise to you from Jacob in peace, and a Man shall rise from my seed, like the Sun of righteousness, walking with the sons of men in meekness and righteousness, and no sin shall be found in Him",
           "type": "second_temple",
-          "preview": "TESTAMENT OF JUDAH 24: Star of Jacob (Num 24:17) + Sun of Righteousness (Mal 4:2) + Sinless Man (1 Pet 2:22)!",
+          "preview": "Testament of Judah 24: Star of Jacob (Num 24:17) + Sun of Righteousness (Mal 4:2) + Sinless Man (1 Pet 2:22).",
           "hebrew": "דָּרַךְ כּוֹכָב מִיַּעֲקֹב (Num 24:17 — “a Star shall come out of Jacob”)",
           "lxx_greek": "ἀνατελεῖ ὑμῖν ἄστρον ἐξ Ιακωβ ἐν εἰρήνῃ… ὡς ἥλιος δικαιοσύνης… καὶ πᾶσα ἁμαρτία οὐχ εὑρεθήσεται ἐν αὐτῷ (“a star shall rise from Jacob… like the Sun of righteousness… and no sin shall be found in Him”)",
           "nt_key": "Numbers 24:17; Isaiah 11:1–2; Malachi 4:2; Matthew 2:2; 1 Peter 2:22; Revelation 22:16",
-          "note": "In **Testament of Judah 24** (`vv. 126–129`), four Old Testament prophecies fuse into a single royal portrait: **Numbers 24:17** (*Star from Jacob*), **Malachi 4:2** (*Sun of Righteousness*), **Isaiah 11:1–10** (*Branch/Root bringing salvation to the Gentiles*, vv. 128–129), and **Isaiah 53:9** (*no sin found in Him* → **1 Peter 2:22**). Notice how v. 127 also echoes **heavens opening to pour out the Spirit from the Holy Father** (Acts 2:33)!",
+          "note": "In **Testament of Judah 24** (`vv. 126–129`), four Old Testament prophecies fuse into a single royal portrait: **Numbers 24:17** (*Star from Jacob*), **Malachi 4:2** (*Sun of Righteousness*), **Isaiah 11:1–10** (*Branch/Root bringing salvation to the Gentiles*, vv. 128–129), and **Isaiah 53:9** (*no sin found in Him* → **1 Peter 2:22**). Notice how v. 127 also echoes **heavens opening to pour out the Spirit from the Holy Father** (Acts 2:33).",
           "confidence": "locked",
           "exhibit_id": "t12p_judah_star_branch"
         }
@@ -685,11 +685,11 @@
         {
           "phrase": "This is the Branch of God Most High, and this the Well-spring unto life for all flesh",
           "type": "prophetic_link",
-          "preview": "THE BRANCH (Zech 3:8; Jer 23:5) + FOUNTAIN OF LIVING WATER FOR ALL FLESH (John 4:14; 7:37–38)!",
+          "preview": "The Branch (Zech 3:8; Jer 23:5) + Fountain of Living Water for All Flesh (John 4:14; 7:37–38).",
           "hebrew": "צֶמַח (Tsemach — “The Branch”, Zech 3:8; 6:12)",
           "lxx_greek": "οὗτος ὁ βλαστὸς θεοῦ ὑψίστου, καὶ αὕτη ἡ πηγὴ εἰς ζωὴν πάσης σαρκός (“This is the Branch of God Most High, and this the fountain unto life for all flesh”)",
           "nt_key": "Isaiah 11:1; Jeremiah 23:5; Zechariah 3:8; John 4:14; John 7:38; Revelation 21:6",
-          "note": "Combines the royal Messianic title **Branch** (`צֶמַח`, Jeremiah 23:5; Zechariah 3:8) with **“Well-spring unto life for all flesh”** (`πηγὴ εἰς ζωὴν`)—directly echoing Jesus' promise in **John 4:14** (*“a spring of water welling up to eternal life”*) and **Revelation 21:6**!",
+          "note": "Combines the royal Messianic title **Branch** (`צֶמַח`, Jeremiah 23:5; Zechariah 3:8) with **“Well-spring unto life for all flesh”** (`πηγὴ εἰς ζωὴν`)—directly echoing Jesus' promise in **John 4:14** (*“a spring of water welling up to eternal life”*) and **Revelation 21:6**.",
           "confidence": "locked",
           "exhibit_id": "t12p_judah_star_branch"
         }
@@ -699,7 +699,7 @@
           "phrase": "Well-spring unto life for all flesh",
           "greek": "πηγὴ εἰς ζωὴν πάσης σαρκός",
           "tag": "John 4:14 Echo",
-          "tip": "Greek **`πηγὴ εἰς ζωήν`** (*fountain unto life*) mirrors Jesus' words to the Samaritan woman in **John 4:14** (`πηγὴ ὕδατος ἁλλομένου εἰς ζωὴν αἰώνιον`)—extending Messiah's living water to **all flesh** (Gentiles included, v. 129)!"
+          "tip": "Greek **`πηγὴ εἰς ζωήν`** (*fountain unto life*) mirrors Jesus' words to the Samaritan woman in **John 4:14** (`πηγὴ ὕδατος ἁλλομένου εἰς ζωὴν αἰώνιον`)—extending Messiah's living water to **all flesh** (Gentiles included, v. 129)."
         }
       ]
     },
@@ -725,7 +725,7 @@
         {
           "phrase": "they who have lived in poverty for the Lord's sake shall be made rich, and they who have been in want shall be filled",
           "type": "second_temple",
-          "preview": "Remarkable parallel to Jesus' Beatitudes in Luke 6:20–21 ('Blessed be ye poor… Blessed are ye that hunger now: for ye shall be filled')!",
+          "preview": "Remarkable parallel to Jesus' Beatitudes in Luke 6:20–21 ('Blessed be ye poor… Blessed are ye that hunger now: for ye shall be filled').",
           "hebrew": "עֲנָוִים וּרְעֵבִים (anavim u-re’evim — “the poor and hungry for the LORD’s sake”)",
           "lxx_greek": "οἱ ἐν πτωχείᾳ διὰ κύριον πλουτισθήσονται, καὶ οἱ ἐν πενίᾳ ἐμπλησθήσονται (hoi en ptōcheia… ploutisthēsontai — “those in poverty for the Lord shall be enriched and filled”)",
           "nt_key": "Luke 6:20–21; Matthew 5:3–6; 2 Corinthians 8:9; Revelation 21:4",

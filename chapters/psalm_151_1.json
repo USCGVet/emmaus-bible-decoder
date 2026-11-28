@@ -5,8 +5,8 @@
   "st_category": "LXX APOCRYPHA",
   "translation": "LXX (Brenton 1851 · Public Domain)",
   "manifest_badge": "LXX Ps 151",
-  "chapter_summary": "The supernumerary **Psalm 151** appended to the Greek Septuagint—independently confirmed in **Hebrew at Qumran (11QPsᵃ)**! Recounts David’s humble youth tending sheep, his anointing over his tall brothers, and his slaying of Goliath with the giant’s own sword.",
-  "lxx_structural_note": "For centuries scholars wondered if Psalm 151 was a late Greek composition—until the Dead Sea Scrolls yielded the authentic Hebrew original in 11QPsᵃ (11Q5, preserved as Psalms 151A & 151B), proving the Septuagint translated a genuine Hebrew Second Temple psalm!",
+  "chapter_summary": "The supernumerary **Psalm 151** appended to the Greek Septuagint—independently confirmed in **Hebrew at Qumran (11QPsᵃ)**. Recounts David’s humble youth tending sheep, his anointing over his tall brothers, and his slaying of Goliath with the giant’s own sword.",
+  "lxx_structural_note": "For centuries scholars wondered if Psalm 151 was a late Greek composition—until the Dead Sea Scrolls yielded the authentic Hebrew original in 11QPsᵃ (11Q5, preserved as Psalms 151A & 151B), proving the Septuagint translated a genuine Hebrew Second Temple psalm.",
   "anchors": [],
   "verses": [
     {
@@ -16,10 +16,10 @@
         {
           "phrase": "I was small among my brethren, and youngest in my father's house: I tended my father's sheep",
           "type": "lxx_bridge",
-          "preview": "REDISCOVERED IN ORIGINAL HEBREW AT QUMRAN (11QPsᵃ) AFTER 2,000 YEARS ONLY IN GREEK!",
+          "preview": "Rediscovered in original Hebrew at Qumran (11QPsᵃ) after 2,000 years only in Greek.",
           "hebrew": "קטן הייתי מאחי וצעיר מבני אבי וישימני רועה לצאנו (11QPsᵃ Col. 28 — “Smaller was I than my brothers, youngest of my father's sons; so he made me shepherd of his flock”)",
           "lxx_greek": "μικρὸς ἤμην ἐν τοῖς ἀδελφοῖς μου καὶ νεώτερος ἐν τῷ οἴκῳ τοῦ πατρός μου ἐποίμαινον τὰ πρόβατα τοῦ πατρός μου (“I was small among my brothers and youngest in my father's house; I tended my father's sheep”)",
-          "second_temple_bridge": "For 2,000 years scholars debated whether Psalm 151 was composed in Greek — until 1956 when the Great Psalms Scroll (11Q5 / 11QPsᵃ) from Qumran Cave 11 revealed the ORIGINAL HEBREW poem (split into 151A & 151B)!",
+          "second_temple_bridge": "For 2,000 years scholars debated whether Psalm 151 was composed in Greek — until 1956 when the Great Psalms Scroll (11Q5 / 11QPsᵃ) from Qumran Cave 11 revealed the original Hebrew poem (split into 151A & 151B).",
           "nt_key": "1 Samuel 16:11–13; 1 Samuel 17:40–51; John 10:11; 1 Corinthians 1:27",
           "note": "Included at the close of the Greek Septuagint Psalter with the honest heading *“outside the number [of 150],”* **Psalm 151** celebrates God choosing the overlooked youngest shepherd-boy (**1 Samuel 16:7–13**) over his tall brothers—echoing **1 Corinthians 1:27** (*“God chose what is weak in the world to shame the strong”*) and the **Good Shepherd** motif (**John 10:11**).",
           "confidence": "locked",
@@ -37,7 +37,7 @@
           "greek": "ἔξωθεν τοῦ ἀριθμοῦ (outside the number 150)",
           "hebrew": "11QPsᵃ (Qumran Cave 11 Hebrew Scroll)",
           "tag": "Dead Sea Scroll Find",
-          "tip": "Even the LXX superscription openly marks Psalm 151 as *“outside the number”* of the 150 canonical Psalms—yet Cave 11 at Qumran (`11Q5`) astonishingly preserved its original Hebrew text (split into two poems, 151A and 151B)!"
+          "tip": "Even the LXX superscription openly marks Psalm 151 as *“outside the number”* of the 150 canonical Psalms—yet Cave 11 at Qumran (`11Q5`) astonishingly preserved its original Hebrew text (split into two poems, 151A and 151B)."
         }
       ]
     },
@@ -73,11 +73,11 @@
         {
           "phrase": "drew his own sword, and beheaded him, and removed reproach from the children of Israel",
           "type": "typology_clock",
-          "preview": "DEFEATING THE GIANT WITH HIS OWN WEAPON -> Classic typology of Christ defeating Death by dying (Hebrews 2:14)!",
+          "preview": "Defeating the giant with his own weapon -> Classic typology of Christ defeating Death by dying (Hebrews 2:14).",
           "hebrew": "וַיִּשְׁלֹף אֶת־חַרְבּוֹ (1 Sam 17:51 — “and drew Goliath's own sword”)",
           "lxx_greek": "ἐγὼ δὲ σπασάμενος τὴν παρ᾿ αὐτοῦ μάχαιραν ἀπεκεφάλισα αὐτὸν καὶ ἦρα ὄνειδος ἐξ υἱῶν Ισραηλ (“I drew his own sword and beheaded him and removed reproach from the sons of Israel”)",
           "nt_key": "1 Samuel 17:51; Genesis 3:15; Colossians 2:15; Hebrews 2:14",
-          "note": "David did not even bring a sword to the Valley of Elah (**1 Samuel 17:50**)—he slew Goliath and cut off his head with **Goliath's own sword**! That exact reversal prefigures **Hebrews 2:14**: Christ entered death itself *“that **through death** He might destroy the one who has the power of death, that is, the devil!”*",
+          "note": "David did not even bring a sword to the Valley of Elah (**1 Samuel 17:50**)—he slew Goliath and cut off his head with **Goliath's own sword**. That exact reversal prefigures **Hebrews 2:14**: Christ entered death itself *“that **through death** He might destroy the one who has the power of death, that is, the devil!”*",
           "confidence": "locked",
           "exhibit_id": "ps151_qumran_david"
         }
@@ -103,18 +103,18 @@
       "rows": [
         [
           "Heading & v. 1 (Smallest shepherd)",
-          "LXX openly calls it `ἔξωθεν τοῦ ἀριθμοῦ` (*outside the 150*). 11QPs-a preserves a longer Hebrew poem where hills & trees cannot praise God without David's harp!",
+          "LXX openly calls it `ἔξωθεν τοῦ ἀριθμοῦ` (*outside the 150*). 11QPs-a preserves a longer Hebrew poem where hills & trees cannot praise God without David's harp",
           "**1 Samuel 16:11** & **1 Corinthians 1:27** (God chooses the smallest and overlooked)."
         ],
         [
           "v. 4 (Anointed from the flock)",
-          "LXX says God sent His *angel/messenger* (`ἄγγελον` = Prophet Samuel!) to anoint David.",
+          "LXX says God sent His *angel/messenger* (`ἄγγελον` = Prophet Samuel) to anoint David.",
           "**1 Samuel 16:13** & **Psalm 78:70–71** (taken from following sheep to shepherd Israel)."
         ],
         [
           "v. 7 (Goliath's own sword)",
           "`σπασάμενος τὴν παρ᾿ αὐτοῦ μάχαιραν ἀπεκεφάλισα αὐτόν` — removing Israel's reproach.",
-          "**1 Samuel 17:51** -> **Hebrews 2:14** (Christ disarms Death using Death's own weapon!)."
+          "**1 Samuel 17:51** -> **Hebrews 2:14** (Christ disarms Death using Death's own weapon)."
         ]
       ]
     }

@@ -5,8 +5,8 @@
   "st_category": "APOCRYPHA · 4 EZRA",
   "translation": "World English Bible (Public Domain · 4 Ezra)",
   "manifest_badge": "4 Ezra 7",
-  "chapter_summary": "The centerpiece of 4 Ezra (including the rediscovered **Missing Fragment, vv. 36–105**!): reveals the temporary **400-year Messianic reign** followed by universal resurrection (**vv. 28–32**) and laments the inherited **“evil heart” (*yetzer ha-ra*)** from Adam (**v. 48 → Romans 5:12–19**).",
-  "lxx_structural_note": "Note on v. 28: While the Latin Vulgate reads 'my son Jesus' (an early Christian scribe's gloss for 'my servant/son the Messiah' preserved in the Syriac/Ethiopic manuscripts), the chapter is an extraordinary contemporary parallel to Paul's Romans 5 & 1 Corinthians 15:24–28!",
+  "chapter_summary": "The centerpiece of 4 Ezra (including the rediscovered **Missing Fragment, vv. 36–105**): reveals the temporary **400-year Messianic reign** followed by universal resurrection (**vv. 28–32**) and laments the inherited **“evil heart” (*yetzer ha-ra*)** from Adam (**v. 48 → Romans 5:12–19**).",
+  "lxx_structural_note": "Note on v. 28: While the Latin Vulgate reads 'my son Jesus' (an early Christian scribe's gloss for 'my servant/son the Messiah' preserved in the Syriac/Ethiopic manuscripts), the chapter is an extraordinary contemporary parallel to Paul's Romans 5 & 1 Corinthians 15:24–28.",
   "anchors": [],
   "verses": [
     {
@@ -173,12 +173,12 @@
         {
           "phrase": "my son Jesus will be revealed with those who are with him, and those who remain will rejoice four hundred years",
           "type": "second_temple",
-          "preview": "TEXTUAL HONESTY + REVELATION 20 BRIDGE: Temporary Messianic Kingdom (400 yrs -> Rev 20's 1,000 yrs) & Latin Christian copyist gloss 'Jesus' for 'the Messiah'!",
+          "preview": "Textual Honesty + Revelation 20 bridge: Temporary Messianic Kingdom (400 yrs -> Rev 20's 1,000 yrs) & Latin Christian copyist gloss 'Jesus' for 'the Messiah'.",
           "hebrew": "מְשִׁיחִי (original Jewish text: “my son the Messiah”, preserved in Syriac/Ethiopic!)",
           "lxx_greek": "ἐβασίλευσαν μετὰ τοῦ Χριστοῦ χίλια ἔτη (Rev 20:4 — “reigned with Christ a thousand years”)",
-          "second_temple_bridge": "Notice the textual honesty clue: Latin Vulgate scribes wrote 'my son Jesus' (v. 28), whereas older Syriac/Arabic/Ethiopic witnesses preserve the original Jewish reading 'my son the Messiah'!",
+          "second_temple_bridge": "Notice the textual honesty clue: Latin Vulgate scribes wrote 'my son Jesus' (v. 28), whereas older Syriac/Arabic/Ethiopic witnesses preserve the original Jewish reading 'my son the Messiah'.",
           "nt_key": "Genesis 15:13; Psalm 90:15; 1 Corinthians 15:24–28; Revelation 20:4–13",
-          "note": "Written around AD 100 (the exact decade of Revelation!), **2 Esdras 7:28–32** proves First-Century Jewish apocalypticism already expected a **temporary earthly Messianic kingdom** (400 years here, matching Genesis 15:13; 1,000 years in **Revelation 20:4**!) followed by a **general resurrection** where earth, dust, and the secret chambers deliver up the dead (**v. 32** → **Revelation 20:13**)! (And notice the copyist footnote: *“Jesus”* in the Latin text is a later Christian gloss over the original *“Messiah.”*)",
+          "note": "Written around AD 100 (the exact decade of Revelation), **2 Esdras 7:28–32** proves First-Century Jewish apocalypticism already expected a **temporary earthly Messianic kingdom** (400 years here, matching Genesis 15:13; 1,000 years in **Revelation 20:4**) followed by a **general resurrection** where earth, dust, and the secret chambers deliver up the dead (**v. 32** → **Revelation 20:13**) (And notice the copyist footnote: *“Jesus”* in the Latin text is a later Christian gloss over the original *“Messiah.”*)",
           "confidence": "locked"
         }
       ],
@@ -186,7 +186,7 @@
         {
           "phrase": "my son Jesus",
           "tag": "Latin Copyist Gloss",
-          "tip": "Textual honesty note: the **Latin Vulgate** (behind WEB/KJV 2 Esdras) reads *“my son Jesus”*, whereas the Syriac and Ethiopic versions preserve the original Jewish text **“my son the Messiah”** (cf. v. 29 *“my son Christ/Messiah”*)!"
+          "tip": "Textual honesty note: the **Latin Vulgate** (behind WEB/KJV 2 Esdras) reads *“my son Jesus”*, whereas the Syriac and Ethiopic versions preserve the original Jewish text **“my son the Messiah”** (cf. v. 29 *“my son Christ/Messiah”*)."
         }
       ]
     },
@@ -212,7 +212,7 @@
         {
           "phrase": "earth will restore those who are asleep in it, and the dust those who dwell in it in silence",
           "type": "typology_clock",
-          "preview": "Earth & secret chambers surrendering the dead → Direct parallel to Revelation 20:13 & Daniel 12:2!",
+          "preview": "Earth & secret chambers surrendering the dead → Direct parallel to Revelation 20:13 & Daniel 12:2.",
           "hebrew": "יְשֵׁנֵי אַדְמַת־עָפָר (yeshenei admat-afar — “those who sleep in the dust of the earth”, Dan 12:2)",
           "lxx_greek": "ἀποδώσει ἡ γῆ τοὺς κοιμωμένους (apodōsei hē gē tous koimōmenous — “the earth shall give back those asleep”)",
           "nt_key": "Revelation 20:13; Daniel 12:2; Isaiah 26:19; 1 Thessalonians 4:14",
@@ -303,11 +303,11 @@
         {
           "phrase": "an evil heart has grown up in us, which has led us astray",
           "type": "legal_covenant",
-          "preview": "Cor malignum (Hebrew yetzer ha-ra) inherited from Adam → Illuminates Paul's anguish in Romans 5:12 & 7:18–24!",
+          "preview": "Cor malignum (Hebrew yetzer ha-ra) inherited from Adam → Illuminates Paul's anguish in Romans 5:12 & 7:18–24.",
           "hebrew": "יֵצֶר הָרַע (yetzer ha-ra — “the evil inclination/heart”)",
           "lxx_greek": "καρδία πονηρά (kardia ponēra — “evil heart inherited from Adam”)",
           "nt_key": "Romans 5:12–19; Romans 7:18–24; Genesis 6:5",
-          "note": "Ezra cries out in 7:118 ('O Adam, what have you done? For though it was you who sinned, the fall was not yours alone, but ours also!'), showing the exact Jewish theology of Adamic solidarity that Paul answers with the Second Adam, Christ, in Romans 5:12–21!",
+          "note": "Ezra cries out in 7:118 ('O Adam, what have you done? For though it was you who sinned, the fall was not yours alone, but ours also!'), showing the exact Jewish theology of Adamic solidarity that Paul answers with the Second Adam, Christ, in Romans 5:12–21.",
           "confidence": "locked"
         }
       ]

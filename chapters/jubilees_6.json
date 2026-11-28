@@ -5,7 +5,7 @@
   "st_category": "SECOND TEMPLE · CALENDAR",
   "translation": "R. H. Charles (1902/1917 · Public Domain)",
   "manifest_badge": "Jub 6",
-  "chapter_summary": "Noah’s post-Flood covenant and Jubilees’ famous **364-day Solar / Feast Calendar manifesto** (**vv. 32–38**)—warning that drifting onto lunar observation shifts the appointed feasts by ten days each year, illuminating the exact calendar disputes between Qumran and Jerusalem in the era of Jesus!",
+  "chapter_summary": "Noah’s post-Flood covenant and Jubilees’ famous **364-day Solar / Feast Calendar manifesto** (**vv. 32–38**)—warning that drifting onto lunar observation shifts the appointed feasts by ten days each year, illuminating the exact calendar disputes between Qumran and Jerusalem in the era of Jesus.",
   "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
   "anchors": [
     "nested_clocks"
@@ -195,11 +195,11 @@
         {
           "phrase": "three hundred and sixty-four days, and (these) will constitute a complete year",
           "type": "typology_clock",
-          "preview": "364 days = exactly 52 seven-day weeks! Every Feast (Mo’ed) falls on the exact same day of the week every year.",
+          "preview": "364 days = exactly 52 seven-day weeks. Every Feast (Mo’ed) falls on the exact same day of the week every year.",
           "hebrew": "שְׁנַת שס״ד יוֹם / מוֹעֲדִים (shenat 364 yom / mo’adim — “364-day year / appointed Feasts”)",
           "lxx_greek": "καιροὶ καὶ ἑορταί (kairoi kai heortai — “appointed seasons and feasts”)",
           "nt_key": "Galatians 4:10; Colossians 2:16; Leviticus 23:2–4; Genesis 1:14",
-          "note": "Because 364 ÷ 7 = exactly 52 weeks with zero remainder, the Enochic/Jubilees/Qumran calendar locked Passover, Firstfruits, Pentecost, and Day of Atonement to fixed weekdays forever—explaining the intense First-Century calendar debates surrounding the timing of Passover week in the Gospels!",
+          "note": "Because 364 ÷ 7 = exactly 52 weeks with zero remainder, the Enochic/Jubilees/Qumran calendar locked Passover, Firstfruits, Pentecost, and Day of Atonement to fixed weekdays forever—explaining the intense First-Century calendar debates surrounding the timing of Passover week in the Gospels.",
           "confidence": "locked",
           "clock": "fall_moedim"
         }

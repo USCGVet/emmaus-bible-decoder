@@ -3,7 +3,7 @@
   "chapter": 113,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "The opening anthem of the **Egyptian Hallel (`Psalms 113–118`)**, sung by Israel at Passover, Pentecost, and Tabernacles — including by Jesus and His disciples in the Upper Room on the night He was betrayed (`Matt 26:30; Mark 14:26`). It pairs YHWH’s absolute cosmic transcendence (“from the rising of the sun to its setting,” `v. 3` ↔ `Mal 1:11`; “high above all nations and heavens,” `v. 4`) with His astonishing stooping condescension (“looks down upon heaven AND earth,” `v. 6`), lifting the poor from the ash-heap to sit with princes (`vv. 7–8`) and turning the barren woman into a joyful mother (`v. 9` — echoing Hannah’s Song `1 Sam 2:8` and Mary’s Magnificat `Luke 1:52`)!",
+  "chapter_summary": "The opening anthem of the **Egyptian Hallel (`Psalms 113–118`)**, sung by Israel at Passover, Pentecost, and Tabernacles — including by Jesus and His disciples in the Upper Room on the night He was betrayed (`Matt 26:30; Mark 14:26`). It pairs YHWH’s absolute cosmic transcendence (“from the rising of the sun to its setting,” `v. 3` ↔ `Mal 1:11`; “high above all nations and heavens,” `v. 4`) with His striking stooping condescension (“looks down upon heaven and earth,” `v. 6`), lifting the poor from the ash-heap to sit with princes (`vv. 7–8`) and turning the barren woman into a joyful mother (`v. 9` — echoing Hannah’s Song `1 Sam 2:8` and Mary’s Magnificat `Luke 1:52`).",
   "anchors": [],
   "verses": [
     {
@@ -56,10 +56,10 @@
           "phrase": "Who is as the Lord our God? who dwells in the high places,",
           "category": "deity",
           "confidence": "Locked Text",
-          "headline": "The Incomparable God Who Must Stoop Even to Look at Heaven!",
+          "headline": "The Incomparable God Who Must Stoop Even to Look at Heaven",
           "hebrew": "מִי כַּיהוָה אֱלֹהֵינוּ הַמַּגְבִּיהִי לָשָׁבֶת הַמַּשְׁפִּילִי לִרְאוֹת בַּשָּׁמַיִם וּבָאָרֶץ (“Who is like YHWH our God, who sits enthroned on high, who humbles Himself to look upon the heavens and the earth?”)",
           "lxx_greek": "τίς ὡς κύριος ὁ θεὸς ἡμῶν ὁ ἐν ὑψηλοῖς κατοικῶν καὶ τὰ ταπεινὰ ἐφορῶν ἐν τῷ οὐρανῷ καὶ ἐν τῇ γῇ (“Who is like the Lord our God, who dwells in the heights and looks upon the lowly things in heaven and on earth?”)",
-          "emmaus_note": "Pause and marvel at `vv. 5–6`! YHWH is so infinitely exalted above His creation that He must stoop down (`ha-mashpili`) not merely to look at earth, but even to look down upon *the heavens*! Yet this infinitely transcendent Creator is never aloof — He leans down straight into human dust (`Isa 57:15`), anticipating the ultimate stoop of the Incarnation in `Philippians 2:6–8`, where the eternal Son humbled Himself (`ἐταπείνωσεν ἑαυτόν`) to the death of the Cross.",
+          "emmaus_note": "Pause and marvel at `vv. 5–6`. YHWH is so infinitely exalted above His creation that He must stoop down (`ha-mashpili`) not merely to look at earth, but even to look down upon *the heavens*. Yet this infinitely transcendent Creator is never aloof — He leans down straight into human dust (`Isa 57:15`), anticipating the ultimate stoop of the Incarnation in `Philippians 2:6–8`, where the eternal Son humbled Himself (`ἐταπείνωσεν ἑαυτόν`) to the death of the Cross.",
           "cross_refs": [
             "Isaiah 57:15",
             "Philippians 2:6-8",
@@ -91,7 +91,7 @@
           "headline": "Lifted From the Ash-Heap to Sit With Princes — Hannah, Job & Mary’s Magnificat",
           "hebrew": "מְקִימִי מֵעָפָר דָּל מֵאַשְׁפֹּת יָרִים אֶבְיוֹן (“Raising the poor from the dust, lifting the needy from the ash-heap/dunghill.”)",
           "lxx_greek": "ὁ ἐγείρων ἀπὸ γῆς πτωχὸν καὶ ἀπὸ κοπρίας ἀνυψῶν πένητα (“Who raises the poor from the earth and lifts up the needy from the dunghill.”)",
-          "emmaus_note": "Quoted almost verbatim from **Hannah’s Song** (`1 Samuel 2:8`) — where the ash-heap (`ashpot / κοπρία`) was the miserable refuge outside the city gates where Job (`Job 2:8`) and beggars sat! Mary takes up this exact theme in the **Magnificat** (`Luke 1:52`, “exalted them of low degree”), and Paul applies it to every sinner raised from death to sit with Christ in heavenly places (`Eph 2:5–6; Jas 2:5; Rev 1:6`).",
+          "emmaus_note": "Quoted almost verbatim from **Hannah’s Song** (`1 Samuel 2:8`) — where the ash-heap (`ashpot / κοπρία`) was the miserable refuge outside the city gates where Job (`Job 2:8`) and beggars sat. Mary takes up this exact theme in the **Magnificat** (`Luke 1:52`, “exalted them of low degree”), and Paul applies it to every sinner raised from death to sit with Christ in heavenly places (`Eph 2:5–6; Jas 2:5; Rev 1:6`).",
           "cross_refs": [
             "1 Samuel 2:8",
             "Luke 1:52",
@@ -117,7 +117,7 @@
           "headline": "The Barren Woman Made a Joyful Mother — Sarah, Hannah, Elizabeth & Zion",
           "hebrew": "מוֹשִׁיבִי עֲקֶרֶת הַבַּיִת אֵם־הַבָּנִים שְׂמֵחָה (“Giving the barren woman a home, making her a joyful mother of children.”)",
           "lxx_greek": "ὁ κατοικίζων στεῖραν ἐν οἴκῳ μητέρα τέκνων εὐφραινομένην (“Who settles a barren woman in a house, a mother of children rejoicing.”)",
-          "emmaus_note": "Israel’s entire salvation history flows through miraculously opened wombs — Sarah (`Gen 21`), Rebekah (`Gen 25`), Rachel (`Gen 30`), Manoah’s wife (`Judg 13`), Hannah (`1 Sam 1–2`), and finally Elizabeth (`Luke 1`) right before the Virgin Birth of Jesus! Isaiah turns this personal miracle into a prophetic promise for desolate Zion (`Isa 54:1`, quoted by Paul in `Gal 4:27`, “Rejoice, thou barren that bearest not!”) welcoming both restored Israel and countless Gentile children.",
+          "emmaus_note": "Israel’s entire salvation history flows through miraculously opened wombs — Sarah (`Gen 21`), Rebekah (`Gen 25`), Rachel (`Gen 30`), Manoah’s wife (`Judg 13`), Hannah (`1 Sam 1–2`), and finally Elizabeth (`Luke 1`) right before the Virgin Birth of Jesus. Isaiah turns this personal miracle into a prophetic promise for desolate Zion (`Isa 54:1`, quoted by Paul in `Gal 4:27`, “Rejoice, thou barren that bearest not!”) welcoming both restored Israel and countless Gentile children.",
           "cross_refs": [
             "Isaiah 54:1",
             "Galatians 4:27",
@@ -132,7 +132,7 @@
   "exhibits": [
     {
       "title": "The Passover Egyptian Hallel (`Psalms 113–118`) — The Hymns Jesus Sang Before Gethsemane",
-      "body": "`Psalm 113` opens the six-psalm **Egyptian Hallel (`Ps 113–118`)** recited at every Passover Seder since Second Temple times. Before the Passover meal, Jesus and the Twelve sang `Psalms 113–114` (YHWH stooping to lift the lowly and delivering Israel from Egypt); after instituting the New Covenant in His blood (`Luke 22:20`), they sang `Psalms 115–118` (`Matt 26:30`), finishing with `Psalm 118:22–27` — the Rejected Stone becoming the Cornerstone and the sacrifice bound to the horns of the altar — right before stepping into Gethsemane!"
+      "body": "`Psalm 113` opens the six-psalm **Egyptian Hallel (`Ps 113–118`)** recited at every Passover Seder since Second Temple times. Before the Passover meal, Jesus and the Twelve sang `Psalms 113–114` (YHWH stooping to lift the lowly and delivering Israel from Egypt); after instituting the New Covenant in His blood (`Luke 22:20`), they sang `Psalms 115–118` (`Matt 26:30`), finishing with `Psalm 118:22–27` — the Rejected Stone becoming the Cornerstone and the sacrifice bound to the horns of the altar — right before stepping into Gethsemane."
     }
   ]
 }

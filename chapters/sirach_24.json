@@ -5,8 +5,8 @@
   "st_category": "LXX APOCRYPHA",
   "translation": "LXX (Brenton 1851 · Public Domain)",
   "manifest_badge": "LXX 24",
-  "chapter_summary": "Wisdom herself speaks in the heavenly assembly, declaring she **came forth from the mouth of the Most High** and **pitched her tabernacle (κατεσκήνωσεν) in Israel**—providing the exact Greek verb and Temple imagery transformed into the Incarnation in **John 1:14**!",
-  "lxx_structural_note": "Sirach 24:8 uses κατασκηνόω ('pitch a tent / tabernacle') for Wisdom taking up residence in Israel, while v. 21 says those who eat/drink Wisdom still hunger and thirst—which Jesus directly surpasses in John 1:14 ('the Word tabernacled [ἐσκήνωσεν] among us') and John 6:35 ('he that cometh to me shall NEVER hunger… NEVER thirst')!",
+  "chapter_summary": "Wisdom herself speaks in the heavenly assembly, declaring she **came forth from the mouth of the Most High** and **pitched her tabernacle (κατεσκήνωσεν) in Israel**—providing the exact Greek verb and Temple imagery transformed into the Incarnation in **John 1:14**.",
+  "lxx_structural_note": "Sirach 24:8 uses κατασκηνόω ('pitch a tent / tabernacle') for Wisdom taking up residence in Israel, while v. 21 says those who eat/drink Wisdom still hunger and thirst—which Jesus directly surpasses in John 1:14 ('the Word tabernacled [ἐσκήνωσεν] among us') and John 6:35 ('he that cometh to me shall never hunger… never thirst').",
   "anchors": [],
   "verses": [
     {
@@ -73,11 +73,11 @@
         {
           "phrase": "caused my tabernacle to rest, and said, Let thy dwelling be in Jacob",
           "type": "lxx_bridge",
-          "preview": "κατέπαυσεν τὴν σκηνήν μου … ἐν Ιακωβ κατασκήνωσον → Direct linguistic bridge to John 1:14 ('tabernacled among us')!",
+          "preview": "κατέπαυσεν τὴν σκηνήν μου … ἐν Ιακωβ κατασκήνωσον → Direct linguistic bridge to John 1:14 ('tabernacled among us').",
           "hebrew": "שָׁכַן בְּיַעֲקֹב (shakhan be-Ya’aqov — “Shekinah-tabernacled in Jacob”)",
           "lxx_greek": "ἐν Ιακωβ κατασκήνωσον (en Iakōb kataskēnōson — “pitch your tent / tabernacle in Jacob”)",
           "nt_key": "John 1:14; Revelation 21:3; Exodus 25:8; Proverbs 8:22–31",
-          "note": "Sirach 24 identifies divine Wisdom with Torah tabernacling in Zion's Temple. John 1:14 boldly echoes this exact Greek verb (σκηνόω, 'tabernacle') to proclaim that God's eternal Word didn't merely dwell in ink or stone—He 'became flesh and tabernacled among us'!",
+          "note": "Sirach 24 identifies divine Wisdom with Torah tabernacling in Zion's Temple. John 1:14 boldly echoes this exact Greek verb (σκηνόω, 'tabernacle') to proclaim that God's eternal Word didn't merely dwell in ink or stone—He 'became flesh and tabernacled among us'.",
           "confidence": "locked"
         }
       ],
@@ -152,11 +152,11 @@
         {
           "phrase": "They that eat me shall yet be hungry, and they that drink me shall yet be thirsty",
           "type": "second_temple",
-          "preview": "Direct foil Jesus intentionally reverses in John 6:35 ('shall NEVER hunger… shall NEVER thirst')!",
+          "preview": "Direct foil Jesus intentionally reverses in John 6:35 ('shall never hunger… shall never thirst').",
           "hebrew": "אֹכְלַי עוֹד יִרְעָבוּ (okhlai od yir’avu — “those who eat me will still hunger”)",
           "lxx_greek": "οἱ ἐσθίοντές με ἔτι πεινάσουσιν, καὶ οἱ πίνοντές με ἔτι διψήσουσιν (hoi esthiontes me eti peinasousin — “those eating me will still hunger, and drinking me will still thirst”)",
           "nt_key": "John 6:35; John 4:14; John 7:37–38; Isaiah 55:1–2",
-          "note": "In Sirach 24:21, tasting Torah-Wisdom leaves you craving ever more. In John 6:35, Jesus intentionally flips Sirach's exact cadence: 'I am the bread of life: he that cometh to me shall NEVER hunger; and he that believeth on me shall NEVER thirst'—claiming to be the ultimate fulfillment of Wisdom!",
+          "note": "In Sirach 24:21, tasting Torah-Wisdom leaves you craving ever more. In John 6:35, Jesus intentionally flips Sirach's exact cadence: 'I am the bread of life: he that cometh to me shall never hunger; and he that believeth on me shall never thirst'—claiming to be the ultimate fulfillment of Wisdom.",
           "confidence": "locked"
         }
       ]
@@ -246,7 +246,7 @@
         ],
         [
           "Eat/drink me and still hunger & thirst (v. 21)",
-          "Come to Me and NEVER hunger or thirst (John 6:35)",
+          "Come to Me and never hunger or thirst (John 6:35)",
           "Complete spiritual satisfaction"
         ]
       ]

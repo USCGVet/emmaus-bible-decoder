@@ -3,7 +3,7 @@
   "chapter": 52,
   "testament": "OT",
   "translation": "LXX (Brenton)",
-  "chapter_summary": "Four Monumental Pauline LXX Quotes & the Opening of the Fourth Servant Song (52:13–53:12): God calls Jerusalem to shake off her dust and loose her neck-bands (vv. 1–2), supplies Paul’s exact LXX quote in Romans 2:24 (“On account of you My name is continually blasphemed among the Gentiles,” v. 5!), heralds the Gospel messenger’s beautiful feet announcing “Thy God shall reign!” (v. 7 → Rom 10:15!), commands “Go out from the midst, touch not the unclean thing” (v. 11 → 2 Cor 6:17 & Rev 18:4!), and opens the Suffering Servant Song with His marred visage startling kings and Gentiles (vv. 13–15 → verbatim Rom 15:21)!",
+  "chapter_summary": "Four Monumental Pauline LXX Quotes & the Opening of the Fourth Servant Song (52:13–53:12): God calls Jerusalem to shake off her dust and loose her neck-bands (vv. 1–2), supplies Paul’s exact LXX quote in Romans 2:24 (“On account of you My name is continually blasphemed among the Gentiles,” v. 5), heralds the Gospel messenger’s beautiful feet announcing “Thy God shall reign!” (v. 7 → Rom 10:15), commands “Go out from the midst, touch not the unclean thing” (v. 11 → 2 Cor 6:17 & Rev 18:4), and opens the Suffering Servant Song with His marred visage startling kings and Gentiles (vv. 13–15 → verbatim Rom 15:21).",
   "anchors": [
     "hebrews_9_trigger",
     "politeia_commonwealth",
@@ -37,11 +37,11 @@
         {
           "phrase": "On account of you my name is continually blasphemed among the Gentiles.",
           "type": "lxx_bridge",
-          "preview": "VERBATIM LXX-ONLY QUOTE IN ROMANS 2:24! → Both “on account of you” (δι᾽ ὑμᾶς) and “among the Gentiles” (ἐν τοῖς ἔθνεσιν) exist ONLY in the Greek Septuagint—and Paul quotes them word-for-word!",
+          "preview": "Verbatim LXX-only quote in Romans 2:24 → Both “on account of you” (δι᾽ ὑμᾶς) and “among the Gentiles” (ἐν τοῖς ἔθνεσιν) exist only in the Greek Septuagint—and Paul quotes them word-for-word.",
           "hebrew": "וְתָמִיד כָּל־הַיּוֹם שְׁמִי מִנֹּאָץ (“and continually all the day My name is despised/blasphemed”)",
           "lxx_greek": "Δι᾽ ὑμᾶς διὰ παντὸς τὸ ὄνομά μου βλασφημεῖται ἐν τοῖς ἔθνεσιν (“On account of you continually My name is blasphemed among the Gentiles”)",
           "nt_key": "Romans 2:24; Ezekiel 36:20–23; 2 Samuel 12:14",
-          "note": "Check MT vs. LXX side by side: MT says simply “continually all day My name is despised” (by the tyrants oppressing Israel); LXX clarifies “ON ACCOUNT OF YOU continually My name is blasphemed AMONG THE GENTILES” (echoing Ezek 36:20–23)—and Paul lifts that EXACT Greek sentence verbatim into Romans 2:24!",
+          "note": "Check MT vs. LXX side by side: MT says simply “continually all day My name is despised” (by the tyrants oppressing Israel); LXX clarifies “on account of you continually My name is blasphemed among the Gentiles” (echoing Ezek 36:20–23)—and Paul lifts that exact Greek sentence verbatim into Romans 2:24.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "isa52_four_paul_locks"
@@ -52,7 +52,7 @@
           "phrase": "On account of you my name is continually blasphemed among the Gentiles",
           "greek": "Δι᾽ ὑμᾶς διὰ παντὸς τὸ ὄνομά μου βλασφημεῖται ἐν τοῖς ἔθνεσιν",
           "tag": "LXX ⇄ MT",
-          "tip": "Quoted verbatim by Paul in Romans 2:24! Both 'on account of you' and 'among the Gentiles' are LXX-only additions absent from MT."
+          "tip": "Quoted verbatim by Paul in Romans 2:24. Both 'on account of you' and 'among the Gentiles' are LXX-only additions absent from MT."
         }
       ]
     },
@@ -68,11 +68,11 @@
         {
           "phrase": "as a season of beauty upon the mountains, as the feet of one preaching glad tidings of peace, as one preaching good news: for I will publish thy salvation, saying, O Sion, thy God shall reign.",
           "type": "lxx_bridge",
-          "preview": "“BEAUTIFUL FEET PREACHING THE GOSPEL OF PEACE” → Quoted directly by Paul in Romans 10:15 & forged into the Gospel boots of Ephesians 6:15 (paired with Nahum 1:15 & Jeremiah 28:9’s Peace-Prophet)!",
+          "preview": "“Beautiful Feet Preaching the gospel of peace” → Quoted directly by Paul in Romans 10:15 & forged into the Gospel boots of Ephesians 6:15 (paired with Nahum 1:15 & Jeremiah 28:9’s Peace-Prophet).",
           "hebrew": "מַה־נָּאווּ עַל־הֶהָרִים רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם מְבַשֵּׂר טוֹב מַשְׁמִיעַ יְשׁוּעָה אֹמֵר לְצִיּוֹן מָלַךְ אֱלֹהָיִךְ (“How lovely on the mountains are the feet of him who brings good news, announcing peace, announcing salvation [Yeshu’ah], saying to Zion, ‘Your God reigns!’”)",
           "lxx_greek": "ὡς ὥρα ἐπὶ τῶν ὀρέων, ὡς πόδες εὐαγγελιζομένου ἀκοὴν εἰρήνης, ὡς εὐαγγελιζόμενος ἀγαθά ... λέγων Σιων Βασιλεύσει σου ὁ θεός (“as a season of beauty upon the mountains, as the feet of one preaching a report of peace, as one preaching good things ... saying to Zion, ‘Your God shall reign!’”)",
           "nt_key": "Romans 10:15; Ephesians 6:15; Nahum 1:15; Jeremiah 28:9; Isaiah 40:9",
-          "note": "Notice the double occurrence of εὐαγγελιζόμενος (“preaching the Gospel”): proclaiming peace (εἰρήνη) and salvation (Hebrew Yeshu’ah!) climaxing in “Thy God REIGNS!” Paul quotes v. 7 directly in Romans 10:15 for Gospel heralds and puts “the gospel of peace” on believers’ feet in Ephesians 6:15!",
+          "note": "Notice the double occurrence of εὐαγγελιζόμενος (“preaching the Gospel”): proclaiming peace (εἰρήνη) and salvation (Hebrew Yeshu’ah) climaxing in “Thy God reigns!” Paul quotes v. 7 directly in Romans 10:15 for Gospel heralds and puts “the gospel of peace” on believers’ feet in Ephesians 6:15.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa52_four_paul_locks"
@@ -101,11 +101,11 @@
         {
           "phrase": "Depart ye, depart, go out from thence, and touch not the unclean thing; go ye out from the midst of her; separate yourselves, ye that bear the vessels of the Lord.",
           "type": "lxx_bridge",
-          "preview": "QUOTED VERBATIM IN 2 CORINTHIANS 6:17 + “VESSELS (σκεύη) OF THE LORD” → Bridges Jeremiah 28’s temple vessels (σκεύη → Rom 9:23; 2 Tim 2:20–21) straight to Revelation 18:4 (“Come out of her!”)!",
+          "preview": "Quoted verbatim in 2 Corinthians 6:17 + “vessels (σκεύη) of the LORD” → Bridges Jeremiah 28’s temple vessels (σκεύη → Rom 9:23; 2 Tim 2:20–21) straight to Revelation 18:4 (“Come out of her!”)",
           "hebrew": "סוּרוּ סוּרוּ צְאוּ מִשָּׁם טָמֵא אַל־תִּגָּעוּ צְאוּ מִתּוֹכָהּ הִבָּרוּ נֹשְׂאֵי כְּלֵי יְהוָה (“Depart, depart, go out from there; touch no unclean thing; go out from the midst of her; purify yourselves, you who bear the vessels of YHWH”)",
           "lxx_greek": "ἀπόστητε, ἀπόστητε, ἐξέλθατε ἐκεῖθεν καὶ ἀκαθάρτου μὴ ἅψῃσθε, ἐξέλθατε ἐκ μέσου αὐτῆς, ἀφορίσθητε, οἱ φέροντες τὰ σκεύη κυρίου (“Depart, depart, come out from there and touch not an unclean thing; come out from the midst of her, be separated, you who bear the vessels of the Lord”)",
           "nt_key": "2 Corinthians 6:17; Revelation 18:4; Jeremiah 28:3; 2 Timothy 2:20–21",
-          "note": "Look at TWO massive NT connections inside v. 11: (1) Paul quotes LXX Isaiah 52:11 directly in 2 Corinthians 6:17 (“Come out from among them, and be ye separate, and touch not the unclean thing”), echoed again in Revelation 18:4; and (2) those called out bear τὰ σκεύη κυρίου (“the vessels of the Lord,” the exact Jer 28:3 noun Paul applies to sanctified believers in 2 Tim 2:20–21)!",
+          "note": "Look at two massive NT connections inside v. 11: (1) Paul quotes LXX Isaiah 52:11 directly in 2 Corinthians 6:17 (“Come out from among them, and be ye separate, and touch not the unclean thing”), echoed again in Revelation 18:4; and (2) those called out bear τὰ σκεύη κυρίου (“the vessels of the Lord,” the exact Jer 28:3 noun Paul applies to sanctified believers in 2 Tim 2:20–21).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa52_four_paul_locks"
@@ -132,11 +132,11 @@
         {
           "phrase": "Behold, my servant shall understand, and be exalted, and glorified exceedingly.",
           "type": "lxx_bridge",
-          "preview": "OPENING OF THE FOURTH SERVANT SONG (52:13–53:12)! → LXX uses ὑψωθήσεται (“lifted up”) & δοξασθήσεται (“glorified”)—the EXACT dual Cross-exaltation vocabulary of John’s Gospel (John 3:14; 12:32)!",
+          "preview": "Opening of the Fourth Servant Song (52:13–53:12) → LXX uses ὑψωθήσεται (“lifted up”) & δοξασθήσεται (“glorified”)—the exact dual Cross-exaltation vocabulary of John’s Gospel (John 3:14; 12:32).",
           "hebrew": "הִנֵּה יַשְׂכִּיל עַבְדִּי יָרוּם וְנִשָּׂא וְגָבַהּ מְאֹד (“Behold, My Servant shall act wisely/prosper; He shall be high and lifted up, and shall be exalted exceedingly”)",
           "lxx_greek": "Ἰδοὺ συνήσει ὁ παῖς μου καὶ ὑψωθήσεται καὶ δοξασθήσεται σφόδρα (“Behold, My Servant shall understand, and shall be lifted up and glorified exceedingly”)",
           "nt_key": "John 3:14; John 8:28; John 12:32–34; Philippians 2:9",
-          "note": "The Fourth Servant Song actually begins THREE verses BEFORE chapter 53—right here at 52:13! Look at the two Greek verbs LXX puts on the Servant’s Cross: ὑψωθήσεται (“lifted up”) and δοξασθήσεται (“glorified”)—the EXACT two verbs Jesus repeatedly fuses in John’s Gospel for His crucifixion (“When ye have LIFTED UP the Son of Man... the hour is come that the Son of Man should be GLORIFIED,” John 8:28; 12:23, 32)!",
+          "note": "The Fourth Servant Song actually begins three verses before chapter 53—right here at 52:13. Look at the two Greek verbs LXX puts on the Servant’s Cross: ὑψωθήσεται (“lifted up”) and δοξασθήσεται (“glorified”)—the exact two verbs Jesus repeatedly fuses in John’s Gospel for His crucifixion (“When ye have lifted up the Son of Man... the hour is come that the Son of Man should be glorified,” John 8:28; 12:23, 32).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "isa52_four_paul_locks"
@@ -155,11 +155,11 @@
         {
           "phrase": "for they to whom no report was brought concerning him, shall see; and they who have not heard, shall consider.",
           "type": "lxx_bridge",
-          "preview": "VERBATIM LXX QUOTE IN ROMANS 15:21! → Paul lifts v. 15 word-for-word as the charter of his pioneering mission to unreached Gentile nations, while MT adds “so shall He SPRINKLE (יַזֶּה) many nations”!",
+          "preview": "Verbatim LXX quote in Romans 15:21 → Paul lifts v. 15 word-for-word as the charter of his pioneering mission to unreached Gentile nations, while MT adds “so shall He sprinkle (יַזֶּה) many nations”.",
           "hebrew": "כֵּן יַזֶּה גּוֹיִם רַבִּים עָלָיו יִקְפְּצוּ מְלָכִים פִּיהֶם כִּי אֲשֶׁר לֹא־סֻפַּר לָהֶם רָאוּ (“So shall He sprinkle [priestly blood!] many nations; kings shall shut their mouths because of Him; for that which has not been told them they see”)",
           "lxx_greek": "οὕτως θαυμάσονται ἔθνη πολλὰ ἐπ᾽ αὐτῷ, καὶ συνέξουσιν βασιλεῖς τὸ στόμα αὐτῶν· ὅτι οἷς οὐκ ἀνηγγέλη περὶ αὐτοῦ, ὄψονται, καὶ οἳ οὐκ ἀκηκόασιν, συνήσουσιν (“Thus many nations shall wonder at Him, and kings shall shut their mouth; for those to whom it was not announced concerning Him shall see, and those who have not heard shall understand”)",
           "nt_key": "Romans 15:20–21; Hebrews 9:13–14; 1 Peter 1:2; Isaiah 53:1",
-          "note": "Both MT and LXX shine together here! MT uses the exclusive Levitical Yom Kippur verb יַזֶּה (yazzeh—“He shall SPRINKLE many nations” with atoning blood, cf. 1 Pet 1:2; Heb 9:13–14!), while LXX’s second half (“to whom no report was brought concerning Him shall see, and they who have not heard shall understand”) is quoted VERBATIM by Paul in Romans 15:21 as his apostolic mandate to preach Christ where He had never been named!",
+          "note": "Both MT and LXX shine together here. MT uses the exclusive Levitical Yom Kippur verb יַזֶּה (yazzeh—“He shall sprinkle many nations” with atoning blood, cf. 1 Pet 1:2; Heb 9:13–14), while LXX’s second half (“to whom no report was brought concerning Him shall see, and they who have not heard shall understand”) is quoted verbatim by Paul in Romans 15:21 as his apostolic mandate to preach Christ where He had never been named.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "isa52_four_paul_locks"
@@ -170,13 +170,13 @@
           "phrase": "wonder at him",
           "greek": "θαυμάσονται ... ἐπ᾽ αὐτῷ",
           "tag": "LXX ⇄ MT",
-          "tip": "MT uses the priestly Yom Kippur blood verb yazzeh ('so shall He SPRINKLE many nations' — cf. 1 Pet 1:2; Heb 9:13–14)!"
+          "tip": "MT uses the priestly Yom Kippur blood verb yazzeh ('so shall He sprinkle many nations' — cf. 1 Pet 1:2; Heb 9:13–14)."
         }
       ]
     }
   ],
   "lxx_chapter": 52,
-  "lxx_structural_note": "MT 52 = LXX 52 (exact 15-verse alignment). Isaiah 52 holds FOUR direct Pauline anchors—and v. 5 is one of the sharpest LXX proofs in the entire Bible: Paul’s Romans 2:24 quotes LXX’s unique phrases “on account of you” (δι᾽ ὑμᾶς) and “among the Gentiles” (ἐν τοῖς ἔθνεσιν), BOTH absent from MT!",
+  "lxx_structural_note": "MT 52 = LXX 52 (exact 15-verse alignment). Isaiah 52 holds four direct Pauline anchors—and v. 5 is one of the sharpest LXX proofs in the entire Bible: Paul’s Romans 2:24 quotes LXX’s unique phrases “on account of you” (δι᾽ ὑμᾶς) and “among the Gentiles” (ἐν τοῖς ἔθνεσιν), both absent from MT.",
   "exhibits": [
     {
       "id": "isa52_four_paul_locks",
@@ -198,8 +198,8 @@
       "rows": [
         [
           "v. 5: Name blasphemed among Gentiles",
-          "Δι᾽ ὑμᾶς ... ἐν τοῖς ἔθνεσιν (LXX-only!)",
-          "Romans 2:24 (verbatim LXX!)"
+          "Δι᾽ ὑμᾶς ... ἐν τοῖς ἔθνεσιν (LXX-only)",
+          "Romans 2:24 (verbatim LXX)"
         ],
         [
           "v. 7: Beautiful feet preaching Gospel of peace",
@@ -209,12 +209,12 @@
         [
           "v. 11: Depart, touch not the unclean thing",
           "ἐξέλθατε ἐκ μέσου ... ἀκαθάρτου μὴ ἅψῃσθε",
-          "2 Corinthians 6:17 (verbatim!); Revelation 18:4"
+          "2 Corinthians 6:17 (verbatim); Revelation 18:4"
         ],
         [
           "vv. 13–15: Lifted up, glorified + Gentiles who had not heard",
           "ὑψωθήσεται καὶ δοξασθήσεται + οἷς οὐκ ἀνηγγέλη",
-          "John 12:32; Romans 15:21 (verbatim LXX!)"
+          "John 12:32; Romans 15:21 (verbatim LXX)"
         ]
       ]
     }

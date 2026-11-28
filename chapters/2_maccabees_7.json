@@ -5,8 +5,8 @@
   "st_category": "LXX APOCRYPHA · HISTORY",
   "translation": "LXX (Brenton 1851 · Public Domain)",
   "manifest_badge": "LXX 7",
-  "chapter_summary": "The electrifying martyrdom of a Jewish mother and her seven sons before Antiochus IV—the **direct historical episode cited in Hebrews 11:35** (*“tortured, not accepting deliverance; that they might obtain a better resurrection”*) AND the earliest explicit statement of **creation ex nihilo** (**v. 28 → Heb 11:3; Rom 4:17**)!",
-  "lxx_structural_note": "2 Maccabees 7 is practically mandatory background for Hebrews 11: Hebrews 11:35 uses the exact rare Greek verb ἐτυμπανίσθησαν ('beaten on the torture-wheel/rack', cf. 2 Macc 6:19, 28) right alongside refusing release to obtain a 'better resurrection' (2 Macc 7:9, 14, 23, 36)!",
+  "chapter_summary": "The striking martyrdom of a Jewish mother and her seven sons before Antiochus IV—the **direct historical episode cited in Hebrews 11:35** (*“tortured, not accepting deliverance; that they might obtain a better resurrection”*) and the earliest explicit statement of **creation ex nihilo** (**v. 28 → Heb 11:3; Rom 4:17**).",
+  "lxx_structural_note": "2 Maccabees 7 is practically mandatory background for Hebrews 11: Hebrews 11:35 uses the exact rare Greek verb ἐτυμπανίσθησαν ('beaten on the torture-wheel/rack', cf. 2 Macc 6:19, 28) right alongside refusing release to obtain a 'better resurrection' (2 Macc 7:9, 14, 23, 36).",
   "anchors": [],
   "verses": [
     {
@@ -67,11 +67,11 @@
         {
           "phrase": "King of the world shall raise us up, who have died for his laws, unto everlasting life",
           "type": "typology_clock",
-          "preview": "Direct historical testimony behind Hebrews 11:35 ('not accepting deliverance; that they might obtain a better resurrection')!",
+          "preview": "Direct historical testimony behind Hebrews 11:35 ('not accepting deliverance; that they might obtain a better resurrection').",
           "hebrew": "תְּחִיַּת עוֹלָם (techiyat olam — “resurrection unto everlasting life”, Dan 12:2)",
           "lxx_greek": "εἰς αἰώνιον ἀναβίωσιν ζωῆς ἡμᾶς ἀναστήσει (eis aiōnion anabiōsin zōēs hēmas anastēsei — “He will raise us up to an eternal renewal of life”)",
           "nt_key": "Hebrews 11:35; Daniel 12:2; John 5:29; Revelation 20:4–6",
-          "note": "Nowhere in the canonical Old Testament does a martyr refuse release explicitly for a 'better resurrection.' Hebrews 11:35 looks straight back at Eleazar (2 Macc 6) and these seven brothers (2 Macc 7) as supreme heroes of resurrection faith!",
+          "note": "Nowhere in the canonical Old Testament does a martyr refuse release explicitly for a 'better resurrection.' Hebrews 11:35 looks straight back at Eleazar (2 Macc 6) and these seven brothers (2 Macc 7) as supreme heroes of resurrection faith.",
           "confidence": "locked"
         }
       ]
@@ -173,11 +173,11 @@
         {
           "phrase": "God made them of things that were not",
           "type": "lxx_bridge",
-          "preview": "οὐκ ἐξ ὄντων ἐποίησεν αὐτὰ ὁ θεός → Earliest Jewish formulation of Creation ex Nihilo, echoed in Hebrews 11:3 & Romans 4:17!",
+          "preview": "οὐκ ἐξ ὄντων ἐποίησεν αὐτὰ ὁ θεός → Earliest Jewish formulation of Creation ex Nihilo, echoed in Hebrews 11:3 & Romans 4:17.",
           "hebrew": "בָּרָא יֵשׁ מֵאַיִן (bara yesh me-ayin — “created existence out of nothing”)",
           "lxx_greek": "οὐκ ἐξ ὄντων ἐποίησεν αὐτὰ ὁ θεός (ouk ex ontōn epoiēsen auta ho theos — “God made them out of things that did not exist”)",
           "nt_key": "Hebrews 11:3; Romans 4:17; John 1:3; Genesis 1:1",
-          "note": "The mother's argument is sheer brilliance: the God who created heaven, earth, and humanity 'out of things that were not' (οὐκ ἐξ ὄντων) can effortlessly raise a martyr's body from the dead! Paul mirrors this exact link between creation ex nihilo and resurrection in Romans 4:17 ('calleth those things which be not as though they were'), as does Hebrews 11:3!",
+          "note": "The mother's argument is sheer brilliance: the God who created heaven, earth, and humanity 'out of things that were not' (οὐκ ἐξ ὄντων) can effortlessly raise a martyr's body from the dead. Paul mirrors this exact link between creation ex nihilo and resurrection in Romans 4:17 ('calleth those things which be not as though they were'), as does Hebrews 11:3.",
           "confidence": "locked"
         }
       ],
@@ -232,7 +232,7 @@
         {
           "phrase": "suffered a short pain, are dead under God's covenant of everlasting life",
           "type": "legal_covenant",
-          "preview": "βραχὺν νῦν πόνον ὑπενέγκαντες ἀενάου ζωῆς → Mirrors Paul's 'light affliction, which is but for a moment' (2 Cor 4:17)!",
+          "preview": "βραχὺν νῦν πόνον ὑπενέγκαντες ἀενάου ζωῆς → Mirrors Paul's 'light affliction, which is but for a moment' (2 Cor 4:17).",
           "hebrew": "בְּרִית חַיֵּי עוֹלָם (berit chayyei olam — “covenant of everlasting life”)",
           "lxx_greek": "βραχὺν νῦν πόνον ὑπενέγκαντες ἀενάου ζωῆς ὑπὸ διαθήκην θεοῦ πεπτώκασιν (brachyn nyn ponon — “having endured brief pain, fallen under God’s covenant of ever-flowing life”)",
           "nt_key": "2 Corinthians 4:17; Romans 8:18; Hebrews 11:35",

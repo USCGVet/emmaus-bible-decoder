@@ -252,11 +252,11 @@
         {
           "phrase": "I am clear from the blood of this woman",
           "type": "lxx_bridge",
-          "preview": "EXACT LEGAL FORMULA ECHOED BY PILATE AT JESUS' TRIAL (MATTHEW 27:24) & PAUL AT CORINTH (ACTS 18:6)!",
+          "preview": "Exact legal formula echoed by Pilate at Jesus' trial (Matthew 27:24) & Paul at Corinth (Acts 18:6).",
           "hebrew": "נָקִי אָנֹכִי מִדַּם (2 Sam 3:28 — “I am innocent of the blood”)",
           "lxx_greek": "καθαρὸς ἐγὼ ἀπὸ τοῦ αἵματος ταύτης (Theodotion Sus v. 46 — “I am clean/innocent from the blood of this woman”)",
           "nt_key": "Deuteronomy 21:7; 2 Samuel 3:28; Matthew 27:24; Acts 18:6; Acts 20:26",
-          "note": "Young Daniel interrupts an unjust execution by crying **`καθαρὸς ἐγὼ ἀπὸ τοῦ αἵματος ταύτης`** (*“I am innocent of this woman's blood!”*)—the exact Greek legal protest Pilate uses while washing his hands over Jesus in **Matthew 27:24** (*“I am innocent of this man's blood!”*), with tragic irony: Daniel stepped in to *save* the innocent, while Pilate handed Jesus over anyway!",
+          "note": "Young Daniel interrupts an unjust execution by crying **`καθαρὸς ἐγὼ ἀπὸ τοῦ αἵματος ταύτης`** (*“I am innocent of this woman's blood!”*)—the exact Greek legal protest Pilate uses while washing his hands over Jesus in **Matthew 27:24** (*“I am innocent of this man's blood!”*), with tragic irony: Daniel stepped in to *save* the innocent, while Pilate handed Jesus over anyway.",
           "confidence": "locked",
           "exhibit_id": "susanna_courtroom_puns"
         }
@@ -315,12 +315,12 @@
         {
           "phrase": "Under what tree sawest thou them companying together? And he said, Under a mastick tree",
           "type": "lxx_bridge",
-          "preview": "FAMOUS GREEK COURTROOM WORDPLAY THAT ONLY WORKS IN GREEK: schinos ('mastic') -> schisei ('split you') & prinos ('oak') -> prisei ('saw you')!",
+          "preview": "Famous Greek courtroom wordplay that only works in Greek: schinos ('mastic') -> schisei ('split you') & prinos ('oak') -> prisei ('saw you').",
           "hebrew": "עֵדִים (edim, Deut 19:15–19 — “witnesses under Torah cross-examination”)",
           "lxx_greek": "ὑπὸ σχῖνον → σχίσει σου τὴν ψυχήν · ὑπὸ πρῖνον → ἵνα καταπρίσῃ σε (“under a mastic [schinos] -> will split [schisei] you; under a holm-oak [prinos] -> will saw [kataprisē] you”)",
-          "second_temple_bridge": "In the 3rd century AD, Julius Africanus wrote to Origen pointing out that these two puns (schinos/schisei & prinos/prisei) work ONLY in Greek, not Hebrew — making Susanna one of the oldest forensic-linguistics cases in biblical scholarship!",
+          "second_temple_bridge": "In the 3rd century AD, Julius Africanus wrote to Origen pointing out that these two puns (schinos/schisei & prinos/prisei) work only in Greek, not Hebrew — making Susanna one of the oldest forensic-linguistics cases in biblical scholarship.",
           "nt_key": "Deuteronomy 19:15–19; Mark 14:56–59; Matthew 27:24",
-          "note": "By separating the two corrupt elders and asking one concrete factual question (*“Under what tree?”*), Daniel invents **cross-examination** under **Deuteronomy 19:15–19**! Watch the razor-sharp **Greek puns** in vv. 54–59: Elder #1 says **`σχῖνον`** (*mastic tree*) and Daniel replies the angel will **`σχίσει`** (*split* him in two); Elder #2 says **`πρῖνον`** (*holm-oak*) and Daniel replies the angel will **`καταπρίσῃ`** (*saw* him in two)—just as the false witnesses against Jesus contradicted each other in **Mark 14:56–59**!",
+          "note": "By separating the two corrupt elders and asking one concrete factual question (*“Under what tree?”*), Daniel invents **cross-examination** under **Deuteronomy 19:15–19**. Watch the razor-sharp **Greek puns** in vv. 54–59: Elder #1 says **`σχῖνον`** (*mastic tree*) and Daniel replies the angel will **`σχίσει`** (*split* him in two); Elder #2 says **`πρῖνον`** (*holm-oak*) and Daniel replies the angel will **`καταπρίσῃ`** (*saw* him in two)—just as the false witnesses against Jesus contradicted each other in **Mark 14:56–59**.",
           "confidence": "locked",
           "exhibit_id": "susanna_courtroom_puns"
         }
@@ -330,7 +330,7 @@
           "phrase": "mastick tree",
           "greek": "σχῖνος (mastic) → σχίσει (will split)",
           "tag": "Greek Pun #1",
-          "tip": "Exact Rahlfs Greek wordplay! Elder #1 names **`σχῖνον`** (*mastic tree*, v. 54), and Daniel replies the angel will **`σχίσει`** (*split* him, v. 55)—a pun that only works in Greek!"
+          "tip": "Exact Rahlfs Greek wordplay. Elder #1 names **`σχῖνον`** (*mastic tree*, v. 54), and Daniel replies the angel will **`σχίσει`** (*split* him, v. 55)—a pun that only works in Greek."
         }
       ]
     },
@@ -358,7 +358,7 @@
           "phrase": "holm tree",
           "greek": "πρῖνος (holm-oak) → καταπρίσῃ (will saw in two)",
           "tag": "Greek Pun #2",
-          "tip": "Exact Rahlfs Greek wordplay! Elder #2 contradicts Elder #1 by naming **`πρῖνον`** (*evergreen oak*, v. 58), and Daniel replies the angel waits with a sword to **`καταπρίσῃ`** (*saw* him in two, v. 59)!"
+          "tip": "Exact Rahlfs Greek wordplay. Elder #2 contradicts Elder #1 by naming **`πρῖνον`** (*evergreen oak*, v. 58), and Daniel replies the angel waits with a sword to **`καταπρίσῃ`** (*saw* him in two, v. 59)."
         }
       ]
     },

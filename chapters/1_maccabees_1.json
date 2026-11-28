@@ -5,8 +5,8 @@
   "st_category": "LXX APOCRYPHA · HISTORY",
   "translation": "LXX (Brenton 1851 · Public Domain)",
   "manifest_badge": "LXX 1",
-  "chapter_summary": "Antiochus IV Epiphanes plunders Jerusalem’s Temple, outlaws Torah scrolls and circumcision, and on **15 Kislev (167 BC)** erects **“the abomination of desolation upon the altar”** (**v. 54**)—the exact historical realization of **Daniel 11:31** that Jesus warns will have a future end-time counterpart in **Matthew 24:15**!",
-  "lxx_structural_note": "1 Maccabees 1:54 uses the exact Greek phrase βδέλυγμα ἐρημώσεως ('abomination of desolation') from LXX Daniel 11:31 & 12:11—proving how First-Century Jews understood the term when Jesus spoke it in Matthew 24:15!",
+  "chapter_summary": "Antiochus IV Epiphanes plunders Jerusalem’s Temple, outlaws Torah scrolls and circumcision, and on **15 Kislev (167 BC)** erects **“the abomination of desolation upon the altar”** (**v. 54**)—the exact historical realization of **Daniel 11:31** that Jesus warns will have a future end-time counterpart in **Matthew 24:15**.",
+  "lxx_structural_note": "1 Maccabees 1:54 uses the exact Greek phrase βδέλυγμα ἐρημώσεως ('abomination of desolation') from LXX Daniel 11:31 & 12:11—showing how First-Century Jews understood the term when Jesus spoke it in Matthew 24:15.",
   "anchors": [
     "nested_clocks"
   ],
@@ -294,11 +294,11 @@
         {
           "phrase": "they set up the abomination of desolation upon the altar",
           "type": "typology_clock",
-          "preview": "βδέλυγμα ἐρημώσεως → Exact historical fulfillment of Daniel 11:31 (167 BC) that Jesus projects forward in Matthew 24:15!",
+          "preview": "βδέλυγμα ἐρημώσεως → Exact historical fulfillment of Daniel 11:31 (167 BC) that Jesus projects forward in Matthew 24:15.",
           "hebrew": "שִׁקּוּץ מְשֹׁמֵם (shiqqutz meshomem — “abomination causing desolation”, Dan 11:31)",
           "lxx_greek": "ᾠκοδόμησεν βδέλυγμα ἐρημώσεως ἐπὶ τὸ θυσιαστήριον (ōkodomēsen bdelygma erēmōseōs epi to thysiastērion — “built an abomination of desolation upon the altar”)",
           "nt_key": "Matthew 24:15; Mark 13:14; Daniel 11:31; 2 Thessalonians 2:4",
-          "note": "Antiochus IV Epiphanes ('God Manifest') erected a pagan altar to Zeus Olympios atop YHWH's altar on 15 Kislev 167 BC and sacrificed swine ten days later (v. 59). Because Jesus speaks of Daniel's 'abomination of desolation' as STILL FUTURE in AD 30 (Matt 24:15), 1 Maccabees 1 proves Antiochus IV was the historical type—not the final exhaustion—of Daniel's prophecy!",
+          "note": "Antiochus IV Epiphanes ('God Manifest') erected a pagan altar to Zeus Olympios atop YHWH's altar on 15 Kislev 167 BC and sacrificed swine ten days later (v. 59). Because Jesus speaks of Daniel's 'abomination of desolation' as still future in AD 30 (Matt 24:15), 1 Maccabees 1 proves Antiochus IV was the historical type—not the final exhaustion—of Daniel's prophecy.",
           "confidence": "locked",
           "clock": "core_3_5"
         }

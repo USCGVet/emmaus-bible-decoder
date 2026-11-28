@@ -6,7 +6,7 @@
   "translation": "LXX (Brenton 1851 · Public Domain)",
   "manifest_badge": "LXX 7",
   "chapter_summary": "Solomon’s soaring hymn to Divine Wisdom—calling her the **“brightness (ἀπαύγασμα) of the everlasting light”** and **“image (εἰκών) of His goodness”**—furnishes the **exact rarest Greek vocabulary** lifted directly by **Hebrews 1:3** and **Colossians 1:15** to describe the eternal Son.",
-  "lxx_structural_note": "Wisdom 7:26 contains the ONLY occurrence in the entire Greek Septuagint of ἀπαύγασμα (apaugasma, 'effulgence/radiance')—the exact word the author of Hebrews lifts in Hebrews 1:3 ('the brightness of His glory')!",
+  "lxx_structural_note": "Wisdom 7:26 contains the only occurrence in the entire Greek Septuagint of ἀπαύγασμα (apaugasma, 'effulgence/radiance')—the exact word the author of Hebrews lifts in Hebrews 1:3 ('the brightness of His glory').",
   "anchors": [],
   "verses": [
     {
@@ -174,11 +174,11 @@
         {
           "phrase": "brightness of the everlasting light",
           "type": "lxx_bridge",
-          "preview": "ἀπαύγασμα (apaugasma) → Hapax LXX term lifted verbatim into Hebrews 1:3 for Christ!",
+          "preview": "ἀπαύγασμα (apaugasma) → Hapax LXX term lifted verbatim into Hebrews 1:3 for Christ.",
           "hebrew": "זֹהַר אוֹר עוֹלָם (zohar or olam — “radiance of everlasting light”)",
           "lxx_greek": "ἀπαύγασμα γάρ ἐστιν φωτὸς ἀιδίου (apaugasma gar estin phōtos aidiou — “for she is the effulgence/radiance of eternal light”)",
           "nt_key": "Hebrews 1:3; Colossians 1:15; 2 Corinthians 4:4; John 1:4–9",
-          "note": "Outside Hebrews 1:3 (ὢν ἀπαύγασμα τῆς δόξης, 'being the brightness/radiance of His glory'), Wisdom 7:26 is the ONLY verse in the entire Greek Bible using ἀπαύγασμα! Immediately after, v. 26 calls her 'the image (εἰκών) of His goodness'—echoed directly in Colossians 1:15 ('the image of the invisible God') and 2 Corinthians 4:4.",
+          "note": "Outside Hebrews 1:3 (ὢν ἀπαύγασμα τῆς δόξης, 'being the brightness/radiance of His glory'), Wisdom 7:26 is the only verse in the entire Greek Bible using ἀπαύγασμα. Immediately after, v. 26 calls her 'the image (εἰκών) of His goodness'—echoed directly in Colossians 1:15 ('the image of the invisible God') and 2 Corinthians 4:4.",
           "confidence": "locked"
         }
       ],
@@ -187,7 +187,7 @@
           "phrase": "brightness",
           "greek": "ἀπαύγασμα (apaugasma)",
           "tag": "Heb 1:3 Key",
-          "tip": "Literally 'radiance / effulgence shining forth'—appears ONLY here in the LXX and once in the NT (Hebrews 1:3)!"
+          "tip": "Literally 'radiance / effulgence shining forth'—appears only here in the LXX and once in the NT (Hebrews 1:3)."
         },
         {
           "phrase": "image",
