@@ -1,0 +1,268 @@
+{
+  "book": "Romans",
+  "chapter": 3,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Israel’s Advantage (“Oracles of God”), Verbatim LXX `Psalm 51:4`, Six-Text Universal Indictment & Calvary as Yom Kippur’s Mercy Seat (`Ἱλαστήριον`) — Israel Entrusted With the Oracles of God (`vv. 1–2` — Joseph Charter!), Verbatim LXX `Psalm 50:6 [MT 51:4]` Vindicating God’s Truth (`v. 4` ← `Ps 51:4; 119:40–42`!), Six-Text Tanakh Catena Stopping Every Boasting Mouth (`vv. 10–20` ← `Ps 14, 5, 140, 10, 36, 143; Isa 59`!), and The Theological Everest of the New Testament: Christ Displayed as Yom Kippur’s `Ἱλαστήριον` (“Mercy Seat”) Making God BOTH Just AND the Justifier (`vv. 21–26` ← `Exod 25:17; Lev 16:14–15; 4 Macc 17:22`!): After closing every human escape hatch (`vv. 9–20`), Paul erupts with the two greatest words in the Bible — “BUT NOW!” (`v. 21`)!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "gentile_grafting",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "What advantage then hath the Jew? or what profit is there of circumcision?",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Much every way: chiefly, because that unto them were committed the oracles of God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Much every way: chiefly, because that unto them were committed the oracles of God.",
+          "greek": "πολὺ κατὰ πάντα τρόπον. πρῶτον μὲν [γὰρ] ὅτι ἐπιστεύθησαν τὰ λόγια τοῦ θεοῦ",
+          "tag": "Oracles of God",
+          "tip": "Joseph Charter anchor! Even while proving universal human sinfulness, Paul insists Israel’s covenant privilege is 'MUCH IN EVERY WAY' — starting with God entrusting the Jewish people to preserve His living Scriptures (τὰ λόγια τοῦ θεοῦ)!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For what if some did not believe? shall their unbelief make the faith of God without effect?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "God forbid: yea, let God be true, but every man a liar; as it is written, That thou mightest be justified in thy sayings, and mightest overcome when thou art judged.",
+      "highlights": [
+        {
+          "phrase": "God forbid: yea, let God be true, but every man a liar; as it is written, That thou mightest be justified in thy sayings, and mightest overcome when thou art judged.",
+          "type": "lxx_bridge",
+          "preview": "ISRAEL’S ORACLES & VERBATIM LXX `PSALM 51:4` VINDICATING GOD’S FAITHFULNESS (`vv. 1–4` ← `PSALM 51:4 [LXX 50:6]; 116:11; 119:40–42`)! → First (**vv. 1–2 — Joseph Charter!**), Paul refuses to minimize Israel’s calling: *“What advantage has the Jew? MUCH IN EVERY WAY — chiefly because unto them were entrusted **`τὰ λόγια τοῦ θεοῦ` (the living Oracles of God)**!”* Even when some disbelieve (`v. 3`), human faithlessness NEVER cancels God’s faithfulness! Your v. 4 note pairs **`Psalm 119:40–42`** (*trusting God’s unfailing Word*) with **`Psalm 51:4`** — and watch the **Septuagint smoking gun**: MT `Ps 51:4` reads *“clear when Thou JUDGEST,”* whereas **LXX `Ps 50:6`** reads **`νικήσῃς ἐν τῷ κρίνεσθαί σε` (“win the verdict when YOU ARE JUDGED / put on trial by human critics!”)** — quoted **VERBATIM** by Paul right here alongside `LXX Ps 115:2 [116:11]` (*“every man is a liar”*)!",
+          "hebrew": "לְמַעַן תִּצְדַּק בְּדָבְרֶךָ תִּזְכֶּה בְשָׁפְטֶךָ [Ps 51:4] (“So that You may be justified in Your words and blameless in Your judgment”)",
+          "lxx_greek": "ὅπως ἂν δικαιωθῇς ἐν τοῖς λόγοις σου καὶ νικήσεις ἐν τῷ κρίνεσθαί σε [Verbatim LXX Ps 50:6] (“That You may be justified in Your words, and prevail when You are judged”)",
+          "nt_key": "Psalm 51:4; 116:11; 119:40–42; Romans 9:4–6; 11:29; 2 Timothy 2:13",
+          "note": "Notice Paul’s classic outraged idiom **`μὴ γένοιτο` (“May it NEVER be!” / KJV: *“God forbid!”*, `vv. 4, 6, 31`)**: whenever anyone suggests Israel’s unbelief voids God’s covenant promises (`v. 3`) OR faith voids God’s Law (`v. 31`), Paul slams the door shut!",
+          "confidence": "locked",
+          "anchor": "gentile_grafting",
+          "exhibit_id": "rom3_mercy_seat"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "But if our unrighteousness commend the righteousness of God, what shall we say? Is God unrighteous who taketh vengeance? (I speak as a man)",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "God forbid: for then how shall God judge the world?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For if the truth of God hath more abounded through my lie unto his glory; why yet am I also judged as a sinner?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And not rather, (as we be slanderously reported, and as some affirm that we say,) Let us do evil, that good may come? whose damnation is just.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "What then? are we better than they? No, in no wise: for we have before proved both Jews and Gentiles, that they are all under sin;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "As it is written, There is none righteous, no, not one:",
+      "highlights": [
+        {
+          "phrase": "As it is written, There is none righteous, no, not one:",
+          "type": "legal_covenant",
+          "preview": "SIX-TEXT TANAKH CATENA STOPPING EVERY HUMAN MOUTH (`vv. 9–20` ← `PSALMS 14:1–3; 5:9; 140:3; 10:7; 36:1; 143:2; ISAIAH 59:7–8`)! → Summoning the entire Old Testament (`Law, Prophets, and Psalms!`) into the courtroom, Paul weaves **six scorching LXX passages** into ONE head-to-toe anatomical x-ray of fallen humanity — **mind (`v. 11`), throat (`open grave`), tongue (`deceit`), lips (`viper venom`), mouth (`cursing`), feet (`swift to shed blood`), and eyes (`no fear of God`)**! Why? So **“every mouth may be stopped (`φραγῇ`) and ALL THE WORLD stand accountable to God (`v. 19`)”**, followed by **`Psalm 143:2` (`v. 20`)**: **“by works of law NO FLESH shall be justified — for through the Law comes the knowledge of sin!”**",
+          "hebrew": "אֵין עֹשֵׂה־טוֹב אֵין גַּם־אֶחָד [Ps 14:3] · לֹא־יִצְדַּק לְפָנֶיךָ כָל־חָי [Ps 143:2] (“There is none who does good, not even one ... no one living is righteous before You”)",
+          "lxx_greek": "οὐκ ἔστιν δίκαιος οὐδὲ εἷς ... ἵνα πᾶν στόμα φραγῇ καὶ ὑπόδικος γένηται πᾶς ὁ κόσμος τῷ θεῷ (“None is righteous, no, not one ... so that every mouth may be stopped, and the whole world may be held accountable to God”)",
+          "nt_key": "Psalms 5:9; 10:7; 14:1–3; 36:1; 140:3; 143:2; Isaiah 59:7–8; Galatians 2:16",
+          "note": "Notice **v. 20’s** mirror metaphor: **a bathroom mirror reveals dirt on your face (`knowledge of sin`), yet you NEVER wash your face with the mirror!** The Law diagnoses the disease so you run to the Great Physician (`vv. 21–26`)!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "rom3_mercy_seat"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "There is none that understandeth, there is none that seeketh after God.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "They are all gone out of the way, they are together become unprofitable; there is none that doeth good, no, not one.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Their throat is an open sepulchre; with their tongues they have used deceit; the poison of asps is under their lips:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Whose mouth is full of cursing and bitterness:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Their feet are swift to shed blood:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Destruction and misery are in their ways:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the way of peace have they not known:",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "There is no fear of God before their eyes.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Now we know that what things soever the law saith, it saith to them who are under the law: that every mouth may be stopped, and all the world may become guilty before God.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "But now the righteousness of God without the law is manifested, being witnessed by the law and the prophets;",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Even the righteousness of God which is by faith of Jesus Christ unto all and upon all them that believe: for there is no difference:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For all have sinned, and come short of the glory of God;",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Being justified freely by his grace through the redemption that is in Christ Jesus:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the remission of sins that are past, through the forbearance of God;",
+      "highlights": [
+        {
+          "phrase": "Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the remission of sins that are past, through the forbearance of God;",
+          "type": "hebrews_9_trigger",
+          "preview": "THE THEOLOGICAL EVEREST OF THE BIBLE — CHRIST AS YOM KIPPUR’S `ΙΛΑΣΤΗΡΙΟΝ` (“MERCY SEAT”) (`vv. 21–26` ← `EXODUS 25:17; LEVITICUS 16:14–15; 4 MACCABEES 17:22`)! → After locking the whole human race in guilt (`vv. 1–20`), Paul bursts out with **`Νυνὶ δέ` (“BUT NOW!” `v. 21`)** — God’s righteousness witnessed by the Law and Prophets (`Emmaus Road!`) is gifted **“freely (`δωρεάν` — without cost!) by His grace through the redemption (`ἀπολύτρωσις`, ransom-release!) in Christ Jesus (`v. 24`)”**! And look at the centerpiece noun of **v. 25**: **`ἱλαστήριον` (KJV: *propitiation*)** — the **EXACT Septuagint name (`21×` in Exodus/Leviticus!) for the solid-gold MERCY SEAT lid on the Ark of the Covenant** where Yom Kippur blood was sprinkled (`Lev 16:14–15`)! Unlike Aaron’s hidden sanctuary behind thick curtains, God **“publicly displayed (`προέθετο`)”** Jesus on Golgotha as the living **Mercy Seat** — solving the Bible’s deepest moral riddle (**v. 26**): how God can forgive OT & NT sinners while remaining **BOTH 100% JUST (`δίκαιον` — never sweeping sin under the rug!) AND the JUSTIFIER (`δικαιοῦντα`) of everyone who trusts Jesus!**",
+          "hebrew": "וְעָשִׂיתָ כַפֹּרֶת זָהָב טָהוֹר [Exod 25:17 — LXX: ἱλαστήριον] (“You shall make a mercy seat of pure gold”)",
+          "lxx_greek": "ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ [τῆς] πίστεως ἐν τῷ αὐτοῦ αἵματι ... εἰς τὸ εἶναι αὐτὸν δίκαιον καὶ δικαιοῦντα τὸν ἐκ πίστεως Ἰησοῦ (“Whom God put forward as a propitiation/mercy seat by His blood, to be received by faith ... so that He might be just and the justifier of the one who has faith in Jesus”)",
+          "second_temple_bridge": "4 Maccabees 17:22 uses this exact rare Greek noun ἱλαστήριον ('propitiatory atonement') for the shed blood of righteous martyrs turning away wrath from Israel — showing Paul tapped active Second Temple atonement vocabulary and crowned Jesus alone as the true Mercy Seat!",
+          "nt_key": "Exodus 25:17–22; Leviticus 16:14–15; Hebrews 9:5, 11–14; 1 John 2:2; 4:10",
+          "note": "**Anchor B Lock:** Look at **v. 25b (`“passing over former sins committed beforehand”`)**: animal blood could NEVER truly remove David’s or Abraham’s sins (`Heb 10:4`); God patiently extended credit on Calvary’s promissory note until Jesus paid every OT and NT sin in full on Golgotha!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom3_mercy_seat"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "To declare, I say, at this time his righteousness: that he might be just, and the justifier of him which believeth in Jesus.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Where is boasting then? It is excluded. By what law? of works? Nay: but by the law of faith.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Therefore we conclude that a man is justified by faith without the deeds of the law.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Is he the God of the Jews only? is he not also of the Gentiles? Yes, of the Gentiles also:",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Seeing it is one God, which shall justify the circumcision by faith, and uncircumcision through faith.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Do we then make void the law through faith? God forbid: yea, we establish the law.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Do we then make void the law through faith? God forbid: yea, we establish the law.",
+          "greek": "νόμον οὖν καταργοῦμεν διὰ τῆς πίστεως; μὴ γένοιτο, ἀλλὰ νόμον ἱστάνομεν",
+          "tag": "Establish Torah",
+          "tip": "Proves justification by faith NEVER trashes the Old Testament! Faith 'establishes/upholds' (ἱστάνομεν) the Law because Calvary satisfies Torah’s holy justice (v. 26) AND fulfills Torah’s own testimony (v. 21 & ch. 4)!"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Romans 3 showcases **THREE unmistakable Septuagint & Second Temple bridges**: (1) **v. 4** quotes **verbatim LXX `Psalm 50:6 [MT 51:4]`** (`νικήσῃς ἐν τῷ κρίνεσθαί σε` — *“overcome when THOU ART JUDGED”* vs. MT’s active *“when Thou judgest”*!), (2) **vv. 10–18** assemble a six-passage OT catena (`Ps 14, 5, 140, 10, 36; Isa 59`) that also appears fused together in **LXX `Psalm 13:3`**, and (3) **v. 25’s `ἱλαστήριον`** is the exact **LXX word for the Golden Ark Mercy Seat (`Exod 25:17; Lev 16:14–15`)** — ALSO applied to atoning blood in Second Temple **`4 Maccabees 17:22`**!",
+  "exhibits": [
+    {
+      "id": "rom3_mercy_seat",
+      "type": "table",
+      "title": "Romans 3 — Israel’s Oracles, Universal Guilt & Golgotha’s Mercy Seat",
+      "subtitle": "How Paul shuts every human boast through the Tanakh so Christ shines as our public Yom Kippur Mercy Seat.",
+      "verses": [
+        2,
+        4,
+        10,
+        25,
+        31
+      ],
+      "columns": [
+        "Romans 3 Landmark",
+        "OT / Second Temple Key",
+        "Gospel Breakthrough"
+      ],
+      "rows": [
+        [
+          "Israel’s Oracles & God’s Truth (vv. 1–4)",
+          "τὰ λόγια τοῦ θεοῦ · Verbatim LXX Ps 50:6 [51:4]",
+          "Human unbelief never invalidates God’s covenant faithfulness"
+        ],
+        [
+          "Six-Text Courtroom Catena (vv. 10–20)",
+          "Pss 14, 5, 140, 10, 36, 143 · Isa 59",
+          "Every mouth is stopped; Law diagnoses sin but cannot justify"
+        ],
+        [
+          "Christ as Mercy Seat (vv. 21–26)",
+          "ἱλαστήριον (LXX Exod 25:17; Lev 16) · 4 Macc 17:22",
+          "Publicly displayed blood makes God BOTH Just and Justifier"
+        ],
+        [
+          "Faith Establishes Torah (vv. 27–31)",
+          "Deut 6:4 One God · νόμον ἱστάνομεν",
+          "Boasting is dead; Jew & Gentile stand justified by one faith"
+        ]
+      ]
+    }
+  ]
+}

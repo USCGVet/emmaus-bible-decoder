@@ -2982,6 +2982,17 @@
       "subtitle": "Paul’s Royal Defense Before King Agrippa — “Our Twelve Tribes,” Kicking Against the Ox-Goads"
     },
     {
+      "id": "romans_1",
+      "file": "chapters/romans_1.json",
+      "book": "Romans",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Davidic Resurrection Creed, `Habakkuk 2:4` Gospel Thesis, Creation Without Excuse (`Wisdom 1"
+    },
+    {
       "id": "romans_2",
       "file": "chapters/romans_2.json",
       "book": "Romans",
@@ -2991,6 +3002,61 @@
       "label": "Romans 2",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — God’s Kindness Leading to Repentance, Total Impartiality in Judgment (“No R"
+    },
+    {
+      "id": "romans_3",
+      "file": "chapters/romans_3.json",
+      "book": "Romans",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Israel’s Advantage (“Oracles of God”), Verbatim LXX `Psalm 51:4`, Six-Text Universal Indictm"
+    },
+    {
+      "id": "romans_4",
+      "file": "chapters/romans_4.json",
+      "book": "Romans",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 4",
+      "lxxLabel": "GNT",
+      "subtitle": "Abraham’s Credited Faith (`Gen 15:6`), David’s Covered Sins (`Ps 32`), the 14-Year Circumcis"
+    },
+    {
+      "id": "romans_5",
+      "file": "chapters/romans_5.json",
+      "book": "Romans",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 5",
+      "lxxLabel": "GNT",
+      "subtitle": "Peace With God (`Isa 43–44`), Saved From Coming Wrath & First Adam vs. Last Adam (`Wisdom 2:"
+    },
+    {
+      "id": "romans_6",
+      "file": "chapters/romans_6.json",
+      "book": "Romans",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 6",
+      "lxxLabel": "GNT",
+      "subtitle": "United in Christ’s Death & Resurrection, Reckoning Ourselves Dead to Sin & the Wages of Sin "
+    },
+    {
+      "id": "romans_7",
+      "file": "chapters/romans_7.json",
+      "book": "Romans",
+      "chapter": 7,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 7",
+      "lxxLabel": "GNT",
+      "subtitle": "Marriage-Law Release Through Death, the 10th Commandment Exposing Inward Coveting, Holy Law "
     },
     {
       "id": "romans_8",
@@ -3037,6 +3103,17 @@
       "subtitle": "The “Joseph Christian” Charter & Anti-Replacement Firewall: Paul slams the door on supersess"
     },
     {
+      "id": "romans_12",
+      "file": "chapters/romans_12.json",
+      "book": "Romans",
+      "chapter": 12,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 12",
+      "lxxLabel": "GNT",
+      "subtitle": "Living Sacrifices, Transfigured Minds, Humble Body Gifts & Heaping Burning Coals of Kindness"
+    },
+    {
       "id": "romans_13",
       "file": "chapters/romans_13.json",
       "book": "Romans",
@@ -3046,6 +3123,17 @@
       "label": "Romans 13",
       "lxxLabel": "GNT",
       "subtitle": "God-Ordained Civil Authority, The Debt of Love Fulfilling Torah & Putting On the Armor of Li"
+    },
+    {
+      "id": "romans_14",
+      "file": "chapters/romans_14.json",
+      "book": "Romans",
+      "chapter": 14,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 14",
+      "lxxLabel": "GNT",
+      "subtitle": "Food & Sacred-Day Liberty, the `Bema` Judgment Seat of Christ/God, Applying `Isaiah 45:23`’s"
     },
     {
       "id": "romans_15",
@@ -3059,6 +3147,39 @@
       "subtitle": "The Emmaus Charter for the Old Testament (`v. 4`), The Fourfold OT Symphony Uniting Jew & Ge"
     },
     {
+      "id": "romans_16",
+      "file": "chapters/romans_16.json",
+      "book": "Romans",
+      "chapter": 16,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Romans 16",
+      "lxxLabel": "GNT",
+      "subtitle": "Deaconess Phoebe, Andronicus & Junia, Crushing Satan Under Foot (`Gen 3:15`), Corinth’s Exca"
+    },
+    {
+      "id": "1_corinthians_1",
+      "file": "chapters/1_corinthians_1.json",
+      "book": "1 Corinthians",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 1",
+      "lxxLabel": "GNT",
+      "subtitle": "Calling on the Name of Jesus (`Joel 2:32` Deity Lock), Waiting for Christ’s Appearing (`vv. "
+    },
+    {
+      "id": "1_corinthians_2",
+      "file": "chapters/1_corinthians_2.json",
+      "book": "1 Corinthians",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 2",
+      "lxxLabel": "GNT",
+      "subtitle": "The Crucified “Lord of Glory” (`1 Enoch` Title!), Cosmic Rulers Outwitted, Eye Has Not Seen "
+    },
+    {
       "id": "1_corinthians_3",
       "file": "chapters/1_corinthians_3.json",
       "book": "1 Corinthians",
@@ -3068,6 +3189,39 @@
       "label": "1 Corinthians 3",
       "lxxLabel": "GNT",
       "subtitle": "Paul’s Second Psalm 94 Strike — Loss of Reward & The Anti-Boasting Fire Test: Every believer"
+    },
+    {
+      "id": "1_corinthians_4",
+      "file": "chapters/1_corinthians_4.json",
+      "book": "1 Corinthians",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 4",
+      "lxxLabel": "GNT",
+      "subtitle": "Stewards of God’s Mysteries, Waiting for the Lord’s Coming Judgment (`v. 5`), Apostles on th"
+    },
+    {
+      "id": "1_corinthians_5",
+      "file": "chapters/1_corinthians_5.json",
+      "book": "1 Corinthians",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 5",
+      "lxxLabel": "GNT",
+      "subtitle": "The `Amos 2:7` / `Lev 18:8` Defilement (`v. 1`), Christ Our Passover Lamb (`v. 7` — Anchor B"
+    },
+    {
+      "id": "1_corinthians_6",
+      "file": "chapters/1_corinthians_6.json",
+      "book": "1 Corinthians",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 6",
+      "lxxLabel": "GNT",
+      "subtitle": "Saints Judging the World & Fallen Angels (`vv. 2–3` ← `Dan 7:22; Wisdom 3:8`), Triune Washin"
     },
     {
       "id": "1_corinthians_7",
@@ -3081,6 +3235,28 @@
       "subtitle": "NT Decoder Key — Marriage, Singleness, Christ’s Contagious Holiness Over Mixed Households (v"
     },
     {
+      "id": "1_corinthians_8",
+      "file": "chapters/1_corinthians_8.json",
+      "book": "1 Corinthians",
+      "chapter": 8,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 8",
+      "lxxLabel": "GNT",
+      "subtitle": "The Christological Shema (`v. 6` ← `Deut 6:4` — One of the Greatest Deity Locks in the NT!),"
+    },
+    {
+      "id": "1_corinthians_9",
+      "file": "chapters/1_corinthians_9.json",
+      "book": "1 Corinthians",
+      "chapter": 9,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 9",
+      "lxxLabel": "GNT",
+      "subtitle": "The Ox & the Laborer’s Hire (`Deut 25:4; Matt 10:10; Luke 10:7; Gal 6:6`), Voluntarily Waivi"
+    },
+    {
       "id": "1_corinthians_10",
       "file": "chapters/1_corinthians_10.json",
       "book": "1 Corinthians",
@@ -3090,6 +3266,50 @@
       "label": "1 Corinthians 10",
       "lxxLabel": "GNT",
       "subtitle": "The Exodus as Christological Blueprint — “That Spiritual Rock Was Christ” (v. 4 → Exod 17:6;"
+    },
+    {
+      "id": "1_corinthians_11",
+      "file": "chapters/1_corinthians_11.json",
+      "book": "1 Corinthians",
+      "chapter": 11,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 11",
+      "lxxLabel": "GNT",
+      "subtitle": "Worship Order “Because of the Angels” (`v. 10` ← Qumran `1QSa 2:8–9`!), Anchor B: “This Cup "
+    },
+    {
+      "id": "1_corinthians_12",
+      "file": "chapters/1_corinthians_12.json",
+      "book": "1 Corinthians",
+      "chapter": 12,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 12",
+      "lxxLabel": "GNT",
+      "subtitle": "The Earliest Christian Confession (“Jesus Is LORD!” `v. 3`), Triune Architecture of Spiritua"
+    },
+    {
+      "id": "1_corinthians_13",
+      "file": "chapters/1_corinthians_13.json",
+      "book": "1 Corinthians",
+      "chapter": 13,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 13",
+      "lxxLabel": "GNT",
+      "subtitle": "The More Excellent Way of Covenant Love (`vv. 1–7`), Angelic Tongues (`Test. Job 48–50`), an"
+    },
+    {
+      "id": "1_corinthians_14",
+      "file": "chapters/1_corinthians_14.json",
+      "book": "1 Corinthians",
+      "chapter": 14,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 14",
+      "lxxLabel": "GNT",
+      "subtitle": "Five Clear Words Over Ten Thousand Uninterpreted (`v. 19`), Isaiah’s Covenant Warning-Sign o"
     },
     {
       "id": "1_corinthians_15",
@@ -3103,6 +3323,72 @@
       "subtitle": "NT Decoder Key — The Resurrection Manifesto: Earliest Apostolic Creed (“According to the Scr"
     },
     {
+      "id": "1_corinthians_16",
+      "file": "chapters/1_corinthians_16.json",
+      "book": "1 Corinthians",
+      "chapter": 16,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "1 Corinthians 16",
+      "lxxLabel": "GNT",
+      "subtitle": "Completing 1 Corinthians & ALL 21 New Testament Epistles! Voluntary First-Day Stewardship fo"
+    },
+    {
+      "id": "2_corinthians_1",
+      "file": "chapters/2_corinthians_1.json",
+      "book": "2 Corinthians",
+      "chapter": 1,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 1",
+      "lxxLabel": "GNT",
+      "subtitle": "God of All Comfort, Sentence of Death Teaching Resurrection Trust, Every OT Promise “Yes and"
+    },
+    {
+      "id": "2_corinthians_2",
+      "file": "chapters/2_corinthians_2.json",
+      "book": "2 Corinthians",
+      "chapter": 2,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 2",
+      "lxxLabel": "GNT",
+      "subtitle": "Forgiving Repentant Offenders Against Satan’s Schemes, Christ’s Roman Triumphal Procession &"
+    },
+    {
+      "id": "2_corinthians_3",
+      "file": "chapters/2_corinthians_3.json",
+      "book": "2 Corinthians",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Heart-Tablets of the Living Spirit, Letter vs. Spirit, Moses’s Fading Veil (`Exod 34`) & Unv"
+    },
+    {
+      "id": "2_corinthians_4",
+      "file": "chapters/2_corinthians_4.json",
+      "book": "2 Corinthians",
+      "chapter": 4,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 4",
+      "lxxLabel": "GNT",
+      "subtitle": "God of This Age Blinding Unbelievers, `Genesis 1:3` Light in Christ’s Face, ANCHOR C “Earthe"
+    },
+    {
+      "id": "2_corinthians_5",
+      "file": "chapters/2_corinthians_5.json",
+      "book": "2 Corinthians",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 5",
+      "lxxLabel": "GNT",
+      "subtitle": "Earthly Tent (`Wisdom 9:15`) vs. Heavenly Building, Absent From Body / Present With the Lord"
+    },
+    {
       "id": "2_corinthians_6",
       "file": "chapters/2_corinthians_6.json",
       "book": "2 Corinthians",
@@ -3114,6 +3400,61 @@
       "subtitle": "“Behold, Now Is the Day of Salvation!” — Verbatim LXX Isaiah 49:8, Apostolic Paradoxes & The"
     },
     {
+      "id": "2_corinthians_7",
+      "file": "chapters/2_corinthians_7.json",
+      "book": "2 Corinthians",
+      "chapter": 7,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 7",
+      "lxxLabel": "GNT",
+      "subtitle": "Perfecting Holiness in God’s Fear, Comforting the Downcast (`Isa 49:13`) & Godly Sorrow vs. "
+    },
+    {
+      "id": "2_corinthians_8",
+      "file": "chapters/2_corinthians_8.json",
+      "book": "2 Corinthians",
+      "chapter": 8,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 8",
+      "lxxLabel": "GNT",
+      "subtitle": "Macedonian Grace-Giving, Christ Becoming Poor to Make Us Rich, Voluntary Equality & Verbatim"
+    },
+    {
+      "id": "2_corinthians_9",
+      "file": "chapters/2_corinthians_9.json",
+      "book": "2 Corinthians",
+      "chapter": 9,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 9",
+      "lxxLabel": "GNT",
+      "subtitle": "Bountiful Sowing, Verbatim LXX `Proverbs 22:8a` (“Cheerful Giver”!), `Psalm 112:9` Eternal R"
+    },
+    {
+      "id": "2_corinthians_10",
+      "file": "chapters/2_corinthians_10.json",
+      "book": "2 Corinthians",
+      "chapter": 10,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 10",
+      "lxxLabel": "GNT",
+      "subtitle": "Spiritual Weapons Demolishing Mental Strongholds (`LXX Prov 21:22`), Unimpressive Physical P"
+    },
+    {
+      "id": "2_corinthians_11",
+      "file": "chapters/2_corinthians_11.json",
+      "book": "2 Corinthians",
+      "chapter": 11,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 11",
+      "lxxLabel": "GNT",
+      "subtitle": "Betrothed Bride of Christ (`Eph 5`), Satan as an “Angel of Light” (`Apoc. Moses 9`), Why Peo"
+    },
+    {
       "id": "2_corinthians_12",
       "file": "chapters/2_corinthians_12.json",
       "book": "2 Corinthians",
@@ -3123,6 +3464,17 @@
       "label": "2 Corinthians 12",
       "lxxLabel": "GNT",
       "subtitle": "Caught Up (`Harpazo`) to the Third Heaven & Paradise, “My Grace Is Sufficient for Thee” & Pa"
+    },
+    {
+      "id": "2_corinthians_13",
+      "file": "chapters/2_corinthians_13.json",
+      "book": "2 Corinthians",
+      "chapter": 13,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "2 Corinthians 13",
+      "lxxLabel": "GNT",
+      "subtitle": "Completing 2 Corinthians! Deuteronomy’s Two-or-Three Witnesses Courtroom (`v. 1` ← `Deut 19:"
     },
     {
       "id": "galatians_1",
@@ -3609,6 +3961,17 @@
       "subtitle": "The Incarnate Son Crowning Psalm 8, Singing Praise Inside His Church (`Ps 22:22`), Unashamed"
     },
     {
+      "id": "hebrews_3",
+      "file": "chapters/hebrews_3.json",
+      "book": "Hebrews",
+      "chapter": 3,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 3",
+      "lxxLabel": "GNT",
+      "subtitle": "Greater Than Moses, Verbatim LXX `Psalm 95:7–11` (“Today!”) & the Sober Wilderness Warning A"
+    },
+    {
       "id": "hebrews_4",
       "file": "chapters/hebrews_4.json",
       "book": "Hebrews",
@@ -3618,6 +3981,50 @@
       "label": "Hebrews 4",
       "lxxLabel": "GNT",
       "subtitle": "The Remaining Sabbath-Rest (σαββατισμός) of God’s People — Hearing Mixed With Faith (vv. 1–3"
+    },
+    {
+      "id": "hebrews_5",
+      "file": "chapters/hebrews_5.json",
+      "book": "Hebrews",
+      "chapter": 5,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 5",
+      "lxxLabel": "GNT",
+      "subtitle": "Fusing `Psalm 2:7` & `Psalm 110:4` (Royal Son = Eternal Melchizedek Priest!), Gethsemane Tea"
+    },
+    {
+      "id": "hebrews_6",
+      "file": "chapters/hebrews_6.json",
+      "book": "Hebrews",
+      "chapter": 6,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 6",
+      "lxxLabel": "GNT",
+      "subtitle": "The Sober Apostasy Warning, Abraham’s Patient Endurance, Two Unchangeable Things & Our Forer"
+    },
+    {
+      "id": "hebrews_7",
+      "file": "chapters/hebrews_7.json",
+      "book": "Hebrews",
+      "chapter": 7,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 7",
+      "lxxLabel": "GNT",
+      "subtitle": "Melchizedek & Qumran `11Q13`, Priesthood Change Transforming the Law, Saving “to the Uttermo"
+    },
+    {
+      "id": "hebrews_8",
+      "file": "chapters/hebrews_8.json",
+      "book": "Hebrews",
+      "chapter": 8,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 8",
+      "lxxLabel": "GNT",
+      "subtitle": "The True Heavenly Tabernacle, `Exodus 25:40`’s Shadow Blueprint, Longest Verbatim OT Quote i"
     },
     {
       "id": "hebrews_9",
@@ -3651,6 +4058,17 @@
       "label": "Hebrews 11",
       "lxxLabel": "GNT",
       "subtitle": "NT Decoder Key — The Hall of Faith Built Entirely on Septuagint Torah & Prophets: Defining f"
+    },
+    {
+      "id": "hebrews_12",
+      "file": "chapters/hebrews_12.json",
+      "book": "Hebrews",
+      "chapter": 12,
+      "testament": "NT",
+      "section": "NT · Epistles",
+      "label": "Hebrews 12",
+      "lxxLabel": "GNT",
+      "subtitle": "Cloud of Witnesses, Verbatim LXX `Proverbs 3:11–12`, Profane Esau, Terrifying Sinai vs. Heav"
     },
     {
       "id": "hebrews_13",

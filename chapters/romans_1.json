@@ -1,0 +1,286 @@
+{
+  "book": "Romans",
+  "chapter": 1,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Davidic Resurrection Creed, `Habakkuk 2:4` Gospel Thesis, Creation Without Excuse (`Wisdom 13–14`!) & Judicial Handover (`Ezekiel 22`) — Pre-Pauline Creed: David’s Seed Declared Son of God in Power by Resurrection (`vv. 3–4` ← `2 Sam 7:12; Ps 2:7`!), Gospel Thesis: Power of God “to the Jew First” & Verbatim `Habakkuk 2:4` (“The Just Shall Live by Faith,” `vv. 16–17`!), Creation Leaving Idolaters Without Excuse — Striking Parallel to `Wisdom of Solomon 13–14` & `Ezekiel 22` (`vv. 18–23`!), and Triple Judicial Handover (“God Gave Them Up”) When Humanity Worships Creation Over Creator (`vv. 24–32` ← `Ps 106:20; Jer 2:11`!): Opening Paul’s cathedral of theology, Romans 1 diagnoses humanity’s universal suppression of truth so grace can shine against midnight!",
+  "anchors": [
+    "legal_covenant",
+    "gentile_grafting"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "(Which he had promised afore by his prophets in the holy scriptures,)",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Concerning his Son Jesus Christ our Lord, which was made of the seed of David according to the flesh;",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And declared to be the Son of God with power, according to the spirit of holiness, by the resurrection from the dead:",
+      "highlights": [
+        {
+          "phrase": "And declared to be the Son of God with power, according to the spirit of holiness, by the resurrection from the dead:",
+          "type": "hebrews_9_trigger",
+          "preview": "EARLIEST DAVIDIC-SON RESURRECTION CREED (`vv. 2–4` ← `2 SAMUEL 7:12–14; PSALM 2:7; 110:1`)! → Before Paul even greets Rome, he proves his Gospel is **NOT a brand-new Gentile invention** — it was **“promised afore by His prophets in the holy Scriptures” (`v. 2`, Emmaus Charter!)**! Notice the balanced two-stage creed in **vv. 3–4**: (1) **`κατὰ σάρκα` (“according to the flesh”)** — born of **David’s royal seed (`2 Sam 7:12`)**, and (2) **`ὁρισθέντος υἱοῦ θεοῦ ἐν δυνάμει` (“appointed/enthroned Son of God IN POWER,” `Ps 2:7`)** through the **Resurrection from the dead** (`not becoming divine for the first time — He ALREADY was “His Son” in v. 3! — but publicly coronated in victorious power at the Empty Tomb`)!",
+          "hebrew": "וַהֲקִימֹתִי אֶת־זַרְעֲךָ אַחֲרֶיךָ [2 Sam 7:12] · בְּנִי אַתָּה [Ps 2:7] (“I will raise up your offspring after you ... You are My Son”)",
+          "lxx_greek": "τοῦ ὁρισθέντος υἱοῦ θεοῦ ἐν δυνάμει κατὰ πνεῦμα ἁγιωσύνης ἐξ ἀναστάσεως νεκρῶν (“Who was declared/appointed Son of God in power according to the Spirit of holiness by His resurrection from the dead”)",
+          "nt_key": "2 Samuel 7:12–14; Psalm 2:7; Acts 13:33; 2 Timothy 2:8; Philippians 2:9",
+          "note": "Look at the rare Hebrew-flavored phrase **`πνεῦμα ἁγιωσύνης` (“Spirit of holiness”)** — literally translating Hebrew **`רוּחַ הַקֹּדֶשׁ` (*Ruach Ha-Kodesh*, `Ps 51:11; Isa 63:10`)**, proving Paul is citing an ancient Jewish-Christian creed straight out of Jerusalem!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom1_wisdom_creation"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "By whom we have received grace and apostleship, for obedience to the faith among all nations, for his name:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Among whom are ye also the called of Jesus Christ:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "To all that be in Rome, beloved of God, called to be saints: Grace to you and peace from God our Father, and the Lord Jesus Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "First, I thank my God through Jesus Christ for you all, that your faith is spoken of throughout the whole world.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For God is my witness, whom I serve with my spirit in the gospel of his Son, that without ceasing I make mention of you always in my prayers;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Making request, if by any means now at length I might have a prosperous journey by the will of God to come unto you.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For I long to see you, that I may impart unto you some spiritual gift, to the end ye may be established;",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "That is, that I may be comforted together with you by the mutual faith both of you and me.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Now I would not have you ignorant, brethren, that oftentimes I purposed to come unto you, (but was let hitherto,) that I might have some fruit among you also, even as among other Gentiles.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "I am debtor both to the Greeks, and to the Barbarians; both to the wise, and to the unwise.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "So, as much as in me is, I am ready to preach the gospel to you that are at Rome also.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.",
+          "greek": "δύναμις γὰρ θεοῦ ἐστιν εἰς σωτηρίαν παντὶ τῷ πιστεύοντι, Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι",
+          "tag": "To the Jew First",
+          "tip": "Joseph Charter pillar! Notice Paul writes in PRESENT tense ('IS the power of God... to the Jew FIRST'): Israel’s covenant priority wasn’t revoked at Pentecost — it stands throughout Romans 1–11!"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "For therein is the righteousness of God revealed from faith to faith: as it is written, The just shall live by faith.",
+      "highlights": [
+        {
+          "phrase": "For therein is the righteousness of God revealed from faith to faith: as it is written, The just shall live by faith.",
+          "type": "lxx_bridge",
+          "preview": "THE THESIS OF ROMANS — “TO THE JEW FIRST” & `HABAKKUK 2:4` (“THE JUST SHALL LIVE BY FAITH”) (`vv. 16–17` ← `HABAKKUK 2:4; PSALM 98:2; ISAIAH 51:5`)! → Two bedrock pillars launch the entire letter here! First (**v. 16 — Joseph Charter!**): the Gospel is God’s explosive saving **`δύναμις` (“power”)** **“to the Jew FIRST (`Ἰουδαίῳ τε πρῶτον` — present-tense priority, NOT canceled past tense!), and also to the Greek!”** Second (**v. 17**): inside the Gospel, **“the righteousness of God”** (`both God’s covenant faithfulness AND the righteous standing He gifts sinners, Isa 51:5; Ps 98:2!`) is unveiled **`ἐκ πίστεως εἰς πίστιν` (“from faith to faith” — faith from start to finish!)**, anchored in **Habakkuk 2:4**: **“The righteous by faith shall LIVE!”** — the very sentence that ignited the Protestant Reformation!",
+          "hebrew": "וְצַדִּיק בֶּאֱמוּנָתוֹ יִחְיֶה [Hab 2:4] (“But the righteous shall live by his faith”)",
+          "lxx_greek": "δικαιοσύνη γὰρ θεοῦ ἐν αὐτῷ ἀποκαλύπτεται ἐκ πίστεως εἰς πίστιν, καθὼς γέγραπται· ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται (“For in it the righteousness of God is revealed from faith for faith, as it is written, ‘The righteous shall live by faith’”)",
+          "second_temple_bridge": "Qumran’s Habakkuk Pesher (1QpHab 8:1–3) ALREADY interpreted Habakkuk 2:4 eschatologically as salvation through faithfulness — showing Paul stood squarely inside Second Temple messianic exegesis while centering faith on Messiah Jesus!",
+          "nt_key": "Psalm 98:2; Isaiah 51:5; Habakkuk 2:4; Galatians 3:11; Hebrews 10:38",
+          "note": "Notice **v. 16** says Paul is **“NOT ASHAMED”** of the Gospel in Rome — capital of imperial power that mocked a crucified Jewish carpenter as folly (`1 Cor 1:23`)! The Cross is the one power Caesar cannot defeat!",
+          "confidence": "locked",
+          "anchor": "gentile_grafting",
+          "exhibit_id": "rom1_wisdom_creation"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men, who hold the truth in unrighteousness;",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Because that which may be known of God is manifest in them; for God hath shewed it unto them.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:",
+          "greek": "τὰ γὰρ ἀόρατα αὐτοῦ ἀπὸ κτίσεως κόσμου τοῖς ποιήμασιν νοούμενα καθορᾶται ... εἰς τὸ εἶναι αὐτοὺς ἀναπολογήτους",
+          "tag": "Wisdom 13 Echo",
+          "tip": "Stunning verbal parallel to Wisdom of Solomon 13:1–9 & Psalm 19:1–4! ἀναπολογήτους ('without a legal defense / apologetic excuse!'): creation itself broadcasts the Creator’s fingerprints to every human mind!"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Because that, when they knew God, they glorified him not as God, neither were thankful; but became vain in their imaginations, and their foolish heart was darkened.",
+      "highlights": [
+        {
+          "phrase": "Because that, when they knew God, they glorified him not as God, neither were thankful; but became vain in their imaginations, and their foolish heart was darkened.",
+          "type": "second_temple",
+          "preview": "SUPPRESSING CREATION’S LIGHT — `EZEKIEL 22` & THE ASTONISHING `WISDOM OF SOLOMON 13–14` PARALLEL (`vv. 18–23` ← `PSALM 19:1–4; 106:20; JEREMIAH 2:11; EZEKIEL 22; WISDOM 13–14`)! → Your v. 21 note links straight to **Ezekiel 22** (*where God indicts Israel’s moral collapse alongside the nations for profaning holiness, sexual corruption, and bloodshed!*). And look at the **jaw-dropping Second Temple parallel we want right on your radar**: pre-Christian **`Wisdom of Solomon 13:1–14` & `14:22–31`** (written in Greek ~100 BC!) tracks Romans 1:19–32 step-for-step! Both declare creation makes God’s eternal power clearly visible leaving humanity **“without excuse (`ἀναπολόγητος`, `v. 20` ← `Wis 13:8`)”**; both diagnose **ingratitude and suppressing truth (`κατεχόντων` = actively holding down like a beach ball underwater, `v. 18`)**; and both trace the exchange of the immortal Creator’s glory for **images of mortals, birds, quadrupeds, and reptiles (`v. 23` ← `Ps 106:20; Jer 2:11; Wis 13:10–14`)**!",
+          "hebrew": "וַיָּמִירוּ אֶת־כְּבוֹדָם בְּתַבְנִית שׁוֹר [Ps 106:20] (“They exchanged the glory of God for the image of an ox”)",
+          "lxx_greek": "διότι γνόντες τὸν θεὸν οὐχ ὡς θεὸν ἐδόξασαν ἢ ηὐχαρίστησαν, ἀλλὰ ἐματαιώθησαν ἐν τοῖς διαλογισμοῖς αὐτῶν (“For although they knew God, they did not honor Him as God or give thanks to Him, but they became futile in their thinking”)",
+          "second_temple_bridge": "Wisdom of Solomon 13:1–9 ('from the greatness and beauty of created things comes a corresponding perception of their Creator... they are not to be excused') and 14:22–31 (idolatry triggering an almost identical 20-vice moral collapse list!) form the closest sustained Second Temple parallel to Paul in the entire New Testament!",
+          "nt_key": "Psalm 19:1–4; 106:20; Jeremiah 2:11; Ezekiel 22:2–12; Acts 14:15–17; 17:24–29",
+          "note": "Notice the two root sins that start civilization’s entire downward spiral in **v. 21**: failing to **GLORIFY God** and failing to **BE THANKFUL (`ηὐχαρίστησαν`)**! Ingratitude is the gateway to every darkened delusion!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "rom1_wisdom_creation"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "Professing themselves to be wise, they became fools,",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And changed the glory of the uncorruptible God into an image made like to corruptible man, and to birds, and fourfooted beasts, and creeping things.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Wherefore God also gave them up to uncleanness through the lusts of their own hearts, to dishonour their own bodies between themselves:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen.",
+      "highlights": [
+        {
+          "phrase": "Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen.",
+          "type": "legal_covenant",
+          "preview": "TRIPLE JUDICIAL HANDOVER (“GOD GAVE THEM UP”) — WORSHIPPING CREATION OVER CREATOR (`vv. 24–32` ← `GENESIS 1:27; 2:24; LEVITICUS 18:22; WISDOM 14:22–31`)! → Three solemn times (`vv. 24, 26, 28`) the courtroom gavel drops: **`παρέδωκεν αὐτοὺς ὁ θεός` (“God GAVE THEM OVER!”)**! Notice God’s wrath (`v. 18`) isn’t only future lightning — it is ALREADY active when God takes His restraining hands off the steering wheel and lets rebels harvest the exact consequences of **exchanging the Creator’s truth for “THE LIE” (`τῷ ψεύδει` — Eden’s original deception!)**! Reversing **Genesis 1:27 & 2:24’s** creational male/female design (`vv. 26–27`) is explicitly presented as a mirror of reversing Creator/creature order (`v. 25`), cascading into a **21-vice social implosion (`vv. 29–31`, mirroring `Ezek 22` & `Wis 14:25–27`)** — climaxing in cultures that don’t merely commit sin, but **cheer and applaud (`συνευδοκοῦσιν`, `v. 32`)** those who practice it!",
+          "hebrew": "זָכָר וּנְקֵבָה בָּרָא אֹתָם [Gen 1:27] · לֹא תִשְׁכַּב מִשְׁכְּבֵי אִשָּׁה [Lev 18:22] (“Male and female He created them ... you shall not lie with a male as with a woman”)",
+          "lxx_greek": "οἵτινες μετήλλαξαν τὴν ἀλήθειαν τοῦ θεοῦ ἐν τῷ ψεύδει καὶ ἐσεβάσθησαν καὶ ἐλάτρευσαν τῇ κτίσει παρὰ τὸν κτίσαντα (“Because they exchanged the truth about God for a lie and worshiped and served the creature rather than the Creator”)",
+          "nt_key": "Genesis 1:27; 2:24; Leviticus 18:22; Ezekiel 22:2–12; 1 Corinthians 6:9–11",
+          "note": "Crucial Gospel balance: **Romans 1** isn’t written to make religious people feel smug — Paul immediately spins around in **Romans 2:1** (*“Therefore thou art inexcusable, O man, whosoever thou art that judgest!”*) to show **BOTH Gentile pagans and religious moralists need Calvary’s rescue equally (`1 Cor 6:11`: “and such WERE some of you — but you were washed!”)**!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "rom1_wisdom_creation"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "For this cause God gave them up unto vile affections: for even their women did change the natural use into that which is against nature:",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And likewise also the men, leaving the natural use of the woman, burned in their lust one toward another; men with men working that which is unseemly, and receiving in themselves that recompence of their error which was meet.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And even as they did not like to retain God in their knowledge, God gave them over to a reprobate mind, to do those things which are not convenient;",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Being filled with all unrighteousness, fornication, wickedness, covetousness, maliciousness; full of envy, murder, debate, deceit, malignity; whisperers,",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Backbiters, haters of God, despiteful, proud, boasters, inventors of evil things, disobedient to parents,",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Without understanding, covenantbreakers, without natural affection, implacable, unmerciful:",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "Who knowing the judgment of God, that they which commit such things are worthy of death, not only do the same, but have pleasure in them that do them.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Romans 1:18–32 shares an **astonishing structural & lexical blueprint with pre-Christian Second Temple `Wisdom of Solomon 13–14` (`~100 BC Alexandria`)**! Both argue that **God’s eternal power is unmistakably readable from visible creation** leaving idolaters *“without excuse” (`Wis 13:1–9` → `Rom 1:19–20`)*; both trace humanity trading the incorruptible Creator for **images of men, birds, beasts, and reptiles (`Wis 13:10–14; Ps 106:20` → `Rom 1:23`)**; and both roll out a nearly identical **cascade of sexual, social, and covenant-breaking vices flowing directly from idolatry (`Wis 14:22–31` → `Rom 1:24–32`)**!",
+  "exhibits": [
+    {
+      "id": "rom1_wisdom_creation",
+      "type": "table",
+      "title": "Romans 1 — Habakkuk 2:4, Ezekiel 22 & the Wisdom of Solomon 13–14 Bridge",
+      "subtitle": "How Paul’s opening indictment bridges Davidic prophecy, Qumran, Wisdom 13–14, and Ezekiel 22.",
+      "verses": [
+        4,
+        17,
+        20,
+        21,
+        25
+      ],
+      "columns": [
+        "Romans 1 Milestone",
+        "OT / Second Temple Witness",
+        "Gospel Diagnosis"
+      ],
+      "rows": [
+        [
+          "Davidic Son in Power (vv. 2–4)",
+          "2 Sam 7:12 · Ps 2:7 · πνεῦμα ἁγιωσύνης",
+          "The Gospel fulfills OT prophecy via Jesus’s triumphant Resurrection"
+        ],
+        [
+          "Righteous Live by Faith (vv. 16–17)",
+          "Hab 2:4 · 1QpHab 8:1–3 · 'to the Jew first'",
+          "God’s power saves Jew and Gentile alike purely by faith"
+        ],
+        [
+          "Creation & Ingratitude (vv. 18–23)",
+          "Wisdom 13:1–14 · Ps 106:20 · Ezek 22",
+          "Suppressing obvious Creator-light darkens the ungrateful heart"
+        ],
+        [
+          "Triple Handover (vv. 24–32)",
+          "3× παρέδωκεν · Gen 1:27 · Wisdom 14:22–31",
+          "Worshiping creation unleashes moral implosion — proving ALL need grace"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "book": "1 Corinthians",
+  "chapter": 9,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The Ox & the Laborer’s Hire (`Deut 25:4; Matt 10:10; Luke 10:7; Gal 6:6`), Voluntarily Waiving Rights for a Free Gospel, “Under the Law to Christ” (`v. 21`), and Running for an Incorruptible Crown (`vv. 24–27`) — Proving from Torah (`Deut 25:4`), Temple priesthood (`v. 13`), and Jesus’s own command (`v. 14` ← `Matt 10:10; Luke 10:7`) that gospel workers legitimately deserve voluntary support, Paul shows why he freely waived that right in Corinth to keep the Gospel spotless — clarifying that Christians are never lawless, but **“in-lawed to Christ (`ἔννομος Χριστοῦ`)”**, training with disciplined rigor like Isthmian athletes for an unfading crown!",
+  "anchors": [
+    "legal_covenant",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Am I not an apostle? am I not free? have I not seen Jesus Christ our Lord? are not ye my work in the Lord?",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "If I be not an apostle unto others, yet doubtless I am to you: for the seal of mine apostleship are ye in the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Mine answer to them that do examine me is this,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Have we not power to eat and to drink?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Have we not power to lead about a sister, a wife, as well as other apostles, and as the brethren of the Lord, and Cephas?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Have we not power to lead about a sister, a wife, as well as other apostles, and as the brethren of the Lord, and Cephas?",
+          "greek": "μὴ οὐκ ἔχομεν ἐξουσίαν ἀδελφὴν γυναῖκα περιάγειν, ὡς καὶ οἱ λοιποὶ ἀπόστολοι καὶ οἱ ἀδελφοὶ τοῦ κυρίου καὶ Κηφᾶς;",
+          "tag": "Peter (Cephas) Was Married",
+          "tip": "Direct eyewitness history from AD 55: Peter (`Cephas`), the other apostles, and Jesus’s own brothers traveled with believing wives (`Matt 8:14`) — refuting any claim that mandatory clerical celibacy is apostolic!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Or I only and Barnabas, have not we power to forbear working?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Who goeth a warfare any time at his own charges? who planteth a vineyard, and eateth not of the fruit thereof? or who feedeth a flock, and eateth not of the milk of the flock?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Say I these things as a man? or saith not the law the same also?",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For it is written in the law of Moses, Thou shalt not muzzle the mouth of the ox that treadeth out the corn. Doth God take care for oxen?",
+      "highlights": [
+        {
+          "phrase": "For it is written in the law of Moses, Thou shalt not muzzle the mouth of the ox that treadeth out the corn. Doth God take care for oxen?",
+          "type": "legal_covenant",
+          "preview": "TORAH’S ENDURING MORAL PRINCIPLE — DON’T MUZZLE THE THRESHING OX (`vv. 8–10` ← `DEUTERONOMY 25:4; 1 TIMOTHY 5:18`)! → Look how Paul reads the Old Testament like a true Emmaus rabbi! Using the classic Jewish *kal v’chomer* (“from lesser to greater”) argument, Paul quotes **LXX `Deuteronomy 25:4`** verbatim (`Οὐ κημώσεις βοῦν ἀλοῶντα`): if God cares enough about fair justice to forbid starving a working ox while it treads grain, how much more does Torah establish the timeless principle that faithful human laborers deserve fair provision from their work! (And in **`1 Timothy 5:18`**, Paul cites this exact verse alongside **`Luke 10:7`** — calling BOTH “Scripture”!)",
+          "hebrew": "לֹא־תַחְסֹם שׁוֹר בְּדִישׁוֹ [Deut 25:4] (“You shall not muzzle an ox when it is treading out the grain”)",
+          "lxx_greek": "οὐ κημώσεις βοῦν ἀλοῶντα (“You shall not muzzle an ox while it is treading out the grain”)",
+          "nt_key": "Deuteronomy 25:4; Proverbs 12:10; Luke 10:7; 1 Timothy 5:18",
+          "note": "Notice Paul isn’t saying God doesn’t care about animals (`Matt 10:29; Jonah 4:11` prove He does!) — the Hebrew/Greek idiom means *“Did God write that solely for oxen, or chiefly for our instruction too?”* Every line of Torah still teaches God’s heart!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "1cor9_rights_crown"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Or saith he it altogether for our sakes? For our sakes, no doubt, this is written: that he that ploweth should plow in hope; and that he that thresheth in hope should be partaker of his hope.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "If we have sown unto you spiritual things, is it a great thing if we shall reap your carnal things?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "If others be partakers of this power over you, are not we rather? Nevertheless we have not used this power; but suffer all things, lest we should hinder the gospel of Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Do ye not know that they which minister about holy things live of the things of the temple? and they which wait at the altar are partakers with the altar?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Even so hath the Lord ordained that they which preach the gospel should live of the gospel.",
+      "highlights": [
+        {
+          "phrase": "Even so hath the Lord ordained that they which preach the gospel should live of the gospel.",
+          "type": "legal_covenant",
+          "preview": "JESUS’S OWN ORDINANCE — “THE WORKMAN IS WORTHY OF HIS HIRE” (`vv. 13–18` ← `MATTHEW 10:8–10; LUKE 10:7; GALATIANS 6:6–10`)! → Your v. 14 study note brings together the complete harmony of Jesus and Paul! Jesus explicitly commanded His sent messengers (`Matt 10:8–10; Luke 10:7`): **“freely ye have received, freely give ... for the workman is worthy of his meat / the labourer is worthy of his hire!”** — echoed in **`Galatians 6:6`** (*“Let him that is taught in the word share all good things with him that teacheth”*) and here in **vv. 13–14** (paralleling Temple priests eating from the altar, `Num 18:8–31`)! Yet in **vv. 15–18**, Paul reveals his own fierce integrity: he **VOLUNTARILY WAIVED** that legitimate right in Corinth so no cynic could smear him as a paid huckster, making the Gospel **100% free of charge (`ἀδάπανον`)**!",
+          "hebrew": "אִשֵּׁי יְהוָה וְנַחֲלָתוֹ יֹאכֵלוּן [Deut 18:1] (“They shall eat the LORD’s food offerings as their inheritance”)",
+          "lxx_greek": "οὕτως καὶ ὁ κύριος διέταξεν τοῖς τὸ εὐαγγέλιον καταγγέλλουσιν ἐκ τοῦ εὐαγγελίου ζῆν (“In the same way, the Lord commanded that those who proclaim the gospel should get their living by the gospel”)",
+          "nt_key": "Numbers 18:8–31; Deuteronomy 18:1; Matthew 10:8–10; Luke 10:7; Galatians 6:6–10; 1 Timothy 5:17–18",
+          "note": "Look at how **v. 14** refutes skepticism about early Gospel transmission: writing in AD 55, Paul ALREADY cites Jesus’s exact teaching (`Matt 10:10 / Luke 10:7`) as a settled, universally known **command of the Lord (`ὁ κύριος διέταξεν`)**!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "1cor9_rights_crown"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "But I have used none of these things: neither have I written these things, that it should be so done unto me: for it were better for me to die, than that any man should make my glorying void.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For though I preach the gospel, I have nothing to glory of: for necessity is laid upon me; yea, woe is unto me, if I preach not the gospel!",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For if I do this thing willingly, I have a reward: but if against my will, a dispensation of the gospel is committed unto me.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "What is my reward then? Verily that, when I preach the gospel, I may make the gospel of Christ without charge, that I abuse not my power in the gospel.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "For though I be free from all men, yet have I made myself servant unto all, that I might gain the more.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And unto the Jews I became as a Jew, that I might gain the Jews; to them that are under the law, as under the law, that I might gain them that are under the law;",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "To them that are without law, as without law, (being not without law to God, but under the law to Christ,) that I might gain them that are without law.",
+      "highlights": [
+        {
+          "phrase": "To them that are without law, as without law, (being not without law to God, but under the law to Christ,) that I might gain them that are without law.",
+          "type": "hebrews_9_trigger",
+          "preview": "NOT LAWLESS — “IN-LAWED TO CHRIST (`ἔννομος Χριστοῦ`)!” (`vv. 19–22` ← `JEREMIAH 31:33; MATTHEW 5:17; ROMANS 8:2; GALATIANS 6:2`)! → Watch Paul guard against BOTH extremes in one parenthetical jewel! To reach Jews, Paul willingly respects kosher scruples and feast rhythms (`Acts 16:3; 21:24`); to reach Gentiles, he doesn’t force Mosaic boundary markers on them (`Gal 2:14`). Yet lest anyone twist that into moral relativism or antinomianism, Paul inserts an ironclad qualifier: **“not being lawless (`ἄνομος`) toward God, but IN-LAWED TO CHRIST (`ἔννομος Χριστοῦ`)!”** Believers live under **the Law of Christ (`Gal 6:2`)** — Torah’s righteous core fulfilled by Jesus and written on the heart by the Spirit (`Jer 31:33; Rom 8:4`)!",
+          "hebrew": "נָתַתִּי אֶת־תּוֹרָתִי בְּקִרְבָּם וְעַל־לִבָּם אֶכְתְּבֶנָּה [Jer 31:33] (“I will put My law within them, and I will write it on their hearts”)",
+          "lxx_greek": "μὴ ὢν ἄνομος θεοῦ ἀλλ’ ἔννομος Χριστοῦ (“not being outside the law of God, but under the law of Christ”)",
+          "nt_key": "Jeremiah 31:33; Matthew 5:17–19; Romans 8:2–4; Galatians 6:2; James 1:25",
+          "note": "Notice **v. 22’s** real meaning of **“all things to all men”**: Paul NEVER compromised doctrine or indulged sin to fit in (`Gal 1:10`); he bent over backward on **non-sinful cultural customs** to remove unnecessary barriers to the Cross!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1cor9_rights_crown"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "To the weak became I as weak, that I might gain the weak: I am made all things to all men, that I might by all means save some.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And this I do for the gospel’s sake, that I might be partaker thereof with you.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And every man that striveth for the mastery is temperate in all things. Now they do it to obtain a corruptible crown; but we an incorruptible.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Now they do it to obtain a corruptible crown; but we an incorruptible.",
+          "greek": "ἐκεῖνοι μὲν οὖν ἵνα φθαρτὸν στέφανον λάβωσιν, ἡμεῖς δὲ ἄφθαρτον",
+          "tag": "Isthmian Wreath vs. Eternal Crown",
+          "tip": "Corinth hosted the famous biennial Isthmian Games (second only to the Olympics), where athletes trained 10 strict months for a wilting wreath (`στέφανον`) of wild celery or pine — while believers run for an imperishable crown of glory (2 Tim 4:8; 1 Pet 5:4)!"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "I therefore so run, not as uncertainly; so fight I, not as one that beateth the air:",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "But I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "1 Corinthians 9 bridges **Torah (`Deut 25:4` LXX verbatim), Jesus’s Gospel Logia (`Matt 10:10; Luke 10:7`), and New Covenant ethics**: (1) **v. 9 (`Οὐ κημώσεις βοῦν ἀλοῶντα`)** quotes **LXX `Deuteronomy 25:4`** to demonstrate enduring moral equity beneath Moses’s statutes; (2) **v. 14** explicitly cites **the Lord Jesus’s own oral/Gospel ordinance** (`Matt 10:10; Luke 10:7`) decades before later critics claimed Paul “didn’t know Jesus’s teachings”; and (3) **v. 21 (`ἔννομος Χριστοῦ`)** coins the exact phrase defining New Covenant obedience — **“under the law of Christ”**!",
+  "exhibits": [
+    {
+      "id": "1cor9_rights_crown",
+      "type": "table",
+      "title": "1 Corinthians 9 — Fair Support, Law of Christ & Running for the Crown",
+      "subtitle": "How Paul harmonizes Deuteronomy 25:4, Jesus’s Gospel command, voluntary sacrifice, and spiritual discipline.",
+      "verses": [
+        9,
+        14,
+        21,
+        25
+      ],
+      "columns": [
+        "1 Corinthians 9 Principle",
+        "Scripture Foundation",
+        "Apostolic Application"
+      ],
+      "rows": [
+        [
+          "Don’t Muzzle the Ox (vv. 9–10)",
+          "LXX Deut 25:4; 1 Tim 5:18",
+          "Torah’s enduring moral equity upholds fair reward for labor"
+        ],
+        [
+          "Live of the Gospel (vv. 13–18)",
+          "Matt 10:10; Luke 10:7; Gal 6:6",
+          "Voluntary support is biblical — yet Paul waived it to protect the Gospel"
+        ],
+        [
+          "Under the Law to Christ (vv. 19–22)",
+          "Jer 31:33; Gal 6:2",
+          "Flexible on culture, rock-solid on Messiah’s moral law"
+        ],
+        [
+          "Incorruptible Crown (vv. 24–27)",
+          "2 Tim 4:8; 1 Pet 5:4",
+          "Self-disciplined endurance beats undisciplined complacency"
+        ]
+      ]
+    }
+  ]
+}

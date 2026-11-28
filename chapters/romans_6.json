@@ -1,0 +1,226 @@
+{
+  "book": "Romans",
+  "chapter": 6,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "United in Christ’s Death & Resurrection, Reckoning Ourselves Dead to Sin & the Wages of Sin vs. God’s Free Gift — Answering “Shall We Keep Sinning That Grace May Abound?” With Buried-and-Raised Union (`vv. 1–7`!), Reckoning Ourselves Dead to Sin and Alive to God (`vv. 8–14`!), Yielding Our Bodies as Weapons of Righteousness Instead of Sin’s Slaves (`vv. 13–22`!), and Soldier’s Wages (`Ὀψώνια`) vs. God’s Free Gift (`Χάρισμα`) of Eternal Life (`v. 23`!): Demolishing the slander that grace-alone excuses sin, Romans 6 unveils the believer’s real identity transfer from slavery under sin’s tyrant into resurrection freedom!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "What shall we say then? Shall we continue in sin, that grace may abound?",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "God forbid. How shall we, that are dead to sin, live any longer therein?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life.",
+      "highlights": [
+        {
+          "phrase": "Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life.",
+          "type": "hebrews_9_trigger",
+          "preview": "BURIED & RAISED WITH CHRIST — WHY GRACE NEVER BREEDS LAWLESSNESS (`vv. 1–7` ← `ISAIAH 53:8–11; COLOSSIANS 2:12`)! → Paul anticipates the inevitable knee-jerk objection to `Rom 5:20` (*“where sin abounded, grace super-abounded”*): *“Great — let’s keep sinning so God gets more chance to show grace!”* Paul recoils (`μὴ γένοιτο!` — *“Never!”*): **how can someone who DIED to sin still live inside its coffin?!** Water baptism (`βαπτίζω` — plunged under and lifted up!) visibly enacts our spiritual union with Jesus’s death, burial, and Resurrection (**“planted together [`σύμφυτοι`],” `v. 5`**): our **“old man (`ὁ παλαιὸς ἄνθρωπος` — who we were in Adam)”** was co-crucified with Christ (`v. 6`) so sin’s tyranny is **rendered powerless (`καταργηθῇ`)** and we walk in **“newness of life”**!",
+          "hebrew": "יְחַיֵּנוּ מִיֹּמָיִם בַּיּוֹם הַשְּׁלִישִׁי יְקִמֵנוּ [Hos 6:2] (“After two days He will revive us; on the third day He will raise us up”)",
+          "lxx_greek": "συνετάφημεν οὖν αὐτῷ διὰ τοῦ βαπτίσματος εἰς τὸν θάνατον, ἵνα ὥσπερ ἠγέρθη Χριστὸς ἐκ νεκρῶν διὰ τῆς δόξης τοῦ πατρός, οὕτως καὶ ἡμεῖς ἐν καινότητι ζωῆς περιπατήσωμεν (“We were buried therefore with Him by baptism into death, in order that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of life”)",
+          "nt_key": "Hosea 6:2; Galatians 2:20; Colossians 2:12; 3:1–4; 1 Peter 2:24",
+          "note": "Notice **v. 7** (`“he that is dead is FREED/JUSTIFIED [`δεδικαίωται`] from sin”`): a dead slave no longer answers when his former cruel master barks orders — our death in Christ snapped sin’s legal ownership paper!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom6_dead_to_sin"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "For if we have been planted together in the likeness of his death, we shall be also in the likeness of his resurrection:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Knowing this, that our old man is crucified with him, that the body of sin might be destroyed, that henceforth we should not serve sin.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Knowing this, that our old man is crucified with him, that the body of sin might be destroyed,",
+          "greek": "ὁ παλαιὸς ἡμῶν ἄνθρωπος συνεσταυρώθη, ἵνα καταργηθῇ τὸ σῶμα τῆς ἁμαρτίας",
+          "tag": "Sin Unplugged",
+          "tip": "καταργηθῇ doesn’t mean physical annihilation, but 'rendered inoperative / unplugged / stripped of authority!' — Christ’s Cross severed the power cord between sin’s old master and our mortal body!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "For he that is dead is freed from sin.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Now if we be dead with Christ, we believe that we shall also live with him:",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Knowing that Christ being raised from the dead dieth no more; death hath no more dominion over him.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For in that he died, he died unto sin once: but in that he liveth, he liveth unto God.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Likewise reckon ye also yourselves to be dead indeed unto sin, but alive unto God through Jesus Christ our Lord.",
+      "highlights": [
+        {
+          "phrase": "Likewise reckon ye also yourselves to be dead indeed unto sin, but alive unto God through Jesus Christ our Lord.",
+          "type": "legal_covenant",
+          "preview": "KNOW → RECKON → PRESENT: THE THREE-STEP ENGINE OF SANCTIFICATION (`vv. 6–14` ← `LEVITICUS 11:44; EZEKIEL 36:26–27`)! → Notice that in the ENTIRE first ten verses of Romans 6, Paul gives **ZERO commands** — only gospel FACTS to **KNOW (`γινώσκοντες / εἰδότες`, `vv. 6, 9`)**! The very FIRST imperative in the whole letter of Romans doesn’t arrive until **v. 11**: **`λογίζεσθε` (“RECKON / COUNT ON YOUR LEDGER”)** that you truly ARE dead to sin and alive to God in Christ! Then step three (**v. 13**): stop handing your body’s limbs over as **`ὅπλα ἀδικίας` (“WEAPONS of unrighteousness”)**, and present yourselves once-for-all to God as **`ὅπλα δικαιοσύνης` (“WEAPONS of righteousness”)**! Why can sin NEVER reclaim the throne (`v. 14`)? **“Because you are NOT under Law [which commands without giving power], but under GRACE [which indwells and liberates]!”**",
+          "hebrew": "וְנָתַתִּי לָכֶם לֵב חָדָשׁ [Ezek 36:26] (“And I will give you a new heart”)",
+          "lxx_greek": "οὕτως καὶ ὑμεῖς λογίζεσθε ἑαυτοὺς [εἶναι] νεκροὺς μὲν τῇ ἁμαρτίᾳ ζῶντας δὲ τῷ θεῷ ἐν Χριστῷ Ἰησοῦ (“So you also must consider yourselves dead to sin and alive to God in Christ Jesus”)",
+          "nt_key": "Ezekiel 36:26–27; Romans 8:2–4; Galatians 5:16–24; 1 Peter 4:1–2",
+          "note": "Remember the golden sequence of biblical holiness: **Indicative ALWAYS precedes Imperative**! God doesn’t say *“Try hard to become alive”* — He declares *“In Christ you ARE alive from the dead (`vv. 1–10`), NOW walk like who you already are (`vv. 11–14`)!”*",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "rom6_dead_to_sin"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Let not sin therefore reign in your mortal body, that ye should obey it in the lusts thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Neither yield ye your members as instruments of unrighteousness unto sin: but yield yourselves unto God, as those that are alive from the dead, and your members as instruments of righteousness unto God.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For sin shall not have dominion over you: for ye are not under the law, but under grace.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "For sin shall not have dominion over you: for ye are not under the law, but under grace.",
+          "greek": "ἁμαρτία γὰρ ὑμῶν οὐ κυριεύσει· οὐ γάρ ἐστε ὑπὸ νόμον ἀλλὰ ὑπὸ χάριν",
+          "tag": "Grace Breaks Sin",
+          "tip": "Stunning paradox that flips legalism upside down: being 'under grace' doesn’t make believers sin MORE — it is the VERY REASON sin loses lordship (κυριεύσει) over us!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "What then? shall we sin, because we are not under the law, but under grace? God forbid.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But God be thanked, that ye were the servants of sin, but ye have obeyed from the heart that form of doctrine which was delivered you.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Being then made free from sin, ye became the servants of righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "I speak after the manner of men because of the infirmity of your flesh: for as ye have yielded your members servants to uncleanness and to iniquity unto iniquity; even so now yield your members servants to righteousness unto holiness.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For when ye were the servants of sin, ye were free from righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "What fruit had ye then in those things whereof ye are now ashamed? for the end of those things is death.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "But now being made free from sin, and become servants to God, ye have your fruit unto holiness, and the end everlasting life.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.",
+      "highlights": [
+        {
+          "phrase": "For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.",
+          "type": "legal_covenant",
+          "preview": "ROMAN SOLDIER’S EARNED PAY (`ΟΨΩΝΙΑ`) VS. GOD’S UNEARNED ROYAL GIFT (`ΧΑΡΙΣΜΑ`) (`vv. 16–23` ← `GENESIS 2:17; EZEKIEL 18:4, 20`)! → Every human serves one of two masters (`v. 16`): **Sin** or **Righteousness** — there is NO neutral third playground! Look at the devastating military contrast closing the chapter in **v. 23**: Sin pays exact **earned soldier’s wages (`ὀψώνια` — literally daily military ration-money you worked hard to earn!)**: **DEATH (`Gen 2:17; Ezek 18:4`)**! Notice Paul does NOT say *“the wages of righteousness is eternal life”*! Instead he shatters the parallel on purpose: **“but the FREE GRACE-GIFT (`χάρισμα`) of God is ETERNAL LIFE in Christ Jesus our Lord!”** Death is a paycheck sinners *earn*; eternal life is a royal gift nobody could ever deserve!",
+          "hebrew": "הַנֶּפֶשׁ הַחֹטֵאת הִיא תָמוּת [Ezek 18:4] (“The soul who sins shall die”)",
+          "lxx_greek": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν (“For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord”)",
+          "nt_key": "Genesis 2:17; Ezekiel 18:4, 20; John 10:28; Romans 5:15–17; Ephesians 2:8–9",
+          "note": "Look at **v. 21’s** haunting rear-view question: **“What fruit did you get back then from those things of which you are now ASHAMED?”** Sin always promises thrilling freedom up front and pays out bitter shame and death at payday!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "rom6_dead_to_sin"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Romans 6 deploys **three high-voltage Greek terms** that transform Christian living: (1) **`ὅπλα` (`v. 13`, KJV: “instruments” — literally MILITARY WEAPONS!)** presented to Righteousness instead of Sin; (2) **`λογίζεσθε` (`v. 11`, “reckon/count as true on your ledger”)** — the exact accounting verb from `Genesis 15:6 / Romans 4`; and (3) **`ὀψώνια` (`v. 23`, Roman soldiers’ earned ration-wages)** contrasted sharply against **`χάρισμα` (“unearned free royal gift of eternal life”)**!",
+  "exhibits": [
+    {
+      "id": "rom6_dead_to_sin",
+      "type": "table",
+      "title": "Romans 6 — Union With Christ: From Sin’s Barracks to Grace’s Freedom",
+      "subtitle": "How death and resurrection with Jesus dismantle both antinomian license and legalistic bondage.",
+      "verses": [
+        4,
+        6,
+        11,
+        14,
+        23
+      ],
+      "columns": [
+        "Romans 6 Pillar",
+        "Greek / OT Key",
+        "Transformed Living"
+      ],
+      "rows": [
+        [
+          "Buried & Raised (vv. 1–7)",
+          "συνετάφημεν · ὁ παλαιὸς ἄνθρωπος συνεσταυρώθη",
+          "Death in Christ snapped sin’s legal claim over the believer"
+        ],
+        [
+          "Know → Reckon → Yield (vv. 8–14)",
+          "λογίζεσθε · ὅπλα ('military weapons')",
+          "Count gospel truth real and deploy your body as weapons of righteousness"
+        ],
+        [
+          "Two Masters (vv. 15–22)",
+          "Slaves of sin → slaves of righteousness",
+          "True freedom isn’t autonomy; it is joyful service to God yielding holiness"
+        ],
+        [
+          "Earned Pay vs. Free Gift (v. 23)",
+          "ὀψώνια ('soldier’s wages') vs. χάρισμα ('gift')",
+          "Sin pays earned death (Ezek 18:4); God gifts eternal life in Christ"
+        ]
+      ]
+    }
+  ]
+}

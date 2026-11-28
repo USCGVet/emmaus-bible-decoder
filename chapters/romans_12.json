@@ -1,0 +1,216 @@
+{
+  "book": "Romans",
+  "chapter": 12,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Living Sacrifices, Transfigured Minds, Humble Body Gifts & Heaping Burning Coals of Kindness (`Deut 32:35; Prov 25:21–22`) — Presenting Our Bodies as Living Temple Sacrifices (`v. 1` ← `Ps 50:14; Heb 13:15`!), Refusing Worldly Molds & Undergoing Mind-Transfiguration (`v. 2`!), One Body Exercising Diverse Grace-Gifts in Humility (`vv. 3–8`!), Leaving Vengeance to YHWH (`v. 19` ← `Deut 32:35`!), and Feeding Enemies to Heap Burning Coals of Repentance (`vv. 20–21` ← `Verbatim LXX Prov 25:21–22`!): Turning the 11-chapter theological symphony of Romans 1–11 (“therefore, by the mercies of God!”) into radiant daily discipleship, Romans 12 turns ordinary Monday mornings into altar worship!",
+  "anchors": [
+    "hebrews_9_trigger",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.",
+      "highlights": [
+        {
+          "phrase": "that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.",
+          "type": "hebrews_9_trigger",
+          "preview": "LIVING SACRIFICES & SPIRITUAL TEMPLE LITURGY (`vv. 1–2` ← `LEVITICUS 1; PSALM 50:14; 1 PETER 2:5`)! → Watch the massive hinge word **`οὖν` (“THEREFORE — by the mercies of God”)** swinging ALL eleven chapters of Romans (`chs. 1–11` — justification, union, Spirit, Israel’s irrevocable mercy!) into practical life! Notice the breathtaking paradox: Levitical animals were *slain dead* sacrifices; because Jesus died once for all, believers present their whole **physical bodies** (`refuting Gnostic body-hatred!`) as **`θυσίαν ζῶσαν` (“a LIVING sacrifice”)** — **`τὴν λογικὴν λατρείαν ὑμῶν` (“your genuine spiritual priestly worship-service”)**! And **v. 2** commands: stop letting this passing age cram you into its cookie-cutter mold (`μὴ συσχηματίζεσθε`), **“but be TRANSFIGURED (`μεταμορφοῦσθε` — the EXACT Greek verb of Jesus’s Mount of Transfiguration in `Matt 17:2`!) by the renewing of your mind!”**",
+          "hebrew": "זְבַח לֵאלֹהִים תּוֹדָה [Ps 50:14] (“Offer to God a sacrifice of thanksgiving”)",
+          "lxx_greek": "παραστῆσαι τὰ σώματα ὑμῶν θυσίαν ζῶσαν ἁγίαν εὐάρεστον τῷ θεῷ, τὴν λογικὴν λατρείαν ὑμῶν ... ἀλλὰ μεταμορφοῦσθε τῇ ἀνακαινώσει τοῦ νοός (“To present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship ... but be transformed by the renewal of your mind”)",
+          "nt_key": "Psalm 50:14; Matthew 17:2; 2 Corinthians 3:18; Hebrews 13:15–16; 1 Peter 2:5",
+          "note": "Notice **v. 1** destroys the sacred-vs.-secular divide: **every ordinary hour lived in your body for God’s glory IS Temple worship (`λατρεία`)!**",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "rom12_living_sacrifice"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And be not conformed to this world: but be ye transformed by the renewing of your mind,",
+          "greek": "καὶ μὴ συσχηματίζεσθε τῷ αἰῶνι τούτῳ, ἀλλὰ μεταμορφοῦσθε τῇ ἀνακαινώσει τοῦ νοός",
+          "tag": "Transfigured Mind",
+          "tip": "μεταμορφοῦσθε ('be TRANSFIGURED!' — root of 'metamorphosis' & the exact verb of Matt 17:2!): true transformation never happens by external pressure from 'this age' (αἰῶνι), but from the inside out as Scripture renews the mind!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For I say, through the grace given unto me, to every man that is among you, not to think of himself more highly than he ought to think; but to think soberly, according as God hath dealt to every man the measure of faith.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For as we have many members in one body, and all members have not the same office:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "So we, being many, are one body in Christ, and every one members one of another.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Having then gifts differing according to the grace that is given to us, whether prophecy, let us prophesy according to the proportion of faith;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Or ministry, let us wait on our ministering: or he that teacheth, on teaching;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Or he that exhorteth, on exhortation: he that giveth, let him do it with simplicity; he that ruleth, with diligence; he that sheweth mercy, with cheerfulness.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Let love be without dissimulation. Abhor that which is evil; cleave to that which is good.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Let love be without dissimulation. Abhor that which is evil; cleave to that which is good.",
+          "greek": "Ἡ ἀγάπη ἀνυπόκριτος. ἀποστυγοῦντες τὸ πονηρόν, κολλώμενοι τῷ ἀγαθῷ",
+          "tag": "Unfeigned Love",
+          "tip": "ἀνυπόκριτος ('without an actor’s stage-mask!') paired with ἀποστυγοῦντες ('viscerally shuddering with horror at evil') and κολλώμενοι ('SUPER-GLUED to good' — marriage verb of Gen 2:24!): real biblical love hates evil fiercely!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Be kindly affectioned one to another with brotherly love; in honour preferring one another;",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Not slothful in business; fervent in spirit; serving the Lord;",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Distributing to the necessity of saints; given to hospitality.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Bless them which persecute you: bless, and curse not.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Rejoice with them that do rejoice, and weep with them that weep.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Be of the same mind one toward another. Mind not high things, but condescend to men of low estate. Be not wise in your own conceits.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Recompense to no man evil for evil. Provide things honest in the sight of all men.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "If it be possible, as much as lieth in you, live peaceably with all men.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord.",
+      "highlights": [
+        {
+          "phrase": "Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord.",
+          "type": "lxx_bridge",
+          "preview": "SURRENDERING PERSONAL VENGEANCE TO GOD’S COURTROOM (`v. 19` ← `DEUTERONOMY 32:35; LEVITICUS 19:18` → `HEBREWS 10:30; 1 PETER 2:23`)! → Why does Christianity forbid personal vigilante retaliation (`vv. 17–19`)? NOT because evil doesn’t matter or justice disappears — **precisely the opposite!** Paul commands **“leave room (`δότε τόπον`) for THE WRATH [of God]!”** and quotes **`Deuteronomy 32:35`** (`in the exact emphatic form shared by Aramaic Targum Onkelos & Hebrews 10:30: “VENGEANCE IS MINE, I WILL REPAY, saith the Lord!”`). Stepping out of the judge’s chair doesn’t let wrongdoers off the hook — it hands the gavel back to the ONLY infallible Judge who never misses a single injustice (`1 Pet 2:23`)!",
+          "hebrew": "לִי נָקָם וְשִׁלֵּם [Deut 32:35] (“Vengeance is Mine, and recompense”)",
+          "lxx_greek": "μὴ ἑαυτοὺς ἐκδικοῦντες, ἀγαπητοί, ἀλλὰ δότε τόπον τῇ ὀργῇ, γέγραπται γάρ· ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω, λέγει κύριος (“Beloved, never avenge yourselves, but leave it to the wrath of God, for it is written, ‘Vengeance is Mine, I will repay, says the Lord’”)",
+          "second_temple_bridge": "Targum Onkelos on Deut 32:35 ('Mine is punishment and I will repay') and Qumran’s Community Rule (1QS 10:17–18: 'I will pay to no man the reward of evil; with good I will pursue man, for with God rests the judgment of every living being!') mirror Paul’s exact phrasing and ethic!",
+          "nt_key": "Leviticus 19:18; Deuteronomy 32:35; Matthew 5:39–44; Hebrews 10:30; 1 Peter 2:23",
+          "note": "Notice the crisp balance right before **v. 19** in **v. 18** (`“IF IT BE POSSIBLE, as much as lieth IN YOU, live peaceably with all men”`): Paul is completely realistic — you cannot force hostile people to make peace, only make sure the hostility NEVER comes from your side!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "rom12_living_sacrifice"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Therefore if thine enemy hunger, feed him; if he thirst, give him drink: for in so doing thou shalt heap coals of fire on his head.",
+      "highlights": [
+        {
+          "phrase": "Therefore if thine enemy hunger, feed him; if he thirst, give him drink: for in so doing thou shalt heap coals of fire on his head.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX `PROVERBS 25:21–22` — OVERCOMING EVIL WITH BURNING COALS OF KINDNESS (`vv. 20–21` ← `EXODUS 23:4–5; PROVERBS 25:21–22; MATTHEW 5:44`)! → Quoting **verbatim Septuagint `Proverbs 25:21–22`**, Paul unlocks the secret weapon of the Kingdom! What does **“heaping burning coals of fire on your enemy’s head”** mean? Not gloating over his future torment (that would contradict **v. 14 “bless, and curse not”** and **v. 21 “overcome evil with GOOD”**!) — in ancient Egyptian and Near Eastern repentance rituals, a shamed wrongdoer literally carried a pan of hot charcoal on his head as a public sign of **burning contrition and change of heart**! Returning radical food-and-water generosity for malice melts hardened hearts with searing conviction — **conquering (`νίκα`) evil with good (`v. 21`)**!",
+          "hebrew": "אִם־רָעֵב שֹׂנַאֲךָ הַאֲכִלֵהוּ לָחֶם ... כִּי גֶחָלִים אַתָּה חֹתֶה עַל־רֹאשׁוֹ [Prov 25:21–22] (“If your enemy is hungry, give him bread to eat ... for you will heap burning coals on his head”)",
+          "lxx_greek": "ἐὰν πεινᾷ ὁ ἐχθρός σου, ψώμιζε αὐτόν· ἐὰν διψᾷ, πότιζε αὐτόν· τοῦτο γὰρ ποιῶν ἄνθρακας πυρὸς σωρεύσεις ἐπὶ τὴν κεφαλὴν αὐτοῦ [Verbatim LXX Prov 25:21–22] (“If your enemy is hungry, feed him; if he is thirsty, give him something to drink; for by so doing you will heap burning coals on his head”)",
+          "nt_key": "Exodus 23:4–5; Proverbs 25:21–22; Matthew 5:44; Luke 6:27–35; 1 Peter 3:9",
+          "note": "Notice **v. 20’s** tender verb **`ψώμιζε` (“feed bite-by-bite like nursing a helpless child or injured traveler!”)** — echoing **2 Kings 6:22**, where Elisha threw a banquet for captured Syrian soldiers and ended the raids without spilling a drop of blood!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "rom12_living_sacrifice"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Be not overcome of evil, but overcome evil with good.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Romans 12 closes with **TWO laser-sharp Old Testament anchors**: (1) **v. 19 (`Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω` — “Vengeance is Mine, I will repay”)** matches **Targum Onkelos / Hebrews 10:30’s exact reading of `Deuteronomy 32:35`** (sharper than standard LXX *“in the day of vengeance I will repay”*!), and (2) **v. 20** quotes **verbatim Septuagint `Proverbs 25:21–22`** (`ἄνθρακας πυρὸς σωρεύσεις ἐπὶ τὴν κεφαλὴν αὐτοῦ` — *“heap coals of fire on his head”*)!",
+  "exhibits": [
+    {
+      "id": "rom12_living_sacrifice",
+      "type": "table",
+      "title": "Romans 12 — Living Sacrifices & Conquering Evil With Good",
+      "subtitle": "How Paul translates Romans 1–11’s mercies into transfigured minds, humble gifts, and enemy-love.",
+      "verses": [
+        1,
+        2,
+        19,
+        20
+      ],
+      "columns": [
+        "Romans 12 Ethos",
+        "OT / Greek Key",
+        "Everyday Practice"
+      ],
+      "rows": [
+        [
+          "Living Sacrifice (vv. 1–2)",
+          "λογικὴν λατρείαν · μεταμορφοῦσθε (Matt 17:2)",
+          "Whole-body obedience & Scripture-renewed thinking IS worship"
+        ],
+        [
+          "Body Gifts in Humility (vv. 3–8)",
+          "One body, diverse grace-gifts",
+          "Serve soberly without ego, using your gift to build others"
+        ],
+        [
+          "Leave Wrath to God (v. 19)",
+          "Deut 32:35 · Targum Onkelos · Qumran 1QS 10",
+          "Surrender vigilante vengeance to the one infallible Judge"
+        ],
+        [
+          "Burning Coals of Kindness (vv. 20–21)",
+          "Verbatim LXX Prov 25:21–22 · 2 Kgs 6:22",
+          "Radical generosity melts hostility and conquers evil with good"
+        ]
+      ]
+    }
+  ]
+}
