@@ -1,0 +1,327 @@
+{
+  "book": "Judges",
+  "chapter": 20,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Israel gathers “as one man, **from Dan even to Beersheba**” (`v. 1` — first appearance of the classic geographic span!) to demand justice for Gibeah’s atrocity (`vv. 1–13`), yet Benjamin stubbornly shields its wicked criminals (`v. 13`), igniting a catastrophic tribal civil war! After Benjamin’s `700` elite left-handed slingers (`v. 16`) inflict `40,000` shocking casualties across two presumptuous attacks (`vv. 21, 25`), Israel finally weeps, fasts, and sacrifices before High Priest **Phinehas** at Bethel (`vv. 26–28` — dating `Chs 17–21` early in the Judges era!), winning the third battle via an Ai-style ambush (`vv. 29–44`) that leaves only **`600` Benjamite survivors** hiding on the Rock of Rimmon (`v. 47`)!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And all the children of Israel went out, and all the congregation was gathered as one man, from Dan even to Bersabee, and in the land of Galaad, to the Lord at Massepha.",
+      "highlights": [
+        {
+          "phrase": "all the congregation was gathered as one man, from Dan even to Bersabee",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "“From Dan Even to Beersheba!” — First Occurrence of Israel’s Classic National Span",
+          "hebrew": "וַתִּקָּהֵל הָעֵדָה כְּאִישׁ אֶחָד לְמִדָּן וְעַד־בְּאֵר שֶׁבַע (“And the congregation assembled as one man to YHWH at Mizpah, from Dan to Beersheba, including the land of Gilead!”)",
+          "lxx_greek": "καὶ ἐξεκκλησιάσθη πᾶσα ἡ συναγωγὴ ὡς ἀνὴρ εἷς ἀπὸ Δαν καὶ ἕως Βηρσαβεε (“And all the congregation was gathered as one man from Dan even to Beersheba.”)",
+          "emmaus_note": "Here appears for the **very first time** in Scripture the famous north-to-south covenant phrase **“from Dan to Beersheba”** (`1 Sam 3:20; 2 Sam 3:10; 1 Kgs 4:25`), proving `Judges 20` takes place *after* Dan’s northern settlement (`Ch 18`). Tragically, Israel couldn’t unite as one man to drive out Canaanite idols (`Ch 1`), yet finally unites to wage devastating civil war against their own brother tribe Benjamin (`vv. 14–48`)!",
+          "cross_refs": [
+            "1 Samuel 3:20",
+            "2 Samuel 3:10",
+            "1 Kings 4:25",
+            "Judges 18:29"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And all the tribes of Israel stood before the Lord in the assembly of the people of God, four hundred thousand footmen that drew sword.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the children of Benjamin heard that the children of Israel were gone up to Massepha: and the children of Israel came and said, Tell us, where did this wickedness take place?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the Levite, the husband of the woman that was slain, answered and said, I and my concubine went to Gabaa of Benjamin to lodge.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the men of Gabaa rose up against me, and compassed the house by night against me; they wished to slay me, and they have humbled my concubine, and she is dead.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And I laid hold of my concubine, and divided her in pieces, and sent [the parts] into every coast of the inheritance of the children of Israel; for they have wrought lewdness and abomination in Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Behold, all ye [are] children of Israel; and consider and take counsel here among yourselves.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And all the people rose up as one man, saying, No one of us shall return to his tent, and no one of us shall return to his house.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And now this [is] the thing which shall be done in Gabaa; we will go up against it by lot.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Moreover we will take ten men for a hundred for all the tribes of Israel, and a hundred for a thousand, and a thousand for ten thousand, to take provision, to cause them to come to Gabaa of Benjamin, to do to it according to all the abomination, which they wrought in Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And all the men of Israel were gathered to the city as one man.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the tribes of Israel sent men through the whole tribe of Benjamin, saying, What [is] this wickedness that has been wrought among you?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Now then give up the men the sons of transgressors that are in Gabaa, and we will put them to death, and purge out wickedness from Israel: but the children of Benjamin consented not to hearken to the voice of their brethren the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the children of Benjamin were gathered from their cities to Gabaa, to go forth to fight with the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the children of Benjamin from their cities were numbered in that day, twenty-three thousand, [every] man drawing a sword, besides the inhabitants of Gabaa, who were numbered seven hundred chosen men of all the people, able to use both hands alike;",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "all these could sling with stones at a hair, and not miss.",
+      "highlights": [
+        {
+          "phrase": "all these could sling with stones at a hair, and not miss.",
+          "category": "archaeology",
+          "confidence": "Locked Text",
+          "headline": "Benjamin’s 700 Left-Handed Marksmen — Deadly Ancient Sling Warfare (`1 Sam 17:49`)",
+          "hebrew": "שְׁבַע מֵאוֹת אִישׁ בָּחוּר אִטֵּר יַד־יְמִינוֹ כָּל־זֶה קֹלֵעַ בָּאֶבֶן אֶל־הַשַּׂעֲרָה וְלֹא יַחֲטִא (“Seven hundred chosen men who were left-handed [bound in their right hand — exact Ehud idiom, `3:15`!]; every one could sling a stone at a hair and not miss!”)",
+          "lxx_greek": "ἑπτακόσιοι ἄνδρες ἐκλεκτοὶ ἐκ παντὸς τοῦ λαοῦ ἀμφοτεροδέξιοι· πάντες οὗτοι σφενδονῆται ἐν λίθοις πρὸς τρίχα καὶ οὐκ ἐξαμαρτάνοντες (“Seven hundred chosen men out of all the people, ambidextrous; all these were slingers with stones at a hair and not missing.”)",
+          "emmaus_note": "Notice two wonderful details! First, Benjamin’s elite guild of `700` left-handed (`LXX ambidextrous`, just like Benjamite Ehud in `3:15`!) slingers explains why shepherd **David**’s sling (`1 Sam 17:40–49`) was no child’s toy: ancient Near Eastern slingers hurled fist-sized limestone projectiles at over `100` mph with pinpoint lethal accuracy! Second, notice the exact Hebrew verb for **“not miss”** (`lo yachati` / LXX `οὐκ ἐξαμαρτάνοντες`) is the literal root of the biblical word for **SIN (`chata / ἁμαρτάνω` = *missing the mark*)**!",
+          "cross_refs": [
+            "Judges 3:15",
+            "1 Samuel 17:49",
+            "1 Chronicles 12:2",
+            "Romans 3:23"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And the men of Israel, exclusive of Benjamin, were numbered four hundred thousand men that drew sword; all these [were] men of war.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And they arose and went up to Bæthel, and enquired of God: and the children of Israel said, Who shall go up for us first to fight with the children of Benjamin? And the Lord said, Juda shall go up first as leader.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the children of Israel rose up in the morning, and encamped against Gabaa.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And they went out, all the men of Israel, to fight with Benjamin, and engaged with them at Gabaa.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the sons of Benjamin went forth from Gabaa, and they destroyed in Israel on that day two and twenty thousand men down to the ground.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And the men of Israel strengthened themselves, and again engaged in battle in the place where they had engaged on the first day.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And the children of Israel went up, and wept before the Lord till evening, and enquired of the Lord, saying, Shall we again draw nigh to battle with our brethren the children of Benjamin? and the Lord said, Go up against them.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the children of Israel advanced against the children of Benjamin on the second day.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And the children of Benjamin went forth to meet them from Gabaa on the second day, and destroyed of the children of Israel yet further eighteen thousand men down to the ground: all these drew sword.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And the children of Israel and all the people went up, and came to Bæthel; and they wept, and sat there before the Lord; and they fasted on that day until evening, and offered whole-burnt-offerings and perfect sacrifices, before the Lord,",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "for the ark of the Lord God [was] there in those days,",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "and Phinees the son of Eleazar the son of Aaron stood before it in those days; and the children of Israel enquired of the Lord, saying, Shall we yet again go forth to fight with our brethren the sons of Benjamin? and the Lord said, Go up, to-morrow I will give them into your hands.",
+      "highlights": [
+        {
+          "phrase": "and Phinees the son of Eleazar the son of Aaron stood before it in those days;",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Phinehas Still Alive! — Chronological Key & Why Israel Lost Twice Before Fasting (`vv. 21–28`)",
+          "hebrew": "וּפִינְחָס בֶּן־אֶלְעָזָר בֶּן־אַהֲרֹן עֹמֵד לְפָנָיו בַּיָּמִים הָהֵם (“And Phinehas the son of Eleazar, son of Aaron, ministered before it in those days.”)",
+          "lxx_greek": "καὶ Φινεες υἱὸς Ελεαζαρ υἱοῦ Ααρων παρεστηκὼς ἐνώπιον αὐτῆς ἐν ταῖς ἡμέραις ἐκείναις (“And Phinees son of Eleazar son of Aaron stood before it in those days.”)",
+          "emmaus_note": "Two crucial keys stand right here in `vv. 26–28`! **(1) Chronological Secret:** Because Aaron’s grandson **Phinehas** (`Num 25; Josh 22`) is STILL ministering before the Ark here, the horrifying appendices (`Judg 17–21`) actually occurred **very early** — within ONE generation of Joshua’s death! The inspired author placed them at the end of Judges *thematically* to expose how fast lawlessness rotted Israel from the inside out! **(2) Why Israel Lost Twice (`40,000` Dead!):** On Days 1–2 (`vv. 18, 23`), Israel presumed on sheer numbers (`400,000` vs. `26,000`) and never even repented of their *own* tolerance of idols (`Ch 18`); only when broken Israel **wept, fasted, and offered burnt and peace offerings (`v. 26`)** did YHWH finally promise victory (`v. 28`)!",
+          "cross_refs": [
+            "Joshua 22:13",
+            "Numbers 25:7-13",
+            "Judges 18:30",
+            "1 Corinthians 11:31"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "And the children of Israel set an ambush against Gabaa round about [it].",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And the children of Israel went up against the children of Benjamin on the third day, and arrayed themselves against Gabaa as before.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And the children of Benjamin went out to meet the people, and were all drawn out of the city, and began to smite and slay the people as before in the roads, whereof one goes up to Bæthel, and one to Gabaa in the field, about thirty men of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And the children of Benjamin said, They fall before us as at the first: but the children of Israel said, Let us flee, and draw them out from the city into the roads; and they did so.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And all the men rose up out of their places, and engaged in Baal Thamar; and the liers in wait of Israel advanced from their place from Maraagabe.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And there came over against Gabaa ten thousand chosen men out of all Israel; and the fight [was] severe; and they knew not that evil was coming upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And the Lord smote Benjamin before the children of Israel; and the children of Israel destroyed of Benjamin in that day a hundred and twenty-five thousand men: all these drew sword.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "a hundred and twenty-five thousand men:",
+          "note": "Clear Greek scribal slip in Brenton’s Codex Vaticanus (`125,000`), disproved right inside the same chapter (`v. 15` states Benjamin’s whole army was `23,700`–`26,700` and `v. 46` confirms the exact total slain was **`25,000`**, matching MT `25,100`)!"
+        }
+      ]
+    },
+    {
+      "verse": 36,
+      "text": "And the children of Benjamin saw that they were smitten; and the men of Israel gave place to Benjamin, because they trusted in the ambuscade which they had prepared against Gabaa.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And when they retreated, then the liers in wait rose up, and they moved on toward Gabaa, and the whole ambush came forth, and they smote the city with the edge of the sword.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And the children of Israel had a signal of battle with the liers in wait, that they should send up a signal of smoke from the city.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And the children of Israel saw that the liers in wait had seized Gabaa, and they stood in line of battle; and Benjamin began to smite down wounded ones among the men of Israel about thirty men; for they said, Surely they fall again before us, as in the first battle.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And the signal went up increasingly over the city as a pillar of smoke; and Benjamin looked behind him, and behold the destruction of the city went up to heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And the men of Israel turned back, and the men of Benjamin hasted, because they saw that evil had come upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And they turned to the way of the wilderness from before the children of Israel, and fled: but the battle overtook them, and they from the cities destroyed them in the midst of them.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And they cut down Benjamin, and pursued him from Nua closely till they came opposite Gabaa on the east.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And there fell of Benjamin eighteen thousand men: all these [were] men of might.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "And the rest turned, and fled to the wilderness to the rock of Remmon; and the children of Israel picked off of them five thousand men; and the children of Israel went down after them as far as Gedan, and they smote of them two thousand men.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And all that fell of Benjamin were twenty-five thousand men that drew sword in that day: all these were men of might.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "And the rest turned, and fled to the wilderness to the rock of Remmon, [even] six hundred men; and they sojourned four months in the rock of Remmon.",
+      "highlights": [
+        {
+          "phrase": "And the rest turned, and fled to the wilderness to the rock of Remmon, [even] six hundred men;",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Preserving a Remnant of 600 — From Near-Extinction to King Saul, Queen Esther & the Apostle Paul!",
+          "hebrew": "וַיִּפְנוּ וַיָּנֻסוּ הַמִּדְבָּרָה אֶל־סֶלַע הָרִמּוֹן שֵׁשׁ מֵאוֹת אִישׁ (“But 600 men turned and fled toward the wilderness to the Rock of Rimmon and remained at the Rock of Rimmon four months.”)",
+          "lxx_greek": "καὶ ἐπέβλεψαν καὶ ἔφυγον εἰς τὴν ἔρημον πρὸς τὴν πέτραν τοῦ Ρεμμων ἑξακόσιοι ἄνδρες (“And the rest turned and fled into the wilderness to the rock of Remmon, six hundred men.”)",
+          "emmaus_note": "Pause and marvel at God’s preserving mercy over a tiny remnant! Notice first an obvious LXX scribal typo in `v. 35` (*“125,000”* vs. MT & `LXX v. 46`’s exact **`25,100` / `25,000`**!). Out of the entire tribe of Benjamin, ONLY **`600` men** survived on the barren Rock of Rimmon (`v. 47`) — yet through those 600 survivors, God preserved **Benjamin** alive to give Israel **King Saul**, **Mordecai & Queen Esther (`Esth 2:5`)**, and the greatest missionary in human history: **the Apostle Paul (`Rom 11:1; Phil 3:5`, “of the tribe of Benjamin”!)** — proving God NEVER wipes out a tribe of Israel (`Rom 11:1–2`)!",
+          "cross_refs": [
+            "Romans 11:1-2",
+            "Philippians 3:5",
+            "Esther 2:5",
+            "1 Samuel 9:21"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 48,
+      "text": "And the children of Israel returned to the children of Benjamin, and smote them with the edge of the sword from the city of Methla, even to the cattle, and every thing that was found in all the cities: and they burnt with fire the cities they found.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 20,
+  "exhibits": [
+    {
+      "title": "Why Israel Was Humbled Twice Before Winning (`Judg 20:18–28`) — & the 600 Survivors of Rimmon",
+      "body": "`Judges 20` shows that righteous indignation against someone else’s sin (`Gibeah`) never excuses our own unrepented pride: God let `400,000` Israelites lose `40,000` men over two days until they fell on their faces fasting and offering atonement sacrifices (`v. 26`). And even in devastating discipline, God preserved `600` Benjamites on the Rock of Rimmon (`v. 47`) — out of whom would later come **Saul, Esther, and the Apostle Paul (`Rom 11:1`)**!"
+    }
+  ]
+}

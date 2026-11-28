@@ -1,0 +1,202 @@
+{
+  "book": "Judges",
+  "chapter": 13,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "When Israel sinks so deep under `40` years of Philistine domination that they don’t even cry out to God anymore (`v. 1`!), sovereign grace steps in uninvited: the **Angel of YHWH** appears to **Manoah’s barren wife** (`vv. 2–5`) to announce the miraculous birth of **Samson**, a lifelong **Nazirite from the womb** (`v. 5` ↔ `Num 6; Luke 1:15`) who will *“begin to save Israel from the Philistines”*! Culminates in one of the clearest **Pre-Incarnate Christophanies** in the entire Old Testament: the Angel declares His own Name is **“WONDERFUL (`Pele / Θαυμαστόν`)” (`v. 18` ↔ `Isaiah 9:6`!)**, ascends heavenward in the altar flame (`v. 20`), and leaves Manoah confessing **“We have seen GOD!” (`v. 22`)** while his wise wife anchors assurance in God’s accepted sacrifice (`v. 23` ↔ `Rom 8:32`)!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the children of Israel yet again committed iniquity before the Lord; and the Lord delivered them into the hand of the Phylistines forty years.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And there was a man of Saraa, of the family of the kindred of Dan, and his name was Manoë, and his wife was barren, and bore not.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And an angel of the Lord appeared to the woman, and said to her, Behold, thou art barren and hast not born; yet thou shalt conceive a son.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And now be very cautious, and drink no wine nor strong drink, and eat no unclean thing;",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "for behold, thou art with child, and shalt bring forth a son; and there shall come no razor upon his head, for the child shall be a Nazarite to God from the womb; and he shall begin to save Israel from the hand of the Phylistines.",
+      "highlights": [
+        {
+          "phrase": "there shall come no razor upon his head, for the child shall be a Nazarite to God from the womb; and he shall begin to save Israel from the hand of the Phylistines.",
+          "category": "typology",
+          "confidence": "Locked Text",
+          "headline": "Lifelong Nazirite From the Womb — Numbers 6, John the Baptist (`Luke 1:15`) & “Begin to Save”!",
+          "hebrew": "וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ כִּי־נְזִיר אֱלֹהִים יִהְיֶה הַנַּעַר מִן־הַבָּטֶן וְהוּא יָחֵל לְהוֹשִׁיעַ אֶת־יִשְׂרָאֵל מִיַּד פְּלִשְׁתִּים (“No razor shall come upon his head, for the child shall be a Nazirite [nezir Elohim] to God from the womb, and he shall BEGIN to save Israel from the hand of the Philistines!”)",
+          "lxx_greek": "καὶ σίδηρος οὐκ ἀναβήσεται ἐπὶ τὴν κεφαλὴν αὐτοῦ, ὅτι ναζιραῖος θεοῦ ἔσται τὸ παιδάριον ἀπὸ τῆς γαστρός· καὶ αὐτὸς ἄρξεται τοῦ σῶσαι τὸν Ισραηλ ἐκ χειρὸς Φυλιστιιμ (“And iron shall not come upon his head, because a Nazarite of God shall the child be from the womb; and he shall begin to save Israel out of the hand of the Philistines.”)",
+          "emmaus_note": "Notice THREE extraordinary features in this angelic birth announcement (`vv. 3–5`)! **(1) Pure Grace Before Repentance:** In `v. 1`, Israel didn’t even bother crying out — they had grown comfortable serving Philistia (`15:11`) — yet God STILL sent a deliverer! **(2) Nazirite From the Womb (`Num 6`):** Only THREE people in the Bible are dedicated as lifelong Nazirites from the womb: **Samson (`Judg 13:5`)**, **Samuel (`1 Sam 1:11`)**, and **John the Baptist (`Luke 1:15`, “drink neither wine nor strong drink… filled with the Holy Ghost even from his mother’s womb”!)** — and note **Matthew 2:23** (*“He shall be called a Nazarene”*) playfully echoes BOTH `Netzer` (*Branch*, `Isa 11:1`) AND `Nazir` (*Holy One consecrated to God*)! **(3) “BEGIN to Save”:** Samson only *began* the Philistine deliverance (completed later by King David, `2 Sam 8:1`), whereas **Jesus (`Matt 1:21`)** saves His people completely!",
+          "cross_refs": [
+            "Numbers 6:1-8",
+            "Luke 1:13-15",
+            "1 Samuel 1:11",
+            "Matthew 1:21"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And the woman went in, and spoke to her husband, saying, A man of God came to me, and his appearance [was as] of an angel of God, very dreadful; and I did not ask him whence he was, and he did not tell me his name.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he said to me, Behold, thou art with child, and shalt bring forth a son; and now drink no wine nor strong drink, and eat no unclean thing; for the child shall be holy to God from the womb until the day of his death.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Manoë prayed to the Lord and said, I pray thee, O Lord my Lord, [concerning] the man of God whom thou sentest; let him now come to us once more, and teach us what we shall do to the child about to be born.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the Lord heard the voice of Manoë, and the angel of God came yet again to the woman; and she sat in the field, and Manoë her husband was not with her.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the woman hasted, and ran, and brought word to her husband, and said to him, Behold the man who came in [the other] day to me has appeared to me.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And Manoë arose and followed his wife, and came to the man, and said to him, Art thou the man that spoke to the woman? and the angel said, I [am].",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Manoë said, Now shall [thy] word come to pass: what shall be the ordering of the child, and our dealings with him?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And the angel of the Lord said to Manoë, Of all things concerning which I spoke to the woman, she shall beware.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "She shall eat of nothing that comes of the vine yielding wine, and let her not drink wine or strong liquor, and let her not eat anything unclean: all things that I have charged her she shall observe.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Manoë said to the angel of the Lord, Let us detain thee here, and prepare before thee a kid of the goats.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And the angel of the Lord said to Manoë, If thou shouldest detain me, I will not eat of thy bread; and if thou wouldest offer a whole-burnt-offering, to the Lord thou shalt offer it: for Manoë knew not that he [was] an angel of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Manoë said to the angel of the Lord, What [is] thy name, that [when] thy word shall come to pass, we may glorify thee?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the angel of the Lord said to him, Why dost thou thus ask after my name; whereas it is wonderful?",
+      "highlights": [
+        {
+          "phrase": "And the angel of the Lord said to him, Why dost thou thus ask after my name; whereas it is wonderful?",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "“My Name Is WONDERFUL (`Pele`)!” — Smoking-Gun Christophany Matching Isaiah 9:6!",
+          "hebrew": "וַיֹּאמֶר לוֹ מַלְאַךְ יְהוָה לָמָּה זֶּה תִּשְׁאַל לִשְׁמִי וְהוּא־פֶלִאי (“And the Angel of YHWH said to him, ‘Why do you ask My name, seeing it is WONDERFUL [Peli / Pele — beyond human comprehension]?’ ”)",
+          "lxx_greek": "καὶ εἶπεν αὐτῷ ὁ ἄγγελος κυρίου Εἰς τί τοῦτο ἐρωτᾷς τὸ ὄνομά μου; καὶ αὐτό ἐστιν θαυμαστόν (“And the angel of the Lord said to him, ‘Why do you ask after My name? And it is wonderful [thaumaston]!’ ”)",
+          "emmaus_note": "STOP EVERYTHING AND LINK THIS VERSE IN LETTERS OF FIRE TO **`ISAIAH 9:6`**!! Hebrew **`פֶּלֶא / פֶּלִאי` (`Pele / Peli` = “Wonderful / Supernatural / Incomprehensible”)** is used exclusively in the Old Testament for **God’s own divine nature and miracles** — AND is the VERY FIRST Messianic Throne-Name given to the Virgin-Born Son in **`Isaiah 9:6`**: *“His name shall be called **WONDERFUL (`Pele`)**, Counsellor, The mighty God!”* Look at `v. 19` immediately following: the Hebrew verb says **`mafli la‘asot`** (*“He did WONDERFULLY”* — punning directly on His Name **`Pele`**!) as He stepped straight into the altar flames and ascended to heaven (`v. 20`)! Just as Jacob wrestled the One who asked *“Wherefore dost thou ask after My name?”* (`Gen 32:29`), Manoah immediately confessed the absolute truth in `v. 22`: **“We have seen GOD!”**",
+          "cross_refs": [
+            "Isaiah 9:6",
+            "Genesis 32:29-30",
+            "Judges 6:21-22",
+            "Revelation 19:12"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And Manoë took a kid of the goats and its meat-offering, and offered it on the rock to the Lord; and [the angel] wrought a distinct work, and Manoë and his wife were looking on.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And it came to pass when the flame went up above the altar toward heaven, that the angel of the Lord went up in the flame; and Manoë and his wife were looking, and they fell upon their face to the earth.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "when the flame went up above the altar toward heaven, that the angel of the Lord went up in the flame;",
+          "note": "Mirrors `Judges 6:21` (fire from the rock!) and foreshadows Christ’s own Ascension (`Acts 1:9`) after completing His once-for-all burnt offering (`Eph 5:2`)."
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And the angel appeared no more to Manoë and to his wife: then Manoë knew that this [was] an angel of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And Manoë said to his wife, We shall surely die, because we have seen God.",
+      "highlights": [
+        {
+          "phrase": "And Manoë said to his wife, We shall surely die, because we have seen God.",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "“We Have Seen God!” — & Manoah’s Wife Preaching the Gospel of Accepted Sacrifice (`v. 23`)",
+          "hebrew": "וַיֹּאמֶר מָנוֹחַ אֶל־אִשְׁתּוֹ מוֹת נָמוּת כִּי אֱלֹהִים רָאִינוּ (“And Manoah said to his wife, ‘We shall surely die, for we have seen God [Elohim]!’ ”)",
+          "lxx_greek": "καὶ εἶπεν Μανωε πρὸς τὴν γυναῖκα αὐτοῦ Θανάτῳ ἀποθανούμεθα, ὅτι θεὸν ἑωράκαμεν (“And Manoah said to his wife, ‘By death we shall die, because we have seen God!’ ”)",
+          "emmaus_note": "Manoah’s theology was orthodox (`Exod 33:20`, no sinner can see God and live) — yet **his unnamed wife’s theology (`v. 23`) was pure Gospel gold!** Look at her airtight logic of assurance (`v. 23`): *“If YHWH had meant to kill us, He would NEVER have accepted our burnt offering and grain offering, nor revealed His promise to us!”* Exactly Paul’s unshakable argument in **`Romans 8:32`**: since God accepted the once-for-all sacrifice of His own Son on the altar of Calvary, He will NEVER destroy those who shelter beneath that accepted offering!",
+          "cross_refs": [
+            "Romans 8:32",
+            "Exodus 33:20",
+            "Judges 13:23",
+            "Judges 6:22-23"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "But his wife said to him, If the Lord were pleased to slay us, he would not have received of our hand a whole-burnt-offering and a meat-offering; and he would not have shewn us all these things, neither would he have caused us to hear all these things as at this time.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the woman brought forth a son, and she called his name Sampson; and the child grew, and the Lord blessed him.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "she called his name Sampson; and the child grew, and the Lord blessed him.",
+          "note": "Hebrew **`Shimshon`** derives from **`shemesh`** (*“Little Sun / Sunny”*) — and notice the exact infancy refrain *“the child grew, and the Lord blessed him”* echoed over Samuel (`1 Sam 2:26`), John (`Luke 1:80`), and Jesus (`Luke 2:40`)!"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And the Spirit of the Lord began to go out with him in the camp of Dan, and between Saraa and Esthaol.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 13,
+  "exhibits": [
+    {
+      "title": "Judges 13:18–23 — One of the Old Testament’s Brightest Pre-Incarnate Christophanies!",
+      "body": "Look at the five airtight Deity proofs stacked in `Judges 13`: (1) the Angel opens a barren womb (`v. 3`, an exclusively divine prerogative, `Gen 30:2; Ps 113:9`); (2) He reveals His Name as **`Pele` (“Wonderful,” `v. 18` ↔ `Isa 9:6`)**; (3) He works a “wonderful” (`mafli`) miracle ascending visibly in the sacrificial altar flame (`vv. 19–20`); (4) Manoah declares plainly **“We have seen GOD!” (`v. 22`)**; and (5) Manoah’s wife shows that an accepted sacrifice on the rock means life, not death (`v. 23` → `Rom 8:32`)!"
+    }
+  ]
+}

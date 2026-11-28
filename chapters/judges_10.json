@@ -1,0 +1,160 @@
+{
+  "book": "Judges",
+  "chapter": 10,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "After two steady minor judges (**Tola** of Issachar and **Jair** of Gilead, `vv. 1–5`), Israel plunges into a staggering **sevenfold syncretism** (`v. 6`, serving Baal, Ashtoreth, Aram, Sidon, Moab, Ammon, and Philistia simultaneously!) and falls under 18 years of twin oppression from Philistia and Ammon (`vv. 7–9`). When Israel cries out yet again, YHWH confronts their hollow manipulation (`vv. 11–14`, *“Go cry to the gods you chose!”*) — until genuine repentance puts away the foreign idols (`vv. 15–16`), triggering one of the most tender verses in the entire Old Testament: **“and His soul was pained/grieved for the misery of Israel!” (`v. 16` ↔ `Isa 63:9; Hos 11:8`)**.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And after Abimelech Thola the son of Phua rose up to save Israel, [being] the son of his father's brother, a man of Issachar; and he dwelt in Samir in mount Ephraim.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he judged Israel twenty-three years, and died, and was buried in Samir.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And after him arose Jair of Galaad, and he judged Israel twenty-two years.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And he had thirty-two sons riding on thirty-two colts, and they had thirty-two cities; and they called them Jair's towns until this day in the land of Galaad.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "thirty-two sons riding on thirty-two colts, and they had thirty-two cities;",
+          "note": "MT reads *thirty* sons/colts/towns (`Havvoth-Jair`, `Num 32:41`); LXX reads `thirty-two`. Notice again the peaceful donkey-riding symbol of Israel’s judges (`Judg 5:10; 12:14`)!"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And Jair died, and was buried in Rhamnon.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the children of Israel did evil again in the sight of the Lord, and served Baalim, and Astaroth, and the gods of Aram, and the gods of Sidon, and the gods of Moab, and the gods of the children of Ammon, and the gods of the Phylistines; and they forsook the Lord, and did not serve him.",
+      "highlights": [
+        {
+          "phrase": "served Baalim, and Astaroth, and the gods of Aram, and the gods of Sidon, and the gods of Moab, and the gods of the children of Ammon, and the gods of the Phylistines;",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "Seven Pagan Pantheons vs. Seven Past Deliverances — The Madness of Idolatry",
+          "hebrew": "וַיַּעַבְדוּ אֶת־הַבְּעָלִים וְאֶת־הָעַשְׁתָּרוֹת וְאֶת־אֱלֹהֵי אֲרָם וְאֶת־אֱלֹהֵי צִידוֹן וְאֶת־אֱלֹהֵי מוֹאָב וְאֶת אֱלֹהֵי בְנֵי־עַמּוֹן וְאֵת אֱלֹהֵי פְלִשְׁתִּים (“They served the Baals and the Ashtaroth, the gods of Syria, the gods of Sidon, the gods of Moab, the gods of the Ammonites, and the gods of the Philistines!”)",
+          "lxx_greek": "καὶ ἐλάτρευσαν τοῖς Βααλιμ καὶ ταῖς Ασταρωθ καὶ τοῖς θεοῖς Αραμ καὶ τοῖς θεοῖς Σιδῶνος καὶ τοῖς θεοῖς Μωαβ καὶ τοῖς θεοῖς υἱῶν Αμμων καὶ τοῖς θεοῖς Φυλιστιιμ (“And they served the Baalim and the Astaroth and the gods of Aram and Sidon and Moab and Ammon and the Philistines.”)",
+          "emmaus_note": "Notice the stunning numerical symmetry! Israel adopts **SEVEN** surrounding pagan idol systems (`v. 6` — the complete number of total apostasy!) — and in `vv. 11–12` God immediately reminds them of **SEVEN** oppressors He had already rescued them from (Egypt, Amorites, Ammonites, Philistines, Sidonians, Amalekites, Maonites/Midianites)! Israel collected everyone’s false gods EXCEPT the one true God who actually saved them (`Jer 2:11–13`)!",
+          "cross_refs": [
+            "Jeremiah 2:11-13",
+            "Deuteronomy 32:16-18",
+            "Judges 10:11-12"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And the Lord was very angry with Israel, and sold them into the hand of the Phylistines, and into the hand of the children of Ammon.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they afflicted and bruised the children of Israel at that time eighteen years, all the children of Israel beyond Jordan in the land of the Amorite in Galaad.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the children of Ammon went over Jordan to fight with Juda, and Benjamin, and with Ephraim; and the children of Israel were greatly afflicted.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the children of Israel cried to the Lord, saying, We have sinned against thee, because we have forsaken God, and served Baalim.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the Lord said to the children of Israel, Did I not [save you] from Egypt and from the Amorite, and from the children of Ammon, and from the Phylistines,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and from the Sidonians, and Amalec, and Madiam, who afflicted you? and ye cried to me, and I saved you out of their hand?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Yet ye forsook me and served other gods; therefore I will not save you any more.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Go, and cry to the gods whom ye have chosen to yourselves, and let them save you in the time of your affliction.",
+      "highlights": [
+        {
+          "phrase": "Go, and cry to the gods whom ye have chosen to yourselves, and let them save you in the time of your affliction.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "“Let Your Chosen Idols Save You!” — Exposing Cheap Crisis-Only Prayer",
+          "hebrew": "לְכוּ וְזַעֲקוּ אֶל־הָאֱלֹהִים אֲשֶׁר בְּחַרְתֶּם בָּם הֵמָּה יוֹשִׁיעוּ לָכֶם בְּעֵת צָרַתְכֶם (“Go and cry out to the gods whom you have chosen; let them save you in the time of your distress!”)",
+          "lxx_greek": "πορεύεσθε καὶ βοᾶτε πρὸς τοὺς θεούς, οὓς ἐξελέξασθε ἑαυτοῖς, καὶ αὐτοὶ σωσάτωσαν ὑμᾶς ἐν καιρῷ θλίψεως ὑμῶν (“Go and cry out to the gods whom you chose for yourselves, and let them save you in the time of your affliction!”)",
+          "emmaus_note": "Up to now in Judges, Israel treated YHWH like a fire extinguisher — ignoring Him in prosperity and yanking the lever only when enemies invaded (`v. 10`)! Here God refuses cheap lip-service (`Deut 32:37–38; Jer 2:28`): *“If Baal and Chemosh are so wonderful, go ask THEM to rescue you!”* Notice how that severe mercy finally breaks through Israel’s shallow game (`vv. 15–16`): for the **first time in Judges**, Israel stops making excuses, accepts whatever discipline God deems right (`v. 15`), and **actually throws out their foreign gods (`v. 16`)**!",
+          "cross_refs": [
+            "Deuteronomy 32:37-38",
+            "Jeremiah 2:28",
+            "2 Corinthians 7:10",
+            "Judges 10:15-16"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And the children of Israel said to the Lord, We have sinned: do thou to us according to all [that is] good in thine eyes; only deliver us this day.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And they put away the strange gods from the midst of them, and served the Lord only, and his soul was pained for the trouble of Israel.",
+      "highlights": [
+        {
+          "phrase": "And they put away the strange gods from the midst of them, and served the Lord only, and his soul was pained for the trouble of Israel.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "“His Soul Was Grieved for Israel’s Misery!” — The Broken-Hearted Compassion of God",
+          "hebrew": "וַיָּסִירוּ אֶת־אֱלֹהֵי הַנֵּכָר מִקִּרְבָּם וַיַּעַבְדוּ אֶת־יְהוָה וַתִּקְצַר נַפְשׁוֹ בַּעֲמַל יִשְׂרָאֵל (“So they put away the foreign gods from among them and served YHWH; and His soul became impatient/could bear no longer [vattiqtzar nafsho] the misery of Israel!”)",
+          "lxx_greek": "καὶ μετέστησαν τοὺς θεοὺς τοὺς ἀλλοτρίους ἐκ μέσου αὐτῶν καὶ ἐδούλευσαν τῷ κυρίῳ μόνῳ, καὶ ὠλιγώθη ἡ ψυχὴ αὐτοῦ ἐν κόπῳ Ισραηλ (“And they removed the foreign gods from the midst of them and served the Lord alone, and His soul was straitened/pained in the misery of Israel.”)",
+          "emmaus_note": "STOP AND WEEP AT THE HEART OF GOD IN `v. 16`!! Just three verses after declaring *“I will deliver you NO MORE!”* (`v. 13`), the moment Israel genuinely turns back, **`vattiqtzar nafsho`** (*literally “His soul became short / could no longer endure watching Israel’s agony”*!)! God is NOT a cold, unfeeling Stoic deity — echoing **`Isaiah 63:9`** (*“In all their affliction He was afflicted”*), **`Hosea 11:8`** (*“How shall I give thee up, Ephraim? Mine heart is turned within Me!”*), and **Jesus weeping over Jerusalem (`Luke 19:41`)**, YHWH’s covenant compassion outruns Israel’s worst failures!",
+          "cross_refs": [
+            "Isaiah 63:9",
+            "Hosea 11:8-9",
+            "Luke 19:41",
+            "Psalm 106:44-45"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And the children of Ammon went up, and encamped in Galaad; and the children of Israel were gathered together and encamped on the hill.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the people the princes of Galaad said every man to his neighbour, Who [is] he that shall begin to fight against the children of Ammon? he shall even be head over all that dwell in Galaad.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 10,
+  "exhibits": [
+    {
+      "title": "From Cheap Cry (`v. 10`) to Real Repentance (`v. 16`) — And God’s Pained Heart",
+      "body": "`Judges 10:10–16` is the emotional turning point of the whole book: God refuses to let Israel treat grace as a license for sevenfold idolatry (`vv. 6, 13–14`), yet the instant they genuinely surrender (`v. 15`) and cast away their foreign idols (`v. 16a`), His fatherly soul can no longer bear watching them suffer (`v. 16b` ↔ `Hos 11:8`) — setting the stage for the two final complex deliverers, **Jephthah (`Ch 11`)** and **Samson (`Chs 13–16`)**!"
+    }
+  ]
+}

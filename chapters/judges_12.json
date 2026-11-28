@@ -1,0 +1,146 @@
+{
+  "book": "Judges",
+  "chapter": 12,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The tragic inter-tribal **Civil War With Ephraim (`vv. 1–6`)** that gave the English language the immortal word **“Shibboleth” (`v. 6` — MT `שִׁבֹּלֶת` = *“ear of grain / rushing stream”*, LXX `Στάχυς` = *“ear of corn”*)**! Whereas Gideon earlier disarmed Ephraim’s jealous pride with a soft answer (`8:1–3`), wounded Jephthah retaliates fiercely, slaughtering `42,000` Ephraimites at the Jordan fords over a regional accent (`Sh` vs. `S`)! Followed by three quiet minor judges (`vv. 8–15`): **Ibzan of Bethlehem** (possibly linked by rabbinic tradition with Boaz!), **Elon** of Zebulun, and **Abdon**.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the men of Ephraim assembled [themselves], and passed on to the north, and said to Jephthae, Wherefore didst thou go over to fight with the children of Ammon, and didst not call us to go with thee? we will burn thy house over thee with fire.",
+      "highlights": [
+        {
+          "phrase": "Wherefore didst thou go over to fight with the children of Ammon, and didst not call us to go with thee?",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "Jealous Tribalism Boiling Over — When Pride Turns Brothers Into Enemies",
+          "hebrew": "מַדּוּעַ עָבַרְתָּ לְהִלָּחֵם בִּבְנֵי־עַמּוֹן וְלָנוּ לֹא קָרָאתָ לָלֶכֶת עִמָּךְ בֵּיתְךָ נִשְׂרֹף עָלֶיךָ בָּאֵשׁ (“Why did you cross over to fight against the Ammonites and did not call us to go with you? We will burn your house over you with fire!”)",
+          "lxx_greek": "Διὰ τί διέβης πολεμῆσαι ἐν τοῖς υἱοῖς Αμμων καὶ ἡμῖν οὐ κέκληκας πορευθῆναι μετὰ σοῦ; τὸν οἶκόν σου ἐμπρήσομεν ἐπὶ σοὶ ἐν πυρί (“Why did you go over to fight with the sons of Ammon and did not call us to go with you? We will burn your house over you with fire!”)",
+          "emmaus_note": "Notice Ephraim’s brazen hypocrisy! Jephthah points out plainly (`v. 2`) that he **DID** call them when Ammon attacked, and Ephraim stayed comfortably home — yet the instant victory was won, Ephraim marched east threatening to burn down Jephthah’s house (the very house already left childless in `11:34–39`!)! Sadly, unlike Gideon (`8:2`), embittered Jephthah answered pride with ruthless escalation (`Prov 13:10; Gal 5:15`, “if ye bite and devour one another, take heed that ye be not consumed one of another”).",
+          "cross_refs": [
+            "Judges 8:1-3",
+            "Proverbs 13:10",
+            "Galatians 5:15",
+            "James 4:1-2"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And Jephthae said to them, I and my people and the children of Ammon were very much engaged in war; and I called for you, and ye did not save me out of their hand.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And I saw that thou wert no helper, and I put my life in my hand, and passed on to the sons of Ammon; and the Lord delivered them into my hand: and wherefore are ye come up against me this day to fight with me?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Jephthae gathered all the men of Galaad, and fought with Ephraim; and the men of Galaad smote Ephraim, because they that were escaped of Ephraim said, Ye [are] of Galaad in the midst of Ephraim and in the midst of Manasse.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And Galaad took the fords of Jordan before Ephraim; and they that escaped of Ephraim said to them, Let us go over: and the men of Galaad said, Art thou an Ephrathite? and he said, No.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Then they said to him, Say now Stachys; and he did not rightly pronounce it so: and they took him, and slew him at the fords of Jordan; and there fell at that time of Ephraim two and forty thousand.",
+      "highlights": [
+        {
+          "phrase": "Then they said to him, Say now Stachys; and he did not rightly pronounce it so: and they took him, and slew him at the fords of Jordan;",
+          "category": "lexical",
+          "confidence": "Locked Text",
+          "headline": "Origin of “Shibboleth” (`MT`) / “Stachys” (`LXX`) — The Deadly Accent Test at Jordan!",
+          "hebrew": "וַיֹּאמְרוּ לוֹ אֱמָר־נָא שִׁבֹּלֶת וַיֹּאמֶר סִבֹּלֶת וְלֹא יָכִין לְדַבֵּר כֵּן (“Then they said to him, ‘Then say Shibboleth!’ And he said, ‘Sibboleth,’ for he could not pronounce it right!”)",
+          "lxx_greek": "καὶ εἶπαν αὐτῷ Εἰπὸν δὴ Στάχυς· καὶ οὐ κατηύθυνεν τοῦ λαλῆσαι οὕτως (“And they said to him, ‘Say now Stachys [Ear of Corn]!’ And he did not pronounce it rightly so.”)",
+          "emmaus_note": "Here is the exact origin of the English word **`shibboleth`** (a linguistic password or party-line catchphrase that exposes an outsider)! Hebrew **`שִׁבֹּלֶת` (`shibboleth`)** means BOTH *“flowing stream”* (fitting the Jordan crossing!) AND *“ear of grain”* (which is why Brenton’s Septuagint translated its meaning into Greek **`Στάχυς`** = *ear of wheat*, missing the `Sh/S` dialect pun since Greek has no `sh` sound!). In western Ephraim’s dialect, speakers softened `sh` to `s` (`sibboleth`) — costing `42,000` Israelites their lives in a horrifying preview of the total tribal breakdown coming in `Judges 19–21`!",
+          "cross_refs": [
+            "Matthew 26:73",
+            "Psalm 69:2",
+            "Judges 20:46",
+            "Proverbs 18:21"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And Jephthae judged Israel six years; and Jephthae the Galaadite died, and was buried in his city Galaad.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And after him Abaissan of Bethleem judged Israel.",
+      "highlights": [
+        {
+          "phrase": "And after him Abaissan of Bethleem judged Israel.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Ibzan of Bethlehem & the Quiet Judges — God’s Hidden Work Alongside Ruth!",
+          "hebrew": "וַיִּשְׁפֹּט אַחֲרָיו אֶת־יִשְׂרָאֵל אִבְצָן מִבֵּית לָחֶם (“After him Ibzan of Bethlehem judged Israel.”)",
+          "lxx_greek": "Καὶ ἔκρινεν μετ’ αὐτὸν τὸν Ισραηλ Αβαισσαν ἀπὸ Βηθλεεμ (“And after him Abaissan of Bethlehem judged Israel.”)",
+          "emmaus_note": "Right between the bloodshed of Jephthah (`vv. 1–7`) and the birth of Samson (`Ch 13`), God preserves `25` quiet years of stability under **Ibzan of Bethlehem** (`vv. 8–10`), **Elon** (`vv. 11–12`), and **Abdon** (`vv. 13–15`)! Remarkably, ancient Jewish tradition (`Talmud Bava Batra 91a`) even wondered if generous **Ibzan of Bethlehem** was **Boaz** (`Ruth 2–4`) — reminding us that during the darkest chapters of Judges, quiet godly faith was alive and thriving right in Bethlehem, preparing the lineage of David and Christ (`Ruth 4:18–22`)!",
+          "cross_refs": [
+            "Ruth 1:1",
+            "Ruth 4:18-22",
+            "Judges 10:1-5",
+            "Micah 5:2"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And he had thirty sons, and thirty daughters, whom he sent forth; and he brought in thirty daughters for his sons from without; and he judged Israel seven years.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And Abaissan died, and was buried in Bethleem.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And after him Ælom of Zabulon judged Israel ten years.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Ælom of Zabulon died, and was buried in Ælom in the land of Zabulon.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And after him Abdon the son of Ellel, the Pharathonite, judged Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And he had forty sons, and thirty grandsons, that rode upon seventy colts: and he judged Israel eight years.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "forty sons, and thirty grandsons, that rode upon seventy colts:",
+          "note": "Recalls `Judges 5:10` and `10:4` (wealthy patriarchs riding white/choice donkeys) — also hinting at creeping royal polygamy (`70` descendants like Gideon’s `70` sons!) right before Israel cries out for a king."
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And Abdon the son of Ellel, the Pharathonite, died, and was buried in Pharathon in the land of Ephraim in the mount of Amalec.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 12,
+  "exhibits": [
+    {
+      "title": "Why Judges 8 (Gideon) & Judges 12 (Jephthah) Stand as Twin Mirrors on Dealing With Ephraim",
+      "body": "Both Gideon (`8:1`) and Jephthah (`12:1`) faced the EXACT same jealous tirade from Ephraim right after risking their lives to save Israel! Gideon answered softly (`8:2` ↔ `Prov 15:1`) and healed the nation; Jephthah answered fiercely (`12:4–6`) and left `42,000` Israelite corpses piled along the Jordan over the pronunciation of **Shibboleth**. True leadership wins peace even with exasperating allies."
+    }
+  ]
+}
