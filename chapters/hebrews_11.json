@@ -36,7 +36,19 @@
     {
       "verse": 4,
       "text": "By faith Abel offered unto God a more excellent sacrifice than Cain, by which he obtained witness that he was righteous, God testifying of his gifts: and by it he being dead yet speaketh.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "God testifying of his gifts: and by it he being dead yet speaketh.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX GENESIS 4:4 'DORA' ('GIFTS') & LXX 4:7 'RIGHTLY DIVIDE'! → Hebrew MT uses the same word minchah for Cain and Abel; Greek LXX distinguishes Abel's accepted 'gifts' [dora], quoted verbatim by Hebrews!",
+          "hebrew": "וַיִּשַׁע יְהוָה אֶל־הֶבֶל וְאֶל־מִנְחָתוֹ (“[MT Gen 4:4:] and YHWH looked with favor upon Abel and his offering [minchah]”)",
+          "lxx_greek": "καὶ ἐπεῖδεν ὁ θεὸς ἐπὶ Ἅβελ καὶ ἐπὶ τοῖς δώροις αὐτοῦ (“[LXX Gen 4:4:] and God looked upon Abel and upon his GIFTS [dora] — quoted directly in Heb 11:4 ἐπὶ τοῖς δώροις αὐτοῦ”)",
+          "nt_key": "Genesis 4:4-10; Matthew 23:35; Hebrews 12:24",
+          "note": "SUBTLE SEPTUAGINT FINGERPRINT! In Hebrew MT Genesis 4:3–5, both Cain's offering and Abel's offering are called by the exact same word, מִנְחָה (minchah). Yet the Greek Septuagint subtly distinguishes them: Cain's offering is called θυσία ('sacrifice'), while Abel's accepted offering is called δῶρα ('GIFTS' — echoed verbatim right here in Hebrews 11:4, 'God testifying of his GIFTS', τοῖς δώροις αὐτοῦ!) — and in LXX Genesis 4:7 God adds 'if you offer rightly yet do not RIGHTLY DIVIDE (ὀρθῶς διέλῃς), you have sinned!' Even more, Abel's speaking blood ('he being dead yet speaketh,' Gen 4:10) points straight forward to Hebrews 12:24's blood of Jesus that speaks better things than Abel's!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 5,
@@ -251,7 +263,19 @@
     {
       "verse": 35,
       "text": "Women received their dead raised to life again: and others were tortured, not accepting deliverance; that they might obtain a better resurrection:",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "and others were tortured, not accepting deliverance; that they might obtain a better resurrection:",
+          "type": "second_temple",
+          "preview": "DIRECT NEW TESTAMENT TRIBUTE TO THE MACCABEAN MARTYRS OF 2 MACCABEES 7! → Rare Greek verb etympanisthesan ['stretched on the drum-rack'] appears in 2 Macc 6:19, 28, pointing straight to the mother & seven sons refusing release for resurrection!",
+          "hebrew": "תְּחִיַּת הַמֵּתִים (“[resurrection of the dead — Dan 12:2]”)",
+          "lxx_greek": "ἄλλοι δὲ ἐτυμπανίσθησαν, οὐ προσδεξάμενοι τὴν ἀπολύτρωσιν, ἵνα κρείττονος ἀναστάσεως τύχωσιν (“and others were stretched/beaten on the drum-rack [tympanon, cf. 2 Macc 6:19, 28; 7:9, 14], not accepting release, that they might obtain a better resurrection”)",
+          "nt_key": "2 Maccabees 6:18-7:42; Daniel 12:2; Revelation 20:4-6",
+          "note": "UNMISTAKABLE SECOND TEMPLE HALL-OF-FAITH CITATION! Look at that ultra-rare Greek verb ἐτυμπανίσθησαν ('stretched on a wooden drum-frame and clubbed to death', from τύμπανον) — it occurs NOWHERE else in the entire New Testament, and its exact counterpart in Jewish Scripture is 2 Maccabees 6:19, 28 (aged scribe Eleazar walking freely to the drum-rack rather than pretending to eat pork!) followed immediately by 2 Maccabees 7 (the heroic mother and her seven sons refusing Antiochus Epiphanes' offer of deliverance, declaring 'The King of the world shall raise us up unto everlasting life,' 2 Macc 7:9, 14, 23)! Even though 2 Maccabees wasn't in the 39-book Hebrew canon, the Spirit-inspired author of Hebrews honors those intertestamental martyrs right inside God's Hall of Faith!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
     },
     {
       "verse": 36,
@@ -261,7 +285,19 @@
     {
       "verse": 37,
       "text": "They were stoned, they were sawn asunder, were tempted, were slain with the sword: they wandered about in sheepskins and goatskins; being destitute, afflicted, tormented;",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "they were sawn asunder,",
+          "type": "second_temple",
+          "preview": "DIRECT REFERENCE TO THE SECOND TEMPLE 'MARTYRDOM OF ISAIAH' (5:1-14)! → No canonical OT book records any prophet sawn in two — Hebrews honors the classic Jewish account of King Manasseh sawing Isaiah in half!",
+          "hebrew": "נְסָרוּהוּ בְּמַסּוֹר שֶׁל עֵץ (“[Babylonian Talmud Yevamot 49b:] they sawed him [Isaiah] with a wooden saw”)",
+          "lxx_greek": "ἐπρίσθησαν (“they were sawn asunder — directly recalling Martyrdom & Ascension of Isaiah 5:1-14”)",
+          "nt_key": "2 Kings 21:16; Matthew 23:35-37; Acts 7:52",
+          "note": "SECOND TEMPLE HISTORICAL GEM! Search all 39 books of the Old Testament and you will never find a single prophet 'sawn asunder' — yet Hebrews 11:37 cites it as familiar sacred history! Where did it come from? Directly from the renowned Jewish account preserved in the Martyrdom and Ascension of Isaiah (5:1–14, 2nd–1st century BC) and independently attested in the Babylonian Talmud (Yevamot 49b), Justin Martyr (Dialogue with Trypho 120), and Origen — testifying that wicked King Manasseh (2 Kgs 21:16) had the aged prophet Isaiah sawn in two with a wooden saw while Isaiah never cried out or wept, continuing to speak by the Holy Spirit until the blade split him!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
     },
     {
       "verse": 38,

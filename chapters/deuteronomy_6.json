@@ -46,7 +46,19 @@
     {
       "verse": 5,
       "text": "And thou shalt love the Lord thy God with all thy mind, and with all thy soul, and all thy strength.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "with all thy mind, and with all thy soul, and all thy strength.",
+          "type": "lxx_bridge",
+          "preview": "WHERE JESUS GOT 'HEART, SOUL, MIND, AND STRENGTH' (MARK 12:30 / LUKE 10:27) → Hebrew MT Shema lists 3 faculties [heart, soul, might]; Brenton LXX replaces heart with MIND [dianoia] — and Jesus fuses BOTH into 4!",
+          "hebrew": "בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ (“with all your heart, and with all your soul, and with all your might/very-ness”)",
+          "lxx_greek": "ἐξ ὅλης τῆς διανοίας σου καὶ ἐξ ὅλης τῆς ψυχῆς σου καὶ ἐξ ὅλης τῆς δυνάμεώς σου (“out of all your mind [dianoia], and out of all your soul, and out of all your power/strength”)",
+          "nt_key": "Matthew 22:37; Mark 12:30; Luke 10:27",
+          "note": "GOLD-NUGGET MT ⇄ LXX DISCOVERY! Compare Hebrew MT with Brenton's LXX right before your eyes: Hebrew lists three terms — heart (לְבָב), soul (נֶפֶשׁ), and might (מְאֹד). Codex Vaticanus LXX renders 'heart' as MIND (διάνοια — since Hebrew levav denotes both intellect and affection!). When Jesus recites the Great Commandment in Mark 12:30 and Luke 10:27, He weaves BOTH the Hebrew MT ('heart', καρδία) AND the Greek LXX ('mind', διάνοια) together into an exhaustive fourfold devotion: heart, soul, mind, and strength!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 6,

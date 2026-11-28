@@ -149,7 +149,19 @@
     {
       "verse": 19,
       "text": "Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "let every man be swift to hear, slow to speak, slow to wrath:",
+          "type": "second_temple",
+          "preview": "VERBATIM SECOND TEMPLE WISDOM ECHO OF SIRACH (BEN SIRA) 5:11! → James of Jerusalem echoes Ben Sira's beloved proverb ['Be swift to hear, and with patience give answer'] almost word-for-word!",
+          "hebrew": "הֱיֵה מְמַהֵר לְהַאֲזִין וּבְאֶרֶךְ רוּחַ הָשֵׁב פִּתְגָּם (“[Hebrew Ben Sira 5:11, Cairo Geniza ms A:] Be quick to listen, and with patience return an answer”)",
+          "lxx_greek": "γίνου ταχὺς ἐν ἀκροάσει σου καὶ ἐν μακροθυμίᾳ φθέγγου ἀπόκρισιν (“[Sirach 5:11 LXX:] Be swift in your hearing, and with patience utter an answer”)",
+          "nt_key": "Proverbs 10:19; 17:27; Ecclesiastes 5:2; James 3:2",
+          "note": "JAMES IS THE NEW TESTAMENT'S MASTER OF BEN SIRA! Compare Sirach (Ecclesiasticus) 5:11 (~180 BC, preserved in BOTH Greek LXX and Hebrew Cairo Geniza manuscripts!) right beside James 1:19: 'Be swift in your hearing (ταχὺς ἐν ἀκροάσει), and with patience utter an answer' — plus Sirach 15:11–12 ('Say not thou, It is through the Lord that I fell away' ↔ Jas 1:13!) and Sirach 4:10 (widows/orphans ↔ Jas 1:27!). James, the Lord's brother leading the Jerusalem assembly, wrote steeped in the best of Israel's Second Temple wisdom literature!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 20,

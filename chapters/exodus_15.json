@@ -36,7 +36,19 @@
     {
       "verse": 3,
       "text": "The Lord bringing wars to nought, the Lord [is] his name.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "The Lord bringing wars to nought, the Lord [is] his name.",
+          "type": "lxx_bridge",
+          "preview": "STARTLING MT ⇄ LXX THEOLOGICAL SHIFT → Hebrew MT sings 'YHWH is a MAN OF WAR'; Greek LXX sings 'The Lord SHATTERING / ENDING WARS' — echoed verbatim in Judith 9:7 & Psalm 46:9!",
+          "hebrew": "יְהוָה אִישׁ מִלְחָמָה יְהוָה שְׁמוֹ (“YHWH is a man of war; YHWH is His name”)",
+          "lxx_greek": "κύριος συντρίβων πολέμους, κύριος ὄνομα αὐτῷ (“the Lord shattering/bringing wars to nought, the Lord is His name”)",
+          "nt_key": "Psalm 46:9; Isaiah 2:4; Ephesians 2:14-16; Revelation 19:11",
+          "note": "One of the boldest interpretive translations in the entire Septuagint! Rather than calling God an anthropomorphic 'man of war' (MT אִישׁ מִלְחָמָה), the Alexandrian translators rendered it 'The Lord SHATTERING/CRUSHING WARS' (κύριος συντρίβων πολέμους — echoed almost word-for-word in Judith 9:7; 16:2 and Psalm 46:9 'He maketh wars to cease unto the end of the earth')! Both witnesses reveal complementary halves of Messiah's glory: He fights irresistibly for His helpless people (MT), and His victory ends war forever (LXX; Eph 2:14–16).",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 4,

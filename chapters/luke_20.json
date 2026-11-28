@@ -246,7 +246,19 @@
     {
       "verse": 38,
       "text": "For he is not a God of the dead, but of the living: for all live unto him.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "For he is not a God of the dead, but of the living: for all live unto him.",
+          "type": "second_temple",
+          "preview": "VERBATIM 4 MACCABEES 7:19 & 16:25 PARALLEL ('ALL LIVE UNTO GOD')! → Second Temple martyrs used Jesus' exact closing phrase for Abraham, Isaac, and Jacob living unto God!",
+          "hebrew": "אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב (“[Exod 3:6:] the God of Abraham, the God of Isaac, and the God of Jacob”)",
+          "lxx_greek": "πάντες γὰρ αὐτῷ ζῶσιν (“for all live unto Him — matching 4 Macc 7:19 & 16:25 ζῶσιν τῷ θεῷ, 'they live unto God'”)",
+          "nt_key": "Exodus 3:6; Matthew 22:32; Romans 14:8-9; Hebrews 11:16",
+          "note": "REMARKABLE SECOND TEMPLE WITNESS! Look at Luke's unique closing line not found in Matthew or Mark: 'for ALL LIVE UNTO HIM' (πάντες γὰρ αὐτῷ ζῶσιν). Compare 4 Maccabees 7:19 and 16:25 (first-century Jewish martyr literature): 'believing that unto God they die not, as our patriarchs Abraham, Isaac, and Jacob died not, BUT LIVE UNTO GOD (ἀλλὰ ζῶσιν τῷ θεῷ)!' When Jesus silenced the Sadducees from the Burning Bush (Exod 3:6), He tapped directly into the covenant resurrection faith cherished by faithful Jewish martyrs — proving the patriarchs await bodily resurrection because God's covenant is stronger than the grave.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
     },
     {
       "verse": 39,

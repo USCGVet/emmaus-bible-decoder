@@ -235,7 +235,19 @@
     {
       "verse": 31,
       "text": "And they buried him by the borders of his inheritance in Thamnasarach in the mount of Ephraim, northward of the mount of Galaad:",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "in Thamnasarach in the mount of Ephraim, northward of the mount of Galaad:",
+          "type": "lxx_bridge",
+          "preview": "LXX-ONLY ARCHAEOLOGICAL ADDITION (JOSH 24:30a) → Ancient Greek manuscripts add that Israel buried Joshua's FLINT CIRCUMCISION KNIVES from Gilgal right inside his tomb!",
+          "hebrew": "בְּתִמְנַת־סֶרַח אֲשֶׁר בְּהַר־אֶפְרָיִם (“in Timnath-serah, which is in the hill country of Ephraim”)",
+          "lxx_greek": "ἐκεῖ ἔθηκαν μετ᾽ αὐτοῦ εἰς τὸ μνῆμα ... τὰς μαχαίρας τὰς πετρίνας, ἐν αἷς περιέτεμεν τοὺς υἱοὺς Ἰσραὴλ ἐν Γαλγάλοις (“[LXX v. 30a addition:] there they laid with him in the tomb ... the flint knives with which he circumcised the sons of Israel in Gilgal”)",
+          "nt_key": "Joshua 5:2-3; Colossians 2:11; Hebrews 4:8-9",
+          "note": "FASCINATING SEPTUAGINT BONUS DETAIL! In Greek manuscripts of Joshua 24:30–31 (echoed in LXX 21:42d), the ancient translators preserve a vivid historical tradition absent from Hebrew MT: when Israel buried Joshua at Timnath-serah, 'they placed with him into the tomb the flint knives with which he circumcised the children of Israel in Gilgal when he led them out of Egypt, as the Lord commanded them; and there they are unto this day!' Just as Moses died with Torah beside the Ark, Joshua ('Yeshua') goes to his grave beside the instruments of covenant circumcision — pointing ahead to the greater Yeshua who performs circumcision of the heart (Col 2:11).",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 32,

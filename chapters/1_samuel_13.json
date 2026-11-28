@@ -9,7 +9,19 @@
     {
       "verse": 1,
       "text": "[Omitted in the Septuagint]",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "[Omitted in the Septuagint]",
+          "type": "lxx_bridge",
+          "preview": "FAMOUS BROKEN HEBREW NUMBER SOLVED BY LXX & ACTS 13:21 → Hebrew MT literally reads 'Saul was ONE YEAR OLD when he reigned, and reigned TWO YEARS' — a damaged numeral omitted by LXX, while Acts 13:21 records his full 40-year reign!",
+          "hebrew": "בֶּן־שָׁנָה שָׁאוּל בְּמָלְכוֹ וּשְׁתֵּי שָׁנִים מָלַךְ (“[damaged MT text:] Saul was [a son of one] year when he began to reign, and [two] years he reigned”)",
+          "lxx_greek": "[omitted in Codex Vaticanus LXX] (“[omitted in early Greek LXX — late Hexaplaric mss supply 'thirty years old']”)",
+          "nt_key": "Acts 13:21",
+          "note": "ONE OF THE MOST FAMOUS TEXTUAL CRUXES IN THE OLD TESTAMENT! If you read Hebrew MT 1 Samuel 13:1 literally, it says 'Saul was a son of ONE year when he began to reign, and he reigned TWO years over Israel' — clearly an ancient physical tear or ink-loss where the tens-digits ('[thirty]-one' or '[forty]' and '[forty]-two') dropped out of the Hebrew ancestor of MT! Rather than guess or invent numbers, Codex Vaticanus LXX simply omitted the broken line — while Paul's synagogue sermon in Acts 13:21 (and Josephus, Ant. 6.14.9) preserves Israel's historical record that God gave them Saul for FORTY years.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 2,

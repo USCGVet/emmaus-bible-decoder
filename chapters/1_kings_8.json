@@ -331,7 +331,19 @@
     {
       "verse": 53,
       "text": "Because thou hast set them apart for an inheritance to thyself out of all the nations of the earth, as thou spokest by the hand of thy servant Moses, when thou broughtest our fathers out of the land of Egypt, O Lord God.—",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "when thou broughtest our fathers out of the land of Egypt, O Lord God.—",
+          "type": "lxx_bridge",
+          "preview": "HIDDEN BOOK OF JASHAR QUOTE IN LXX 3 KINGDOMS 8:53a! → Greek LXX moves vv. 12-13 here AND cites 'the Book of the Song' [sefer ha-shir] — a one-letter swap for the lost BOOK OF JASHAR!",
+          "hebrew": "בְּהוֹצִיאֲךָ אֶת־אֲבֹתֵינוּ מִמִּצְרַיִם אֲדֹנָי יְהוִה (“when You brought our fathers out of Egypt, O Lord YHWH”)",
+          "lxx_greek": "οὐκ ἰδοὺ αὕτη γέγραπται ἐν βιβλίῳ τῆς ᾠδῆς; (“[LXX 3 Kgs 8:53a addition:] Behold, is not this written in the Book of the Song [Hebrew sefer ha-shir / Book of Jashar]?”)",
+          "nt_key": "Joshua 10:13; 2 Samuel 1:18; 2 Corinthians 4:6",
+          "note": "JAW-DROPPING SEPTUAGINT TEXTUAL TREASURE! Notice why vv. 12–13 read '[Omitted in the Septuagint]' earlier in this chapter: Codex Vaticanus LXX places Solomon's poetic dedication stanza right AFTER v. 53 as '8:53a' — AND adds a priceless closing citation absent from Hebrew MT: 'The sun He made known in heaven; the Lord said He would dwell in thick darkness... Behold, is not this written in the BOOK OF THE SONG (βιβλίῳ τῆς ᾠδῆς)?' Scholars immediately spotted what happened in Hebrew: 'Book of the Song' (סֵפֶר הַשִּׁיר, sefer ha-shir) is a single-letter metathesis of סֵפֶר הַיָּשָׁר (sefer ha-yashar) — the ancient lost BOOK OF JASHAR quoted in Joshua 10:13 and 2 Samuel 1:18! Only the Septuagint preserved that third biblical citation of Jashar!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 54,

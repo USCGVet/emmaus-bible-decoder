@@ -164,7 +164,19 @@
     {
       "verse": 26,
       "text": "Be ye angry, and sin not: let not the sun go down upon your wrath:",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Be ye angry, and sin not: let not the sun go down upon your wrath:",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM LXX PSALM 4:4 QUOTATION! → Hebrew MT reads 'TREMBLE and sin not'; Greek LXX translates it 'BE ANGRY and sin not' — quoted word-for-word by Paul right after verbatim LXX Zechariah 8:16 in v. 25!",
+          "hebrew": "רִגְזוּ וְאַל־תֶּחֱטָאוּ (“[MT Ps 4:4:] Tremble/be agitated, and do not sin”)",
+          "lxx_greek": "ὀργίζεσθε καὶ μὴ ἁμαρτάνετε (“[LXX Ps 4:5 & Eph 4:26 verbatim:] Be angry, and do not sin”)",
+          "nt_key": "Psalm 4:4; Zechariah 8:16; James 1:19-20",
+          "note": "TWO BACK-TO-BACK VERBATIM SEPTUAGINT QUOTES! In v. 25 Paul quotes LXX Zechariah 8:16 word-for-word ('speak every man truth with his neighbor'), and immediately in v. 26 he quotes LXX Psalm 4:5 verbatim ('Be angry, and sin not', ὀργίζεσθε καὶ μὴ ἁμαρτάνετε) where Hebrew MT reads רִגְזוּ ('tremble/be stirred up'). Notice how Paul uses the Septuagint's nuance pastorally: righteous indignation against evil is not itself sin, YET nursing wrath past sunset hands 'place' (τόπος — a beachhead!) straight to the devil (v. 27)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ],
       "glosses": [
         {
           "phrase": "Be ye angry, and sin not:",

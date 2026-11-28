@@ -87,7 +87,19 @@
     {
       "verse": 13,
       "text": "And I will bring upon that land all my words which I have spoken against it, [even] all things that are written in this book.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "[even] all things that are written in this book.",
+          "type": "lxx_bridge",
+          "preview": "DEAD SEA SCROLLS 4QJer^b & 4QJer^d VINDICATE LXX JEREMIAH'S SHORTER EDITION! → Right at 25:13, LXX Jeremiah [~1/8 shorter than MT] inserts all Oracles Against the Nations — proven at Qumran to rest on an authentic shorter HEBREW scroll!",
+          "hebrew": "אֵת כָּל־הַכָּתוּב בַּסֵּפֶר הַזֶּה (“all that is written in this book”)",
+          "lxx_greek": "πάντα τὰ γεγραμμένα ἐν τῷ βιβλίῳ τούτῳ (“all things written in this book”)",
+          "nt_key": "Jeremiah 36:32; Revelation 14:8; 18:2",
+          "note": "ONE OF THE GREATEST DEAD SEA SCROLLS BREAKTHROUGHS OF THE 20TH CENTURY! Right after these words in Jer 25:13, Greek LXX Jeremiah diverges dramatically from Hebrew MT: it omits v. 14, shifts the entire collection of Oracles Against the Nations right into the center of the book (LXX 25:14–32:1 vs. MT chs. 46–51), and runs roughly ONE-EIGHTH SHORTER (~2,700 words fewer) overall! For generations critics assumed the Greek translator carelessly abridged Jeremiah — until Qumran Cave 4 uncovered 4QJer^b and 4QJer^d, actual HEBREW fragments exhibiting the exact shorter text and arrangement of the LXX! Two authentic Hebrew editions of Jeremiah (echoing Jer 36:32, where Jeremiah and Baruch rewrote and expanded the scroll!) circulated side by side in Second Temple Israel.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 14,

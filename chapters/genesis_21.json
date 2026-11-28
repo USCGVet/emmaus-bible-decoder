@@ -66,7 +66,19 @@
     {
       "verse": 9,
       "text": "And Sarrha having seen the son of Agar the Egyptian who was born to Abraam, sporting with Isaac her son,",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "sporting with Isaac her son,",
+          "type": "lxx_bridge",
+          "preview": "SMOKING-GUN LXX EXPANSION EXPLAINING GALATIANS 4:29 → MT says simply 'laughing/mocking' [metzacheq]; LXX explicitly adds 'playing WITH Isaac her son' — showing Paul read Ishmael's hostility directly through the Greek witness!",
+          "hebrew": "מְצַחֵק (“laughing / mocking / playing — punning directly on Isaac's name Yitzchaq”)",
+          "lxx_greek": "παίζοντα μετὰ Ἰσαὰκ τοῦ υἱοῦ αὐτῆς (“playing/sporting WITH Isaac her son”)",
+          "nt_key": "Galatians 4:29; Genesis 17:17",
+          "note": "Have you ever wondered why Paul says in Galatians 4:29 that Ishmael 'PERSECUTED him that was born after the Spirit' when Hebrew MT Genesis 21:9 has just ONE verb, מְצַחֵק ('laughing/mocking')? Look at Brenton's LXX right here: the Septuagint explicitly adds the target object — 'sporting WITH Isaac her son' (παίζοντα μετὰ Ἰσαάκ)! Combined with ancient Jewish midrash (Tosefta Sotah 6:6; Genesis Rabbah 53:11) reading the intensive Piel verb as taunting, hostile mockery aimed at young Isaac's inheritance, the LXX bridges Genesis 21:9 straight into Paul's Spirit-vs-flesh allegory in Galatians 4:21–31.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 10,

@@ -129,7 +129,19 @@
     {
       "verse": 20,
       "text": "Nay but, O man, who art thou that repliest against God? Shall the thing formed say to him that formed it, Why hast thou made me thus?",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Nay but, O man, who art thou that repliest against God? Shall the thing formed say to him that formed it, Why hast thou made me thus?",
+          "type": "second_temple",
+          "preview": "EXTENSIVE PARALLEL WITH WISDOM OF SOLOMON 12 & 15! → Wisdom 12:12 ['Who shall say, What hast Thou done?'], 12:20 [patient endurance], and 15:7 [potter making clean & contrary vessels from the SAME clay] mirror Rom 9:19-23 beat-for-beat!",
+          "hebrew": "הֲיֹאמַר חֹמֶר לְיֹצְרוֹ מַה־תַּעֲשֶׂה (“[Isa 45:9:] Shall the clay say to him who forms it, What are you making?”)",
+          "lxx_greek": "τίς γὰρ ἐρεῖ Τί ἐποίησας; ... ἐκ τοῦ αὐτοῦ πηλοῦ ἀνεπλάσατο τά τε τῶν καθαρῶν ἔργων δοῦλα σκεύη τά τε ἐναντία (“[Wisdom 12:12 & 15:7 LXX:] For who shall say, What have You done? ... out of the same clay he fashioned both vessels serving clean uses and the contrary ones”)",
+          "nt_key": "Isaiah 29:16; 45:9; Jeremiah 18:6; 2 Timothy 2:20",
+          "note": "REMARKABLE SECOND TEMPLE PARALLEL TO ROMANS 9:19–23! Alongside Isaiah 29:16, 45:9, and Jeremiah 18:6, compare Paul's exact sequence of four ideas with Wisdom of Solomon 12 and 15 (~1st century BC): [1] 'Who shall say, What hast Thou done? or who shall withstand Thy judgment?' (Wis 12:12 ↔ Rom 9:19–20), [2] God bearing with rebellious vessels with 'great deliberation and indulgence' (Wis 12:20 ↔ Rom 9:22 'endured with much longsuffering'), and [3] 'of the SAME CLAY the potter fashioneth both vessels that serve for clean uses and such as serve to the contrary' (Wis 15:7 ↔ Rom 9:21)! Just as in Romans 1:18–32 (which mirrors Wisdom 13–14), Paul proves intimately familiar with Greek Jewish Wisdom literature — and turns its potter imagery toward God's sovereign mercy over BOTH Jew and Gentile (vv. 23–26)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 21,

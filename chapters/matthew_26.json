@@ -197,7 +197,19 @@
     {
       "verse": 31,
       "text": "Then saith Jesus unto them, All ye shall be offended because of me this night: for it is written, I will smite the shepherd, and the sheep of the flock shall be scattered abroad.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "for it is written, I will smite the shepherd, and the sheep of the flock shall be scattered abroad.",
+          "type": "lxx_bridge",
+          "preview": "STARTLING DIVINE PRONOUN SHIFT IN ZECHARIAH 13:7! → Hebrew MT says imperative 'Smite the shepherd!'; Jesus quotes 1st-person 'I WILL SMITE the shepherd' [matching Codex Alexandrinus LXX] — revealing the Father's sovereign hand at Calvary!",
+          "hebrew": "הַךְ אֶת־הָרֹעֶה וּתְפוּצֶיןָ הַצֹּאן (“[MT Zech 13:7 imperative:] Strike the shepherd, and the sheep shall be scattered”)",
+          "lxx_greek": "Πατάξω τὸν ποιμένα, καὶ διασκορπισθήσονται τὰ πρόβατα τῆς ποίμνης (“[Matt 26:31 & Codex A LXX:] I will smite the shepherd, and the sheep of the flock shall be scattered”)",
+          "nt_key": "Zechariah 13:7; Mark 14:27; Isaiah 53:10; Acts 2:23",
+          "note": "SUBTLE TEXTUAL GOLD NUGGET! Compare Hebrew MT Zechariah 13:7 ('Awake, O sword... STRIKE the shepherd!') with Jesus' quotation on Gethsemane's road: 'I WILL SMITE [πατάξω] the shepherd!' (a reading also attested in Codex Alexandrinus of the Septuagint!). Why the shift from command to first-person divine action? Because in Zechariah 13:7 it is YHWH Himself who commands the sword against 'the Man who is My Associate' — and Jesus makes the theology unmistakable: neither Judas nor Caiaphas nor Pilate controls this night; the Father Himself sovereignly delivers His Shepherd-Son to fulfill Isaiah 53:10 ('Yet it pleased YHWH to bruise Him')!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 32,

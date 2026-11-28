@@ -195,7 +195,19 @@
     {
       "verse": 28,
       "text": "For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring.",
+          "type": "second_temple",
+          "preview": "TWO PAGAN GREEK POETS QUOTED BY PAUL ON MARS HILL! → Line 1 cites Epimenides of Crete [Cretica, ~600 BC]; Line 2 quotes Aratus of Cilicia [Phaenomena line 5, ~275 BC] word-for-word!",
+          "hebrew": "בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ (“[Gen 1:27 biblical bedrock:] in the image of God He created him”)",
+          "lxx_greek": "Τοῦ γὰρ καὶ γένος ἐσμέν (“[Aratus, Phaenomena line 5 verbatim:] For we are indeed also His offspring”)",
+          "nt_key": "Titus 1:12; 1 Corinthians 15:33; Genesis 1:27; Romans 1:19-20",
+          "note": "BRILLIANT APOSTOLIC ENGAGEMENT WITH EXTRA-BIBLICAL SOURCES! Standing before Stoic and Epicurean philosophers on the Areopagus, Paul does not quote Moses to Greeks who never read Moses — he quotes TWO of their own classic Greek poets! 'In Him we live, and move, and have our being' echoes the Cretan poet Epimenides' Cretica (~600 BC, the very same poem Paul quotes again in Titus 1:12!), and 'For we are also His offspring' (Τοῦ γὰρ καὶ γένος ἐσμέν) quotes line 5 of Aratus' Phaenomena (~275 BC, a fellow Cilician from near Paul's hometown Tarsus, echoed in Cleanthes' Hymn to Zeus)! Paul affirms every fragment of creation-truth embedded in human conscience, then redirects it straight away from dead Zeus idols to the Living Creator who raised Jesus from the dead!",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
     },
     {
       "verse": 29,

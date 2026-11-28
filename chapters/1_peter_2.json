@@ -23,7 +23,19 @@
     {
       "verse": 3,
       "text": "If so be ye have tasted that the Lord is gracious.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "If so be ye have tasted that the Lord is gracious.",
+          "type": "lxx_bridge",
+          "preview": "GENIUS KOINE GREEK PUN ON LXX PSALM 34:8: CHRESTOS ('GRACIOUS') = CHRISTOS ('CHRIST')! → In 1st-century pronunciation, 'the Lord is gracious [chrestos]' sounded IDENTICAL to 'the Lord is CHRIST [Christos]'!",
+          "hebrew": "טַעֲמוּ וּרְאוּ כִּי־טוֹב יְהוָה (“[MT Ps 34:8:] Taste and see that YHWH is good”)",
+          "lxx_greek": "γεύσασθε καὶ ἴδετε ὅτι χρηστὸς ὁ κύριος (“[LXX Ps 33:9 & 1 Pet 2:3:] Taste and see that the Lord is gracious/good [chrestos — homophone of Christos!]”)",
+          "nt_key": "Psalm 34:8; Hebrews 6:4-5; 1 Peter 2:4",
+          "note": "ONE OF THE CLEVEREST GREEK WORDPLAYS IN THE ENTIRE NEW TESTAMENT! Peter quotes LXX Psalm 33:9 (MT 34:8), where YHWH is called χρηστός (chrestos, 'good/kind/sweet'). Because first-century Koine Greek pronounced long eta (η) and iota (ι) identically (itacism — the exact reason Roman historian Suetonius spelled Christ as 'Chrestus' and early pagans mocked Christians as 'Chrestians'!), every Greek listener heard BOTH glorious meanings at once: 'you have tasted that the Lord [YHWH!] is GRACIOUS (χρηστός) — AND that the Lord is CHRIST (Χριστός)!' Immediately in v. 4 Peter links 'the Lord' directly to Jesus the Living Stone — a rock-solid Christological Deity lock!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 4,

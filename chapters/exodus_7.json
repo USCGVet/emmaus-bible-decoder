@@ -84,7 +84,19 @@
     {
       "verse": 11,
       "text": "But Pharao called together the wise men of Egypt, and the sorcerers, and the charmers also of the Egyptians did likewise with their sorceries.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "the wise men of Egypt, and the sorcerers",
+          "type": "second_temple",
+          "preview": "JANNES & JAMBRES NAMED AT QUMRAN & IN 2 TIMOTHY 3:8 → Exodus leaves Pharaoh's magicians anonymous, yet Qumran's Damascus Document [CD 5:18] and Targum Pseudo-Jonathan preserve their exact names quoted by Paul!",
+          "hebrew": "לַחֲכָמִים וְלַמְכַשְּׁפִים (“the wise men and the sorcerers”)",
+          "lxx_greek": "τοὺς σοφιστὰς Αἰγύπτου καὶ τοὺς φαρμάκους (“the sophists/wise men of Egypt and the sorcerers”)",
+          "nt_key": "2 Timothy 3:8; Acts 7:22",
+          "note": "Where did Paul get the exact personal names 'Jannes and Jambres' who withstood Moses in 2 Timothy 3:8 when Exodus 7 never names them? Right out of documented Second Temple Jewish memory! The Dead Sea Scrolls' Damascus Document (CD 5:17–19, copied before Christ) explicitly declares that 'Belial raised up Yohanah [Jannes] and his brother' to oppose Moses and Aaron, and Targum Pseudo-Jonathan on Exodus 7:11 names both 'Yannis and Yambris, the chief magicians of Egypt' (also cited by Pliny the Elder and Numenius!). Paul drew freely on authentic Jewish historical memory preserved outside the canonical text.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 12,

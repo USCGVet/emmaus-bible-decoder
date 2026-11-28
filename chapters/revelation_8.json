@@ -31,7 +31,19 @@
     {
       "verse": 2,
       "text": "And I saw the seven angels which stood before God; and to them were given seven trumpets.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "And I saw the seven angels which stood before God; and to them were given seven trumpets.",
+          "type": "second_temple",
+          "preview": "TOBIT 12:15 & 1 ENOCH 20 IDENTIFY 'THE SEVEN ANGELS BEFORE GOD'! → John uses the definite article 'THE seven angels' right before offering the saints' prayers [vv. 3-4] — directly echoing Tobit 12:15!",
+          "hebrew": "שִׁבְעָה מַלְאֲכֵי הַפָּנִים (“[Second Temple title:] the seven angels of the Presence”)",
+          "lxx_greek": "ἐγώ εἰμι Ῥαφαήλ, εἷς ἐκ τῶν ἑπτὰ ἁγίων ἀγγέλων, οἳ προσαναφέρουσιν τὰς προσευχὰς τῶν ἁγίων (“[Tobit 12:15 LXX:] I am Raphael, one of the seven holy angels who present the prayers of the saints and enter before the glory of the Holy One”)",
+          "nt_key": "Luke 1:19; Revelation 1:4; 4:5; 8:3-4",
+          "note": "UNMISTAKABLE SECOND TEMPLE ANGELOLOGY ECHO! Notice John writes 'THE seven angels who stand before God' (τοὺς ἑπτὰ ἀγγέλους — definite article!) as though his churches already knew exactly which heavenly group he meant — and in the VERY NEXT VERSES (8:3–4) an angel lifts 'the prayers of all saints' up before God! Where in pre-Christian Jewish literature are these exact seven presence-angels presenting the saints' prayers described? Right in Tobit 12:15 ('I am Raphael, one of the seven holy angels who present the prayers of the saints and enter before the glory of the Holy One') and 1 Enoch 20:1–8 (naming the seven archangels — including Gabriel, who introduces himself to Zechariah in Luke 1:19 as 'I am Gabriel, that stand in the presence of God')!",
+          "confidence": "locked",
+          "anchor": "typology_clock"
+        }
+      ]
     },
     {
       "verse": 3,

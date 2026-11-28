@@ -64,7 +64,19 @@
     {
       "verse": 7,
       "text": "But if the ministration of death, written and engraven in stones, was glorious, so that the children of Israel could not stedfastly behold the face of Moses for the glory of his countenance; which glory was to be done away:",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "so that the children of Israel could not stedfastly behold the face of Moses for the glory of his countenance;",
+          "type": "lxx_bridge",
+          "preview": "HOW LXX EXODUS 34:29 SOLVES MICHELANGELO'S 'HORNED MOSES' & UNLOCKS 2 COR 3! → Jerome's Vulgate misread Hebrew qaran as 'horned'; LXX translated it 'GLORIFIED' [dedoxastai] — launching Paul's entire 'glory to glory' theology!",
+          "hebrew": "כִּי קָרַן עוֹר פָּנָיו (“[MT Exod 34:29:] that the skin of his face shone/sent out rays [qaran — misread as 'horned' in Latin Vulgate]”)",
+          "lxx_greek": "ὅτι δεδόξασται ἡ ὄψις τοῦ χρώματος τοῦ προσώπου αὐτοῦ (“[LXX Exod 34:29:] that the appearance of the skin of his face was GLORIFIED [dedoxastai]”)",
+          "nt_key": "Exodus 34:29-35; 2 Corinthians 3:18; 4:6",
+          "note": "EVER WONDERED WHY MICHELANGELO CARVED HORNS ON MOSES' HEAD? Hebrew Exodus 34:29 uses the rare verb קָרַן (qaran, 'shone / shot out beams of light', related to qeren 'horn/ray of light' as in Hab 3:4). In AD 400 Jerome translated it literally into Latin as 'cornuta' ('horned')! Yet SIX HUNDRED YEARS EARLIER, the Greek Septuagint translated qaran accurately as δεδόξασται ('his face was GLORIFIED') — and Paul builds his entire breathtaking New Covenant contrast ('from glory to glory,' 2 Cor 3:7–18!) directly on the Septuagint's word 'glory' (δόξα)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 8,

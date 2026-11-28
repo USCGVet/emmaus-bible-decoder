@@ -154,7 +154,19 @@
     {
       "verse": 19,
       "text": "For the wisdom of this world is foolishness with God. For it is written, He taketh the wise in their own craftiness.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "For it is written, He taketh the wise in their own craftiness.",
+          "type": "lxx_bridge",
+          "preview": "SOLE EXPLICIT QUOTE OF JOB IN THE ENTIRE NEW TESTAMENT (JOB 5:13)! → Paul bypasses Brenton's LXX ['overtakes in prudence'] and uses a sharper Greek verb [drassomenos, 'grasps/catches in craftiness'] matching Hebrew MT directly!",
+          "hebrew": "לֹכֵד חֲכָמִים בְּעָרְמָם (“[MT Job 5:13:] catching/snaring the wise in their own craftiness”)",
+          "lxx_greek": "Ὁ δρασσόμενος τοὺς σοφοὺς ἐν τῇ πανουργίᾳ αὐτῶν (“He who grasps/clutches the wise in their craftiness — sharper than LXX Job 5:13 ὁ καταλαμβάνων ... φρονήσει”)",
+          "nt_key": "Job 5:13; Psalm 94:11; 1 Corinthians 1:19-20",
+          "note": "TEXTUAL TREASURE! This is the ONLY formal 'it is written' quotation from the Book of Job in the entire New Testament! Notice two astonishing insights: [1] Paul quotes words originally spoken by Eliphaz because the maxim itself accurately reflects God's own moral order, and [2] Paul intentionally breaks away from Brenton's Old Greek LXX ('who overtakes the wise in prudence') to use a vivid rare Greek verb (δράσσομαι, 'clutch/seize with the fist') and 'craftiness' (πανουργία) — translating Hebrew MT directly! That proves the Apostles were NOT prisoners of one Greek translation; they checked both Greek and Hebrew witnesses!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 20,

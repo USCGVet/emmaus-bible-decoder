@@ -108,7 +108,19 @@
     {
       "verse": 14,
       "text": "For if ye forgive men their trespasses, your heavenly Father will also forgive you:",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "For if ye forgive men their trespasses, your heavenly Father will also forgive you:",
+          "type": "second_temple",
+          "preview": "STRIKING SECOND TEMPLE PARALLEL IN SIRACH 28:2 → Ben Sira (~180 BC) taught the exact reciprocal forgiveness principle Jesus seals right after the Lord's Prayer!",
+          "hebrew": "סְלַח לְרֵעֲךָ עַוְלוֹ (“[Hebrew concept behind Sirach 28:2: forgive your neighbor his wrong]”)",
+          "lxx_greek": "ἄφες ἀδίκημα τῷ πλησίον σου, καὶ τότε δεηθέντος σου αἱ ἁμαρτίαι σου λυθήσονται (“[Sirach 28:2 LXX:] Forgive your neighbor the wrong he has done, and then when you pray your sins will be loosed/forgiven”)",
+          "nt_key": "Mark 11:25; Matthew 18:21-35; Ephesians 4:32",
+          "note": "Out of all six petitions of the Lord's Prayer, forgiveness is the ONLY one Jesus immediately stops to reinforce in vv. 14–15! Notice how closely His Jewish audience already recognized this covenant principle from Sirach (Ben Sira) 28:2–4 (~180 BC): 'Forgive thy neighbor the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest. One man beareth hatred against another, and doth he seek pardon from the Lord?' Jesus doesn't invent an alien ethic — He fulfills and radicalizes Israel's deepest wisdom into Kingdom grace.",
+          "confidence": "locked",
+          "anchor": "legal_covenant"
+        }
+      ]
     },
     {
       "verse": 15,

@@ -76,7 +76,19 @@
     {
       "verse": 7,
       "text": "And of the angels he saith, Who maketh his angels spirits, and his ministers a flame of fire.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Who maketh his angels spirits, and his ministers a flame of fire.",
+          "type": "lxx_bridge",
+          "preview": "SMOKING-GUN LXX PSALM 104:4 REVERSAL! → Hebrew MT calls winds/fire God's messengers; Greek LXX flips subject & object to say God makes His ANGELS fleeting winds/flames — contrasting transient angels against the eternal enthroned Son [v. 8]!",
+          "hebrew": "עֹשֶׂה מַלְאָכָיו רוּחוֹת מְשָׁרְתָיו אֵשׁ לֹהֵט (“[MT Ps 104:4:] making winds His messengers, flaming fire His ministers”)",
+          "lxx_greek": "ὁ ποιῶν τοὺς ἀγγέλους αὐτοῦ πνεύματα καὶ τοὺς λειτουργοὺς αὐτοῦ πυρὸς φλόγα (“[LXX Ps 103:4 & Heb 1:7 verbatim:] who makes His angels winds/spirits and His ministers a flame of fire”)",
+          "nt_key": "Psalm 104:4; Hebrews 1:8-14",
+          "note": "CLASSIC SEPTUAGINT THEOLOGICAL KEY! In Hebrew MT Psalm 104:4 (a creation hymn celebrating weather and lightning), YHWH uses 'winds as His messengers and lightning-fire as His servants.' Because Hebrew syntax allows reading either noun first, the Greek Septuagint translated it: 'Who makes His ANGELS winds/spirits, and His ministers a flame of fire!' Hebrews 1:7 quotes LXX verbatim to draw a dazzling contrast with v. 8 ('But unto the SON He saith, Thy throne, O GOD, is for ever and ever!'): angels are changeable servant-winds, whereas the Son is the unchanging Creator!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 8,

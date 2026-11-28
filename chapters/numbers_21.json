@@ -118,7 +118,19 @@
     {
       "verse": 16,
       "text": "And thence [they came to] the well; this [is] the well of which the Lord said to Moses, Gather the people, and I will give them water to drink.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Gather the people, and I will give them water to drink.",
+          "type": "second_temple",
+          "preview": "SECOND TEMPLE KEY TO 1 CORINTHIANS 10:4 ('THE ROCK THAT FOLLOWED THEM') → Pseudo-Philo [LAB 10:7], Targum Pseudo-Jonathan on Num 21:16-20, and Tosefta Sukkah 3:11 preserve the traveling Well/Rock tradition Paul applies directly to Christ!",
+          "hebrew": "אֱסֹף אֶת־הָעָם וְאֶתְּנָה לָהֶם מָיִם (“gather the people, and I will give them water”)",
+          "lxx_greek": "Συνάγαγε τὸν λαόν, καὶ δώσω αὐτοῖς ὕδωρ πιεῖν (“gather the people, and I will give them water to drink”)",
+          "nt_key": "1 Corinthians 10:4; John 4:14; 7:37-38",
+          "note": "Ever wondered why Paul writes in 1 Corinthians 10:4 that Israel 'drank of that spiritual Rock that FOLLOWED them: and that Rock was Christ,' when Exodus 17 and Numbers 20 describe two stationary rocks? Look right here at Numbers 21:16–20 (Beer, 'the Well')! Because the Hebrew text moves seamlessly from 'the well' to Mattanah, Nahaliel, and Bamoth, ancient Jewish exposition — preserved in Pseudo-Philo (Biblical Antiquities 10:7; 11:15), Targum Pseudo-Jonathan on Num 21:16–20, and Tosefta Sukkah 3:11 — taught that the miraculous water-giving rock ('Miriam's Well') rolled alongside Israel through the desert! Paul takes that famous first-century Jewish insight and reveals its true Christological reality: the living presence walking beside Israel and quenching their thirst was Messiah Himself!",
+          "confidence": "locked",
+          "anchor": "typology_clock"
+        }
+      ]
     },
     {
       "verse": 17,

@@ -145,7 +145,19 @@
     {
       "verse": 18,
       "text": "And if the righteous scarcely be saved, where shall the ungodly and the sinner appear?",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "And if the righteous scarcely be saved, where shall the ungodly and the sinner appear?",
+          "type": "lxx_bridge",
+          "preview": "100% VERBATIM LXX PROVERBS 11:31 QUOTE AGAINST HEBREW MT! → Hebrew MT says 'the righteous shall be RECOMPENSED in the earth'; Peter quotes every single word of Greek LXX 'if the righteous SCARCELY BE SAVED!'",
+          "hebrew": "הֵן צַדִּיק בָּאָרֶץ יְשֻׁלָּם אַף כִּי־רָשָׁע וְחוֹטֵא (“[MT Prov 11:31:] Behold, the righteous shall be repaid/recompensed on the earth — how much more the wicked and the sinner!”)",
+          "lxx_greek": "εἰ ὁ μὲν δίκαιος μόλις σῴζεται, ὁ ἀσεβὴς καὶ ἁμαρτωλὸς ποῦ φανεῖται; (“[LXX Prov 11:31 & 1 Pet 4:18 verbatim:] If the righteous is scarcely saved, where shall the ungodly and sinner appear?”)",
+          "nt_key": "Proverbs 11:31; Ezekiel 9:6; Luke 23:31; 1 Peter 4:17",
+          "note": "TEXTBOOK PROOF THAT THE APOSTLES USED THE SEPTUAGINT AS INSPIRED SCRIPTURE! Put Hebrew MT Proverbs 11:31 beside 1 Peter 4:18: Hebrew says 'the righteous is recompensed in the earth.' Yet Peter lifts the Greek Septuagint translation WORD-FOR-WORD — 'And if the righteous SCARCELY be saved (μόλις σῴζεται), where shall the ungodly and the sinner appear?' — turning Solomon's proverb into a sobering trumpet blast of fiery purification beginning at the house of God (v. 17; Ezek 9:6)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 19,

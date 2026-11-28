@@ -17,7 +17,7 @@ A zero-dependency, text-driven Bible study reader and lexical decoder comparing 
 
 ## Current Codex Footprint — 100.0% COMPLETE!
 - **1,190 / 1,190 Decoded Chapters** (**930 OT** in Brenton LXX, including 4-chapter Joel & Greek Esther Additions A–F · **260 NT** in KJV — **`100.0%` OF THE ENTIRE 66-BOOK BIBLE! · `66 / 66` Complete Books!**)
-- **4,551 High-Signal Highlights** (**9,102** translated MT/LXX/GNT language boxes)
+- **4,596 High-Signal Highlights** (**9,192** translated MT/LXX/GNT language boxes — including full 66-book Gold Nugget Pass 2 across LXX vs. MT, Dead Sea Scrolls & Second Temple quotes!)
 - **2,363 Inline LXX / GNT Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
 - **1,183 Curated Deep Exhibits** (archaeology, textual witnesses, Dead Sea Scrolls, Second Temple & Patristic bridges)
 - **1,958 / 1,958 Integrated Study Notes (`100.0%`!)** & **4-Color Personal Highlights** across the full 66-book canon

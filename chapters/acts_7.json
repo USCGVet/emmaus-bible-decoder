@@ -257,7 +257,19 @@
     {
       "verse": 43,
       "text": "Yea, ye took up the tabernacle of Moloch, and the star of your god Remphan, figures which ye made to worship them: and I will carry you away beyond Babylon.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "and the star of your god Remphan, figures which ye made to worship them: and I will carry you away beyond Babylon.",
+          "type": "lxx_bridge",
+          "preview": "DOUBLE TEXTUAL NUGGET: LXX 'REMPHAN' + STEPHEN'S PROPHETIC SHIFT TO 'BABYLON'! → Follows LXX Amos 5:26 [Saturn-god Kiyyun -> Raiphan/Remphan], then shifts Amos's 'beyond Damascus' to 'beyond BABYLON'!",
+          "hebrew": "סִכּוּת מַלְכְּכֶם וְכִיּוּן צַלְמֵיכֶם ... מֵהָלְאָה לְדַמָּשֶׂק (“[MT Amos 5:26-27:] Sikkuth your king and Kiyyun [Saturn] your images ... beyond Damascus”)",
+          "lxx_greek": "τὸ ἄστρον τοῦ θεοῦ ὑμῶν Ῥαιφάν ... ἐπέκεινα Δαμασκοῦ (“[LXX Amos 5:26-27:] the star of your god Raiphan ... beyond Damascus — shifted by Stephen to 'beyond Babylon'”)",
+          "nt_key": "Amos 5:25-27; 2 Kings 17:6; 25:11",
+          "note": "WATCH TWO FASCINATING TEXTUAL MOVES IN ONE SINGLE VERSE! First, Stephen quotes Greek LXX Amos 5:26 — where the Alexandrian translators rendered the Mesopotamian Saturn-star deity Kiyyun (כִּיּוּן) by its Egyptian/Coptic Saturn equivalent 'Raiphan/Remphan' (and Hebrew 'Sikkuth your king' as 'the tabernacle of Moloch'!). Second, Stephen intentionally swaps Amos's original destination ('beyond Damascus' — Assyria's 722 BC exile of the north) to 'beyond BABYLON' (586 BC exile of Judah!) — telling the Sanhedrin in Jerusalem that their own temple history stood under the identical prophetic indictment!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 44,
@@ -320,7 +332,19 @@
     {
       "verse": 53,
       "text": "Who have received the law by the disposition of angels, and have not kept it.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Who have received the law by the disposition of angels, and have not kept it.",
+          "type": "second_temple",
+          "preview": "LXX DEUTERONOMY 33:2 & JUBILEES 1:27-29 ('LAW ORDAINED BY ANGELS') → Exodus 19 never mentions angels at Sinai — yet Stephen, Paul [Gal 3:19], and Hebrews [2:2] all echo LXX Deut 33:2 and Book of Jubilees!",
+          "hebrew": "מִימִינוֹ אֵשְׁדָּת לָמוֹ (“[MT Deut 33:2:] at His right hand a fiery law for them”)",
+          "lxx_greek": "ἐκ δεξιῶν αὐτοῦ ἄγγελοι μετ᾽ αὐτοῦ (“[LXX Deut 33:2:] at His right hand ANGELS with Him — cf. Acts 7:53 εἰς διαταγὰς ἀγγέλων”)",
+          "nt_key": "Deuteronomy 33:2; Galatians 3:19; Hebrews 2:2; Psalm 68:17",
+          "note": "HAVE YOU EVER ASKED WHERE THE NEW TESTAMENT GOT THE IDEA THAT ANGELS DELIVERED THE LAW AT SINAI? Check Exodus 19–20 — angels aren't even mentioned! Yet Stephen (Acts 7:53), Paul (Gal 3:19), and Hebrews (Heb 2:2) ALL treat angelic mediation of Torah as universal knowledge! Why? Because Greek LXX Deuteronomy 33:2 reads 'at His right hand ANGELS with Him' (where Hebrew MT has the rare term אֵשְׁדָּת, 'fiery law'), AND Second Temple Jewish works like the Book of Jubilees (1:27–29, found in 15 copies at Qumran!) and Josephus (Ant. 15.5.3) celebrated Sinai as ordained through God's heavenly council of angels!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 54,

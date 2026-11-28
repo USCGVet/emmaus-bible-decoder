@@ -50,7 +50,19 @@
     {
       "verse": 7,
       "text": "Thou madest him a little lower than the angels; thou crownedst him with glory and honour, and didst set him over the works of thy hands:",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Thou madest him a little lower than the angels; thou crownedst him with glory and honour,",
+          "type": "lxx_bridge",
+          "preview": "DOUBLE LXX GOLD NUGGET IN PSALM 8:5! → LXX renders Hebrew Elohim as 'ANGELS' AND renders Hebrew me'at with Greek brachy ti — meaning BOTH 'a little [in rank]' AND 'FOR A LITTLE WHILE [Incarnation]!'",
+          "hebrew": "וַתְּחַסְּרֵהוּ מְּעַט מֵאֱלֹהִים (“[MT Ps 8:5:] yet You made him a little lower than Elohim [God/heavenly beings]”)",
+          "lxx_greek": "ἠλάττωσας αὐτὸν βραχύ τι παρ᾽ ἀγγέλους (“[LXX Ps 8:6 & Heb 2:7 verbatim:] You made him lower for a little while / a little bit than angels”)",
+          "nt_key": "Psalm 8:4-6; Philippians 2:6-11; Hebrews 2:9",
+          "note": "DOUBLE SEPTUAGINT BREAKTHROUGH! Look at TWO astonishing Greek pivots in Psalm 8:5 that make Hebrews 2:7–9 sing: [1] Hebrew MT reads 'a little lower than ELOHIM' (God/divine council), which the LXX renders 'than ANGELS' (παρ᾽ ἀγγέλους) — fitting Hebrews 1–2's entire comparison of Christ above angels! [2] Even better, Greek βραχύ τι (translating Hebrew מְעַט, 'a little') carries a temporal sense in Greek: 'FOR A LITTLE WHILE!' Thus Hebrews 2:9 unlocks the mystery of the Incarnation: the eternal Lord of angels was made lower than angels 'for a little while' so He could taste death for every human being — and now stands crowned with glory and honor forever!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 8,

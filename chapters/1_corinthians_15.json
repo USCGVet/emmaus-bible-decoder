@@ -207,7 +207,19 @@
     {
       "verse": 33,
       "text": "Be not deceived: evil communications corrupt good manners.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Be not deceived: evil communications corrupt good manners.",
+          "type": "second_temple",
+          "preview": "PAUL QUOTES CLASSICAL GREEK PLAYWRIGHT MENANDER ('THAIS') WORD-FOR-WORD! → Pure Greek iambic trimeter proverb cited right in the heart of Paul's resurrection chapter!",
+          "hebrew": "הוֹלֵךְ אֶת־חֲכָמִים יֶחְכָּם וְרֹעֶה כְסִילִים יֵרוֹעַ (“[Prov 13:20 biblical parallel:] he who walks with the wise grows wise, but a companion of fools suffers harm”)",
+          "lxx_greek": "Φθείρουσιν ἤθη χρηστὰ ὁμιλίαι κακαί (“[Menander, Thais fragment 218 verbatim:] Bad company/conversations corrupt good character/morals”)",
+          "nt_key": "Proverbs 13:20; Acts 17:28; Titus 1:12",
+          "note": "CLASSIC EXTRA-BIBLICAL QUOTATION! Right in the middle of Scripture's greatest resurrection defense, Paul drops a razor-sharp Greek iambic trimeter line from the famous Athenian comic dramatist Menander's play Thais (~300 BC, possibly earlier from Euripides): 'Evil company corrupts good morals!' Together with Epimenides (Acts 17:28; Titus 1:12) and Aratus (Acts 17:28), Paul demonstrates that ALL truth belongs to God — using a proverb every Corinthian already knew from the theater to warn them that hanging around resurrection-deniers will slowly rot their gospel faith and ethics!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 34,

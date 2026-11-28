@@ -101,7 +101,19 @@
     {
       "verse": 12,
       "text": "Not as Cain, who was of that wicked one, and slew his brother. And wherefore slew he him? Because his own works were evil, and his brother’s righteous.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Not as Cain, who was of that wicked one, and slew his brother. And wherefore slew he him? Because his own works were evil, and his brother’s righteous.",
+          "type": "second_temple",
+          "preview": "LXX GENESIS 4:8, ARAMAIC TARGUMS & WISDOM 10:3 ON CAIN'S MOTIVE! → Restores Cain's premeditated luring ['Let us go into the field'] & echoes Second Temple Jewish debate between righteous Abel and wicked Cain!",
+          "hebrew": "וַיֹּאמֶר קַיִן אֶל־הֶבֶל אָחִיו [נֵלְכָה הַשָּׂדֶה] (“[Gen 4:8 with LXX/SP/Targum restoration:] And Cain said to Abel his brother, Let us go out into the field”)",
+          "lxx_greek": "Διέλθωμεν εἰς τὸ πεδίον (“[LXX Gen 4:8:] Let us go out into the field — cf. Wisdom 10:3 'the unrighteous man withdrew from wisdom in his anger, and perished through his brother-murdering fury'”)",
+          "nt_key": "Genesis 4:4-8; Hebrews 11:4; Jude 11",
+          "note": "LOOK AT HOW SECOND TEMPLE WITNESSES ILLUMINATE JOHN'S INSIGHT INTO CAIN! Notice Genesis 4 never explicitly spells out 'his own works were evil, and his brother's righteous' — yet Greek LXX Genesis 4:7–8 ('did you not rightly divide?... Let us go out into the field'), Aramaic Targum Neofiti / Pseudo-Jonathan on Genesis 4:8 (recording Cain arguing with Abel that there is no righteous Judge and no world to come!), Wisdom of Solomon 10:3, and 1 Enoch 22:7 all highlight Cain's deep moral rebellion and premeditated malice against righteous Abel — confirming that worship is never detached from righteousness and brotherly love!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 13,

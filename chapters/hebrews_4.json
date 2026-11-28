@@ -41,7 +41,19 @@
     {
       "verse": 4,
       "text": "For he spake in a certain place of the seventh day on this wise, And God did rest the seventh day from all his works.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "And God did rest the seventh day from all his works.",
+          "type": "lxx_bridge",
+          "preview": "LXX / SAMARITAN PENTATEUCH GENESIS 2:2 ('FINISHED ON THE SIXTH DAY!') → Resolves MT's famous 'finished on the seventh day' tension and links LXX synetelesen directly to Jesus' Good Friday cry Tetelestai ('It is finished!')!",
+          "hebrew": "וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי ... וַיִּשְׁבֹּת בַּיּוֹם הַשְּׁבִיעִי (“[MT Gen 2:2:] and God finished on the seventh day ... and rested on the seventh day”)",
+          "lxx_greek": "καὶ συνετέλεσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ τὰ ἔργα αὐτοῦ ... καὶ κατέπαυσεν τῇ ἡμέρᾳ τῇ ἑβδόμῃ (“[LXX Gen 2:2, Samaritan Pentateuch & Syriac:] and God finished on the SIXTH day His works ... and rested on the seventh day”)",
+          "nt_key": "Genesis 2:2; John 19:30; Hebrews 4:9-10",
+          "note": "CLASSIC MT ⇄ LXX TEXTUAL GEM! Hebrews 4:4 quotes LXX Genesis 2:2 verbatim ('And God rested on the seventh day from all His works', κατέπαυσεν). Look at the first half of that very same verse: where Hebrew MT reads 'on the SEVENTH day God finished His work' (puzzling ancient rabbis who wondered how God worked on the Sabbath!), Greek LXX, the Samaritan Pentateuch, and the Syriac Peshitta ALL read 'on the SIXTH day God finished (συνετέλεσεν) His works, and rested on the seventh day!' That mirrors Calvary to the exact day: on Friday (the Sixth Day!) Jesus cried 'It is finished!' (Τετέλεσται, John 19:30), rested in the tomb on the Seventh-Day Sabbath, and opened eternal Sabbath rest for His people (Heb 4:9–10)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 5,

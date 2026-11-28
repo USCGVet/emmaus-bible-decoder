@@ -86,7 +86,19 @@
     {
       "verse": 9,
       "text": "When your fathers tempted me, proved me, and saw my works forty years.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "When your fathers tempted me, proved me, and saw my works forty years.",
+          "type": "lxx_bridge",
+          "preview": "DELIBERATE PUNCTUATION SHIFT ON PSALM 95:9-10! → MT & LXX attach 'forty years' to God's grief [v. 10]; Hebrews shifts the period so Israel 'SAW MY WORKS FORTY YEARS' — intensifying their willful unbelief!",
+          "hebrew": "רָאוּ פָעֳלִי אַרְבָּעִים שָׁנָה אָקוּט בְּדוֹר (“[MT Ps 95:9-10:] they saw My work. Forty years I loathed that generation”)",
+          "lxx_greek": "εἶδον τὰ ἔργα μου τεσσεράκοντα ἔτη· διὸ προσώχθισα τῇ γενεᾷ ταύτῃ (“[Heb 3:9-10 punctuation:] they saw My works forty years; THEREFORE I was grieved with this generation”)",
+          "nt_key": "Psalm 95:7-11; Hebrews 3:17; 4:1-9",
+          "note": "A MASTERCLASS IN APOSTOLIC EXPOSITION! Compare Psalm 95:9–10 with Hebrews 3:9–10: in both Hebrew MT and Brenton's LXX, 'forty years' opens verse 10 ('Forty years long was I grieved with that generation'). Here in vv. 9–10, the author of Hebrews intentionally shifts the stop and adds 'wherefore' (διό) — attaching 'forty years' to v. 9 ('they saw My works forty years; WHEREFORE I was grieved') — while STILL knowing the original sense (he quotes it back in v. 17: 'with whom was He grieved forty years?')! Why? To spotlight the sheer horror of unbelief in the face of forty uninterrupted years of miracles — AND to warn first-century Jewish believers standing nearly forty years after Calvary (AD 30 → AD 70!) not to harden their hearts!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 10,

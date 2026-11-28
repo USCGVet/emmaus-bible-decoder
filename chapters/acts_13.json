@@ -131,7 +131,19 @@
     {
       "verse": 22,
       "text": "And when he had removed him, he raised up unto them David to be their king; to whom also he gave testimony, and said, I have found David the son of Jesse, a man after mine own heart, which shall fulfil all my will.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "I have found David the son of Jesse, a man after mine own heart, which shall fulfil all my will.",
+          "type": "lxx_bridge",
+          "preview": "PAUL'S THREE-TEXT OT MOSAIC (PS 89:20 + 1 SAM 13:14 + ISA 44:28)! → This famous quote appears nowhere as a single OT verse — Paul masterfully stitches three passages together, transferring Cyrus's 'fulfill all My will' onto David & Messiah!",
+          "hebrew": "מָצָאתִי דָּוִד עַבְדִּי ... אִישׁ כִּלְבָבוֹ ... וְכָל־חֶפְצִי יַשְׁלִם (“[Ps 89:20 + 1 Sam 13:14 + Isa 44:28:] I have found David My servant ... a man after His heart ... who shall perform all My pleasure”)",
+          "lxx_greek": "Εὗρον Δαυὶδ τὸν τοῦ Ἰεσσαί, ἄνδρα κατὰ τὴν καρδίαν μου, ὃς ποιήσει πάντα τὰ θελήματά μου (“I have found David son of Jesse, a man after My heart, who shall do all My wills”)",
+          "nt_key": "Psalm 89:20; 1 Samuel 13:14; Isaiah 44:28; Hebrews 10:7",
+          "note": "STOP AND SPOT THE COMPOSITE GENIUS HERE! Try looking up 'I have found David the son of Jesse, a man after Mine own heart, who shall fulfill all My will' in any concordance — no single Old Testament verse contains all three clauses! Under the Spirit's guidance, Paul weaves a three-strand Jewish haraz ('stringing pearls') tapestry: [1] 'I have found David' from Psalm 89:20, [2] 'a man after Mine own heart' from 1 Samuel 13:14, and [3] 'who shall perform all My will' from Isaiah 44:28 (originally spoken of Persian shepherd Cyrus, now reclaimed for David and supremely fulfilled in Jesus, 'Lo, I come to do Thy will, O God,' Heb 10:7)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 23,

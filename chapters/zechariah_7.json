@@ -84,7 +84,19 @@
     {
       "verse": 10,
       "text": "and oppress not the widow, or the fatherless, or the stranger, or the poor; and let not one of you remember in his heart the injury of his brother.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "and oppress not the widow, or the fatherless, or the stranger, or the poor;",
+          "type": "second_temple",
+          "preview": "WEIGHTIER MATTERS OF TORAH (MATT 23:23 · JAS 1:27 · SIRACH 4:10) → Zechariah's fourfold mercy mandate against hollow fasting bridges Torah straight into Second Temple Wisdom and Jesus' and James's definition of pure religion!",
+          "hebrew": "וְאַלְמָנָה וְיָתוֹם גֵּר וְעָנִי אַל־תַּעֲשֹׁקוּ (“and widow and orphan, sojourner and poor, do not oppress”)",
+          "lxx_greek": "καὶ χήραν καὶ ὀρφανὸν καὶ προσήλυτον καὶ πένητα μὴ καταδυναστεύετε (“and widow and orphan and proselyte/sojourner and poor do not oppress”)",
+          "nt_key": "Matthew 23:23; James 1:27; Exodus 22:21-22",
+          "note": "Notice how Brenton's LXX translates Hebrew גֵּר ('resident alien/stranger') as προσήλυτον ('proselyte/convert') — reminding post-exilic Israel that justice protects the vulnerable outsider alongside the widow and orphan! Second Temple wisdom echoed this exact covenant core in Sirach (Ben Sira) 4:10 ('Be as a father unto the fatherless, and instead of a husband unto their mother: so shalt thou be as the son of the Most High'), Jesus drove it straight home against religious hypocrisy in Matthew 23:23 ('judgment, mercy, and faith'), and James crowned it as the very definition of 'pure religion and undefiled before God' (Jas 1:27).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
     },
     {
       "verse": 11,

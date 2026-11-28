@@ -71,7 +71,19 @@
     {
       "verse": 10,
       "text": "For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Cursed is every one that continueth not in all things which are written in the book of the law to do them.",
+          "type": "lxx_bridge",
+          "preview": "SMOKING-GUN LXX & SAMARITAN PENTATEUCH WORD 'ALL' IN DEUT 27:26! → Hebrew MT omits the word 'ALL' [kol]; Paul's entire argument rests on LXX & Samaritan Pentateuch 'ALL things [pasin] written in the book of the law'!",
+          "hebrew": "אָרוּר אֲשֶׁר לֹא־יָקִים אֶת־דִּבְרֵי הַתּוֹרָה־הַזֹּאת (“[MT Deut 27:26:] Cursed is he who does not confirm the words of this law — omitting 'all' [preserved in Samaritan Pentateuch בכל]”)",
+          "lxx_greek": "ἐπικατάρατος πᾶς ἄνθρωπος, ὃς οὐκ ἐμμένει ἐν πᾶσιν τοῖς λόγοις τοῦ νόμου τούτου (“[LXX Deut 27:26:] Cursed is every man who does not continue in ALL the words of this law”)",
+          "nt_key": "Deuteronomy 27:26; James 2:10; Galatians 3:13",
+          "note": "CRITICAL TEXTUAL GOLD NUGGET! Paul's entire proof that law-keeping cannot justify sinners depends on that single decisive word 'ALL' (πᾶσιν) — break even ONE link and the curse falls (cf. Jas 2:10)! Yet if you check Hebrew MT Deuteronomy 27:26, the word 'ALL' (כֹּל) isn't even there! Where did Paul get it? Straight from the Greek Septuagint AND the Samaritan Pentateuch (which both preserve 'ALL the words of this law', confirming an older pre-Masoretic Hebrew reading)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ]
     },
     {
       "verse": 11,

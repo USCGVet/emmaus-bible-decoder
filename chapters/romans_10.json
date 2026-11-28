@@ -56,7 +56,19 @@
     {
       "verse": 7,
       "text": "Or, Who shall descend into the deep? (that is, to bring up Christ again from the dead.)",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Or, Who shall descend into the deep? (that is, to bring up Christ again from the dead.)",
+          "type": "second_temple",
+          "preview": "ARAMAIC TARGUM NEOFITI KEY TO PAUL'S 'DESCEND INTO THE ABYSS' (DEUT 30:13)! → Hebrew MT says 'cross OVER the sea'; Palestinian Targum Neofiti on Deut 30:13 explicitly says 'like Jonah DESCENDING INTO THE DEPTHS OF THE SEA'!",
+          "hebrew": "מִי יַעֲבָר־לָנוּ אֶל־עֵבֶר הַיָּם (“[MT Deut 30:13:] Who will cross over to the other side of the sea for us?”)",
+          "lxx_greek": "Τίς καταβήσεται εἰς τὴν ἄβυσσον; (“Who shall descend into the abyss/deep? — echoing Targum Neofiti Deut 30:13 'descend into the depths of the Great Sea like Jonah'”)",
+          "nt_key": "Deuteronomy 30:12-14; Psalm 107:26; Matthew 12:40; 1 Peter 3:19",
+          "note": "JAW-DROPPING SECOND TEMPLE TARGUM DISCOVERY! Have you ever checked Deuteronomy 30:13 and wondered why Moses wrote 'Who will CROSS OVER THE SEA?' while Paul right here quotes 'Who shall DESCEND INTO THE ABYSS (τὴν ἄβυσσον)?' Look at Aramaic Targum Neofiti on Deuteronomy 30:13 (the ancient Palestinian synagogue paraphrase): 'Nor is the Law beyond the Great Sea, that you should say, O that we had one like JONAH THE PROPHET who would DESCEND INTO THE DEPTHS OF THE GREAT SEA and bring it up to us!' Paul drew straight from that living Jewish synagogue tradition linking Deut 30:13 to Jonah's three-day descent into the abyss — and unveiled its ultimate fulfillment in the risen Christ (Matt 12:40)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge"
+        }
+      ],
       "glosses": [
         {
           "phrase": "Who shall descend into the deep?",
