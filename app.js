@@ -456,33 +456,67 @@
     gen: 'Genesis', genesis: 'Genesis',
     ex: 'Exodus', exod: 'Exodus', exodus: 'Exodus',
     lev: 'Leviticus', leviticus: 'Leviticus',
-    deut: 'Deuteronomy', deuteronomy: 'Deuteronomy',
-    '1 kings': '1 Kings', '1 kgs': '1 Kings',
+    num: 'Numbers', numb: 'Numbers', numbers: 'Numbers',
+    deut: 'Deuteronomy', deu: 'Deuteronomy', deuteronomy: 'Deuteronomy',
+    josh: 'Joshua', joshua: 'Joshua',
+    judg: 'Judges', jdg: 'Judges', judges: 'Judges',
+    ruth: 'Ruth',
+    '1 sam': '1 Samuel', '1 sa': '1 Samuel', '1 samuel': '1 Samuel',
+    '2 sam': '2 Samuel', '2 sa': '2 Samuel', '2 samuel': '2 Samuel',
+    '1 kgs': '1 Kings', '1 ki': '1 Kings', '1 kings': '1 Kings',
+    '2 kgs': '2 Kings', '2 ki': '2 Kings', '2 kings': '2 Kings',
+    '1 chr': '1 Chronicles', '1 chron': '1 Chronicles', '1 chronicles': '1 Chronicles',
+    '2 chr': '2 Chronicles', '2 chron': '2 Chronicles', '2 chronicles': '2 Chronicles',
+    ezra: 'Ezra',
+    neh: 'Nehemiah', nehemiah: 'Nehemiah',
+    esth: 'Esther', est: 'Esther', esther: 'Esther',
     job: 'Job',
-    ps: 'Psalm', psa: 'Psalm', psalm: 'Psalm', psalms: 'Psalm',
+    ps: 'Psalm', pss: 'Psalm', psa: 'Psalm', psalm: 'Psalm', psalms: 'Psalm',
+    prov: 'Proverbs', pro: 'Proverbs', proverbs: 'Proverbs',
+    eccl: 'Ecclesiastes', ecc: 'Ecclesiastes', ecclesiastes: 'Ecclesiastes',
+    song: 'Song of Solomon', 'song of sol': 'Song of Solomon', 'song of songs': 'Song of Solomon', 'song of solomon': 'Song of Solomon', cant: 'Song of Solomon',
     isa: 'Isaiah', isaiah: 'Isaiah',
     jer: 'Jeremiah', jeremiah: 'Jeremiah',
-    ezek: 'Ezekiel', ezekiel: 'Ezekiel',
+    lam: 'Lamentations', lamentations: 'Lamentations',
+    ezek: 'Ezekiel', eze: 'Ezekiel', ezekiel: 'Ezekiel',
     dan: 'Daniel', daniel: 'Daniel',
     hos: 'Hosea', hosea: 'Hosea',
+    joel: 'Joel',
+    amos: 'Amos',
+    obad: 'Obadiah', obadiah: 'Obadiah',
+    jonah: 'Jonah', jon: 'Jonah',
     mic: 'Micah', micah: 'Micah',
-    matt: 'Matthew', matthew: 'Matthew',
-    mark: 'Mark',
-    luke: 'Luke',
-    john: 'John',
+    nah: 'Nahum', nahum: 'Nahum',
+    hab: 'Habakkuk', habakkuk: 'Habakkuk',
+    zeph: 'Zephaniah', zephaniah: 'Zephaniah',
+    hag: 'Haggai', haggai: 'Haggai',
+    zech: 'Zechariah', zec: 'Zechariah', zechariah: 'Zechariah',
+    mal: 'Malachi', malachi: 'Malachi',
+    matt: 'Matthew', mt: 'Matthew', matthew: 'Matthew',
+    mark: 'Mark', mk: 'Mark',
+    luke: 'Luke', lk: 'Luke',
+    john: 'John', jn: 'John',
     acts: 'Acts',
     rom: 'Romans', romans: 'Romans',
     '1 cor': '1 Corinthians', '1 corinthians': '1 Corinthians',
     '2 cor': '2 Corinthians', '2 corinthians': '2 Corinthians',
+    gal: 'Galatians', galatians: 'Galatians',
     eph: 'Ephesians', ephesians: 'Ephesians',
+    phil: 'Philippians', php: 'Philippians', philippians: 'Philippians',
     col: 'Colossians', colossians: 'Colossians',
-    '1 thess': '1 Thessalonians', '1 thessalonians': '1 Thessalonians',
-    '2 thess': '2 Thessalonians', '2 thessalonians': '2 Thessalonians',
+    '1 thess': '1 Thessalonians', '1 th': '1 Thessalonians', '1 thessalonians': '1 Thessalonians',
+    '2 thess': '2 Thessalonians', '2 th': '2 Thessalonians', '2 thessalonians': '2 Thessalonians',
+    '1 tim': '1 Timothy', '1 timothy': '1 Timothy',
     '2 tim': '2 Timothy', '2 timothy': '2 Timothy',
+    tit: 'Titus', titus: 'Titus',
+    phlm: 'Philemon', philem: 'Philemon', philemon: 'Philemon',
     heb: 'Hebrews', hebrews: 'Hebrews',
     jas: 'James', james: 'James',
-    '1 pet': '1 Peter', '1 peter': '1 Peter',
-    '2 pet': '2 Peter', '2 peter': '2 Peter',
+    '1 pet': '1 Peter', '1 pe': '1 Peter', '1 peter': '1 Peter',
+    '2 pet': '2 Peter', '2 pe': '2 Peter', '2 peter': '2 Peter',
+    '1 jn': '1 John', '1 john': '1 John',
+    '2 jn': '2 John', '2 john': '2 John',
+    '3 jn': '3 John', '3 john': '3 John',
     jude: 'Jude',
     rev: 'Revelation', revelation: 'Revelation',
     // Second Temple / Apocrypha historical witnesses
@@ -1037,6 +1071,9 @@
     glossHideTimer: null,
     activeTooltipUid: null,
     tooltipHideTimer: null,
+    activeVerseRefKey: null,
+    activeVerseRefTarget: null,
+    vrefHideTimer: null,
     decoderView: 'signals', // 'signals' | 'popups' | 'glosses'
     popupColorFilter: 'all', // 'all' | 'lxx_bridge' | 'legal_covenant' | 'second_temple' | 'typology_clock' | 'gloss'
     focusedGlossId: null,
@@ -1120,6 +1157,12 @@
     glossPopTip: $('#glossPopTip'),
     glossPopClose: $('#glossPopClose'),
     glossPopOpenPanel: $('#glossPopOpenPanel'),
+    vrefPopover: $('#verseRefPopover'),
+    vrefPopTitle: $('#vrefPopTitle'),
+    vrefPopBadge: $('#vrefPopBadge'),
+    vrefPopScroll: $('#vrefPopScroll'),
+    vrefPopClose: $('#vrefPopClose'),
+    vrefPopGoBtn: $('#vrefPopGoBtn'),
     themeToggleBtn: $('#themeToggleBtn'),
     themeIcon: $('#themeIcon'),
     themeLabel: $('#themeLabel'),
@@ -1161,11 +1204,122 @@
   }
 
   /** Safely render lightweight inline markdown (`code`, **bold**, *italic*) after HTML escaping */
+  const BOOK_META_BY_NAME = Object.fromEntries(ALL_BOOKS.map((b) => [b.book, b]));
+  const SINGLE_CHAPTER_BOOK_SET = new Set(ALL_BOOKS.filter((b) => b.chapters === 1).map((b) => b.book));
+
+  function buildInlineVerseRefRegex() {
+    const names = new Set([...Object.keys(BOOK_ALIASES), ...ALL_BOOKS.map((b) => b.book.toLowerCase())]);
+    const sorted = Array.from(names)
+      .filter((k) => k.length >= 2)
+      .sort((a, b) => b.length - a.length)
+      .map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+'));
+    // Match either:
+    //  (a) <Book> <chapter>:<vStart>[-–<vEnd>]  (e.g. Psalm 22:8, Wisdom 2:18-19, 1 Cor 15:35–53)
+    //  (b) <SingleChapterBook> <vStart>[-–<vEnd>] (e.g. Jude 14–15, Jude 9)
+    //  (c) Psalm 151:<vStart>[-–<vEnd>]
+    return new RegExp(
+      `\\b((?:${sorted.join('|')})\\.?)\\s+(\\d{1,3})(?::(\\d{1,3}))?(?:\\s*[\\-\\u2013\\u2014]\\s*(\\d{1,3}))?\\b`,
+      'gi'
+    );
+  }
+
+  const INLINE_VERSE_REF_REGEX = buildInlineVerseRefRegex();
+
+  function resolveInlineVerseMatch(rawBookStr, num1Str, num2Str, num3Str) {
+    const cleanBk = String(rawBookStr || '').trim().toLowerCase().replace(/\./g, '').replace(/\s+/g, ' ');
+    const n1 = parseInt(num1Str, 10);
+    const n2 = num2Str ? parseInt(num2Str, 10) : null;
+    const n3 = num3Str ? parseInt(num3Str, 10) : null;
+
+    // Special case: Psalm 151:v
+    if ((cleanBk === 'ps' || cleanBk === 'psa' || cleanBk === 'psalm' || cleanBk === 'psalms') && n1 === 151) {
+      const startV = n2 || 1;
+      const endV = n3 && n3 >= startV ? n3 : startV;
+      return {
+        canonicalBook: 'Psalm 151',
+        chapterId: 'psalm_151_1',
+        chapter: 1,
+        startVerse: startV,
+        endVerse: endV,
+        isST: true,
+        label: endV > startV ? `Psalm 151:${startV}–${endV}` : `Psalm 151:${startV}`
+      };
+    }
+
+    const canonicalBook = BOOK_ALIASES[cleanBk] || ALL_BOOKS.find((b) => b.book.toLowerCase() === cleanBk)?.book;
+    if (!canonicalBook) return null;
+    const meta = BOOK_META_BY_NAME[canonicalBook];
+    if (!meta) return null;
+
+    let chapter;
+    let startVerse;
+    let endVerse;
+    if (n2 != null) {
+      // Explicit Book ch:v[-vEnd]
+      chapter = n1;
+      startVerse = n2;
+      endVerse = n3 && n3 >= startVerse ? n3 : startVerse;
+    } else if (SINGLE_CHAPTER_BOOK_SET.has(canonicalBook)) {
+      // Single-chapter book like "Jude 14–15" or "Jude 9"
+      chapter = 1;
+      startVerse = n1;
+      endVerse = n3 && n3 >= startVerse ? n3 : startVerse;
+    } else {
+      // Avoid noisy false positives on plain chapter-only prose like "Wisdom 2" or "Romans 11" unless explicit ch:v
+      return null;
+    }
+
+    if (chapter < 1 || chapter > meta.chapters || startVerse < 1) return null;
+    const slug = canonicalBook.toLowerCase().replace(/\s+/g, '_');
+    const chapterId = `${slug}_${chapter}`;
+    const label =
+      endVerse > startVerse
+        ? `${canonicalBook} ${chapter}:${startVerse}–${endVerse}`
+        : `${canonicalBook} ${chapter}:${startVerse}`;
+    return {
+      canonicalBook,
+      chapterId,
+      chapter,
+      startVerse,
+      endVerse,
+      isST: meta.testament === 'ST',
+      label
+    };
+  }
+
+  function linkifyVerseRefsInHtml(html = '') {
+    if (!html) return '';
+    const parts = String(html).split(/(<[^>]+>)/g);
+    let insideAnchor = 0;
+    for (let i = 0; i < parts.length; i++) {
+      const part = parts[i];
+      if (!part) continue;
+      if (part.startsWith('<')) {
+        if (/^<a\b/i.test(part)) insideAnchor++;
+        else if (/^<\/a\b/i.test(part) && insideAnchor > 0) insideAnchor--;
+        continue;
+      }
+      if (insideAnchor > 0) continue;
+      parts[i] = part.replace(INLINE_VERSE_REF_REGEX, (fullMatch, bk, n1, n2, n3) => {
+        const resolved = resolveInlineVerseMatch(bk, n1, n2, n3);
+        if (!resolved) return fullMatch;
+        const cls = resolved.isST ? 'inline-verse-ref is-st-ref' : 'inline-verse-ref';
+        return `<a href="#${escapeHtml(resolved.chapterId)}:${resolved.startVerse}" class="${cls}" data-ref-chapter="${escapeHtml(
+          resolved.chapterId
+        )}" data-ref-start="${resolved.startVerse}" data-ref-end="${resolved.endVerse}" data-ref-label="${escapeHtml(
+          resolved.label
+        )}">${fullMatch}</a>`;
+      });
+    }
+    return parts.join('');
+  }
+
   function formatInlineMarkdown(str = '') {
-    return escapeHtml(str)
+    const mdHtml = escapeHtml(str)
       .replace(/`([^`]+)`/g, '<code>$1</code>')
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
+    return linkifyVerseRefsInHtml(mdHtml);
   }
 
   /** Split "כְּלֵי בֵּית־יְהוָה (kele beit-YHWH)" into RTL script + transliteration */
@@ -1233,16 +1387,24 @@
       };
     }
 
-    const m = clean.match(/^((?:[1-4]\s+)?[A-Za-z]+\.?(?:\s+[A-Za-z]+\.?){0,3})\s+(\d+)(?::(\d+))?/);
+    const m = clean.match(/^((?:[1-4]\s+)?[A-Za-z]+\.?(?:\s+[A-Za-z]+\.?){0,3})\s+(\d+)(?::(\d+))?(?:\s*[-\u2013\u2014]\s*(\d+))?/);
     if (!m) return null;
     const rawBook = m[1].trim().toLowerCase().replace(/\./g, '');
     const canonicalBook = BOOK_ALIASES[rawBook] || m[1].trim();
-    const chapter = parseInt(m[2], 10);
-    const verse = m[3] ? parseInt(m[3], 10) : 1;
+    const isSingleCh = SINGLE_CHAPTER_BOOK_SET.has(canonicalBook);
+    let chapter = parseInt(m[2], 10);
+    let verse = m[3] ? parseInt(m[3], 10) : 1;
+    let endVerse = m[4] ? parseInt(m[4], 10) : verse;
+    if (!m[3] && isSingleCh) {
+      chapter = 1;
+      verse = parseInt(m[2], 10);
+      endVerse = m[4] ? parseInt(m[4], 10) : verse;
+    }
+    if (endVerse < verse) endVerse = verse;
     const slug = canonicalBook.toLowerCase().replace(/\s+/g, '_');
     const chapterId = `${slug}_${chapter}`;
     const lookupKey = `${canonicalBook} ${chapter}:${verse}`;
-    return { canonicalBook, slug, chapter, verse, chapterId, lookupKey, raw: String(raw).trim() };
+    return { canonicalBook, slug, chapter, verse, endVerse, chapterId, lookupKey, raw: String(raw).trim() };
   }
 
   function hasChapterInCodex(chapterId) {
@@ -1675,10 +1837,11 @@
 
   function linkifyNoteText(rawText = '') {
     const escaped = escapeHtml(rawText);
-    return escaped.replace(
+    const withUrls = escaped.replace(
       /(https?:\/\/[^\s<>"']+)/g,
       (url) => `<a href="${url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent-gold);text-decoration:underline;text-underline-offset:2px;">${url}</a>`
     );
+    return linkifyVerseRefsInHtml(withUrls);
   }
 
   function saveNewLocalNote(verseNum, text) {
@@ -2214,6 +2377,7 @@
     state.focusedPopupUid = null;
     hideTooltip(true);
     hideGlossPopover(true);
+    hideVerseRefPopover(true);
     state.selectedUid = flat.length ? flat[0].uid : null;
 
     // Pick first matching clock for this chapter if any
@@ -2850,6 +3014,7 @@
     if (!sig) return;
     hideTooltip(true);
     hideGlossPopover(true);
+    hideVerseRefPopover(true);
     state.selectedUid = uid;
     state.activeTab = 'decoder';
     state.decoderView = 'popups';
@@ -2937,7 +3102,7 @@
             <span>2T · Second Temple Bridge</span>
             <span style="color:var(--accent-purple);">✦ Motif</span>
           </div>
-          <div class="pipe-2t-text">${escapeHtml(hl.second_temple_bridge)}</div>
+          <div class="pipe-2t-text">${formatInlineMarkdown(hl.second_temple_bridge)}</div>
         </div>
       `
       : '';
@@ -3503,8 +3668,9 @@
 
   function renderExhibitContent(ex) {
     if (!ex) return '';
+    const exType = ex.type || ex.kind;
 
-    if (ex.type === 'table') {
+    if (exType === 'table') {
       const cols = ex.columns || [];
       const rows = ex.rows || [];
       return `
@@ -3515,7 +3681,7 @@
             </thead>
             <tbody>
               ${rows
-                .map((r) => `<tr>${r.map((cell) => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`)
+                .map((r) => `<tr>${r.map((cell) => `<td>${formatInlineMarkdown(cell)}</td>`).join('')}</tr>`)
                 .join('')}
             </tbody>
           </table>
@@ -3523,7 +3689,7 @@
       `;
     }
 
-    if (ex.type === 'timeline') {
+    if (exType === 'timeline') {
       const steps = ex.steps || [];
       return `
         <div class="exhibit-timeline">
@@ -3532,11 +3698,11 @@
               (st) => `
               <div class="tl-step">
                 <div class="tl-step-head">
-                  <span class="tl-marker">${escapeHtml(st.marker || '')}</span>
+                  <span class="tl-marker">${escapeHtml(st.marker || st.phase || '')}</span>
                   ${st.verse ? `<button class="chiasm-verse-btn" data-jump-verse="${escapeHtml(st.verse)}">v.${escapeHtml(st.verse)}</button>` : ''}
                 </div>
                 <div class="tl-title">${escapeHtml(st.title || '')}</div>
-                <div class="tl-detail">${escapeHtml(st.detail || '')}</div>
+                <div class="tl-detail">${formatInlineMarkdown(st.detail || '')}</div>
               </div>
             `
             )
@@ -3545,24 +3711,24 @@
       `;
     }
 
-    if (ex.type === 'diagram') {
+    if (exType === 'diagram') {
       return `
         <div class="exhibit-diagram-frame">${sanitizeSvg(ex.svg || '')}</div>
-        ${ex.caption ? `<p class="exhibit-caption">${escapeHtml(ex.caption)}</p>` : ''}
+        ${ex.caption ? `<p class="exhibit-caption">${formatInlineMarkdown(ex.caption)}</p>` : ''}
       `;
     }
 
-    if (ex.type === 'image') {
+    if (exType === 'image') {
       return `
         <figure class="exhibit-image-frame">
           <img src="${escapeHtml(ex.src || '')}" alt="${escapeHtml(ex.alt || ex.title || 'Study illustration')}" data-open-exhibit="${escapeHtml(ex.id)}" />
-          ${ex.caption ? `<figcaption class="exhibit-caption">${escapeHtml(ex.caption)}</figcaption>` : ''}
+          ${ex.caption ? `<figcaption class="exhibit-caption">${formatInlineMarkdown(ex.caption)}</figcaption>` : ''}
           ${ex.credit ? `<div class="exhibit-credit">${escapeHtml(ex.credit)}</div>` : ''}
         </figure>
       `;
     }
 
-    if (ex.type === 'chiasm') {
+    if (exType === 'chiasm') {
       const levels = ex.levels || [];
       return `
         <div class="exhibit-chiasm">
@@ -3572,7 +3738,7 @@
               return `
                 <div class="chiasm-row ${lv.hinge ? 'is-hinge' : ''}" style="margin-left:${indentPx}px;">
                   <span class="chiasm-code">${escapeHtml(lv.code || '')}</span>
-                  <span class="chiasm-text">${escapeHtml(lv.text || '')}</span>
+                  <span class="chiasm-text">${formatInlineMarkdown(lv.text || '')}</span>
                   ${lv.verse ? `<button class="chiasm-verse-btn" data-jump-verse="${escapeHtml(lv.verse)}">v.${escapeHtml(lv.verse)}</button>` : ''}
                 </div>
               `;
@@ -4040,6 +4206,179 @@
   }
 
   /* ------------------------------------------------------------------------
+     9b. FLOATING VERSE REFERENCE SUB-POPUP (Live Scripture Preview + Jump)
+     ------------------------------------------------------------------------ */
+  const vrefFetchPromises = {};
+
+  async function fetchChapterDataForPreview(chapterId) {
+    if (!chapterId) return null;
+    if (state.cache[chapterId]) return state.cache[chapterId];
+    if (EMBEDDED_CHAPTERS[chapterId]) {
+      state.cache[chapterId] = EMBEDDED_CHAPTERS[chapterId];
+      return state.cache[chapterId];
+    }
+    if (vrefFetchPromises[chapterId]) return vrefFetchPromises[chapterId];
+
+    const entry = getManifestById(chapterId);
+    const fileUrl = entry?.file || `chapters/${chapterId}.json`;
+    vrefFetchPromises[chapterId] = fetch(fileUrl)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data) state.cache[chapterId] = data;
+        return data;
+      })
+      .catch(() => null)
+      .finally(() => {
+        delete vrefFetchPromises[chapterId];
+      });
+    return vrefFetchPromises[chapterId];
+  }
+
+  function positionVerseRefPopover(anchorEl) {
+    if (!dom.vrefPopover || !anchorEl) return;
+    const rect = anchorEl.getBoundingClientRect();
+    const popRect = dom.vrefPopover.getBoundingClientRect();
+    const minTop = Math.max(64, (document.querySelector('.topbar')?.offsetHeight || 58) + 8);
+    const maxTop = Math.max(minTop, window.innerHeight - popRect.height - 12);
+
+    let left = rect.left + rect.width / 2 - popRect.width / 2;
+    left = Math.max(12, Math.min(left, window.innerWidth - popRect.width - 12));
+
+    let top = rect.bottom + 8;
+    if (top + popRect.height > window.innerHeight - 12) {
+      const above = rect.top - popRect.height - 8;
+      if (above >= minTop) top = above;
+    }
+    top = Math.max(minTop, Math.min(top, maxTop));
+
+    dom.vrefPopover.style.left = `${left}px`;
+    dom.vrefPopover.style.top = `${top}px`;
+  }
+
+  function renderVerseRefPopoverBody(data, startVerse, endVerse) {
+    if (!data || !Array.isArray(data.verses)) {
+      return '<p class="vref-pop-line" style="color:#aba496;">Verse preview unavailable offline — click to open chapter.</p>';
+    }
+    const maxRange = Math.min(endVerse, startVerse + 7);
+    const matched = data.verses.filter((v) => v.verse >= startVerse && v.verse <= maxRange);
+    if (!matched.length) {
+      const fallback = data.verses.find((v) => v.verse >= startVerse) || data.verses[0];
+      if (!fallback) {
+        return '<p class="vref-pop-line" style="color:#aba496;">Click to open chapter.</p>';
+      }
+      return `<p class="vref-pop-line"><span class="vref-pop-vnum">${fallback.verse}</span>${escapeHtml(fallback.text)}</p>`;
+    }
+    const lines = matched
+      .map(
+        (v) =>
+          `<p class="vref-pop-line"><span class="vref-pop-vnum">${v.verse}</span>${escapeHtml(v.text)}</p>`
+      )
+      .join('');
+    const remaining = Math.max(0, endVerse - maxRange);
+    const moreHtml = remaining
+      ? `<p class="vref-pop-more">+${remaining} more verse${remaining > 1 ? 's' : ''} in range — click to open full chapter</p>`
+      : '';
+    return lines + moreHtml;
+  }
+
+  async function showVerseRefPopover(anchorEl, { chapterId, startVerse = 1, endVerse = 1, label = '' }) {
+    if (!dom.vrefPopover || !chapterId) return;
+    if (state.vrefHideTimer) {
+      clearTimeout(state.vrefHideTimer);
+      state.vrefHideTimer = null;
+    }
+    // Keep parent floating popup open while inspecting a sub-popup link inside it
+    if (state.tooltipHideTimer) {
+      clearTimeout(state.tooltipHideTimer);
+      state.tooltipHideTimer = null;
+    }
+    if (state.glossHideTimer) {
+      clearTimeout(state.glossHideTimer);
+      state.glossHideTimer = null;
+    }
+
+    const vStart = Math.max(1, Number(startVerse) || 1);
+    const vEnd = Math.max(vStart, Number(endVerse) || vStart);
+    const refKey = `${chapterId}:${vStart}-${vEnd}`;
+    const alreadySame = state.activeVerseRefKey === refKey && dom.vrefPopover.classList.contains('visible');
+
+    state.activeVerseRefKey = refKey;
+    state.activeVerseRefTarget = { chapterId, verseNum: vStart, label };
+
+    const entry = getManifestById(chapterId);
+    const isST = entry?.testament === 'ST';
+    const displayLabel = label || (entry ? `${entry.label}:${vStart}${vEnd > vStart ? `–${vEnd}` : ''}` : chapterId);
+
+    dom.vrefPopover.classList.toggle('is-st', isST);
+    dom.vrefPopTitle.textContent = displayLabel;
+    dom.vrefPopBadge.textContent = entry
+      ? isST
+        ? `✦ ${entry.lxxLabel || '2T Witness'}`
+        : entry.testament === 'NT'
+        ? 'KJV · GNT'
+        : entry.lxxDiff
+        ? `MT ${entry.chapter} ⇄ ${entry.lxxLabel}`
+        : `Brenton ${entry.lxxLabel || 'LXX'}`
+      : 'Codex';
+    if (dom.vrefPopGoBtn) {
+      dom.vrefPopGoBtn.textContent = `Open ${displayLabel} →`;
+    }
+
+    const cached = state.cache[chapterId] || EMBEDDED_CHAPTERS[chapterId];
+    if (cached) {
+      dom.vrefPopScroll.innerHTML = renderVerseRefPopoverBody(cached, vStart, vEnd);
+    } else {
+      dom.vrefPopScroll.innerHTML = '<p class="vref-pop-line" style="color:#aba496;">Loading verse…</p>';
+    }
+
+    if (!alreadySame) dom.vrefPopScroll.scrollTop = 0;
+    dom.vrefPopover.classList.add('visible');
+    dom.vrefPopover.setAttribute('aria-hidden', 'false');
+    if (!alreadySame) positionVerseRefPopover(anchorEl);
+
+    if (!cached) {
+      const fetched = await fetchChapterDataForPreview(chapterId);
+      if (state.activeVerseRefKey !== refKey) return;
+      dom.vrefPopScroll.innerHTML = renderVerseRefPopoverBody(fetched, vStart, vEnd);
+      positionVerseRefPopover(anchorEl);
+    }
+  }
+
+  function scheduleHideVerseRefPopover() {
+    if (state.vrefHideTimer) clearTimeout(state.vrefHideTimer);
+    state.vrefHideTimer = setTimeout(() => {
+      hideVerseRefPopover(true);
+    }, 200);
+  }
+
+  function hideVerseRefPopover(force = true) {
+    if (state.vrefHideTimer) {
+      clearTimeout(state.vrefHideTimer);
+      state.vrefHideTimer = null;
+    }
+    state.activeVerseRefKey = null;
+    state.activeVerseRefTarget = null;
+    if (dom.vrefPopover) {
+      dom.vrefPopover.classList.remove('visible');
+      dom.vrefPopover.setAttribute('aria-hidden', 'true');
+    }
+  }
+
+  function jumpToVerseRefBookmark(chapterId, verseNum) {
+    if (!chapterId) return;
+    hideVerseRefPopover(true);
+    hideTooltip(true);
+    hideGlossPopover(true);
+    closeModal(dom.exhibitLightbox);
+    if (isDrawerOverlayMode() && state.drawerOpen) closeInspectorDrawer();
+    navigateToVerseBookmark({
+      chapterId,
+      verseNum: Number(verseNum) || 1,
+      pushHistory: true
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      10. CUSTOM JSON IMPORT (Validates & Loads any lens.md Chapter JSON)
      ------------------------------------------------------------------------ */
   function openModal(el) {
@@ -4363,7 +4702,8 @@
       }
     });
 
-    dom.tooltip.addEventListener('mouseleave', () => {
+    dom.tooltip.addEventListener('mouseleave', (e) => {
+      if (e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('#verseRefPopover')) return;
       scheduleHideTooltip();
     });
 
@@ -4406,7 +4746,8 @@
       }
     });
 
-    dom.glossPopover.addEventListener('mouseleave', () => {
+    dom.glossPopover.addEventListener('mouseleave', (e) => {
+      if (e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('#verseRefPopover')) return;
       scheduleHideGlossPopover();
     });
 
@@ -4424,6 +4765,108 @@
         e.stopPropagation();
         const gid = state.pinnedGlossId || state.activeGlossId;
         if (gid) openGlossInSidePanel(gid);
+      });
+    }
+
+    // Floating Verse Reference Sub-Popup (inline verse links + Stage 03 .nt-chip hover previews)
+    document.addEventListener('mouseover', (e) => {
+      const inlineRef = e.target.closest('.inline-verse-ref');
+      if (inlineRef) {
+        showVerseRefPopover(inlineRef, {
+          chapterId: inlineRef.dataset.refChapter,
+          startVerse: parseInt(inlineRef.dataset.refStart, 10) || 1,
+          endVerse: parseInt(inlineRef.dataset.refEnd, 10) || 1,
+          label: inlineRef.dataset.refLabel || inlineRef.textContent.trim()
+        });
+        return;
+      }
+      const chipRef = e.target.closest('.nt-chip[data-ref-jump]');
+      if (chipRef) {
+        const parsed = parseVerseReference(chipRef.dataset.refJump);
+        if (parsed && hasChapterInCodex(parsed.chapterId)) {
+          const vEnd = parsed.endVerse || parsed.verse;
+          const lbl =
+            vEnd > parsed.verse
+              ? `${parsed.canonicalBook} ${parsed.chapter}:${parsed.verse}–${vEnd}`
+              : `${parsed.canonicalBook} ${parsed.chapter}:${parsed.verse}`;
+          showVerseRefPopover(chipRef, {
+            chapterId: parsed.chapterId,
+            startVerse: parsed.verse,
+            endVerse: vEnd,
+            label: lbl
+          });
+        }
+      }
+    });
+
+    document.addEventListener('mouseout', (e) => {
+      const refLeaving = e.target.closest('.inline-verse-ref, .nt-chip[data-ref-jump]');
+      if (!refLeaving) return;
+      const nextEl = e.relatedTarget;
+      if (!nextEl || !nextEl.closest || (!nextEl.closest('#verseRefPopover') && !nextEl.closest('.inline-verse-ref') && !nextEl.closest('.nt-chip[data-ref-jump]'))) {
+        scheduleHideVerseRefPopover();
+      }
+    });
+
+    document.addEventListener(
+      'click',
+      (e) => {
+        const inlineRef = e.target.closest('.inline-verse-ref');
+        if (!inlineRef) return;
+        e.preventDefault();
+        e.stopPropagation();
+        jumpToVerseRefBookmark(
+          inlineRef.dataset.refChapter,
+          parseInt(inlineRef.dataset.refStart, 10) || 1
+        );
+      },
+      true
+    );
+
+    if (dom.vrefPopover) {
+      dom.vrefPopover.addEventListener('mouseenter', () => {
+        if (state.vrefHideTimer) {
+          clearTimeout(state.vrefHideTimer);
+          state.vrefHideTimer = null;
+        }
+        if (state.tooltipHideTimer) {
+          clearTimeout(state.tooltipHideTimer);
+          state.tooltipHideTimer = null;
+        }
+        if (state.glossHideTimer) {
+          clearTimeout(state.glossHideTimer);
+          state.glossHideTimer = null;
+        }
+      });
+
+      dom.vrefPopover.addEventListener('mouseleave', (e) => {
+        scheduleHideVerseRefPopover();
+        const nextEl = e.relatedTarget;
+        if (!nextEl || !nextEl.closest || !nextEl.closest('#microTooltip')) {
+          if (state.activeTooltipUid) scheduleHideTooltip();
+        }
+        if (!nextEl || !nextEl.closest || !nextEl.closest('#glossPopover')) {
+          if (state.activeGlossId && !state.pinnedGlossId) scheduleHideGlossPopover();
+        }
+      });
+
+      dom.vrefPopover.addEventListener('click', (e) => {
+        e.stopPropagation();
+      });
+    }
+
+    if (dom.vrefPopClose) {
+      dom.vrefPopClose.addEventListener('click', (e) => {
+        e.stopPropagation();
+        hideVerseRefPopover(true);
+      });
+    }
+
+    if (dom.vrefPopGoBtn) {
+      dom.vrefPopGoBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const t = state.activeVerseRefTarget;
+        if (t && t.chapterId) jumpToVerseRefBookmark(t.chapterId, t.verseNum);
       });
     }
 
@@ -4809,6 +5252,7 @@
       }
       if (state.pinnedGlossId) hideGlossPopover(true);
       if (state.activeTooltipUid) hideTooltip(true);
+      if (state.activeVerseRefKey) hideVerseRefPopover(true);
     });
 
     // Modals: About (Joseph Christian Charter) & Shortcuts
@@ -4924,6 +5368,7 @@
         dom.bookmarksPopover.hidden = true;
         hideTooltip();
         hideGlossPopover(true);
+        hideVerseRefPopover(true);
       } else if (e.key === 'Backspace' && state.trailIndex > 0) {
         e.preventDefault();
         goBackInTrail();
