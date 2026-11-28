@@ -1035,9 +1035,12 @@
     activeGlossId: null,
     pinnedGlossId: null,
     glossHideTimer: null,
+    activeTooltipUid: null,
+    tooltipHideTimer: null,
     decoderView: 'signals', // 'signals' | 'popups' | 'glosses'
     popupColorFilter: 'all', // 'all' | 'lxx_bridge' | 'legal_covenant' | 'second_temple' | 'typology_clock' | 'gloss'
     focusedGlossId: null,
+    focusedPopupUid: null,
     theme: localStorage.getItem('emmaus_theme') || 'vigil',
     textScale: parseFloat(localStorage.getItem('emmaus_scale')) || 1.0
   };
@@ -1101,7 +1104,13 @@
     tooltip: $('#microTooltip'),
     tooltipType: $('#tooltipType'),
     tooltipConf: $('#tooltipConf'),
+    tooltipScroll: $('#tooltipScroll'),
+    tooltipPhrase: $('#tooltipPhrase'),
     tooltipBody: $('#tooltipBody'),
+    tooltipNote: $('#tooltipNote'),
+    tooltipCloseBtn: $('#tooltipCloseBtn'),
+    tooltipAllPopupsBtn: $('#tooltipAllPopupsBtn'),
+    tooltipFullCardBtn: $('#tooltipFullCardBtn'),
     glossPopover: $('#glossPopover'),
     glossPopNum: $('#glossPopNum'),
     glossPopTag: $('#glossPopTag'),
@@ -2202,6 +2211,8 @@
     state.decoderView = 'signals';
     state.popupColorFilter = 'all';
     state.focusedGlossId = null;
+    state.focusedPopupUid = null;
+    hideTooltip(true);
     hideGlossPopover(true);
     state.selectedUid = flat.length ? flat[0].uid : null;
 
@@ -2786,18 +2797,24 @@
         const hl = sig.hl;
         const cat = CATEGORY_META[hl.type] || CATEGORY_META.lxx_bridge;
         const isSel = state.selectedUid === sig.uid;
-        const fullText = hl.preview || hl.note || '';
+        const isFocused = state.focusedPopupUid === sig.uid;
+        const previewTxt = String(hl.preview || '').trim();
+        const noteTxt = String(hl.note || '').trim();
+        const showBoth = Boolean(previewTxt && noteTxt && noteTxt !== previewTxt);
+        const bodyHtml = showBoth
+          ? `<p class="popup-panel-lead">${formatInlineMarkdown(previewTxt)}</p><p class="popup-panel-note">${formatInlineMarkdown(noteTxt)}</p>`
+          : `<p class="gloss-panel-body">${formatInlineMarkdown(noteTxt || previewTxt)}</p>`;
         return `
-          <article class="popup-panel-card type-${escapeHtml(hl.type)} ${isSel ? 'is-selected' : ''}" data-select-signal="${escapeHtml(sig.uid)}">
+          <article class="popup-panel-card type-${escapeHtml(hl.type)} ${isSel ? 'is-selected' : ''} ${isFocused ? 'is-focused' : ''}" data-popup-signal-id="${escapeHtml(sig.uid)}" data-select-signal="${escapeHtml(sig.uid)}">
             <div class="gloss-panel-head">
               <span class="type-badge type-${escapeHtml(hl.type)}" style="padding:2px 8px;font-size:9.5px;">
                 <span class="badge-glyph">${cat.glyph}</span>
                 <span>${escapeHtml(cat.label)}</span>
               </span>
-              <span class="signal-verse-tag">v.${sig.verseNum} · Open Card →</span>
+              <span class="signal-verse-tag">v.${sig.verseNum} · Full Card →</span>
             </div>
             <h3 class="gloss-panel-phrase">“${escapeHtml(hl.phrase)}”</h3>
-            <p class="gloss-panel-body">${formatInlineMarkdown(fullText)}</p>
+            ${bodyHtml}
           </article>
         `;
       })
@@ -2828,17 +2845,39 @@
     `;
   }
 
+  function openPopupInSidePanel(uid) {
+    const sig = getSignalByUid(uid);
+    if (!sig) return;
+    hideTooltip(true);
+    hideGlossPopover(true);
+    state.selectedUid = uid;
+    state.activeTab = 'decoder';
+    state.decoderView = 'popups';
+    state.popupColorFilter = 'all';
+    state.focusedPopupUid = uid;
+    state.focusedGlossId = null;
+    openInspectorDrawer({ tab: 'decoder' });
+    requestAnimationFrame(() => {
+      const card = dom.inspectorBody.querySelector(`[data-popup-signal-id="${uid}"]`);
+      if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  }
+
   function openGlossInSidePanel(gid) {
     const entry = state.glossMap[gid];
     if (!entry) return;
     hideGlossPopover(true);
+    hideTooltip(true);
     state.activeTab = 'decoder';
-    state.decoderView = 'glosses';
+    state.decoderView = 'popups';
+    state.popupColorFilter = 'all';
     state.focusedGlossId = gid;
-    renderInspector();
+    state.focusedPopupUid = null;
     openInspectorDrawer({ tab: 'decoder' });
-    const card = dom.inspectorBody.querySelector(`[data-gloss-panel-id="${gid}"]`);
-    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    requestAnimationFrame(() => {
+      const card = dom.inspectorBody.querySelector(`[data-gloss-panel-id="${gid}"]`);
+      if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
   }
 
   function renderDecoderTab() {
@@ -3837,6 +3876,16 @@
     const sig = getSignalByUid(uid);
     if (!sig) return;
 
+    if (state.tooltipHideTimer) {
+      clearTimeout(state.tooltipHideTimer);
+      state.tooltipHideTimer = null;
+    }
+    hideGlossPopover(false);
+
+    // Avoid jarring reposition when cursor moves across child nodes of the same open highlight
+    const alreadyOpenSame = state.activeTooltipUid === uid && dom.tooltip.classList.contains('visible');
+    state.activeTooltipUid = uid;
+
     const cat = CATEGORY_META[sig.hl.type] || CATEGORY_META.lxx_bridge;
     const conf = CONFIDENCE_META[sig.hl.confidence || 'high'] || CONFIDENCE_META.high;
 
@@ -3844,19 +3893,32 @@
     dom.tooltip.classList.add(`type-${sig.hl.type}`);
 
     dom.tooltipType.innerHTML = `<span style="color:${cat.colorVar};">${cat.glyph}</span> <span style="color:${cat.colorVar};">${escapeHtml(cat.label)}</span>`;
-    dom.tooltipConf.textContent = conf.label;
+    dom.tooltipConf.textContent = `v.${sig.verseNum} · ${conf.label}`;
 
-    const rawBody = String(sig.hl.preview || sig.hl.note || '')
-      .replace(/\*\*([^*]+)\*\*/g, '$1')
-      .replace(/`([^`]+)`/g, '$1')
-      .replace(/\s+/g, ' ')
-      .trim();
-    const compactBody =
-      rawBody.length > 165 ? `${rawBody.slice(0, 162).replace(/\s+\S*$/, '')}…` : rawBody;
-    dom.tooltipBody.textContent = compactBody;
+    if (dom.tooltipPhrase) {
+      dom.tooltipPhrase.textContent = `“${sig.hl.phrase || ''}”`;
+      dom.tooltipPhrase.hidden = !sig.hl.phrase;
+    }
+
+    const previewTxt = String(sig.hl.preview || '').trim();
+    const noteTxt = String(sig.hl.note || '').trim();
+    const primaryTxt = previewTxt || noteTxt;
+    dom.tooltipBody.innerHTML = formatInlineMarkdown(primaryTxt);
+
+    if (dom.tooltipNote) {
+      const hasExtraNote = Boolean(noteTxt && noteTxt !== previewTxt);
+      dom.tooltipNote.hidden = !hasExtraNote;
+      dom.tooltipNote.innerHTML = hasExtraNote ? formatInlineMarkdown(noteTxt) : '';
+    }
+
+    if (!alreadyOpenSame && dom.tooltipScroll) {
+      dom.tooltipScroll.scrollTop = 0;
+    }
 
     dom.tooltip.classList.add('visible');
     dom.tooltip.setAttribute('aria-hidden', 'false');
+
+    if (alreadyOpenSame) return;
 
     const rect = targetEl.getBoundingClientRect();
     const tipRect = dom.tooltip.getBoundingClientRect();
@@ -3864,21 +3926,33 @@
     const maxTop = Math.max(minTop, window.innerHeight - tipRect.height - 12);
 
     const anchorX = evt && typeof evt.clientX === 'number' ? evt.clientX : rect.left + rect.width / 2;
-    const anchorTopY = evt && typeof evt.clientY === 'number' ? evt.clientY - 14 : rect.top;
-    const anchorBotY = evt && typeof evt.clientY === 'number' ? evt.clientY + 18 : rect.bottom;
+    const anchorTopY = evt && typeof evt.clientY === 'number' ? evt.clientY - 10 : rect.top;
+    const anchorBotY = evt && typeof evt.clientY === 'number' ? evt.clientY + 14 : rect.bottom;
 
     let left = anchorX - tipRect.width / 2;
     left = Math.max(12, Math.min(left, window.innerWidth - tipRect.width - 12));
 
-    let top = anchorTopY - tipRect.height - 10;
-    if (top < minTop) top = anchorBotY + 10;
+    let top = anchorTopY - tipRect.height - 6;
+    if (top < minTop) top = anchorBotY + 6;
     top = Math.max(minTop, Math.min(top, maxTop));
 
     dom.tooltip.style.left = `${left}px`;
     dom.tooltip.style.top = `${top}px`;
   }
 
-  function hideTooltip() {
+  function scheduleHideTooltip() {
+    if (state.tooltipHideTimer) clearTimeout(state.tooltipHideTimer);
+    state.tooltipHideTimer = setTimeout(() => {
+      hideTooltip(true);
+    }, 220);
+  }
+
+  function hideTooltip(force = true) {
+    if (state.tooltipHideTimer) {
+      clearTimeout(state.tooltipHideTimer);
+      state.tooltipHideTimer = null;
+    }
+    state.activeTooltipUid = null;
     dom.tooltip.classList.remove('visible');
     dom.tooltip.setAttribute('aria-hidden', 'true');
   }
@@ -4273,8 +4347,57 @@
         }
         return;
       }
-      if (e.target.closest('.hl')) hideTooltip();
+      const hlLeaving = e.target.closest('.hl');
+      if (hlLeaving) {
+        const nextEl = e.relatedTarget;
+        if (!nextEl || (!nextEl.closest('.hl') && !nextEl.closest('#microTooltip'))) {
+          scheduleHideTooltip();
+        }
+      }
     });
+
+    dom.tooltip.addEventListener('mouseenter', () => {
+      if (state.tooltipHideTimer) {
+        clearTimeout(state.tooltipHideTimer);
+        state.tooltipHideTimer = null;
+      }
+    });
+
+    dom.tooltip.addEventListener('mouseleave', () => {
+      scheduleHideTooltip();
+    });
+
+    dom.tooltip.addEventListener('click', (e) => {
+      e.stopPropagation();
+    });
+
+    if (dom.tooltipCloseBtn) {
+      dom.tooltipCloseBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        hideTooltip(true);
+      });
+    }
+
+    if (dom.tooltipAllPopupsBtn) {
+      dom.tooltipAllPopupsBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const uid = state.activeTooltipUid;
+        if (uid) openPopupInSidePanel(uid);
+      });
+    }
+
+    if (dom.tooltipFullCardBtn) {
+      dom.tooltipFullCardBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const uid = state.activeTooltipUid;
+        if (!uid) return;
+        hideTooltip(true);
+        hideGlossPopover(true);
+        selectSignal(uid, { scrollIntoView: false, switchToDecoder: true });
+        openInspectorDrawer({ tab: 'decoder' });
+        dom.inspectorBody.scrollTop = 0;
+      });
+    }
 
     dom.glossPopover.addEventListener('mouseenter', () => {
       if (state.glossHideTimer) {
@@ -4685,6 +4808,7 @@
         if (dom.mobileMenuBtn) dom.mobileMenuBtn.setAttribute('aria-expanded', 'false');
       }
       if (state.pinnedGlossId) hideGlossPopover(true);
+      if (state.activeTooltipUid) hideTooltip(true);
     });
 
     // Modals: About (Joseph Christian Charter) & Shortcuts

@@ -19,7 +19,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles.css?v=15" />
+  <link rel="stylesheet" href="styles.css?v=16" />
 </head>
 <body>
   <!-- TOP COMMAND BAR -->
@@ -259,17 +259,27 @@
     </aside>
   </main>
 
-  <!-- FLOATING MICRO-DECODER HOVER TOOLTIP -->
-  <div id="microTooltip" class="micro-tooltip" role="tooltip" aria-hidden="true">
+  <!-- FLOATING MICRO-DECODER HOVER POPUP (Wide, Scrollable Full Text + Direct Side Panel Actions) -->
+  <div id="microTooltip" class="micro-tooltip" role="dialog" aria-label="Decoded highlight note" aria-hidden="true">
     <div class="tooltip-meta">
       <span id="tooltipType" class="tooltip-type"></span>
-      <span id="tooltipConf"></span>
+      <div class="tooltip-meta-right">
+        <span id="tooltipConf" class="tooltip-conf"></span>
+        <button id="tooltipCloseBtn" class="gloss-pop-close" type="button" aria-label="Close popup" title="Close (Esc)">✕</button>
+      </div>
     </div>
-    <div id="tooltipBody" class="tooltip-body"></div>
-    <div class="tooltip-hint">Click to read full analysis in Side Panel</div>
+    <div id="tooltipScroll" class="tooltip-scroll">
+      <div id="tooltipPhrase" class="tooltip-phrase"></div>
+      <div id="tooltipBody" class="tooltip-body"></div>
+      <div id="tooltipNote" class="tooltip-note" hidden></div>
+    </div>
+    <div class="tooltip-foot">
+      <button id="tooltipAllPopupsBtn" class="tooltip-action-btn" type="button">All Popups Tab →</button>
+      <button id="tooltipFullCardBtn" class="tooltip-action-btn is-primary" type="button">Full Decoder Card →</button>
+    </div>
   </div>
 
-  <!-- FLOATING LXX WORD GLOSS POPOVER (Scrollable Viewport-Clamped + Side Panel Jump) -->
+  <!-- FLOATING LXX WORD GLOSS POPOVER (Wide, Scrollable Full Text + Direct Side Panel Jump) -->
   <div id="glossPopover" class="gloss-popover" role="dialog" aria-label="LXX word nuance" aria-hidden="true">
     <div class="gloss-pop-head">
       <div class="gloss-pop-meta">
@@ -286,7 +296,7 @@
     </div>
     <div class="gloss-pop-foot">
       <span id="glossPopHint" class="gloss-pop-hint">Click number to pin</span>
-      <button id="glossPopOpenPanel" class="gloss-pop-panel-btn" type="button">Read in Side Panel →</button>
+      <button id="glossPopOpenPanel" class="gloss-pop-panel-btn" type="button">All Popups Tab →</button>
     </div>
   </div>
 
@@ -464,6 +474,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=15"></script>
+  <script src="app.js?v=16"></script>
 </body>
 </html>
