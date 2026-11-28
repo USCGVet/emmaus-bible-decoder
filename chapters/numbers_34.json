@@ -1,0 +1,257 @@
+{
+  "book": "Numbers",
+  "chapter": 34,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Exact Borders of the Promised Land & Twelve Partition Commissioners — **YHWH Draws the Four Compass Borders of Canaan (`vv. 1–12`: South `Brook of Egypt`, West `Mediterranean`, North `Mount Hor/Lebo-Hamath`, East `Sea of Galilee & Jordan` — mirrored verbatim in `Ezekiel 47:15–20`!)**, **Inheritance by Lot for the Nine-and-a-Half Western Tribes (`vv. 13–15`)**, and **God’s Twelve Named Land Commissioners Led by Eleazar, Joshua (`Ἰησοῦς`), and Caleb (`vv. 16–29`)**!",
+  "anchors": [
+    "typology_clock",
+    "joseph_charter",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Lord spoke to Moses, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Charge the children of Israel, and thou shalt say to them, Ye are entering into the land of Chanaan: it shall be to you for an inheritance, the land of Chanaan with its boundaries.",
+      "highlights": [
+        {
+          "phrase": "Ye are entering into the land of Chanaan: it shall be to you for an inheritance, the land of Chanaan with its boundaries.",
+          "type": "joseph_charter",
+          "preview": "GOD’S EXACT SURVEY MAP OF CANAAN — MATCHED VERBATIM BY EZEKIEL’S MILLENNIAL RESTORATION (`EZEKIEL 47:15–20`)! (`vv. 1–12` ← `GENESIS 15:18; EZEKIEL 47:15–20; 48:1–29; ACTS 17:26; HEBREWS 11:9–10`)! → **Stop and notice the stunning geographical faith of `Numbers 34`!** Israel has NOT yet conquered a single square inch west of the Jordan — Jericho’s massive walls still loom right across the river — yet **YHWH surveys the land down to its four exact compass boundaries BEFORE they take one step across (`vv. 3–12`)**: **South** (`Salt Sea → Kadesh-Barnea → Wadi el-Arish / River of Egypt`, `vv. 3–5`), **West** (`the Great Sea / Mediterranean`, `v. 6`), **North** (`Mount Hor → Entrance of Hamath → Zedad → Hazar-Enan`, `vv. 7–9`), and **East** (`Shepham → Riblah → east side of Sea of Galilee [Chenereth] → Jordan → Dead Sea`, `vv. 10–12`)! **Joseph Charter Anchor:** Nearly a millennium later, in Babylonian exile, **Ezekiel (`47:15–20`)** receives the **EXACT SAME FOUR BOUNDARIES** for Israel’s restored Messianic inheritance — proving **God’s covenant deed to the land was never torn up (`Rom 11:29`)**!",
+          "hebrew": "כִּי־אַתֶּם בָּאִים אֶל־הָאָרֶץ כְּנָעַן זֹאת הָאָרֶץ אֲשֶׁר תִּפֹּל לָכֶם בְּנַחֲלָה אֶרֶץ כְּנַעַן לִגְבֻלֹתֶיהָ [Num 34:2] (“When you enter the land of Canaan, this is the land that shall fall to you for an inheritance, the land of Canaan as defined by its borders”)",
+          "lxx_greek": "Ὑμεῖς εἰσπορεύεσθε εἰς τὴν γῆν Χανάαν· αὕτη ἔσται ὑμῖν εἰς κληρονομίαν, γῆ Χανάαν σὺν τοῖς ὁρίοις αὐτῆς (“You are entering into the land of Canaan; this shall be to you for an inheritance, the land of Canaan with its boundaries”)",
+          "nt_key": "Genesis 15:18; Ezekiel 47:15–20; Acts 17:26; Romans 11:29; Hebrews 11:9–10",
+          "note": "**Boundaries Mean Restraint Too!** Notice God’s survey map also **limits** Israel’s expansion (`vv. 3–12`): Israel was NEVER commissioned to conquer Egypt, Edom, Moab, Ammon, or imperial empires — **only the defined inheritance YHWH allotted them (`Deut 2:5, 9, 19`)**!",
+          "confidence": "locked",
+          "anchor": "joseph_charter",
+          "exhibit_id": "num34_borders_commissioners"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And your southern side shall be from the wilderness of Sin to the border of Edom, and your border southward shall extend on the side of the salt sea eastward.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And your border shall go round you from the south to the ascent of Acrabin, and shall proceed by Ennac, and the going forth of it shall be southward to Cades Barne, and it shall go forth to the village of Arad, and shall proceed by Asemona.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the border shall compass from Asemona to the river of Egypt, and the sea shall be the termination.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And ye shall have your border on the west, the great sea shall be the boundary: this shall be to you the border on the west.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And this shall be your northern border; from the great sea ye shall measure to yourselves, by the side of the mountain.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And ye shall measure to yourselves the mountain from mount [Hor] at the entering in to Emath, and the termination of it shall be the coasts of Saradac.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the border shall go out to Dephrona, and its termination shall be at Arsenain; this shall be your border from the north.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And ye shall measure to yourselves the eastern border from Arsenain to Sepphamar.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the border shall go down from Sepphamar to Bela eastward to the fountains, and the border shall go down from Bela behind the sea Chenereth eastward.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "behind the sea Chenereth eastward.",
+          "greek": "κατὰ νώτου θαλάσσης Χενερὲθ ἀπὸ ἀνατολῶν",
+          "tag": "“Sea Chenereth” = The Sea of Galilee (`Luke 5:1` Gennesaret!)",
+          "tip": "Hebrew **`Chinnereth`** (`harp-shaped lake!`) became **`Gennesaret`** in the Greek Gospels (`Luke 5:1; Matt 14:34`) — the very lakeside where Jesus walked on water and called His disciples!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And the border shall go down to Jordan, and the termination shall be the salt sea; this shall be your land and its borders round about.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Moses charged the children of Israel, saying, This [is] the land which ye shall inherit by lot, even as the Lord commanded us to give it to the nine tribes and the half-tribe of Manasse.",
+      "highlights": [
+        {
+          "phrase": "This [is] the land which ye shall inherit by lot, even as the Lord commanded us to give it to the nine tribes and the half-tribe of Manasse.",
+          "type": "typology_clock",
+          "preview": "DIVIDING THE INHERITANCE BY LOT — GOD’S SOVEREIGNTY ENDING TRIBAL RIVALRY! (`vv. 13–15` ← `NUMBERS 26:55–56; PROVERBS 16:33; JOSHUA 14:2; COLOSSIANS 1:12; 1 PETER 1:4`)! → How do you distribute an entire country among nine-and-a-half tribes without sparking civil war over who gets prime beachfront vs. hill country? **God assigns the exact location by sacred lot (`κατακληρονομήσετε`, `v. 13`), while scaling the area proportionally to each tribe’s census size (`Num 26:54`)!** Because *“the lot is cast into the lap, but the whole disposing thereof is of the LORD”* (`Prov 16:33`), **every family received its home directly from God’s hand** — supplying the exact Greek vocabulary Paul uses in **`Colossians 1:12`** (*“qualified us to share in the **portion/lot [`κλῆρος`]** of the inheritance of the saints in light”*) and **`1 Peter 1:4`** (*“an inheritance incorruptible, reserved in heaven for you”*)!",
+          "hebrew": "זֹאת הָאָרֶץ אֲשֶׁר תִּתְנַחֲלוּ אֹתָהּ בְּגוֹרָל אֲשֶׁר צִוָּה יְהוָה לָתֵת לְתִשְׁעַת הַמַּטּוֹת וַחֲצִי הַמַּטֶּה [Num 34:13] (“This is the land that you shall inherit by lot, which YHWH has commanded to give to the nine tribes and to the half-tribe”)",
+          "lxx_greek": "Αὕτη ἡ γῆ ἣν κατακληρονομήσετε αὐτὴν μετὰ κλήρου, ὃν τρόπον συνέταξεν Κύριος ἡμῖν δοῦναι αὐτὴν ταῖς ἐννέα φυλαῖς καὶ τῷ ἡμίσει φυλῆς Μανασσή (“This is the land which you shall inherit by lot, just as the Lord commanded us to give it to the nine tribes and the half-tribe of Manasseh”)",
+          "nt_key": "Proverbs 16:33; Joshua 14:2; Acts 20:32; Colossians 1:12; 1 Peter 1:4",
+          "note": "**Faith Before Possession:** Notice the present tense of God’s promise in `vv. 2, 13` — **in Heaven’s ledger, the land was already theirs before Jericho fell (`Eph 1:3, 11`)**!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "num34_borders_commissioners"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "For the tribe of the children of Ruben, and the tribe of the children of Gad have received [their inheritance] according to their families; and the half-tribe of Manasse have received their inheritances.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Two tribes and half a tribe have received their inheritance beyond Jordan by Jericho from the south eastwards.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And the Lord spoke to Moses, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "These [are] the names of the men who shall divide the land to you for an inheritance; Eleazar the priest and Joshua the [son] of Naue.",
+      "highlights": [
+        {
+          "phrase": "These [are] the names of the men who shall divide the land to you for an inheritance; Eleazar the priest and Joshua the [son] of Naue.",
+          "type": "lxx_bridge",
+          "preview": "HIGH PRIEST & JOSHUA (`Ἰησοῦς`) LEADING THE TWELVE COMMISSIONERS — ONLY CALEB SURVIVES FROM THE OLD ROLL! (`vv. 16–29` ← `NUMBERS 13:4–16; JOSHUA 14:1; 19:51; ZECHARIAH 6:13; MATTHEW 19:28`)! → Compare this list of tribal chiefs (`vv. 17–28`) with the **12 spies list in `Numbers 13`** — **EVERY SINGLE NAME IS BRAND NEW EXCEPT TWO: `JOSHUA` (`v. 17`) AND `CALEB` (`v. 19`)!** Notice ALSO who heads the entire land-partition tribunal (`v. 17`): **High Priest `Eleazar` (`Priestly Office`)** standing shoulder-to-shoulder with **Commander `Joshua` (`Ἰησοῦς` / Kingly Deliverer!)**, flanked by **ten tribal princes (`12` leaders total!)** — prefiguring **Messiah Jesus uniting Priest and King (`Zech 6:13`)** as He assigns the Kingdom alongside the **Twelve Apostles (`Matt 19:28`)**!",
+          "hebrew": "אֵלֶּה שְׁמוֹת הָאֲנָשִׁים אֲשֶׁר־יִנְחֲלוּ לָכֶם אֶת־הָאָרֶץ אֶלְעָזָר הַכֹּהֵן וִיהוֹשֻׁעַ בִּן־נוּן [Num 34:17] (“These are the names of the men who shall divide the land to you for inheritance: Eleazar the priest and Joshua the son of Nun”)",
+          "lxx_greek": "Ταῦτα τὰ ὀνόματα τῶν ἀνδρῶν οἳ κληρονομήσουσιν ὑμῖν τὴν γῆν· Ἐλεαζὰρ ὁ ἱερεὺς καὶ Ἰησοῦς ὁ τοῦ Ναυή (“These are the names of the men who shall apportion the land to you for inheritance: Eleazar the priest and Joshua [Jesus] the son of Naue”)",
+          "nt_key": "Joshua 14:1; 19:51; Zechariah 6:13; Matthew 19:28; Revelation 21:12–14",
+          "note": "**Geographical Order of the 10 Tribal Chiefs (`vv. 19–28`):** Remarkably, scholars notice that the ten tribes are listed in **`vv. 19–28` in EXACT SOUTH-TO-NORTH GEOGRAPHICAL ORDER** (`Judah → Simeon → Benjamin → Dan → Manasseh → Ephraim → Zebulun → Issachar → Asher → Naphtali`) — matching the actual map of Canaan they were about to inherit in `Joshua 15–19`!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "num34_borders_commissioners"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And ye shall take one ruler from [each] tribe to divide the land to you by lot.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And these [are] the names of the men; of the tribe of Juda, Chaleb the son of Jephonne.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "of the tribe of Juda, Chaleb the son of Jephonne.",
+          "greek": "τῆς φυλῆς Ἰούδα Χαλὲβ υἱὸς Ἰεφοννή",
+          "tag": "85-Year-Old Caleb Still Leading Judah (`Josh 14:10–12`)!",
+          "tip": "At age `80+`, Caleb (`first among the tribal chiefs!`) is still vigorous and ready to claim Hebron’s giant-guarded hill country (`Josh 14:10–12`) — living proof that wholehearted faith never retires!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Of the tribe of Symeon, Salamiel the son of Semiud.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Of the tribe of Benjamin, Eldad the son of Chaslon.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Of the tribe of Dan the prince [was] Bacchir the son of Egli.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Of the sons of Joseph of the tribe of the sons of Manasse, the prince was Aniel the son of Suphi.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Of the tribe of the sons of Ephraim, the prince was Camuel the son of Sabathan.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Of the tribe of Zabulon, the prince was Elisaphan the son of Pharnac.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Of the tribe of the sons of Issachar, the prince was Phaltiel the son of Oza.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Of the tribe of the children of Aser, the prince was Achior the son of Selemi.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Of the tribe of Nephthali, the prince was Phadael the son of Jamiud.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "These did the Lord command to distribute [the inheritances] to the children of Israel in the land of Chanaan.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Numbers 34 (`29 vv`)** cleanly verse-for-verse — notice **`v. 11`** preserving the ancient name **`Sea Chenereth` (`Sea of Chinnereth` = Sea of Galilee!)**, and compare these **exact four borders (`vv. 3–12`)** with **Ezekiel’s Millennial Land Restoration (`Ezekiel 47:15–20`)**!",
+  "exhibits": [
+    {
+      "id": "num34_borders_commissioners",
+      "type": "table",
+      "title": "Numbers 34 — Canaan’s Four Covenant Borders & The Twelve Land Commissioners",
+      "subtitle": "Mapping God’s pre-conquest survey deed (`Ezek 47:15–20`) and the new generation’s leadership.",
+      "verses": [
+        2,
+        11,
+        13,
+        17,
+        19
+      ],
+      "columns": [
+        "Compass / Commission",
+        "Numbers 34 Landmark",
+        "Prophetic & NT Bridge"
+      ],
+      "rows": [
+        [
+          "South & West Borders (vv. 3–6)",
+          "Dead Sea → Kadesh-Barnea → River of Egypt (`Wadi el-Arish`) & Mediterranean",
+          "**`Ezek 47:19–20`** (exact Millennial restoration borders!)"
+        ],
+        [
+          "North & East Borders (vv. 7–12)",
+          "Mount Hor → Hamath → Hazar-Enan → **Sea of Chenereth (`Galilee`)** → Jordan",
+          "**`Ezek 47:15–18`**; `Luke 5:1` (`Gennesaret`!)"
+        ],
+        [
+          "Inheritance by Lot (vv. 13–15)",
+          "`9½` Western Tribes inherit by God’s sovereign lot (`κλῆρος`)",
+          "`Prov 16:33`; **`Col 1:12; 1 Pet 1:4`**"
+        ],
+        [
+          "12 Land Commissioners (vv. 17–29)",
+          "Eleazar + **Joshua (`Ἰησοῦς`)** + **Caleb** + 9 fresh tribal chiefs (South→North!)",
+          "`Josh 14:1; 19:51`; `Zech 6:13`; `Matt 19:28`"
+        ]
+      ]
+    }
+  ]
+}

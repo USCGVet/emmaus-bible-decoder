@@ -1,0 +1,262 @@
+{
+  "book": "Numbers",
+  "chapter": 5,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Guarding Camp Purity, Unexpired Restitution & Protecting Wives From Jealous Vigilantism — Impartial Camp Purity Because **“I DWELL AMONG THEM” (`vv. 1–4` ← `2 Cor 6:16`)**, **Confession + `120%` Restitution Even If the Wronged Neighbor Has Died (`vv. 5–10` ← `Luke 19:8`)**, **THE `SOTAH` JEALOUSY ORDEAL: Disarming Violent Husbands & Entrusting Unproven Suspicion to God Alone (`vv. 11–31` — Contrasting Pagan River-Drowning Trials With Harmless Sanctuary Water & Public Vindication!)**, **FIRST DOUBLE `“AMEN, AMEN!”` IN THE ENTIRE BIBLE (`v. 22` → Echoed in Jesus’s `“Verily, Verily”` in John!)**, and **Blotting Out Written Curses in Living Water (`v. 23` → `Col 2:14`)**!",
+  "anchors": [
+    "legal_covenant",
+    "typology_clock",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Lord spoke to Moses, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Charge the children of Israel, and let them send forth out of the camp every leper, and every one who has an issue of the reins, and every one who is unclean from a dead body.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Whether male or female, send them forth out of the camp; and they shall not defile their camps in which I dwell among them.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Whether male or female, send them forth out of the camp; and they shall not defile their camps in which I dwell among them.",
+          "greek": "ἀπὸ ἀρσενικοῦ ἕως θηλυκοῦ ἐξαποστείλατε ... ἵνα μὴ μιάνωσι τὰς παρεμβολὰς αὐτῶν, ἐν οἷς ἐγὼ καταγίνομαι ἐν αὐτοῖς",
+          "tag": "Impartial Camp Holiness Grounded in God’s Dwelling (`2 Cor 6:16`)!",
+          "tip": "God’s camp is holy for ONE supreme reason: **“I DWELL AMONG THEM”** (`echoed straight into 1 Cor 3:16–17; 2 Cor 6:16`)!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the children of Israel did so, and sent them out of the camp: as the Lord said to Moses, so did the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the Lord spoke to Moses, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Speak to the children of Israel, saying, Every man or woman who shall commit any sin that is common to man, or if that soul shall in anywise have neglected the commandment and transgressed;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "[that person] shall confess the sin which he has committed, and shall make satisfaction for his trespass: he [shall pay] the principal, and shall add to it the fifth part, and shall make restoration to him against whom he has trespassed.",
+      "highlights": [
+        {
+          "phrase": "[that person] shall confess the sin which he has committed, and shall make satisfaction for his trespass: he [shall pay] the principal, and shall add to it the fifth part, and shall make restoration to him against whom he has trespassed.",
+          "type": "legal_covenant",
+          "preview": "RESTITUTION NEVER EXPIRES — CONFESSING, PAYING `120%`, EVEN TO THE VICTIM’S HEIRS! (`vv. 5–10` ← `LEVITICUS 5:24 [KJV 6:5]; MATTHEW 5:23–24; LUKE 19:8; 1 JOHN 1:9`)! → Look at the remarkable legal refinement **`Numbers 5:5–8`** adds onto `Leviticus 5`: what if you cheated a neighbor, later repented (`v. 7` — **confessing honestly + paying 100% principal + 20% extra fifth**), **ONLY to discover your victim has ALREADY DIED with zero surviving kinsmen (`v. 8`)?** Does God say *“Lucky break — keep the stolen money!”*? **NO!** You STILL pay the entire `120%` restitution to **YHWH’s sanctuary (`v. 8`)**, because **every wrong against a human being is simultaneously a sin against God (`v. 6`, Hebrew: `“breaking faith with YHWH”`)!** Real repentance (`Luke 19:8`) NEVER hides behind loopholes to keep ill-gotten gain!",
+          "hebrew": "וְהִתְוַדּוּ אֶת־חַטָּאתָם אֲשֶׁר עָשׂוּ וְהֵשִׁיב אֶת־אֲשָׁמוֹ בְּרֹאשׁוֹ וַחֲמִישִׁתוֹ יֹסֵף עָלָיו [Num 5:7] (“he shall confess his sin that he has committed. And he shall make full restitution for his wrong, adding a fifth to it and giving it to him to whom he did the wrong”)",
+          "lxx_greek": "ἐξαγορεύσει τὴν ἁμαρτίαν ἣν ἐποίησε, καὶ ἀποδώσει τὴν πλημμέλειαν τὸ κεφάλαιον, καὶ τὸ πέμπτον αὐτοῦ προσθήσει ἐπ᾽ αὐτό (“he shall confess the sin which he committed, and restore the principal of the trespass, and add a fifth part to it”)",
+          "nt_key": "Leviticus 5:24; Matthew 5:23–24; Luke 19:8; 1 John 1:9",
+          "note": "Notice **`v. 3`** right above (`“whether male or female ... in which I dwell among them”`): camp purity applied equally to both sexes because **God lived right inside Israel’s camp (`2 Cor 6:16`)**!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "num5_restitution_sotah_amen"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "But if a man have no near kinsman, so as to make satisfaction for his trespass to him, the trespass-offering paid to the Lord shall be for the priest, besides the ram of atonement, by which he shall make atonement with it for him.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And every first-fruits in all the sanctified things among the children of Israel, whatsoever they shall offer to the Lord, shall be for the priest himself.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the hallowed things of every man shall be his; and whatever man shall give [any thing] to the priest, the gift shall be his.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the Lord spoke to Moses, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Speak to the children of Israel, and thou shalt say to them, Whosesoever wife shall transgress against him, and slight and despise him,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and [supposing] any one shall lie with her carnally, and the thing shall be hid from the eyes of her husband, and she should conceal it and be herself defiled, and there be no witness with her, and she should not be taken;",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "and there should come upon him a spirit of jealousy, and he should be jealous of his wife, and she be defiled; or there should come upon him a spirit of jealousy, and he should be jealous of his wife, and she should not be defiled;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "then shall the man bring his wife to the priest, and shall bring his gift for her, the tenth part of an ephah of barley-meal: he shall not pour oil upon it, neither shall he put frankincense upon it; for it is a sacrifice of jealousy, a sacrifice of memorial, recalling sin to remembrance.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And the priest shall bring her, and cause her to stand before the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the priest shall take pure running water in an earthen vessel, and he shall take of the dust that is on the floor of the tabernacle of witness, and the priest having taken it shall cast it into the water.",
+      "highlights": [
+        {
+          "phrase": "And the priest shall take pure running water in an earthen vessel, and he shall take of the dust that is on the floor of the tabernacle of witness, and the priest having taken it shall cast it into the water.",
+          "type": "legal_covenant",
+          "preview": "HOW THE `SOTAH` ORDEAL ACTUALLY *PROTECTED* ACCUSED WIVES FROM JEALOUS VIGILANTISM! (`vv. 11–31` ← `PROVERBS 6:34; JOHN 8:6–8; COLOSSIANS 2:14`)! → **STOP AND READ `vv. 11–31` IN ITS TRUE ANCIENT NEAR EASTERN CONTEXT!** Modern readers often recoil at this “jealousy trial” (`and internet myths falsely call it an abortion potion — FALSE! The text never mentions a pregnancy; v. 28 literally contrasts barrenness with “she shall CONCEIVE seed” after exoneration!`). Now compare what happened to a suspected wife in surrounding pagan empires (`Code of Hammurabi §132` — **bound and thrown into a raging river to drown**, or murdered privately by an enraged husband!). **Look what Moses’s Torah did instead:** **(1)** It stripped the jealous husband of ALL vigilante violence — forcing him to submit his unproven suspicion publicly to **God and the priest (`v. 16`)**; **(2)** The drink itself was **100% chemically harmless** (`fresh living water + a pinch of sanctuary dust + washed-off ink`, `vv. 17, 23`) — so an innocent woman ALWAYS walked out **100% unharmed, publicly cleared, shielded permanently from harassment, and blessed with children (`v. 28`)**, while ONLY an actual supernatural miracle from God Himself could ever expose secret hidden guilt (`v. 27`)!",
+          "hebrew": "וְלָקַח הַכֹּהֵן מַיִם קְדֹשִׁים בִּכְלִי־חָרֶשׂ וּמִן־הֶעָפָר אֲשֶׁר יִהְיֶה בְּקַרְקַע הַמִּשְׁכָּן יִקַּח הַכֹּהֵן וְנָתַן אֶל־הַמָּיִם [Num 5:17] (“And the priest shall take holy water in an earthenware vessel and take some of the dust that is on the floor of the tabernacle and put it into the water”)",
+          "lxx_greek": "καὶ λήψεται ὁ ἱερεὺς ὕδωρ καθαρὸν ζῶν ἐν ἀγγείῳ ὀστρακίνῳ, καὶ τοῦ χοὸς τοῦ ὄντος ἐπὶ τοῦ ἐδάφους τῆς σκηνῆς τοῦ μαρτυρίου (“And the priest shall take pure living water in an earthen vessel, and of the dust on the floor of the tabernacle of witness”)",
+          "nt_key": "John 8:6–8; 1 Corinthians 13:5; Colossians 2:14; Hebrews 13:4",
+          "note": "**Fascinating `John 8:6` Scholarly Echo:** Some biblical scholars note that when Pharisees dragged an accused woman into the Temple (`John 8:3–8`) and **Jesus stooped down to write in the TEMPLE DUST (`John 8:6`)**, He quietly evoked **`Numbers 5:17, 23`** (`dust of the sanctuary floor + written words`) — turning the spotlight straight onto the hypocritical accusers’ own hearts!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "num5_restitution_sotah_amen"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And the priest shall cause the woman to stand before the Lord, and shall uncover the head of the woman, and shall put into her hands the sacrifice of memorial, the sacrifice of jealousy; and in the hand of the priest shall be the water of this conviction that brings the curse.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the priest shall adjure her, and shall say to the woman, If no one has lain with thee, and if thou hast not transgressed so as to be polluted, being under the power of thy husband, be free from this water of the conviction that causes the curse.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "But if being a married woman thou hast transgressed, or been polluted, and any one has lain with thee, beside thy husband:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "then the priest shall adjure the woman by the oaths of this curse, and the priest shall say to the woman, The Lord bring thee into a curse and under an oath in the midst of thy people, in that the Lord should cause thy thigh to rot and thy belly to swell;",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and this water bringing the curse shall enter into thy womb to cause thy belly to swell, and thy thigh to rot. And the woman shall say, So be it, So be it.",
+      "highlights": [
+        {
+          "phrase": "And the woman shall say, So be it, So be it.",
+          "type": "lxx_bridge",
+          "preview": "THE VERY FIRST DOUBLE `“AMEN, AMEN!”` IN THE ENTIRE BIBLE — ECHOED BY JESUS’S `“VERILY, VERILY!”` IN JOHN! (`vv. 22–23` ← `PSALM 41:13; 72:19; 89:52; JOHN 3:3, 5; 5:24; COLOSSIANS 2:14`)! → **OH, WHAT A LINGUISTIC TREASURE!** Right here in **`Numbers 5:22`**, Scripture records the **VERY FIRST OCCURRENCE OF `“AMEN, AMEN!”` (`אָמֵן אָמֵן`) IN THE ENTIRE BIBLE** (`Brenton LXX renders it “So be it, So be it”` [`γένοιτο, γένοιτο`]) — a solemn double vow of absolute truthfulness later sung at the end of the **Books of Psalms (`Ps 41:13; 72:19; 89:52`)** and famously placed by **Jesus Christ at the BEGINNING of His most earth-shaking revelations (`25 times in John’s Gospel`: `Ἀμὴν ἀμήν` = “Verily, verily / Amen, Amen, I say unto you!”)**! And look right beneath it at **`v. 23`**: writing the oath-curses on a scroll and **BLOTTING THEM OUT (`וּמָחָה` / `ἐξαλείψει`)** into the living water — the exact Greek verb Paul uses in **`Colossians 2:14` (`ἐξαλείψας` = *“BLOTTING OUT the handwriting of ordinances that was against us”*)**!",
+          "hebrew": "וְאָמְרָה הָאִשָּׁה אָמֵן אָמֵן וְכָתַב אֶת־הָאָלֹת הָאֵלֶּה הַכֹּהֵן בַּסֵּפֶר וּמָחָה אֶל־מֵי הַמָּרִים [Num 5:22–23] (“And the woman shall say, ‘Amen, Amen.’ Then the priest shall write these curses in a book and wash [blot] them off into the water of bitterness”)",
+          "lxx_greek": "Καὶ ἐρεῖ ἡ γυνή, Γένοιτο, γένοιτο. Καὶ γράψει ὁ ἱερεὺς τὰς ἀρὰς ταύτας εἰς βιβλίον, καὶ ἐξαλείψει εἰς τὸ ὕδωρ τοῦ ἐλεγμοῦ [first double 'Amen, Amen!' in Scripture + Col 2:14 verb ἐξαλείφω!] (“And the woman shall say, So be it, so be it. And the priest shall write these curses in a book and blot them out into the water of conviction”)",
+          "nt_key": "Psalm 41:13; 72:19; 89:52; John 3:3; 5:24; Colossians 2:14; Revelation 3:14",
+          "note": "**Christ Drinking the Bitter Cup of the Curse (`Gal 3:13`):** Notice how **Christ our Bridegroom** took the unfaithful Bride’s written curse (`Col 2:14`) and drank the bitter cup Himself at Gethsemane (`Matt 26:39`) so His redeemed Bride stands **100% cleared and fruitful (`v. 28; Eph 5:27`)**!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "num5_restitution_sotah_amen"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And the priest shall write these curses in a book, and shall blot them out with the water of the conviction that brings the curse.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And he shall cause the woman to drink the water of the conviction that brings the curse; and the water of the conviction that brings the curse shall enter into her.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And the priest shall take from the hand of the woman the sacrifice of jealousy, and shall present the sacrifice before the Lord, and shall bring it to the altar.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And the priest shall take a handful of the sacrifice as a memorial of it, and shall offer it up upon the altar; and afterwards he shall cause the woman to drink the water.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And it shall come to pass, if she be defiled, and have altogether escaped the notice of her husband, then the water of the conviction that brings the curse shall enter into her; and she shall swell in her belly, and her thigh shall rot, and the woman shall be for a curse in the midst of her people.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "But if the woman have not been polluted, and be clean, then shall she be guiltless and shall conceive seed.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "But if the woman have not been polluted, and be clean, then shall she be guiltless and shall conceive seed.",
+          "greek": "ἐὰν δὲ μὴ μιανθῇ ἡ γυνή, καὶ καθαρὰ ᾖ, καὶ ἀθῴα ἔσται καὶ ἐκσπερματιεῖ σπέρμα",
+          "tag": "Public Exoneration & Blessing of Fertility (Refuting Modern Abortion Myths!)",
+          "tip": "Look plainly at **`v. 28`**: the passage NEVER involves pregnancy or abortion — an innocent accused wife drank harmless water, was **100% publicly vindicated**, freed from husband abuse, and blessed to **conceive children**!"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "This is the law of jealousy, wherein a married woman should happen to transgress, and be defiled;",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "or in the case of a man on whomsoever the spirit of jealousy should come, and he should be jealous of his wife, and he should place his wife before the Lord, and the priest shall execute towards her all this law.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Then the man shall be clear from sin, and that woman shall bear her sin.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Numbers 5 (`31 vv`)** verse-for-verse — watch **two golden verbal gems**: **`v. 22`** preserves the **very first double `“Amen, Amen!”`** (`Hebrew: אָמֵן אָמֵן` · `LXX: γένοιτο, γένοιτο` = *“So be it, So be it”*) in the entire Bible, and **`v. 17`** specifies **`pure running [living] water` (`ὕδωρ καθαρὸν ζῶν`)** in an earthen vessel!",
+  "exhibits": [
+    {
+      "id": "num5_restitution_sotah_amen",
+      "type": "table",
+      "title": "Numbers 5 — Unexpired Restitution, Protecting Wives & The First Double “Amen, Amen”",
+      "subtitle": "Clearing modern misconceptions on the `Sotah` rite and spotlighting two electric verbal bridges into John and Colossians.",
+      "verses": [
+        3,
+        7,
+        17,
+        22,
+        28
+      ],
+      "columns": [
+        "Numbers 5 Feature",
+        "MT / LXX / Ancient Context",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Confession + `120%` Restitution (vv. 6–8)",
+          "Paid even if victim died (to kinsman or YHWH); sin vs. man = sin vs. God",
+          "`Matt 5:23–24`; **`Luke 19:8`**; `1 John 1:9`"
+        ],
+        [
+          "`Sotah` Sanctuary Water Ordeal (vv. 11–31)",
+          "Replaced pagan river-drowning & honor-killing with harmless water + God’s judgment",
+          "`John 8:6–8` (Jesus writing in Temple dust!); `Heb 13:4`"
+        ],
+        [
+          "First Double “Amen, Amen!” & Blotted Scroll (vv. 22–23)",
+          "MT `אָמֵן אָמֵן` · LXX `ἐξαλείψει` (*blot out written curses*)",
+          "**`John 3:3; 5:24`** (*Verily, verily!*); **`Col 2:14`** (*blotting out the handwriting!*)"
+        ]
+      ]
+    }
+  ]
+}
