@@ -1,0 +1,23 @@
+{
+  "name": "EMMAUS — Bible Decoder",
+  "short_name": "EMMAUS",
+  "description": "Interactive 89-book Bible study codex comparing Masoretic Hebrew (MT), Brenton's Septuagint (LXX), Second Temple witnesses, and Apostolic Greek NT keys.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e1016",
+  "theme_color": "#0e1016",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
