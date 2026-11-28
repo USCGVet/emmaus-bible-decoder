@@ -1,0 +1,212 @@
+{
+  "book": "Job",
+  "chapter": 32,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Young Elihu Enters — True Wisdom Comes From the Breath of the Almighty (`v. 8`) & Fearless Impartiality — **Elihu’s Dual Indignation Against Both Job & the Three Silent Elders (`vv. 1–5` — Never Rebuked in `Job 42:7`!)**, **Not Gray Hair Alone, But “the Breath/Inspiration of the Almighty (`Πνοὴ Παντοκράτορος`)” Gives Understanding (`vv. 7–9` ← `1 Cor 2:11–12; 2 Tim 3:16; 1 Tim 4:12`)**, **Bursting Like New Wineskins (`v. 19` → `Matt 9:17`)**, and **Refusing Human Flattery or Partiality (`vv. 21–22` → `Gal 1:10; 1 Thess 2:5`)**!",
+  "anchors": [
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And his three friends also ceased any longer to answer Job: for Job was righteous before them.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Then Elius the son of Barachiel, the Buzite, of the kindred of Ram, of the country of Ausis, was angered: and he was very angry with Job, because he justified himself before the Lord.",
+      "highlights": [
+        {
+          "phrase": "and he was very angry with Job, because he justified himself before the Lord.",
+          "type": "lxx_bridge",
+          "preview": "ELIHU’S DUAL INDIGNATION — PREPARING THE WAY FOR THE WHIRLWIND (`vv. 1–5` ← `JOB 40:8; 42:7; ROMANS 3:4`)! → After politely waiting in silence out of respect for his elders (`vv. 4, 6`), young **Elihu** (*“He is my God”*) steps forward with a razor-sharp two-edged diagnosis nobody else saw: **(1)** he is angry at **Job**, NOT for imaginary secret crimes, but because in defending his innocence Job began putting **himself in the right OVER God (`v. 2` — exact issue YHWH Himself addresses in `Job 40:8`!)**; and **(2)** he is angry at **the three older friends (`v. 3`)** because they failed to answer Job’s arguments yet still condemned him! Notice Elihu is the ONLY speaker who calls Job by name (`33:1, 31`) and treats him as a fellow human (`33:6`)!",
+          "hebrew": "וַיִּחַר אַף אֱלִיהוּא ... בְּאִיּוֹב חָרָה אַפּוֹ עַל־צַדְּקוֹ נַפְשׁוֹ מֵאֱלֹהִים [Job 32:2] (“Then the anger of Elihu burned against Job because he justified himself rather than God”)",
+          "lxx_greek": "ὠργίσθη δὲ Ελιους ... ἐπὶ Ιωβ σφόδρα, διότι ἀπέφηνεν ἑαυτὸν δίκαιον ἐναντίον κυρίου (“And Elihu was very angry with Job, because he declared himself righteous before the Lord”)",
+          "nt_key": "Romans 3:4; 1 Corinthians 4:4; 1 Timothy 4:12",
+          "note": "**Patriarchal Lineage (`v. 2`):** `Buz` was the son of Abraham’s brother Nahor (`Gen 22:21`) — tying Elihu right into Abraham’s extended Aramean-Arabian world!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "job32_elihu_breath_impartial"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And he was also very angry with [his] three friends, because they were not able to return answers to Job, yet set him down for an ungodly man.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But Elius had forborne to give an answer to Job, because they were older than he.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And Elius saw that there was no answer in the mouth of the three men; and he was angered in his wrath.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Elius the Buzite the son of Barachiel answered and said, I am younger in age, and ye are elder; wherefore I kept silence, fearing to declare to you my own knowledge.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And I said, It is not time that speaks, though in many years [men] know wisdom:",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "but there is a spirit in mortals; and the inspiration of the Almighty is that which teaches.",
+      "highlights": [
+        {
+          "phrase": "but there is a spirit in mortals; and the inspiration of the Almighty is that which teaches.",
+          "type": "typology_clock",
+          "preview": "THE BREATH/INSPIRATION OF THE ALMIGHTY TEACHES WISDOM — `1 COR 2:11–12`, `2 TIM 3:16` & `1 TIM 4:12`! (`vv. 7–9` ← `GENESIS 2:7; PROVERBS 20:27; 1 CORINTHIANS 2:11–12; 1 TIMOTHY 4:12; 2 TIMOTHY 3:16`)! → Elihu utters one of the Bible’s defining verses on true spiritual discernment: while honoring gray hair (`v. 6`), **age alone does not guarantee wisdom (`v. 9`: *“The long-lived are not wise as such”*)** — true understanding flows from **`נִשְׁמַת שַׁדַּי` (`nishmat Shaddai` = *the breath of the Almighty*, LXX `πνοὴ παντοκράτορος`)** illuminating the human spirit (`Gen 2:7; Prov 20:27`)! Directly echoed in Paul’s charge to young Timothy (**`1 Tim 4:12`**: *“Let no man despise thy youth”*) and his doctrine of Spirit-taught illumination (**`1 Cor 2:11–12; 2 Tim 3:16`**)!",
+          "hebrew": "אָכֵן רוּחַ־הִיא בֶאֱנוֹשׁ וְנִשְׁמַת שַׁדַּי תְּבִינֵם [Job 32:8] (“Truly it is the spirit in man, and the breath of the Almighty [nishmat Shaddai], that gives them understanding”)",
+          "lxx_greek": "ἀλλὰ πνεῦμά ἐστιν ἐν βροτοῖς, πνοὴ δὲ παντοκράτορός ἐστιν ἡ διδάσκουσα (“But there is a spirit in mortals, and the breath/inspiration of the Almighty is that which teaches”)",
+          "nt_key": "1 Corinthians 2:11–12; 1 Timothy 4:12; 2 Timothy 3:16; 1 John 2:27",
+          "note": "**LXX `πνοὴ παντοκράτορος`:** Links `Genesis 2:7`’s breath of life (`πνοή`) straight to the Spirit’s teaching ministry (`John 14:26; 1 Cor 2:12`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "job32_elihu_breath_impartial"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "The long-lived are not wise [as such]; neither do the aged know judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Wherefore I said, Hear me, and I will tell you what I know.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Hearken to my words; for I will speak in your hearing, until ye shall have tried [the matter] with words:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and I shall understand as far as you; and, behold, there was no one of you that answered Job his words in argument,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "lest ye should say, We have found that we have added wisdom to the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And ye have commissioned a man to speak such words.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "They were afraid, they answered no longer; they gave up their speaking.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "I waited, (for I had not spoken,) because they stood still, they answered not.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Elius continued, and said, I will again speak,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "for I am full of words, for the spirit of my belly destroys me.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And my belly is as a skin of sweet wine bound up [and] ready to burst; or as a brazier's labouring bellows.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "my belly is as a skin of sweet wine bound up [and] ready to burst;",
+          "greek": "ἡ δὲ γαστήρ μου ὥσπερ ἀσκὸς γλεύκους ζέων δεδεμένος",
+          "tag": "Fermenting New Wineskin Image (`Matt 9:17`!)",
+          "tip": "Elihu’s vivid wineskin metaphor (`ἀσκὸς γλεύκους`, *skin of sweet new wine*) directly anticipates Jesus’s New Wineskins parable (`Matt 9:17`)!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "I will speak, that I may open my lips and relieve myself.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For truly I will not be awed because of man, nor indeed will I be confounded before a mortal.",
+      "highlights": [
+        {
+          "phrase": "For truly I will not be awed because of man, nor indeed will I be confounded before a mortal.",
+          "type": "lxx_bridge",
+          "preview": "ZERO FLATTERY OR PARTIALITY — SPEAKING TRUTH BEFORE GOD ALONE (`vv. 21–22` ← `GALATIANS 1:10; 1 THESSALONIANS 2:4–5; JUDE 16`)! → Elihu swears he will show partiality to nobody and hand out zero flattering titles (`MT v. 21`) — echoing Paul’s fearless apostolic creed (**`1 Thess 2:5`**: *“neither at any time used we flattering words”*; **`Gal 1:10`**) and warning against the smooth flatterers of **`Jude 16`**!",
+          "hebrew": "אַל־נָא אֶשָּׂא פְנֵי־אִישׁ וְאֶל־אָדָם לֹא אֲכַנֶּה [Job 32:21] (“Let me not show partiality to any man, nor use flattering titles toward any mortal”)",
+          "lxx_greek": "ἄνθρωπον γὰρ οὐ μὴ αἰσχυνθῶ, ἀλλὰ μὴν οὐδὲ βροτὸν οὐ μὴ ἐντραπῶ (“For I will not be awed before a man, nor indeed will I defer with partiality to a mortal”)",
+          "nt_key": "Galatians 1:10; 1 Thessalonians 2:4–5; James 2:1",
+          "note": "**Impartial Speech:** Courageous ministry respects elders (`vv. 4–6`) without ever flattering error (`vv. 21–22`)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "job32_elihu_breath_impartial"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "For I know not how to respect persons: and if otherwise, even the moths would eat me.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Job 32 (`22 vv`)** — introducing the surprise fourth speaker **Elihu (`Elius`) son of Barachel the Buzite** (`Buz` = nephew of Abraham in `Gen 22:21`, again anchoring Job in the early Patriarchal Era!). Notice a vital structural clue: when YHWH finally judges the speakers in **`Job 42:7`**, He rebukes Eliphaz, Bildad, and Zophar — **and NEVER rebukes Elihu**, because Elihu prepares the exact runway for God’s whirlwind speech (`chs. 38–41`)!",
+  "exhibits": [
+    {
+      "id": "job32_elihu_breath_impartial",
+      "type": "table",
+      "title": "Job 32 — Elihu’s Entrance, Inspiration of the Almighty (`v. 8`) & Fearless Impartiality",
+      "subtitle": "How the unrebuked fourth speaker bridges the failed friends and YHWH’s whirlwind.",
+      "verses": [
+        2,
+        8,
+        19,
+        21
+      ],
+      "columns": [
+        "Job 32 Theme",
+        "MT / LXX Witness",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Justifying Self Over God (vv. 2–3)",
+          "Targets BOTH Job’s excess (`40:8`) & friends’ failure; NOT rebuked in `42:7`!",
+          "`Rom 3:4`; `1 Cor 4:4`"
+        ],
+        [
+          "**Breath of Almighty Teaches (vv. 7–9)**",
+          "MT `nishmat Shaddai` = LXX **`πνοὴ παντοκράτορος`**; age alone ≠ wisdom",
+          "**`1 Cor 2:11–12`**; **`1 Tim 4:12`**; `2 Tim 3:16`"
+        ],
+        [
+          "Bursting New Wineskin (v. 19)",
+          "LXX `ἀσκὸς γλεύκους` — eager truth waiting its turn",
+          "`Matt 9:17`"
+        ],
+        [
+          "Zero Flattery or Partiality (vv. 21–22)",
+          "Speaking cleanly before God without fearing men",
+          "`Gal 1:10`; **`1 Thess 2:4–5`**"
+        ]
+      ]
+    }
+  ]
+}

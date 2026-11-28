@@ -2135,6 +2135,28 @@
       "subtitle": "The Three-Wave Destruction Blueprint & Preserved Davidic Lamp: Closing the 3-king Babylonian"
     },
     {
+      "id": "job_1",
+      "file": "chapters/job_1.json",
+      "book": "Job",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 1",
+      "lxxLabel": "",
+      "subtitle": "The Heavenly Divine Council, Satan’s Accusation & Job’s Unbroken Worship — **Patriarchal Pri"
+    },
+    {
+      "id": "job_2",
+      "file": "chapters/job_2.json",
+      "book": "Job",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 2",
+      "lxxLabel": "",
+      "subtitle": "Skin for Skin, the Ash-Heap Outside the City & Three Kings Sitting Seven Days in Silence — *"
+    },
+    {
       "id": "job_3",
       "file": "chapters/job_3.json",
       "book": "Job",
@@ -2144,6 +2166,17 @@
       "label": "Job 3",
       "lxxLabel": "LXX 3",
       "subtitle": "Job’s opening lament from the ash-heap: a forensic shadow of mortal agony in flesh, unmaking"
+    },
+    {
+      "id": "job_4",
+      "file": "chapters/job_4.json",
+      "book": "Job",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 4",
+      "lxxLabel": "",
+      "subtitle": "Eliphaz’s Retribution Formula, Midnight Spirit Vision & Dwellers in Houses of Clay — **“Who "
     },
     {
       "id": "job_5",
@@ -2157,6 +2190,105 @@
       "subtitle": "The Only Direct NT Quotation of Job (v. 13 → 1 Cor 3:19!), Fatherly Chastening (“He Wounds &"
     },
     {
+      "id": "job_6",
+      "file": "chapters/job_6.json",
+      "book": "Job",
+      "chapter": 6,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 6",
+      "lxxLabel": "",
+      "subtitle": "The Arrows of the Almighty, Clinging to God’s Holy Words & Abandoned by Brethren Like Failin"
+    },
+    {
+      "id": "job_7",
+      "file": "chapters/job_7.json",
+      "book": "Job",
+      "chapter": 7,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 7",
+      "lxxLabel": "",
+      "subtitle": "Life as Hard Labor, “Am I the Sea or the Dragon?” & Job’s Bitter Parody of Psalm 8 — **Morta"
+    },
+    {
+      "id": "job_8",
+      "file": "chapters/job_8.json",
+      "book": "Job",
+      "chapter": 8,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 8",
+      "lxxLabel": "",
+      "subtitle": "Bildad’s Appeal to Ancient Tradition, Cruel Verdict on Job’s Children & the Spider-Web House"
+    },
+    {
+      "id": "job_9",
+      "file": "chapters/job_9.json",
+      "book": "Job",
+      "chapter": 9,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 9",
+      "lxxLabel": "",
+      "subtitle": "GOD ALONE WALKS ON THE SEA (`v. 8` — Personal Deity Lock ↔ `John 6:19; Mark 6:48`!), Human I"
+    },
+    {
+      "id": "job_10",
+      "file": "chapters/job_10.json",
+      "book": "Job",
+      "chapter": 10,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 10",
+      "lxxLabel": "",
+      "subtitle": "God’s Eternal Time vs. Human Days (`v. 5` — Personal Note ↔ `2 Peter 3:8`!), Womb-Fashioning"
+    },
+    {
+      "id": "job_11",
+      "file": "chapters/job_11.json",
+      "book": "Job",
+      "chapter": 11,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 11",
+      "lxxLabel": "",
+      "subtitle": "Zophar’s Harsh Verdict & the Unsearchable Fourfold Dimensions of God — **“God Punishes You L"
+    },
+    {
+      "id": "job_12",
+      "file": "chapters/job_12.json",
+      "book": "Job",
+      "chapter": 12,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 12",
+      "lxxLabel": "",
+      "subtitle": "“Wisdom Shall Die With You?”, Creation’s Witness, Breath of All Living & the Key-Holder Who "
+    },
+    {
+      "id": "job_13",
+      "file": "chapters/job_13.json",
+      "book": "Job",
+      "chapter": 13,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 13",
+      "lxxLabel": "",
+      "subtitle": "Rebuking Pious Lies, “Though He Slay Me” (`v. 15`) & SMOKING-GUN VERBATIM LXX QUOTE IN `PHIL"
+    },
+    {
+      "id": "job_14",
+      "file": "chapters/job_14.json",
+      "book": "Job",
+      "chapter": 14,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 14",
+      "lxxLabel": "",
+      "subtitle": "Human Frailty, the Cut-Down Tree & Job’s First Resurrection Breakthrough (`vv. 12–15`) — **“"
+    },
+    {
       "id": "job_15",
       "file": "chapters/job_15.json",
       "book": "Job",
@@ -2166,6 +2298,160 @@
       "label": "Job 15",
       "lxxLabel": "LXX 15",
       "subtitle": "Eliphaz’s Second Speech — The Divine Council Rebuke (vv. 7–8, 15 → Job 4:18!) & the Chilling"
+    },
+    {
+      "id": "job_16",
+      "file": "chapters/job_16.json",
+      "book": "Job",
+      "chapter": 16,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 16",
+      "lxxLabel": "",
+      "subtitle": "The Innocent Sufferer Smitten on the Cheek (`v. 10` — Personal Note ↔ `Isa 50:6`!), Heavenly"
+    },
+    {
+      "id": "job_17",
+      "file": "chapters/job_17.json",
+      "book": "Job",
+      "chapter": 17,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 17",
+      "lxxLabel": "",
+      "subtitle": "God as Job’s Own Surety, the Faithful Holding On & Midnight Before Chapter 19’s Sunrise — **"
+    },
+    {
+      "id": "job_18",
+      "file": "chapters/job_18.json",
+      "book": "Job",
+      "chapter": 18,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 18",
+      "lxxLabel": "",
+      "subtitle": "Bildad’s Gallery of Terrors — Skin-Devouring Plagues (`v. 13` — Personal Note Linking Revela"
+    },
+    {
+      "id": "job_19",
+      "file": "chapters/job_19.json",
+      "book": "Job",
+      "chapter": 19,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 19",
+      "lxxLabel": "",
+      "subtitle": "The Besieged Temple (`v. 12` — Personal Note!) & THE MOUNT EVEREST OF JOB: “I KNOW THAT MY R"
+    },
+    {
+      "id": "job_20",
+      "file": "chapters/job_20.json",
+      "book": "Job",
+      "chapter": 20,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 20",
+      "lxxLabel": "",
+      "subtitle": "Zophar’s Second Tirade — Sin Sweet in the Mouth Turned to Cobra Venom Inside — **Brief Trium"
+    },
+    {
+      "id": "job_21",
+      "file": "chapters/job_21.json",
+      "book": "Job",
+      "chapter": 21,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 21",
+      "lxxLabel": "",
+      "subtitle": "Shattering the Prosperity Myth — Why Do the Wicked Grow Old in Wealth? & Reserved for the Da"
+    },
+    {
+      "id": "job_22",
+      "file": "chapters/job_22.json",
+      "book": "Job",
+      "chapter": 22,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 22",
+      "lxxLabel": "",
+      "subtitle": "Eliphaz’s Fabricated Crimes, the Circle of Heaven & Saving the Lowly — **Invention of False "
+    },
+    {
+      "id": "job_23",
+      "file": "chapters/job_23.json",
+      "book": "Job",
+      "chapter": 23,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 23",
+      "lxxLabel": "",
+      "subtitle": "Seeking God in the Dark, “Tried as Gold” (`v. 10`) & Treasuring God’s Words Above Daily Brea"
+    },
+    {
+      "id": "job_24",
+      "file": "chapters/job_24.json",
+      "book": "Job",
+      "chapter": 24,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 24",
+      "lxxLabel": "",
+      "subtitle": "Why Are God’s Judgment Seasons Hidden?, Cry of the Oppressed & Sinners Hating the Light (`Jo"
+    },
+    {
+      "id": "job_25",
+      "file": "chapters/job_25.json",
+      "book": "Job",
+      "chapter": 25,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 25",
+      "lxxLabel": "",
+      "subtitle": "Bildad’s Brief Final Retreat & the 4-Passage “Worm (`Tola’ah`)” Study Chain (`v. 6` — Person"
+    },
+    {
+      "id": "job_26",
+      "file": "chapters/job_26.json",
+      "book": "Job",
+      "chapter": 26,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 26",
+      "lxxLabel": "",
+      "subtitle": "Giants Under the Waters (`v. 5` — LXX Rephaim!), Hanging the Earth Upon Nothing (`v. 7`) & S"
+    },
+    {
+      "id": "job_27",
+      "file": "chapters/job_27.json",
+      "book": "Job",
+      "chapter": 27,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 27",
+      "lxxLabel": "",
+      "subtitle": "Vow of Unbroken Integrity, the Godless Man’s Hollow Hope & the Sudden Catastrophic East-Wind"
+    },
+    {
+      "id": "job_28",
+      "file": "chapters/job_28.json",
+      "book": "Job",
+      "chapter": 28,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 28",
+      "lxxLabel": "",
+      "subtitle": "The Great Hymn to Hidden Wisdom — Deep Mining Marvels, Unpurchasable Treasure & “The Fear of"
+    },
+    {
+      "id": "job_29",
+      "file": "chapters/job_29.json",
+      "book": "Job",
+      "chapter": 29,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 29",
+      "lxxLabel": "",
+      "subtitle": "Remembering God’s Lamp, Championing the Blind & Lame, & Silencing Every Questioner (`v. 22` "
     },
     {
       "id": "job_30",
@@ -2190,6 +2476,28 @@
       "subtitle": "Job’s Grand Oath of Integrity — “I Made a Covenant With Mine Eyes” (v. 1 → Matt 5:28!), Just"
     },
     {
+      "id": "job_32",
+      "file": "chapters/job_32.json",
+      "book": "Job",
+      "chapter": 32,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 32",
+      "lxxLabel": "",
+      "subtitle": "Young Elihu Enters — True Wisdom Comes From the Breath of the Almighty (`v. 8`) & Fearless I"
+    },
+    {
+      "id": "job_33",
+      "file": "chapters/job_33.json",
+      "book": "Job",
+      "chapter": 33,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 33",
+      "lxxLabel": "",
+      "subtitle": "The Mediator-Messenger One Among a Thousand, “I HAVE FOUND A RANSOM (`KOFER`)!” (`v. 24` — P"
+    },
+    {
       "id": "job_34",
       "file": "chapters/job_34.json",
       "book": "Job",
@@ -2201,6 +2509,39 @@
       "subtitle": "Elihu’s Courtroom Defense of God’s Justice — Drinking Scorning Like Water (v. 7), Refuting t"
     },
     {
+      "id": "job_35",
+      "file": "chapters/job_35.json",
+      "book": "Job",
+      "chapter": 35,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 35",
+      "lxxLabel": "",
+      "subtitle": "God’s Self-Sufficiency, Doing Good to Fellow Men & Unaware Angels (`v. 8` — Personal Note ↔ "
+    },
+    {
+      "id": "job_36",
+      "file": "chapters/job_36.json",
+      "book": "Job",
+      "chapter": 36,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 36",
+      "lxxLabel": "",
+      "subtitle": "Chastening Mercy So We Are Not Condemned With the World (`vv. 10, 12` — BOTH Personal Notes "
+    },
+    {
+      "id": "job_37",
+      "file": "chapters/job_37.json",
+      "book": "Job",
+      "chapter": 37,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 37",
+      "lxxLabel": "",
+      "subtitle": "ONLY GOD COMMANDS THE WEATHER & STORMS (`vv. 6, 12` — BOTH Personal Notes Locking Jesus’s De"
+    },
+    {
       "id": "job_38",
       "file": "chapters/job_38.json",
       "book": "Job",
@@ -2210,6 +2551,50 @@
       "label": "Job 38",
       "lxxLabel": "LXX 38",
       "subtitle": "Yahweh interrogates Job out of the whirlwind: a forensic blueprint contrasting every mortal "
+    },
+    {
+      "id": "job_39",
+      "file": "chapters/job_39.json",
+      "book": "Job",
+      "chapter": 39,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 39",
+      "lxxLabel": "",
+      "subtitle": "YHWH’s Untamed Wild Kingdom — Mountain Goats, the Wild Ox (`Re’em`), the Fearless Warhorse &"
+    },
+    {
+      "id": "job_40",
+      "file": "chapters/job_40.json",
+      "book": "Job",
+      "chapter": 40,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 40",
+      "lxxLabel": "",
+      "subtitle": "Job’s Humbled Silence, God’s Own Saving Arm (`v. 9` — Personal Note ↔ `Isa 63:4–6`!), Behemo"
+    },
+    {
+      "id": "job_41",
+      "file": "chapters/job_41.json",
+      "book": "Job",
+      "chapter": 41,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 41",
+      "lxxLabel": "",
+      "subtitle": "Leviathan the Fire-Breathing Dragon, “Who Has First Given to Me?” (`Rom 11:35`!) & “King Ove"
+    },
+    {
+      "id": "job_42",
+      "file": "chapters/job_42.json",
+      "book": "Job",
+      "chapter": 42,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Job 42",
+      "lxxLabel": "",
+      "subtitle": "Seeing God Face-to-Face, Job’s Priestly Intercession, Double Restoration (`v. 10` — Personal"
     },
     {
       "id": "psalm_2",
