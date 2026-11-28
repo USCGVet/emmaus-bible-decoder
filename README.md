@@ -47,6 +47,7 @@ Writing convention for notes:
 - In chapters numbered like Brenton’s LXX, a small **Eng.** number under each verse number gives its English (KJV) verse.
 - Brenton’s *lettered* verses (e.g. 3 Kingdoms 12:24a–z, Proverbs 24:22a–t, Tobit 4:7a–l) sit inline in the verse they follow, marked `⟦24a⟧`, and references to them open that verse.
 - `_word_` marks the author’s spoken stress inside prose (shown in slightly larger italics); keep true capitals such as I AM, YHWH and LORD as capitals.
+- A blank line inside a highlight’s `note` starts a new paragraph in the popup and the Decoder card (use it for longer arguments: one step per paragraph).
 
 **Wording highlights:** hovering a reference inside a note softly highlights, in the verse preview, the words the note is quoting next to that link (English “…” quotations, and Greek wording matched against the verse’s Greek, shown on its own line) — and tints the matching quotation in the note while the preview is open. It only appears when the match is confident (`wording-match.js`).
 

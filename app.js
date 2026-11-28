@@ -459,6 +459,11 @@
     englishVerseNumber, chapterUsesLxxVerseNumbers, mapToCodexVerse, resolveInlineVerseMatch
   } = window.EmmausRefs;
 
+  // A blank line inside a note starts a new paragraph (a block-level gap, so it works inside <p> and <div> alike)
+  function formatNoteHtml(text) {
+    return formatInlineMarkdown(String(text || '')).replace(/\s*\n\s*\n\s*/g, '<span class="note-gap"></span>');
+  }
+
 
   const KEY_VERSES = {
     'Romans 9:23': {
@@ -2832,7 +2837,7 @@
         const noteTxt = String(hl.note || '').trim();
         const showBoth = Boolean(previewTxt && noteTxt && noteTxt !== previewTxt);
         const bodyHtml = showBoth
-          ? `<p class="popup-panel-lead">${formatInlineMarkdown(previewTxt)}</p><p class="popup-panel-note">${formatInlineMarkdown(noteTxt)}</p>`
+          ? `<p class="popup-panel-lead">${formatInlineMarkdown(previewTxt)}</p><p class="popup-panel-note">${formatNoteHtml(noteTxt)}</p>`
           : `<p class="gloss-panel-body">${formatInlineMarkdown(noteTxt || previewTxt)}</p>`;
         const dssInfo = normalizeDssWitness(hl.dss_witness);
         const dssBadgeHtml = dssInfo
@@ -3128,7 +3133,7 @@
 
       <div class="analysis-box">
         <div class="section-kicker">Decoder Analysis</div>
-        <p class="analysis-text">${formatInlineMarkdown(hl.note || '')}</p>
+        <p class="analysis-text">${formatNoteHtml(hl.note)}</p>
 
         ${(() => {
           const mentionsCharter = /Joseph Christian|Joseph posture|Replacement Theology|supersession/i.test(
@@ -3974,7 +3979,7 @@
         ? `<div class="tooltip-dss-line"><strong>⛨ DSS (${escapeHtml(dssTip.scroll)} · ${escapeHtml(dssTip.date)}):</strong> ${formatInlineMarkdown(dssTip.text)}</div>`
         : '';
       dom.tooltipNote.hidden = !hasExtraNote && !dssTipHtml;
-      dom.tooltipNote.innerHTML = (hasExtraNote ? formatInlineMarkdown(noteTxt) : '') + dssTipHtml;
+      dom.tooltipNote.innerHTML = (hasExtraNote ? formatNoteHtml(noteTxt) : '') + dssTipHtml;
     }
 
     if (!alreadyOpenSame && dom.tooltipScroll) {

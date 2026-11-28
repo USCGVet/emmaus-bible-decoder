@@ -1978,6 +1978,12 @@ em.stress {
   color: #d6cfc0;
 }
 
+/* paragraph break inside a study note (a blank line in the note text) */
+.note-gap {
+  display: block;
+  height: 0.7em;
+}
+
 .tooltip-body code,
 .tooltip-note code {
   font-family: var(--font-mono);

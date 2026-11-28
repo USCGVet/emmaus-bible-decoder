@@ -43,11 +43,12 @@
         {
           "phrase": "he has been removed out of the way.",
           "type": "lxx_bridge",
-          "preview": "“Removed out of the midst” → 2 Thessalonians 2:7 → The righteous are taken “out of the midst” (ἐκ τοῦ μέσου) before the evil comes, and Isaiah’s very next words name “lawless children … children of perdition” (vv. 3–4). Paul’s restrainer goes “out of the midst”, and then the lawless one, the son of perdition, is revealed (2 Thess 2:3, 7–8).",
+          "preview": "“Removed out of the midst” → 2 Thessalonians 2:7 → The righteous are taken “out of the midst” (ἐκ τοῦ μέσου) before the evil, and the very next words call forward the “lawless children … children of perdition” (vv. 3–4). Paul tells the same story: the restrainer goes “out of the midst”, and then the lawless one, the son of perdition, is revealed (2 Thess 2:3, 7–8).",
           "hebrew": "יָבוֹא שָׁלוֹם יָנוּחוּ עַל־מִשְׁכְּבוֹתָם הֹלֵךְ נְכֹחוֹ (“He enters into peace; they rest on their beds, each one who walks in his uprightness”)",
           "lxx_greek": "ἔσται ἐν εἰρήνῃ ἡ ταφὴ αὐτοῦ, ᾖρται ἐκ τοῦ μέσου (“His burial shall be in peace; he has been taken away out of the midst”)",
-          "nt_key": "2 Thessalonians 2:1, 3, 6–8; 1 Thessalonians 4:13–17; 1 Thessalonians 5:9; Luke 17:28–30",
-          "note": "Paul is reading this passage in 2 Thessalonians 2. The righteous man is “removed out of the way” (ᾖρται ἐκ τοῦ μέσου, literally “taken away out of the midst”), and only then are the rest called forward: “draw ye near hither, ye lawless children … children of perdition … a lawless seed” (vv. 3–4). Paul runs the same sequence with the same words: the restrainer holds “until he be taken out of the way” (ἕως ἐκ μέσου γένηται, 2 Thess 2:7), “and then shall that Wicked be revealed” (ὁ ἄνομος, 2 Thess 2:8), “the son of perdition” (ὁ υἱὸς τῆς ἀπωλείας, 2 Thess 2:3). Read this way, the restrainer is the righteous themselves, gathered out of the way (Hebrew נֶאֱסַף, v. 1) before the evil comes, as Lot had to be clear of Sodom before the fire could fall (Gen 19:22; Luke 17:28–30). In the whole Greek Old Testament, “perdition”, “lawless”, “out of the midst” and “unrighteousness” meet within four verses only here (vv. 1–4) and in Ezekiel 28:16–19, the chapter Paul draws on for the man who says “I am God” (2 Thess 2:4). Held as a strong echo, since Paul does not name Isaiah; the full case is on 2 Thessalonians 2:6.",
+          "second_temple_bridge": "Jews before Paul already read these two verses as a rescue. Wisdom 4:10–15 builds on them: the righteous man, “living among sinners he was translated” (μετετέθη, Enoch’s word in Gen 5:24); “speedily was he taken away” (ἡρπάγη, the verb of “caught up” in 1 Thess 4:17); the Lord took him “from among the wicked” (ἐκ μέσου πονηρίας, “out of the midst of wickedness”); and “This the people saw, and understood not” (Isaiah’s “no one considers”). The rabbis kept the same reading of Isaiah 57:1: “When a righteous person passes from the world, evil comes into the world” (Talmud, Sanhedrin 113b).",
+          "nt_key": "2 Thessalonians 2:1, 3, 6–8; 2 Thessalonians 2:16; Colossians 2:14; Wisdom 4:10–15; 1 Thessalonians 4:17; Luke 17:28–30",
+          "note": "Paul reads this chapter in 2 Thessalonians 2, and the two run side by side. Here the righteous man is “removed out of the way” (ᾖρται ἐκ τοῦ μέσου, “taken away out of the midst”), and only then are the rest called forward: “draw ye near hither, ye lawless children … children of perdition … a lawless seed” (vv. 3–4). There the restrainer holds “until he be taken out of the way” (ἐκ μέσου γένηται, 2 Thess 2:7), “And then shall that Wicked be revealed” (ὁ ἄνομος, 2 Thess 2:8), “the son of perdition” (2 Thess 2:3).\n\nThe rest of the chapter keeps pace with Paul: defiance of God and worship on a high mountain of their own (vv. 4, 7; 2 Thess 2:4); departure from God and the lie (vv. 8, 11; 2 Thess 2:3, 9–11); the wicked blown away (v. 13; 2 Thess 2:8); then “true comfort” and “peace upon peace” for those who cleave to God (vv. 13, 18–19; 2 Thess 2:16; 2 Thess 3:16).\n\n“Out of the midst” standing alone, with no “of what”, occurs three times in the whole Greek Bible: here, Colossians 2:14 and 2 Thessalonians 2:7. Read this way, the restrainer is the righteous themselves, gathered out (Hebrew נֶאֱסַף, v. 1) before the evil so that they do not go through it, as Lot had to be clear of Sodom before the fire could fall (Gen 19:22; Luke 17:28–30). The full case is on 2 Thessalonians 2:6.",
           "confidence": "strong_echo",
           "anchor": "nested_clocks",
           "exhibit_id": "isa57_2thess2_restrainer"
@@ -103,7 +104,15 @@
     {
       "verse": 8,
       "text": "and behind the posts of thy door thou didst place thy memorials. Didst thou think that if thou shouldest depart from me, thou wouldest gain? thou hast loved those that lay with thee;",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "if thou shouldest depart from me",
+          "greek": "ἐὰν ἀπ᾿ ἐμοῦ ἀποστῇς",
+          "tag": "NT Link",
+          "tip": "The verb behind Paul’s “falling away” (ἡ ἀποστασία, 2 Thess 2:3), in the same chapter as the righteous taken out of the midst (v. 2) and the “children of perdition” (v. 4)."
+        }
+      ]
     },
     {
       "verse": 9,
@@ -128,7 +137,15 @@
     {
       "verse": 13,
       "text": "When thou criest out, let them deliver thee in thine affliction: for all these the wind shall take, and the tempest shall carry [them] away: but they that cleave to me shall possess the land, and shall inherit my holy mountain.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "they that cleave to me",
+          "greek": "οἱ ἀντεχόμενοί μου",
+          "tag": "NT Link",
+          "tip": "“Those who hold fast to me”: Isaiah’s word for the righteous all through this section (Isa 56:2, 4, 6). Paul’s restrainer is “he who now letteth” (ὁ κατέχων, 2 Thess 2:7), the sister verb, which Paul uses of believers: “hold fast that which is good” (κατέχετε, 1 Thess 5:21)."
+        }
+      ]
     },
     {
       "verse": 14,
@@ -165,7 +182,15 @@
     {
       "verse": 18,
       "text": "I have seen his ways, and healed him, and comforted him, and given him true comfort;",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "given him true comfort",
+          "greek": "ἔδωκα αὐτῷ παράκλησιν ἀληθινήν",
+          "tag": "NT Link",
+          "tip": "“Gave … consolation” stands in only one other verse of the Greek Bible: “hath given us everlasting consolation” (δοὺς παράκλησιν αἰωνίαν, 2 Thess 2:16), at the close of the chapter that opens with the restrainer taken “out of the midst” and “the son of perdition” (2 Thess 2:3, 7)."
+        }
+      ]
     },
     {
       "verse": 19,
@@ -269,49 +294,87 @@
     {
       "id": "isa57_2thess2_restrainer",
       "type": "table",
-      "title": "Isaiah 57 (LXX) ⇄ 2 Thessalonians 2 — The Restrainer and the Son of Perdition",
-      "subtitle": "Same words, same order: the righteous removed out of the midst, then the lawless one revealed.",
+      "title": "Isaiah 57 (LXX) ⇄ 2 Thessalonians — One Story: The Righteous Removed, the Lawless Revealed",
+      "subtitle": "Read both chapters whole: the same sequence, the same ending, and wording found nowhere else.",
       "verses": [
         1,
         2,
         3,
-        4
+        4,
+        8,
+        13,
+        18
       ],
       "columns": [
-        "Isaiah 57 (Brenton LXX)",
-        "Shared Greek",
-        "2 Thessalonians 2 (KJV)"
+        "Isaiah 57 and Paul’s Bible",
+        "The thought they share",
+        "Paul"
       ],
       "rows": [
         [
-          "Isaiah 57:1 — “the righteous has been removed out of the way of injustice” (ἀπὸ προσώπου ἀδικίας ᾖρται ὁ δίκαιος)",
-          "ἀδικία — unrighteousness",
-          "2 Thess 2:10, 12 — “deceivableness of unrighteousness” (ἀπάτῃ τῆς ἀδικίας); “had pleasure in unrighteousness” (ἐν τῇ ἀδικίᾳ)"
+          "How Paul is working — Corinth, about AD 51 (Acts 18:1–11): a tentmaker driven from three cities, dictating (2 Thess 3:17); the scrolls belonged to the synagogues (Luke 4:17, 20; Acts 17:2)",
+          "From memory. Neither letter to Thessalonica ever says “it is written”; passages that share words are fused, none quoted exactly",
+          "2 Thess 1:8 — Isaiah 66:15 + Jeremiah 10:25; 2 Thess 1:9 — Isaiah 2:10; 2 Thess 1:10 — Psalm 89:7 + Psalm 68:35; 2 Thess 2:4 — Daniel 11:36 + Ezekiel 28:2; 2 Thess 2:8 — Isaiah 11:4 in the words of Psalm 33:6"
         ],
         [
-          "Isaiah 57:2 — “he has been removed out of the way” (ᾖρται ἐκ τοῦ μέσου, “taken away out of the midst”)",
-          "ἐκ (τοῦ) μέσου — out of the midst",
-          "2 Thess 2:7 — “until he be taken out of the way” (ἕως ἐκ μέσου γένηται)"
+          "Isaiah 57:1–2 — “righteous men are taken away, and no one considers” … “he has been removed out of the way” (ᾖρται ἐκ τοῦ μέσου)",
+          "The righteous are taken out first. “Out of the midst” standing alone, with no “of what”, occurs only here and twice in Paul",
+          "2 Thess 2:1 — “our gathering together unto him”; 2 Thess 2:7 — “until he be taken out of the way” (ἕως ἐκ μέσου γένηται); Colossians 2:14 — “took it out of the way” (ἦρκεν ἐκ τοῦ μέσου)"
         ],
         [
-          "Isaiah 57:3 — “But draw ye near hither, ye lawless children” (υἱοὶ ἄνομοι): called forward only after the removal",
-          "ἄνομος / ἀνομία — lawless, lawlessness",
-          "2 Thess 2:7–8 — “the mystery of iniquity” (τῆς ἀνομίας); “And then shall that Wicked be revealed” (καὶ τότε … ὁ ἄνομος)"
+          "Isaiah 57:3–4 — “But draw ye near hither, ye lawless children” … “are ye not children of perdition? a lawless seed?”",
+          "Then the lawless are called forward (ἄνομος, ἀπώλεια)",
+          "2 Thess 2:8 — “And then shall that Wicked be revealed” (ὁ ἄνομος); 2 Thess 2:3 — “the son of perdition” (ὁ υἱὸς τῆς ἀπωλείας)"
         ],
         [
-          "Isaiah 57:4 — “are ye not children of perdition? a lawless seed?” (τέκνα ἀπωλείας; σπέρμα ἄνομον)",
-          "ἀπώλεια — perdition",
-          "2 Thess 2:3 — “that man of sin be revealed, the son of perdition” (ὁ υἱὸς τῆς ἀπωλείας)"
+          "Isaiah 57:4 — “against whom have ye opened your mouth”; Isaiah 57:7 — “On a lofty and high mountain, there is thy bed, and thither thou carriedst up thy meat-offerings”",
+          "Defiance of God, and worship set up in the high place",
+          "2 Thess 2:4 — “Who opposeth and exalteth himself above all that is called God” … “sitteth in the temple of God”"
         ],
         [
-          "Isaiah 57:1 in Hebrew — the righteous is “gathered” (נֶאֱסַף) “from before the evil”",
-          "gathered out before the evil",
-          "2 Thess 2:1 — “our gathering together unto him” (ἐπισυναγωγῆς); 1 Thess 5:9 — “God hath not appointed us to wrath”"
+          "Isaiah 57:8 — “if thou shouldest depart from me” (ἀποστῇς); Isaiah 57:11 — “lied against me” (ἐψεύσω με)",
+          "Departure from God, and the lie (ἀφίστημι → ἀποστασία; ψεῦδος)",
+          "2 Thess 2:3 — “a falling away first” (ἡ ἀποστασία); 2 Thess 2:9–11 — “lying wonders” … “that they should believe a lie”"
         ],
         [
-          "The odds",
-          "about 27,900 verses of Brenton’s Greek Old Testament searched",
-          "ἀπώλεια, ἄνομος/ἀνομία, ἐκ (τοῦ) μέσου and ἀδικία all fall within four verses in only two places: Isaiah 57:1–4 and Ezekiel 28:16–19 — and 2 Thess 2:4 already draws on Ezekiel 28:2 (“I am God”)"
+          "Isaiah 57:1 — “removed out of the way of injustice” (ἀδικίας); Isaiah 57:20 — “the unrighteous shall be tossed as troubled waves, and shall not be able to rest”",
+          "Unrighteousness, and no rest for it (ἀδικία)",
+          "2 Thess 2:10, 12 — “deceivableness of unrighteousness” … “had pleasure in unrighteousness”; 2 Thess 1:6–7 — “tribulation to them that trouble you” … “to you who are troubled rest with us”"
+        ],
+        [
+          "Isaiah 57:13 — “all these the wind shall take” … “but they that cleave to me shall possess the land, and shall inherit my holy mountain” (οἱ ἀντεχόμενοί μου)",
+          "The wicked blown away; those who hold fast inherit (ἀντέχομαι, κατέχω)",
+          "2 Thess 2:8 — “whom the Lord shall consume with the spirit of his mouth”; 2 Thess 2:15 — “stand fast, and hold the traditions”; 1 Thess 5:21 — “hold fast that which is good” (κατέχετε)"
+        ],
+        [
+          "Isaiah 57:18–19 — “comforted him, and given him true comfort” (ἔδωκα αὐτῷ παράκλησιν ἀληθινήν); “peace upon peace”",
+          "The ending. “Gave … consolation” stands in only these two verses of the Greek Bible",
+          "2 Thess 2:16 — “hath given us everlasting consolation” (δοὺς παράκλησιν αἰωνίαν); 2 Thess 3:16 — “the Lord of peace himself give you peace always”"
+        ],
+        [
+          "Wisdom 4:10–15, built on Isaiah 57:1–2 — “living among sinners he was translated” … “speedily was he taken away” (ἡρπάγη) … “from among the wicked” (ἐκ μέσου πονηρίας)",
+          "How Jews before Paul read it: a rescue out of the midst (ἁρπάζω)",
+          "1 Thess 4:17 — “caught up together with them in the clouds” (ἁρπαγησόμεθα)"
+        ],
+        [
+          "Genesis 19:22 — “I shall not be able to do anything until thou art come thither”; 2 Kings 22:20 — “thou shalt be gathered to thy tomb in peace, and thine eyes shall not see”",
+          "Why the righteous restrain: judgment waits until they are out",
+          "Luke 17:28–30 — Lot’s day and “the day when the Son of man is revealed”; 1 Thess 5:9 — “God hath not appointed us to wrath”"
+        ],
+        [
+          "Hebrews 10:23–39 — “Let us hold fast” (κατέχωμεν) … “the assembling of ourselves together” (ἐπισυναγωγήν) … “the just shall live by faith” (ὁ δίκαιος) … “not of them who draw back unto perdition” (ἀπώλειαν)",
+          "The same four words together again: the righteous hold fast until the gathering",
+          "2 Thess 2:6–7 — κατέχον, κατέχων; 2 Thess 2:1 — ἐπισυναγωγῆς (in the New Testament only in these two places); 2 Thess 2:3 — ἀπωλείας"
+        ],
+        [
+          "Ezekiel 28:2 — “I am God” … “yet thou art man and not God”; Ezekiel 28:16–19 — “filled thy storehouses with iniquity, and hast sinned” … “out of the midst” … “thou art gone to destruction” (ἀπώλεια ἐγένου)",
+          "The portrait of the lawless one, fused with Isaiah 57 by the words they share (ἀνομία, ἐκ μέσου, ἀπώλεια): the only two places in the Greek Old Testament where the three meet",
+          "2 Thess 2:3–4 — “that man of sin be revealed, the son of perdition” … “shewing himself that he is God”"
+        ],
+        [
+          "The count",
+          "Brenton’s Greek Old Testament with Apocrypha (1,093 chapters) and the Textus Receptus",
+          "Isaiah 57 holds 8 of the 10 dark words of 2 Thess 2:3–12 (falling away, sin, perdition, lawless, out of the midst, lie, unrighteousness, perish; only deceit and delusion are missing); no other chapter holds more than 6. Perdition, lawless and “out of the midst” fall within four verses only at Isaiah 57:1–4 and Ezekiel 28:16–19, the two passages Paul fuses"
         ]
       ]
     }
