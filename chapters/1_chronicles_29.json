@@ -195,11 +195,27 @@
     {
       "verse": 29,
       "text": "And the rest of the acts of David, the former and the latter, are written in the history of Samuel the seer, and in the history of Nathan the prophet, and in the history of Gad the seer,",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "the history of Gad the seer",
+          "type": "second_temple",
+          "preview": "Hebrew דִּבְרֵי גָּד הַחֹזֶה (“Words of Gad the Visionary Seer”) → David’s lost royal archive & the later Cochin Hebrew manuscript (Cambridge MS Oo.1.20).",
+          "hebrew": "עַל־דִּבְרֵי גָּד הַחֹזֶה (al-divrei Gad ha-chozeh — “upon the words/chronicles of Gad the Visionary Seer”, H2374)",
+          "lxx_greek": "ἐπὶ λόγων Γαδ τοῦ βλέποντος (epi logōn Gad tou blepontos — “upon the words/history of Gad the seeing one/seer”)",
+          "second_temple_bridge": "Cambridge MS Oo.1.20 (18th-c. Cochin, India Hebrew manuscript titled Divrei Gad ha-Chozeh; NLI microfilm F 16265 — 14 chapters; dating disputed between ~1st–2nd c. AD and medieval periods; distinct from Jacob’s son in Testaments of the Twelve Patriarchs 9:29).",
+          "nt_key": "1 Samuel 22:5; 2 Samuel 24:11–18; 1 Chronicles 21:9–18; 2 Chronicles 29:25; Isaiah 53:3; Revelation 5:6",
+          "note": "Notice the three distinct Hebrew prophetic titles in 1 Chronicles 29:29: Samuel is **ha-ro’eh** (הָרֹאֶה, H7200, “seer”), Nathan is **ha-navi** (הַנָּבִיא, H5030, “prophet/spokesman”), and Gad is **ha-chozeh** (הַחֹזֶה, H2374, “visionary seer”)—whereas the Greek Septuagint renders both *ro’eh* and *chozeh* identically as **τοῦ βλέποντος** (“the seer”). In canonical Scripture, Gad guided David out of Moab (1 Samuel 22:5), announced the three-choice judgment over David’s census (2 Samuel 24:11–14), commanded the altar on Ornan’s threshing floor—Mount Moriah, the future Temple site (1 Chronicles 21:18)—and organized Levitical Temple music (2 Chronicles 29:25). While David’s original 10th-century BC chronicle was lost in antiquity, a 14-chapter Hebrew text bearing this title (*Divrei Gad ha-Chozeh*) resurfaced among the Cochin Jews of India in 1806 (now Cambridge University Library MS Oo.1.20, copied 1786; NLI microfilm F 16265). Its opening Kidron Valley vision depicts clean and unclean beasts mixed together until a crowned celestial Sun-figure emerges carrying a **rejected, despised Lamb** on his right shoulder (echoing Isaiah 53:3, Luke 15:5, and Revelation 5:6), followed by Davidic narratives, prayers, and an expanded Psalm 145 (*Ashrei*) liturgy. **Textual honesty:** Most scholars (following Solomon Schechter in 1893) consider the surviving Cochin work a medieval pseudepigraphon blending biblical and later rabbinic/mystical motifs, while Prof. Meir Bar-Ilan (2015 Hebrew edition) argues for an older ~1st–2nd century AD core. (Open the **Exhibits** tab for a full side-by-side overview.)",
+          "confidence": "strong_echo",
+          "exhibit_id": "gad_the_seer_ms"
+        }
+      ],
       "glosses": [
         {
           "phrase": "written in the history of Samuel the seer, and in the history of Nathan the prophet, and in the history of Gad the seer",
-          "note": "VALUABLE HISTORICAL FOOTNOTE! The Chronicler openly cites his contemporary eyewitness prophetic archives—Samuel, Nathan, and Gad—demonstrating that Israel’s prophets doubled as official covenant historians!"
+          "hebrew": "הָרֹאֶה · הַנָּבִיא · הַחֹזֶה",
+          "greek": "τοῦ βλέποντος · τοῦ προφήτου · τοῦ βλέποντος",
+          "tag": "MT vs LXX · 3 Titles",
+          "tip": "Hebrew distinguishes **three** prophetic offices here—Samuel *ha-ro’eh* (H7200, seer), Nathan *ha-navi* (H5030, prophet), and Gad *ha-chozeh* (H2374, visionary seer)—while the LXX collapses both *ro’eh* and *chozeh* into **τοῦ βλέποντος** (“the seer”). Israel’s prophets doubled as official covenant historians!"
         }
       ]
     },
@@ -211,8 +227,77 @@
   ],
   "exhibits": [
     {
-      "title": "Why 1 Chronicles Ends With ‘Solomon Sat on the Throne of the Lord’ (v. 23 MT / v. 23–25)",
-      "body": "Notice how MT 1 Chronicles 29:23 says literally ‘Solomon sat on THE THRONE OF YHWH as king in place of David his father!’ Closing 1 Chronicles at this radiant height of unity, joyful generosity, and prayerful awe hands the baton seamlessly into 2 Chronicles 1—where Solomon builds the Temple on Mount Moriah and fire falls again from heaven!"
+      "id": "gad_the_seer_ms",
+      "type": "table",
+      "title": "Gad the Seer (1 Chr 29:29) & The Cochin Manuscript (Cambridge MS Oo.1.20)",
+      "subtitle": "Original, copyright-clean scholarly overview comparing canonical Scripture with the 14-chapter Cochin Hebrew text (Divrei Gad ha-Chozeh)",
+      "verses": [29],
+      "columns": [
+        "Aspect / Section",
+        "Details & Key Themes",
+        "Scriptural Parallels & Textual Notes"
+      ],
+      "rows": [
+        [
+          "Biblical Gad the Seer (~1000 BC)",
+          "King David’s court visionary (הַחֹזֶה, H2374) who counseled David from his fugitive days through the selection of the Temple mount and Levitical music.",
+          "1 Samuel 22:5; 2 Samuel 24:11–18; 1 Chronicles 21:9–18; 1 Chronicles 29:29; 2 Chronicles 29:25"
+        ],
+        [
+          "Manuscript Provenance",
+          "Unique 20-leaf Hebrew copy transcribed in Cochin, India (1786), acquired by Rev. Claudius Buchanan (1806) and deposited at Cambridge University Library (**MS Oo.1.20**; NLI microfilm **F 16265**).",
+          "Not digitized publicly on CUDL or NLI Ktiv; first printed Hebrew critical edition published by Prof. Meir Bar-Ilan (2015). Distinct from Jacob’s son in Testaments of the Twelve Patriarchs 9:29."
+        ],
+        [
+          "Ch. 1 — Kidron Valley Vision",
+          "Gad stands by the Kidron brook facing east and sees oxen yoked under a donkey and camel (impurity ruling over purity), a cosmic shaking, a bow-like Moon, and a crowned Sun-figure emerging from heaven bearing a **despised, rejected Lamb** on his right shoulder.",
+          "Echoes Ezekiel’s Kidron/eastward visions, Isaiah 53:3 (“despised and rejected”), Luke 15:5 (shepherd carrying sheep on shoulders), and Revelation 5:6 (the Lamb in heaven)."
+        ],
+        [
+          "Chs. 2–13 — Davidic Court & Wisdom",
+          "Expanded Hebrew narratives of David’s reign: the census and altar crisis, prophetic words involving Hiram king of Tyre, a Moabite shepherd’s conversion, Tamar’s vindication, David’s prayers, and wise royal judgments.",
+          "Expands 2 Samuel 24:1–25, 1 Chronicles 21:1–30, and 2 Samuel 13:1–22; some modern commentators also point to covenant-body and heavenly-Jerusalem imagery alongside 1 Corinthians 12:12 and Galatians 4:26."
+        ],
+        [
+          "Ch. 14 — Liturgical *Ashrei* (Ps 145)",
+          "Concludes with an expanded alphabetical hymn mirroring Psalm 145 (*Ashrei*), including a distinctive *nun*-verse (parallel to the LXX & Qumran 11QPsᵃ tradition) and closing praises.",
+          "Compare Psalm 145:13–14 (where Brenton LXX and Dead Sea Scroll 11QPsᵃ preserve the missing *nun* line omitted in the MT)."
+        ],
+        [
+          "Scholarly Dating & Textual Honesty",
+          "Does **not** claim to replace canonical Scripture. Solomon Schechter (1893) and most scholars date the surviving Cochin composition to the **Middle Ages** (pseudo-biblical Hebrew with rabbinic/mystical idioms); Meir Bar-Ilan proposes an earlier **~1st–2nd c. AD** core.",
+          "Modern English translations (Bar-Ilan 2016, Ken Johnson 2016, Christian Israel 2020) remain under copyright; this overview is original scholarly synthesis."
+        ]
+      ]
+    },
+    {
+      "id": "1chr29_throne_yhwh",
+      "type": "table",
+      "title": "Why 1 Chronicles Ends With “Solomon Sat on the Throne of the Lord” (vv. 23–25)",
+      "subtitle": "Closing climax handing the baton seamlessly into 2 Chronicles 1 and the Temple on Mount Moriah",
+      "verses": [10, 11, 15, 23],
+      "columns": [
+        "Anchor Verse",
+        "Hebrew / LXX Highlight",
+        "Theological Trajectory"
+      ],
+      "rows": [
+        [
+          "1 Chronicles 29:10–11",
+          "“Our Father” (*Avinu*) + “Thine is the greatness, power, glory, victory, and kingdom”",
+          "Direct OT source behind the opening address & closing doxology of Matthew 6:9–13."
+        ],
+        [
+          "1 Chronicles 29:15",
+          "“Strangers and sojourners” (LXX *paroikoi*)",
+          "Even at the height of Israel’s golden kingdom, David echoes Hebrews 11:13–16 and 1 Peter 2:11."
+        ],
+        [
+          "1 Chronicles 29:23",
+          "MT literally: “Solomon sat on the **throne of YHWH** as king”",
+          "Links David’s dynasty directly to YHWH’s own throne—fulfilled forever in Luke 1:32–33 and Revelation 3:21."
+        ]
+      ]
     }
   ]
 }

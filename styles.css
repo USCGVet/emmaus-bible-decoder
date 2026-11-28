@@ -1906,7 +1906,7 @@ body.has-trail {
 
 .vref-popover {
   position: fixed;
-  z-index: 138;
+  z-index: 165;
   width: min(calc(460px * max(1, var(--text-scale) * 0.9)), calc(100vw - 24px));
   max-height: min(calc(340px * max(1, var(--text-scale) * 0.88)), calc(100dvh - 96px));
   display: flex;
