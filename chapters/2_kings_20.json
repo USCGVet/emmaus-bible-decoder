@@ -1,0 +1,173 @@
+{
+  "book": "2 Kings",
+  "chapter": 20,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Mortally ill right around the Assyrian crisis, Hezekiah turns his face to the wall in weeping prayer—and before Isaiah even crosses the middle courtyard, God grants third-day healing, fifteen added years, and an astonishing sign reversing the sundial’s shadow ten steps backward! Yet prosperity tests what crisis could not: flattered by envoys from rising Babylon, Hezekiah proudly displays every royal treasure, prompting Isaiah’s stunning century-ahead prophecy naming BABYLON (not Assyria!) as Judah’s coming captor—closing with Hezekiah’s famous rock-cut Siloam Water Tunnel.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In those days was Ezekias sick [even] to death. And the prophet Esaias the son of Amos came in to him, and said to him, Thus saith the Lord, Give charge to thy household; [for] thou shalt die, and not live.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Ezekias turned to the wall, and prayed to the Lord, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Lord, remember, I pray thee, how I have walked before thee in truth and with a perfect heart, and have done that which is good in thine eyes. And Ezekias wept with a great weeping.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Esaias was in the middle court, and the word of the Lord came to him, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Turn back, and thou shalt say to Ezekias the ruler of my people, Thus saith the Lord God of thy father David, I have heard thy prayer, I have seen thy tears: behold, I will heal thee: on the third day thou shalt go up to the house of the Lord.",
+      "highlights": [
+        {
+          "phrase": "I have heard thy prayer, I have seen thy tears: behold, I will heal thee: on the third day thou shalt go up to the house of the Lord.",
+          "tag": "THIRD-DAY HEALING & GOD WHO SEES TEARS · PS 56:8 & HOS 6:2!",
+          "confidence": "locked",
+          "hebrew": "שָׁמַעְתִּי אֶת־תְּפִלָּתֶךָ רָאִיתִי אֶת־דִּמְעָתֶךָ הִנְנִי רֹפֶא לָךְ בַּיּוֹם הַשְּׁלִישִׁי תַּעֲלֶה בֵּית יְהוָה — shama‘ti et-tefillatekha ra’iti et-dim‘atekha hineni rofe lakh ba-yom ha-shelishi ta‘aleh beit YHWH (“I have heard your prayer; I have seen your tears; behold, I will heal you: on the third day you shall go up to the house of YHWH”)",
+          "lxx_greek": "Ἤκουσα τῆς προσευχῆς σου, εἶδον τὰ δάκρυά σου· ἰδοὺ ἐγὼ ἰάσομαί σε, τῇ ἡμέρᾳ τῇ τρίτῃ ἀναβήσῃ εἰς οἶκον Κυρίου — Ēkousa tēs proseuchēs sou, eidon ta dakrya sou; idou egō iasomai se, tē hēmera tē tritē anabēsē eis oikon Kyriou (“I have heard thy prayer, I have seen thy tears; behold, I will heal thee; on the third day thou shalt go up to the house of the Lord”)",
+          "nt_anchor": "Isa 38:5; Hos 6:2; Ps 56:8; Luke 24:46; Rev 21:4",
+          "plain_english": "Tender grace: God not only hears spoken words—He sees silent tears! Raised from a death sentence to enter God’s house ‘on the third day’ (carrying that rich Scripture-wide third-day resurrection cadence, Hos 6:2; Luke 24:46!), Hezekiah receives fifteen bonus years (v. 6). Yet sober wisdom also notes the bittersweet mystery of extra years: wicked King Manasseh (2 Kgs 21:1, crowned at age 12!) was born during those very fifteen added years!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And I will add to thy days fifteen years; and I will deliver thee and this city out of the hand of the king of the Assyrians, and I will defend this city for my own sake, and for my servant David's sake.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he said, Let them take a cake of figs, and lay it upon the ulcer, and he shall be well.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "take a cake of figs",
+          "note": "Warm practical balance: God promised a supernatural miracle (v. 5), yet still used an ordinary ancient fig-poultice remedy (v. 7)! Prayer and wise medicine are never enemies (cf. 1 Tim 5:23; Sirach 38:1–9)."
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And Ezekias said to Esaias, What [is] the sign that the Lord will heal me, and I shall go up to the house of the Lord on the third day?",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Esaias said, This [is] the sign from the Lord, that the Lord will perform the word which he has spoken, the shadow [of the dial] shall advance ten degrees: [or] if it should go back ten degrees [this would also be the sign].",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And Ezekias said, [It is] a light thing for the shadow to go down ten degrees: nay, but let the shadow return ten degrees backward on the dial.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And Esaias the prophet cried to the Lord: and the shadow returned back ten degrees on the dial.",
+      "highlights": [
+        {
+          "phrase": "the shadow returned back ten degrees on the dial.",
+          "tag": "THE BACKWARD SUNDIAL SIGN · STEPS OF AHAZ (ISA 38:8)!",
+          "confidence": "locked",
+          "hebrew": "וַיָּשֶׁב אֶת־הַצֵּל בַּמַּעֲלוֹת אֲשֶׁר יָרְדָה בְּמַעֲלוֹת אָחָז אֲחֹרַנִּית עֶשֶׂר מַעֲלוֹת — vayyashev et-ha-tsel ba-ma‘alot asher yardah be-ma‘alot Achaz achorannit ‘eser ma‘alot (“and He brought the shadow back ten steps by which it had gone down on the steps of Ahaz”)",
+          "lxx_greek": "καὶ ἐπέστρεψεν ἡ σκιὰ ἐν τοῖς ἀναβαθμοῖς ὀπίσω δέκα βαθμούς — kai epestrepsen hē skia en tois anabathmois opisō deka bathmous (“and the shadow turned back ten steps/degrees on the dial”)",
+          "nt_anchor": "Isa 38:8; 2 Chr 32:31; Josh 10:12–14; Sirach 48:23",
+          "plain_english": "Hebrew ‘ma‘alot’ literally means stepped staircase/sun-stair built by Ahaz, whose shadow measured hours of the day! Reversing the sun’s shadow ten steps backward (via atmospheric refraction or cosmic miracle—just as in Joshua 10!) stunned astronomers across the Near East—which is why 2 Chronicles 32:31 explains that Babylonian envoys traveled all the way to Jerusalem ‘to inquire of the WONDER that was done in the land!’"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "At that time Marodach Baladan, son of Baladan king of Babylon, sent letters and a present to Ezekias, because he had heard that Ezekias was sick.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Ezekias rejoiced at them, and shewed all the house of his spices, the silver and the gold, the spices, and the fine oil, and the armoury, and all that was found in his treasures: there was nothing which Ezekias did not shew them in his house, and in all his dominion.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Esaias the prophet went in to king Ezekias, and said to him, What said these men? and whence came they to thee? And Ezekias said, They came to me from a distant land, [even] from Babylon.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And he said, What saw they in thy house? And he said, They saw all things that [are] in my house: there was nothing in my house which I shewed not to them; yea, all that was in my treasures also.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Esaias said to Ezekias, Hear the word of the Lord:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Behold, the days come, that all things that are in thy house shall be taken, and all that thy fathers have treasured up until this day, to Babylon; and there shall not fail a word which the Lord has spoken.",
+      "highlights": [
+        {
+          "phrase": "all things that are in thy house shall be taken, and all that thy fathers have treasured up until this day, to Babylon",
+          "tag": "STUNNING CENTURY-AHEAD PROPHECY · BABYLON & DANIEL (DAN 1:3–7)!",
+          "confidence": "locked",
+          "hebrew": "הִנֵּה יָמִים בָּאִים וְנִשָּׂא כָּל־אֲשֶׁר בְּבֵיתֶךָ וַאֲשֶׁר אָצְרוּ אֲבֹתֶיךָ עַד־הַיּוֹם הַזֶּה בָּבֶלָה — hinneh yamim ba’im ve-nissa kol-asher be-veitekha va-asher atseru avotekha ‘ad-ha-yom ha-zeh Bavelah (“Behold, days are coming when everything in your house and all your fathers have stored up until this day shall be carried to Babylon”)",
+          "lxx_greek": "Ἰδοὺ ἡμέραι ἔρχονται, καὶ ληφθήσεται πάντα τὰ ἐν τῷ οἴκῳ σου, καὶ ὅσα ἐθησαύρισαν οἱ πατέρες σου ἕως τῆς ἡμέρας ταύτης, εἰς Βαβυλῶνα — Idou hēmerai erchontai, kai lēphthēsetai panta ta en tō oikō sou, kai hosa ethēsaurisan hoi pateres sou heōs tēs hēmeras tautēs, eis Babylōna (“Behold, the days come, and all things in thy house, and all that thy fathers treasured up until this day, shall be carried to Babylon”)",
+          "nt_anchor": "Isa 39:6–7; Dan 1:2–7; 2 Kgs 24:13; 2 Kgs 25:13–17",
+          "plain_english": "PAUSE AND MARVEL AT PROPHETIC PRECISION! Around 702 BC, Assyria was the sole global superpower and Merodach-Baladan of Babylon was a beaten rebel hiding in southern marshes—NO political analyst on earth would have guessed Babylon would swallow Jerusalem a full century later! Yet Isaiah predicts BOTH the exact empire (Babylon!) AND verse 18’s piercing detail: David’s royal descendants taken as court eunuchs in Babylon’s palace—fulfilled literally in DANIEL and his three friends (Dan 1:3–7)!"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And as for thy sons which shall come forth of thee, which thou shalt beget, [the enemy] shall take them, and they shall be eunuchs in the house of the king of Babylon.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Ezekias said to Esaias, Good [is] the word of the Lord which he has spoken: [only] let there be peace in my days.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "let there be peace in my days.",
+          "note": "Bittersweet closing note on a noble king: grateful for peace in his own remaining years, yet painfully unburdened by the coming catastrophe Isaiah just announced for his own children!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And the rest of the acts of Ezekias, and all his might, and all that he made, the fountain and the aqueduct, and [how] he brought water into the city, [are] not these things written in the book of the chronicles of the kings of Juda?",
+      "highlights": [
+        {
+          "phrase": "the fountain and the aqueduct, and [how] he brought water into the city",
+          "tag": "HEZEKIAH’S SILOAM TUNNEL · 1880 INSCRIPTION & POOL OF SILOAM (JOHN 9:7)!",
+          "confidence": "locked",
+          "hebrew": "אֶת־הַבְּרֵכָה וְאֶת־הַתְּעָלָה וַיָּבֵא אֶת־הַמַּיִם הָעִירָה — et-ha-berekhah ve-et-ha-te‘alah vayyave et-ha-mayim ha-‘irah (“the pool and the conduit, and how he brought the water into the city”)",
+          "lxx_greek": "τὴν κρήνην καὶ τὸν ὑδραγωγόν, καὶ εἰσήνεγκε τὸ ὕδωρ εἰς τὴν πόλιν — tēn krēnēn kai ton hydragōgon, kai eisēnenke to hydōr eis tēn polin (“the pool/fountain and the aqueduct, and how he brought the water into the city”)",
+          "nt_anchor": "2 Chr 32:30; Sirach 48:17; John 9:7; Isa 22:11",
+          "plain_english": "YOU CAN STILL WALK THROUGH THIS VERSE TODAY! Preparing for Sennacherib’s siege, Hezekiah sealed off the vulnerable Gihon Spring outside Jerusalem and carved a breathtaking 1,750-foot S-shaped tunnel straight through solid bedrock (2 Chr 32:30; Sirach 48:17). In 1880 boys wading inside discovered the Paleo-Hebrew SILOAM INSCRIPTION celebrating the thrilling moment two pickaxe teams digging from opposite ends heard each other’s shouts through three cubits of rock and broke through—pouring living water straight into the Pool of Siloam where Jesus later healed the man born blind (John 9:7)!"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And Ezekias slept with his fathers: and Manasses his son reigned in his stead.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "What 2 Chronicles 32:31 Reveals About the Babylonian Envoys Test",
+      "body": "Why did humble, prayerful Hezekiah suddenly strut his armory and silver before Merodach-Baladan’s spies (v. 13)? Second Chronicles 32:31 lifts the veil: ‘In the business of the ambassadors of the princes of Babylon... God left him, to TRY him, that He might know all that was in his heart.’ Hezekiah passed the terrifying test of Assyria’s sword with flying colors—yet stumbled on the subtler test of flattery and prosperity!"
+    }
+  ]
+}

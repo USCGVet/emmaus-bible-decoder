@@ -1,0 +1,213 @@
+{
+  "book": "2 Kings",
+  "chapter": 14,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Judah’s King Amaziah begins well—executing his father’s assassins while faithfully obeying Deuteronomy 24:16 by sparing their innocent children—but triumph over Edom puffs him with pride. Ignoring northern King Joash’s razor-sharp ‘thistle and cedar’ fable, Amaziah provokes civil war, sees Jerusalem’s wall breached and Temple looted, and later dies in conspiracy. In the north, wicked Jeroboam II nevertheless achieves Israel’s greatest territorial expansion since Solomon—historically anchoring the Galilean prophet Jonah son of Amittai and God’s covenant vow not to blot out Israel.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In the second year of Joas the son of Joachaz king of Israel, did Amessias also the son of Joas the king of Juda begin to reign.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Twenty and five years old was he when he began to reign, and he reigned twenty and nine years in Jerusalem: and his mother's name [was] Joadim of Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he did that which was right in the sight of the Lord, but not as David his father: he did according to all things that his father Joas did.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Only he removed not the high places: as yet the people sacrificed and burnt incense on the high places.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And it came to pass when the kingdom was established in his hand, that he slew his servants that had slain the king his father.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But he slew not the sons of those that had slain him; according as it is written in the book of the laws of Moses, as the Lord gave commandment, saying, The fathers shall not be put to death for the children, and the children shall not be put to death for the fathers; but every one shall die for his own sins.",
+      "highlights": [
+        {
+          "phrase": "The fathers shall not be put to death for the children, and the children shall not be put to death for the fathers; but every one shall die for his own sins.",
+          "tag": "VERBATIM TORAH LAW IN ACTION · DEUT 24:16 & EZEK 18:20!",
+          "confidence": "locked",
+          "hebrew": "לֹא־יוּמְתוּ אָבוֹת עַל־בָּנִים וּבָנִים לֹא־יוּמְתוּ עַל־אָבוֹת כִּי אִם־אִישׁ בְּחֶטְאוֹ יָמוּת — lo-yumtu avot ‘al-banim u-vanim lo-yumtu ‘al-avot ki im-ish be-chet’o yamut (“Fathers shall not be put to death for sons, nor sons put to death for fathers; rather each man shall die for his own sin”)",
+          "lxx_greek": "Οὐκ ἀποθανοῦνται πατέρες ὑπὲρ υἱῶν, καὶ υἱοὶ οὐκ ἀποθανοῦνται ὑπὲρ πατέρων· ὅτι ἀλλ’ ἢ ἕκαστος ἐν ταῖς ἁμαρτίαις αὐτοῦ ἀποθανεῖται — Ouk apothanountai pateres hyper huiōn, kai huioi ouk apothanountai hyper paterōn; hoti all’ ē hekastos en tais hamartiais autou apothaneitai (“Fathers shall not be put to death for sons, and sons shall not be put to death for fathers; but each one shall die for his own sins”)",
+          "nt_anchor": "Deut 24:16; Ezek 18:20; Jer 31:30; Gal 6:5",
+          "plain_english": "Massive historical and moral anchor! Contrary to ancient Near Eastern vendettas that exterminated entire families—and refuting skeptical claims that Deuteronomy was invented centuries later under Josiah—Amaziah cites the written ‘Book of the Law of Moses’ (Deut 24:16) verbatim around 796 BC to protect the innocent children of his father’s killers!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "He smote of Edom ten thousand in the valley of salt, and took the Rock in the war, and called its name Jethoel until this day.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "took the Rock in the war",
+          "note": "Hebrew ‘ha-Sela‘’ (‘the Cliff/Rock’, LXX ‘tēn Petran’) — Edom’s dizzying sandstone mountain fortress near modern Petra, where Amaziah later committed cruel atrocities recorded in 2 Chr 25:12."
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Then Amessias sent messengers to Joas son of Joachaz son of Ju king of Israel, saying, Come, let us look one another in the face.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Joas the king of Israel sent to Amessias king of Juda, saying, The thistle that was in Libanus sent to the cedar that was in Libanus, saying, Give my daughter to thy son to wife: and the wild beasts of the field that were in Libanus passed by and trod down the thistle.",
+      "highlights": [
+        {
+          "phrase": "The thistle that was in Libanus sent to the cedar that was in Libanus",
+          "tag": "FABLE OF THE THISTLE & CEDAR · PRIDE BEFORE A FALL!",
+          "confidence": "locked",
+          "hebrew": "הַחוֹחַ אֲשֶׁר בַּלְּבָנוֹן שָׁלַח אֶל־הָאֶרֶז אֲשֶׁר בַּלְּבָנוֹן — ha-choach asher ba-Levanon shalach el-ha-erez asher ba-Levanon (“The thistle that was in Lebanon sent to the cedar that was in Lebanon”)",
+          "lxx_greek": "Ὁ ἀκὰν ὁ ἐν τῷ Λιβάνῳ ἀπέστειλε πρὸς τὴν κέδρον τὴν ἐν τῷ Λιβάνῳ — Ho akan ho en tō Libanō apesteile pros tēn kedron tēn en tō Libanō (“The thistle that was in Lebanon sent to the cedar that was in Lebanon”)",
+          "nt_anchor": "Prov 16:18; Judg 9:8–15; Luke 14:31–32; 2 Chr 25:14–20",
+          "plain_english": "Echoing Jotham’s brilliant tree fable in Judges 9, Israel’s King Joash punctures Amaziah’s Edom-inflated ego with one devastating picture: a prickly weed demanding marriage equality with a towering Lebanon cedar—only to get casually squashed by a passing wild beast! Second Chronicles 25:14–20 adds the hidden spiritual poison: Amaziah had foolishly brought Edom’s defeated idols home to worship!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Thou hast smitten and wounded Edom, and thy heart has lifted thee up: stay at home and glorify thyself; for wherefore art thou quarrelsome to thy hurt? So [both] thou wilt fall and Juda with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Nevertheless Amessias hearkened not: so Joas king of Israel went up, and he and Amessias king of Juda looked one another in the face in Bæthsamys of Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Juda was overthrown before Israel, and [every] man fled to his tent.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Joas king of Israel took Amessias the son of Joas the son of Ochozias, in Bæthsamys; and he came to Jerusalem, and broke down the wall of Jerusalem, [beginning] at the gate of Ephraim as far as the gate of the corner, four hundred cubits.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "broke down the wall of Jerusalem",
+          "note": "Four hundred cubits (~600 feet) of Jerusalem’s northern wall torn wide open—humbling Judah’s pride and exposing the Holy City’s vulnerability whenever David’s sons forsake the Lord."
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And he took the gold, and the silver, and all the vessels that were found in the house of the Lord, and in the treasures of the king's house, and the hostages, and returned to Samaria.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the rest of the acts of Joas, [even] all that he did in his might, how he warred with Amessias king of Juda, are not these things written in the book of the chronicles of the kings of Israel?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Joas slept with his fathers, and was buried in Samaria with the kings of Israel; and Jeroboam his son reigned in his stead.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Amessias the son of Joas king of Juda lived after the death of Joas son of Joachaz king of Israel fifteen years.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the rest of the acts of Amessias, and all that he did, [are] not these written in the book of the chronicles of the kings of Juda?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And they formed a conspiracy against him in Jerusalem, and he fled to Lachis: and they sent after him to Lachis, and slew him there.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And they brought him upon horses; and he was buried in Jerusalem with his fathers in the city of David.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And all the people of Juda took Azarias, and he was sixteen years old, and made him king in the room of his father Amessias.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "He built Æloth, and restored it to Juda, after the king slept with his fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "In the fifteenth year of Amessias son of Joas king of Juda began Jeroboam son of Joas to reign over Israel in Samaria forty and one years.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And he did that which was evil in the sight of the Lord: he departed not from all the sins of Jeroboam the son of Nabat, who led Israel to sin.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "He recovered the coast of Israel from the entering in of Æmath to the sea of Araba, according to the word of the Lord God of Israel, which he spoke by his servant Jonas the son of Amathi, the prophet of Gethchopher.",
+      "highlights": [
+        {
+          "phrase": "which he spoke by his servant Jonas the son of Amathi, the prophet of Gethchopher.",
+          "tag": "HISTORICAL ANCHOR OF JONAH · REFUTING JOHN 7:52!",
+          "confidence": "locked",
+          "hebrew": "אֲשֶׁר דִּבֶּר בְּיַד־עַבְדּוֹ יוֹנָה בֶן־אֲמִתַּי הַנָּבִיא אֲשֶׁר מִגַּת הַחֵפֶר — asher dibber be-yad-‘avdo Yonah ven-Amittai ha-navi asher mig-Gat ha-Chefer (“which He spoke through His servant Jonah son of Amittai, the prophet who was from Gath-Hepher”)",
+          "lxx_greek": "ὃν ἐλάλησεν ἐν χειρὶ δούλου αὐτοῦ Ἰωνᾶ υἱοῦ Ἀμαθὶ τοῦ προφήτου τοῦ ἐκ Γεθχοφέρ — hon elalēsen en cheiri doulou autou Iōna huiou Amathi tou prophētou tou ek Gethchopher (“which He spoke by the hand of His servant Jonah son of Amittai, the prophet from Gath-Hepher”)",
+          "nt_anchor": "Jonah 1:1; Matt 12:39–41; John 7:52; Amos 6:14",
+          "plain_english": "THREE electrifying discoveries packed into ONE verse! (1) It anchors the Book of Jonah in verifiable 8th-century history under Jeroboam II (~782–753 BC). (2) Gath-Hepher lies in Lower GALILEE just three miles northeast of Nazareth—completely blowing up the Pharisees’ arrogant claim in John 7:52 (‘out of Galilee ariseth no prophet’!). (3) Because Jonah was a fierce Israelite patriot prophesying Israel’s expansion, we instantly understand why his flesh revolted when God later sent him to preach mercy to Israel’s rising nemesis, Nineveh!"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "For the Lord saw [that] the affliction of Israel [was] very bitter, and that they were few in number, straitened and in want, and destitute, and Israel had no helper.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And the Lord said that he would not blot out the seed of Israel from under heaven; so he delivered them by the hand of Jeroboam the son of Joas.",
+      "highlights": [
+        {
+          "phrase": "the Lord said that he would not blot out the seed of Israel from under heaven",
+          "tag": "SECOND JOSEPH CHARTER VOW · ISRAEL WILL NEVER BE BLOTTED OUT!",
+          "confidence": "locked",
+          "hebrew": "וְלֹא־דִבֶּר יְהוָה לִמְחוֹת אֶת־שֵׁם יִשְׂרָאֵל מִתַּחַת הַשָּׁמָיִם — ve-lo-dibber YHWH limchot et-shem Yisra’el mit-tachat ha-shamayim (“And YHWH had not said that He would blot out the name of Israel from under heaven”)",
+          "lxx_greek": "καὶ οὐκ ἐλάλησε Κύριος ἐξαλεῖψαι τὸ σπέρμα Ἰσραὴλ ὑποκάτωθεν τοῦ οὐρανοῦ — kai ouk elalēse Kyrios exaleipsai to sperma Israēl hypokatōthen tou ouranou (“and the Lord said not to blot out the seed of Israel from under heaven”)",
+          "nt_anchor": "2 Kgs 13:23; Jer 31:35–37; Rom 11:1–2; Deut 32:26–27",
+          "plain_english": "Look at the subtle LXX⇄MT richness: Hebrew reads ‘the NAME [shem] of Israel,’ while the Septuagint reads ‘the SEED [sperma] of Israel’! Both proclaim the exact same unbreakable Joseph-Charter promise: even when Israel’s kings are undeserving (v. 24), God sees their bitter affliction (v. 26) and refuses to blot Jacob’s seed off the face of the earth—a promise standing firm until the heavens pass away (Jer 31:35–37)!"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And the rest of the acts of Jeroboam, and all that he did, and his mighty deeds, which he achieved in war, and how he recovered Damascus and Æmath to Juda in Israel, [are] not these things written in the book of the chronicles of the kings of Israel?",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And Jeroboam slept with his fathers, even with the kings of Israel; and Zacharias his son reigned in his stead.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "The Golden Illusion of Jeroboam II: Why Amos & Hosea Thundered Right Here",
+      "body": "Outwardly, Jeroboam II’s 41-year reign (vv. 23–29) looked like a miracle of booming wealth, ivory palaces, and Solomonic borders restored from Lebo-Hamath to the Dead Sea! Yet right beneath this glittering boom, God dispatched Amos and Hosea to warn that luxury without justice or covenant fidelity was ripe fruit ready for harvest (Amos 8:1–2)—and within thirty years of Jeroboam II’s death, Assyria wiped Samaria off the map!"
+    }
+  ]
+}
