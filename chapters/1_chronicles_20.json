@@ -1,0 +1,108 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 20,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "A brief, punchy eight-verse bridge containing one of biblical textual criticism’s most celebrated triumphs! After Joab captures Ammonite Rabbah and places the massive gold-talent crown of Ammon’s idol ‘Milcom’ upon David’s head (gracefully passing over the Bathsheba fall already seared into 2 Samuel 11–12!), verses 4–8 chronicle three fierce giant-slaying duels in Gath—preserving the undamaged original reading that Elhanan slew ‘LAHMI THE BROTHER OF GOLIATH,’ cleanly solving the famous scribal slip in 2 Samuel 21:19!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass at the return of the year, at the [time of the] going forth of kings [to war], that Joab gathered the whole force of the army, and they ravaged the land of the children of Ammon; and he came and besieged Rabba. But David abode in Jerusalem. And Joab smote Rabba and destroyed it.",
+      "highlights": [
+        {
+          "phrase": "But David abode in Jerusalem.",
+          "tag": "WHY CHRONICLES OMITS BATHSHEBA · COMPLEMENTARY PURPOSE TO SAMUEL!",
+          "confidence": "locked",
+          "hebrew": "וְדָוִיד יֹשֵׁב בִּירוּשָׁלָיִם — ve-David yoshev bi-Yrushalayim (“But David remained at Jerusalem”)",
+          "lxx_greek": "καὶ Δαυὶδ ἐκάθητο ἐν Ἰερουσαλήμ — kai Dauid ekathēto en Ierousalēm (“But David stayed in Jerusalem”)",
+          "nt_anchor": "2 Sam 11:1; 2 Sam 12:26–31; 1 Chr 21:1–17",
+          "plain_english": "Notice how honest yet purposeful Chronicles is! It is NOT hiding David’s sinfulness—the very next chapter (ch. 21) spotlights David’s terrible census sin in full detail because that sin birthed the Temple site on Mount Moriah! Here, knowing every Jewish reader already knew 2 Samuel 11–12 and Psalm 51 by heart, the Chronicler preserves the quiet signpost ‘But David stayed in Jerusalem’ and presses straight on toward David’s public covenant victories."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And David took the crown of Molchom their king off his head, and the weight of it was found [to be] a talent of gold, and on it were precious stones; and it was [placed] on the head of David: and he brought out the spoils of the city [which were] very great.",
+      "highlights": [
+        {
+          "phrase": "took the crown of Molchom their king off his head, and the weight of it was found [to be] a talent of gold",
+          "tag": "MT⇄LXX KEY · ‘THEIR KING’ VS. AMMON’S IDOL ‘MILCOM’!",
+          "confidence": "locked",
+          "hebrew": "וַיִּקַּח דָּוִיד אֶת־עֲטֶרֶת־מַלְכָּם מֵעַל רֹאשׁוֹ וַיִּמְצָאֶהָ מִשְׁקַל כִּכַּר־זָהָב — vayyiqqach David et-‘ateret-malkam me-‘al rosho vayyimtsa’eha mishqal kikkar-zahav (“And David took the crown of their king [or: of Milcom!] from his head, and found its weight to be a talent of gold”)",
+          "lxx_greek": "καὶ ἔλαβε Δαυὶδ τὸν στέφανον Μολχὸμ βασιλέως αὐτῶν ἀπὸ τῆς κεφαλῆς αὐτοῦ, καὶ εὑρέθη ὁ σταθμὸς αὐτοῦ τάλαντον χρυσίου — kai elabe Dauid ton stephanon Molchom basileōs autōn apo tēs kephalēs autou, kai heurethē ho stathmos autou talanton chrysiou (“and David took the crown of Molchom their king off his head, and its weight was found to be a talent of gold”)",
+          "nt_anchor": "2 Sam 12:30; 1 Kgs 11:5, 33; Zeph 1:5",
+          "plain_english": "CLEVER HEBREW CONSONANT SOLUTION! Ever wonder how a human king could possibly wear a 75-pound (‘one talent’!) solid gold crown on his head? Look at the Septuagint (‘Molchom’) and the unvocalized Hebrew consonants M-L-K-M: it reads MILCOM—the giant stone idol-god of the Ammonites (1 Kgs 11:5)! David stripped the massive 75-pound jeweled crown straight off Ammon’s defeated idol statue and had it ceremonially held above his own head in triumph!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And he brought out the people that were in it, and sawed them asunder with saws, and [cut them] with iron axes, and with harrows: and thus David did to all the children of Ammon. And David and all his people returned to Jerusalem.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "sawed them asunder",
+          "note": "ONE-LETTER HEBREW VARIANT! Compare 2 Sam 12:31 ‘vayyasem’ (‘put them to work WITH saws, picks, and axes’ = forced labor!) vs. 1 Chr 20:3 ‘vayyasar’ (‘sawed’ — a single consonant shift from Mem to Resh!). Most scholars recognize 2 Samuel’s forced-labor reading as the historical meaning."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And it came to pass afterward that there was again war with the Philistines in Gazer: then Sobochai the Sosathite smote Saphut of the sons of the giants, and laid him low.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And there [was] war again with the Philistines; and Eleanan the son of Jair smote Lachmi the brother of Goliath the Gittite, and the wood of his spear [was] as a weavers' beam.",
+      "highlights": [
+        {
+          "phrase": "Eleanan the son of Jair smote Lachmi the brother of Goliath the Gittite, and the wood of his spear [was] as a weavers' beam.",
+          "tag": "TEXTUAL CRITICISM TRIUMPH · SOLVING 2 SAM 21:19 ONCE FOR ALL!",
+          "confidence": "locked",
+          "hebrew": "וַיַּךְ אֶלְחָנָן בֶּן־יָעוֹר אֶת־לַחְמִי אֲחִי גָּלְיָת הַגִּתִּי וְעֵץ חֲנִיתוֹ כִּמְנוֹר אֹרְגִים — vayyakh Elchanan ben-Ya‘or et-Lachmi achi Golyat ha-Gitti ve-‘ets chanito ki-menor oregim (“and Elhanan son of Jair struck down LAHMI THE BROTHER OF GOLIATH the Gittite, the shaft of whose spear was like a weaver’s beam”)",
+          "lxx_greek": "καὶ ἐπάταξεν Ἐλεανὰν υἱὸς Ἰαῒρ τὸν Λαχμὶ ἀδελφὸν Γολιὰθ τοῦ Γεθθαίου, καὶ ξύλον δόρατος αὐτοῦ ὡς ἀντίον ὑφαινόντων — kai epataxen Eleanan huios Iair ton Lachmi adelphon Goliath tou Geththaiou, kai xylon doratos autou hōs antion hyphainontōn (“and Elhanan son of Jair smote LAHMI THE BROTHER OF GOLIATH the Gittite, and the shaft of his spear was like a weaver’s beam”)",
+          "nt_anchor": "2 Sam 21:19; 1 Sam 17:7, 49–51",
+          "plain_english": "APPLAUD THE PRESERVATION OF SCRIPTURE! Skeptics love pointing to 2 Samuel 21:19 (where a Hebrew scribe accidentally misread the consonants ‘et-Lachmi’ as ‘Beit ha-Lachmi’ [‘the Bethlehemite’] and ‘achi’ [‘brother of’] as ‘et,’ making it look like Elhanan killed Goliath instead of David!). Right here in 1 Chronicles 20:5, the untouched original text shines crystal clear: ‘Elhanan son of Jair slew LAHMI, THE BROTHER OF GOLIATH the Gittite!’ Comparing parallel biblical manuscripts resolves apparent ‘contradictions’ cleanly!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And there was again war in Geth, and there was a man of extraordinary size, and his fingers [and toes were] six on each hand and foot, four and twenty; and he was descended from the giants.",
+      "highlights": [
+        {
+          "phrase": "a man of extraordinary size, and his fingers [and toes were] six on each hand and foot, four and twenty; and he was descended from the giants.",
+          "tag": "SIX-FINGERED REPHAIM GIANTS OF GATH · GEN 6:4 & JOSH 11:22 ECHO!",
+          "confidence": "locked",
+          "hebrew": "אִישׁ מִדָּה וְאֶצְבְּעֹתָיו שֵׁשׁ־וָשֵׁשׁ עֶשְׂרִים וְאַרְבַּע וְגַם־הוּא נוֹלַד לְהָרָפָא — ish middah ve-etsbe‘otav shesh-va-shesh ‘esrim ve-arba‘ ve-gam-hu nolad le-ha-Rafa (“a man of great stature, whose fingers and toes were six and six, twenty-four in number; and he too was descended from the Rephaim [giants]”)",
+          "lxx_greek": "ἀνὴρ ὑπερμεγέθης, καὶ δάκτυλοι αὐτοῦ ἓξ καὶ ἕξ, εἴκοσι τέσσαρες· καὶ οὗτος ἦν ἀπόγονος γιγάντων — anēr hypermegethēs, kai daktyloi autou hex kai hex, eikosi tessares; kai houtos ēn apogonos gigantōn (“a man of extraordinary stature, and his fingers and toes were six and six, twenty-four; and he also was a descendant of the giants [gigantōn]”)",
+          "nt_anchor": "2 Sam 21:20–22; Josh 11:21–22; Deut 2:11; Gen 6:4",
+          "plain_english": "Remember Joshua 11:22? Centuries earlier, Joshua cleared the Anakim giants out of Judah’s hills—except a small surviving pocket left in GAZA, ASHDOD, AND GATH! Right here David’s Nephew Jonathan and his champions finish what Joshua began, toppling the last genetic polydactyl Rephaim warriors of Gath (echoing why David picked up FIVE smooth stones in 1 Sam 17:40—Goliath had four giant kinsmen!)."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And he defied Israel, and Jonathan the son of Samaa the brother of David slew him.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "These were born to Rapha in Geth; all four were giants, and they fell by the hand of David, and by the hand of his servants.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "born to Rapha in Geth",
+          "note": "‘Ha-Rafa’ (‘the Giant / ancestor of the Rephaim’). Notice the closing triumph: EVERY descendant of the giants fell ‘by the hand of David, and by the hand of his servants’—just as Christ equips His servants to trample every giant enemy under foot (Rom 16:20)!"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why David’s Servants Finished Slaying the Giants (vv. 4–8)",
+      "body": "When David was a shepherd boy, he slew Goliath ALONE (1 Sam 17). Decades later, David’s contagious courage had raised up a whole generation of giant-slayers—Sibbecai, Elhanan, and Jonathan—who stepped forward to finish off Gath’s remaining Rephaim! Great spiritual leaders don’t stay lone heroes; they multiply giant-slayers!"
+    }
+  ]
+}

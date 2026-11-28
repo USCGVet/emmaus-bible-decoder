@@ -1,0 +1,288 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 9,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Closing the nine-chapter genealogical prologue, chapter 9 leaps right over the seventy-year Babylonian exile to show Jerusalem resettled—NOT by Judah alone, but by ‘children of Judah, Benjamin, EPHRAIM, AND MANASSEH’ dwelling together as one covenant family! Alongside returning priests and Korahite Temple gatekeepers entrusted with the morning sanctuary keys, Chronicles spotlights full-time Levitical choirs praising God day and night before bridging smoothly into Saul’s genealogy and chapter 10’s battle of Gilboa.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And [this is] all Israel, [even] their enrolment: and these [are] written down in the book of the kings of Israel and Juda, with the [names of them] that were carried away to Babylon for their transgressions.",
+      "highlights": [
+        {
+          "phrase": "carried away to Babylon for their transgressions.",
+          "tag": "EXILE DIAGNOSED HONESTLY · HEBREW ‘MA‘AL’ (COVENANT UNFAITHFULNESS)",
+          "confidence": "locked",
+          "hebrew": "הָגְלוּ לְבָבֶל בְּמַעֲלָם — hoglu le-Vavel be-ma‘alam (“were exiled to Babylon because of their unfaithfulness [ma‘al]”)",
+          "lxx_greek": "τῶν ἀποικισθέντων εἰς Βαβυλῶνα ἐν ταῖς ἀδικίαις αὐτῶν — tōn apoikisthentōn eis Babylōna en tais adikiais autōn (“of those who were carried away to Babylon for their transgressions”)",
+          "nt_anchor": "1 Chr 10:13; 2 Chr 36:14; Dan 9:7; Lev 26:40",
+          "plain_english": "Honest, unsentimental spiritual diagnosis! Using his signature word ‘ma‘al’ (treacherous breach of covenant loyalty—the same word used of Achan in 2:7 and Saul in 10:13!), the Chronicler reminds returning exiles WHY Babylon happened—so that the rebuilt city in vv. 2–34 will rest on wholehearted fidelity rather than repeating old sins."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And they that dwelt before in their possessions in the cities of Israel, the priests, the Levites, and the appointed ones.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And there dwelt in Jerusalem some of the children of Juda, and of the children of Benjamin, and of the children of Ephraim, and Manasse.",
+      "highlights": [
+        {
+          "phrase": "there dwelt in Jerusalem some of the children of Juda, and of the children of Benjamin, and of the children of Ephraim, and Manasse.",
+          "tag": "JOSEPH CHARTER LANDMARK · EPHRAIM & MANASSEH LIVING IN JERUSALEM!",
+          "confidence": "locked",
+          "hebrew": "וּבִירוּשָׁלִַם יָשְׁבוּ מִן־בְּנֵי יְהוּדָה וּמִן־בְּנֵי בִנְיָמִן וּמִן־בְּנֵי אֶפְרַיִם וּמְנַשֶּׁה — u-vi-Yrushalayim yashvu min-benei Yehudah u-min-benei Vinyamin u-min-benei Efrayim u-Menasheh (“And in Jerusalem lived some of the sons of Judah, some of the sons of Benjamin, and some of the sons of Ephraim and Manasseh”)",
+          "lxx_greek": "καὶ ἐν Ἰερουσαλὴμ κατῴκησαν ἀπὸ τῶν υἱῶν Ἰούδα, καὶ ἀπὸ τῶν υἱῶν Βενιαμίν, καὶ ἀπὸ τῶν υἱῶν Ἐφραὶμ καὶ Μανασσῆ — kai en Ierousalēm katōkēsan apo tōn huiōn Iouda, kai apo tōn huiōn Beniamin, kai apo tōn huiōn Ephraim kai Manassē (“and in Jerusalem dwelt some of the children of Judah, and of the children of Benjamin, and of the children of Ephraim and Manasseh”)",
+          "nt_anchor": "Ezek 37:15–22; Luke 2:36; Acts 26:7; Jas 1:1",
+          "plain_english": "BLOWS UP THE MYTH OF ‘PERMANENTLY LOST NORTHERN TRIBES’! Look right at the census of resettled Jerusalem: side by side with Judah and Benjamin live the sons of JOSEPH—EPHRAIM AND MANASSEH! Refugees who came south under Asa, Hezekiah, and Josiah (2 Chr 15:9; 30:11) reunited with Judah so that post-exilic Jerusalem represented ALL TWELVE TRIBES (just as Paul later calls Israel ‘our twelve tribes’ in Acts 26:7)!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And Gnothi, and the son of Samiud, the son of Amri, the son of Ambraim, the son of Buni, son of the sons of Phares, the son of Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And of the Selonites; Asaia his first-born, and his sons.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Of the sons of Zara; Jeel, and their brethren, six hundred and ninety.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And of the sons of Benjamin; Salom, son of Mosollam, son of Odouia, son of Asinu.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Jemnaa son of Jeroboam, and Elo: these [are] the sons of Ozi the son of Machir: and Mosollam, son of Saphatia, son of Raguel, son of Jemnai;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and their brethren according to their generations, nine hundred and fifty-six, all the men [were] heads of families according to the houses of their fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And of the priests; Jodaë, and Joarim, and Jachin,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "and Azaria the son of Chelcias, the son of Mosollam, the son of Sadoc, the son of Maraïoth, the son of Achitob, the ruler of the house of God;",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and Adaia son of Iraam, son of Phascor, son of Melchia, and Maasaia son of Adiel, son of Ezira, son of Mosollam, son of Maselmoth, son of Emmer;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and their brethren, chiefs of their families, a thousand seven hundred and sixty, mighty [men] for the work of the ministration of the house of God.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And of the Levites; Samaia son of Asob, son of Ezricam, son of Asabia, of the sons of Merari.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Bacbacar, and Ares, and Galaal, and Matthanias son of Micha, son of Zechri, son of Asaph;",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and Abdia, son of Samia, son of Galaal, son of Idithun, and Barachia son of Ossa, son of Helcana—who dwelt in the villages of the Notephatites.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The door-keepers; Salom, Acum, Telmon, and Diman, and their brethren; Salom [was] the chief;",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and [he waited] hitherto in the king's gate eastward: these [are] the gates of the companies of the sons of Levi.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Sellum the son of Core, the son of Abiasaph, the son of Core, and his brethren belonging to the house of his father, the Corites [were] over the works of the service, keeping the watches of the tabernacle, and their fathers over the camp of the Lord, keeping the entrance.",
+      "highlights": [
+        {
+          "phrase": "the Corites [were] over the works of the service, keeping the watches of the tabernacle",
+          "tag": "KORAHITE DOORKEEPERS · PSALM 84:10 IN LIVE ACTION!",
+          "confidence": "locked",
+          "hebrew": "בְּנֵי־קֹרַח עַל מְלֶאכֶת הָעֲבוֹדָה שֹׁמְרֵי הַסִּפִּים לָאֹהֶל — benei-Qorach ‘al mele’khet ha-‘avodah shomrei ha-sippim la-ohel (“the sons of Korah were over the work of the service, keepers of the thresholds of the tent”)",
+          "lxx_greek": "οἱ Κορῖται ἐπὶ τῶν ἔργων τῆς λειτουργίας, φυλάσσοντες τὰς φυλακὰς τῆς σκηνῆς — hoi Koritai epi tōn ergōn tēs leitourgias, phylassontes tas phylakas tēs skēnēs (“the Korahites were over the works of the service, keeping the watches of the tabernacle”)",
+          "nt_anchor": "Ps 84:10; Num 26:11; 1 Chr 9:27; Mark 13:34",
+          "plain_english": "NOW Psalm 84:10 explodes in full color! When the Sons of Korah sang, ‘I had rather be a DOORKEEPER [standing at the threshold] in the house of my God, than to dwell in the tents of wickedness,’ they were singing literally about THEIR OWN sacred hereditary calling—holding the morning keys to swing open the Temple gates at sunrise (v. 27)!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And Phinees son of Eleazar was head over them before the Lord, and these [were] with him.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Phinees son of Eleazar was head over them",
+          "note": "Remember zealous Phinehas from Numbers 25:7–13! Because he guarded the sanctuary’s holiness in the wilderness, Chronicles honors him as the historic prototype of every faithful Temple watchman."
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Zacharias the son of Mosollami [was] keeper of the door of the tabernacle of witness.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "All the chosen porters in the gates [were] two hundred and twelve, these [were] in their courts, [this was] their distribution: these David and Samuel the seer established in their charge.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And these and their sons [were] over the gates in the house of the Lord, and in the house of the tabernacle, to keep watch.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "The gates were toward the four winds, eastward, westward, northward, southward.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And their brethren [were] in their courts, to enter in weekly from time to time with these.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "For four strong [men] have the charge of the gates; and the Levites were over the chambers, and they keep watch over the treasures of the house of God.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For the charge [was] upon them, and these [were] charged with the keys to open the doors of the temple every morning.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And [some] of them [were appointed] over the vessels of service, that they should carry them in by number, and carry them out by number.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And [some] of them [were] appointed over the furniture, and over all the holy vessels, and over the fine flour, the wine, the oil, the frankincense, and the spices.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And some of the priests were makers of the ointment, and [appointed to prepare] the spices.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And Matthathias of the Levites, (he [was] the first-born of Salom the Corite,) [was set] in charge over the sacrifices of meat-offering of the pan belonging to the high priest.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And Banaias the Caathite, from among their brethren, [was set] over the shewbread, to prepare it every sabbath.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And these [were] the singers, heads of families of the Levites, [to whom were] established daily courses, for they were employed in the services day and night.",
+      "highlights": [
+        {
+          "phrase": "they were employed in the services day and night.",
+          "tag": "24/7 TEMPLE PRAISE · EARTHLY SHADOW OF REV 4:8 & 7:15!",
+          "confidence": "locked",
+          "hebrew": "כִּי־יוֹמָם וָלַיְלָה עֲלֵיהֶם בַּמְּלָאכָה — ki-yomam va-laylah ‘aleihem ba-melakhah (“for day and night they were on duty in the work [of song]”)",
+          "lxx_greek": "ὅτι ἡμέρας καὶ νυκτὸς ἐπ’ αὐτοῖς ἐν τοῖς ἔργοις — hoti hēmeras kai nyktos ep’ autois en tois ergois (“for day and night they were employed in the services”)",
+          "nt_anchor": "Ps 134:1–2; Luke 2:37; Rev 4:8; Rev 7:15",
+          "plain_english": "Relieved of every competing chore so their entire lives could be poured into song, these Levitical choirs maintained unceasing day-and-night worship around God’s dwelling—an unmistakable earthly mirror of heaven’s throne-room chorus who ‘rest not day and night’ crying ‘Holy, holy, holy’ (Rev 4:8)!"
+        }
+      ]
+    },
+    {
+      "verse": 34,
+      "text": "These [were] the heads of the families of the Levites according to their generations; these chiefs dwelt in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And Jeël the father of Gabaon dwelt in Gabaon; and his wife's name [was] Moöcha.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And his first-born son [was] Abdon, and [he had] Sur, and Kis, and Baal, and Ner, and Nadab,",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "and Gedur and [his] brother, and Zacchur, and Makeloth.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And Makeloth begot Samaa: and these dwelt in the midst of their brethren in Jerusalem, [even] in the midst of their brethren.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And Ner begot Kis, and Kis begot Saul, and Saul begot Jonathan, and Melchisue, and Aminadab, and Asabal.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Kis begot Saul",
+          "note": "Repeated intentionally from 8:33–38 as a literary runway launching directly into King Saul’s tragic fall on Mount Gilboa in 1 Chronicles 10:1!"
+        }
+      ]
+    },
+    {
+      "verse": 40,
+      "text": "And the son of Jonathan [was] Meribaal: and Meribaal begot Micha.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And the sons of Micha [were] Phithon and Malach, and Tharach.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And Achaz begot Jada: and Jada begot Galemeth, and Gazmoth, and Zambri; and Zambri begot Massa.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And Massa begot Baana, and Rhaphaïa [was] his son, Elasa his son, Esel his son.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And Esel had six sons, and these [were] their names; Esricam his first-born, and Ismael, and Saraia, and Abdia, and Anan, and Asa: these [were] the sons of Esel.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why Every Ordinary Temple Task (Baking Bread, Counting Bowls, Unlocking Doors) Matters to God",
+      "body": "Read vv. 26–32 with fresh gratitude! Scripture immortalizes by name the Levites who opened doors at dawn (v. 27), counted cups in and out (v. 28), mixed anointing spices (v. 30), baked flat-pan cakes (v. 31), and arranged fresh Sabbath showbread every week (v. 32). In God’s Kingdom there is no such thing as ‘unspiritual’ behind-the-scenes service (Col 3:23–24)!"
+    }
+  ]
+}

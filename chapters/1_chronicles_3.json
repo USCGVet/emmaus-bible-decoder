@@ -1,0 +1,178 @@
+{
+  "book": "1 Chronicles",
+  "chapter": 3,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The complete royal dynasty of King David—the ONLY uninterrupted multi-century family tree in the ancient world bridging before, through, and SIX generations AFTER the Babylonian exile! Right in verse 5 sits the master key harmonizing Matthew 1 and Luke 3 (Bathsheba’s two royal sons, Solomon AND Nathan!), while verses 17–19 resolve Zerubbabel’s Levirate lineage through Shealtiel and Pedaiah—proving David’s Messianic lamp never flickered out in Babylon.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now these were the sons of David that were born to him in Chebron; the first-born Amnon, [born] of Achinaam the Jezraelitess; the second Damniel, of Abigaia the Carmelitess.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the second Damniel, of Abigaia",
+          "note": "Wise Abigail’s son is named ‘Chileab’ in 2 Samuel 3:3 and ‘Daniel’ (‘God is my Judge’ — misspelled ‘Damniel’ in Brenton) here! Having two names (a birth name and a throne/covenant name) was completely normal in ancient Israel."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "The third, Abessalom, the son of Mocha the daughter of Tholmai king of Gedsur; the fourth, Adonia the son of Aggith.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "The fifth, Saphatia, [the son] of Abital; the sixth, Jethraam, [born] of Agla his wife.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Six were born to him in Chebron; and he reigned there seven years and six months: and he reigned thirty-three years in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And these were born to him in Jerusalem; Samaa, Sobab, Nathan, and Solomon; four [of] Bersabee the daughter of Amiel:",
+      "highlights": [
+        {
+          "phrase": "Samaa, Sobab, Nathan, and Solomon; four [of] Bersabee",
+          "tag": "MASTER KEY HARMONIZING MATTHEW 1 (SOLOMON) & LUKE 3 (NATHAN)!!",
+          "confidence": "locked",
+          "hebrew": "שִׁמְעָא וְשׁוֹבָב וְנָתָן וּשְׁלֹמֹה אַרְבָּעָה לְבַת־שׁוּעַ — Shim‘a ve-Shovav ve-Natan u-Shlomoh arba‘ah le-Vat-Shua‘ (“Shimea, Shobab, Nathan, and Solomon—four by Bath-shua [Bathsheba]”)",
+          "lxx_greek": "Σαμαά, Σωβάβ, Νάθαν, καὶ Σαλωμών· τέσσαρες τῇ Βηρσαβεέ — Samaa, Sōbab, Nathan, kai Salōmōn; tessares tē Bērsabee (“Shimea, Shobab, Nathan, and Solomon; four by Bathsheba”)",
+          "nt_anchor": "Matt 1:6–16; Luke 3:23–31; Jer 22:30; 2 Sam 5:14",
+          "plain_english": "TREASURE THIS SINGLE VERSE! Ever wonder why Matthew 1 and Luke 3 list two different genealogies between David and Jesus? Look right here at Bathsheba’s two sons: MATTHEW 1:6–16 traces Joseph’s legal royal title through SOLOMON (which hits the prophetic curse on Jeconiah in Jer 22:30—no biological descendant of Jeconiah could prosper on David’s throne!), while LUKE 3:31 traces Mary’s biological bloodline through Solomon’s full brother NATHAN! Because Jesus was virgin-born of Mary (through Nathan) yet legally adopted by Joseph (through Solomon), He inherits David’s legal crown WITHOUT inheriting Jeconiah’s blood curse! Pure divine genius!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "and Ebaar, and Elisa, and Eliphaleth,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "and Nagai, and Naphec, and Japhie,",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "and Helisama, and Eliada, and Eliphala, nine.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "All [these were] the sons of David, besides the sons of the concubines, and [there was also] Themar their sister.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "The sons of Solomon; Roboam, Abia his son, Asa his son, Josaphat his son,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Joram his son, Ochozias his son, Joas his son,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Amasias his son, Azarias his son, Joathan his son,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Achaz his son, Ezekias his son, Manasses his son,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Amon his son, Josia his son.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the sons of Josia; the first-born Joanan, the second Joakim, the third Sedekias, the fourth Salum.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And the sons of Joakim; Jechonias his son, Sedekias his son.",
+      "highlights": [
+        {
+          "phrase": "the sons of Joakim; Jechonias his son",
+          "tag": "JECONIAH / JEHOIACHIN · DAVID’S DYNASTY SURVIVING BABYLON!",
+          "confidence": "locked",
+          "hebrew": "וּבְנֵי יְהוֹיָקִים יְכָנְיָה בְנוֹ — u-venei Yehoyaqim Yekhonyah veno (“And the sons of Jehoiakim: Jeconiah his son”)",
+          "lxx_greek": "καὶ υἱοὶ Ἰωακίμ· Ἰεχονίας υἱὸς αὐτοῦ — kai huioi Iōakim; Iechonias huios autou (“and the sons of Jehoiakim: Jeconiah his son”)",
+          "nt_anchor": "2 Kgs 24:12; 2 Kgs 25:27–30; Jer 22:24–30; Matt 1:11–12",
+          "plain_english": "In v. 17 Hebrew calls him ‘Jeconiah the CAPTIVE’ (‘Assir’ — transliterated as a proper name ‘Asir’ in LXX!). Yet even inside Babylon’s prison, God preserved David’s lineage alive—producing Shealtiel and Zerubbabel, whom God later lifted as His restored ‘signet ring’ (Hag 2:23), reversing the despair of exile!"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And the sons of Jechonias; Asir, Salathiel his son,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Melchiram, and Phadaias, and Sanesar, and Jekimia, and Hosamath, and Nabadias.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the sons of Phadaias; Zorobabel, and Semei: and the sons of Zorobabel; Mosollam, and Anania, and Salomethi [was] their sister.",
+      "highlights": [
+        {
+          "phrase": "the sons of Phadaias; Zorobabel",
+          "tag": "SOLVING ZERUBBABEL’S TWO FATHERS · DEUT 25:5 LEVIRATE MARRIAGE!",
+          "confidence": "locked",
+          "hebrew": "וּבְנֵי פְדָיָה זְרֻבָּבֶל — u-venei Fedayah Zerubbavel (“And the sons of Pedaiah: Zerubbabel”)",
+          "lxx_greek": "καὶ υἱοὶ Φαδαΐας· Ζοροβάβελ — kai huioi Phadaias; Zorobabel (“and the sons of Pedaiah: Zerubbabel”)",
+          "nt_anchor": "Ezra 3:2; Hag 1:1; Hag 2:23; Matt 1:12; Luke 3:27; Deut 25:5–6",
+          "plain_english": "Sharp Bible students notice a classic puzzle: Ezra 3:2, Haggai 1:1, Matthew 1:12, and Luke 3:27 ALL call Zerubbabel ‘the son of SHEALTIEL,’ yet 1 Chronicles 3:19 lists him as the son of Shealtiel’s brother ‘PEDAIAH’! Deuteronomy 25:5–6 solves it effortlessly: when eldest brother Shealtiel died childless (or adopted his nephew), younger brother Pedaiah married his widow under Levirate law so that Zerubbabel was biologically Pedaiah’s son yet legally registered as Shealtiel’s heir!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And Asube, and Ool, and Barachia, and Asadia, and Asobed, five.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the sons of Anania, Phalettia, and Jesias his son, Raphal his son, Orna his son, Abdia his son, Sechenias his son.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And the son of Sechenias; Samaia: and the sons of Samaia; Chattus, and Joel, and Berri and Noadia, and Saphath, six.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And the sons of Noadia: Elithenan, and Ezekia, and Ezricam, three.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the sons of Elithenan; Odolia, and Heliasebon, and Phadaia, and Akub, and Joanan, and Dalaaïa, and Anan, seven.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And the sons of Elithenan",
+          "note": "Notice the LXX extends David’s lineage even further past Zerubbabel than MT’s six generations (MT = ~400 BC; LXX’s extra ‘his son’ phrasing stretches ~11 generations), giving valuable historical clues for dating the completion of Chronicles!"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why 1 Chronicles 3 Is One of the Greatest Quiet Miracles in Scripture",
+      "body": "Look across 1 Chronicles 3:10–24! Every single northern Israelite dynasty vanished within one to four generations (Jeroboam, Baasha, Omri, Jehu), and every ancient empire (Assyria, Babylon, Persia) rose and crumbled—yet ONE single family line from David through Solomon, Hezekiah, Josiah, Jeconiah, Zerubbabel, and post-exilic heirs stretched unbroken across six hundred turbulent years right toward Bethlehem, proving God’s oath in 2 Samuel 7:16 is indestructible!"
+    }
+  ]
+}
