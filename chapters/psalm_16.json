@@ -1,0 +1,181 @@
+{
+  "book": "Psalm",
+  "chapter": 16,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Pentecost Resurrection Psalm (`vv. 8–11` — BOTH Personal Notes Honored!) — **YHWH as Portion, Cup & Heritage (`vv. 5–6`)**, **VERBATIM PENTECOST QUOTE IN `ACTS 2:25–28` (`vv. 8–9`)**, **Personal Note (`v. 10` — `ACTS 2:31` & `13:35`): “Thou Wilt Not Leave My Soul in Hades Nor Suffer Thine Holy One to See Corruption!” (Singular LXX Lock!)**, and **Personal Note (`v. 11`): Path of Life, Fullness of Joy & Full Biblical Sweetness / Sweet-Sleep Chain (`Prov 30:20; Ps 34:7–8; 36:8–9; 92:10, 14; Eccl 5:12; Prov 3:24; Jer 31:26–27; Irenaeus AH 4.31.2; Song 2:3`)**!",
+  "anchors": [
+    "personal_note",
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A writing of David. Keep me, O Lord; for I have hoped in thee.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "A writing of David.",
+          "greek": "Στηλογραφία τῷ Δαυιδ",
+          "tag": "Miktam = Carved Monument (`στηλογραφία`)",
+          "tip": "LXX renders enigmatic Hebrew `מִכְתָּם` (*Miktam*) as `στηλογραφία` (*an inscription carved in stone*) — fitting a Resurrection prophecy engraved for eternity!"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "I said to the Lord, Thou art my Lord; for thou hast no need of my goodness.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "On behalf of the saints that are in his land, he has magnified all his pleasure in them.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Their weaknesses have been multiplied; afterward they hasted. I will by no means assemble their bloody meetings, neither will I make mention of their names with my lips.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "The Lord is the portion of mine inheritance and of my cup: thou art he that restores my inheritance to me.",
+      "highlights": [
+        {
+          "phrase": "The Lord is the portion of mine inheritance and of my cup: thou art he that restores my inheritance to me.",
+          "type": "typology_clock",
+          "preview": "YHWH HIMSELF AS OUR INHERITANCE & CUP (`vv. 5–6` = `LXX 15:5–6` ← `NUMBERS 18:20; DEUTERONOMY 10:9; ROMANS 8:17; 1 PETER 1:4`)! → Echoing the Levitical priests who received NO tribal land because *“the LORD is their inheritance”* (`Num 18:20`), David declares YHWH Himself is his portion and cup — and that God Himself **restores/guards** his boundary lines (`v. 6`). Fulfilled in Christ, the True Heir of all things (`Heb 1:2`), who makes believers *joint-heirs* of an incorruptible inheritance (`Rom 8:17; 1 Pet 1:4`)!",
+          "hebrew": "יְהוָה מְנָת־חֶלְקִי וְכוֹסִי אַתָּה תּוֹמִיךְ גּוֹרָלִי [Ps 16:5] (“YHWH is my chosen portion and my cup; You hold fast my lot”)",
+          "lxx_greek": "κύριος ἡ μερὶς τῆς κληρονομίας μου καὶ τοῦ ποτηρίου μου· σὺ εἶ ὁ ἀποκαθιστῶν τὴν κληρονομίαν μου ἐμοί [LXX 15:5] (“The Lord is the portion of my inheritance and of my cup; You are He who restores my inheritance to me”)",
+          "nt_key": "Romans 8:17; Ephesians 1:11, 14; 1 Peter 1:4",
+          "note": "**LXX Verb (`ἀποκαθιστῶν`):** Where MT reads *holds fast*, LXX reads **`restores`** — pointing forward to **`Acts 3:21`** (*restoration of all things*)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa16_pentecost_sweetness"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "The lines have fallen to me in the best places, yea, I have a most excellent heritage.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "I will bless the Lord who has instructed me; my reins too have chastened me even till night.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved.",
+      "highlights": [
+        {
+          "phrase": "I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved.",
+          "type": "lxx_bridge",
+          "preview": "QUOTED VERBATIM BY PETER AT PENTECOST (`vv. 8–9` = `LXX 15:8–9` ← `ACTS 2:25–26`)! → Look at this **SMOKING-GUN LXX PROOF**: Hebrew MT `שִׁוִּיתִי` means *“I have SET the LORD always before me,”* whereas **LXX `προωρώμην` means *“I FORESAW the Lord always before my face”*** — AND **`Acts 2:25` quotes LXX `προωρώμην` WORD-FOR-WORD**! Likewise in `v. 9`, MT `כְּבוֹדִי` (*my glory*) becomes **LXX `ἡ γλῶσσά μου` (*“my TONGUE exulted”*)**, which Peter again quotes **verbatim** in **`Acts 2:26`** on the very morning the Spirit filled the apostles’ **tongues** with praise!",
+          "hebrew": "שִׁוִּיתִי יְהוָה לְנֶגְדִּי תָמִיד כִּי מִימִינִי בַּל־אֶמּוֹט [Ps 16:8] (“I have set YHWH always before me; because He is at my right hand, I shall not be shaken”)",
+          "lxx_greek": "προωρώμην τὸν κύριον ἐνώπιόν μου διὰ παντός, ὅτι ἐκ δεξιῶν μού ἐστιν, ἵνα μὴ σαλευθῶ [LXX 15:8 — verbatim Acts 2:25!] (“I foresaw the Lord before me continually, because He is at my right hand, that I might not be shaken”)",
+          "nt_key": "Acts 2:25–26",
+          "note": "**Pentecost Tongue Echo (`v. 9`):** LXX **`καὶ ἠγαλλιάσατο ἡ γλῶσσά μου`** (*and my tongue rejoiced*) matches `Acts 2:26` letter for letter!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "psa16_pentecost_sweetness"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Therefore my heart rejoiced and my tongue exulted; moreover also my flesh shall rest in hope:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Therefore my heart rejoiced and my tongue exulted; moreover also my flesh shall rest in hope:",
+          "greek": "διὰ τοῦτο ηὐφράνθη ἡ καρδία μου καὶ ἠγαλλιάσατο ἡ γλῶσσά μου, ἔτι δὲ καὶ ἡ σάρξ μου κατασκηνώσει ἐπ᾽ ἐλπίδι",
+          "tag": "Verbatim Pentecost Quote (`Acts 2:26`)",
+          "tip": "Notice LXX `ἡ γλῶσσά μου` (*my tongue*) and `κατασκηνώσει` (*will pitch its tent / rest in hope*) — quoted word-for-word by Peter in `Acts 2:26`!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "because thou wilt not leave my soul in hell, neither wilt thou suffer thine Holy One to see corruption.",
+      "highlights": [
+        {
+          "phrase": "because thou wilt not leave my soul in hell, neither wilt thou suffer thine Holy One to see corruption.",
+          "type": "personal_note",
+          "preview": "THE PENTECOST RESURRECTION LOCK — `ACTS 2:27, 31` & `ACTS 13:35–37` (`v. 10` = `LXX 15:10` — PERSONAL NOTE!)! → **Your personal study note on `Psalm 16:10` locks this straight to `Acts 2:31`:** *“He seeing this before spake of the resurrection of Christ, that his soul was not left in hell, neither his flesh did see corruption.”* Look at the **DOUBLE TEXTUAL LOCK** proving both Apostles read this Messianically from the LXX: **(1)** Where MT consonants have a Ketiv/Qere debate (`חֲסִידֶיךָ` plural vs. `חֲסִידְךָ` singular), **Qere, Dead Sea Scrolls (`11QPs`), AND LXX `τὸν ὅσιόν σου` ALL LOCK SINGULAR — *“THINE HOLY ONE”*** (`Mark 1:24; Acts 3:14`); **(2)** LXX renders Hebrew `שַׁחַת` (*pit/decay*) specifically as **`διαφθοράν` (*bodily decomposition*)** — empowering Peter (`Acts 2:29–31`) and Paul (`Acts 13:35–37`) to point straight to David’s occupied tomb and declare: **David saw corruption; ONLY JESUS rose bodily on the third day before decay could touch Him!**",
+          "hebrew": "כִּי לֹא־תַעֲזֹב נַפְשִׁי לִשְׁאוֹל לֹא־תִתֵּן חֲסִידְךָ לִרְאוֹת שָׁחַת [Ps 16:10 — Qere singular!] (“For You will not abandon my soul to Sheol, nor let Your Holy One see the pit/decay”)",
+          "lxx_greek": "ὅτι οὐκ ἐγκαταλείψεις τὴν ψυχήν μου εἰς ᾅδην οὐδὲ δώσεις τὸν ὅσιόν σου ἰδεῖν διαφθοράν [LXX 15:10 — verbatim Acts 2:27 & 13:35!] (“Because You will not abandon my soul into Hades, nor give Your Holy One to see corruption”)",
+          "nt_key": "Acts 2:27, 31; 13:35–37; Mark 1:24",
+          "note": "**Personal Note Honored (`v. 10`):** Notice `v. 9` immediately above — **`“my flesh also shall rest in hope”`** — proving Christ’s literal **bodily** resurrection out of Hades and the grave!",
+          "confidence": "locked",
+          "anchor": "personal_note",
+          "exhibit_id": "psa16_pentecost_sweetness"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Thou hast made known to me the ways of life; thou wilt fill me with joy with thy countenance: at thy right hand [there are] delights for ever.",
+      "highlights": [
+        {
+          "phrase": "Thou hast made known to me the ways of life; thou wilt fill me with joy with thy countenance: at thy right hand [there are] delights for ever.",
+          "type": "personal_note",
+          "preview": "PATH OF LIFE, FULLNESS OF JOY & THE FULL SWEETNESS / SWEET-SLEEP CHAIN (`v. 11` = `LXX 15:11` — PERSONAL NOTE! ← `ACTS 2:28; PROVERBS 3:24; 30:20; ECCLESIASTES 5:12; SONG 2:3; PSALM 34:7–8; 36:8–9; 92:10, 14; JEREMIAH 31:26–27; IRENAEUS AH 4.31.2`)! → **Your personal study note on `Psalm 16:11` weaves this climax into your sweeping Biblical Sweetness & Sweet-Sleep Motif across both Testaments!** Trace every link you assembled: **(1)** Contrast the counterfeit *“eat and wipe the mouth”* numbness of adulterous folly (`Prov 30:20`) with the genuine **covenant tasting of God’s goodness** (`Ps 34:7–8` *Taste and see*; `Song 2:3` *His fruit was sweet to my taste*; `Ps 36:8–9` *drink of the river of Thy pleasures, fountain of life*); **(2)** Link **fresh anointing & fruitfulness** (`Ps 92:10, 14`) with **sweet, fearless rest** (`Prov 3:24; Eccl 5:12` *sweet sleep of the laborer*; `Jer 31:26–27` *awaking to sweet sleep as God sows Israel and Judah with new covenant seed* — which **Irenaeus `Against Heresies 4.31.2`** reads alongside `Gen 19:30–33` as a mystery of how God brings life and covenant seed out of human sleep without fleshly pride!); **(3)** Watch **`Psalm 16:11`** crown the entire chain — quoted verbatim in **`Acts 2:28`**! Because Messiah defeated death (`v. 10`), He opens **`the ways of life`**, fills us with joy before God’s face, and seats us at His right hand where **`delights (`τερπνότητες` / `נְעִמוֹת`)`** never sour or end!",
+          "hebrew": "תּוֹדִיעֵנִי אֹרַח חַיִּים שֹׂבַע שְׂמָחוֹת אֶת־פָּנֶיךָ נְעִמוֹת בִּימִינְךָ נֶצַח [Ps 16:11] (“You make known to me the path of life; in Your presence is fullness of joy; at Your right hand are pleasures forevermore”)",
+          "lxx_greek": "ἐγνώρισάς μοι ὁδοὺς ζωῆς, πληρώσεις με εὐφροσύνης μετὰ τοῦ προσώπου σου, τερπνότητες ἐν τῇ δεξιᾷ σου εἰς τέλος [LXX 15:11 — verbatim Acts 2:28!] (“You made known to me ways of life; You will fill me with gladness with Your countenance; delights are in Your right hand forever”)",
+          "nt_key": "Acts 2:28; 1 Peter 2:3; Revelation 22:1–4",
+          "note": "**Personal Note Honored (`v. 11`):** Every link in your Sweetness & Sweet-Sleep study (`Prov 30:20` counterfeit vs. `Ps 34:8; 36:8–9; 92:10, 14; Song 2:3; Prov 3:24; Eccl 5:12; Jer 31:26–27; Irenaeus AH 4.31.2; Ps 16:11`) converges here at God’s right hand!",
+          "confidence": "locked",
+          "anchor": "personal_note",
+          "exhibit_id": "psa16_pentecost_sweetness"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 15,
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 16 (`LXX 15:1–11`, offset `0`)** and renders Hebrew **`מִכְתָּם` (*Miktam*)** in `v. 1` as **`στηλογραφία` (*“a stele-inscription / carved monument of David”*)**! **`LXX 15:8–11` IS QUOTED VERBATIM BY PETER IN `ACTS 2:25–28, 31` AND BY PAUL IN `ACTS 13:35–37`** — proving that **`thine Holy One` (`τὸν ὅσιόν σου` SINGULAR!)** could NOT be King David (whose bones decayed in his Jerusalem tomb!) but MUST be the Risen Messiah Jesus! Notice also `LXX 15:10` translates Hebrew **`שַׁחַת` (*pit/decay*)** as **`διαφθοράν` (*physical corruption/decomposition*)** — the exact Greek term both Peter and Paul anchor their Resurrection proof upon!",
+  "exhibits": [
+    {
+      "id": "psa16_pentecost_sweetness",
+      "type": "table",
+      "title": "Psalm 16 — The Pentecost Resurrection Proof (`Acts 2 & 13`) & Biblical Sweetness Chain",
+      "subtitle": "Verbatim Septuagint testimony to Christ’s incorruptible Resurrection + full personal Sweetness study.",
+      "verses": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "columns": [
+        "Psalm 16 Anchor",
+        "MT / LXX / Study Note Witness",
+        "NT & Patristic Bridge"
+      ],
+      "rows": [
+        [
+          "YHWH My Portion & Cup (`v. 5`)",
+          "Levitical heritage (`Num 18:20`); LXX `ἀποκαθιστῶν` (*restores*)",
+          "`Rom 8:17`; `1 Pet 1:4`; `Acts 3:21`"
+        ],
+        [
+          "Foresaw the Lord & Exulting Tongue (`vv. 8–9`)",
+          "**LXX `προωρώμην` (*foresaw*) + `ἡ γλῶσσά μου` (*my tongue*)**",
+          "**`Acts 2:25–26`** (verbatim LXX!)"
+        ],
+        [
+          "**Not Left in Hades / No Corruption (`v. 10` — Note!)**",
+          "**Personal Note (`Acts 2:31`):** Singular `τὸν ὅσιόν σου` + `διαφθοράν` (*decay*)",
+          "**`Acts 2:27, 31; 13:35–37`**"
+        ],
+        [
+          "**Ways of Life & Eternal Delights (`v. 11` — Note!)**",
+          "**Personal Sweetness Chain:** `Ps 34:8; 36:8–9; 92:10, 14; Song 2:3; Prov 3:24; Eccl 5:12; Jer 31:26–27` vs. `Prov 30:20`",
+          "**`Acts 2:28`**; `Irenaeus AH 4.31.2`; `Rev 22:1–4`"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "book": "Psalm",
+  "chapter": 33,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Spoken Into Being by the Word & Spirit — Sing a New Song! (`vv. 1–22` = `LXX 32:1–22`) — **Singing a New Song to YHWH (`v. 3` ← `Rev 5:9; 14:3`)**, **PROTO-TRINITARIAN CREATION: Established by the LOGOS (`Word`) & PNEUMA (`Breath/Spirit`) (`vv. 6, 9` ← `Gen 1:2–3; John 1:1–3; Heb 11:3`)**, **God’s Eternal Counsel Overruling the Nations & Choosing His Inheritance (`vv. 10–12` — Joseph Charter!)**, and **False Trust in War-Horses vs. YHWH’s Watchful Eye in Famine (`vv. 16–19`)**!",
+  "anchors": [
+    "typology_clock",
+    "lxx_bridge",
+    "joseph_charter"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[A Psalm] of David. Rejoice in the Lord, ye righteous; praise becomes the upright.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Praise the Lord on the harp; play to him on a psaltery of ten strings.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Sing to him a new song; play skilfully with a loud noise.",
+      "highlights": [
+        {
+          "phrase": "Sing to him a new song; play skilfully with a loud noise.",
+          "type": "typology_clock",
+          "preview": "FIRST “NEW SONG” IN THE PSALTER — `REVELATION 5:9` & `14:3` (`vv. 1–3` = `LXX 32:1–3` ← `PSALM 40:3; 96:1; 98:1; 149:1; ISAIAH 42:10; REVELATION 5:9; 14:3`)! → Here sounds the Psalter’s very first call to **`ᾄσατε αὐτῷ ᾆσμα καινόν` (*“Sing to Him a NEW SONG!”*)** — not mere novelty, but fresh praise sparked by a brand-new act of God’s covenant deliverance! In **`Revelation 5:9`**, heaven erupts in that exact **`new song`** (**`ᾠδὴν καινήν`**) when the slain and risen **Lamb** breaks open the seven-sealed scroll and redeems people from every tribe and tongue!",
+          "hebrew": "שִׁירוּ־לוֹ שִׁיר חָדָשׁ הֵיטִיבוּ נַגֵּן בִּתְרוּעָה [Ps 33:3] (“Sing to Him a new song; play skillfully on the strings, with loud shouts”)",
+          "lxx_greek": "ᾄσατε αὐτῷ ᾆσμα καινόν, καλῶς ψάλατε ἐν ἀλαλαγμῷ [LXX 32:3] (“Sing to Him a new song; play skillfully with a joyful shout”)",
+          "nt_key": "Revelation 5:9; 14:3; Colossians 3:16",
+          "note": "**Seamless Link With `Ps 32:11`:** `Ps 32` ended calling the righteous to exult; `Ps 33:1` immediately lifts that exact call into a full 22-verse cosmic symphony!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa33_word_spirit_creation"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "For the word of the Lord is right; and all his works are faithful.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "He loves mercy and judgment; the earth is full of the mercy of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "By the word of the Lord the heavens were established; and all the host of them by the breath of his [mouth].",
+      "highlights": [
+        {
+          "phrase": "By the word of the Lord the heavens were established; and all the host of them by the breath of his [mouth].",
+          "type": "lxx_bridge",
+          "preview": "TRINITARIAN CREATION BLUEPRINT — `YHWH`, HIS `LOGOS` (`WORD`) & HIS `PNEUMA` (`SPIRIT`)! (`vv. 6, 9` = `LXX 32:6, 9` ← `GENESIS 1:1–3; JOHN 1:1–3; 2 PETER 3:5; HEBREWS 11:3; IRENAEUS AH 1.22.1`)! → Read **`v. 6`** slowly in Greek LXX: **`Τῷ λόγῳ τοῦ κυρίου` (*By the WORD/LOGOS of the Lord*)** the heavens were established, and all their starry host **`τῷ πνεύματι τοῦ στόματος αὐτοῦ` (*by the SPIRIT/BREATH of His mouth*)** — reinforced immediately by **`v. 9`**: **`“He spoke, and they were made; He commanded, and they were created!”`** **Irenaeus (`Against Heresies 1.22.1; 3.8.3`)** famously cited `Psalm 33:6` alongside **`John 1:3`** and **`Hebrews 11:3`** as the classic OT proof that the Father created everything *ex nihilo* through His **two Hands — the eternal Son (`Logos`) and the Holy Spirit (`Pneuma`)**!",
+          "hebrew": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ וּבְרוּחַ פִּיו כָּל־צְבָאָם [Ps 33:6] (“By the word [dabar] of YHWH the heavens were made, and by the breath/Spirit [ruach] of His mouth all their host”)",
+          "lxx_greek": "τῷ λόγῳ τοῦ κυρίου οἱ οὐρανοὶ ἐστερεώθησαν καὶ τῷ πνεύματι τοῦ στόματος αὐτοῦ πᾶσα ἡ δύναμις αὐτῶν [LXX 32:6] (“By the Word [Logos] of the Lord the heavens were established, and by the Spirit/breath [Pneuma] of His mouth all their host”)",
+          "nt_key": "John 1:1–3; Colossians 1:16; Hebrews 11:3; 2 Peter 3:5",
+          "note": "**Zero Cosmic Battle:** Unlike pagan myths where gods carved the sky from dead monsters, YHWH simply **spoke (`v. 9`)** and gathered the oceans like water inside a wineskin (`v. 7`)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "psa33_word_spirit_creation"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Who gathers the waters of the sea as [in] a bottle; who lays up the deeps in treasuries.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Let all the earth fear the Lord; and let all that dwell in the world be moved because of him.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For he spoke, and they were made; he commanded, and they were created.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "For he spoke, and they were made; he commanded, and they were created.",
+          "greek": "ὅτι αὐτὸς εἶπεν, καὶ ἐγενήθησαν, αὐτὸς ἐνετείλατο, καὶ ἐκτίσθησαν",
+          "tag": "Creation *Ex Nihilo* (`Heb 11:3; Rom 4:17`)",
+          "tip": "God calls things that are not as though they were (`Rom 4:17`) — every galaxy obeys a single syllable of His command (`Heb 1:3`)."
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "The Lord frustrates the counsels of the nations; he brings to nought also the reasonings of the peoples, and brings to nought the counsels of princes.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But the counsel of the Lord endures for ever, the thoughts of his heart from generation to generation.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Blessed is the nation whose God is the Lord; the people whom he has chosen for his own inheritance.",
+      "highlights": [
+        {
+          "phrase": "Blessed is the nation whose God is the Lord; the people whom he has chosen for his own inheritance.",
+          "type": "joseph_charter",
+          "preview": "GOD’S IRREVOCABLE COUNSEL & CHOSEN INHERITANCE (`vv. 10–12` = `LXX 32:10–12` ← `DEUTERONOMY 7:6; 32:9; ROMANS 11:28–29; EPHESIANS 1:11; 1 PETER 2:9`)! → Human geopolitical schemes evaporate (`v. 10`: *YHWH frustrates the counsels of nations and princes* — LXX adding a striking third line *“and brings to nought the counsels of princes”*!), while **God’s covenant counsel stands forever (`v. 11`)**! Right at the dead center of this 22-verse psalm (`v. 12`) sits the **Joseph Charter** beatitude: Israel chosen as YHWH’s own covenant heritage (`Deut 32:9; Rom 11:29`) — into which believing Gentiles are graciously grafted as a holy nation (`1 Pet 2:9; Rom 11:17`)!",
+          "hebrew": "אַשְׁרֵי הַגּוֹי אֲשֶׁר־יְהוָה אֱלֹהָיו הָעָם בָּחַר לְנַחֲלָה לוֹ [Ps 33:12] (“Blessed is the nation whose God is YHWH, the people whom He has chosen as His heritage”)",
+          "lxx_greek": "μακάριον τὸ ἔθνος, οὗ ἐστιν κύριος ὁ θεὸς αὐτοῦ, λαός, ὃν ἐξελέξατο εἰς κληρονομίαν ἑαυτῷ [LXX 32:12] (“Blessed is the nation whose God is the Lord, the people whom He chose for an inheritance for Himself”)",
+          "nt_key": "Romans 11:17, 28–29; Ephesians 1:11; 1 Peter 2:9",
+          "note": "**LXX Third Clause (`v. 10`):** Notice Brenton’s `v. 10` adds *“and brings to nought the counsels of princes”* — mirroring `Ps 2:2` and `1 Cor 2:6` (*the wisdom of the princes of this world that come to nought*)!",
+          "confidence": "locked",
+          "anchor": "joseph_charter",
+          "exhibit_id": "psa33_word_spirit_creation"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "The Lord looks out of heaven; he beholds all the sons of men.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "He looks from his prepared habitation on all the dwellers on the earth;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "who fashioned their hearts alone; who understands all their works.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "A king is not saved by reason of a great host; and a giant shall not be delivered by the greatness of his strength.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "A horse is vain for safety; neither shall he be delivered by the greatness of his power.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Behold, the eyes of the Lord are on them that fear him, those that hope in his mercy;",
+      "highlights": [
+        {
+          "phrase": "Behold, the eyes of the Lord are on them that fear him, those that hope in his mercy;",
+          "type": "typology_clock",
+          "preview": "NO ARMY OR WAR-HORSE SAVES — ONLY YHWH’S WATCHFUL EYE IN DEATH & FAMINE (`vv. 16–19` = `LXX 32:16–19` ← `JOB 5:20; PSALM 37:19; 1 PETER 3:12`)! → Armies, giants (`v. 16`), and war-horses (`v. 17`) are **a vain illusion for safety (`ψευδὴς ἵππος εἰς σωτηρίαν`)**! True deliverance belongs to those watched over by **`the eyes of the Lord` (`vv. 18–19` — echoed in `Ps 34:15 / 1 Pet 3:12`)**, who rescues His own **from death and keeps them alive in famine** (pairing directly with your **`Ps 37:19 / Job 5:20`** famine-provision study!)!",
+          "hebrew": "הִנֵּה עֵין יְהוָה אֶל־יְרֵאָיו לַמְיַחֲלִים לְחַסְדּוֹ [Ps 33:18] (“Behold, the eye of YHWH is on those who fear Him, on those who hope in His steadfast love”)",
+          "lxx_greek": "ἰδοὺ οἱ ὀφθαλμοὶ κυρίου ἐπὶ τοὺς φοβουμένους αὐτὸν τοὺς ἐλπίζοντας ἐπὶ τὸ ἔλεος αὐτοῦ [LXX 32:18] (“Behold, the eyes of the Lord are upon those who fear Him, those hoping in His mercy”)",
+          "nt_key": "1 Peter 3:12; Romans 8:35–39",
+          "note": "**Famine Rescue (`v. 19`):** Paired directly with `v. 19` below (*deliver their souls from death, and keep them alive in famine* — linking straight to `Ps 37:19 / Job 5:20`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa33_word_spirit_creation"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "to deliver their souls from death, and to keep them alive in famine.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "to deliver their souls from death, and to keep them alive in famine.",
+          "greek": "ῥύσασθαι ἐκ θανάτου τὰς ψυχὰς αὐτῶν καὶ διαθρέψαι αὐτοὺς ἐν λιμῷ",
+          "tag": "Famine & Death Rescue (`Job 5:20; Ps 37:19`)",
+          "tip": "Links straight to your `Ps 37:19 ↔ Job 5:17–24` famine-provision chain — God sustains His remnant even when earthly bread fails!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Our soul waits on the Lord; for he is our helper and defender.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For our heart shall rejoice in him, and we have hoped in his holy name.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Let thy mercy, O Lord, be upon us, according as we have hoped in thee.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 32,
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 33 (`LXX 32:1–22`, offset `0`)** and supplies **`[A Psalm] of David`** in `v. 1` (MT has NO superscription — making `Ps 33` one of only four untitled Book I psalms in Hebrew alongside `Ps 1, 2, 10`!). Structurally, **`Psalm 33`** has exactly **22 verses** (matching the 22 letters of the Hebrew alphabet) and picks up the exact closing command of **`Psalm 32:11`** (*“Rejoice in the Lord, ye righteous!”* → **`Psalm 33:1`**)!",
+  "exhibits": [
+    {
+      "id": "psa33_word_spirit_creation",
+      "type": "table",
+      "title": "Psalm 33 — New Song, Word & Spirit Creation, Chosen Heritage & Famine Care",
+      "subtitle": "How the 22-verse cosmic hymn bridges Genesis 1, Irenaeus’s Two Hands, and Revelation 5.",
+      "verses": [
+        3,
+        6,
+        9,
+        12,
+        18,
+        19
+      ],
+      "columns": [
+        "Verse",
+        "Psalm 33 / LXX Detail",
+        "NT & Patristic Bridge"
+      ],
+      "rows": [
+        [
+          "`v. 3`",
+          "Psalter’s first **`New Song`** (`ᾆσμα καινόν`)",
+          "**`Rev 5:9; 14:3`**"
+        ],
+        [
+          "**`vv. 6, 9`**",
+          "**By the `Logos` (`Word`) & `Pneuma` (`Spirit`) of YHWH** (`Irenaeus AH 1.22.1`)",
+          "**`John 1:1–3`**; `Heb 11:3`; `2 Pet 3:5`"
+        ],
+        [
+          "`vv. 10–12`",
+          "Nations’ & princes’ schemes broken; Israel chosen as YHWH’s heritage",
+          "`1 Cor 2:6`; `Rom 11:28–29`; `1 Pet 2:9`"
+        ],
+        [
+          "`vv. 16–19`",
+          "War-horses vain; YHWH’s eye delivers from death & nourishes in famine",
+          "`1 Pet 3:12`; `Job 5:20`; `Ps 37:19`"
+        ]
+      ]
+    }
+  ]
+}

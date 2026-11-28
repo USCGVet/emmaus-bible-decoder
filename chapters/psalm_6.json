@@ -1,0 +1,177 @@
+{
+  "book": "Psalm",
+  "chapter": 6,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "First of the Seven Penitential Psalms — “My Soul Is Exceedingly Troubled” (`John 12:27`!), Tears on the Pillow & Jesus’s Verbatim Quote “Depart From Me, All Ye Workers of Iniquity!” (`Matt 7:23; Luke 13:27`) — **Asking for Fatherly Mercy Rather Than Burning Wrath (`vv. 1–2` ← `Jer 10:24; Heb 12:6`)**, **“My Soul Is Troubled — How Long?” Echoed on Jesus’s Lips Before Calvary (`v. 3` → `John 12:27`)**, **The Pre-Resurrection Silence of Hades (`v. 5` ← `Isa 38:18; 2 Tim 1:10`)**, and **Sudden Faith Turnaround Quoted Verbatim by Christ (`vv. 8–9` → `Matt 7:23; Luke 13:27`)**!",
+  "anchors": [
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "O Lord, rebuke me not in thy wrath, neither chasten me in thine anger.",
+      "highlights": [
+        {
+          "phrase": "O Lord, rebuke me not in thy wrath, neither chasten me in thine anger.",
+          "type": "typology_clock",
+          "preview": "FIRST OF THE SEVEN PENITENTIAL PSALMS — DISCIPLINE IN LOVE, NOT WRATH (`vv. 1–2` ← `PSALM 38:1; JEREMIAH 10:24; 1 CORINTHIANS 11:32; HEBREWS 12:6`)! → Launching the classic seven Penitential Psalms (`Ps 6, 32, 38, 51, 102, 130, 143`), David does NOT ask to escape loving correction — he begs **NOT to be corrected in burning wrath (`be-appekha / ἐν τῷ θυμῷ σου`)**! Echoed verbatim in `Ps 38:1` and `Jer 10:24` (*“correct me, but with judgment; not in Thine anger”*), this distinction defines the Gospel: **because Jesus absorbed God’s wrath at Calvary (`Rom 5:9`), believers receive ONLY fatherly love-discipline (`1 Cor 11:32; Heb 12:6`)!**",
+          "hebrew": "יְהוָה אַל־בְּאַפְּךָ תוֹכִיחֵנִי וְאַל־בַּחֲמָתְךָ תְיַסְּרֵנִי [Ps 6:1] (“O YHWH, do not rebuke me in Your anger, nor discipline me in Your burning wrath”)",
+          "lxx_greek": "Κύριε, μὴ τῷ θυμῷ σου ἐλέγξῃς με μηδὲ τῇ ὀργῇ σου παιδεύσῃς με [LXX 6:2] (“O Lord, do not rebuke me in Your wrath, nor chasten me in Your anger”)",
+          "nt_key": "Romans 5:9; 1 Corinthians 11:32; Hebrews 12:5–11",
+          "note": "**LXX `παιδεύσῃς`:** Exact fatherly child-training verb used in **`Hebrews 12:6`** and **`1 Corinthians 11:32`**!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa6_john1227_matt723"
+        }
+      ],
+      "lxx_verse": 2
+    },
+    {
+      "verse": 2,
+      "text": "Pity me, O Lord; for I am weak: heal me, O Lord; for my bones are vexed.",
+      "highlights": [],
+      "lxx_verse": 3
+    },
+    {
+      "verse": 3,
+      "text": "My soul also is grievously vexed: but thou, O Lord, how long?",
+      "highlights": [
+        {
+          "phrase": "My soul also is grievously vexed: but thou, O Lord, how long?",
+          "type": "typology_clock",
+          "preview": "ECHOED ON JESUS’S LIPS RIGHT BEFORE CALVARY IN `JOHN 12:27`! (`vv. 3–4` ← `JOHN 12:27; MATTHEW 26:38; HEBREWS 5:7`)! → Look at the exact Greek Septuagint words of **`LXX 6:4`**: **`καὶ ἡ ψυχή μου ἐταράχθη σφόδρα` (*“and my soul has been deeply troubled/shaken”*)**! Just days before His crucifixion, as the shadow of the Cross fell across Jerusalem, **Jesus stepped straight into David’s cry in `John 12:27`**: **`“Now is My soul troubled (`νῦν ἡ ψυχή μου τετάρακται`) — and what shall I say? Father, save Me from this hour: but for this cause came I unto this hour!”`** Christ tasted our deepest anguish so He could save us **`“for Thy mercy’s sake”` (`v. 4`)**!",
+          "hebrew": "וְנַפְשִׁי נִבְהֲלָה מְאֹד וְאַתָּה יְהוָה עַד־מָתָי [Ps 6:3] (“And my soul is greatly terrified/troubled; and You, O YHWH — how long?”)",
+          "lxx_greek": "καὶ ἡ ψυχή μου ἐταράχθη σφόδρα· καὶ σύ, κύριε, ἕως πότε; [LXX 6:4] (“And my soul was deeply troubled; and You, O Lord, how long?”)",
+          "nt_key": "John 12:27; Matthew 26:38; Hebrews 5:7",
+          "note": "**Broken Sentence (`“And Thou, O LORD — how long?!”`):** Grief literally chokes David’s sentence mid-air — proving God hears even unfinished cries!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa6_john1227_matt723"
+        }
+      ],
+      "lxx_verse": 4
+    },
+    {
+      "verse": 4,
+      "text": "Return, O Lord, deliver my soul: save me for thy mercy's sake.",
+      "highlights": [],
+      "lxx_verse": 5
+    },
+    {
+      "verse": 5,
+      "text": "For in death no man remembers thee: and who will give thee thanks in Hades?",
+      "highlights": [
+        {
+          "phrase": "For in death no man remembers thee: and who will give thee thanks in Hades?",
+          "type": "lxx_bridge",
+          "preview": "THE SILENCE OF SHEOL/HADES BEFORE RESURRECTION DAWN (`v. 5` ← `PSALM 30:9; 115:17; ISAIAH 38:18; 2 TIMOTHY 1:10`)! → David appeals to God’s own glory: a silent corpse in the grave cannot lead Israel’s public sanctuary praise (`Isa 38:18–19` — Hezekiah’s exact argument in your `Job 33:24` note!). Notice this is NOT denying conscious afterlife (`contrast Ps 16:10–11; 73:24; Luke 23:43; 2 Cor 5:8`) — it reflects Old Testament earthly worship perspective *before* Christ shattered Hades’s bars and brought **`“life and immortality to light”` (`2 Tim 1:10; Rev 1:18`)**!",
+          "hebrew": "כִּי אֵין בַּמָּוֶת זִכְרֶךָ בִּשְׁאוֹל מִי יוֹדֶה־לָּךְ [Ps 6:5] (“For in death there is no remembrance of You; in Sheol who will give You praise?”)",
+          "lxx_greek": "ὅτι οὐκ ἔστιν ἐν τῷ θανάτῳ ὁ μνημονεύων σου· ἐν δὲ τῷ ᾅδῃ τίς ἐξομολογήσεταί σοι; [LXX 6:6] (“For in death there is none remembering You; and in Hades who will give thanks to You?”)",
+          "nt_key": "Luke 23:43; 2 Corinthians 5:8; 2 Timothy 1:10; Revelation 1:18",
+          "note": "**Hezekiah Echo (`Isa 38:18`):** Ties directly into your `Job 33:24 / Isa 38:18` note — *“the living, the living, he shall praise Thee!”*",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "psa6_john1227_matt723"
+        }
+      ],
+      "lxx_verse": 6
+    },
+    {
+      "verse": 6,
+      "text": "I am wearied with my groaning; I shall wash my bed every night; I shall water my couch with my tears.",
+      "highlights": [],
+      "lxx_verse": 7,
+      "glosses": [
+        {
+          "phrase": "I shall wash my bed every night; I shall water my couch with my tears.",
+          "greek": "λούσω καθ᾽ ἑκάστην νύκτα τὴν κλίνην μου, ἐν δάκρυσίν μου τὴν στρωμνήν μου βρέξω",
+          "tag": "Nightly Tears Treasured by God (`Ps 56:8; Rev 21:4`)",
+          "tip": "God counts every midnight tear (`Ps 56:8`) and promises a day when He will personally wipe every tear dry forever (`Rev 21:4`)!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Mine eye is troubled because of my wrath; I am worn out because of all my enemies.",
+      "highlights": [],
+      "lxx_verse": 8
+    },
+    {
+      "verse": 8,
+      "text": "Depart from me, all ye that work iniquity; for the Lord has heard the voice of my weeping.",
+      "highlights": [
+        {
+          "phrase": "Depart from me, all ye that work iniquity; for the Lord has heard the voice of my weeping.",
+          "type": "typology_clock",
+          "preview": "QUOTED VERBATIM BY JESUS IN `MATTHEW 7:23` & `LUKE 13:27` — SUDDEN ASSURANCE OF ANSWERED TEARS! (`vv. 8–9` = `LXX 6:9–10` → `MATTHEW 7:23; LUKE 13:27; HEBREWS 5:7`)! → Watch the sudden electric turnaround after drenched pillows (`v. 6`): mid-prayer, **assurance floods David’s soul**, and he commands evil schemers **`“Depart from me, all ye that work iniquity (`ἀπόστητε ἀπ᾽ ἐμοῦ, πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν`) — for the Lord has heard the VOICE OF MY WEEPING!”`** Look at **`Matthew 7:23`** & **`Luke 13:27`**: **Jesus quotes this exact LXX sentence word-for-word** at the Final Judgment against religious hypocrites who boasted miracles without knowing Him! Even tears without words have a **`voice`** (`φωνή`) in heaven’s courtroom (`Ps 56:8; Heb 5:7`)!",
+          "hebrew": "סוּרוּ מִמֶּנִּי כָּל־פֹּעֲלֵי אָוֶן כִּי־שָׁמַע יְהוָה קוֹל בִּכְיִי [Ps 6:8] (“Depart from me, all you workers of iniquity, for YHWH has heard the voice of my weeping”)",
+          "lxx_greek": "ἀπόστητε ἀπ᾽ ἐμοῦ, πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν, ὅτι εἰσήκουσεν κύριος τῆς φωνῆς τοῦ κλαυθμοῦ μου [LXX 6:9] (“Depart from me, all you who work lawlessness [verbatim Luke 13:27 / Matt 7:23!], for the Lord has heard the voice of my weeping”)",
+          "nt_key": "Matthew 7:23; Luke 13:27; Hebrews 5:7",
+          "note": "**Voice of Weeping (`v. 8`):** Notice the triple rising cadence of faith (`vv. 8–9`): **`heard`** my weeping → **`hearkened`** to my plea → **`accepted`** my prayer!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa6_john1227_matt723"
+        }
+      ],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 9,
+      "text": "The Lord has hearkened to my petition; the Lord has accepted my prayer.",
+      "highlights": [],
+      "lxx_verse": 10
+    },
+    {
+      "verse": 10,
+      "text": "Let all mine enemies be put to shame and sore troubled: let them be turned back and grievously put to shame speedily.",
+      "highlights": [],
+      "lxx_verse": 11
+    }
+  ],
+  "lxx_chapter": 6,
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 6 (`LXX 6:2–11` = `MT 6:1–10`, offset `+1`)** (`LXX 6:1` holds the superscription: *“For the end, a Psalm of David among the Hymns for the eighth [`Sheminith` / ὀγδόης]”* — which early Fathers linked to **the Eighth Day of Resurrection & New Creation**!). Look at **TWO direct echoes on Jesus’s own lips**: **`v. 3` (`LXX 6:4`) → `John 12:27`** AND **`v. 8` (`LXX 6:9`) → `Matthew 7:23 / Luke 13:27`**!",
+  "exhibits": [
+    {
+      "id": "psa6_john1227_matt723",
+      "type": "table",
+      "title": "Psalm 6 — First Penitential Psalm: `John 12:27` & Verbatim `Matt 7:23 / Luke 13:27`",
+      "subtitle": "Two direct echoes on Jesus’s own lips from David’s song of tearful repentance and victory.",
+      "verses": [
+        1,
+        3,
+        5,
+        6,
+        8
+      ],
+      "columns": [
+        "Psalm 6 Cry",
+        "MT / LXX Witness",
+        "New Testament Fulfillment"
+      ],
+      "rows": [
+        [
+          "Not in Wrath (vv. 1–2)",
+          "LXX `παιδεύσῃς` — loving discipline vs. burning wrath",
+          "`Rom 5:9`; `1 Cor 11:32`; `Heb 12:6`"
+        ],
+        [
+          "**“My Soul Is Deeply Troubled!” (`v. 3` = `LXX 6:4`)**",
+          "LXX **`ἡ ψυχή μου ἐταράχθη`** echoed straight by Jesus!",
+          "**`John 12:27`**; `Matt 26:38`; `Heb 5:7`"
+        ],
+        [
+          "Silence in Hades (v. 5)",
+          "Earthly sanctuary perspective (`Isa 38:18`) before Easter!",
+          "`2 Tim 1:10`; `Rev 1:18`"
+        ],
+        [
+          "**“Depart, Workers of Iniquity!” (`v. 8` = `LXX 6:9`)**",
+          "**Verbatim LXX quote** + God hearing the *voice of weeping*!",
+          "**`Matt 7:23`**; **`Luke 13:27`**"
+        ]
+      ]
+    }
+  ]
+}

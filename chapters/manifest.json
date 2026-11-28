@@ -2597,6 +2597,17 @@
       "subtitle": "Seeing God Face-to-Face, Job’s Priestly Intercession, Double Restoration (`v. 10` — Personal"
     },
     {
+      "id": "psalm_1",
+      "file": "chapters/psalm_1.json",
+      "book": "Psalm",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 1",
+      "lxxLabel": "LXX 1",
+      "subtitle": "The Gateway of the Entire Psalter — The Two Ways, the Blessed Torah-Meditating Man (Christ!)"
+    },
+    {
       "id": "psalm_2",
       "file": "chapters/psalm_2.json",
       "book": "Psalm",
@@ -2606,6 +2617,171 @@
       "label": "Psalm 2",
       "lxxLabel": "LXX 2",
       "subtitle": "Royal enthronement decree of the Anointed Son (Χριστός) contrasting the nations snapping off"
+    },
+    {
+      "id": "psalm_3",
+      "file": "chapters/psalm_3.json",
+      "book": "Psalm",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 3",
+      "lxxLabel": "LXX 3",
+      "subtitle": "David Fleeing Absalom — First Morning Psalm, Sleeping Safely Surrounded by Ten Thousands & “"
+    },
+    {
+      "id": "psalm_4",
+      "file": "chapters/psalm_4.json",
+      "book": "Psalm",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 4",
+      "lxxLabel": "LXX 4",
+      "subtitle": "David’s Evening Song, SMOKING-GUN VERBATIM LXX QUOTE IN `EPHESIANS 4:26` (“Be Ye Angry, and "
+    },
+    {
+      "id": "psalm_5",
+      "file": "chapters/psalm_5.json",
+      "book": "Psalm",
+      "chapter": 5,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 5",
+      "lxxLabel": "LXX 5",
+      "subtitle": "Morning Watch Prayer, Entering God’s House by Abundant Mercy, VERBATIM `Romans 3:13` Open Se"
+    },
+    {
+      "id": "psalm_6",
+      "file": "chapters/psalm_6.json",
+      "book": "Psalm",
+      "chapter": 6,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 6",
+      "lxxLabel": "LXX 6",
+      "subtitle": "First of the Seven Penitential Psalms — “My Soul Is Exceedingly Troubled” (`John 12:27`!), T"
+    },
+    {
+      "id": "psalm_7",
+      "file": "chapters/psalm_7.json",
+      "book": "Psalm",
+      "chapter": 7,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 7",
+      "lxxLabel": "LXX 7",
+      "subtitle": "Jesus Raising Himself From the Dead (`v. 6` — Personal Note!), Searching Hearts & Reins (`v."
+    },
+    {
+      "id": "psalm_8",
+      "file": "chapters/psalm_8.json",
+      "book": "Psalm",
+      "chapter": 8,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 8",
+      "lxxLabel": "LXX 8",
+      "subtitle": "DOUBLE SMOKING-GUN VERBATIM SEPTUAGINT PSALM — Jesus’s Palm Sunday Quote (`v. 2` — Personal "
+    },
+    {
+      "id": "psalm_9",
+      "file": "chapters/psalm_9.json",
+      "book": "Psalm",
+      "chapter": 9,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 9",
+      "lxxLabel": "LXX 9",
+      "subtitle": "“Concerning the Secrets of the Son” (`LXX 9:1`), Judging the World in Righteousness (`Acts 1"
+    },
+    {
+      "id": "psalm_10",
+      "file": "chapters/psalm_10.json",
+      "book": "Psalm",
+      "chapter": 10,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 10",
+      "lxxLabel": "LXX 9",
+      "subtitle": "Why Standest Thou Afar Off?, VERBATIM `Romans 3:14` Cursing Mouth (`v. 7`), Helper of the Or"
+    },
+    {
+      "id": "psalm_11",
+      "file": "chapters/psalm_11.json",
+      "book": "Psalm",
+      "chapter": 11,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 11",
+      "lxxLabel": "LXX 10",
+      "subtitle": "Standing Fast When Foundations Shake — “Flee as a Bird?”, “What Can the Righteous Do?” & “TH"
+    },
+    {
+      "id": "psalm_12",
+      "file": "chapters/psalm_12.json",
+      "book": "Psalm",
+      "chapter": 12,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 12",
+      "lxxLabel": "LXX 11",
+      "subtitle": "Boastful Tongues vs. God’s Seven-Times-Purified Word (`vv. 1–8` — Personal Note on `v. 4`!) "
+    },
+    {
+      "id": "psalm_13",
+      "file": "chapters/psalm_13.json",
+      "book": "Psalm",
+      "chapter": 13,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 13",
+      "lxxLabel": "LXX 12",
+      "subtitle": "From Fourfold “How Long?” to Singing in Salvation (`vv. 1–5` = `LXX 12:2–6`) — **Fourfold Cr"
+    },
+    {
+      "id": "psalm_14",
+      "file": "chapters/psalm_14.json",
+      "book": "Psalm",
+      "chapter": 14,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 14",
+      "lxxLabel": "LXX 13",
+      "subtitle": "The Fool’s Practical Atheism (`v. 1`), **THE FAMOUS `ROMANS 3:10–18` SEPTUAGINT CATENA INSID"
+    },
+    {
+      "id": "psalm_15",
+      "file": "chapters/psalm_15.json",
+      "book": "Psalm",
+      "chapter": 15,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 15",
+      "lxxLabel": "LXX 14",
+      "subtitle": "Who May Dwell on God’s Holy Mountain? (`vv. 1–5` — Entrance Liturgy of the Righteous Man!) —"
+    },
+    {
+      "id": "psalm_16",
+      "file": "chapters/psalm_16.json",
+      "book": "Psalm",
+      "chapter": 16,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 16",
+      "lxxLabel": "LXX 15",
+      "subtitle": "The Pentecost Resurrection Psalm (`vv. 8–11` — BOTH Personal Notes Honored!) — **YHWH as Por"
+    },
+    {
+      "id": "psalm_17",
+      "file": "chapters/psalm_17.json",
+      "book": "Psalm",
+      "chapter": 17,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 17",
+      "lxxLabel": "LXX 16",
+      "subtitle": "Tried by Fire, Sheltered Under God’s Wings & Satisfied by His Glory (`vv. 1–15`) — **Nightti"
     },
     {
       "id": "psalm_18",
@@ -2619,6 +2795,39 @@
       "subtitle": "The Cosmic Rescue of God’s Anointed — Birth-Pangs of Death Broken (Acts 2:24), Cherub-Mounte"
     },
     {
+      "id": "psalm_19",
+      "file": "chapters/psalm_19.json",
+      "book": "Psalm",
+      "chapter": 19,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 19",
+      "lxxLabel": "LXX 18",
+      "subtitle": "God’s Two Books — The Sky Above (`vv. 1–6`) & The Perfect Torah Within (`vv. 7–14`) — **Heav"
+    },
+    {
+      "id": "psalm_20",
+      "file": "chapters/psalm_20.json",
+      "book": "Psalm",
+      "chapter": 20,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 20",
+      "lxxLabel": "LXX 19",
+      "subtitle": "Battle-Eve Prayer for the Anointed King — “The Lord Has Saved His CHRIST!” (`vv. 1–9` = `LXX"
+    },
+    {
+      "id": "psalm_21",
+      "file": "chapters/psalm_21.json",
+      "book": "Psalm",
+      "chapter": 21,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 21",
+      "lxxLabel": "LXX 20",
+      "subtitle": "The Crowned King Granted Eternal Life & Fiery Parousia (`vv. 1–13` = `LXX 20:2–14`) — **Crow"
+    },
+    {
       "id": "psalm_22",
       "file": "chapters/psalm_22.json",
       "book": "Psalm",
@@ -2630,6 +2839,193 @@
       "subtitle": "The Fifth Gospel of Calvary (LXX Psalm 21) — The Cry of Forsakenness (v. 1 → Matt 27:46!), “"
     },
     {
+      "id": "psalm_23",
+      "file": "chapters/psalm_23.json",
+      "book": "Psalm",
+      "chapter": 23,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 23",
+      "lxxLabel": "LXX 22",
+      "subtitle": "The Good Shepherd Psalm — Air-Tight Christ = YHWH Deity Lock (`vv. 1–6` = `LXX 22:1–6`) — **"
+    },
+    {
+      "id": "psalm_24",
+      "file": "chapters/psalm_24.json",
+      "book": "Psalm",
+      "chapter": 24,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 24",
+      "lxxLabel": "LXX 23",
+      "subtitle": "Ascension of the King of Glory — “The Lord of Hosts!” (`vv. 1–10` — Personal Note on `v. 10`"
+    },
+    {
+      "id": "psalm_25",
+      "file": "chapters/psalm_25.json",
+      "book": "Psalm",
+      "chapter": 25,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 25",
+      "lxxLabel": "LXX 24",
+      "subtitle": "Forgiven FOR HIS NAME’S SAKE (`v. 11` — Personal Note!) — Alphabet Acrostic of Humble Guidan"
+    },
+    {
+      "id": "psalm_26",
+      "file": "chapters/psalm_26.json",
+      "book": "Psalm",
+      "chapter": 26,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 26",
+      "lxxLabel": "LXX 25",
+      "subtitle": "Smelted Reins, Washed Hands & Love for God’s Dwelling (`vv. 1–12` = `LXX 25:1–12`) — **Invit"
+    },
+    {
+      "id": "psalm_27",
+      "file": "chapters/psalm_27.json",
+      "book": "Psalm",
+      "chapter": 27,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 27",
+      "lxxLabel": "LXX 26",
+      "subtitle": "“The Lord Is My Light & My Salvation!” (`vv. 1–14` = `LXX 26:1–14`) — **LXX Superscription “"
+    },
+    {
+      "id": "psalm_28",
+      "file": "chapters/psalm_28.json",
+      "book": "Psalm",
+      "chapter": 28,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 28",
+      "lxxLabel": "LXX 27",
+      "subtitle": "Crying Toward the Holy of Holies Until the Flesh Revives! (`vv. 1–9` = `LXX 27:1–9`) — **Ple"
+    },
+    {
+      "id": "psalm_29",
+      "file": "chapters/psalm_29.json",
+      "book": "Psalm",
+      "chapter": 29,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 29",
+      "lxxLabel": "LXX 28",
+      "subtitle": "The Seven Thunders of YHWH’s Voice Over the Flood (`vv. 1–11` = `LXX 28:1–11`) — **LXX Taber"
+    },
+    {
+      "id": "psalm_30",
+      "file": "chapters/psalm_30.json",
+      "book": "Psalm",
+      "chapter": 30,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 30",
+      "lxxLabel": "LXX 29",
+      "subtitle": "Raised From Hades — Weeping for the Evening, Joy in the Morning! (`vv. 1–12` = `LXX 29:2–13`"
+    },
+    {
+      "id": "psalm_31",
+      "file": "chapters/psalm_31.json",
+      "book": "Psalm",
+      "chapter": 31,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 31",
+      "lxxLabel": "LXX 30",
+      "subtitle": "Jesus’s Final Breath on the Cross (`v. 5` — Personal Note!) & Set in a Wide Place (`v. 8` — "
+    },
+    {
+      "id": "psalm_32",
+      "file": "chapters/psalm_32.json",
+      "book": "Psalm",
+      "chapter": 32,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 32",
+      "lxxLabel": "LXX 31",
+      "subtitle": "Paul’s Justification Pillar (`Rom 4:7–8`) & “For THIS” Immediate Forgiveness (`v. 6` — Perso"
+    },
+    {
+      "id": "psalm_33",
+      "file": "chapters/psalm_33.json",
+      "book": "Psalm",
+      "chapter": 33,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 33",
+      "lxxLabel": "LXX 32",
+      "subtitle": "Spoken Into Being by the Word & Spirit — Sing a New Song! (`vv. 1–22` = `LXX 32:1–22`) — **S"
+    },
+    {
+      "id": "psalm_34",
+      "file": "chapters/psalm_34.json",
+      "book": "Psalm",
+      "chapter": 34,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 34",
+      "lxxLabel": "LXX 33",
+      "subtitle": "“Taste & See” Sweetness Chain (`v. 8` — Personal Note!), Verbatim `1 Peter 3:10–12` (`v. 12`"
+    },
+    {
+      "id": "psalm_35",
+      "file": "chapters/psalm_35.json",
+      "book": "Psalm",
+      "chapter": 35,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 35",
+      "lxxLabel": "LXX 34",
+      "subtitle": "“They Hated Me Without a Cause!” (`v. 19` → `John 15:25`) & The Snare Warning (`vv. 7–8` — P"
+    },
+    {
+      "id": "psalm_36",
+      "file": "chapters/psalm_36.json",
+      "book": "Psalm",
+      "chapter": 36,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 36",
+      "lxxLabel": "LXX 35",
+      "subtitle": "The River of Eden’s Delights (`v. 8` — Personal Notes: `Rev 22:1–2` + Sweetness Chain!) & Fo"
+    },
+    {
+      "id": "psalm_37",
+      "file": "chapters/psalm_37.json",
+      "book": "Psalm",
+      "chapter": 37,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 37",
+      "lxxLabel": "LXX 36",
+      "subtitle": "The Meek Shall Inherit the Earth (`v. 11` → `Matt 5:5`) & Satisfied in Famine (`v. 19` — Per"
+    },
+    {
+      "id": "psalm_38",
+      "file": "chapters/psalm_38.json",
+      "book": "Psalm",
+      "chapter": 38,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 38",
+      "lxxLabel": "LXX 37",
+      "subtitle": "The Silent Lamb Before His Accusers (`vv. 13–14` — Personal Note!) & Kinsmen Standing Afar O"
+    },
+    {
+      "id": "psalm_39",
+      "file": "chapters/psalm_39.json",
+      "book": "Psalm",
+      "chapter": 39,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 39",
+      "lxxLabel": "LXX 38",
+      "subtitle": "A Handbreadth of Vapor & Strangers on Earth (`vv. 1–13` = `LXX 38:2–14`) — **Guarding the Mo"
+    },
+    {
       "id": "psalm_40",
       "file": "chapters/psalm_40.json",
       "book": "Psalm",
@@ -2639,6 +3035,17 @@
       "label": "Psalm 40",
       "lxxLabel": "LXX 39",
       "subtitle": "One of the Greatest Septuagint Smoking Guns in All Scripture (LXX Psalm 39) — Raised Out of "
+    },
+    {
+      "id": "psalm_41",
+      "file": "chapters/psalm_41.json",
+      "book": "Psalm",
+      "chapter": 41,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 41",
+      "lxxLabel": "LXX 40",
+      "subtitle": "Betrayed at the Table (`v. 9` → `John 13:18`) & Answering Your `v. 4` Sinless-Christ Questio"
     },
     {
       "id": "psalm_69",
