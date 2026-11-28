@@ -2,7 +2,7 @@
 /*
  * Audit every inline verse reference in chapters/*.json exactly the way app.js links it.
  *
- * It lifts the real linkify / resolver functions out of app.js and runs them with versification.js,
+ * It runs the site's own reference engine (references.js + versification.js, the files the browser loads),
  * then reports:
  *   - how many OT references open a different codex verse than their written number (English/LXX fixes)
  *   - "LXX …"-prefixed references whose English and LXX readings differ and are decided ONLY by the
@@ -18,7 +18,6 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const vm = require('vm');
 
 const ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
@@ -29,75 +28,14 @@ const argVal = (flag) => {
 const jsonOut = argVal('--json');
 const fileFilter = argVal('--file');
 
-// ---------------------------------------------------------------- lift functions out of app.js
-const appSrc = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
-
-function sliceBalanced(src, startIdx, open, close) {
-  let depth = 0;
-  for (let i = src.indexOf(open, startIdx); i < src.length; i++) {
-    const ch = src[i];
-    if (ch === open) depth++;
-    else if (ch === close) {
-      depth--;
-      if (depth === 0) return src.slice(startIdx, i + 1);
-    }
-  }
-  throw new Error('unbalanced source slice');
-}
-
-function liftConst(name) {
-  const start = appSrc.indexOf(`const ${name} =`);
-  if (start < 0) throw new Error(`const ${name} not found in app.js`);
-  const eq = appSrc.indexOf('=', start);
-  const after = appSrc.slice(eq + 1).trimStart()[0];
-  if (after === '{' || after === '[') {
-    return sliceBalanced(appSrc, start, after, after === '{' ? '}' : ']') + ';';
-  }
-  const endMatch = /;\r?\n/.exec(appSrc.slice(start));
-  return appSrc.slice(start, start + endMatch.index + 1);
-}
-
-function liftFunction(name) {
-  const start = appSrc.indexOf(`function ${name}(`);
-  if (start < 0) throw new Error(`function ${name} not found in app.js`);
-  const bodyStart = appSrc.indexOf(') {', start) + 2;
-  return appSrc.slice(start, bodyStart) + sliceBalanced(appSrc, bodyStart, '{', '}').slice(0);
-}
-
-const lifted = [
-  liftConst('BOOK_ALIASES'),
-  liftConst('PATRIARCH_CHAPTER_MAP'),
-  liftConst('CANON_66'),
-  liftConst('SECOND_TEMPLE_23'),
-  liftConst('ALL_BOOKS'),
-  liftConst('BOOK_META_BY_NAME'),
-  liftConst('SINGLE_CHAPTER_BOOK_SET'),
-  liftFunction('escapeHtml'),
-  liftFunction('buildInlineVerseRefRegex'),
-  liftConst('INLINE_VERSE_REF_REGEX'),
-  liftFunction('mapToCodexVerse'),
-  liftFunction('englishVerseNumber'),
-  liftFunction('chapterUsesLxxVerseNumbers'),
-  liftFunction('resolveInlineVerseMatch'),
-  liftFunction('decodeBasicEntities'),
-  liftFunction('textBeforePart'),
-  liftFunction('textAfterPart'),
-  liftFunction('linkifyVerseRefsInHtml'),
-  liftFunction('verseRefAnchor'),
-  liftConst('REF_CONTINUATION_RE'),
-  liftConst('LOCAL_VERSE_RE'),
-  liftFunction('isBookNumberPrefix'),
-  liftFunction('resolveLocalVerseRef'),
-  liftFunction('linkifyTextPart'),
-  liftFunction('formatInlineMarkdown'),
-  liftFunction('parseVerseReference')
-].join('\n\n');
-
+// ---------------------------------------------------------------- the site's own reference engine
+// versification.js and references.js are the exact files the browser loads (UMD: they attach to globalThis here)
 const V = require(path.join(ROOT, 'versification.js'));
+const Refs = require(path.join(ROOT, 'references.js'));
 // `state` stands in for the app state: bare “v. N” refs link to the chapter currently being scanned
-const sandbox = { window: { EmmausVersification: V }, console, state: { chapterData: null, currentId: null } };
-vm.createContext(sandbox);
-vm.runInContext(`${lifted}\nthis.formatInlineMarkdown = formatInlineMarkdown;\nthis.parseVerseReference = parseVerseReference;`, sandbox);
+const state = { chapterData: null, currentId: null };
+Refs.setContext(() => state);
+const sandbox = { formatInlineMarkdown: Refs.formatInlineMarkdown, parseVerseReference: Refs.parseVerseReference, state };
 
 // ---------------------------------------------------------------- walk chapter JSON
 function* strings(obj, p = '') {
