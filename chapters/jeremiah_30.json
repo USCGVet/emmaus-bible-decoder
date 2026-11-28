@@ -1,0 +1,234 @@
+{
+  "book": "Jeremiah",
+  "chapter": 30,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Launching the Book of Consolation (`chs. 30–33` · `LXX Ch. 37`)! Reuniting BOTH Israel & Judah (`v. 3`), the Time of Jacob’s Trouble — “Yet He Shall Be Saved Out of It!” (`v. 7` → `Dan 12:1; Matt 24:21`), Raising Up Messiah “David Their King” (`v. 9`), Healing Dispersed Zion (`vv. 16–18`), the Messianic Prince Who Draws Near to God (`v. 21`), and “In the Latter Days Ye Shall Understand It!” (`v. 24`) — Commanding Jeremiah to write a permanent **Book of Comfort**, YHWH promises to reunite **BOTH Northern Israel AND Southern Judah**, warns honestly of an unmatched end-time crucible (**Jacob’s Trouble**) from which Jacob WILL be rescued, and reveals the coming **Davidic Priest-King** whose reign dawns in the **Latter Days**!",
+  "anchors": [
+    "typology_clock",
+    "hebrews_9_trigger",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The Word that came to Jeremias from the Lord, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Thus speaks the Lord God of Israel, saying, Write all the words which I have spoken to thee in a book.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For, behold, the days come, saith the Lord, when I will bring back the captivity of my people Israel and Juda, said the Lord: and I will bring them back to the land which I gave to their fathers, and they shall be lords of it.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And these are the Words which the Lord spoke concerning Israel and Juda:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Thus said the Lord: Ye shall hear a sound of fear, [there is] fear, and there is not peace.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Enquire, and see if a male has born a child? and [ask] concerning the fear, wherein they shall hold their loins, and [look for] safety: for I have seen every man, and his hands are on his loins; [their] faces are turned to paleness.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "for I have seen every man, and his hands are on his loins; [their] faces are turned to paleness.",
+          "greek": "ὅτι ἑώρακα πάντα ἄνθρωπον καὶ αἱ χεῖρες αὐτοῦ ἐπὶ τῆς ὀσφύος αὐτοῦ, ἐστράφησαν πρόσωπα εἰς ἴκτερον",
+          "tag": "End-Time Birth Pangs",
+          "tip": "Hardened warriors clutching their waists like women in sudden labor (`Matt 24:8; 1 Thess 5:3`) — painful birth-pangs that DO NOT end in death, but birth the Messianic Kingdom!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "For that day is great, and there is not such [another]; and it is a time of straitness to Jacob; but he shall be saved out of it.",
+      "highlights": [
+        {
+          "phrase": "For that day is great, and there is not such [another]; and it is a time of straitness to Jacob; but he shall be saved out of it.",
+          "type": "typology_clock",
+          "preview": "THE TIME OF JACOB’S TROUBLE — ALL TWELVE TRIBES (`ISRAEL & JUDAH`, `v. 3`) REFINED & SAVED! (`vv. 3–9` → `DANIEL 12:1; MATTHEW 24:21; ROMANS 11:26`)! → Your v. 7 note hits an essential structural lock right at the doorway of Jeremiah 30: **WHO is “Jacob” in v. 7? Look straight back up at `v. 3` — “My people ISRAEL AND JUDAH”!** That is **ALL TWELVE TRIBES** (`the scattered northern tribes of Israel AND the southern house of Judah`), proving God never lost a single tribe! Now watch the exact prophetic sequence linking **Jeremiah 30:7**, **`Daniel 12:1`**, and **`Matthew 24:21`**: an unparalleled final crucible (**“a day great, none like it — a time of straitness/trouble to Jacob”**), followed immediately by **deliverance (`“BUT HE SHALL BE SAVED OUT OF IT!”`)**, **shattered foreign yokes (`v. 8`)**, and **Messiah’s Davidic reign (`v. 9`: “they shall serve the LORD their God, and DAVID THEIR KING whom I will raise up unto them!” — echoed verbatim in `Hos 3:5; Ezek 34:23; Luke 1:32`!)**!",
+          "hebrew": "הוֹי כִּי גָדוֹל הַיּוֹם הַהוּא מֵאַיִן כָּמֹהוּ וְעֵת־צָרָה הִיא לְיַעֲקֹב וּמִמֶּנָּה יִוָּשֵׁעַ (“Alas! That day is so great there is none like it; it is a time of distress for Jacob; yet he shall be saved out of it”)",
+          "lxx_greek": "ὅτι μεγάλη ἡ ἡμέρα ἐκείνη καὶ οὐκ ἔστι τοιαύτη, καὶ χρόνος στενός ἐστι τῷ Ἰακώβ, καὶ ἀπὸ τούτου σωθήσεται (“For that day is great, and there is not such another; and it is a time of straitness to Jacob, yet out of it he shall be saved”)",
+          "nt_key": "Daniel 12:1; Hosea 3:5; Matthew 24:21–22; Luke 1:32–33; Romans 11:26",
+          "note": "Notice the crisp Hebrew verb **`יִוָּשֵׁעַ` (“he shall be SAVED” — root `Yeshua` / Jesus!)** right beside **v. 6’s** sudden birth-pangs imagery (*men clutching their loins in pale terror* — echoed in **`1 Thess 5:3` & `Matt 24:8`**)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "jer30_jacobs_trouble"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "In that day, said the Lord, I will break the yoke off their neck, and will burst their bonds, and they shall no longer serve strangers:",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "but they shall serve the Lord their God; and I will raise up to them David their king.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "but they shall serve the Lord their God; and I will raise up to them David their king.",
+          "greek": "καὶ ἐργῶνται τῷ κυρίῳ θεῷ αὐτῶν, καὶ τὸν Δαυὶδ βασιλέα αὐτῶν ἀναστήσω αὐτοῖς",
+          "tag": "Messiah = 'David Their King'",
+          "tip": "King David had been dead 400 years when Jeremiah wrote this! Exactly like Hosea 3:5 & Ezekiel 34:23–24, 'raising up David their king' (`ἀναστήσω` — resurrection verb!) announces the greater Son of David, Jesus Christ!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Thus saith the Lord; I have brought on [thee] destruction; thy stroke is painful.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "There is none to judge thy cause: thou hast been painfully treated for healing, there is no help for thee.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "All thy friends have forgotten thee; they shall not ask [about thee] at all, for I have smitten thee with the stroke of an enemy, [even] severe correction: thy sins have abounded above all thine iniquity.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Therefore all that devour thee shall be eaten, and all thine enemies shall eat all their [own] flesh. Thy sins have abounded beyond the multitude of thine iniquities, [therefore] they have done these things to thee. And they that spoil thee shall become a spoil, and I will give up to be plundered all that have plundered thee.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For I will bring about thy healing, I will heal thee of thy grievous wound, saith the Lord; for thou art called Dispersed: she is your prey, for no one seeks after her.",
+      "highlights": [
+        {
+          "phrase": "For I will bring about thy healing, I will heal thee of thy grievous wound, saith the Lord; for thou art called Dispersed: she is your prey, for no one seeks after her.",
+          "type": "legal_covenant",
+          "preview": "THE JOSEPH CHARTER OF HEALING — “THEY CALLED YOU OUTCAST, WHOM NO ONE CARES FOR!” (`vv. 16–20` ← `ISAIAH 62:4; EZEKIEL 34:11–16; ROMANS 11:26–29`)! → Look at the blazing tenderness of **vv. 16–18**: the nations gloated over scattered Zion mocking *“She’s an outcast — nobody cares for her anymore!”* (`v. 17` — the exact spirit of antisemitism and Replacement Theology!). YHWH steps straight in front of His wounded people (**v. 16**: *“all that devour you shall be devoured!”*), heals her incurable wounds (`v. 17`), rebuilds **Jerusalem right upon her ancient mound (`תִּלָּהּ`, `v. 18`)**, and fills her streets again with **songs of thanksgiving and rejoicing (`v. 19`)**!",
+          "hebrew": "כִּי אַעֲלֶה אֲרֻכָה לָךְ וּמִמַּכּוֹתַיִךְ אֶרְפָּאֵךְ ... כִּי נִדָּחָה קָרְאוּ לָךְ צִיּוֹן הִיא דֹּרֵשׁ אֵין לָהּ (“For I will restore health to you, and your wounds I will heal ... because they have called you an outcast: ‘It is Zion, for whom no one cares!’”)",
+          "lxx_greek": "ὅτι ἀνάξω τὸ ἴαμά σου, ἀπὸ πληγῆς ὀδυνηρᾶς ἰατρεύσω σε ... ὅτι Ἐσπαρμένη ἐκλήθης, θήρευμα ὑμῶν ἐστιν, ὅτι ζητῶν οὐκ ἔστιν αὐτήν (“For I will bring about your healing, I will heal you of your grievous wound ... for you are called Dispersed: ‘She is your prey, for no one seeks after her’”)",
+          "nt_key": "Isaiah 62:4; Ezekiel 34:11–16; Zechariah 2:8; Romans 11:26–29",
+          "note": "Remember also **MT vv. 10–11** (*preserved in `Jer 46:27–28`*): *“Though I make a full end of all nations whither I have scattered thee, yet will I NOT make a full end of thee, but I will correct thee in measure!”*",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "jer30_jacobs_trouble"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "Thus said the Lord; Behold, I will turn the captivity of Jacob, and will have pity upon his prisoners; and the city shall be built upon her hill, and the people shall settle after their manner.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And there shall go forth from them singers, [even] the sound of men making merry: and I will multiply them, and they shall not at all be diminished.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And their sons shall go in as before, and their testimonies shall be established before me, and I will visit them that afflict them.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And their mighty ones shall be over them, and their prince shall proceed of themselves; and I will gather them, and they shall return to me: for who is this that has set his heart to return to me? saith the Lord.",
+      "highlights": [
+        {
+          "phrase": "And their mighty ones shall be over them, and their prince shall proceed of themselves; and I will gather them, and they shall return to me: for who is this that has set his heart to return to me? saith the Lord.",
+          "type": "hebrews_9_trigger",
+          "preview": "THE MESSIANIC PRIEST-KING WHO DARES APPROACH GOD — & “IN THE LATTER DAYS YE SHALL UNDERSTAND IT!” (`vv. 21–24` ← `PSALM 110:4; ZECHARIAH 6:13; HEBREWS 7:25; TARGUM JONATHAN`)! → Look at the awesome Messianic thunderbolt in **v. 21** — which the ancient Aramaic **Targum Jonathan** explicitly translates: **`“And their KING shall be anointed from among them, and their MESSIAH shall be revealed from their midst!”`** Notice God’s amazed question in Hebrew MT: **`“I will cause Him to draw near, and He shall approach unto Me — FOR WHO IS HE THAT WOULD PLEDGE HIS OWN HEART/LIFE TO APPROACH UNTO ME?! saith the LORD!”`** Only ONE Person in history is BOTH **Israel’s native-born Davidic Ruler** AND the **bold Melchizedek High Priest (`Ps 110:4; Zech 6:13; Heb 7:25`)** who pledged His own life to enter God’s blazing presence FOR us — **Jesus Christ!** And look at **v. 24’s** unmistakable anti-preterist clock: **`“IN THE LATTER DAYS (`בְּאַחֲרִית הַיָּמִים`) YE SHALL UNDERSTAND THESE THINGS!”`**",
+          "hebrew": "וְהָיָה אַדִּירוֹ מִמֶּנּוּ וּמֹשְׁלוֹ מִקִּרְבּוֹ יֵצֵא וְהִקְרַבְתִּיו וְנִגַּשׁ אֵלָי כִּי מִי הוּא־זֶה עָרַב אֶת־לִבּוֹ לָגֶשֶׁת אֵלַי (“Their prince shall be one of themselves; their ruler shall come out from their midst; I will make him draw near, and he shall approach Me, for who would dare of himself to approach Me?”)",
+          "lxx_greek": "καὶ ἔσονται ἰσχυρότεροι αὐτοῦ ἐπ’ αὐτούς, καὶ ὁ ἄρχων αὐτοῦ ἐξ αὐτοῦ ἐξελεύσεται ... ὅτι τίς ἐστιν οὗτος ὃς ἔδωκε τὴν καρδίαν αὐτοῦ ἀποστρέψαι πρός με; (“And their mighty ones shall be over them, and their prince shall come forth from themselves ... for who is this who has set his heart to return to Me?”)",
+          "second_temple_bridge": "Aramaic Targum Jonathan on Jeremiah 30:21 renders 'their prince ... their ruler' explicitly as 'their King shall be anointed from among them, and their MESSIAH shall be revealed from their midst!' — proving ancient Jewish interpreters recognized v. 21 as a direct Messianic Priest-King prophecy!",
+          "nt_key": "Psalm 110:4; Zechariah 6:13; Hebrews 7:25; 10:19–22; Revelation 5:5–6",
+          "note": "Notice **v. 23–24**’s whirlwind of wrath on the wicked right alongside **v. 24’s** “latter days” seal — the exact pairing repeated in `Jeremiah 23:19–20`!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "jer30_jacobs_trouble"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For the wrathful anger of the Lord has gone forth, [even] a whirlwind of anger has gone forth: it shall come upon the ungodly.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "The fierce anger of the Lord shall not return, until he shall execute [it], and until he shall establish the purpose of his heart: in the latter days ye shall know these things.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 37,
+  "lxx_structural_note": "**MT Jeremiah 30** stands at **`LXX Jeremiah 37`** (`20 vv` in Brenton LXX), where the shorter ancient Greek text omits **MT vv. 10–11** (*“Fear not, O Jacob My servant... though I make a full end of all nations, yet will I NOT make a full end of thee!”* — already preserved in `Jer 46:27–28`!), **v. 15**, and **v. 22** (*“Ye shall be My people, and I will be your God”*) — while keeping every pillar of Jacob’s Trouble (`v. 7`), David their King (`v. 9`), and the Latter Days (`v. 24`) crystal clear!",
+  "exhibits": [
+    {
+      "id": "jer30_jacobs_trouble",
+      "type": "table",
+      "title": "Jeremiah 30 (`LXX 37`) — Jacob’s Trouble, Restored 12 Tribes & Messiah Priest-King",
+      "subtitle": "Opening the Book of Consolation with Daniel 12:1, Targum Jonathan’s Messiah, and the Latter Days.",
+      "verses": [
+        3,
+        7,
+        9,
+        17,
+        21
+      ],
+      "columns": [
+        "Jeremiah 30 Promise",
+        "Textual / Targum Witness",
+        "End-Time Fulfillment"
+      ],
+      "rows": [
+        [
+          "Israel & Judah Reunited (v. 3)",
+          "Both houses = 'Jacob' in v. 7",
+          "All 12 tribes restored — zero 'lost tribes' erasure"
+        ],
+        [
+          "Jacob’s Trouble → Saved Out of It (v. 7)",
+          "Hebrew יִוָּשֵׁעַ (Yeshua root!)",
+          "Dan 12:1; Matt 24:21; Rom 11:26"
+        ],
+        [
+          "Raise Up David Their King (v. 9)",
+          "LXX ἀναστήσω (raise up)",
+          "Hos 3:5; Ezek 34:23; Luke 1:32–33"
+        ],
+        [
+          "Prince Who Approaches God (v. 21)",
+          "Targum Jonathan: 'their MESSIAH'",
+          "Ps 110:4; Heb 7:25 (Priest-King in Latter Days, v. 24)"
+        ]
+      ]
+    }
+  ]
+}

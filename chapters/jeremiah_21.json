@@ -1,0 +1,175 @@
+{
+  "book": "Jeremiah",
+  "chapter": 21,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Zedekiah Begging for a Cheap Miracle Without Repentance (`vv. 1–2`), the Chilling Exodus Reversal — YHWH Fighting AGAINST Jerusalem (`v. 5`), the Way of Life vs. the Way of Death (`vv. 8–9` ← `Deut 30:15` → `Rev 18:8`), and Calling David’s House to Morning Justice (`vv. 11–14`) — Jumping forward to Babylon’s final 588 BC siege, panicked King Zedekiah begs Jeremiah for another instant Hezekiah-style miracle (`2 Kgs 19`), only to hear God turn Exodus’s *“outstretched arm”* AGAINST unrepentant Jerusalem — setting before every citizen the shocking choice of **life through humble surrender** vs. **pestilence, famine, sword, and fire** (`echoed in Revelation 18:8`!)!",
+  "anchors": [
+    "legal_covenant",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The Word that came from the Lord to Jeremias, when King Sedekias sent to him Paschor the Son of Melchias, and Sophonias Son of Basæas, the Priest, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Enquire of the Lord for us; for the king of Babylon has risen up against us; if the Lord will do according to all his wonderful works, and [the king] shall depart from us.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "if the Lord will do according to all his wonderful works, and [the king] shall depart from us.",
+          "greek": "εἰ ποιήσει κύριος κατὰ πάντα τὰ θαυμάσια αὐτοῦ, καὶ ἀπελεύσεται ἀφ’ ἡμῶν",
+          "tag": "Cheap 701 BC Wish",
+          "tip": "Zedekiah begged for a painless miracle like King Hezekiah received in 701 BC (`Isa 37`), forgetting Hezekiah humbled himself in sackcloth and prayer while Zedekiah clung to idolatry and broken oaths!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And Jeremias said to them, Thus shall ye say to Sedekias king of Juda,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Thus saith the Lord; Behold, I [will] turn back the weapons of war wherewith ye fight against the Chaldeans that have besieged you from outside the wall, and I will gather them into the midst of this city.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And I will fight against you with an outstretched hand and with a strong arm, with wrath and great anger.",
+      "highlights": [
+        {
+          "phrase": "And I will fight against you with an outstretched hand and with a strong arm, with wrath and great anger.",
+          "type": "legal_covenant",
+          "preview": "THE TERRIFYING EXODUS REVERSAL — GOD’S “OUTSTRETCHED ARM” TURNED AGAINST REBELLION (`vv. 4–7` ← `EXODUS 6:6; DEUTERONOMY 4:34; ISAIAH 63:10`)! → Every Judean grew up hearing **Exodus 6:6 & Deuteronomy 4:34** — how YHWH fought FOR Israel against Pharaoh *“with a strong hand and an outstretched arm”*! Now King Zedekiah begs Jeremiah to ask whether God will work one of His *“wonderful works”* (`v. 2`, hoping for a repeat of 701 BC when Sennacherib’s army vanished overnight!) — WITHOUT a shred of repentance! God’s answer freezes the blood (**v. 5**): **“I MYSELF will fight AGAINST YOU with an outstretched hand and a strong arm!”** (`echoing Isaiah 63:10`: they rebelled and vexed His Holy Spirit, so He turned to be their enemy!) No nation ever weaponizes God as a magic rabbit’s foot while trampling His Word!",
+          "hebrew": "וְנִלְחַמְתִּי אֲנִי אִתְּכֶם בְּיָד נְטוּיָה וּבִזְרוֹעַ חֲזָקָה וּבְאַף וּבְחֵמָה (“I Myself will fight against you with outstretched hand and strong arm, in anger and in fury”)",
+          "lxx_greek": "καὶ πολεμήσω ἐγὼ ὑμᾶς ἐν χειρὶ ἐκτεταμένῃ καὶ ἐν βραχίονι κραταιῷ μετὰ θυμοῦ καὶ ὀργῆς μεγάλης (“And I will fight against you with an outstretched hand and with a strong arm, with wrath and great anger”)",
+          "nt_key": "Exodus 6:6; Deuteronomy 4:34; Isaiah 63:10; 1 Corinthians 10:22",
+          "note": "Notice the ironic reversal of the exact word order too: in Exodus it is *“mighty hand and outstretched arm”*; here God flips it to **“outstretched hand and strong arm”** — signaling His covenant mercy has turned to judicial chastening!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "jer21_life_death"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And I will smite all the dwellers in this city, [both] men and cattle, with grievous pestilence: and they shall die.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And after this, thus saith the Lord; I will give Sedekias king of Juda, and his servants, and the people that is left in this city from the pestilence, and from the famine, and from the sword, into the hands of their enemies, that seek their lives: and they shall cut them in pieces with the edge of the sword: I will not spare them, and I will not have compassion upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And thou shalt say to this people, Thus saith the Lord; Behold, I have set before you the way of life, and the way of death.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He that remains in this city shall die by the sword, and by famine: but he that goes forth to advance to the Chaldeans that have besieged you, shall live, and his life shall be to him for a spoil, and he shall live.",
+      "highlights": [
+        {
+          "phrase": "He that remains in this city shall die by the sword, and by famine: but he that goes forth to advance to the Chaldeans that have besieged you, shall live, and his life shall be to him for a spoil, and he shall live.",
+          "type": "typology_clock",
+          "preview": "THE WAY OF LIFE VS. THE WAY OF DEATH — & `REVELATION 18:8`’S PLAGUES OF DEATH, FAMINE & FIRE! (`vv. 8–10` ← `DEUTERONOMY 30:15, 19; REVELATION 18:4, 8`)! → Your v. 9 study note ties Jerusalem’s inescapable siege plagues (`sword, famine, pestilence, and burning with fire`, `vv. 6–10`) directly to **`Revelation 18:8`** (*“Therefore shall her plagues come in one day, death, and mourning, and famine; and she shall be utterly burned with fire!”*)! Look at the stunning pastoral parallel too: borrowing Moses’s exact farewell choice (**`Deut 30:15, 19`**: *“I have set before you the way of life and the way of death”*, `v. 8`), YHWH reveals that staying stubbornly inside a doomed, judgment-marked city equals death — while stepping OUT in humble obedience to God’s Word (`echoing Rev 18:4: “Come out of her, My people!”` & `Luke 21:21`) rescues your life **“as a prize of war (`שָׁלָל`)”**!",
+          "hebrew": "הַיֹּשֵׁב בָּעִיר הַזֹּאת יָמוּת בַּחֶרֶב וּבָרָעָב וּבַדָּבֶר וְהַיּוֹצֵא וְנָפַל עַל־הַכַּשְׂדִּים ... וְחָיָה (“He who stays in this city shall die by the sword, by famine, and by pestilence, but he who goes out and surrenders to the Chaldeans ... shall live”)",
+          "lxx_greek": "ὁ καθήμενος ἐν τῇ πόλει ταύτῃ ἀποθανεῖται ἐν ῥομφαίᾳ καὶ ἐν λιμῷ· καὶ ὁ ἐκπορευόμενος προσχωρῆσαι πρὸς τοὺς Χαλδαίους ... ζήσεται (“He that remains in this city shall die by the sword and by famine; but he that goes out to go over to the Chaldeans ... shall live”)",
+          "nt_key": "Deuteronomy 30:15, 19; Matthew 7:13–14; Luke 21:21; Revelation 18:4, 8",
+          "note": "Remember how **Jeremiah 38:4** shows the political hawks trying to execute Jeremiah as a “traitor” solely for delivering this exact **v. 9** lifesaving escape command!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "jer21_life_death"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "For I have set my face against this city for evil, and not for good: it shall be delivered into the hands of the king of Babylon, and he shall consume it with fire.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "O house of the king of Juda, hear ye the word of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "O house of David, thus saith the Lord; Judge judgment in the morning, and act rightly, and rescue the spoiled one from the hand of him that wrongs him, lest mine anger be kindled like fire, and it burn, and there be none to quench [it].",
+      "highlights": [
+        {
+          "phrase": "O house of David, thus saith the Lord; Judge judgment in the morning, and act rightly, and rescue the spoiled one from the hand of him that wrongs him, lest mine anger be kindled like fire,",
+          "type": "legal_covenant",
+          "preview": "MORNING JUSTICE FOR THE OPPRESSED — GOD’S STANDARD FOR EVERY RULER (`vv. 11–14` ← `2 SAMUEL 23:3–4; PSALM 101:8; ISAIAH 1:17; JEREMIAH 22:3`)! → Why **“in the morning (`לַבֹּקֶר`)”**? In ancient Israel, kings and elders convened public courts in the cool dawn at the city gate (`2 Sam 15:2; Ps 101:8`) to defend the robbed and voiceless! Even at the eleventh hour, YHWH reminds David’s royal house that a throne endures NOT by fortress walls (**v. 13**: *“Who shall come down against us?”* — the exact proud delusion of `Obad 3`!), but by executing righteous justice!",
+          "hebrew": "בֵּית דָּוִד כֹּה אָמַר יְהוָה דִּינוּ לַבֹּקֶר מִשְׁפָּט וְהַצִּילוּ גָזוּל מִיַּד עוֹשֵׁק (“O house of David! Thus says the LORD: Execute justice in the morning, and deliver from the hand of the oppressor him who has been robbed”)",
+          "lxx_greek": "οἶκος Δαυίδ, τάδε λέγει κύριος Κρίνατε πρωὶ κρίμα καὶ κατευθύνατε καὶ ἐξέλεσθε διηρπασμένον ἐκ χειρὸς ἀδικοῦντος αὐτόν (“O house of David, thus says the Lord: Judge judgment in the morning and act rightly, and rescue the spoiled one from the hand of him that wrongs him”)",
+          "nt_key": "2 Samuel 23:3–4; Psalm 101:8; Isaiah 1:17; Matthew 23:23",
+          "note": "Notice **v. 14’s** echo of **`Ezekiel 20:47` (`LXX 21:3`)**: *“I will kindle a fire in the forest thereof”* — pointing to Solomon’s cedar-pillared palace (*House of the Forest of Lebanon*, `1 Kgs 7:2`) going up in flames!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "jer21_life_death"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Behold, I am against thee that dwellest in the valley of Sor; in the plain country, [even against] them that say, Who shall alarm us? or who shall enter into our habitation?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Behold, I am against thee that dwellest in the valley of Sor; in the plain country,",
+          "greek": "ἰδοὺ ἐγὼ πρὸς σὲ τὸν κατοικοῦντα τὴν κοιλάδα Σὸρ τὴν πεδινήν",
+          "tag": "MT 'Rock of the Plain' vs. LXX 'Sor'",
+          "tip": "Hebrew `צוּר` means 'rock' (Jerusalem’s high Mount Zion stronghold above the Kidron/Hinnom valleys) — LXX transliterated `צוּר` as the proper name `Sor`!"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And I will kindle a fire in the forest thereof, and it shall devour all things round about it.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Jeremiah 21 matches 1:1 between Hebrew MT and Brenton LXX (`14 vv`), with one fascinating textual detail in **v. 13**: Hebrew MT addresses Jerusalem’s smug citadel as **`יֹשֶׁבֶת הָעֵמֶק צוּר הַמִּישֹׁר` (*“inhabitant of the valley, rock of the plain”*)**, where LXX transliterates Hebrew **`צוּר` (*rock*)** as the proper place-name **`Σόρ` (*valley of Sor*)**!",
+  "exhibits": [
+    {
+      "id": "jer21_life_death",
+      "type": "table",
+      "title": "Jeremiah 21 — The Exodus Reversal & Choosing Life Out of a Doomed City",
+      "subtitle": "From Deuteronomy 30’s Two Ways to Revelation 18:4 & 18:8’s call out of Babylon.",
+      "verses": [
+        5,
+        9,
+        12,
+        13
+      ],
+      "columns": [
+        "Jeremiah 21 Turning Point",
+        "OT Covenant Background",
+        "NT / End-Time Echo"
+      ],
+      "rows": [
+        [
+          "YHWH’s Outstretched Arm Against Judah (v. 5)",
+          "Exod 6:6; Isa 63:10 (reversed)",
+          "No religious talisman overrides unrepentant sin"
+        ],
+        [
+          "Way of Life vs. Sword/Famine/Fire (vv. 8–10)",
+          "Deut 30:15, 19 (Two Ways)",
+          "Rev 18:4, 8 & Luke 21:21 (Step out in obedience to live)"
+        ],
+        [
+          "Morning Justice for David’s House (v. 12)",
+          "2 Sam 23:3; Ps 101:8",
+          "Matt 23:23 (Justice & mercy outrank fortress pride)"
+        ]
+      ]
+    }
+  ]
+}

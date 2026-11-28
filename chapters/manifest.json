@@ -1299,6 +1299,17 @@
       "subtitle": "The Grand Finale of Isaiah — Heaven Is My Throne (Acts 7:49!), the Man-Child & a Nation Born"
     },
     {
+      "id": "jeremiah_1",
+      "file": "chapters/jeremiah_1.json",
+      "book": "Jeremiah",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 1",
+      "lxxLabel": "",
+      "subtitle": "Known & Sanctified Before the Womb (`v. 5`), “Say Not, I Am a Child!” (`v. 7` → `Luke 2:40–5"
+    },
+    {
       "id": "jeremiah_2",
       "file": "chapters/jeremiah_2.json",
       "book": "Jeremiah",
@@ -1387,6 +1398,61 @@
       "subtitle": "Deceitful Peace & Family Betrayal (Red Horse & Luke 21:16!), Jerusalem Made a Ruin, Wormwood"
     },
     {
+      "id": "jeremiah_10",
+      "file": "chapters/jeremiah_10.json",
+      "book": "Jeremiah",
+      "chapter": 10,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 10",
+      "lxxLabel": "",
+      "subtitle": "Fear Not Pagan Sky-Signs & False Deception (`v. 2` → `Matt 24:11`), Satire of Hammer-Nailed "
+    },
+    {
+      "id": "jeremiah_11",
+      "file": "chapters/jeremiah_11.json",
+      "book": "Jeremiah",
+      "chapter": 11,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 11",
+      "lxxLabel": "",
+      "subtitle": "The Broken Sinai Covenant (`vv. 1–10` ← `Deut 27:26`), Israel the Fair Olive Tree Scourged b"
+    },
+    {
+      "id": "jeremiah_12",
+      "file": "chapters/jeremiah_12.json",
+      "book": "Jeremiah",
+      "chapter": 12,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 12",
+      "lxxLabel": "",
+      "subtitle": "“Why Does the Way of the Wicked Prosper?” (`vv. 1–3`), Creation Mourning Human Sin (`v. 4` ←"
+    },
+    {
+      "id": "jeremiah_13",
+      "file": "chapters/jeremiah_13.json",
+      "book": "Jeremiah",
+      "chapter": 13,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 13",
+      "lxxLabel": "",
+      "subtitle": "The Rotten Linen Waistbelt Buried at the Euphrates (`vv. 1–11`), Wine-Jars Smashed Together "
+    },
+    {
+      "id": "jeremiah_14",
+      "file": "chapters/jeremiah_14.json",
+      "book": "Jeremiah",
+      "chapter": 14,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 14",
+      "lxxLabel": "",
+      "subtitle": "The Great Drought & Cracked Earth (`vv. 1–6`), “O Hope of Israel — Act for Thy Name’s Sake!”"
+    },
+    {
       "id": "jeremiah_15",
       "file": "chapters/jeremiah_15.json",
       "book": "Jeremiah",
@@ -1420,6 +1486,61 @@
       "subtitle": "Two Trees (Desert Shrub vs. River-Rooted Oak), The Heart-Searching Lord, Written in the Dust"
     },
     {
+      "id": "jeremiah_18",
+      "file": "chapters/jeremiah_18.json",
+      "book": "Jeremiah",
+      "chapter": 18,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 18",
+      "lxxLabel": "",
+      "subtitle": "ANCHOR C — At the Potter’s House: Clay Reshaped on the Wheel (`vv. 1–6` → `Rom 9:20–21`), Di"
+    },
+    {
+      "id": "jeremiah_19",
+      "file": "chapters/jeremiah_19.json",
+      "book": "Jeremiah",
+      "chapter": 19,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 19",
+      "lxxLabel": "",
+      "subtitle": "The Valley of Hinnom (`Gehenna`!) & Child-Sacrifice to Baal (`vv. 1–6` → `Matt 5:22; Mark 9:"
+    },
+    {
+      "id": "jeremiah_20",
+      "file": "chapters/jeremiah_20.json",
+      "book": "Jeremiah",
+      "chapter": 20,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 20",
+      "lxxLabel": "",
+      "subtitle": "Beaten & Locked in Temple Stocks by Chief Officer Pashhur (`vv. 1–6`), the Unquenchable “Bur"
+    },
+    {
+      "id": "jeremiah_21",
+      "file": "chapters/jeremiah_21.json",
+      "book": "Jeremiah",
+      "chapter": 21,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 21",
+      "lxxLabel": "",
+      "subtitle": "Zedekiah Begging for a Cheap Miracle Without Repentance (`vv. 1–2`), the Chilling Exodus Rev"
+    },
+    {
+      "id": "jeremiah_22",
+      "file": "chapters/jeremiah_22.json",
+      "book": "Jeremiah",
+      "chapter": 22,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 22",
+      "lxxLabel": "",
+      "subtitle": "Oracles Against Judah’s Final Three Fallen Kings — Shallum/Jehoahaz (`vv. 10–12`), Exploitat"
+    },
+    {
       "id": "jeremiah_23",
       "file": "chapters/jeremiah_23.json",
       "book": "Jeremiah",
@@ -1429,6 +1550,17 @@
       "label": "Jeremiah 23",
       "lxxLabel": "",
       "subtitle": "Woe to Scattering Shepherds, The Righteous Branch (`YHWH Our Righteousness`), False “Peace” "
+    },
+    {
+      "id": "jeremiah_24",
+      "file": "chapters/jeremiah_24.json",
+      "book": "Jeremiah",
+      "chapter": 24,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 24",
+      "lxxLabel": "",
+      "subtitle": "The Vision of Two Baskets of Figs Before the Temple (`vv. 1–10` → Fig-Tree Prophetic Network"
     },
     {
       "id": "jeremiah_25",
@@ -1442,6 +1574,28 @@
       "subtitle": "The Pivot of the Entire Book of Jeremiah — The Famous 70-Year Babylonian Captivity Clock (vv"
     },
     {
+      "id": "jeremiah_26",
+      "file": "chapters/jeremiah_26.json",
+      "book": "Jeremiah",
+      "chapter": 26,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 26",
+      "lxxLabel": "LXX 33",
+      "subtitle": "Jeremiah’s Temple-Court Death Trial (`LXX Ch. 33`!), “Abate Not One Word” (`v. 2`), Making T"
+    },
+    {
+      "id": "jeremiah_27",
+      "file": "chapters/jeremiah_27.json",
+      "book": "Jeremiah",
+      "chapter": 27,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 27",
+      "lxxLabel": "LXX 34",
+      "subtitle": "ANCHOR C — Wearing the Wooden Yoke of Babylon (`vv. 2–12` → `Matt 11:29–30`), God’s Sovereig"
+    },
+    {
       "id": "jeremiah_28",
       "file": "chapters/jeremiah_28.json",
       "book": "Jeremiah",
@@ -1451,6 +1605,28 @@
       "label": "Jeremiah 28",
       "lxxLabel": "LXX 35",
       "subtitle": "Courtroom clash in the Temple between Jeremiah and Hananiah functioning as a concealed bluep"
+    },
+    {
+      "id": "jeremiah_29",
+      "file": "chapters/jeremiah_29.json",
+      "book": "Jeremiah",
+      "chapter": 29,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 29",
+      "lxxLabel": "LXX 36",
+      "subtitle": "Jeremiah’s Famous Letter to the Babylonian Exiles (`LXX Ch. 36`!) — Build Houses, Raise Fami"
+    },
+    {
+      "id": "jeremiah_30",
+      "file": "chapters/jeremiah_30.json",
+      "book": "Jeremiah",
+      "chapter": 30,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 30",
+      "lxxLabel": "LXX 37",
+      "subtitle": "Launching the Book of Consolation (`chs. 30–33` · `LXX Ch. 37`)! Reuniting BOTH Israel & Jud"
     },
     {
       "id": "jeremiah_31",
@@ -1464,6 +1640,160 @@
       "subtitle": "The New Covenant & The Sun-and-Moon Guarantee: Replacement Theology always stops reading at "
     },
     {
+      "id": "jeremiah_32",
+      "file": "chapters/jeremiah_32.json",
+      "book": "Jeremiah",
+      "chapter": 32,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 32",
+      "lxxLabel": "LXX 39",
+      "subtitle": "Buying Family Real Estate While Babylon Besieges Jerusalem (`vv. 6–15` → Solving `Matthew 27"
+    },
+    {
+      "id": "jeremiah_33",
+      "file": "chapters/jeremiah_33.json",
+      "book": "Jeremiah",
+      "chapter": 33,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 33",
+      "lxxLabel": "LXX 40",
+      "subtitle": "“Call Unto Me, and I Will Show Thee Great & Mighty Things!” (`v. 3`), All Israel & Judah Cle"
+    },
+    {
+      "id": "jeremiah_34",
+      "file": "chapters/jeremiah_34.json",
+      "book": "Jeremiah",
+      "chapter": 34,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 34",
+      "lxxLabel": "LXX 41",
+      "subtitle": "Zedekiah’s Final Warning & Lachish/Azekah’s Fire-Signals (`vv. 1–7` — Confirmed by the 1935 "
+    },
+    {
+      "id": "jeremiah_35",
+      "file": "chapters/jeremiah_35.json",
+      "book": "Jeremiah",
+      "chapter": 35,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 35",
+      "lxxLabel": "LXX 42",
+      "subtitle": "The Unshakable Faithfulness of the Rechabites (`LXX Ch. 42`!) — Refusing Wine in the Temple "
+    },
+    {
+      "id": "jeremiah_36",
+      "file": "chapters/jeremiah_36.json",
+      "book": "Jeremiah",
+      "chapter": 36,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 36",
+      "lxxLabel": "LXX 43",
+      "subtitle": "Dictating the Scroll to Scribe Baruch (`vv. 1–10` — Confirmed by Excavated Jerusalem Clay Se"
+    },
+    {
+      "id": "jeremiah_37",
+      "file": "chapters/jeremiah_37.json",
+      "book": "Jeremiah",
+      "chapter": 37,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 37",
+      "lxxLabel": "LXX 44",
+      "subtitle": "Pharaoh’s Brief Illusion of Rescue (`vv. 5–10`), Framed as a Defector at Benjamin’s Gate & B"
+    },
+    {
+      "id": "jeremiah_38",
+      "file": "chapters/jeremiah_38.json",
+      "book": "Jeremiah",
+      "chapter": 38,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 38",
+      "lxxLabel": "LXX 45",
+      "subtitle": "Accusers Verified by Jerusalem Clay Seals (`v. 1` — Jucal & Gedaliah!), Sunk in the Muddy Ci"
+    },
+    {
+      "id": "jeremiah_39",
+      "file": "chapters/jeremiah_39.json",
+      "book": "Jeremiah",
+      "chapter": 39,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 39",
+      "lxxLabel": "LXX 46",
+      "subtitle": "The Wall of Jerusalem Breached (`July 586 BC`, `vv. 1–2`), Babylonian Officers Sitting in th"
+    },
+    {
+      "id": "jeremiah_40",
+      "file": "chapters/jeremiah_40.json",
+      "book": "Jeremiah",
+      "chapter": 40,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 40",
+      "lxxLabel": "LXX 47",
+      "subtitle": "Unchained at Ramah by Pagan General Nebuzaradan (`vv. 1–5`), Choosing Humble Solidarity With"
+    },
+    {
+      "id": "jeremiah_41",
+      "file": "chapters/jeremiah_41.json",
+      "book": "Jeremiah",
+      "chapter": 41,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 41",
+      "lxxLabel": "LXX 48",
+      "subtitle": "The Table-Betrayal Assassination of Governor Gedaliah (`vv. 1–3` — Birth of the 7th-Month Fa"
+    },
+    {
+      "id": "jeremiah_42",
+      "file": "chapters/jeremiah_42.json",
+      "book": "Jeremiah",
+      "chapter": 42,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 42",
+      "lxxLabel": "LXX 49",
+      "subtitle": "Asking for Prayer When Your Mind Is Already Made Up (`vv. 1–6`), Ten Silent Days Waiting on "
+    },
+    {
+      "id": "jeremiah_43",
+      "file": "chapters/jeremiah_43.json",
+      "book": "Jeremiah",
+      "chapter": 43,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 43",
+      "lxxLabel": "LXX 50",
+      "subtitle": "“You Lie — Baruch Put You Up to This!” (`vv. 1–4`), Dragging Aged Jeremiah Against His Will "
+    },
+    {
+      "id": "jeremiah_44",
+      "file": "chapters/jeremiah_44.json",
+      "book": "Jeremiah",
+      "chapter": 44,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 44",
+      "lxxLabel": "LXX 51",
+      "subtitle": "Jeremiah’s Final Public Sermon in Egypt (`LXX 51:1–30`!), Brazen Defiance Vowing Loyalty to "
+    },
+    {
+      "id": "jeremiah_45",
+      "file": "chapters/jeremiah_45.json",
+      "book": "Jeremiah",
+      "chapter": 45,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 45",
+      "lxxLabel": "LXX 51",
+      "subtitle": "God’s Tender Personal Oracle to Exhausted Scribe Baruch (`LXX 51:31–35`!) — “Wilt Thou Seek "
+    },
+    {
       "id": "jeremiah_46",
       "file": "chapters/jeremiah_46.json",
       "book": "Jeremiah",
@@ -1473,6 +1803,39 @@
       "label": "Jeremiah 46",
       "lxxLabel": "LXX 26",
       "subtitle": "The Oracles Against the Nations Begin (LXX Jeremiah 26) — Carchemish on the Euphrates (605 B"
+    },
+    {
+      "id": "jeremiah_47",
+      "file": "chapters/jeremiah_47.json",
+      "book": "Jeremiah",
+      "chapter": 47,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 47",
+      "lxxLabel": "LXX 29",
+      "subtitle": "Oracle Against the Philistines (`LXX Ch. 29`!) — Sweeping Flood-Waters From the North (`vv. "
+    },
+    {
+      "id": "jeremiah_48",
+      "file": "chapters/jeremiah_48.json",
+      "book": "Jeremiah",
+      "chapter": 48,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 48",
+      "lxxLabel": "LXX 31",
+      "subtitle": "Grand Oracle Against Proud Moab (`LXX Ch. 31`!) — Chemosh Going Into Exile (`v. 7`), ANCHOR "
+    },
+    {
+      "id": "jeremiah_49",
+      "file": "chapters/jeremiah_49.json",
+      "book": "Jeremiah",
+      "chapter": 49,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 49",
+      "lxxLabel": "LXX 30",
+      "subtitle": "Five-Nation Prophetic Mosaic (`LXX Ch. 30 + 25:14–20` Realigned to MT!) — Ammon Usurping Gad"
     },
     {
       "id": "jeremiah_50",
@@ -1495,6 +1858,17 @@
       "label": "Jeremiah 51",
       "lxxLabel": "LXX 28",
       "subtitle": "The Master OT Blueprint of Revelation 17–18 — Babylon’s Golden Cup, Dwelling on Many Waters,"
+    },
+    {
+      "id": "jeremiah_52",
+      "file": "chapters/jeremiah_52.json",
+      "book": "Jeremiah",
+      "chapter": 52,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Jeremiah 52",
+      "lxxLabel": "LXX 52",
+      "subtitle": "Completing the Entire 52-Chapter Book of Jeremiah & ALL 17 Prophetic Books of the Old Testam"
     },
     {
       "id": "lamentations_1",

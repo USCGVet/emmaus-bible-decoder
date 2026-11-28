@@ -1,0 +1,189 @@
+{
+  "book": "Jeremiah",
+  "chapter": 35,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Unshakable Faithfulness of the Rechabites (`LXX Ch. 42`!) — Refusing Wine in the Temple to Honor Their Ancestor’s 250-Year Command (`vv. 1–11`), Shaming Judah’s Disobedience to the Living God (`vv. 12–17`), and God’s Eternal Reward to Jonadab’s Sons (`vv. 18–19` ← `2 Kgs 10:15; 1 Chr 2:55; Neh 3:14`) — Flashbacking to Jehoiakim’s reign (`~598 BC`), YHWH stages an unforgettable live object-lesson inside the Temple chambers: setting full bowls of wine before the nomadic Kenite **Rechabite** clan, Jeremiah watches them politely refuse out of 250 years of devotion to their mortal forefather **Jonadab** — exposing how shockingly Judah treats the eternal Creator with less respect than one family gives its earthly ancestor!",
+  "anchors": [
+    "legal_covenant",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The Word that came to Jeremias from the Lord in the days of Joakim, king of Juda, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Go to the house of the Archabin, and thou shalt bring them to the house of the Lord, into one of the courts, and give them wine to drink.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Go to the house of the Archabin, and thou shalt bring them to the house of the Lord,",
+          "greek": "Βάδισον εἰς οἶκον Ἀρχαβὶν καὶ ἄξεις αὐτοὺς εἰς οἶκον κυρίου",
+          "tag": "Kenite Pilgrim Clan",
+          "tip": "Forced temporarily inside Jerusalem’s walls by Nebuchadnezzar’s advancing troops (v. 11), the nomadic Rechabites kept their conscience clean even under wartime crisis — proving hard times never excuse breaking faith!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "So I brought forth Jechonias the son of Jeremin the son of Chabasin, and his brethren, and his sons, and all the family of the Archabin;",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "and I brought them into the house of the Lord, into the chamber of the sons of Joanan, the son of Ananias, the son of Godolias, a man of God, who dwells near the house of the princes that are over the house of Maasæas the son of Selom, who kept the court.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And I set before them a jar of wine, and cups, and I said, Drink ye wine.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But they said, We will on no account drink wine, for our father Jonadab the son of Rechab commanded us, saying, Ye shall on no account drink wine, [neither] ye, nor your sons for ever:",
+      "highlights": [
+        {
+          "phrase": "We will on no account drink wine, for our father Jonadab the son of Rechab commanded us, saying, Ye shall on no account drink wine, [neither] ye, nor your sons for ever:",
+          "type": "legal_covenant",
+          "preview": "250 YEARS OF UNSHAKABLE FAMILY FIDELITY — WHO WERE THE RECHABITES? (`vv. 1–11` ← `JUDGES 1:16; 2 KINGS 10:15–23; 1 CHRONICLES 2:55`)! → Notice **WHO** these remarkable tent-dwellers were! According to **`1 Chronicles 2:55`**, the Rechabites were **Kenites** — Gentile relatives of **Jethro, Moses’s father-in-law (`Judg 1:16`)**, who joined Israel in the wilderness (`Num 10:29–32`) and stayed fiercely loyal to YHWH! Two and a half centuries earlier (`~841 BC`), their ancestor **Jonadab son of Rechab (`2 Kgs 10:15`)** hated Canaanite Baal-corrupted luxury so deeply that he charged his family to live simply in tents, sow no vineyards, and drink no wine — staying pilgrims on the earth (`Heb 11:9, 13`)! Notice God did NOT test them to make them sin (`wine wasn’t forbidden in Torah!`), nor to make their ascetic lifestyle mandatory for everyone — He put their **rock-solid obedience** on stage inside the Temple so Judah would blush in shame (`vv. 14–16`)!",
+          "hebrew": "לֹא נִשְׁתֶּה־יָּיִן כִּי יוֹנָדָב בֶּן־רֵכָב אָבִינוּ צִוָּה עָלֵינוּ לֵאמֹר לֹא תִשְׁתּוּ־יַיִן אַתֶּם וּבְנֵיכֶם עַד־עוֹלָם (“We will drink no wine, for Jonadab the son of Rechab, our father, commanded us, ‘You shall not drink wine, neither you nor your sons forever’”)",
+          "lxx_greek": "Οὐ μὴ πίωμεν οἶνον, ὅτι Ἰωναδὰβ υἱὸς Ῥηχὰβ ὁ πατὴρ ἡμῶν ἐνετείλατο ἡμῖν λέγων Οὐ μὴ πίητε οἶνον ὑμεῖς καὶ οἱ υἱοὶ ὑμῶν ἕως αἰῶνος (“We will on no account drink wine, for our father Jonadab the son of Rechab commanded us, saying, ‘You shall on no account drink wine, neither you nor your sons forever’”)",
+          "nt_key": "2 Kings 10:15–23; 1 Chronicles 2:55; Matthew 12:41–42; Hebrews 11:9, 13",
+          "note": "Notice **v. 14’s** devastating *lesser-to-greater* contrast (`exactly like Jesus pointing to Nineveh & the Queen of Sheba in Matt 12:41–42`!): if Rechabites honored ONE dead ancestor’s rule for 250 years, how inexcusable is Judah ignoring the Living God who sent prophets tirelessly every morning?!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "jer35_rechabites"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "nor shall ye at all build houses, nor sow any seed, nor shall ye have a vineyard: for ye shall dwell in tents all your days; that ye may live many days upon the land, in which ye sojourn.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And we hearkened to the voice of Jonadab our father, so as to drink no wine all our days, we, and our wives, and our sons, and our daughters;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and so as to build no houses to dwell in: and we have had no vineyard, nor field, nor seed:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "but we have dwelt in tents, and have hearkened, and done according to all that Jonadab our father commanded us.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And it came to pass, when Nabuchodonosor came up against the land, that we said we would come in; and we entered into Jerusalem, for fear of the host of the Chaldeans, and for fear of the host of the Assyrians: and we dwelt there.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Thus saith the Lord, Go, and say to the men of Juda, and to them that dwell in Jerusalem, Will ye not receive correction to hearken to my words?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "The sons of Jonadab the son of Rechab have kept the word which he commanded his children, that they should drink no wine; and they have not drunk [it]: but I spoke to you early, and ye hearkened not.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "but I spoke to you early, and ye hearkened not.",
+          "greek": "καὶ ἐλάλησα πρὸς ὑμᾶς ὄρθρου, καὶ οὐκ ἠκούσατε",
+          "tag": "Hebrew Idiom: Rising Early",
+          "tip": "One of Jeremiah’s signature expressions (`הַשְׁכֵּם וְדַבֵּר`, 'rising early and speaking', 11 times in the book!) — picturing God as an eager, tireless Father getting up at dawn every single day to plead with His children!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And I sent to you my servants the prophets, saying, Turn ye every one from his evil way, and amend your practices, and go not after other gods to serve them, and ye shall dwell upon the land which I gave to you and to your fathers: but ye inclined not your ears, and hearkened not.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "But the sons of Jonadab the son of Rechab have kept the command of their father; but this people has not hearkened to me.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Therefore thus saith the Lord; Behold, I [will] bring upon Juda and upon the inhabitants of Jerusalem all the evils which I pronounced against them.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Therefore thus saith the Lord; Since the sons of Jonadab the son of Rechab have hearkened to the command of their father, to do as their father commanded them:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "there shall never be wanting a man of the sons of Jonadab the son of Rechab to stand before my face while the earth remains.",
+      "highlights": [
+        {
+          "phrase": "there shall never be wanting a man of the sons of Jonadab the son of Rechab to stand before my face while the earth remains.",
+          "type": "hebrews_9_trigger",
+          "preview": "GOD’S FOREVER BLESSING ON FAITHFUL OBEDIENCE — FROM `NEHEMIAH 3:14` TO EARLY CHURCH HISTORY! (`vv. 18–19` ← `EXODUS 20:12; NEHEMIAH 3:14; MATTHEW 25:21`)! → Look how YHWH honors the **Fifth Commandment** (*“Honor thy father... that thy days may be long”*, `Exod 20:12`) and quiet generational faithfulness! While Judah’s proud kings were plucked from their throne (`22:30`), God hands this humble Gentile-rooted clan an astonishing everlasting pledge: **“Jonadab the son of Rechab shall NEVER lack a man to stand before Me forever (`all the days`)!”** Sure enough, after the 70-year exile, **`Nehemiah 3:14`** records **`Malchijah the son of Rechab`** rebuilding Jerusalem’s Dung Gate; the Mishnah (`Taanit 4:5`) records Rechabites bringing wood offerings to the Second Temple; and 2nd-century Jewish-Christian chronicler **Hegesippus (`cited by Eusebius, Hist. Eccl. 2.23.17`)** literally records a **priest of the sons of Rechab** crying out to stop the stoning of **James the brother of Jesus** in AD 62!",
+          "hebrew": "לֹא־יִכָּרֵת אִישׁ לְיוֹנָדָב בֶּן־רֵכָב עֹמֵד לְפָנַי כָּל־הַיָּמִים (“Jonadab the son of Rechab shall never lack a man to stand before Me”)",
+          "lxx_greek": "οὐ μὴ ἐκλίπῃ ἀνὴρ τῶν υἱῶν Ἰωναδὰβ υἱοῦ Ῥηχὰβ παρεστηκὼς κατὰ πρόσωπόν μου πάσας τὰς ἡμέρας τῆς γῆς (“There shall never be wanting a man of the sons of Jonadab son of Rechab standing before My face all the days of the earth”)",
+          "second_temple_bridge": "Early Jewish-Christian historian Hegesippus (preserved in Eusebius, Church History 2.23.17) records that during the AD 62 martyrdom of James the Just at the Jerusalem Temple, 'one of the priests of the sons of Rechab, the son of Rechabim, who are mentioned by Jeremiah the prophet,' cried out pleading for James’s life — astonishing historical witness to Jer 35:19!",
+          "nt_key": "Exodus 20:12; Nehemiah 3:14; Matthew 25:21; 1 Peter 2:11",
+          "note": "Notice the awesome **Anchor A (`πολιτεία`)** grace hidden here: non-Israelite Kenite descendants who loved YHWH and walked in integrity received an honored permanent place **“standing before the LORD”**!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "jer35_rechabites"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 42,
+  "lxx_structural_note": "**MT Jeremiah 35** stands at **`LXX Jeremiah 42`** (`19 vv` complete!). Notice **vv. 2–3** transliterate *Rechabites* as **`Ἀρχαβίν` (*Archabin*)** while **vv. 6–19** preserve the exact name **`Jonadab son of Rechab`** (`connecting straight to 2 Kings 10:15–23` where Jonadab stood zealously beside Jehu to wipe out Baal worship in Israel!)!",
+  "exhibits": [
+    {
+      "id": "jer35_rechabites",
+      "type": "table",
+      "title": "Jeremiah 35 (`LXX 42`) — The Rechabites’ Fidelity & Eternal Promise",
+      "subtitle": "How a Kenite family’s 250-year devotion exposed Judah’s rebellion and won an enduring legacy.",
+      "verses": [
+        2,
+        6,
+        14,
+        19
+      ],
+      "columns": [
+        "Comparison Point",
+        "Sons of Jonadab (Rechabites)",
+        "House of Judah (598 BC)"
+      ],
+      "rows": [
+        [
+          "Authority Obeyed",
+          "One mortal forefather 250 yrs earlier",
+          "The Eternal Living God speaking daily at dawn"
+        ],
+        [
+          "Response Under Test",
+          "Refused wine politely in Temple under siege",
+          "Ignored repeated prophets & broke Sinai covenant"
+        ],
+        [
+          "Outcome / Legacy",
+          "“Never lack a man before Me” (Neh 3:14; AD 62!)",
+          "Faced all pronounced exile calamities (v. 17)"
+        ]
+      ]
+    }
+  ]
+}

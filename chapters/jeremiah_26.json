@@ -1,0 +1,214 @@
+{
+  "book": "Jeremiah",
+  "chapter": 26,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Jeremiah’s Temple-Court Death Trial (`LXX Ch. 33`!), “Abate Not One Word” (`v. 2`), Making This House Like Shiloh (`v. 6` → `Matt 26:61; Acts 6:14`), Elders Quoting `Micah 3:12` Verbatim by Name to Save Jeremiah (`vv. 17–19`), and the Martyrdom of Prophet Uriah (`vv. 20–24`) — Preaching right inside the Temple gates at the start of Jehoiakim’s reign (`609 BC`), Jeremiah gets mobbed by priests and false prophets screaming **“Thou shalt surely die!”** (`previewing Jesus’s own Temple trial!`), stands fearless without editing one syllable, and is acquitted ONLY when courageous elders quote **`Micah 3:12`** word-for-word to prove true kings REPENT instead of killing God’s prophets!",
+  "anchors": [
+    "legal_covenant",
+    "hebrews_9_trigger",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In the beginning of the Reign of King Joakim Son of Josias there came this Word from the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Thus said the Lord; Stand in the court of the Lord's house, and thou shalt declare to all the Jews, and to all that come to worship in the house of the Lord, all the words which I commanded thee to speak to them; abate not one word.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "all the words which I commanded thee to speak to them; abate not one word.",
+          "greek": "πάντας τοὺς λόγους οὓς συνέταξά σοι λαλῆσαι αὐτοῖς, μὴ ἀφέλῃς ῥῆμα",
+          "tag": "Unedited Whole Counsel",
+          "tip": "Echoing Deuteronomy 4:2 & Revelation 22:19! God’s watchman has zero permission to soften hard warnings to stay popular — echoed by Paul in Acts 20:27 ('not shunned to declare all the counsel of God')!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Peradventure they will hear, and turn every one from his evil way: then I will cease from the evils which I purpose to do to them, because of their evil practices.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And thou shalt say, Thus said the Lord; If ye will not hearken to me, to walk in my statutes which I set before you,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "to hearken to the words of my servants the prophets, whom I send to you early in the morning; yea, I sent them, but ye hearkened not to me;",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "then will I make this house as Selo, and I will make [this] city a curse to all the nations of all the earth.",
+      "highlights": [
+        {
+          "phrase": "then will I make this house as Selo, and I will make [this] city a curse to all the nations of all the earth.",
+          "type": "hebrews_9_trigger",
+          "preview": "“THIS HOUSE SHALL BE LIKE SHILOH!” — JEREMIAH’S TRIAL FORESHADOWING JESUS & STEPHEN (`vv. 6–15` ← `1 SAMUEL 4:10–11; JEREMIAH 7:12–14; MATTHEW 26:59–61; ACTS 6:13–14`)! → Look at the jaw-dropping parallel between **Jeremiah 26**, **Jesus’s Sanhedrin trial (`Matt 26:61`)**, and **Stephen’s trial (`Acts 6:13–14`)**! All three were arrested by the **priests and religious establishment** for warning that unrepentant sin would bring judgment upon the stone **Temple (`v. 11`: “Judgment of death is due to this man, because he prophesied against this city!”)**! Like Jesus before Pilate, Jeremiah refuses to retract a syllable (`v. 2`: *“abate not one word”*), calmly putting his life in their hands while warning (`v. 15`): **“If you kill me, you bring innocent blood upon yourselves!”** (`Matt 27:25`)!",
+          "hebrew": "וְנָתַתִּי אֶת־הַבַּיִת הַזֶּה כְּשִׁלֹה וְאֶת־הָעִיר הַזֹּאת אֶתֵּן לִקְלָלָה לְכֹל גּוֹיֵי הָאָרֶץ (“Then I will make this house like Shiloh, and I will make this city a curse for all the nations of the earth”)",
+          "lxx_greek": "καὶ δώσω τὸν οἶκον τοῦτον ὥσπερ Σηλὼ καὶ τὴν πόλιν ταύτην δώσω εἰς κατάραν πᾶσι τοῖς ἔθνεσι πάσης τῆς γῆς (“Then I will make this house as Shiloh, and I will make this city a curse to all the nations of all the earth”)",
+          "nt_key": "1 Samuel 4:10–11; Jeremiah 7:12–14; Matthew 23:35; 26:59–61; Acts 6:13–14",
+          "note": "Notice **v. 3’s** aching Father-heart behind the stern warning: **`“PERADVENTURE they will hear and turn every one from his evil way, that I may relent of the evil I purpose!”`** — God threatens judgment hoping we’ll repent so He never has to strike!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "jer26_micah_trial"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And the priests, and the false prophets, and all the people heard Jeremias speaking these words in the house of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And it came to pass, when Jeremias had ceased speaking all that the Lord had ordered him to speak to all the people, that the priests and the false prophets and all the people took him, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Thou shalt surely die, because thou hast prophesied in the name of the Lord, saying, This house shall be as Selo, and this city shall be made quite destitute of inhabitants. And all the people assembled against Jeremias in the house of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the princes of Juda heard this word, and they went up out of the house of the king to the house of the Lord, and sat in the entrance of the new gate.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Then the priests and the false prophets said to the princes and to all the people, The judgment of death [is due] to this man; because he has prophesied against this city, as ye have heard with your ears.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Then Jeremias spoke to the princes, and to all the people, saying, The Lord sent me to prophesy against this house and against this city, all the words which ye have heard.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And now amend your ways and your works, and hearken to the voice of the Lord; and the Lord shall cease from the evils which he has pronounced against you.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And behold, I am in your hands; do to me as is expedient, and as it is best for you.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "But know for a certainty, that if ye slay me, ye bring innocent blood upon yourselves, and upon this city, and upon them that dwell in it; for in truth the Lord has sent me to you to speak in your ears all these words.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Then the princes and all the people said to the priests and to the false prophets; Judgment of death is not [due] to this man; for he has spoken to us in the name of the Lord our God.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And there rose up men of the elders of the land, and said to all the assembly of the people,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Michæas the Morathite lived in the days of Ezekias king of Juda, and said to all the people of Juda, Thus saith the Lord; Sion shall be ploughed as a field, and Jerusalem shall become a desolation, and the mountain of the house shall be a thicket of trees.",
+      "highlights": [
+        {
+          "phrase": "Michæas the Morathite lived in the days of Ezekias king of Juda, and said to all the people of Juda, Thus saith the Lord; Sion shall be ploughed as a field, and Jerusalem shall become a desolation, and the mountain of the house shall be a thicket of trees.",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM CANONICAL QUOTATION OF `MICAH 3:12` BY NAME — PROVING OLD TESTAMENT SCRIPTURE WAS ALREADY PRESERVED & REVERED! (`vv. 17–19` ← `MICAH 3:12; 2 KINGS 18–19; 2 CHRONICLES 32:26`)! → Your v. 18 study note spotlights a **landmark moment in biblical history**: standing in a chaotic courtroom a full **100 years after Micah**, ordinary Judean elders quote **`Micah 3:12`** (`“Zion shall be plowed as a field, Jerusalem shall become heaps, and the mountain of the house like the high places of the forest!”`) **WORD FOR WORD AND BY NAME (`Micah the Morasthite`)** — proving Micah’s written prophecy was already publicly known, memorized, and respected as binding Scripture! Even better, look at **v. 19**: King Hezekiah didn’t execute Micah — **he FEARED the LORD and prayed, and God relented (`Jer 18:8`)**, saving Jerusalem for another century!",
+          "hebrew": "מִיכָה הַמּוֹרַשְׁתִּי ... צִיּוֹן שָׂדֶה תֵחָרֵשׁ וִירוּשָׁלַיִם עִיִּים תִּהְיֶה וְהַר הַבַּיִת לְבָמוֹת יָעַר (“Micah of Moresheth ... ‘Zion shall be plowed as a field; Jerusalem shall become a heap of ruins, and the mountain of the house a wooded height’”)",
+          "lxx_greek": "Μιχαίας ὁ Μωραθίτης ... Σιὼν ὡς ἀγρὸς ἀροτριαθήσεται, καὶ Ἰερουσαλὴμ εἰς ἄβατον ἔσται, καὶ τὸ ὄρος τοῦ οἴκου εἰς ἄλσος δρυμοῦ (“Micah the Morathite ... ‘Zion shall be plowed as a field, and Jerusalem shall become a desolation, and the mountain of the house a thicket of trees’”)",
+          "nt_key": "Micah 3:12; 2 Chronicles 32:26; Jeremiah 18:8; Luke 13:34; Acts 5:34–39",
+          "note": "Now compare **vv. 20–23** right beneath it: another faithful prophet named **Uriah** preached the EXACT same message, fled to Egypt, and was extradited and murdered by wicked King Jehoiakim — proving two faithful servants can preach identical truth while God sovereignly spares one (`Jeremiah`, protected by **Ahikam son of Shaphan**, `v. 24`) and grants the other a martyr’s crown (`cf. Acts 12:2–11`: James slain, Peter rescued!)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "jer26_micah_trial"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Did Ezekias and all Juda in any way slay him? Was it not that they feared the Lord, and they made supplication before the Lord, and the Lord ceased from the evils which he [had] pronounced against them? whereas we have wrought great evil against our own souls.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And there was [another] man prophesying in the name of the Lord, Urias the son of Samæas of Cariathiarim; and he prophesied concerning this land according to all the words of Jeremias.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And king Joakim and all the princes heard all his words, and sought to slay him; and Urias heard [it] and went into Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And the king sent men into Egypt;",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "and they brought him thence, and brought him in to the king; and he smote him with the sword, and cast him into the sepulchre of the children of his people.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Nevertheless the hand of Achicam son of Saphan was with Jeremias, to prevent his being delivered into the hands of the people, or being killed.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Nevertheless the hand of Achicam son of Saphan was with Jeremias,",
+          "greek": "πλὴν χεὶρ Ἀχικὰμ υἱοῦ Σαφὰν ἦν μετὰ Ἰερεμίου",
+          "tag": "Courageous House of Shaphan",
+          "tip": "Shaphan was King Josiah’s godly royal scribe who read the rediscovered Torah scroll (2 Kgs 22:8–14)! His son Ahikam here saves Jeremiah’s life, and his grandson Gedaliah later protects Jeremiah after 586 BC (Jer 40)!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 33,
+  "lxx_structural_note": "**Major Jeremiah LXX Reordering Begins Here!** Because the Septuagint places the Oracles Against the Nations (`MT chs. 46–51`) in the middle of the book (`LXX chs. 25–31`), **MT Jeremiah 26** stands at **`LXX Jeremiah 33`** (and `MT 26–45` shifts to `LXX 33–51`)! All 24 verses align closely with MT, preserving the Bible’s most famous internal quotation of an earlier writing prophet (`Micah 3:12` in `v. 18`)!",
+  "exhibits": [
+    {
+      "id": "jer26_micah_trial",
+      "type": "table",
+      "title": "Jeremiah 26 (`LXX 33`) — Temple Trial, Verbatim `Micah 3:12` & Martyr Uriah",
+      "subtitle": "How Micah’s 100-year-old precedent rescued Jeremiah while foreshadowing Jesus and Stephen.",
+      "verses": [
+        2,
+        6,
+        18,
+        24
+      ],
+      "columns": [
+        "Jeremiah 26 Scene",
+        "Historical Precedent / Contrast",
+        "New Testament Echo"
+      ],
+      "rows": [
+        [
+          "“House Like Shiloh” Charge (vv. 6–11)",
+          "Priests & false prophets demand death",
+          "Matt 26:61; Acts 6:14 (Jesus & Stephen on trial)"
+        ],
+        [
+          "Elders Quote Micah 3:12 (vv. 17–19)",
+          "Hezekiah repented & God relented",
+          "Proves written OT prophets were already authoritative Scripture"
+        ],
+        [
+          "Uriah Slain · Jeremiah Spared (vv. 20–24)",
+          "Jehoiakim kills Uriah; Ahikam shields Jeremiah",
+          "Acts 12:2–11 (James martyred, Peter delivered)"
+        ]
+      ]
+    }
+  ]
+}

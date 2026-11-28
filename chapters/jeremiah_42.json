@@ -1,0 +1,203 @@
+{
+  "book": "Jeremiah",
+  "chapter": 42,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Asking for Prayer When Your Mind Is Already Made Up (`vv. 1–6`), Ten Silent Days Waiting on God’s True Voice (`v. 7`), “Stay in the Land and I Will Build You — Do Not Reverse the Exodus!” (`vv. 10–18` ← `Deut 17:16; 28:68`), and God Exposing Fatal Self-Deception (`vv. 19–22`) — Terrified of Babylonian reprisals after Gedaliah’s murder, Johanan and the survivors solemnly swear by YHWH to obey WHATEVER Jeremiah hears from God (`“whether good or evil!”`), wait **ten full days** as Jeremiah refuses to invent an answer, and hear God’s unmistakable verdict: **stay in Judah and flourish safely under My hand, OR run back into Egypt and run straight into the very sword and famine you feared!**",
+  "anchors": [
+    "legal_covenant",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then came all the leaders of the host, and Joanan, and Azarias the son of Maasæas, and all the people great and small,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "to Jeremias the prophet, and said to him, Let now our supplication come before thy face, and pray thou to the Lord thy God for this remnant; for we are left few out of many, as thine eyes see.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And let the Lord thy God declare to us the way wherein we should walk, and the thing which we should do.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Jeremias said to them, I have heard [you]; behold, I will pray for you to the Lord our God, according to your words; and it shall come to pass, [that] whatsoever word the Lord God shall answer, I will declare [it] to you; I will not hide anything from you.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And they said to Jeremias, Let the Lord be between us for a just and faithful witness, if we do not according to every word which the Lord shall send to us.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Let the Lord be between us for a just and faithful witness,",
+          "greek": "Ἔστω κύριος ἐν ἡμῖν εἰς μάρτυρα δίκαιον καὶ πιστόν",
+          "tag": "Faithful Witness (Rev 3:14)",
+          "tip": "Solemn covenant oath echoing God’s own title taken up by Jesus in Revelation 1:5 & 3:14 ('the faithful and true Witness') — tragically broken by Johanan within hours of speaking it (ch. 43)!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And whether [it be] good, or whether [it be] evil, we will hearken to the voice of the Lord our God, to whom we send thee; that it may be well with us, because we shall hearken to the voice of the Lord our God.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And it came to pass after ten days, [that] the word of the Lord came to Jeremias.",
+      "highlights": [
+        {
+          "phrase": "And it came to pass after ten days, [that] the word of the Lord came to Jeremias.",
+          "type": "legal_covenant",
+          "preview": "TEN SILENT DAYS — WHY TRUE PROPHETS NEVER INVENT INSTANT ANSWERS (`vv. 4–7` ← `NUMBERS 9:8; HABAKKUK 2:1; 2 PETER 1:21`)! → Pause and admire **Jeremiah’s breathtaking prophetic integrity**! When desperate generals surround him demanding instant direction (`vv. 2–3`), Jeremiah doesn’t blurt out his own opinion or pretend to have a hot-line word on command — he prays and waits **TEN FULL DAYS (`v. 7`)** in silence until YHWH actually speaks! That single verse is a devastating proof of **genuine divine inspiration (`2 Pet 1:21`)**: real prophets cannot turn prophecy on like a faucet — they speak ONLY when the Spirit of God delivers His Word!",
+          "hebrew": "וַיְהִי מִקֵּץ עֲשֶׂרֶת יָמִים וַיְהִי דְבַר־יְהוָה אֶל־יִרְמְיָהוּ (“At the end of ten days the word of the LORD came to Jeremiah”)",
+          "lxx_greek": "Καὶ ἐγενήθη μετὰ δέκα ἡμέρας καὶ ἐγενήθη λόγος κυρίου πρὸς Ἰερεμίαν (“And it came to pass after ten days that the word of the Lord came to Jeremiah”)",
+          "nt_key": "Numbers 9:8; Habakkuk 2:1; Acts 1:4; 2 Peter 1:21",
+          "note": "Look at **v. 5** right above it too: the survivors invoke YHWH as **“a true and faithful witness (`μάρτυς δίκαιος καὶ πιστός`)”** — a majestic title Christ takes for Himself in **`Revelation 3:14`**!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "jer42_egypt_deception"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And he called Joanan, and the leaders of the host, and all the people from the least even to the greatest,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and he said to them, Thus saith the Lord;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "If ye will indeed dwell in this land, I will build you, and will not pull [you] down, but will plant you, and in no wise pluck you up: for I have ceased from the calamities which I brought upon you.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Be not afraid of the king of Babylon, of whom ye are afraid; be not afraid of him, saith the Lord: for I am with you, to deliver you, and save you out of their hand.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And I will grant you mercy, and pity you, and will restore you to your land.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "But if ye say, We will not dwell in this land, that we may not hearken to the voice of the Lord;",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "for we will go into the land of Egypt, and we shall see no war, and shall not hear the sound of a trumpet, and we shall not hunger for bread; and there we will dwell:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "then hear the word of the Lord; thus saith the Lord;",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "If ye set your face toward Egypt, and go in there to dwell; then it shall be, [that] the sword which ye fear shall find you in the land of Egypt, and the famine to which ye have regard, shall overtake you, [coming] after you in Egypt; and there ye shall die.",
+      "highlights": [
+        {
+          "phrase": "If ye set your face toward Egypt, and go in there to dwell; then it shall be, [that] the sword which ye fear shall find you in the land of Egypt, and the famine to which ye have regard, shall overtake you, [coming] after you in Egypt; and there ye shall die.",
+          "type": "legal_covenant",
+          "preview": "RUNNING FROM FEAR STRAIGHT INTO ITS ARMS — REVERSING THE EXODUS! (`vv. 10–22` ← `DEUTERONOMY 17:16; 28:68; PROVERBS 10:24; ISAIAH 30:1–3`)! → What a mirror of the human heart! God gives them a crystal-clear **100% mercy promise (`vv. 10–12`)**: *“Stay right here in Judah — I have ALREADY relented of the calamity, I am WITH YOU to save you, and I will soften the king of Babylon’s heart toward you!”* Yet fear whispered a seductive lie (**v. 14**: *“No, Egypt looks peaceful, full of bread, no war-trumpets!”*) — literally **reversing the Exodus** (`Deut 17:16`: *“Ye shall henceforth return NO MORE that way!”*)! God warns them (**v. 16**): **when you disobey God to dodge a fear, the EXACT sword and famine you ran from chases you down right inside your chosen refuge (`Prov 10:24`)!** And in **v. 20**, YHWH lays bare their hypocrisy: **`“Ye dissembled in your own hearts (`הִתְעֵיתֶם בְּנַפְשׁוֹתֵיכֶם` — fatal self-deception!) when you asked me to pray!”`**",
+          "hebrew": "וְהָיְתָה הַחֶרֶב אֲשֶׁר אַתֶּם יְרֵאִים מִמֶּנָּה שָׁם תַּשִּׂיג אֶתְכֶם בְּאֶרֶץ מִצְרַיִם (“Then the sword that you fear shall overtake you there in the land of Egypt”)",
+          "lxx_greek": "καὶ ἔσται ἡ ῥομφαία, ἣν ὑμεῖς φοβεῖσθε ἀπὸ προσώπου αὐτῆς, εὑρήσει ὑμᾶς ἐν γῇ Αἰγύπτῳ, καὶ ὁ λιμός, οὗ ὑμεῖς λόγον ἔχετε ἀπὸ προσώπου αὐτοῦ, καταλήμψεται ὑμᾶς ὀπίσω ὑμῶν ἐν Αἰγύπτῳ (“Then the sword which you fear shall find you in the land of Egypt, and the famine you dread shall overtake you following after you in Egypt”)",
+          "nt_key": "Deuteronomy 17:16; 28:68; Proverbs 10:24; Matthew 16:25; James 1:22",
+          "note": "Think of Jesus’s universal kingdom paradox in **`Matthew 16:25`**: *“Whosoever will save his life [by self-protective disobedience] shall LOSE it!”* Safe ground is NEVER where circumstances look comfortable — safe ground is ALWAYS wherever God tells you to stand!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "jer42_egypt_deception"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And all the men, and all the strangers who have set their face toward the land of Egypt to dwell there, shall be consumed by the sword, and by the famine: and there shall not one of them escape from the evils which I bring upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For thus saith the Lord; As my wrath has dropped upon the inhabitants of Jerusalem, so shall my wrath drop upon you, when ye have entered into Egypt: and ye shall be a desolation, and under the power of others, and a curse and a reproach: and ye shall no more see this place.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "[These are the words] which the Lord has spoken concerning you the remnant of Juda; Enter ye not into Egypt: and now know ye for a certainty,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "that ye have wrought wickedness in your hearts, when ye sent me, saying, Pray thou for us to the Lord; and according to all that the Lord shall speak to thee we will do.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "that ye have wrought wickedness in your hearts, when ye sent me, saying, Pray thou for us to the Lord;",
+          "greek": "ὅτι ἐπονηρεύσασθε ἐν ψυχαῖς ὑμῶν, ὅτε ἀπεστείλατέ με λέγοντες Πρόσευξαι περὶ ἡμῶν πρὸς κύριον",
+          "tag": "Fatal Self-Deception",
+          "tip": "Hebrew MT literally reads `הִתְעֵיתֶם בְּנַפְשׁוֹתֵיכֶם` ('you have deceived yourselves at the cost of your own lives!') — asking for 'prayer' purely to rubber-stamp a sinful choice you already locked in!"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And ye have not hearkened to the voice of the Lord, with which he sent me to you.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Now therefore ye shall perish by sword and by famine, in the place which ye desire to go into to dwell there.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 49,
+  "lxx_structural_note": "**MT Jeremiah 42** stands at **`LXX Jeremiah 49`** (`22 vv` complete!). Notice **v. 5’s** courtroom title for God — **`μάρτυς δίκαιος καὶ πιστός` (*“a just and faithful witness”*)** — echoed directly in **`Revelation 1:5` & `3:14`** where Jesus Himself claims the exact title **`ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός` (*“the faithful and true Witness”*)**!",
+  "exhibits": [
+    {
+      "id": "jer42_egypt_deception",
+      "type": "table",
+      "title": "Jeremiah 42 (`LXX 49`) — Ten Silent Days & the Trap of Rubber-Stamp Prayer",
+      "subtitle": "Contrasting Jeremiah’s patient obedience with fear-driven self-deception fleeing back to Egypt.",
+      "verses": [
+        5,
+        7,
+        16,
+        20
+      ],
+      "columns": [
+        "Jeremiah 42 Contrast",
+        "Stay in Judah (God’s Word)",
+        "Flee to Egypt (Human Fear)"
+      ],
+      "rows": [
+        [
+          "Motivation",
+          "Trusting God’s promise 'I am with you' (v. 11)",
+          "Chasing visible comfort & bread (v. 14)"
+        ],
+        [
+          "Covenant Meaning",
+          "Honoring God’s gift of the Promised Land",
+          "Reversing the Exodus (Deut 17:16; 28:68)"
+        ],
+        [
+          "Result",
+          "Built up, planted & spared (v. 10)",
+          "Overtaken by the exact sword & famine feared (v. 16)"
+        ]
+      ]
+    }
+  ]
+}

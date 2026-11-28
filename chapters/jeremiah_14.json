@@ -1,0 +1,215 @@
+{
+  "book": "Jeremiah",
+  "chapter": 14,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Great Drought & Cracked Earth (`vv. 1–6`), “O Hope of Israel — Act for Thy Name’s Sake!” (`vv. 7–9, 20–21`), Exposing False Prophets Preaching “No Sword, No Famine!” (`vv. 13–16`), and Only the Living God Controls the Rain (`v. 22` → Elijah & the Two Witnesses in `Rev 11:6`!) — As Judah gasps under a devastating covenant drought (`Deut 28:23–24`), Jeremiah weeps in humble confession (`“Do for us for Thy Name’s sake!”`), unmasks celebrity prophets promising fake peace right before Babylon’s blade falls, and closes with an unbreakable creation proof (**v. 22**): **ONLY YHWH commands the sky and rain** — the exact credential vindicating Elijah (`1 Kgs 17; Jas 5:17`) and the end-time **Two Witnesses (`Rev 11:6`)** against every false prophet!",
+  "anchors": [
+    "legal_covenant",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Word of the Lord came to Jeremias concerning the Drought.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Judea has mourned, and her gates are emptied, and are darkened upon the earth; and the cry of Jerusalem is gone up.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And her nobles have sent their little ones to the water: they came to the wells, and found no water: and brought back their vessels empty.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "they came to the wells, and found no water: and brought back their vessels empty.",
+          "greek": "ἤλθοσαν ἐπὶ τὰ φρέατα καὶ οὐχ εὗρον ὕδωρ, καὶ ἀπέστρεψαν τὰ ἀγγεῖα αὐτῶν κενά",
+          "tag": "Covenant Drought Sign",
+          "tip": "Echoing Deuteronomy 28:23–24 ('the sky over your head shall be bronze') and Jeremiah 2:13 (broken cisterns holding no water!) — physical drought mirrored Judah’s spiritual dryness!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the labours of the land failed, because there was no rain: the husbandmen were ashamed, they covered their heads.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And hinds calved in the field, and forsook [it], because there was no grass.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "The wild asses stood by the forests, and snuffed up the wind; their eyes failed, because there was no grass.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Our sins have risen up against us: O Lord, do thou for us for thine own sake; for our sins are many before thee; for we have sinned against thee.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "O Lord, [thou art] the hope of Israel, and deliverest [us] in time of troubles; why art thou become as a sojourner upon the land, or as one born in the land, yet turning aside for a resting-place?",
+      "highlights": [
+        {
+          "phrase": "O Lord, [thou art] the hope of Israel, and deliverest [us] in time of troubles; why art thou become as a sojourner upon the land,",
+          "type": "hebrews_9_trigger",
+          "preview": "“THE HOPE OF ISRAEL” — CONFESSION & PLEADING FOR GOD’S NAME’S SAKE (`vv. 7–9, 20–21` ← `EXODUS 32:12; DANIEL 9:18–19; ACTS 28:20`)! → Notice how a true intercessor prays! Jeremiah NEVER excuses Judah’s guilt (`v. 7: “our sins are many... we have sinned against Thee!”`, `v. 20`), yet appeals boldly to **TWO unbreakable anchors**: **(1) God’s own Covenant Name (`v. 7, 9, 21`: “Thy Name is called upon us — break NOT Thy covenant with us!”)** and **(2) YHWH’s title `“THE HOPE OF ISRAEL (`מִקְוֵה יִשְׂרָאֵל`)”`** — the exact title **Paul** claims for Jesus the risen Messiah in **`Acts 28:20`** (*“for the HOPE OF ISRAEL I am bound with this chain!”*)!",
+          "hebrew": "מִקְוֵה יִשְׂרָאֵל מוֹשִׁיעוֹ בְּעֵת צָרָה ... עֲשֵׂה לְמַעַן שְׁמֶךָ (“O you hope of Israel, its Savior in time of trouble ... act for Your name’s sake”)",
+          "lxx_greek": "ὑπομονὴ Ἰσραὴλ κύριε, καὶ σῴζων ἐν καιρῷ κακῶν ... ποίησον ἡμῖν ἕνεκεν σοῦ (“O Lord, the hope of Israel, and Savior in time of troubles ... act for us for Your own sake”)",
+          "nt_key": "Exodus 32:12; Jeremiah 17:13; Daniel 9:18–19; Acts 28:20; 1 Timothy 1:1",
+          "note": "Notice the poignant plea in **v. 21**: **“Destroy not the throne of Thy glory!”** — even when Solomon’s stone Temple fell, God’s true glorious throne endures forever in Messiah (`Heb 1:8; Rev 22:3`)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "jer14_rain_witnesses"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Wilt thou be as a man asleep, or as a [strong] man that cannot save? yet thou art among us, O Lord, and thy name is called upon us; forget us not.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Thus saith the Lord to this people, They have loved to wander, and they have not spared, therefore God has not prospered them; now will he remember their iniquity.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the Lord said to me, Pray not for this people for [their] good:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "for though they fast, I will not hear their supplication; and though they offer whole-burnt-offerings and sacrifices, I will take no pleasure in them: for I will consume them with sword, and with famine, and with pestilence.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And I said, O [ever] living Lord! behold, their prophets prophesy, and say, Ye shall not see a sword, nor shall famine be among you; for I will give truth and peace on the land, and in this place.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Then the Lord said to me, The prophets prophesy lies in my name: I sent them not, and I commanded them not, and I spoke not to them: for they prophesy to you false visions, and divinations, and auguries, and devices of their own heart.",
+      "highlights": [
+        {
+          "phrase": "The prophets prophesy lies in my name: I sent them not, and I commanded them not, and I spoke not to them: for they prophesy to you false visions, and divinations, and auguries, and devices of their own heart.",
+          "type": "legal_covenant",
+          "preview": "UNMASKING FALSE “PEACE & SAFETY” PROPHETS (`vv. 13–16` ← `DEUTERONOMY 18:20–22; JEREMIAH 6:14; MATTHEW 7:15; 24:11; 1 THESSALONIANS 5:3`)! → Jeremiah tries to plead excuses for the people (**v. 13**: *“Ah Lord, their official prophets keep promising ‘You shall see no sword or famine, only assured peace!’”*), yet God refuses to let EITHER the lying preachers OR their gullible fans off the hook (**vv. 14–16**)! Notice the triple divine repudiation: **`“I sent them NOT, I commanded them NOT, I spoke NOT to them — they preach the deceit of their own heart!”`** Whenever smooth religious voices promise effortless “peace and safety” while excusing sin (`1 Thess 5:3; 2 Tim 4:3`), BOTH the false prophets and the crowds who prefer sweet lies fall together!",
+          "hebrew": "שֶׁקֶר הַנְּבִאִים נִבְּאִים בִּשְׁמִי לֹא שְׁלַחְתִּים וְלֹא צִוִּיתִים וְלֹא דִבַּרְתִּי אֲלֵיהֶם (“The prophets are prophesying lies in My name. I did not send them, nor did I command them or speak to them”)",
+          "lxx_greek": "Ψευδῆ οἱ προφῆται προφητεύουσιν ἐπὶ τῷ ὀνόματί μου· οὐκ ἀπέστειλα αὐτοὺς καὶ οὐκ ἐνετειλάμην αὐτοῖς καὶ οὐκ ἐλάλησα πρὸς αὐτούς (“The prophets prophesy lies in My name: I sent them not, and I commanded them not, and I spoke not to them”)",
+          "nt_key": "Deuteronomy 18:20–22; Jeremiah 6:14; Matthew 7:15; 24:11; 1 Thessalonians 5:3; 2 Peter 2:1",
+          "note": "Look at **v. 17** right after: even while denouncing lying prophets, YHWH’s own eyes stream with tears (`“Let your eyes shed tears day and night... for the virgin daughter of My people is broken with a great breach!”`) — true prophetic firmness is NEVER cold-hearted!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "jer14_rain_witnesses"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Therefore thus saith the Lord concerning the prophets that prophesy lies in my name, and I sent them not, who say, Sword and famine shall not be upon this land; they shall die by a grievous death, and the prophets shall be consumed by famine.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And the people to whom they prophesy, they also shall be cast out in the streets of Jerusalem, because of the sword and famine; and there shall be none to bury them: their wives also, and their sons, and their daughters [shall die thus]; and I will pour out their wickedness upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And thou shalt speak this word to them; Let your eyes shed tears day and night, and let them not cease: for the daughter of my people has been sorely bruised, and her plague is very grievous.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "If I go forth into the plain, then behold the slain by the sword! and if I enter into the city, then behold the distress of famine! for priest and prophet have gone to a land which they knew not.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Hast thou utterly rejected Juda? and has thy soul departed from Sion? wherefore hast thou smitten us, and there is no healing for us? we waited for peace, but there was no prosperity; for a time of healing, and behold trouble!",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "We know, O Lord, our sins, [and] the iniquities of our fathers: for we have sinned before thee.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Refrain for thy name's sake, destroy not the throne of thy glory: remember, break not thy covenant with us.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Refrain for thy name's sake, destroy not the throne of thy glory: remember, break not thy covenant with us.",
+          "greek": "Κόπασον διὰ τὸ ὄνομά σου, μὴ ἀπολέσῃς θρόνον δόξης σου· μνήσθητι, μὴ διασκεδάσῃς τὴν διαθήκην σου τὴν μεθ’ ἡμῶν",
+          "tag": "Pleading God’s Covenant Oath",
+          "tip": "Notice Jeremiah NEVER argues Judah deserves mercy — he pleads God’s own faithfulness to His sworn `διαθήκη` ('covenant'), the exact bedrock of the Joseph Christian Charter!"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "Is there any one among the idols of the Gentiles that can give rain? and will the sky yield his fulness [at their bidding]? Art not thou he? we will even wait on thee, O Lord: for thou hast made all these things.",
+      "highlights": [
+        {
+          "phrase": "Is there any one among the idols of the Gentiles that can give rain? and will the sky yield his fulness [at their bidding]? Art not thou he? we will even wait on thee, O Lord: for thou hast made all these things.",
+          "type": "typology_clock",
+          "preview": "ONLY GOD CONTROLS THE RAIN — THE CREDENTIAL OF ELIJAH & `REVELATION 11:6`’S TWO WITNESSES! (`v. 22` ← `1 KINGS 17:1; 18:41–45; ACTS 14:17; JAMES 5:17–18; REVELATION 11:6`)! → Your v. 22 study note hits a brilliant biblical bulls-eye: **“Only God controls the weather! With the Two Witnesses holding back the rain through God (`Rev 11:6`), this is a unmistakable sign separating God’s true servants from the false prophets!”** Back in Canaan, Baal was worshipped specifically as the *“Cloud-Rider / Storm-God”* — so shutting off the rain for **3.5 years** (`1 Kgs 17:1; Jas 5:17`) publicly humiliated Baal’s 450 false prophets! Likewise here in **Jeremiah 14:22**, NO pagan idol or human tech can summon a single drop of rain without the Creator (`Acts 14:17`) — and in the final **1,260 days (`Rev 11:3–6`)**, God gives His **Two Witnesses** that exact Elijah-authority to shut the heavens, proving to a deceived world who truly speaks for the Maker of heaven and earth!",
+          "hebrew": "הֲיֵשׁ בְּהַבְלֵי הַגּוֹיִם מַגְשִׁמִים וְאִם־הַשָּׁמַיִם יִתְּנוּ רְבִבִים הֲלֹא אַתָּה־הוּא יְהוָה אֱלֹהֵינוּ (“Are there any among the false gods of the nations that can bring rain? Or can the heavens give showers? Are You not He, O LORD our God?”)",
+          "lxx_greek": "Μὴ ἔστιν ἐν εἰδώλοις τῶν ἐθνῶν ὑετίζων; καὶ εἰ ὁ οὐρανὸς δώσει πλησμονὴν αὐτοῦ; οὐ σὺ εἶ αὐτός; καὶ ὑπομενοῦμέν σοι, κύριε, ὅτι σὺ ἐποίησας πάντα ταῦτα (“Is there any among the idols of the nations that can give rain? Or will the sky give its fullness? Are not You He? We will wait on You, O Lord, for You have made all these things”)",
+          "nt_key": "1 Kings 17:1; 18:41–45; Acts 14:17; James 5:17–18; Revelation 11:3–6",
+          "note": "Notice the triumphant faith-stance closing the entire chapter (`v. 22`): even while the fields lie parched and cracked, faith says **`“We will WAIT upon Thee, O LORD — for Thou hast made ALL these things!”`**",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "jer14_rain_witnesses"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Jeremiah 14 (`22 vv`) matches 1:1 between Hebrew MT and Brenton LXX, showcasing **v. 8’s** treasured divine title **`ὑπομονὴ Ἰσραήλ` (*“Hope / Patient Expectation of Israel”*, echoed by Paul in `Acts 28:20`: “for the hope of Israel I am bound with this chain!”)** and **v. 22’s** unmistakable Creator challenge (**“Can any idol of the nations give rain?”** — echoing **`Acts 14:17`**)!",
+  "exhibits": [
+    {
+      "id": "jer14_rain_witnesses",
+      "type": "table",
+      "title": "Jeremiah 14 — False Peace Prophets vs. the Sole Lord of the Rain",
+      "subtitle": "Connecting Judah’s drought to Elijah, Acts 14:17, and Revelation 11’s Two Witnesses.",
+      "verses": [
+        8,
+        14,
+        21,
+        22
+      ],
+      "columns": [
+        "Jeremiah 14 Pillar",
+        "Biblical Context",
+        "Prophetic / NT Echo"
+      ],
+      "rows": [
+        [
+          "Hope of Israel & Covenant Plea (vv. 8, 21)",
+          "Confessing sin while clinging to God’s Name",
+          "Acts 28:20 (Paul chained for the Hope of Israel)"
+        ],
+        [
+          "Unmasked Lying Prophets (vv. 13–16)",
+          "Preaching fake peace without God’s commission",
+          "Matt 24:11; 1 Thess 5:3 (False 'peace & safety')"
+        ],
+        [
+          "Only YHWH Controls Rain (v. 22)",
+          "Idols & false prophets powerless over sky",
+          "1 Kgs 17; Jas 5:17; Rev 11:6 (Two Witnesses’ rain-sign!)"
+        ]
+      ]
+    }
+  ]
+}
