@@ -1263,6 +1263,19 @@ body.has-trail {
   font-variant-numeric: tabular-nums;
 }
 
+/* Brenton’s lettered LXX verse marker (e.g. ⁷ᵃ) inside a verse */
+.lxx-lettered {
+  font-family: var(--font-mono);
+  font-size: 0.58em;
+  font-weight: 600;
+  line-height: 0;
+  vertical-align: super;
+  margin: 0 0.18em 0 0.3em;
+  color: var(--accent-gold);
+  cursor: help;
+  user-select: none;
+}
+
 /* English (KJV) verse number under an LXX-numbered verse */
 .verse-eng {
   display: block;

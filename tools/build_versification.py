@@ -110,6 +110,8 @@ MANUAL_KJV = {
     # 3 Kingdoms 7: Solomon's own palace (Eng. 7:1-12) follows the temple furnishings as LXX 7:38-50
     ('1_kings', 7, 1): (7, 38), ('1_kings', 7, 2): (7, 39), ('1_kings', 7, 6): (7, 43), ('1_kings', 7, 9): (7, 46),
     ('1_kings', 7, 12): (7, 49), ('1_kings', 7, 15): (7, 3), ('1_kings', 7, 16): (7, 4),
+    # Proverbs 30:1-14 sits after 24:22 in the LXX (Brenton 24:22f-t, carried inside codex Prov 24:22)
+    **{('proverbs', 30, v): (24, 22) for v in range(1, 15)},
 }
 
 
@@ -144,10 +146,15 @@ def load_vpl(path):
     return out
 
 
-def load_codex():
-    out = {}
+LETTERED_RE = re.compile(r'\s*⟦((?:\d{1,3}:)?\d{1,3}[a-z])⟧\s*')
+
+
+def load_codex(with_segments=False):
+    """{slug: {(ch, v): base text}}. Brenton’s lettered verses appended inline as “⟦24a⟧ text” are split off
+    (they are matched separately); with_segments=True also returns {slug: [((ch, v), id, text), ...]}."""
+    out, segs = {}, {}
     for _, slug, *_ in BOOKS:
-        verses, ch = {}, 1
+        verses, seglist, ch = {}, [], 1
         while True:
             p = os.path.join(ROOT, 'chapters', f'{slug}_{ch}.json')
             if not os.path.exists(p):
@@ -155,10 +162,14 @@ def load_codex():
             with open(p, encoding='utf-8') as f:
                 d = json.load(f)
             for v in d.get('verses', []):
-                verses[(ch, int(v['verse']))] = v.get('text', '') or ''
+                parts = LETTERED_RE.split(v.get('text', '') or '')
+                verses[(ch, int(v['verse']))] = parts[0]
+                for i in range(1, len(parts) - 1, 2):
+                    seglist.append(((ch, int(v['verse'])), parts[i], parts[i + 1]))
             ch += 1
         out[slug] = verses
-    return out
+        segs[slug] = seglist
+    return (out, segs) if with_segments else out
 
 
 def load_cph(path):
@@ -225,7 +236,7 @@ class Sim:
 
 def omitted(t):
     n = norm(t)
-    return not n or 'omitted in the septuagint' in n
+    return not n or 'omitted in the septuagint' in n or 'not at this point in the septuagint' in n
 
 
 # ----------------------------------------------------------------------------- build
@@ -239,7 +250,7 @@ def main():
     org2eng = {}
     for k, v in eng2org.items():
         org2eng.setdefault(v, k)
-    codex = load_codex()
+    codex, codex_segs = load_codex(with_segments=True)
     sim = Sim([t for b in bren.values() for t in b.values()]
               + [t for b in kjv.values() for t in b.values()]
               + [t for b in codex.values() for t in b.values()])
@@ -257,7 +268,7 @@ def main():
             return None
         return (e[1], e[2])
 
-    data = {'books': {}, 'kjv': {}, 'lxx': {}, 'codexLxx': {}, 'codexKjv': {}, 'kjvNone': {}, 'kjvLettered': {}}
+    data = {'books': {}, 'kjv': {}, 'lxx': {}, 'codexLxx': {}, 'codexKjv': {}, 'kjvNone': {}, 'kjvLettered': {}, 'kjvLetteredIn': {}}
     totals = collections.Counter()
 
     for book, slug, kcode, bcode, ecode, lcode in BOOKS:
@@ -430,12 +441,46 @@ def main():
             if best is not None and sim(C[best], K[k]) >= 0.2:
                 k_used[k] = best
                 merged.add(k)
+        # Brenton prints some passages as lettered verses (Tob 4:7a-l, 3 Kgdms 12:24a-z ...). The codex carries them
+        # inline (“⟦7h⟧ text”) inside the verse they follow; an English verse matching one maps to that codex verse.
+        lettered = [(key, t) for key, t in bv.items() if key[2]]
+        lett_by_norm = {norm(t): key for key, t in lettered}
+        seg_loc = {}
+        for cv, _sid, stext in codex_segs.get(slug, []):
+            key = lett_by_norm.get(norm(stext))
+            if key:
+                seg_loc[key] = cv
+        lettered_in, lettered_out = [], []
+        # A codex verse holding nothing but a lettered verse (moved into its English slot, e.g. Lam 3:22 = LXX
+        # 3:21a) belongs to the English verse that text matches, even if the matcher paired that verse elsewhere.
+        for cv, sid, stext in codex_segs.get(slug, []):
+            if C.get(cv, 'x').strip():
+                continue
+            best_k = max((k for k in K if abs(k[0] - cv[0]) <= 1), key=lambda k: sim(stext, K[k]), default=None)
+            key = lett_by_norm.get(norm(stext))
+            if best_k is not None and key and sim(stext, K[best_k]) >= 0.4:
+                k_used[best_k] = cv
+                lettered_in.append([best_k[0], best_k[1], f'{key[0]}:{key[1]}{key[2]}'])
+
         # English verses with no LXX counterpart: point at the nearest mapped verse, flag as not in LXX
         none = set()
         kord = sorted(K)
         for i, k in enumerate(kord):
             if k in k_used:
                 continue
+            best, bs = None, 0.0
+            for key, t in lettered:
+                if abs(key[0] - k[0]) <= 3:
+                    s = sim(t, K[k])
+                    if s > bs:
+                        best, bs = key, s
+            if best and bs >= 0.4:
+                ref = f'{best[0]}:{best[1]}{best[2]}'
+                if best in seg_loc:
+                    k_used[k] = seg_loc[best]
+                    lettered_in.append([k[0], k[1], ref])
+                    continue
+                lettered_out.append([k[0], k[1], ref])
             none.add(k)
             if k in C and omitted(C[k]):  # codex keeps an “[Omitted in the Septuagint]” placeholder here
                 k_used[k] = k
@@ -511,23 +556,12 @@ def main():
                 data[key][slug] = r
         if none:
             data['kjvNone'][slug] = set_runs(none)
-            # Some “missing” English verses ARE in Brenton, as lettered verses (Tob 4:7a-l, 3 Kgdms 12:24a-z ...)
-            # that the codex chapter files do not include. Record them so the popover can say so honestly.
-            lettered = [(key, t) for key, t in bv.items() if key[2]]
-            hits = []
-            for k in sorted(none):
-                best, bs = None, 0.0
-                for key, t in lettered:
-                    if abs(key[0] - k[0]) > 3:
-                        continue
-                    s = sim(t, K[k])
-                    if s > bs:
-                        best, bs = key, s
-                if best and bs >= 0.4:
-                    hits.append([k[0], k[1], f'{best[0]}:{best[1]}{best[2]}'])
-            if hits:
-                data['kjvLettered'][slug] = hits
-                totals['kjv_lettered'] += len(hits)
+        if lettered_out:  # lettered verses Brenton has but the codex file still lacks
+            data['kjvLettered'][slug] = lettered_out
+            totals['kjv_lettered'] += len(lettered_out)
+        if lettered_in:   # English verse = a lettered verse now carried inside a codex verse
+            data['kjvLetteredIn'][slug] = lettered_in
+            totals['kjv_lettered_in'] += len(lettered_in)
         totals['kjv_remapped'] += len(kjv_entries)
         totals['kjv_merged'] += len(merged)
         totals['kjv_not_in_lxx'] += len(none)
@@ -544,7 +578,7 @@ def main():
     print('  codex->Brenton text matches:', dict((k, totals[k]) for k in ('exact', 'fuzzy', 'unmatched', 'omitted')))
     print('  English refs remapped:', totals['kjv_remapped'], '| merged into neighbour:', totals['kjv_merged'],
           '| no LXX counterpart:', totals['kjv_not_in_lxx'], '(of which Brenton lettered verses missing from codex:',
-          str(totals['kjv_lettered']) + ')')
+          str(totals['kjv_lettered']) + ')', '| English verses found in merged lettered verses:', totals['kjv_lettered_in'])
     print('  LXX refs remapped:', totals['lxx_remapped'], '| far re-orderings found:', totals['far_moves'])
     print(f'  wrote {os.path.relpath(OUT_JS, ROOT)} ({len(payload) // 1024} KB data)')
 

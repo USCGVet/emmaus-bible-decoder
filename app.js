@@ -3140,6 +3140,14 @@
   }
 
   /** Safely annotate a verse string with non-overlapping highlight spans & nested LXX word glosses */
+  /** Brenton’s lettered LXX verses are stored inline as “⟦24a⟧ text”; show the marker as a small superscript */
+  function renderLetteredMarkers(html = '') {
+    return String(html).replace(
+      /⟦((?:\d{1,3}:)?\d{1,3}[a-z])⟧/g,
+      (m, id) => `<sup class="lxx-lettered" title="Brenton’s lettered LXX verse ${id} (LXX-only text)">${id}</sup>`
+    );
+  }
+
   function buildAnnotatedVerseHtml(verseObj) {
     const rawText = verseObj.text || '';
     const highlights = verseObj.highlights || [];
@@ -3290,7 +3298,7 @@
           <div class="verse-row ${isActive ? 'is-active' : ''} ${hasVisible ? 'has-visible-hl' : ''}" data-verse="${v.verse}">
             <div class="verse-rail">${railHtml}</div>
             <div class="verse-num">${v.verse}${engHtml}</div>
-            <div class="verse-text">${buildAnnotatedVerseHtml(v)}</div>
+            <div class="verse-text">${renderLetteredMarkers(buildAnnotatedVerseHtml(v))}</div>
           </div>
         `;
       })
@@ -4772,12 +4780,12 @@
       if (!fallback) {
         return '<p class="vref-pop-line" style="color:#aba496;">Click to open chapter.</p>';
       }
-      return `<p class="vref-pop-line"><span class="vref-pop-vnum">${fallback.verse}</span>${escapeHtml(fallback.text)}</p>`;
+      return `<p class="vref-pop-line"><span class="vref-pop-vnum">${fallback.verse}</span>${renderLetteredMarkers(escapeHtml(fallback.text))}</p>`;
     }
     const lines = matched
       .map(
         (v) =>
-          `<p class="vref-pop-line"><span class="vref-pop-vnum">${v.verse}</span>${escapeHtml(v.text)}</p>`
+          `<p class="vref-pop-line"><span class="vref-pop-vnum">${v.verse}</span>${renderLetteredMarkers(escapeHtml(v.text))}</p>`
       )
       .join('');
     const remaining = Math.max(0, endVerse - maxRange);
