@@ -19,7 +19,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <!-- TOP COMMAND BAR -->
@@ -47,18 +47,22 @@
       </div>
 
       <div class="chapter-picker">
-        <select id="chapterSelect" class="chapter-select" aria-label="Select Chapter"></select>
+        <button id="bookPickerTrigger" class="book-picker-trigger" type="button" aria-haspopup="dialog" aria-expanded="false" title="Open 2D Book & Chapter Selector (Shortcut: G or C)">
+          <span id="pickerTriggerLabel" class="picker-trigger-label">Loading…</span>
+          <span id="pickerTriggerLxx" class="picker-trigger-lxx" hidden></span>
+          <span class="picker-trigger-caret" aria-hidden="true">▾</span>
+        </button>
       </div>
 
-      <button id="openCanonBtn" class="btn-ghost" title="Open 66-Book OT + NT Canon Navigator (Shortcut: C)">
+      <button id="openCanonBtn" class="btn-ghost desktop-only-btn" title="Browse all 66 books in 2D grid (Shortcut: C)">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
           <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
         </svg>
-        <span id="canonBadgeText">Canon</span>
+        <span id="canonBadgeText">66 Books</span>
       </button>
 
-      <button id="openImportBtn" class="btn-ghost" title="Load a custom chapter JSON file matching lens.md">
+      <button id="openImportBtn" class="btn-ghost desktop-only-btn" title="Load a custom chapter JSON file matching lens.md">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
           <polyline points="17 8 12 3 7 8"/>
@@ -68,7 +72,7 @@
       </button>
     </div>
 
-    <div class="topbar-center">
+    <div class="topbar-center desktop-only-flex">
       <div class="lens-switch" role="group" aria-label="Reading Lens Mode">
         <button class="lens-btn" data-mode="veiled" title="Pure Scripture with highlights concealed (Shortcut: 1)">
           <span class="lens-dot"></span>
@@ -86,26 +90,78 @@
     </div>
 
     <div class="topbar-right">
-      <div class="scale-control" role="group" aria-label="Text size">
+      <button id="notesPullTopBtn" class="btn-ghost btn-notes-pull" type="button" title="Pull open Notes & Decoder panel (Shortcut: N)">
+        <span aria-hidden="true">✎</span>
+        <span class="notes-pull-text">Notes</span>
+        <span id="notesTopBadge" class="bm-count" hidden>0</span>
+      </button>
+      <div class="scale-control desktop-only-flex" role="group" aria-label="Text size">
         <button id="scaleDownBtn" class="scale-btn" title="Decrease text size (Shortcut: -)">A−</button>
         <button id="scaleResetBtn" class="scale-readout" title="Reset text size to 100% (Shortcut: 0)">100%</button>
         <button id="scaleUpBtn" class="scale-btn" title="Increase text size (Shortcut: +)">A+</button>
       </div>
-      <div class="bookmark-menu-wrap">
+      <div class="bookmark-menu-wrap desktop-only-flex">
         <button id="bookmarksBtn" class="btn-ghost" title="Pinned Decoder Bookmarks (Shortcut: B)">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
           </svg>
           <span id="bookmarksCount" class="bm-count">0</span>
         </button>
-        <div id="bookmarksPopover" class="bookmarks-popover" hidden></div>
       </div>
-      <button id="themeToggleBtn" class="btn-ghost" title="Switch between Vigil Dark and Archival Parchment (Shortcut: T)">
+      <div id="bookmarksPopover" class="bookmarks-popover" hidden></div>
+      <button id="themeToggleBtn" class="btn-ghost desktop-only-btn" title="Switch between Vigil Dark and Archival Parchment (Shortcut: T)">
         <span id="themeIcon" aria-hidden="true">☀</span>
         <span id="themeLabel">Parchment</span>
       </button>
-      <button id="aboutBtn" class="btn-ghost btn-charter" title="About EMMAUS & The Joseph Christian Charter (#about)">About · Charter</button>
-      <button id="shortcutsBtn" class="btn-ghost btn-icon" title="Keyboard shortcuts (?)">?</button>
+      <button id="aboutBtn" class="btn-ghost btn-charter desktop-only-btn" title="About EMMAUS & The Joseph Christian Charter (#about)">About · Charter</button>
+      <button id="shortcutsBtn" class="btn-ghost btn-icon desktop-only-btn" title="Keyboard shortcuts (?)">?</button>
+
+      <!-- Mobile Compact Tools Trigger -->
+      <div class="mobile-menu-wrap">
+        <button id="mobileMenuBtn" class="btn-ghost btn-icon" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Reading tools and settings" title="Reading tools & settings">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+        <div id="mobileToolsMenu" class="mobile-tools-menu" hidden>
+          <div class="mobile-menu-section">
+            <div class="mobile-menu-label">Reading Lens</div>
+            <div class="lens-switch mobile-lens-switch" role="group" aria-label="Reading Lens Mode">
+              <button class="lens-btn" data-mode="veiled"><span class="lens-dot"></span><span>Veiled</span></button>
+              <button class="lens-btn active" data-mode="decoded"><span class="lens-dot"></span><span>Decoded</span></button>
+              <button class="lens-btn" data-mode="xray"><span class="lens-dot"></span><span>X-Ray</span></button>
+            </div>
+          </div>
+          <div class="mobile-menu-section mobile-menu-row">
+            <span class="mobile-menu-label" style="margin:0;">Text Size</span>
+            <div class="scale-control" role="group" aria-label="Mobile text size">
+              <button class="scale-btn" data-mobile-scale="-1">A−</button>
+              <button id="mobileScaleReadout" class="scale-readout" data-mobile-scale="0">100%</button>
+              <button class="scale-btn" data-mobile-scale="1">A+</button>
+            </div>
+          </div>
+          <div class="mobile-menu-actions">
+            <button id="mobileThemeBtn" class="mobile-menu-item" type="button">
+              <span id="mobileThemeIcon" aria-hidden="true">☀</span>
+              <span id="mobileThemeLabel">Switch to Parchment</span>
+            </button>
+            <button id="mobileBookmarksBtn" class="mobile-menu-item" type="button">
+              <span aria-hidden="true">🔖</span>
+              <span>Pinned Bookmarks (<strong id="mobileBmCount">0</strong>)</span>
+            </button>
+            <button id="mobileAboutBtn" class="mobile-menu-item" type="button">
+              <span aria-hidden="true">✦</span>
+              <span>About · Joseph Christian Charter</span>
+            </button>
+            <button id="mobileImportBtn" class="mobile-menu-item" type="button">
+              <span aria-hidden="true">↑</span>
+              <span>Load Chapter JSON</span>
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -167,21 +223,31 @@
       </article>
     </section>
 
-    <!-- RIGHT: STICKY DECODER INSTRUMENT -->
-    <aside class="inspector-pane" aria-label="Bible Decoder Inspector">
-      <nav class="inspector-tabs" role="tablist">
-        <button class="tab-btn active" data-tab="decoder" role="tab" aria-selected="true">Decoder</button>
-        <button class="tab-btn" data-tab="notes" role="tab" aria-selected="false">
-          <span>My Notes</span>
-          <span id="notesCount" class="tab-count" hidden>0</span>
-        </button>
-        <button class="tab-btn" data-tab="blueprint" role="tab" aria-selected="false">Blueprint</button>
-        <button id="exhibitsTabBtn" class="tab-btn" data-tab="exhibits" role="tab" aria-selected="false" hidden>
-          <span>Exhibits</span>
-          <span id="exhibitsCount" class="tab-count">0</span>
-        </button>
-        <button class="tab-btn" data-tab="clocks" role="tab" aria-selected="false">Clocks</button>
-      </nav>
+    <!-- RIGHT: STICKY DECODER & NOTES PULL-SCREEN DRAWER -->
+    <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
+    <button id="drawerPullTab" class="drawer-pull-tab" type="button" aria-label="Pull open Notes and Decoder panel" aria-expanded="false" title="Pull open Notes & Decoder (Shortcut: N)">
+      <span class="pull-tab-grip" aria-hidden="true"></span>
+      <span class="pull-tab-label">Notes</span>
+      <span id="pullTabBadge" class="pull-tab-badge" hidden>0</span>
+    </button>
+
+    <aside id="inspectorPane" class="inspector-pane" aria-label="Bible Decoder and Notes Inspector">
+      <div class="inspector-head">
+        <nav class="inspector-tabs" role="tablist">
+          <button class="tab-btn active" data-tab="decoder" role="tab" aria-selected="true">Decoder</button>
+          <button class="tab-btn" data-tab="notes" role="tab" aria-selected="false">
+            <span><span class="tab-my-prefix">My </span>Notes</span>
+            <span id="notesCount" class="tab-count" hidden>0</span>
+          </button>
+          <button class="tab-btn" data-tab="blueprint" role="tab" aria-selected="false">Blueprint</button>
+          <button id="exhibitsTabBtn" class="tab-btn" data-tab="exhibits" role="tab" aria-selected="false" hidden>
+            <span>Exhibits</span>
+            <span id="exhibitsCount" class="tab-count">0</span>
+          </button>
+          <button class="tab-btn" data-tab="clocks" role="tab" aria-selected="false">Clocks</button>
+        </nav>
+        <button id="closeDrawerBtn" class="drawer-close-btn" type="button" title="Tuck right panel away (Shortcut: N or Esc)" aria-label="Close Notes and Decoder panel">⇥</button>
+      </div>
 
       <div id="inspectorBody" class="inspector-body"></div>
 
@@ -217,25 +283,35 @@
     <div id="glossPopHint" class="gloss-pop-hint">Click number to pin</div>
   </div>
 
-  <!-- 66-BOOK CANON NAVIGATOR MODAL (OT + NT · 1,189 Chapters) -->
+  <!-- 2D BOOK -> CHAPTER NAVIGATOR MODAL (66 Books · 1,190 Chapters · Aligned LXX Mapping) -->
   <div id="canonModal" class="modal-backdrop" aria-hidden="true">
-    <div class="modal-card canon-card" role="dialog" aria-modal="true" aria-labelledby="canonModalTitle">
-      <div class="modal-head lightbox-head">
-        <div>
-          <div class="section-kicker" style="margin-bottom:4px;">EMMAUS Full Bible Codex · 66 Books</div>
-          <h2 id="canonModalTitle" class="modal-title">Old &amp; New Testament Canon</h2>
-          <div id="canonProgressLine" class="canon-progress-line"></div>
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <div class="lens-switch" role="group" aria-label="Canon filter">
-            <button class="lens-btn active" data-canon-filter="decoded">Decoded</button>
-            <button class="lens-btn" data-canon-filter="OT">All OT (39)</button>
-            <button class="lens-btn" data-canon-filter="NT">All NT (27)</button>
+    <div class="modal-card canon-card picker-card" role="dialog" aria-modal="true" aria-labelledby="canonModalTitle">
+      <div class="modal-head lightbox-head picker-head">
+        <div class="picker-head-left">
+          <button id="pickerBackBtn" class="btn-ghost picker-back-btn" type="button" hidden>← All 66 Books</button>
+          <div>
+            <div id="pickerKicker" class="section-kicker" style="margin-bottom:3px;">2D Book &amp; Chapter Selector · 66 Books</div>
+            <h2 id="canonModalTitle" class="modal-title">Select a Book</h2>
+            <div id="canonProgressLine" class="canon-progress-line"></div>
           </div>
-          <button id="closeCanonBtn" class="btn-ghost btn-icon" aria-label="Close canon map">✕</button>
+        </div>
+        <button id="closeCanonBtn" class="btn-ghost btn-icon" aria-label="Close book selector">✕</button>
+      </div>
+      <div id="pickerToolbar" class="picker-toolbar">
+        <div class="picker-search-wrap">
+          <span class="picker-search-icon" aria-hidden="true">⌕</span>
+          <input id="pickerSearchInput" class="picker-search-input" type="search" placeholder="Filter book or jump (e.g. Ps 23, Jer 28, Rev 11)…" autocomplete="off" spellcheck="false" />
+        </div>
+        <div id="pickerFilterBar" class="picker-filter-bar">
+          <div class="lens-switch" role="group" aria-label="Testament filter">
+            <button class="lens-btn active" data-canon-filter="all">All (66)</button>
+            <button class="lens-btn" data-canon-filter="OT">OT (39)</button>
+            <button class="lens-btn" data-canon-filter="NT">NT (27)</button>
+          </div>
+          <button id="pickerCurrentBookBtn" class="btn-ghost picker-cur-btn" type="button" hidden></button>
         </div>
       </div>
-      <div id="canonBody" class="lightbox-body canon-body"></div>
+      <div id="canonBody" class="lightbox-body canon-body picker-body"></div>
     </div>
   </div>
 
@@ -370,14 +446,15 @@
         <span>Increase / decrease text size</span><span><kbd>+</kbd> / <kbd>-</kbd></span>
         <span>Reset text size to 100%</span><span><kbd>0</kbd></span>
         <span>Toggle Decoder bookmark</span><span><kbd>B</kbd></span>
-        <span>Open 66-Book Canon map</span><span><kbd>C</kbd></span>
+        <span>Open 2D Book &amp; Chapter selector</span><span><kbd>G</kbd> / <kbd>C</kbd></span>
+        <span>Pull / toggle right Notes &amp; Decoder screen</span><span><kbd>N</kbd></span>
         <span>Go back in jump trail</span><span><kbd>Backspace</kbd></span>
         <span>Toggle Vigil / Parchment theme</span><span><kbd>T</kbd></span>
-        <span>Close modals / tooltips</span><span><kbd>Esc</kbd></span>
+        <span>Close modals / drawer / tooltips</span><span><kbd>Esc</kbd></span>
       </div>
     </div>
   </div>
 
-  <script src="app.js?v=9"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>

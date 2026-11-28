@@ -207,6 +207,19 @@ def fetch_chapter_verses(
     )
 
 
+LXX_BOOK_ALT = {
+    "1 Samuel": "1 Kingdoms",
+    "2 Samuel": "2 Kingdoms",
+    "1 Kings": "3 Kingdoms",
+    "2 Kings": "4 Kingdoms",
+    "1 Chronicles": "1 Paralipomenon",
+    "2 Chronicles": "2 Paralipomenon",
+    "Ezra": "2 Esdras 1–10",
+    "Nehemiah": "2 Esdras 11–23",
+    "Song of Solomon": "Canticles",
+}
+
+
 def rebuild_manifest() -> None:
     entries = []
     for path in CHAPTERS_DIR.glob("*.json"):
@@ -217,8 +230,14 @@ def rebuild_manifest() -> None:
         ch = int(data["chapter"])
         idx, section, testament = BOOK_INDEX.get(book, (999, "Other", data.get("testament", "OT")))
         lxx_ch = data.get("lxx_chapter")
-        lxx_label = f"LXX {lxx_ch}" if (testament == "OT" and lxx_ch is not None) else ("GNT" if testament == "NT" else "")
-        entries.append((idx, ch, {
+        if testament == "OT":
+            eff_lxx = lxx_ch if lxx_ch is not None else ch
+            lxx_label = f"LXX {eff_lxx}"
+            lxx_diff = str(eff_lxx) != str(ch)
+        else:
+            lxx_label = "GNT"
+            lxx_diff = False
+        entry = {
             "id": path.stem,
             "file": f"chapters/{path.name}",
             "book": book,
@@ -227,8 +246,12 @@ def rebuild_manifest() -> None:
             "section": section,
             "label": f"{book} {ch}",
             "lxxLabel": lxx_label,
+            "lxxDiff": lxx_diff,
             "subtitle": (data.get("chapter_summary") or "")[:92],
-        }))
+        }
+        if testament == "OT" and book in LXX_BOOK_ALT:
+            entry["lxxBook"] = LXX_BOOK_ALT[book]
+        entries.append((idx, ch, entry))
     entries.sort(key=lambda x: (x[0], x[1]))
     manifest = {"chapters": [e[2] for e in entries]}
     MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

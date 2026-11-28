@@ -950,7 +950,13 @@
     lensMode: 'decoded',    // 'veiled' | 'decoded' | 'xray'
     activeTab: 'decoder',   // 'decoder' | 'notes' | 'blueprint' | 'exhibits' | 'clocks'
     selectedClockId: 'macro_2000',
-    canonFilter: 'decoded', // 'decoded' | 'OT' | 'NT'
+    canonFilter: 'all',     // 'all' | 'OT' | 'NT'
+    pickerView: 'books',    // 'books' | 'chapters'
+    pickerBook: null,       // expanded book name in Stage 2
+    pickerSearch: '',
+    pickerOnlyShifted: false,
+    drawerOpen: false,      // mobile/tablet slide-over pull-screen state
+    desktopDrawerCollapsed: localStorage.getItem('emmaus_drawer_collapsed') === '1',
     trail: [],              // Full navigable timeline [{ chapterId, book, chapter, verseNum, uid }]
     trailIndex: -1,         // Active pointer inside state.trail
     activePeekRef: null,    // Currently opened inline verse peek ref string
@@ -986,7 +992,27 @@
   const $ = (sel) => document.querySelector(sel);
   const dom = {
     workspace: $('#workspace'),
-    chapterSelect: $('#chapterSelect'),
+    bookPickerTrigger: $('#bookPickerTrigger'),
+    pickerTriggerLabel: $('#pickerTriggerLabel'),
+    pickerTriggerLxx: $('#pickerTriggerLxx'),
+    pickerBackBtn: $('#pickerBackBtn'),
+    pickerKicker: $('#pickerKicker'),
+    pickerSearchInput: $('#pickerSearchInput'),
+    pickerFilterBar: $('#pickerFilterBar'),
+    pickerCurrentBookBtn: $('#pickerCurrentBookBtn'),
+    inspectorPane: $('#inspectorPane'),
+    drawerBackdrop: $('#drawerBackdrop'),
+    drawerPullTab: $('#drawerPullTab'),
+    pullTabBadge: $('#pullTabBadge'),
+    closeDrawerBtn: $('#closeDrawerBtn'),
+    notesPullTopBtn: $('#notesPullTopBtn'),
+    notesTopBadge: $('#notesTopBadge'),
+    mobileMenuBtn: $('#mobileMenuBtn'),
+    mobileToolsMenu: $('#mobileToolsMenu'),
+    mobileScaleReadout: $('#mobileScaleReadout'),
+    mobileThemeIcon: $('#mobileThemeIcon'),
+    mobileThemeLabel: $('#mobileThemeLabel'),
+    mobileBmCount: $('#mobileBmCount'),
     navBackBtn: $('#navBackBtn'),
     navForwardBtn: $('#navForwardBtn'),
     trailBar: $('#trailBar'),
@@ -1057,6 +1083,14 @@
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;')
       .replace(/'/g, '&#39;');
+  }
+
+  /** Safely render lightweight inline markdown (`code`, **bold**, *italic*) after HTML escaping */
+  function formatInlineMarkdown(str = '') {
+    return escapeHtml(str)
+      .replace(/`([^`]+)`/g, '<code>$1</code>')
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
   }
 
   /** Split "כְּלֵי בֵּית־יְהוָה (kele beit-YHWH)" into RTL script + transliteration */
@@ -1381,6 +1415,7 @@
 
   function renderBookmarksBadge() {
     dom.bookmarksCount.textContent = String(state.bookmarks.length);
+    if (dom.mobileBmCount) dom.mobileBmCount.textContent = String(state.bookmarks.length);
   }
 
   function renderBookmarksPopover() {
@@ -1512,18 +1547,22 @@
   }
 
   function updateNotesTabBadge() {
-    if (!dom.notesCount) return;
     const chNotes = getNotesForChapter(state.currentId).length;
     const chHls = getHighlightsForChapter(state.currentId).length;
-    if (chNotes > 0) {
-      dom.notesCount.hidden = false;
-      dom.notesCount.textContent = String(chNotes);
-    } else if (chHls > 0) {
-      dom.notesCount.hidden = false;
-      dom.notesCount.textContent = `${chHls}h`;
-    } else {
-      dom.notesCount.hidden = true;
-      dom.notesCount.textContent = '0';
+    const badgeVal = chNotes > 0 ? String(chNotes) : chHls > 0 ? `${chHls}h` : '';
+    const hasBadge = Boolean(badgeVal);
+
+    if (dom.notesCount) {
+      dom.notesCount.hidden = !hasBadge;
+      dom.notesCount.textContent = badgeVal || '0';
+    }
+    if (dom.notesTopBadge) {
+      dom.notesTopBadge.hidden = !hasBadge;
+      dom.notesTopBadge.textContent = badgeVal || '0';
+    }
+    if (dom.pullTabBadge) {
+      dom.pullTabBadge.hidden = !hasBadge;
+      dom.pullTabBadge.textContent = badgeVal || '0';
     }
   }
 
@@ -1602,131 +1641,358 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
+  const PICKER_SECTIONS = [
+    { name: 'Torah (Law of Moses)', testament: 'OT', books: ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'] },
+    { name: 'Historical Books', testament: 'OT', books: ['Joshua', 'Judges', 'Ruth', '1 Samuel', '2 Samuel', '1 Kings', '2 Kings', '1 Chronicles', '2 Chronicles', 'Ezra', 'Nehemiah', 'Esther'] },
+    { name: 'Poetry & Wisdom', testament: 'OT', books: ['Job', 'Psalm', 'Proverbs', 'Ecclesiastes', 'Song of Solomon'] },
+    { name: 'Major Prophets', testament: 'OT', books: ['Isaiah', 'Jeremiah', 'Lamentations', 'Ezekiel', 'Daniel'] },
+    { name: 'Minor Prophets', testament: 'OT', books: ['Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi'] },
+    { name: 'Gospels & Acts', testament: 'NT', books: ['Matthew', 'Mark', 'Luke', 'John', 'Acts'] },
+    { name: 'Epistles', testament: 'NT', books: ['Romans', '1 Corinthians', '2 Corinthians', 'Galatians', 'Ephesians', 'Philippians', 'Colossians', '1 Thessalonians', '2 Thessalonians', '1 Timothy', '2 Timothy', 'Titus', 'Philemon', 'Hebrews', 'James', '1 Peter', '2 Peter', '1 John', '2 John', '3 John', 'Jude'] },
+    { name: 'Revelation', testament: 'NT', books: ['Revelation'] }
+  ];
+
+  function getManifestById(id) {
+    return state.manifest.find((m) => m.id === id) || null;
+  }
+
+  function getManifestByBook(bookName) {
+    return state.manifest
+      .filter((m) => getEntryBook(m) === bookName)
+      .sort((a, b) => (a.chapter || 0) - (b.chapter || 0));
+  }
+
   function updateCanonBadge() {
-    const decodedCount = state.manifest.length;
     if (dom.canonBadgeText) {
-      dom.canonBadgeText.textContent = `Canon (${decodedCount})`;
+      dom.canonBadgeText.textContent = '66 Books';
     }
   }
 
+  function updatePickerTrigger() {
+    const entry = getManifestById(state.currentId);
+    const label = entry
+      ? entry.label
+      : state.chapterData
+      ? `${state.chapterData.book} ${state.chapterData.chapter}`
+      : 'Select Chapter';
+
+    if (dom.pickerTriggerLabel) dom.pickerTriggerLabel.textContent = label;
+
+    if (dom.pickerTriggerLxx) {
+      let lxxText = '';
+      let isShifted = false;
+      if (entry && entry.lxxLabel) {
+        isShifted = Boolean(entry.lxxDiff);
+        lxxText = isShifted ? `⇄ ${entry.lxxLabel}` : entry.lxxLabel;
+      } else if (state.chapterData) {
+        if (state.chapterData.testament === 'NT') {
+          lxxText = 'GNT';
+        } else {
+          const lxxCh = state.chapterData.lxx_chapter ?? state.chapterData.chapter;
+          isShifted = String(lxxCh) !== String(state.chapterData.chapter);
+          lxxText = isShifted ? `⇄ LXX ${lxxCh}` : `LXX ${lxxCh}`;
+        }
+      }
+      dom.pickerTriggerLxx.hidden = !lxxText;
+      dom.pickerTriggerLxx.textContent = lxxText;
+      dom.pickerTriggerLxx.classList.toggle('is-shifted', isShifted);
+    }
+  }
+
+  function openBookPicker({ view = 'books', book = null } = {}) {
+    state.pickerView = view;
+    state.pickerBook = book || (state.chapterData ? state.chapterData.book : null);
+    state.pickerSearch = '';
+    state.pickerOnlyShifted = false;
+    if (dom.pickerSearchInput) dom.pickerSearchInput.value = '';
+    if (dom.bookPickerTrigger) dom.bookPickerTrigger.setAttribute('aria-expanded', 'true');
+    renderCanonModal();
+    openModal(dom.canonModal);
+    if (dom.pickerSearchInput && window.innerWidth > 768) {
+      setTimeout(() => dom.pickerSearchInput.focus(), 40);
+    }
+  }
+
+  function closeBookPicker() {
+    closeModal(dom.canonModal);
+    if (dom.bookPickerTrigger) dom.bookPickerTrigger.setAttribute('aria-expanded', 'false');
+  }
+
+  function parsePickerQuickJump(rawQuery) {
+    const q = String(rawQuery || '').trim();
+    if (!q) return null;
+    const m = q.match(/^([1-3]?\s*[a-zA-Z]+(?:\s+[a-zA-Z]+)?)\s+(\d+)(?::(\d+))?$/);
+    if (!m) return null;
+    const bkPart = m[1].trim().toLowerCase().replace(/\./g, '');
+    const chNum = parseInt(m[2], 10);
+    const vNum = m[3] ? parseInt(m[3], 10) : null;
+    const matchBook = CANON_66.find(
+      (b) =>
+        b.book.toLowerCase() === bkPart ||
+        b.book.toLowerCase().startsWith(bkPart) ||
+        BOOK_ALIASES[bkPart] === b.book
+    );
+    if (!matchBook) return null;
+    const slug = `${matchBook.book.toLowerCase().replace(/\s+/g, '_')}_${chNum}`;
+    const entry = getManifestById(slug);
+    if (!entry) return null;
+    return { entry, verseNum: vNum };
+  }
+
   function renderCanonModal() {
-    const decodedSet = new Set(state.manifest.map((m) => m.id));
-    const totalCanonChapters = CANON_66.reduce((sum, b) => sum + b.chapters, 0);
-    const decodedOT = state.manifest.filter((m) => (m.testament || 'OT') === 'OT').length;
-    const decodedNT = state.manifest.filter((m) => m.testament === 'NT').length;
+    const noteChSet = new Set(state.personalNotes.map((n) => n.chapterId));
+    const noteBookSet = new Set(state.personalNotes.map((n) => n.book));
+    const curBook = state.chapterData ? state.chapterData.book : null;
+    const isChaptersView = state.pickerView === 'chapters' && state.pickerBook;
 
-    const totalOT = CANON_66.filter((b) => b.testament === 'OT').reduce((sum, b) => sum + b.chapters, 0);
-    const totalNT = CANON_66.filter((b) => b.testament === 'NT').reduce((sum, b) => sum + b.chapters, 0);
+    if (dom.pickerBackBtn) dom.pickerBackBtn.hidden = !isChaptersView;
+    if (dom.pickerFilterBar) dom.pickerFilterBar.hidden = isChaptersView;
 
-    dom.canonProgressLine.innerHTML = `<strong>${state.manifest.length}</strong> / ${totalCanonChapters.toLocaleString()} chapters decoded &nbsp;·&nbsp; OT: <strong>${decodedOT}</strong> / ${totalOT} &nbsp;·&nbsp; NT: <strong>${decodedNT}</strong> / ${totalNT}`;
+    if (isChaptersView) {
+      const bookMeta = CANON_66.find((b) => b.book === state.pickerBook);
+      const chList = getManifestByBook(state.pickerBook);
+      const shiftedCount = chList.filter((c) => c.lxxDiff).length;
+      const lxxAltBook = chList.find((c) => c.lxxBook)?.lxxBook || '';
+      const isOT = (bookMeta?.testament || chList[0]?.testament) === 'OT';
+
+      if (dom.pickerKicker) {
+        dom.pickerKicker.textContent = isOT
+          ? `Old Testament · Brenton LXX${lxxAltBook ? ` (${lxxAltBook})` : ''}`
+          : 'New Testament · KJV / GNT';
+      }
+      $('#canonModalTitle').textContent = state.pickerBook;
+      dom.canonProgressLine.innerHTML = isOT
+        ? `<strong>${chList.length}</strong> chapters · ${
+            shiftedCount
+              ? `<strong>${shiftedCount}</strong> chapters shift in LXX numbering (highlighted in gold)`
+              : 'All chapter numbers align 1:1 with Brenton LXX'
+          }`
+        : `<strong>${chList.length}</strong> chapters · New Testament Apostolic Witness (GNT)`;
+
+      if (dom.pickerSearchInput) {
+        dom.pickerSearchInput.placeholder = `Filter chapter # in ${state.pickerBook} or type any book + chapter…`;
+      }
+
+      const q = (state.pickerSearch || '').trim();
+      const quickJump = parsePickerQuickJump(q);
+      let visibleChs = chList;
+      if (state.pickerOnlyShifted && shiftedCount > 0) {
+        visibleChs = visibleChs.filter((c) => c.lxxDiff);
+      }
+      if (q && !quickJump) {
+        const ql = q.toLowerCase();
+        visibleChs = visibleChs.filter(
+          (c) => String(c.chapter).includes(ql) || String(c.lxxLabel || '').toLowerCase().includes(ql)
+        );
+      }
+
+      const quickHtml = quickJump
+        ? `<button type="button" class="picker-quick-jump" data-canon-jump="${escapeHtml(quickJump.entry.id)}" ${
+            quickJump.verseNum ? `data-canon-verse="${quickJump.verseNum}"` : ''
+          }><span>Jump straight to <strong>${escapeHtml(quickJump.entry.label)}${
+            quickJump.verseNum ? `:${quickJump.verseNum}` : ''
+          }</strong></span><span style="font-family:var(--font-mono);font-size:11px;color:var(--accent-gold);">${escapeHtml(
+            quickJump.entry.lxxLabel || ''
+          )} ↵</span></button>`
+        : '';
+
+      const shiftToggleHtml =
+        shiftedCount > 0
+          ? `<button type="button" class="picker-shift-toggle ${state.pickerOnlyShifted ? 'active' : ''}" data-toggle-shifted="1">${
+              state.pickerOnlyShifted ? `Showing ${shiftedCount} LXX-Shifted ✓` : `Highlight / Filter LXX-Shifted (${shiftedCount})`
+            }</button>`
+          : '';
+
+      const tilesHtml = visibleChs
+        .map((c) => {
+          const isCur = state.currentId === c.id;
+          const hasNote = noteChSet.has(c.id);
+          const lxxSub = c.testament === 'OT'
+            ? c.lxxDiff
+              ? `⇄ ${c.lxxLabel}`
+              : c.lxxLabel || `LXX ${c.chapter}`
+            : 'GNT';
+          const cls = ['picker-ch-tile', c.lxxDiff ? 'is-shifted' : '', isCur ? 'is-current' : '']
+            .filter(Boolean)
+            .join(' ');
+          const tip = `${c.label} (${c.lxxLabel || ''})${hasNote ? ' · Has personal notes' : ''}`;
+          return `
+            <button type="button" class="${cls}" data-canon-jump="${escapeHtml(c.id)}" title="${escapeHtml(tip)}">
+              ${hasNote ? '<span class="picker-ch-note-dot" aria-hidden="true"></span>' : ''}
+              <span class="picker-ch-num">${c.chapter}</span>
+              <span class="picker-ch-lxx">${escapeHtml(lxxSub)}</span>
+            </button>
+          `;
+        })
+        .join('');
+
+      dom.canonBody.innerHTML = `
+        ${quickHtml}
+        <div class="picker-chapters-bar">
+          <div class="picker-chapters-note">
+            Tap any chapter to open · <span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent-emerald);vertical-align:middle;margin:0 3px;"></span> = your study notes
+          </div>
+          ${shiftToggleHtml}
+        </div>
+        <div class="picker-chapters-grid">${tilesHtml || '<div style="color:var(--ink-muted);font-size:13px;">No matching chapters.</div>'}</div>
+      `;
+      return;
+    }
+
+    // STAGE 1: 2D BOOK SELECTOR GRID
+    if (dom.pickerKicker) dom.pickerKicker.textContent = '2D Book → Chapter Navigator · 66 Books';
+    $('#canonModalTitle').textContent = 'Select a Book';
+    dom.canonProgressLine.innerHTML = `<strong>${state.manifest.length.toLocaleString()}</strong> chapters decoded · Tap a book to expand its aligned MT ⇄ LXX chapter grid`;
+
+    if (dom.pickerSearchInput) {
+      dom.pickerSearchInput.placeholder = 'Filter book or jump (e.g. Ps 23, Jer 28, Rev 11)…';
+    }
 
     document.querySelectorAll('[data-canon-filter]').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.canonFilter === state.canonFilter);
     });
 
-    const filteredBooks = CANON_66.filter((b) => {
-      if (state.canonFilter === 'OT') return b.testament === 'OT';
-      if (state.canonFilter === 'NT') return b.testament === 'NT';
-      // 'decoded' filter: only books that currently have >= 1 decoded chapter
-      const slug = b.book.toLowerCase().replace(/\s+/g, '_');
-      for (let c = 1; c <= b.chapters; c++) {
-        if (decodedSet.has(`${slug}_${c}`)) return true;
+    if (dom.pickerCurrentBookBtn) {
+      if (curBook) {
+        dom.pickerCurrentBookBtn.hidden = false;
+        dom.pickerCurrentBookBtn.textContent = `${curBook} Chapters →`;
+      } else {
+        dom.pickerCurrentBookBtn.hidden = true;
       }
-      return false;
-    });
+    }
 
-    const bySection = new Map();
-    filteredBooks.forEach((b) => {
-      if (!bySection.has(b.section)) bySection.set(b.section, []);
-      bySection.get(b.section).push(b);
-    });
+    const q = (state.pickerSearch || '').trim();
+    const ql = q.toLowerCase();
+    const quickJump = parsePickerQuickJump(q);
 
-    dom.canonBody.innerHTML = Array.from(bySection.entries())
-      .map(([secName, books]) => {
-        const cardsHtml = books
-          .map((b) => {
-            const slug = b.book.toLowerCase().replace(/\s+/g, '_');
-            const decodedChs = [];
-            for (let c = 1; c <= b.chapters; c++) {
-              if (decodedSet.has(`${slug}_${c}`)) decodedChs.push(c);
-            }
-            const showOnlyDecoded = state.canonFilter === 'decoded';
-            const listToShow = showOnlyDecoded
-              ? decodedChs
-              : Array.from({ length: b.chapters }, (_, i) => i + 1);
+    const quickHtml = quickJump
+      ? `<button type="button" class="picker-quick-jump" data-canon-jump="${escapeHtml(quickJump.entry.id)}" ${
+          quickJump.verseNum ? `data-canon-verse="${quickJump.verseNum}"` : ''
+        }><span>Jump straight to <strong>${escapeHtml(quickJump.entry.label)}${
+          quickJump.verseNum ? `:${quickJump.verseNum}` : ''
+        }</strong></span><span style="font-family:var(--font-mono);font-size:11px;color:var(--accent-gold);">${escapeHtml(
+          quickJump.entry.lxxLabel || ''
+        )} ↵</span></button>`
+      : '';
 
-            const pillsHtml = listToShow
-              .map((c) => {
-                const cid = `${slug}_${c}`;
-                const isDecoded = decodedSet.has(cid);
-                const isCur = state.currentId === cid;
-                const cls = ['canon-ch-pill', isDecoded ? 'is-decoded' : '', isCur ? 'is-current' : '']
-                  .filter(Boolean)
-                  .join(' ');
-                if (isDecoded) {
-                  return `<button class="${cls}" data-canon-jump="${cid}" title="Open ${escapeHtml(b.book)} ${c}">${c}</button>`;
-                }
-                return `<span class="${cls}" title="${escapeHtml(b.book)} ${c} (queued)">${c}</span>`;
-              })
-              .join('');
-
+    const sectionsHtml = PICKER_SECTIONS.filter((sec) => {
+      if (state.canonFilter === 'OT') return sec.testament === 'OT';
+      if (state.canonFilter === 'NT') return sec.testament === 'NT';
+      return true;
+    })
+      .map((sec) => {
+        const tiles = sec.books
+          .filter((bName) => !ql || bName.toLowerCase().includes(ql) || (BOOK_ALIASES[ql] === bName))
+          .map((bName) => {
+            const chs = getManifestByBook(bName);
+            const meta = CANON_66.find((b) => b.book === bName);
+            const chCount = chs.length || meta?.chapters || 0;
+            const shifted = chs.filter((c) => c.lxxDiff).length;
+            const lxxAlt = chs.find((c) => c.lxxBook)?.lxxBook || '';
+            const isCur = curBook === bName;
+            const hasNotes = noteBookSet.has(bName);
             return `
-              <div class="canon-book-card ${decodedChs.length ? 'has-decoded' : ''}">
-                <div class="canon-book-head">
-                  <span class="canon-book-name">${escapeHtml(b.book)}</span>
-                  <span class="canon-book-count">${decodedChs.length} / ${b.chapters}</span>
+              <button type="button" class="picker-book-tile ${isCur ? 'is-current' : ''}" data-pick-book="${escapeHtml(bName)}" title="Open ${escapeHtml(bName)} chapters (${chCount})">
+                <div>
+                  <div class="picker-book-name">${escapeHtml(bName)}</div>
+                  ${lxxAlt ? `<div class="picker-book-lxx-alt">LXX: ${escapeHtml(lxxAlt)}</div>` : ''}
                 </div>
-                <div class="canon-ch-grid">${pillsHtml}</div>
-              </div>
+                <div class="picker-book-meta">
+                  <span>${chCount} ch</span>
+                  <span>${shifted ? '<span class="picker-shift-tag" title="Has shifted LXX chapter numbering">⇄ LXX</span>' : ''}${
+                    hasNotes ? ' <span style="color:var(--accent-emerald);" title="Contains personal notes">●</span>' : ''
+                  }</span>
+                </div>
+              </button>
             `;
           })
           .join('');
-
+        if (!tiles) return '';
         return `
           <section>
-            <h3 class="canon-section-title">${escapeHtml(secName)}</h3>
-            <div class="canon-books-grid">${cardsHtml}</div>
+            <h3 class="canon-section-title">${escapeHtml(sec.name)}</h3>
+            <div class="picker-books-grid">${tiles}</div>
           </section>
         `;
       })
+      .filter(Boolean)
       .join('');
+
+    dom.canonBody.innerHTML =
+      quickHtml +
+      (sectionsHtml || '<div style="color:var(--ink-muted);font-size:13px;padding:12px 0;">No books match that filter.</div>');
   }
 
   function populateChapterSelector() {
     updateCanonBadge();
-    const groups = new Map();
-    state.manifest.forEach((item) => {
-      const sec = item.section || 'Decoded Chapters';
-      if (!groups.has(sec)) groups.set(sec, []);
-      groups.get(sec).push(item);
-    });
+    updatePickerTrigger();
+  }
 
-    if (groups.size <= 1) {
-      dom.chapterSelect.innerHTML = state.manifest
-        .map((item) => {
-          const lxxTag = item.lxxLabel ? ` · ${item.lxxLabel}` : '';
-          return `<option value="${escapeHtml(item.id)}">${escapeHtml(item.label)}${escapeHtml(lxxTag)}</option>`;
-        })
-        .join('');
+  /* ------------------------------------------------------------------------
+     6c. RIGHT PULL-SCREEN DRAWER (Mobile Slide-Over + Desktop Collapsible)
+     ------------------------------------------------------------------------ */
+  function isDrawerOverlayMode() {
+    return window.innerWidth <= 960;
+  }
+
+  function syncDrawerUI() {
+    const overlay = isDrawerOverlayMode();
+    if (overlay) {
+      document.body.classList.remove('desktop-drawer-collapsed');
+      document.body.classList.toggle('drawer-open', Boolean(state.drawerOpen));
+      if (dom.drawerPullTab) dom.drawerPullTab.setAttribute('aria-expanded', String(Boolean(state.drawerOpen)));
+      if (dom.closeDrawerBtn) {
+        dom.closeDrawerBtn.textContent = '✕';
+        dom.closeDrawerBtn.title = 'Close Notes & Decoder panel (Esc)';
+      }
     } else {
-      dom.chapterSelect.innerHTML = Array.from(groups.entries())
-        .map(([secName, items]) => {
-          const opts = items
-            .map((item) => {
-              const lxxTag = item.lxxLabel ? ` · ${item.lxxLabel}` : '';
-              return `<option value="${escapeHtml(item.id)}">${escapeHtml(item.label)}${escapeHtml(lxxTag)}</option>`;
-            })
-            .join('');
-          return `<optgroup label="${escapeHtml(secName)}">${opts}</optgroup>`;
-        })
-        .join('');
+      document.body.classList.remove('drawer-open');
+      state.drawerOpen = false;
+      document.body.classList.toggle('desktop-drawer-collapsed', Boolean(state.desktopDrawerCollapsed));
+      if (dom.drawerPullTab) dom.drawerPullTab.setAttribute('aria-expanded', String(!state.desktopDrawerCollapsed));
+      if (dom.closeDrawerBtn) {
+        dom.closeDrawerBtn.textContent = '⇥';
+        dom.closeDrawerBtn.title = 'Tuck right panel away for wide Scripture view (Shortcut: N)';
+      }
     }
-    if (state.currentId) dom.chapterSelect.value = state.currentId;
+  }
+
+  function openInspectorDrawer({ tab = null } = {}) {
+    if (tab) {
+      state.activeTab = tab;
+      renderInspector();
+    }
+    if (isDrawerOverlayMode()) {
+      state.drawerOpen = true;
+    } else {
+      state.desktopDrawerCollapsed = false;
+      localStorage.setItem('emmaus_drawer_collapsed', '0');
+    }
+    syncDrawerUI();
+  }
+
+  function closeInspectorDrawer() {
+    if (isDrawerOverlayMode()) {
+      state.drawerOpen = false;
+    } else {
+      state.desktopDrawerCollapsed = true;
+      localStorage.setItem('emmaus_drawer_collapsed', '1');
+    }
+    syncDrawerUI();
+  }
+
+  function toggleInspectorDrawer(preferredTab = null) {
+    const isCurrentlyOpen = isDrawerOverlayMode() ? state.drawerOpen : !state.desktopDrawerCollapsed;
+    if (isCurrentlyOpen && (!preferredTab || state.activeTab === preferredTab)) {
+      closeInspectorDrawer();
+    } else {
+      openInspectorDrawer({ tab: preferredTab });
+    }
   }
 
   async function loadChapter(id) {
     state.currentId = id;
-    dom.chapterSelect.value = id;
+    updatePickerTrigger();
 
     let data = state.cache[id];
     if (!data) {
@@ -1817,23 +2083,26 @@
     const totalVerses = (d.verses || []).length;
     const totalSignals = state.flatSignals.length;
     const lxxCh = d.lxx_chapter ?? d.chapter;
+    const entry = getManifestById(state.currentId);
+    const lxxBookPrefix = entry?.lxxBook ? `${entry.lxxBook} · ` : '';
 
     dom.metaTranslation.textContent = d.translation || (isNT ? 'NT' : 'OT');
     dom.metaMapping.textContent = isNT
       ? `NT DECODER KEY · GNT`
-      : lxxCh !== d.chapter
-      ? `MT ${d.chapter} ⇄ LXX ${lxxCh}`
-      : `MT ${d.chapter} = LXX ${lxxCh}`;
+      : String(lxxCh) !== String(d.chapter)
+      ? `${lxxBookPrefix}MT ${d.chapter} ⇄ LXX ${lxxCh}`
+      : `${lxxBookPrefix}MT ${d.chapter} = LXX ${lxxCh}`;
+    updatePickerTrigger();
 
     dom.chapterTitle.textContent = `${d.book} ${d.chapter}`;
     document.title = `${d.book} ${d.chapter} — EMMAUS`;
     dom.densityBadge.innerHTML = `<strong>${totalSignals}</strong> High-Signal Decodes · ${totalVerses} Verses`;
-    dom.chapterSummary.textContent = d.chapter_summary || '';
+    dom.chapterSummary.innerHTML = formatInlineMarkdown(d.chapter_summary || '');
 
     if (d.lxx_structural_note) {
       dom.lxxNoteBar.hidden = false;
       const prefix = isNT ? 'Apostolic Key:' : 'MT ⇄ LXX Alignment:';
-      dom.lxxNoteBar.innerHTML = `<strong>${prefix}</strong> ${escapeHtml(d.lxx_structural_note)}`;
+      dom.lxxNoteBar.innerHTML = `<strong>${prefix}</strong> ${formatInlineMarkdown(d.lxx_structural_note)}`;
     } else {
       dom.lxxNoteBar.hidden = true;
     }
@@ -3111,10 +3380,11 @@
   }
 
   function setLensMode(mode) {
+    if (!mode) return;
     state.lensMode = mode;
     dom.workspace.classList.remove('mode-veiled', 'mode-decoded', 'mode-xray');
     dom.workspace.classList.add(`mode-${mode}`);
-    document.querySelectorAll('.lens-btn').forEach((b) => {
+    document.querySelectorAll('.lens-btn[data-mode]').forEach((b) => {
       b.classList.toggle('active', b.dataset.mode === mode);
     });
     hideTooltip();
@@ -3126,7 +3396,9 @@
     state.textScale = clamped;
     document.documentElement.style.setProperty('--text-scale', String(clamped));
     localStorage.setItem('emmaus_scale', String(clamped));
-    dom.scaleResetBtn.textContent = `${Math.round(clamped * 100)}%`;
+    const pct = `${Math.round(clamped * 100)}%`;
+    dom.scaleResetBtn.textContent = pct;
+    if (dom.mobileScaleReadout) dom.mobileScaleReadout.textContent = pct;
     dom.scaleDownBtn.disabled = clamped <= SCALE_STEPS[0] + 0.001;
     dom.scaleUpBtn.disabled = clamped >= SCALE_STEPS[SCALE_STEPS.length - 1] - 0.001;
   }
@@ -3145,9 +3417,13 @@
     if (theme === 'parchment') {
       dom.themeIcon.textContent = '☾';
       dom.themeLabel.textContent = 'Vigil';
+      if (dom.mobileThemeIcon) dom.mobileThemeIcon.textContent = '☾';
+      if (dom.mobileThemeLabel) dom.mobileThemeLabel.textContent = 'Switch to Vigil Dark';
     } else {
       dom.themeIcon.textContent = '☀';
       dom.themeLabel.textContent = 'Parchment';
+      if (dom.mobileThemeIcon) dom.mobileThemeIcon.textContent = '☀';
+      if (dom.mobileThemeLabel) dom.mobileThemeLabel.textContent = 'Switch to Parchment';
     }
   }
 
@@ -3292,7 +3568,7 @@
       dom.importStatus.classList.add('ok');
 
       state.currentId = slug;
-      dom.chapterSelect.value = slug;
+      updatePickerTrigger();
       applyChapterData(parsed);
 
       setTimeout(() => closeModal(dom.importModal), 380);
@@ -3306,10 +3582,114 @@
      11. EVENT WIRING
      ------------------------------------------------------------------------ */
   function bindEvents() {
-    // Chapter switcher (records trail stop so you can always click Back!)
-    dom.chapterSelect.addEventListener('change', (e) => {
-      navigateToVerseBookmark({ chapterId: e.target.value, verseNum: null, pushHistory: true });
-    });
+    // 2D Book -> Chapter Picker trigger in Topbar
+    if (dom.bookPickerTrigger) {
+      dom.bookPickerTrigger.addEventListener('click', () => {
+        openBookPicker({ view: 'books' });
+      });
+    }
+
+    // Right Pull-Screen Notes & Decoder controls
+    if (dom.notesPullTopBtn) {
+      dom.notesPullTopBtn.addEventListener('click', () => {
+        toggleInspectorDrawer('notes');
+      });
+    }
+    if (dom.drawerPullTab) {
+      dom.drawerPullTab.addEventListener('click', () => {
+        openInspectorDrawer({ tab: state.activeTab === 'decoder' && getNotesForChapter(state.currentId).length ? 'notes' : null });
+      });
+    }
+    if (dom.closeDrawerBtn) {
+      dom.closeDrawerBtn.addEventListener('click', () => closeInspectorDrawer());
+    }
+    if (dom.drawerBackdrop) {
+      dom.drawerBackdrop.addEventListener('click', () => closeInspectorDrawer());
+    }
+
+    // Touch Swipe Gesture: Swipe LEFT from right edge to pull open Notes/Decoder; Swipe RIGHT inside drawer to tuck away
+    let touchStartX = 0;
+    let touchStartY = 0;
+    let swipeMode = null;
+    document.addEventListener(
+      'touchstart',
+      (e) => {
+        if (!e.touches || e.touches.length !== 1) return;
+        const t = e.touches[0];
+        touchStartX = t.clientX;
+        touchStartY = t.clientY;
+        const openModalExists = Boolean(document.querySelector('.modal-backdrop.open'));
+        if (openModalExists) {
+          swipeMode = null;
+          return;
+        }
+        if (state.drawerOpen && e.target.closest('#inspectorPane')) {
+          swipeMode = 'close';
+        } else if (isDrawerOverlayMode() && !state.drawerOpen && touchStartX >= window.innerWidth - 38) {
+          swipeMode = 'open';
+        } else {
+          swipeMode = null;
+        }
+      },
+      { passive: true }
+    );
+    document.addEventListener(
+      'touchend',
+      (e) => {
+        if (!swipeMode || !e.changedTouches || !e.changedTouches.length) return;
+        const t = e.changedTouches[0];
+        const dx = t.clientX - touchStartX;
+        const dy = t.clientY - touchStartY;
+        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.35) {
+          if (swipeMode === 'open' && dx < -48) {
+            openInspectorDrawer();
+          } else if (swipeMode === 'close' && dx > 54) {
+            closeInspectorDrawer();
+          }
+        }
+        swipeMode = null;
+      },
+      { passive: true }
+    );
+
+    window.addEventListener('resize', () => syncDrawerUI());
+
+    // Mobile Overflow Tools Menu
+    if (dom.mobileMenuBtn && dom.mobileToolsMenu) {
+      dom.mobileMenuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willOpen = dom.mobileToolsMenu.hidden;
+        dom.mobileToolsMenu.hidden = !willOpen;
+        dom.mobileMenuBtn.setAttribute('aria-expanded', String(willOpen));
+      });
+      dom.mobileToolsMenu.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const scaleBtn = e.target.closest('[data-mobile-scale]');
+        if (scaleBtn) {
+          const v = parseInt(scaleBtn.dataset.mobileScale, 10);
+          if (v === 0) applyScale(1.0);
+          else stepScale(v);
+        }
+      });
+      $('#mobileThemeBtn')?.addEventListener('click', () => {
+        applyTheme(state.theme === 'vigil' ? 'parchment' : 'vigil');
+        dom.mobileToolsMenu.hidden = true;
+      });
+      $('#mobileBookmarksBtn')?.addEventListener('click', () => {
+        dom.mobileToolsMenu.hidden = true;
+        renderBookmarksPopover();
+        dom.bookmarksPopover.hidden = false;
+      });
+      $('#mobileAboutBtn')?.addEventListener('click', () => {
+        dom.mobileToolsMenu.hidden = true;
+        openModal(dom.aboutModal);
+      });
+      $('#mobileImportBtn')?.addEventListener('click', () => {
+        dom.mobileToolsMenu.hidden = true;
+        dom.importStatus.textContent = '';
+        openModal(dom.importModal);
+      });
+    }
 
     // Previous / Next Chapter & Book pagers (top masthead + bottom of page)
     const handlePagerClick = (e) => {
@@ -3323,8 +3703,7 @@
         return;
       }
       if (e.target.closest('[data-open-canon-from-pager]')) {
-        renderCanonModal();
-        openModal(dom.canonModal);
+        openBookPicker({ view: 'books' });
       }
     };
     if (dom.chapterPagerTop) dom.chapterPagerTop.addEventListener('click', handlePagerClick);
@@ -3354,8 +3733,8 @@
       }
     });
 
-    // Lens mode buttons
-    document.querySelectorAll('.lens-btn').forEach((btn) => {
+    // Lens mode buttons (topbar + mobile menu)
+    document.querySelectorAll('.lens-btn[data-mode]').forEach((btn) => {
       btn.addEventListener('click', () => setLensMode(btn.dataset.mode));
     });
 
@@ -3418,6 +3797,7 @@
         state.notesQuery = '';
         state.focusedNoteVerse = vNum;
         renderInspector();
+        openInspectorDrawer({ tab: 'notes' });
         const focusedCard = dom.inspectorBody.querySelector('.personal-note-card.is-focused, .bg-hl-card.is-focused');
         if (focusedCard) focusedCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         jumpToVerse(vNum, { keepTab: true });
@@ -3430,6 +3810,9 @@
       hideTooltip();
       hideGlossPopover(true);
       selectSignal(target.dataset.uid, { scrollIntoView: false, switchToDecoder: true });
+      if (isDrawerOverlayMode() || state.desktopDrawerCollapsed) {
+        openInspectorDrawer({ tab: 'decoder' });
+      }
     });
 
     dom.versesList.addEventListener('mouseover', (e) => {
@@ -3712,15 +4095,52 @@
     });
     $('#loadPastedBtn').addEventListener('click', () => importChapterJson(dom.jsonTextarea.value));
 
-    // Modals: 66-Book Canon Navigator
+    // Modals: 2D Book -> Chapter Navigator
     $('#openCanonBtn').addEventListener('click', () => {
-      renderCanonModal();
-      openModal(dom.canonModal);
+      openBookPicker({ view: 'books' });
     });
-    $('#closeCanonBtn').addEventListener('click', () => closeModal(dom.canonModal));
+    $('#closeCanonBtn').addEventListener('click', () => closeBookPicker());
+    if (dom.pickerBackBtn) {
+      dom.pickerBackBtn.addEventListener('click', () => {
+        state.pickerView = 'books';
+        state.pickerOnlyShifted = false;
+        state.pickerSearch = '';
+        if (dom.pickerSearchInput) dom.pickerSearchInput.value = '';
+        renderCanonModal();
+      });
+    }
+    if (dom.pickerCurrentBookBtn) {
+      dom.pickerCurrentBookBtn.addEventListener('click', () => {
+        if (!state.chapterData) return;
+        state.pickerView = 'chapters';
+        state.pickerBook = state.chapterData.book;
+        state.pickerOnlyShifted = false;
+        state.pickerSearch = '';
+        if (dom.pickerSearchInput) dom.pickerSearchInput.value = '';
+        renderCanonModal();
+      });
+    }
+    if (dom.pickerSearchInput) {
+      dom.pickerSearchInput.addEventListener('input', (e) => {
+        state.pickerSearch = e.target.value;
+        renderCanonModal();
+      });
+      dom.pickerSearchInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          const qj = parsePickerQuickJump(dom.pickerSearchInput.value);
+          if (qj) {
+            e.preventDefault();
+            closeBookPicker();
+            navigateToVerseBookmark({ chapterId: qj.entry.id, verseNum: qj.verseNum, pushHistory: true });
+          }
+        } else if (e.key === 'Escape') {
+          closeBookPicker();
+        }
+      });
+    }
     dom.canonModal.addEventListener('click', (e) => {
       if (e.target === dom.canonModal) {
-        closeModal(dom.canonModal);
+        closeBookPicker();
         return;
       }
       const fBtn = e.target.closest('[data-canon-filter]');
@@ -3729,10 +4149,27 @@
         renderCanonModal();
         return;
       }
+      const pickBk = e.target.closest('[data-pick-book]');
+      if (pickBk) {
+        state.pickerView = 'chapters';
+        state.pickerBook = pickBk.dataset.pickBook;
+        state.pickerOnlyShifted = false;
+        state.pickerSearch = '';
+        if (dom.pickerSearchInput) dom.pickerSearchInput.value = '';
+        renderCanonModal();
+        dom.canonBody.scrollTop = 0;
+        return;
+      }
+      if (e.target.closest('[data-toggle-shifted]')) {
+        state.pickerOnlyShifted = !state.pickerOnlyShifted;
+        renderCanonModal();
+        return;
+      }
       const jBtn = e.target.closest('[data-canon-jump]');
       if (jBtn) {
-        closeModal(dom.canonModal);
-        navigateToVerseBookmark({ chapterId: jBtn.dataset.canonJump, verseNum: null, pushHistory: true });
+        const vAttr = jBtn.dataset.canonVerse ? parseInt(jBtn.dataset.canonVerse, 10) : null;
+        closeBookPicker();
+        navigateToVerseBookmark({ chapterId: jBtn.dataset.canonJump, verseNum: vAttr, pushHistory: true });
       }
     });
 
@@ -3785,6 +4222,10 @@
 
     document.addEventListener('click', () => {
       if (!dom.bookmarksPopover.hidden) dom.bookmarksPopover.hidden = true;
+      if (dom.mobileToolsMenu && !dom.mobileToolsMenu.hidden) {
+        dom.mobileToolsMenu.hidden = true;
+        if (dom.mobileMenuBtn) dom.mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
       if (state.pinnedGlossId) hideGlossPopover(true);
     });
 
@@ -3891,20 +4332,23 @@
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
 
       if (e.key === 'Escape') {
-        closeModal(dom.canonModal);
+        closeBookPicker();
         closeModal(dom.exhibitLightbox);
         closeModal(dom.importModal);
         closeModal(dom.aboutModal);
         closeModal(dom.shortcutsModal);
+        if (state.drawerOpen) closeInspectorDrawer();
+        if (dom.mobileToolsMenu && !dom.mobileToolsMenu.hidden) dom.mobileToolsMenu.hidden = true;
         dom.bookmarksPopover.hidden = true;
         hideTooltip();
         hideGlossPopover(true);
       } else if (e.key === 'Backspace' && state.trailIndex > 0) {
         e.preventDefault();
         goBackInTrail();
-      } else if (e.key === 'c' || e.key === 'C') {
-        renderCanonModal();
-        openModal(dom.canonModal);
+      } else if (e.key === 'c' || e.key === 'C' || e.key === 'g' || e.key === 'G') {
+        openBookPicker({ view: 'books' });
+      } else if (e.key === 'n' || e.key === 'N') {
+        toggleInspectorDrawer('notes');
       } else if (e.key === 'b' || e.key === 'B') {
         toggleCurrentBookmark();
       } else if (e.key === 'j' || e.key === 'J' || e.key === 'ArrowRight') {
@@ -3950,6 +4394,7 @@
   async function init() {
     applyTheme(state.theme);
     applyScale(state.textScale);
+    syncDrawerUI();
     renderBookmarksBadge();
     bindEvents();
     await Promise.all([loadManifest(), loadPersonalNotes(), loadPersonalHighlights()]);
