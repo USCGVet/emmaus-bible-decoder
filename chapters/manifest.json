@@ -1563,6 +1563,17 @@
       "subtitle": "Ezekiel’s priestly inauguration at age 30 beside a river as the heavens open—beholding a hig"
     },
     {
+      "id": "ezekiel_2",
+      "file": "chapters/ezekiel_2.json",
+      "book": "Ezekiel",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 2",
+      "lxxLabel": "",
+      "subtitle": "The Spirit Raising the “Son of Man” (`vv. 1–2`), Sent Without Fear Into a Provoking House (`"
+    },
+    {
       "id": "ezekiel_3",
       "file": "chapters/ezekiel_3.json",
       "book": "Ezekiel",
@@ -1596,6 +1607,17 @@
       "subtitle": "Ezekiel’s Shaved-Hair Sign-Act, the Stunning MT (Thirds) vs. LXX (Fourths!) Delta Mirroring "
     },
     {
+      "id": "ezekiel_6",
+      "file": "chapters/ezekiel_6.json",
+      "book": "Ezekiel",
+      "chapter": 6,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 6",
+      "lxxLabel": "",
+      "subtitle": "Oracle Against the Mountains of Israel’s High Places (`vv. 1–7`), the Preserved Scattered Re"
+    },
+    {
       "id": "ezekiel_7",
       "file": "chapters/ezekiel_7.json",
       "book": "Ezekiel",
@@ -1618,6 +1640,28 @@
       "subtitle": "The enthroned Man of Ezekiel 1 conducts a four-stage forensic Temple inspection spiraling in"
     },
     {
+      "id": "ezekiel_9",
+      "file": "chapters/ezekiel_9.json",
+      "book": "Ezekiel",
+      "chapter": 9,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 9",
+      "lxxLabel": "",
+      "subtitle": "The Linen-Clad Man With the Sapphire Girdle (`LXX v. 2`!), the Paleo-Hebrew **`Tav` (`+` / `"
+    },
+    {
+      "id": "ezekiel_10",
+      "file": "chapters/ezekiel_10.json",
+      "book": "Ezekiel",
+      "chapter": 10,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 10",
+      "lxxLabel": "",
+      "subtitle": "Altar Coals Hurled Over the City (`v. 2` → `Rev 8:5`!), Eye-Filled Cherubim & Wing Progressi"
+    },
+    {
       "id": "ezekiel_11",
       "file": "chapters/ezekiel_11.json",
       "book": "Ezekiel",
@@ -1627,6 +1671,17 @@
       "label": "Ezekiel 11",
       "lxxLabel": "LXX 11",
       "subtitle": "Wrath on Unbelieving Leadership Balanced by God’s Tender “Little Sanctuary” for Diaspora Isr"
+    },
+    {
+      "id": "ezekiel_12",
+      "file": "chapters/ezekiel_12.json",
+      "book": "Ezekiel",
+      "chapter": 12,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 12",
+      "lxxLabel": "",
+      "subtitle": "Eyes That See Not (`v. 2` → `Mark 8:18`), the Astonishing Blinded-King Riddle of Zedekiah (`"
     },
     {
       "id": "ezekiel_13",
@@ -1640,6 +1695,28 @@
       "subtitle": "False Prophets, “Peace; and There Is No Peace,” and the Plastered Wall Laid Bare to Its Foun"
     },
     {
+      "id": "ezekiel_14",
+      "file": "chapters/ezekiel_14.json",
+      "book": "Ezekiel",
+      "chapter": 14,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 14",
+      "lxxLabel": "",
+      "subtitle": "Idols Inside the Heart (`vv. 1–11`), Noah, Daniel & Job — Three Living Witnesses of Personal"
+    },
+    {
+      "id": "ezekiel_15",
+      "file": "chapters/ezekiel_15.json",
+      "book": "Ezekiel",
+      "chapter": 15,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 15",
+      "lxxLabel": "",
+      "subtitle": "The Useless Fruitless Vine-Wood Good Only for Fire (`vv. 1–8` → Jesus’s “I Am the TRUE Vine!"
+    },
+    {
       "id": "ezekiel_16",
       "file": "chapters/ezekiel_16.json",
       "book": "Ezekiel",
@@ -1649,6 +1726,50 @@
       "label": "Ezekiel 16",
       "lxxLabel": "LXX 16",
       "subtitle": "The Abandoned Foundling Made Queen — Rescued in Blood (“Live!” vv. 6–8 → Ruth 3:9; Eph 5:26!"
+    },
+    {
+      "id": "ezekiel_17",
+      "file": "chapters/ezekiel_17.json",
+      "book": "Ezekiel",
+      "chapter": 17,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 17",
+      "lxxLabel": "",
+      "subtitle": "The Riddle of the Two Great Eagles (`vv. 1–21` — Babylon, Egypt & the Imperial Eagle-Vassal "
+    },
+    {
+      "id": "ezekiel_18",
+      "file": "chapters/ezekiel_18.json",
+      "book": "Ezekiel",
+      "chapter": 18,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 18",
+      "lxxLabel": "",
+      "subtitle": "Individual Soul Accountability (`vv. 4, 20` ← `Deut 24:16`), God’s Heart Desiring Repentance"
+    },
+    {
+      "id": "ezekiel_19",
+      "file": "chapters/ezekiel_19.json",
+      "book": "Ezekiel",
+      "chapter": 19,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 19",
+      "lxxLabel": "",
+      "subtitle": "Funeral Lament for Judah’s Caged Lion-Whelps (`vv. 1–9` ← `Gen 49:9`) and the Uprooted Royal"
+    },
+    {
+      "id": "ezekiel_20",
+      "file": "chapters/ezekiel_20.json",
+      "book": "Ezekiel",
+      "chapter": 20,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 20",
+      "lxxLabel": "",
+      "subtitle": "Israel’s Wilderness History & Sabbath Covenant Sign (`vv. 11–20` ← `Lev 18:5`), Judicial “St"
     },
     {
       "id": "ezekiel_21",
@@ -1684,6 +1805,28 @@
       "subtitle": "The Two Unfaithful Sisters — Oholah (“Her Own Tent” = Samaria) & Oholibah (“My Tent Is in He"
     },
     {
+      "id": "ezekiel_24",
+      "file": "chapters/ezekiel_24.json",
+      "book": "Ezekiel",
+      "chapter": 24,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 24",
+      "lxxLabel": "",
+      "subtitle": "The Exact Day Babylon’s Siege Began (`10th of Tevet`, 588 BC, `vv. 1–2`), the Rust-Encrusted"
+    },
+    {
+      "id": "ezekiel_25",
+      "file": "chapters/ezekiel_25.json",
+      "book": "Ezekiel",
+      "chapter": 25,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 25",
+      "lxxLabel": "",
+      "subtitle": "The Joseph Christian Charter Against Gloating Over Judah! Four Neighboring Enemies Judged — "
+    },
+    {
       "id": "ezekiel_26",
       "file": "chapters/ezekiel_26.json",
       "book": "Ezekiel",
@@ -1693,6 +1836,83 @@
       "label": "Ezekiel 26",
       "lxxLabel": "",
       "subtitle": "The Fall of Tyre (`Sor`) — Gloating Over Crushed Jerusalem, Multi-Wave History From Nebuchad"
+    },
+    {
+      "id": "ezekiel_27",
+      "file": "chapters/ezekiel_27.json",
+      "book": "Ezekiel",
+      "chapter": 27,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 27",
+      "lxxLabel": "",
+      "subtitle": "The Grand Cargo-Ship Dirge of Global-Merchant Tyre — Exact Blueprint of **`Revelation 18`!**"
+    },
+    {
+      "id": "ezekiel_28",
+      "file": "chapters/ezekiel_28.json",
+      "book": "Ezekiel",
+      "chapter": 28,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 28",
+      "lxxLabel": "",
+      "subtitle": "The Prince of Tyre Claiming “I Am God!” (`vv. 1–10` → `2 Thess 2:4`), the Lament Over the Ed"
+    },
+    {
+      "id": "ezekiel_29",
+      "file": "chapters/ezekiel_29.json",
+      "book": "Ezekiel",
+      "chapter": 29,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 29",
+      "lxxLabel": "",
+      "subtitle": "Pharaoh the Boastful River-Dragon Hooked in the Jaws (`vv. 1–7`), Humbling Superpower Arroga"
+    },
+    {
+      "id": "ezekiel_30",
+      "file": "chapters/ezekiel_30.json",
+      "book": "Ezekiel",
+      "chapter": 30,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 30",
+      "lxxLabel": "",
+      "subtitle": "The Day of the LORD — “The Time/End of the Nations” (`v. 3` → `Luke 21:24; Eph 1:10`), Egypt"
+    },
+    {
+      "id": "ezekiel_31",
+      "file": "chapters/ezekiel_31.json",
+      "book": "Ezekiel",
+      "chapter": 31,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 31",
+      "lxxLabel": "",
+      "subtitle": "The Towering Edenic Cosmic Tree (`Assyria` as Warning to `Pharaoh` — Third Pillar Beside `Is"
+    },
+    {
+      "id": "ezekiel_32",
+      "file": "chapters/ezekiel_32.json",
+      "book": "Ezekiel",
+      "chapter": 32,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 32",
+      "lxxLabel": "",
+      "subtitle": "The Slain Sea-Monster & Bird Feast (`vv. 2–6` → `Rev 19:17`), the Cosmic Blackout of Sun, Mo"
+    },
+    {
+      "id": "ezekiel_33",
+      "file": "chapters/ezekiel_33.json",
+      "book": "Ezekiel",
+      "chapter": 33,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 33",
+      "lxxLabel": "",
+      "subtitle": "The Watchman’s Trumpet & Faithful Obedience (`vv. 1–9` → `Acts 20:26–27`), Why Past Self-Rig"
     },
     {
       "id": "ezekiel_34",
@@ -1761,6 +1981,50 @@
       "subtitle": "The total defeat of Gog on Israel’s mountains followed by literal cleanup clocks—7 months bu"
     },
     {
+      "id": "ezekiel_40",
+      "file": "chapters/ezekiel_40.json",
+      "book": "Ezekiel",
+      "chapter": 40,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 40",
+      "lxxLabel": "",
+      "subtitle": "Launching the Great Millennial Temple Vision (`chs. 40–48`)! Dated on Passover-Lamb Selectio"
+    },
+    {
+      "id": "ezekiel_41",
+      "file": "chapters/ezekiel_41.json",
+      "book": "Ezekiel",
+      "chapter": 41,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 41",
+      "lxxLabel": "",
+      "subtitle": "Inside the Sanctuary & the Holy of Holies (`vv. 1–4`), Carved Cherubim With Human & Lion Fac"
+    },
+    {
+      "id": "ezekiel_42",
+      "file": "chapters/ezekiel_42.json",
+      "book": "Ezekiel",
+      "chapter": 42,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 42",
+      "lxxLabel": "",
+      "subtitle": "Sacred Priestly Chambers for Eating Most Holy Things (`vv. 1–14`), Changing Garments Between"
+    },
+    {
+      "id": "ezekiel_43",
+      "file": "chapters/ezekiel_43.json",
+      "book": "Ezekiel",
+      "chapter": 43,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 43",
+      "lxxLabel": "",
+      "subtitle": "THE TRIUMPHANT RETURN OF THE SHEKINAH GLORY FROM THE EAST (`vv. 1–5` — Reversing `Ezek 10–11"
+    },
+    {
       "id": "ezekiel_44",
       "file": "chapters/ezekiel_44.json",
       "book": "Ezekiel",
@@ -1772,6 +2036,28 @@
       "subtitle": "Millennial Honor vs. Shame Tiers & Proof of Millennial Mortality: After Yahweh’s glory enter"
     },
     {
+      "id": "ezekiel_45",
+      "file": "chapters/ezekiel_45.json",
+      "book": "Ezekiel",
+      "chapter": 45,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 45",
+      "lxxLabel": "",
+      "subtitle": "The Sacred `Terumah` Land District (`vv. 1–7`), Ending Princely Oppression & Establishing Ho"
+    },
+    {
+      "id": "ezekiel_46",
+      "file": "chapters/ezekiel_46.json",
+      "book": "Ezekiel",
+      "chapter": 46,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 46",
+      "lxxLabel": "",
+      "subtitle": "The East Gate Opening on Sabbaths & New Moons (`vv. 1–12` ← `Isa 66:23`), Perpetual Morning "
+    },
+    {
       "id": "ezekiel_47",
       "file": "chapters/ezekiel_47.json",
       "book": "Ezekiel",
@@ -1781,6 +2067,17 @@
       "label": "Ezekiel 47",
       "lxxLabel": "LXX 47",
       "subtitle": "The Millennial River of Life, Healing Leaves, Joseph’s Double Portion, & Naturalized Gentile"
+    },
+    {
+      "id": "ezekiel_48",
+      "file": "chapters/ezekiel_48.json",
+      "book": "Ezekiel",
+      "chapter": 48,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Ezekiel 48",
+      "lxxLabel": "",
+      "subtitle": "Completing the Entire 48-Chapter Book of Ezekiel! All Twelve Tribes Reunited in Equal Parall"
     },
     {
       "id": "daniel_1",

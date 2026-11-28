@@ -259,9 +259,13 @@ def write_chapter_from_spec(spec: dict) -> Path:
                 verses_base.append({"verse": int(seg["omit"]), "text": "[Omitted in the Septuagint]"})
             else:
                 bv = bidx.get((code, int(seg["lxx_chapter"])), {})
+                voff = int(seg.get("verse_offset", 0))
                 for vnum in range(int(seg["start"]), int(seg["end"]) + 1):
                     txt = bv.get(vnum, "[Omitted in the Septuagint]")
-                    verses_base.append({"verse": vnum, "text": txt})
+                    entry = {"verse": vnum + voff, "text": txt}
+                    if voff or int(seg["lxx_chapter"]) != chapter:
+                        entry["lxx_verse"] = vnum
+                    verses_base.append(entry)
     else:
         translation, verses_base = fetch_chapter_verses(
             book, chapter, lxx_chapter=lxx_ch, lxx_verse_offset=lxx_offset, mt_verse_count=mt_count

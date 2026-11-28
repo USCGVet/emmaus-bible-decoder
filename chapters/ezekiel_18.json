@@ -1,0 +1,265 @@
+{
+  "book": "Ezekiel",
+  "chapter": 18,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Individual Soul Accountability (`vv. 4, 20` ← `Deut 24:16`), God’s Heart Desiring Repentance Over Death (`vv. 23, 32` → `2 Pet 3:9`), and the Gospel Riddle of “Make to Yourselves a New Heart!” (`v. 31` → Solved by Grace in `Ezek 36:26`!) — Smashing Israel’s fatalistic excuse (*“Our fathers ate sour grapes, so we’re just victims of generational doom!”*, `v. 2`), YHWH declares every single soul belongs personally to Him (`v. 4`), insists no child is condemned for a parent’s sin (`v. 20`), swears He takes ZERO pleasure in the death of the wicked (`vv. 23, 32`), and drives human pride to its knees with **v. 31’s impossible command (`“make to yourselves a new heart!”`)** — preparing the way for **`Ezekiel 36:26`’s** sovereign New Covenant gift!",
+  "anchors": [
+    "legal_covenant",
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Son of man, what mean ye by this parable among the children of Israel, saying, The fathers have eaten unripe grapes, and the children's teeth have been set on edge?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "[As] I live, saith the Lord, surely this parable shall no more be spoken in Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For all souls are mine; as the soul of the father, so also the soul of the son, they are mine: the soul that sins, it shall die.",
+      "highlights": [
+        {
+          "phrase": "For all souls are mine; as the soul of the father, so also the soul of the son, they are mine: the soul that sins, it shall die.",
+          "type": "legal_covenant",
+          "preview": "NO FATALISTIC BLAME-SHIFTING — EVERY SOUL ANSWERS PERSONALLY TO GOD (`vv. 2–4, 20` ← `DEUTERONOMY 24:16; JEREMIAH 31:29–30; ROMANS 6:23; GALATIANS 6:5`)! → Exiled Jews were chanting a bitter victim-proverb (`v. 2`): *“Our fathers ate sour grapes, and our teeth are set on edge!”* — blaming ancestral curse to dodge personal repentance! God bans that excuse forever (`v. 3`) and re-anchors **Deuteronomy 24:16**: **every single human soul belongs directly to YHWH!** A wicked son cannot ride into heaven on a righteous father’s coattails (`vv. 10–13`), AND a righteous son is NEVER trapped by a wicked father’s sins (`vv. 14–17`)! Meanwhile, **`“the soul that sins, it shall die”`** states the universal courtroom law behind **`Romans 6:23`** (*“the wages of sin is death — but the gift of God is eternal life through Jesus Christ our Lord!”*)!",
+          "hebrew": "הֵן כָּל־הַנְּפָשׁוֹת לִי הֵנָּה ... הַנֶּפֶשׁ הַחֹטֵאת הִיא תָמוּת (“Behold, all souls are Mine ... the soul who sins shall die”)",
+          "lxx_greek": "ὅτι πᾶσαι αἱ ψυχαὶ ἐμαί εἰσιν ... ἡ ψυχὴ ἡ ἁμαρτάνουσα, αὕτη ἀποθανεῖται (“For all souls are Mine ... the soul that sins, it shall die”)",
+          "nt_key": "Deuteronomy 24:16; Jeremiah 31:29–30; Romans 6:23; 14:12; 2 Corinthians 5:10; Galatians 6:5",
+          "note": "Notice how **Exodus 20:5** (*visiting iniquity to the 3rd/4th generation of “them that hate Me”*) harmonizes seamlessly with **Ezekiel 18:20**: children who COPY their parents’ rebellion share its earthly fallout, yet the moment any son turns to God in faith (`vv. 14–17`), the generational cycle snaps clean in two!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "ezek18_new_heart"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "But the man who shall be just, who executes judgment and righteousness,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "who shall not eat upon the mountains, and shall not at all lift up his eyes to the devices of the house of Israel, and shall not defile his neighbour's wife, and shall not draw nigh to her that is removed,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "and shall not oppress any man, [but] shall return the pledge of the debtor, and shall be guilty of no plunder, shall give his bread to the hungry, and clothe the naked;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "and shall not lend his money upon usury, and shall not receive usurious increase, and shall turn back his hand from injustice, shall execute righteous judgment between a man and his neighbour,",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and shall not lend his money upon usury, and shall not receive usurious increase,",
+          "greek": "καὶ τὸ ἀργύριον αὐτοῦ ἐπὶ τόκῳ οὐ δώσει καὶ πλεονασμὸν οὐ λήψεται",
+          "tag": "Economic Mercy to Poor",
+          "tip": "Echoing Exodus 22:25 & Leviticus 25:36! True biblical righteousness isn’t abstract ritual — it refuses predatory exploitation of struggling neighbors, returns pledges, feeds the hungry, and clothes the naked (v. 7)!"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "and has walked in my commandments and kept mine ordinances, to do them; he is righteous, he shall surely live, saith the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And if he beget a mischievous son, shedding blood and committing sins,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "who has not walked in the way of his righteous father, but has even eaten upon the mountains, and has defiled his neighbour's wife,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and has oppressed the poor and needy, and has committed robbery, and not restored a pledge, and has set his eyes upon idols, has wrought iniquities,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "has lent upon usury, and taken usurious increase; he shall by no means live: he has wrought all these iniquities; he shall surely die; his blood shall be upon him.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And if he beget a son, and [the son] see all his father's sins which he has wrought, and fear, and not do according to them,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and [if he] has not eaten on the mountains, and has not set his eyes on the devices of the house of Israel, and has not defiled his neighbour's wife,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and has not oppressed a man, and has not retained the pledge, nor committed robbery, has given his bread to the hungry, and has clothed the naked,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "and has turned back his hand from unrighteousness, has not received interest or usurious increase, has wrought righteousness, and walked in mine ordinances; he shall not die for the iniquities of his father, he shall surely live.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "But if his father grievously afflict, or plunder, he has wrought enmity in the midst of my people, and shall die in his iniquity.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "But ye will say, Why has not the son borne the iniquity of the father? Because the son has wrought judgment and mercy, has kept all my statutes, and done them, he shall surely live.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "But the soul that sins shall die: and the son shall not bear the iniquity of the father, nor shall the father bear the iniquity of the son: the righteousness of the righteous shall be upon him, and the iniquity of the transgressor shall be upon him.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And if the transgressor turn away from all his iniquities which he has committed, and keep all my commandments, and do justice and mercy, he shall surely live, and shall by no means die.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "None of his trespasses which he has committed shall be remembered: in his righteousness which he has done he shall live.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "None of his trespasses which he has committed shall be remembered:",
+          "greek": "πάντα τὰ παραπτώματα αὐτοῦ, ὅσα ἐποίησεν, οὐ μὴ μνησθῇ",
+          "tag": "Complete Sin-Erasure",
+          "tip": "Emphatic Greek double negative `οὐ μὴ μνησθῇ` ('shall NEVER, ever be brought up in court again!') — foreshadowing Jeremiah 31:34 & Hebrews 8:12’s New Covenant pardon!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "Shall I at all desire the death of the sinner, saith the Lord, as I [desire] that he should turn from [his] evil way, and live?",
+      "highlights": [
+        {
+          "phrase": "Shall I at all desire the death of the sinner, saith the Lord, as I [desire] that he should turn from [his] evil way, and live?",
+          "type": "hebrews_9_trigger",
+          "preview": "THE MERCIFUL HEART OF GOD — `1 TIMOTHY 2:4` & `2 PETER 3:9` IN THE OLD TESTAMENT! (`vv. 23, 32` → `EZEKIEL 33:11; LUKE 15:7; 1 TIMOTHY 2:4; 2 PETER 3:9`)! → Anyone who slanders the Old Testament God as cruel or trigger-happy has NEVER read **Ezekiel 18:23 & 32**! Twice in one chapter YHWH bares His own Father-heart: **“Do I have ANY pleasure in the death of the wicked, and NOT rather that he should turn from his way and LIVE?! ... For I desire NOT the death of him that dies, saith the Lord!”** That exact heartbeat echoes straight through Jesus weeping over Jerusalem (`Luke 19:41`) into **`1 Timothy 2:4`** (*“who will have all men to be saved”*) and **`2 Peter 3:9`** (*“not willing that any should perish, but that all should come to repentance”*)!",
+          "hebrew": "הֶחָפֹץ אֶחְפֹּץ מוֹת רָשָׁע נְאֻם אֲדֹנָי יְהוִה הֲלוֹא בְּשׁוּבוֹ מִדְּרָכָיו וְחָיָה (“Have I any pleasure in the death of the wicked, declares the Lord GOD, and not rather that he should turn from his way and live?”)",
+          "lxx_greek": "μὴ θελήσει θελήσω τὸν θάνατον τοῦ ἀνόμου, λέγει κύριος, ὡς τὸ ἀποστρέψαι αὐτὸν ἐκ τῆς ὁδοῦ τῆς πονηρᾶς καὶ ζῆν αὐτόν; (“Shall I at all desire the death of the wicked, says the Lord, rather than that he should turn from his evil way and live?”)",
+          "nt_key": "Ezekiel 33:11; Luke 15:7; 19:41; 1 Timothy 2:4; 2 Peter 3:9",
+          "note": "Look at **v. 22’s** radical forgiveness promise too: when the sinner genuinely turns, **“NONE of his trespasses which he has committed shall be remembered!”** — foreshadowing New Covenant justification (`Jer 31:34; Heb 8:12`)!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ezek18_new_heart"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "But when the righteous man turns away from his righteousness, and commits iniquity, according to all the transgressions which the transgressor has wrought, none of his righteousness which he has wrought shall be at all remembered: in his trespass wherein he has trespassed, and in his sins wherein he has sinned, in them shall he die.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Yet ye have said, The way of the Lord is not straight. Hear now, all the house of Israel; will not my way be straight? Is your way straight?",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "When the righteous turns away from his righteousness and commits a trespass, and dies in the trespass which he has committed, he shall [even] die in it.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And when the wicked man turns away from his wickedness that he has committed, and shall do judgment and justice, he has kept his soul,",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "and has turned away from all his ungodliness which he has committed: he shall surely live, he shall not die.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Yet the house of Israel say, The way of the Lord is not right. Is not my way right, O house of Israel? is not your way wrong?",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "I will judge you, O house of Israel, saith the Lord, each one according to his way: be converted, and turn from all your ungodliness, and it shall not become to you the punishment of iniquity.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Cast away from yourselves all your ungodliness wherein ye have sinned against me; and make to yourselves a new heart and a new spirit: for why should ye die, O house of Israel?",
+      "highlights": [
+        {
+          "phrase": "Cast away from yourselves all your ungodliness wherein ye have sinned against me; and make to yourselves a new heart and a new spirit: for why should ye die, O house of Israel?",
+          "type": "hebrews_9_trigger",
+          "preview": "“HOW CAN I MAKE MYSELF A NEW HEART?!” — LAW EXPOSING HELPLESSNESS SO `EZEKIEL 36:26` CAN POUR OUT GRACE! (`v. 31` → `PSALM 51:10; EZEKIEL 11:19; 36:26–27; JOHN 3:3–7; TITUS 3:5`)! → Your v. 31 study note puts your finger on the single greatest theological turning point in the Book of Ezekiel: **“How can I make myself a new heart and a new spirit? Those things are only made by God the Father!”** YES!! That is the EXACT gospel tension Scripture deliberately builds! **Here in `Ezekiel 18:31`**, God issues the **Command** showing what human responsibility genuinely needs (*“Make to yourselves a new heart and a new spirit!”*); like a mirror, the Law proves no sinner can perform open-heart surgery on themselves (`Jer 13:23; Rom 3:20`)! So David prays **`Psalm 51:10`** (*“CREATE in me a clean heart, O God!”*), and then God Himself answers in **`Ezekiel 11:19` & `36:26–27`**: **`“A NEW HEART ALSO WILL I GIVE YOU, and a NEW SPIRIT WILL I PUT WITHIN YOU!”`** — what God commands in justice, He freely supplies in Christ by the Holy Spirit (`John 3:5–7; Titus 3:5`)!",
+          "hebrew": "וַעֲשׂוּ לָכֶם לֵב חָדָשׁ וְרוּחַ חֲדָשָׁה וְלָמָּה תָמֻתוּ בֵּית יִשְׂרָאֵל (“And get yourselves a new heart and a new spirit! Why will you die, O house of Israel?”)",
+          "lxx_greek": "καὶ ποιήσατε ἑαυτοῖς καρδίαν καινὴν καὶ πνεῦμα καινόν· καὶ ἵνα τί ἀποθνῄσκετε, οἶκος Ἰσραήλ; (“And make to yourselves a new heart and a new spirit: for why will you die, O house of Israel?”)",
+          "nt_key": "Psalm 51:10; Ezekiel 11:19; 36:26–27; John 3:3–7; Romans 3:20; 2 Corinthians 5:17; Titus 3:5",
+          "note": "Compare the EXACT same Torah-to-Gospel pair in Deuteronomy: **`Deuteronomy 10:16`** commands *“Circumcise your own heart!”*, and **`Deuteronomy 30:6`** promises *“The LORD thy God WILL circumcise thine heart!”* God drives us to despair of self-rescue so we run into His regenerating grace!",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ezek18_new_heart"
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "For I desire not the death of him that dies, saith the Lord.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Ezekiel 18 aligns closely between Hebrew MT and Brenton LXX, with one vivid Greek flourish in **v. 2**: Hebrew **`בֹּסֶר` (*sour grapes*)** becomes LXX **`ὄμφακα` (*unripe grapes*)**, while **vv. 23 & 32** lock down God’s compassionate heart (**`οὐ θέλω τὸν θάνατον τοῦ ἀποθνῄσκοντος`**, *“I desire not the death of him that dies”*) that resounds straight into **`1 Timothy 2:4` & `2 Peter 3:9`**!",
+  "exhibits": [
+    {
+      "id": "ezek18_new_heart",
+      "type": "table",
+      "title": "Ezekiel 18 — Personal Accountability & the Command That Drives Us to Grace",
+      "subtitle": "How Ezekiel 18:31’s impossible demand unlocks Ezekiel 36:26 and John 3’s New Birth.",
+      "verses": [
+        4,
+        23,
+        31,
+        32
+      ],
+      "columns": [
+        "Ezekiel 18 Truth",
+        "Human Responsibility / Law",
+        "New Covenant Fulfillment in Christ"
+      ],
+      "rows": [
+        [
+          "The Soul That Sins Dies (vv. 4, 20)",
+          "No hiding behind ancestors’ sour grapes",
+          "Rom 6:23 (Christ pays sin’s death penalty)"
+        ],
+        [
+          "God Desires Life, Not Death (vv. 23, 32)",
+          "Turn heartily from evil and live!",
+          "1 Tim 2:4; 2 Pet 3:9 (Patient Father-heart)"
+        ],
+        [
+          "“Make Yourself a New Heart!” (v. 31)",
+          "Exposes our inability to remake our own nature",
+          "Ezek 36:26 & John 3:5 (“I WILL give you a new heart!”)"
+        ]
+      ]
+    }
+  ]
+}

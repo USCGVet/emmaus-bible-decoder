@@ -1,0 +1,221 @@
+{
+  "book": "Ezekiel",
+  "chapter": 14,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Idols Inside the Heart (`vv. 1–11`), Noah, Daniel & Job — Three Living Witnesses of Personal Faith (`vv. 14, 20`), and God’s “Four Sore Judgments” (`v. 21` → `Rev 6:8` Four Horsemen!) — Confronting hypocritical elders who sit politely before the prophet while hiding idols inside their hearts, YHWH warns that borrowed religious pedigree cannot shield an unrepentant land — not even if **Noah, Daniel (Ezekiel’s own living contemporary in Babylon!), and Job** stood inside it — and unveils the exact **Four Sore Judgments (`sword, famine, wild beasts, pestilence`)** that John maps directly onto the **Four Horsemen of Revelation 6**!",
+  "anchors": [
+    "legal_covenant",
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And there came to me men of the people of Israel, of the elders, and sat before me.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Son of man, these men have conceived their devices in their hearts, and have set before their faces the punishment of their iniquities: shall I indeed answer them?",
+      "highlights": [
+        {
+          "phrase": "Son of man, these men have conceived their devices in their hearts, and have set before their faces the punishment of their iniquities: shall I indeed answer them?",
+          "type": "legal_covenant",
+          "preview": "IDOLS INSIDE THE HEART & JUDICIAL DELUSION (`vv. 3–9` ← `DEUTERONOMY 13:1–3; 1 KINGS 22:22; 2 THESSALONIANS 2:11`)! → Compare Hebrew MT and Brenton LXX here! MT exposes these elders as having **`“taken their idols (`גִּלּוּלֵיהֶם`) up into their HEART”`** — proving idolatry is NEVER merely bowing to stone statues, it is anything enthroned ahead of God inside the human heart (`Col 3:5`)! And look at **vv. 4 & 9’s** chilling judicial principle echoed in **`2 Thessalonians 2:11`**: when people cling to secret sin yet shop around for a prophet who will rubber-stamp their desires, God hands them over to the very delusion they craved — unless they repent (`v. 6`: **“Turn from your evil practices!”**)!",
+          "hebrew": "הָאֲנָשִׁים הָאֵלֶּה הֶעֱלוּ גִלּוּלֵיהֶם עַל־לִבָּם וּמִכְשׁוֹל עֲוֺנָם נָתְנוּ נֹכַח פְּנֵיהֶם (“These men have taken their idols into their hearts, and set the stumbling block of their iniquity before their faces”)",
+          "lxx_greek": "οἱ ἄνδρες οὗτοι ἔθεντο τὰ διανοήματα αὐτῶν ἐπὶ τὰς καρδίας αὐτῶν καὶ τὴν κόλασιν τῶν ἀδικιῶν αὐτῶν ἔθηκαν πρὸ προσώπου αὐτῶν (“These men have set their devices upon their hearts and placed the punishment of their iniquities before their face”)",
+          "nt_key": "Deuteronomy 13:1–3; 1 Kings 22:22; Romans 1:24; 2 Thessalonians 2:11; Colossians 3:5",
+          "note": "Notice **v. 11’s** loving goal behind every warning: God exposes false teachers and heart-idols **“so that the house of Israel may no more go astray from Me... so shall they be My people, and I will be their God!”**",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "ezek14_four_judgments"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Therefore speak to them, and thou shalt say to them, Thus saith the Lord; Any man of the house of Israel, who shall conceive his devices in his heart, and shall set the punishment of his iniquity before his face, and shall come to the prophet; I the Lord will answer him [according to the things] in which his mind is entangled,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "that he should turn aside the house of Israel, according to their hearts that are estranged from me in their thoughts.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Therefore say to the house of Israel, Thus saith the Lord God, Be converted, and turn from your [evil] practices, and from all your sins, and turn your faces back again.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For any man of the house of Israel, or of the strangers that sojourn in Israel, who shall separate himself from me, and conceive his imaginations in his heart, and set before his face the punishment of his iniquity, and come to the prophet to enquire of him concerning me; I the Lord will answer him, [according to the things] wherein he is entangled.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And I will set my face against that man, and will make him desolate and ruined, and will cut him off from the midst of my people; and ye shall know that I am the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And if a prophet should cause to err and should speak, I the Lord have caused that prophet to err, and will stretch out my hand upon him, and will utterly destroy him from the midst of my people Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they shall bear their iniquity according to the trespass of him that asks; and it shall be in like manner to the prophet according to the trespass:",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "that the house of Israel may no more go astray from me, and that they may no more defile themselves with any of their transgressions: so shall they be my people, and I will be their God, saith the Lord.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "so shall they be my people, and I will be their God, saith the Lord.",
+          "greek": "καὶ ἔσονταί μοι εἰς λαόν, καὶ ἐγὼ ἔσομαι αὐτοῖς εἰς θεόν, λέγει κύριος",
+          "tag": "Covenant Goal Unbroken",
+          "tip": "Even in a stern chapter of warning, YHWH never abandons His covenant oath (Exod 6:7; Jer 31:33; Rev 21:3) — purging heart-idols restores pure relationship!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And the word of the Lord came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Son of man, if a land shall sin against me by committing a trespass, then will I stretch out my hand upon it, and will break its staff of bread, and will send forth famine upon it, and cut off from it man and beast.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And though these three men should be in the midst of it, Noe, and Daniel, and Job, they [alone] should be delivered by their righteousness, saith the Lord.",
+      "highlights": [
+        {
+          "phrase": "And though these three men should be in the midst of it, Noe, and Daniel, and Job, they [alone] should be delivered by their righteousness, saith the Lord.",
+          "type": "legal_covenant",
+          "preview": "NOAH, DANIEL & JOB — PERSONAL RIGHTEOUSNESS, PRE-WRATH RESCUE & HISTORICITY OF DANIEL (`vv. 14, 16, 18, 20` ← `GENESIS 6:8; 18:23–32; JOB 1:1; DANIEL 1:8; 2 PETER 2:5–9`)! → Pause and take in TWO gigantic truths here! First, **NO borrowed righteousness**: in `Genesis 18`, ten righteous people could have spared Sodom, yet Judah’s cup of sin has grown so full that even **Noah, Daniel, and Job** standing together could rescue ONLY their own lives — foreshadowing **2 Peter 2:5–9’s** pre-wrath rescue of faithful Noah and Lot out of a doomed society! Second, **HISTORICAL BOMBSHELL**: Ezekiel speaks in **~591 BC** (`Babylon`) and treats **Daniel** (carried to Babylon in 605 BC and already famous for wisdom in Nebuchadnezzar’s court, `Ezek 28:3`!) as a towering historical figure alongside Noah and Job — smashing modern skeptic claims that the Book of Daniel is a 2nd-century BC forgery!",
+          "hebrew": "וְהָיוּ שְׁלֹשֶׁת הָאֲנָשִׁים הָאֵלֶּה בְּתוֹכָהּ נֹחַ דָּנִיאֵל וְאִיּוֹב הֵמָּה בְצִדְקָתָם יְנַצְּלוּ נַפְשָׁם (“Even if these three men, Noah, Daniel, and Job, were in it, they would deliver but their own lives by their righteousness”)",
+          "lxx_greek": "καὶ ἐὰν ὦσιν οἱ τρεῖς ἄνδρες οὗτοι ἐν μέσῳ αὐτῆς, Νῶε καὶ Δανιὴλ καὶ Ἰώβ, αὐτοὶ ἐν τῇ δικαιοσύνῃ αὐτῶν σωθήσονται (“And though these three men should be in the midst of it, Noah, and Daniel, and Job, they alone should be delivered by their righteousness”)",
+          "nt_key": "Genesis 6:8–9; 18:23–32; Job 1:1; Daniel 1:8; Ezekiel 28:3; 2 Peter 2:5–9",
+          "note": "Notice why God chose **Noah, Daniel, and Job** as a triad: all three stayed spotless in **pagan Gentile environments** (pre-Flood world, Babylonian palace, Land of Uz), AND all three saw their loved ones or worlds pass through catastrophe while trusting God!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "ezek14_four_judgments"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "If again I bring evil beasts upon the land, and take vengeance upon it, and it be ruined, and there be no one to pass through for fear of the wild beasts:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and [if] these three men should be in the midst of it, [as] I live, saith the Lord, neither sons nor daughters shall be saved, but these only shall be saved, and the land shall be destroyed.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Or again if I bring a sword upon that land, and say, Let the sword go through the land; and I cut off from them man and beast:",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "though these three men were in the midst of it, as I live, saith the Lord, they shall not deliver sons or daughters, but they only shall be saved themselves.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Or [if] again I send pestilence upon that land, and pour out my wrath upon it in blood, to destroy from off it man and beast:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "and should Noe, and Daniel, and Job, be in the midst of it, [as] I live, saith the Lord, there shall be left [them] neither sons nor daughters; [only] they by their righteousness shall deliver their souls.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Thus saith the Lord, And if I even send upon Jerusalem my four sore judgments, sword, and famine, and evil beasts, and pestilence, to destroy from out of it man and beast;",
+      "highlights": [
+        {
+          "phrase": "Thus saith the Lord, And if I even send upon Jerusalem my four sore judgments, sword, and famine, and evil beasts, and pestilence, to destroy from out of it man and beast;",
+          "type": "lxx_bridge",
+          "preview": "GOD’S “FOUR SORE JUDGMENTS” — DIRECT BLUEPRINT OF `REVELATION 6`’S FOUR HORSEMEN! (`v. 21` ← `LEVITICUS 26:21–26; JEREMIAH 15:2–3; REVELATION 6:1–8`)! → Your v. 21 study note locks this straight into **`Revelation 6`’s Four Horsemen (White, Red, Black, Pale)**! Look at the exact fourfold Greek match in **LXX Ezekiel 14:21** vs. **`Revelation 6:8`**: **(1) Sword (`ῥομφαία`), (2) Famine (`λιμός`), (3) Evil Wild Beasts (`θηρία πονηρά`), and (4) Death/Pestilence (`θάνατος` — LXX’s exact rendering of Hebrew `דֶּבֶר`!)**! John literally pulls Ezekiel’s four Jerusalem siege judgments onto the global End-Time stage under the first Four Seals — yet notice **v. 22’s** silver thread of mercy even here: **“yet, behold, there shall be men left in it, the escaped thereof!”**",
+          "hebrew": "אַרְבַּעַת שְׁפָטַי הָרָעִים חֶרֶב וְרָעָב וְחַיָּה רָעָה וְדֶבֶר (“My four disastrous acts of judgment—sword, famine, wild beasts, and pestilence”)",
+          "lxx_greek": "τὰς τέσσαρας ἐκδικήσεις μου τὰς πονηράς, ῥομφαίαν καὶ λιμὸν καὶ θηρία πονηρὰ καὶ θάνατον (“My four sore judgments, sword, and famine, and evil beasts, and death [pestilence]”)",
+          "nt_key": "Leviticus 26:21–26; Jeremiah 15:2–3; Ezekiel 5:17; Revelation 6:1–8",
+          "note": "Track the exact progression of **Revelation 6:8**: *“power was given unto them over the fourth part of the earth, to kill with **sword**, and with **hunger**, and with **death [pestilence]**, and with the **beasts of the earth**”* — all four straight from LXX `Ezekiel 14:21`!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "ezek14_four_judgments"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "yet, behold, [there shall be] men left in it, the escaped thereof, who [shall] lead forth of it sons and daughters: behold, they [shall] go forth to you, and ye shall see their ways and their thoughts: and ye shall mourn over the evils which I have brought upon Jerusalem, [even] all the evils which I have brought upon it.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "yet, behold, [there shall be] men left in it, the escaped thereof,",
+          "greek": "καὶ ἰδοὺ ὑπολελειμμένοι ἐν αὐτῇ ἀνασῳζόμενοι αὐτῆς",
+          "tag": "Vindicating Remnant",
+          "tip": "When the hardened survivors arrive in Babylon (vv. 22–23), their unrepentant attitude vindicates God’s justice before the exiles — proving YHWH never judged Jerusalem 'without cause'!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And they shall comfort you, because ye shall see their ways and their thoughts: and ye shall know that I have not done in vain all that I have done in it, saith the Lord.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Ezekiel 14 delivers **TWO standout textual & historical spotlights**: (1) **vv. 14 & 20** honor **Daniel** right alongside ancient **Noah** and **Job** as a living paragon of righteousness in `~591 BC` — refuting critical attempts to late-date the Book of Daniel to the 2nd century BC! And (2) **v. 21 (`ῥομφαίαν καὶ λιμὸν καὶ θηρία πονηρὰ καὶ θάνατον`)** renders Hebrew **`דֶּבֶר` (*pestilence*)** as **`θάνατον` (*Death*)** — supplying the EXACT fourfold Greek quartet of **`Revelation 6:8`**!",
+  "exhibits": [
+    {
+      "id": "ezek14_four_judgments",
+      "type": "table",
+      "title": "Ezekiel 14 — Heart Idols, Noah-Daniel-Job & Revelation 6’s Four Horsemen",
+      "subtitle": "How Ezekiel’s four sore judgments and righteous triad unlock 2 Peter 2 and Revelation 6:8.",
+      "verses": [
+        3,
+        14,
+        21,
+        22
+      ],
+      "columns": [
+        "Ezekiel 14 Anchor",
+        "MT / LXX Witness",
+        "Canonical Fulfillment"
+      ],
+      "rows": [
+        [
+          "Idols in the Heart (vv. 3–9)",
+          "MT: idols in heart · LXX: heart-devices",
+          "2 Thess 2:11; Col 3:5 (heart-idolatry brings delusion)"
+        ],
+        [
+          "Noah, Daniel & Job (vv. 14, 20)",
+          "Historical living Daniel in ~591 BC",
+          "Personal faith rescues the righteous (2 Pet 2:5–9)"
+        ],
+        [
+          "Four Sore Judgments (v. 21)",
+          "LXX: sword, famine, wild beasts, Death",
+          "Verbatim Greek quartet of Revelation 6:8’s Four Horsemen!"
+        ]
+      ]
+    }
+  ]
+}
