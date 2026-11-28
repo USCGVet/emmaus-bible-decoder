@@ -1,0 +1,346 @@
+{
+  "book": "Acts",
+  "chapter": 27,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Sailing Past the Yom Kippur Fast (`vv. 1–12` ← `Lev 16:29`), Caught in the `Euroclydon` Hurricane Gale (`vv. 13–20`), **Midnight Angelic Assurance: “Whose I Am, and Whom I Serve — God Hath Given Thee ALL 276 Souls!” (`vv. 21–26` ← `Jonah 1` Contrast!)**, Sounding 20 → 15 Fathoms & Four Stern Anchors (`vv. 27–30`), **Divine Sovereignty Meets Human Responsibility: “Except These Abide in the Ship, Ye Cannot Be Saved” (`vv. 31–32`)**, Breaking Bread in the Storm (`vv. 33–38`), and Running Aground Where Two Seas Meet — ALL 276 Escaping Safe to Land (`vv. 39–44`) — Acts 27 is the most accurate seamanship log in all ancient literature (verified by nautical experts down to drift speed, soundings, and Malta’s St. Paul’s Bay!), portraying a chained apostle taking calm spiritual command of a doomed ship because he trusts God’s promise!",
+  "anchors": [
+    "typology_clock",
+    "legal_covenant",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when it was determined that we should sail into Italy, they delivered Paul and certain other prisoners unto one named Julius, a centurion of Augustus’ band.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And entering into a ship of Adramyttium, we launched, meaning to sail by the coasts of Asia; one Aristarchus, a Macedonian of Thessalonica, being with us.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the next day we touched at Sidon. And Julius courteously entreated Paul, and gave him liberty to go unto his friends to refresh himself.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And when we had launched from thence, we sailed under Cyprus, because the winds were contrary.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And when we had sailed over the sea of Cilicia and Pamphylia, we came to Myra, a city of Lycia.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And there the centurion found a ship of Alexandria sailing into Italy; and he put us therein.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And when we had sailed slowly many days, and scarce were come over against Cnidus, the wind not suffering us, we sailed under Crete, over against Salmone;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And, hardly passing it, came unto a place which is called The fair havens; nigh whereunto was the city of Lasea.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Now when much time was spent, and when sailing was now dangerous, because the fast was now already past, Paul admonished them,",
+      "highlights": [
+        {
+          "phrase": "because the fast was now already past, Paul admonished them,",
+          "type": "typology_clock",
+          "preview": "PAST YOM KIPPUR — DANGEROUS AUTUMN MEDITERRANEAN SEAMANSHIP (`vv. 6–13` ← `LEVITICUS 16:29; 23:27`)! → Notice how effortlessly Luke dates this Alexandria grain-freighter voyage by **Israel’s Torah calendar**: **`“the FAST (`τὴν νηστείαν`)”`** is the unmistakable Jewish title for **Yom Kippur — the Day of Atonement (`Lev 16:29; 23:27` — 10th of Tishri, falling on October 5 in AD 59!)**. Roman military historian **Vegetius (`De Re Militari 4.39`)** confirms ancient Mediterranean shipping became perilous after **September 14** and closed completely by **November 11**! Paul was no naive landlubber — by AD 59 he had ALREADY survived **three shipwrecks and a night and a day adrift in the open sea (`2 Cor 11:25`)**! Yet the centurion overruled God’s veteran traveler for the shipowner’s profit margin (`v. 11`) — and the soft south breeze (`v. 13`) lured them straight into a lethal gale!",
+          "hebrew": "תְּעַנּוּ אֶת־נַפְשֹׁתֵיכֶם [Lev 16:29] (“you shall afflict yourselves [fast — Yom Kippur]”)",
+          "lxx_greek": "διὰ τὸ καὶ τὴν νηστείαν ἤδη παρεληλυθέναι (“because the Fast [Day of Atonement] had already gone by”)",
+          "nt_key": "Leviticus 16:29; 23:27; Psalm 107:23–30; 2 Corinthians 11:25",
+          "note": "Notice the timeless warning in **`v. 13`**: **`“when the south wind blew softly, supposing they had obtained their purpose...”`** — easy initial circumstances NEVER prove a decision was wise or aligned with God’s warning!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "acts27_shipwreck_log"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And said unto them, Sirs, I perceive that this voyage will be with hurt and much damage, not only of the lading and ship, but also of our lives.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Nevertheless the centurion believed the master and the owner of the ship, more than those things which were spoken by Paul.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And because the haven was not commodious to winter in, the more part advised to depart thence also, if by any means they might attain to Phenice, and there to winter; which is an haven of Crete, and lieth toward the south west and north west.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And when the south wind blew softly, supposing that they had obtained their purpose, loosing thence, they sailed close by Crete.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But not long after there arose against it a tempestuous wind, called Euroclydon.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "there arose against it a tempestuous wind, called Euroclydon.",
+          "greek": "ἔβαλεν κατ’ αὐτῆς ἄνεμος τυφωνικὸς ὁ καλούμενος Εὐρακύλων",
+          "tag": "“Typhonic” Northeaster (`Gregale` Gale!)",
+          "tip": "Greek **`τυφωνικός`** gives us **`typhoon`** — and **`Εὐρακύλων` (`Euraquilo` / KJV `Euroclydon`)** is a classic sailor’s Latin-Greek hybrid (`Eurus` east + `Aquilo` north = fierce **East-Northeaster** gale still feared off Crete and Malta as the *Gregale*!)!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And when the ship was caught, and could not bear up into the wind, we let her drive.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And running under a certain island which is called Clauda, we had much work to come by the boat:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Which when they had taken up, they used helps, undergirding the ship; and, fearing lest they should fall into the quicksands, strake sail, and so were driven.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And we being exceedingly tossed with a tempest, the next day they lightened the ship;",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the third day we cast out with our own hands the tackling of the ship.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And when neither sun nor stars in many days appeared, and no small tempest lay on us, all hope that we should be saved was then taken away.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "But after long abstinence Paul stood forth in the midst of them, and said, Sirs, ye should have hearkened unto me, and not have loosed from Crete, and to have gained this harm and loss.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And now I exhort you to be of good cheer: for there shall be no loss of any man’s life among you, but of the ship.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For there stood by me this night the angel of God, whose I am, and whom I serve,",
+      "highlights": [
+        {
+          "phrase": "For there stood by me this night the angel of God, whose I am, and whom I serve,",
+          "type": "legal_covenant",
+          "preview": "“WHOSE I AM, AND WHOM I SERVE” — THE CHAINED PRISONER TAKES COMMAND OF THE SHIP (`vv. 20–26` ← `GENESIS 18:26; JONAH 1:4–16; ACTS 23:11; 1 CORINTHIANS 6:19–20`)! → For fourteen pitch-black days under zero sun or stars (`v. 20`), seasoned Alexandrian mariners watch every scrap of hope vanish. Then out steps a **chained Jewish prisoner** with the calmest anchor on earth: **`“God, WHOSE I AM (`οὗ εἰμί` — ownership!) and WHOM I SERVE (`ᾧ καὶ λατρεύω` — priestly worship!),”`** sent His angel to lock in **`Acts 23:11`** (`“thou MUST stand before Caesar”`) — AND added a breathtaking bonus of grace (`v. 24`): **`“lo, God hath GRANTED (`κεχάρισται`) thee ALL THEM THAT SAIL WITH THEE!”`** Contrast **Jonah 1** (one runaway prophet endangering every pagan sailor!) with **Acts 27** (one faithful witness bringing **275 unbelieving souls** safely through the hurricane for his sake, `v. 37`)! And hear Paul’s crisp definition of saving faith in **`v. 25`**: **`“I believe God, that it shall be even as it was told me!”`**",
+          "hebrew": "וַיֹּצִיאֵם מִמְּצוּקוֹתֵיהֶם [Ps 107:28] (“And He brought them out of their distresses”)",
+          "lxx_greek": "παρέστη γάρ μοι ταύτῃ τῇ νυκτὶ τοῦ θεοῦ, οὗ εἰμί, ᾧ καὶ λατρεύω, ἄγγελος ... πιστεύω γὰρ τῷ θεῷ ὅτι οὕτως ἔσται καθ’ ὃν τρόπον λελάληταί μοι (“For this very night there stood before me an angel of the God to whom I belong and whom I worship ... for I have faith in God that it will be exactly as I have been told”)",
+          "nt_key": "Genesis 18:26; Psalm 107:23–30; Jonah 1:4–16; Acts 23:11; 1 Corinthians 6:19–20",
+          "note": "Notice **James Smith’s classic maritime verification (`The Voyage and Shipwreck of St. Paul`, 1848)**: calculating the exact drift rate (`~1.5 knots` WNW under a storm-drogue from `Cauda/Clauda` across the `Adria` sea) lands a Roman grain ship at **Malta’s St. Paul’s Bay** in **EXACTLY 13 days and 12 hours — Luke’s `fourteenth night` (`v. 27`)**!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "acts27_shipwreck_log"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "Saying, Fear not, Paul; thou must be brought before Caesar: and, lo, God hath given thee all them that sail with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Wherefore, sirs, be of good cheer: for I believe God, that it shall be even as it was told me.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Howbeit we must be cast upon a certain island.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "But when the fourteenth night was come, as we were driven up and down in Adria, about midnight the shipmen deemed that they drew near to some country;",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And sounded, and found it twenty fathoms: and when they had gone a little further, they sounded again, and found it fifteen fathoms.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And sounded, and found it twenty fathoms: and when they had gone a little further, they sounded again, and found it fifteen fathoms.",
+          "greek": "καὶ βολίσαντες εὗρον ὀργυιὰς εἴκοσι, βραχὺ δὲ διαστήσαντες καὶ πάλιν βολίσαντες εὗρον ὀργυιὰς δεκαπέντε",
+          "tag": "Exact Real-World Malta Bathymetry (`20 → 15` Fathoms!)",
+          "tip": "Royal Navy hydrographic charts of **St. Paul’s Bay, Malta** verify the exact shoaling depth curve approaching Koura Point from the East-Northeast: **20 fathoms (`120 ft`) dropping swiftly to 15 fathoms (`90 ft`)** right over clay holding-ground ideal for four stern anchors (`v. 29`)!"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "Then fearing lest we should have fallen upon rocks, they cast four anchors out of the stern, and wished for the day.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And as the shipmen were about to flee out of the ship, when they had let down the boat into the sea, under colour as though they would have cast anchors out of the foreship,",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Paul said to the centurion and to the soldiers, Except these abide in the ship, ye cannot be saved.",
+      "highlights": [
+        {
+          "phrase": "Paul said to the centurion and to the soldiers, Except these abide in the ship, ye cannot be saved.",
+          "type": "legal_covenant",
+          "preview": "DIVINE SOVEREIGNTY MEETS HUMAN RESPONSIBILITY — CUTTING AWAY THE ESCAPE SKIFF (`vv. 29–32` ← `PHILIPPIANS 2:12–13; ACTS 27:22, 24`)! → Few verses in all of Scripture harmonize **God’s sovereign decree** and **real human responsibility** as cleanly as **`Acts 27:24` paired with `Acts 27:31`**! Seven verses earlier, God unconditionally guaranteed: **`“there shall be NO loss of any man’s life among you”` (`v. 22, 24`)**. Yet when selfish sailors secretly lower the ship’s lifeboat (`σκάφην`) to abandon the passengers at midnight (`v. 30`), Paul does NOT shrug and say *“Whatever will be, will be!”* Instead he warns the soldiers straight: **`“EXCEPT THESE ABIDE IN THE SHIP, YE CANNOT BE SAVED!”`** (`v. 31`). God sovereignly ordains NOT ONLY the **end** (all 276 survive!), but ALSO the **human means** (cutting the skiff ropes, `v. 32`, eating bread for strength, `v. 34`, and swimming on planks, `v. 44`)!",
+          "hebrew": "אִם־יְהוָה לֹא־יִשְׁמָר־עִיר שָׁוְא שָׁקַד שׁוֹמֵר [Ps 127:1] (“Unless YHWH watches over the city, the watchman stays awake in vain”)",
+          "lxx_greek": "Ἐὰν μὴ οὗτοι μείνωσιν ἐν τῷ πλοίῳ, ὑμεῖς σωθῆναι οὐ δύνασθε (“Unless these men stay in the ship, you cannot be saved”)",
+          "nt_key": "Psalm 127:1; Nehemiah 4:9; Acts 27:22–24; Philippians 2:12–13",
+          "note": "Notice also **`v. 34–35`**: echoing Jesus’s exact promise (`Luke 21:18`: *“not an hair of your head shall perish”*) and Last Supper verbs (`took bread, gave thanks [εὐχαρίστησεν], broke it, began to eat`), Paul turns a terrified, storm-drenched deck into a calm table of gratitude before **all 276 souls**!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "acts27_shipwreck_log"
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "Then the soldiers cut off the ropes of the boat, and let her fall off.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And while the day was coming on, Paul besought them all to take meat, saying, This day is the fourteenth day that ye have tarried and continued fasting, having taken nothing.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Wherefore I pray you to take some meat: for this is for your health: for there shall not an hair fall from the head of any of you.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And when he had thus spoken, he took bread, and gave thanks to God in presence of them all: and when he had broken it, he began to eat.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Then were they all of good cheer, and they also took some meat.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And we were in all in the ship two hundred threescore and sixteen souls.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And when they had eaten enough, they lightened the ship, and cast out the wheat into the sea.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And when it was day, they knew not the land: but they discovered a certain creek with a shore, into the which they were minded, if it were possible, to thrust in the ship.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And when they had taken up the anchors, they committed themselves unto the sea, and loosed the rudder bands, and hoised up the mainsail to the wind, and made toward shore.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And falling into a place where two seas met, they ran the ship aground; and the forepart stuck fast, and remained unmoveable, but the hinder part was broken with the violence of the waves.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And the soldiers’ counsel was to kill the prisoners, lest any of them should swim out, and escape.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "But the centurion, willing to save Paul, kept them from their purpose; and commanded that they which could swim should cast themselves first into the sea, and get to land:",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And the rest, some on boards, and some on broken pieces of the ship. And so it came to pass, that they escaped all safe to land.",
+      "highlights": [
+        {
+          "phrase": "And so it came to pass, that they escaped all safe to land.",
+          "type": "typology_clock",
+          "preview": "ON BOARDS AND BROKEN PIECES — EVERY SINGLE ONE OF THE 276 REACHING SHORE (`vv. 39–44` ← `PSALM 107:28–30; ISAIAH 43:2; 2 CORINTHIANS 4:8–9`)! → Even when Roman soldiers draw swords to execute every prisoner rather than risk an escape (`v. 42`), **Centurion Julius** steps in specifically **`“willing to save Paul”` (`v. 43`)** — sparing every condemned prisoner’s life alongside Paul’s! The ship shatters on the clay-and-sand shoal where two currents meet (`v. 41` — exact geography of Malta’s Salmonetta channel!). Some swim strongly (`v. 43`), and the weak cling for dear life **`“on boards, and on broken pieces of the ship”`** (`v. 44`) — yet **NOT ONE SINGLE SOUL OUT OF 276 (`v. 37`) PERISHES!** Whether you cross life’s hurricane as a strong swimmer or clinging to a splintered plank of grace, **every soul kept by God’s Word arrives ALL SAFE ON SHORE!**",
+          "hebrew": "כִּי־תַעֲבֹר בַּמַּיִם אִתְּךָ־אָנִי [Isa 43:2] (“When you pass through the waters, I will be with you”)",
+          "lxx_greek": "καὶ οὕτως ἐγένετο πάντας διασωθῆναι ἐπὶ τὴν γῆν (“And so it was that ALL were brought safely to land!”)",
+          "nt_key": "Psalm 107:28–30; Isaiah 43:2; Luke 21:18; 2 Corinthians 4:8–9",
+          "note": "Notice the exact **eyewitness precision** of **`v. 37`**: **`276 souls`** — an ancient Alexandrian imperial wheat freighter (`180 ft × 45 ft`, like the famous *Isis* described by Lucian) routinely carried 200–600 passengers plus hundreds of tons of Egyptian grain (`v. 38`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "acts27_shipwreck_log"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Acts 27 reads like an **authentic first-century Coast Guard deck log** recorded by eyewitness Luke (`“WE”` throughout!) — packed with **14 exact ancient Greek nautical technical terms** (`frapping/undergirding cables`, `sea-anchor / drogue`, `20→15 fathom lead-line soundings`, `four stern anchors`, `rudder-paddle lashings`, `foresail/artemon`) AND a rich biblical contrast with **`Jonah 1`**: Jonah’s disobedience nearly sank a pagan ship, while Paul’s obedience brings **God’s saving mercy onto all 276 pagan sailors, soldiers, and prisoners aboard**!",
+  "exhibits": [
+    {
+      "id": "acts27_shipwreck_log",
+      "type": "table",
+      "title": "Acts 27 — Luke’s Verified Nautical Log & Sovereign Grace in the Storm",
+      "subtitle": "How pinpoint seamanship, Yom Kippur timing, and God’s promise carry all 276 souls safely through the Euroclydon.",
+      "verses": [
+        9,
+        14,
+        23,
+        28,
+        31,
+        44
+      ],
+      "columns": [
+        "Acts 27 Entry",
+        "Nautical / Biblical Verification",
+        "Spiritual Anchor"
+      ],
+      "rows": [
+        [
+          "Past “the Fast” (v. 9)",
+          "**Yom Kippur** (`Lev 16:29`, Oct 5 AD 59); Vegetius sailing closure",
+          "Profit and a soft south breeze (`v. 13`) never overrule God’s wise warning"
+        ],
+        [
+          "Euroclydon & 20→15 Fathoms (vv. 14–29)",
+          "Typhonic ENE gale; 14-day drift matching Malta’s exact St. Paul’s Bay charts",
+          "World-class eyewitness accuracy proving Luke literally sailed that storm!"
+        ],
+        [
+          "Whose I Am & Whom I Serve (vv. 23–25)",
+          "Contrast with `Jonah 1`; `Acts 23:11` Rome promise",
+          "One faithful prisoner becomes God’s instrument saving 275 unbelievers"
+        ],
+        [
+          "Abide in Ship → All 276 Safe (vv. 31, 44)",
+          "`Phil 2:12–13`; `Isa 43:2`; `Luke 21:18`",
+          "God’s sovereignty works THROUGH faithful action — even clinging to broken planks!"
+        ]
+      ]
+    }
+  ]
+}

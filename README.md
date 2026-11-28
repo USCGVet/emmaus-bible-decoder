@@ -16,10 +16,10 @@ A zero-dependency, text-driven Bible study reader and lexical decoder comparing 
 ---
 
 ## Current Codex Footprint
-- **544 Decoded Chapters** (**303 OT** in Brenton LXX · **241 NT** in KJV — **45.7% of the Full Canon · `44 / 66` Complete Books [`66.7%` — Two-Thirds of All Books!] · `92.7%` of Entire NT · ALL 17 OT Prophets, ALL 21 NT Epistles, Revelation & ALL FOUR GOSPELS Complete!**)
-- **2,180 High-Signal Highlights** (**4,360** translated MT/LXX/GNT language boxes)
-- **1,179 Inline LXX / GNT Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
-- **1,958 Integrated Study Notes** (`1,722` / `87.9%` inside decoded chapters — **100% of All 4+-Note Chapters + ALL 17 OT Prophets + ALL 21 NT Epistles + Revelation + ALL Four Gospels!**) & **4-Color Personal Highlights** across the full 66-book canon
+- **563 Decoded Chapters** (**303 OT** in Brenton LXX · **260 NT** in KJV — **47.3% of the Full Canon · `45 / 66` Complete Books [`68.2%` of All Books!] · `100.0%` OF THE ENTIRE NEW TESTAMENT (`260 / 260` · ALL 27 NT BOOKS) + ALL 17 OT PROPHETS COMPLETE!**)
+- **2,251 High-Signal Highlights** (**4,502** translated MT/LXX/GNT language boxes)
+- **1,217 Inline LXX / GNT Hover Glosses** (`LXX ⇄ MT` deltas, Greek nuances, NT links)
+- **1,958 Integrated Study Notes** (`1,741` / `88.9%` inside decoded chapters — **100% of Entire New Testament + 100% of All 17 OT Prophets + 100% of All 4+-Note Chapters!**) & **4-Color Personal Highlights** across the full 66-book canon
 - **Two Curated Reading Themes:** **Vigil** (dark candlelight) & **Parchment** (daylight manuscript)
 
 ---
