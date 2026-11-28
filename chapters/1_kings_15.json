@@ -1,0 +1,238 @@
+{
+  "book": "1 Kings",
+  "chapter": 15,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Tracking the parallel timelines of divided Judah and Israel side by side, 1 Kings 15 contrasts God’s enduring covenant grace in Jerusalem with bloody dynastic chaos up north. Though Abijam walks in Rehoboam’s sins, YHWH preserves David’s ‘lamp/remnant’ for David’s sake—and raises up faithful reformer King Asa, who cleanses shrine prostitution and even deposes his own idolatrous Queen Mother Maacah (though stumbling in old age by bribing pagan Damascus with Temple gold!). Meanwhile in the north, Baasha assassinates Jeroboam’s son Nadab and wipes out Jeroboam’s entire house, fulfilling Ahijah’s prophecy to the letter.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in the eighteenth year of the reign of Jeroboam son of Nabat, Abiu son of Roboam reigns over Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he reigned three years over Jerusalem: and his mother's name [was] Maacha, daughter of Abessalom.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he walked in the sins of his father which he wrought in his presence, and his heart was not perfect with the Lord his God, as [was] the heart of his father [David].",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Howbeit for David's sake the Lord gave him a remnant, that he might establish his children after him, and might establish Jerusalem.",
+      "highlights": [
+        {
+          "phrase": "for David's sake the Lord gave him a remnant, that he might establish his children after him, and might establish Jerusalem",
+          "tag": "DAVID’S UNQUENCHABLE LAMP · COVENANT GRACE",
+          "confidence": "locked",
+          "hebrew": "כִּי לְמַעַן דָּוִד נָתַן יְהוָה אֱלֹהָיו לוֹ נִיר בִּירוּשָׁלִַם לְהָקִים אֶת־בְּנוֹ אַחֲרָיו — ki lema‘an David natan YHWH Elohav lo nir bi-Yerushalayim le-haqim et-beno acharav (“Nevertheless for David’s sake YHWH his God gave him a LAMP [nir] in Jerusalem, raising up his son after him”)",
+          "lxx_greek": "ὅτι διὰ Δαυὶδ ἔδωκεν αὐτῷ Κύριος κατάλειμμα, ἵνα στήσῃ τὰ τέκνα αὐτοῦ μετ’ αὐτόν, καὶ στήσῃ τὴν Ἰερουσαλήμ — hoti dia Dauid edōken autō Kyrios kataleimma, hina stēsē ta tekna autou met’ auton, kai stēsē tēn Ierousalēm (“howbeit for David’s sake the Lord gave him a remnant, that He might establish his children after him and establish Jerusalem”)",
+          "nt_anchor": "2 Sam 7:15–16; 2 Sam 21:17; 2 Kgs 8:19; Rom 11:5",
+          "plain_english": "Look at the stunning stability difference between South and North across 1–2 Kings: in 209 years the Northern Kingdom went through NINE bloody dynasties by coup and regicide, whereas Southern Judah had ONE unbroken dynasty—the House of David—for 345+ years! Why? Not because Judah’s kings were always godly (Abijam certainly wasn’t!), but because YHWH kept His unbreakable Lamp (‘nir’ — LXX ‘kataleimma,’ ‘REMNANT,’ Paul’s exact Greek word in Rom 11:5!) burning for David’s sake until the true Light of the World arrived!"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Forasmuch as David did that which was right in the sight of the Lord: he turned not from any thing that he commanded him all the days of his life.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "David did that which was right in the sight of the Lord",
+          "note": "Famous MT ⇄ LXX delta: Standard Hebrew MT adds the brutally honest parenthetical exception ‘save only in the matter of Uriah the Hittite,’ whereas Codex Vaticanus LXX omits that phrase—while BOTH confirm David never once broke covenant into idolatry!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the rest of the history of Abiu, and all that he did, behold, are not these written in the book of the chronicles of the kings of Juda? And there was war between Abiu and Jeroboam.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Abiu slept with his fathers in the twenty-fourth year of Jeroboam; and he is buried with his fathers in the city of David: and Asa his son reigns in his stead.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "In the four and twentieth year of Jeroboam king of Israel, Asa begins to reign over Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And he reigned forty-one years in Jerusalem: and his mother's name [was] Ana, daughter of Abessalom.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And Asa did that which was right in the sight of the Lord, as David his father.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And he removed the sodomites out of the land, and abolished all the practices which his fathers had kept up.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And he removed Ana his mother from being queen, forasmuch as she gathered a meeting in her grove: and Asa cut down her retreats, and burnt them with fire in the brook of Kedron.",
+      "highlights": [
+        {
+          "phrase": "removed Ana his mother from being queen, forasmuch as she gathered a meeting in her grove",
+          "tag": "LOVING GOD ABOVE FAMILY (MATT 10:37)",
+          "confidence": "locked",
+          "hebrew": "וְגַם אֶת־מַעֲכָה אִמּוֹ וַיְסִרֶהָ מִגְּבִירָה אֲשֶׁר־עָשְׂתָה מִפְלֶצֶת לָאֲשֵׁרָה — ve-gam et-Ma‘akhah immo vaysireha miggevirah asher-‘asetah mifletset la-Asherah (“He also removed Maacah his mother/grandmother from being Queen Mother [gebirah], because she had made an abominable image for Asherah”)",
+          "lxx_greek": "καὶ τὴν Ἀνὰ τὴν μητέρα αὐτοῦ μετέστησε τοῦ μὴ εἶναι ἡγουμένην, καθὼς ἐποίησε σύνοδον ἐν τῷ ἄλσει αὐτῆς — kai tēn Ana tēn mētera autou metestēse tou mē einai hēgoumenēn, kathōs epoiēse synodon en tō alsei autēs (“and he removed Ana [Maacah] his mother from being queen-leader, because she held an assembly in her grove”)",
+          "nt_anchor": "Deut 13:6–9; Matt 10:37; 2 Chr 15:16",
+          "plain_english": "What extraordinary moral courage! Remember the massive prestige of the Queen Mother (Gebirah, 1 Kgs 2:19) in Judah’s court—and Maacah was Absalom’s own daughter (v. 2), Asa’s powerful grandmother who had dominated Jerusalem’s palace across two reigns! Yet faithful Asa obeyed Deuteronomy 13:6–9 above family politics, stripped her of office, smashed her obscene Asherah totem, and burned it to ashes in the Kidron Valley—foreshadowing Jesus’s uncompromising call: ‘He that loveth father or mother more than Me is not worthy of Me’ (Matt 10:37)!"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "But he removed not the high places; nevertheless the heart of Asa was perfect with the Lord all his days.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And he brought in the pillars of his father, he even brought in his gold and silver pillars into the house of the Lord, and [his] vessels.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And there was war between Asa and Baasa king of Israel all their days.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Baasa king of Israel went up against Juda, and built Rama, so that no one should go out or come in for Asa king of Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Asa took all the silver and the gold that was found in the treasures of the house of the Lord, and in the treasures of the king's house, and gave them into the hands of his servants; and king Asa sent them out to the son of Ader, the son of Taberema son of Azin king of Syria, who dwelt in Damascus, saying,",
+      "highlights": [
+        {
+          "phrase": "took all the silver and the gold that was found in the treasures of the house of the Lord",
+          "tag": "ASA’S SAD LAPSE · BRIBING PAGAN DAMASCUS",
+          "confidence": "locked",
+          "hebrew": "וַיִּקַּח אָסָא אֶת־כָּל־הַכֶּסֶף וְהַזָּהָב הַנּוֹתָרִים בְּאוֹצְרוֹת בֵּית־יְהוָה — vayyiqqach Asa et-kol-ha-kesef ve-ha-zahav hannotarim be-otsrot beit-YHWH (“Then Asa took all the silver and gold that were left in the treasuries of the house of YHWH”)",
+          "lxx_greek": "Καὶ ἔλαβεν Ἀσὰ πᾶν τὸ ἀργύριον καὶ τὸ χρυσίον τὸ εὑρεθὲν ἐν θησαυροῖς οἴκου Κυρίου — Kai elaben Asa pan to argyrion kai to chrysion to heurethen en thēsaurois oikou Kyriou (“And Asa took all the silver and gold that was found in the treasures of the house of the Lord”)",
+          "nt_anchor": "2 Chr 16:7–9; Isa 31:1; Jer 17:5",
+          "plain_english": "In 2 Chronicles 14, young Asa cried out to YHWH and watched God rout an army of one million Cushites—yet decades later, when northern King Baasha blockades Ramah (5 miles north of Jerusalem!), weary Asa strips God’s own Temple treasury to bribe pagan King Ben-Hadad of Damascus into attacking his own Israelite brothers in Galilee (v. 20)! Open 2 Chronicles 16:7–9 to hear seer Hanani’s immortal rebuke of this exact blunder: ‘For the eyes of the Lord run to and fro throughout the whole earth, to shew Himself strong in the behalf of them whose heart is perfect toward Him!’"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Make a covenant between me and thee, and between my father and thy father: lo! I have sent forth to thee gold and silver [for] gifts: come, break thy league with Baasa king of Israel, that he may go up from me.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And the son of Ader hearkened to king Asa, and sent the chiefs of his forces to the cities of Israel; and they smote Ain, Dan, and Abel of the house of Maacha, and all Chennereth, as far as the whole land of Nephthali.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And it came to pass when Baasa heard it, that he left off building Rama, and returned to Thersa.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And king Asa charged all Juda without exception: and they take up the stones of Rama and its timbers [with] which Baasa was building; and king Asa built with them upon the whole hill of Benjamin, and the watch-tower.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And the rest of the history of Asa, and all his mighty deeds which he wrought, and the cities which he built, behold, are not these written in the book of the chronicles of the kings of Juda? Nevertheless in the time of his old age he was diseased in his feet.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "in the time of his old age he was diseased in his feet",
+          "note": "2 Chronicles 16:12 adds a sober footnote: even in severe illness Asa ‘sought not to the Lord, but to the physicians’—a gentle reminder that finishing well requires continual humble dependence on God."
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "And Asa slept with his fathers, and was buried with his fathers in the city of David his father: and Josaphat his son reigns in his stead.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And Nabat son of Jeroboam reigns over Israel in the second year of Asa king of Juda, and he reigned two years in Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And he did that which was evil in the sight of the Lord, and walked in the way of his father, and in his sins wherein he caused Israel to sin.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And Baasa son of Achia, [who was] over the house of Belaan son of Achia, conspired against him, and smote him in Gabathon of the Philistines; for Nabat and all Israel were besieging Gabathon.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And Baasa slew him in the third year of Asa son of Asa king of Juda; and reigned in his stead.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And it came to pass when he reigned, that he smote the whole house of Jeroboam, and left none that breathed of Jeroboam, until he had destroyed him utterly, according to the word of the Lord which he spoke by his servant Achia the Selonite,",
+      "highlights": [
+        {
+          "phrase": "smote the whole house of Jeroboam, and left none that breathed",
+          "tag": "FIRST NORTHERN COUP FULFILLING AHIJAH’S WORD",
+          "confidence": "locked",
+          "hebrew": "הִכָּה אֶת־כָּל־בֵּית יָרָבְעָם לֹא־הִשְׁאִיר כָּל־נְשָׁמָה לְיָרָבְעָם — hikkah et-kol-beit Yarov‘am lo-hish’ir kol-neshamah le-Yarov‘am (“he struck down all the house of Jeroboam; he did not leave to Jeroboam any that breathed”)",
+          "lxx_greek": "ἐπάταξε πάντα τὸν οἶκον Ἰεροβοάμ, οὐχ ὑπελείπετο πᾶσαν πνοὴν τοῦ Ἰεροβοάμ — epataxe panta ton oikon Ieroboam, ouch hypeleipeto pasan pnoēn tou Ieroboam (“he smote the whole house of Jeroboam, and left none that breathed of Jeroboam”)",
+          "nt_anchor": "1 Kgs 14:10–11; Gal 6:7; Matt 26:52",
+          "plain_english": "Jeroboam had built golden calves specifically to protect his dynasty from losing power (12:26–28)—and within two years of his death, his entire bloodline is completely wiped off the earth by assassin Baasha! Yet shockingly, Baasha immediately walks straight back into ‘the way of Jeroboam’ (v. 34)—setting up his OWN family’s exact same destruction in chapter 16!"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "text": "for the sins of Jeroboam, who led Israel into sin, even by his provocation wherewith he provoked the Lord God of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And the rest of the history of Nabat, and all that he did, behold, are not these written in the book of the chronicles of the kings of Israel?",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And in the third year of Asa king of Juda, Baasa the son of Achia begins to reign over Israel in Thersa, twenty and four years.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And he did that which was evil in the sight of the Lord, and walked in the way of Jeroboam the son of Nabat, and in his sins, as he caused Israel to sin.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why 1–2 Kings Repeatedly Cites ‘The Book of the Chronicles of the Kings’ (vv. 7, 23, 31)",
+      "body": "Don’t confuse these ancient royal court annals (‘The Book of the Chronicles of the Kings of Judah / Israel’) with our biblical books of 1–2 Chronicles! Those lost palace state archives recorded military battles, building projects, and politics in exhaustive detail; the inspired author of 1–2 Kings explicitly points readers there for secular history while keeping HIS scroll laser-focused on ONE prophetic question: Did this king keep covenant with YHWH or walk in Jeroboam’s calves?"
+    }
+  ]
+}

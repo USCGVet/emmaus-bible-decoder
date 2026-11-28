@@ -1,0 +1,308 @@
+{
+  "book": "1 Kings",
+  "chapter": 18,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "After three and a half years of scorching drought, Elijah confronts Ahab and summons all Israel alongside 450 prophets of Baal and 400 prophets of Asherah to the towering ridge of Mount Carmel. Challenging a vacillating nation—‘How long will you halt between two opinions?’—Elijah rebuilds YHWH’s ruined altar with TWELVE stones for all twelve tribes, drenches the sacrifice with twelve jars of water, and prays one calm 60-second prayer: heaven’s fire blasts down consuming meat, wood, water, and stones alike, bringing Israel flat on their faces crying ‘YHWH, He is God!’ before Elijah’s sevenfold prayer breaks the drought with torrential rain.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass after many days, that the word of the Lord came to Eliu in the third year, saying, Go, and appear before Achaab, and I will bring rain upon the face of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Eliu went to appear before Achaab: and the famine [was] severe in Samaria.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Achaab called Abdiu the steward. Now Abdiu feared the Lord greatly.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And it came to pass when Jezabel smote the prophets of the Lord, that Abdiu took a hundred prophets, and hid them by fifty in a cave, and fed them with bread and water.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Abdiu took a hundred prophets, and hid them by fifty in a cave",
+          "note": "Honor brave Obadiah! While Elijah felt totally alone, God had placed a devout believer right inside Ahab’s own palace cabinet risking execution daily to shelter and feed 100 underground prophets!"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And Achaab said to Abdiu, Come, and let us go through the land, and to the fountains of water, and to the brooks, if by any means we may find grass, and may save the horses and mules, and so they will not perish from the tents.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And they made a division of the way between them to pass through it: Achaab went one way, and Abdiu went by another way alone.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And Abdiu was alone in the way; and Eliu came alone to meet him: and Abdiu hasted, and fell upon his face, and said, My lord Eliu, art thou [indeed] he?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Eliu said to him, I [am]: go, say to thy master, Behold, Eliu [is here].",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Abdiu said, What sin have I committed, that thou givest thy servant into the hand of Achaab to slay me?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "[As] the Lord thy God lives, there is not a nation or kingdom, whither my lord has not sent to seek thee; and if they said, He is not [here], then has he set fire to the kingdom and its territories, because he has not found thee.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And now thou sayest, Go, tell thy lord, Behold, Eliu [is here].",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And it shall come to pass when I shall have departed from thee, that the Spirit of the Lord shall carry thee to a land which I know not, and I shall go in to tell the matter to Achaab, and he will not find thee and will slay me: yet thy servant fears the Lord from his youth.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Has it not been told to thee my lord, what I did when Jezabel slew the prophets of the Lord, that I hid a hundred men of the prophets of the Lord, by fifty in a cave, and fed them with bread and water?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And now thou sayest to me, Go, say to thy master, Behold, Eliu [is here]: and he shall slay me.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Eliu said, [As] the Lord of Hosts before whom I stand lives, to-day I will appear before him.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Abdiu went to meet Achaab, and told him: and Achaab hasted forth, and went to meet Eliu.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And it came to pass when Achaab saw Eliu, that Achaab said to Eliu, Art thou he that perverts Israel?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Eliu said, I do not pervert Israel; but it is thou and thy father's house, in that ye forsake the Lord your God, and thou hast gone after Baalim.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And now send, gather to me all Israel to mount Carmel, and the prophets of shame four hundred and fifty, and the prophets of the groves four hundred, that eat [at] Jezabel's table.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Achaab sent to all Israel, and gathered all the prophets to mount Carmel.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Eliu drew near to them all: and Eliu said to them, How long wilt ye halt on both feet? if the Lord be God, follow him; but if Baal, follow him. And the people answered not a word.",
+      "highlights": [
+        {
+          "phrase": "How long wilt ye halt on both feet? if the Lord be God, follow him; but if Baal, follow him.",
+          "tag": "NO NEUTRAL GROUND · DIVIDED LOYALTY EXPOSED",
+          "confidence": "locked",
+          "hebrew": "עַד־מָתַי אַתֶּם פֹּסְחִים עַל־שְׁתֵּי הַסְּעִפִּים אִם־יְהוָה הָאֱלֹהִים לְכוּ אַחֲרָיו וְאִם־הַבַּעַל לְכוּ אַחֲרָיו — ‘ad-matai attem posechim ‘al-shetei ha-se‘ippim im-YHWH ha-Elohim lekhu acharav ve-im-ha-Ba‘al lekhu acharav (“How long will you keep limping/hopping between two opinions [or divided branches]? If YHWH is God, follow Him; if Baal, follow him!”)",
+          "lxx_greek": "Ἕως πότε ὑμεῖς χωλανεῖτε ἐπ’ ἀμφοτέραις ταῖς ἰγνύαις; εἰ ἔστι Κύριος ὁ Θεός, πορεύεσθε ὀπίσω αὐτοῦ· εἰ δὲ ὁ Βάαλ αὐτός, πορεύεσθε ὀπίσω αὐτοῦ — Heōs pote hymeis chōlaneite ep’ amphoterais tais ignyais? ei esti Kyrios ho Theos, poreuesthe opisō autou; ei de ho Baal autos, poreuesthe opisō autou (“How long will you limp on both knee-joints? If the Lord is God, go after Him; but if Baal is he, go after him”)",
+          "nt_anchor": "Josh 24:15; Matt 6:24; Rev 3:15–16; Jas 1:8",
+          "plain_english": "Israel’s sin wasn’t flat atheism—it was syncretistic fencesitting, trying to worship YHWH on festivals and Baal for rain! Notice the vivid Hebrew verb ‘posechim’ (same verb used in v. 26 for Baal’s prophets frantically hopping/limping around their altar!): Elijah mocks their spiritual double-mindedness—echoed by Joshua (‘Choose you this day,’ Josh 24:15), Jesus (‘No man can serve two masters,’ Matt 6:24), and Christ to Laodicea (‘neither cold nor hot,’ Rev 3:15–16)!"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And Eliu said to the people, I am left, the only one prophet of the Lord; and the prophets of Baal [are] four hundred and fifty men, and the prophets of the groves four hundred.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Let them give us two oxen, and let them choose one for themselves, and cut it in pieces, and lay it on the wood, and put no fire [on] the wood: and I will dress the other bullock, and put on no fire.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And do ye call loudly on the name of your gods, and I will call on the name of the Lord my God, and it shall come to pass that the God who shall answer by fire, he [is] God. And all the people answered and said, The word which thou hast spoken [is] good.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And Eliu said to the prophets of shame, Choose to yourselves one calf, and dress it first, for ye [are] many; and call ye on the name of your god; but apply no fire.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And they took the calf and drest it, and called on the name of Baal from morning till noon, and said, Hear us, O Baal, hear us. And there was no voice, neither was there hearing, and they ran up and down on the altar which they [had] made.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And it was noon, and Eliu the Thesbite mocked them, and said, Call with a loud voice, for he is a god; for he is meditating, or else perhaps he is engaged in business, or perhaps he is asleep, and is to be awaked.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Eliu the Thesbite mocked them",
+          "note": "Cutting prophetic satire! In Hebrew MT v. 27, Elijah’s taunt ‘or he is pursuing / turned aside’ (ki-siach ve-khi-sig lo) is widely recognized as a blunt bathroom euphemism (‘maybe Baal is relieving himself!’), exposing the pathetic helplessness of idols!"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And they cried with a loud voice, and cut themselves according to their custom with knives and lancets until the blood gushed out upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And they prophesied until the evening came; and it came to pass as it was the time of the offering of the sacrifice, that Eliu the Thesbite spoke to the prophets of the abominations, saying, Stand by for the present, and I will offer my sacrifice. And they stood aside and departed.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And Eliu said to the people, Come near to me. And all the people came near to him.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And Eliu took twelve stones, according to the number of the tribes of Israel, as the Lord spoke to him, saying, Israel shall be thy name.",
+      "highlights": [
+        {
+          "phrase": "Eliu took twelve stones, according to the number of the tribes of Israel",
+          "tag": "JOSEPH CHARTER UNITY · ALL TWELVE TRIBES BEFORE GOD!",
+          "confidence": "locked",
+          "hebrew": "וַיִּקַּח אֵלִיָּהוּ שְׁתֵּים עֶשְׂרֵה אֲבָנִים כְּמִסְפַּר שִׁבְטֵי בְנֵי־יַעֲקֹב — vayyiqqach Eliyyahu sheteim ‘esreh avanim ke-mispar shivtei venei-Ya‘aqov (“And Elijah took twelve stones, according to the number of the tribes of the sons of Jacob”)",
+          "lxx_greek": "Καὶ ἔλαβεν Ἠλιοὺ δώδεκα λίθους κατ’ ἀριθμὸν φυλῶν τοῦ Ἰσραήλ — Kai elaben Ēliou dōdeka lithous kat’ arithmon phylōn tou Israēl (“And Elijah took twelve stones according to the number of the tribes of Israel”)",
+          "nt_anchor": "Gen 32:28; Josh 4:20; Matt 19:28; Rev 21:12",
+          "plain_english": "DO NOT MISS THIS PROFOUND PROPHETIC GESTURE! Politically, Israel had been ripped apart into ten northern tribes vs. two southern tribes for seventy years! Yet standing in the heart of Ahab’s Northern Kingdom, Elijah refuses to recognize man’s schism—he stacks TWELVE stones ‘according to the number of the tribes of Jacob, to whom the word of YHWH came saying, ISRAEL shall be thy name!’ In Heaven’s eyes (compare Rev 21:12!), Israel remains ONE indivisible twelve-tribe covenant family!"
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "And he built up the stones in the name of the Lord, and repaired the altar that had been broken down; and he made a trench that would hold two measures of seed round about the altar.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And he piled the cleft wood on the altar which he [had] made, and divided the whole-burnt-offering, and laid [it] on the wood, and laid [it] in order on the altar, and said, Fetch me four pitchers of water, and pour [it] on the whole-burnt-offering, and on the wood. And they did so.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And he said, Do it the second time. And they did it the second time. And he said, Do it the third time. And they did it the third time.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And the water ran round about the altar, and they filled the trench with water.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And Eliu cried aloud to heaven, and said, Lord God of Abraam, and Isaac, and Israel, answer me, O Lord, answer me this day by fire, and let all this people know that thou art the Lord, the God of Israel, and I [am] thy servant, and for thy sake I have wrought these works.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Hear me, O Lord, hear me, and let this people know that thou art the Lord God, and thou hast turned back the heart of this people.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Then fire fell from the Lord out of heaven, and devoured the whole-burnt-offerings, and the wood and the water that was in the trench, and the fire licked up the stones and the earth.",
+      "highlights": [
+        {
+          "phrase": "fire fell from the Lord out of heaven, and devoured the whole-burnt-offerings",
+          "tag": "THE GOD WHO ANSWERS BY FIRE!",
+          "confidence": "locked",
+          "hebrew": "וַתִּפֹּל אֵשׁ־יְהוָה וַתֹּאכַל אֶת־הָעֹלָה וְאֶת־הָעֵצִים וְאֶת־הָאֲבָנִים וְאֶת־הֶעָפָר — vattippol esh-YHWH vattokhal et-ha-‘olah ve-et-ha-‘etsim ve-et-ha-avanim ve-et-ha-‘afar (“Then the fire of YHWH fell and consumed the burnt offering and the wood and the stones and the dust”)",
+          "lxx_greek": "Καὶ ἔπεσε πῦρ παρὰ Κυρίου ἐκ τοῦ οὐρανοῦ, καὶ κατέφαγε τὰ ὁλοκαυτώματα καὶ τὰ ξύλα καὶ τὸ ὕδωρ — Kai epese pyr para Kyriou ek tou ouranou, kai katephage ta holokautōmata kai ta xyla kai to hydōr (“Then fire fell from the Lord out of heaven, and devoured the whole-burnt-offerings and the wood and the water”)",
+          "nt_anchor": "Lev 9:24; 1 Chr 21:26; 2 Chr 7:1; Rev 13:13 (counterfeit!); Acts 2:3",
+          "plain_english": "Every detail was stacked against human trickery: Mount Carmel was Baal’s own sacred green promontory overlooking Phoenicia, Baal’s prophets got a 450-to-1 head start and screamed and slashed themselves bloody from dawn to afternoon (vv. 26–29), while Elijah soaked his altar in TWELVE jars of water right at the exact hour of the Jerusalem evening Tamid sacrifice (v. 29/36 — 3:00 PM, the very hour Christ cried ‘It is finished!’)! Instantly heaven’s fire fell—consuming the substitute sacrifice instead of sinful Israel!"
+        }
+      ]
+    },
+    {
+      "verse": 39,
+      "text": "And all the people fell upon their faces, and said, Truly the Lord [is] God; he [is] God.",
+      "highlights": [
+        {
+          "phrase": "Truly the Lord [is] God; he [is] God.",
+          "tag": "‘YHWH HU HA-ELOHIM!’ · ELIJAH’S OWN NAME FULFILLED",
+          "confidence": "locked",
+          "hebrew": "יְהוָה הוּא הָאֱלֹהִים יְהוָה הוּא הָאֱלֹהִים — YHWH hu ha-Elohim, YHWH hu ha-Elohim (“YHWH—He is God! YHWH—He is God!”)",
+          "lxx_greek": "Ἀληθῶς Κύριός ἐστιν ὁ Θεός, αὐτὸς ὁ Θεός — Alēthōs Kyrios estin ho Theos, autos ho Theos (“Truly the Lord is God; He is God!”)",
+          "nt_anchor": "Deut 4:35; Mark 12:32; Phil 2:10–11",
+          "plain_english": "Hear the thunder of the entire nation echoing Elijah’s very own name (‘Eli-Yahu’ = ‘My God is YHWH’!) twice over Mount Carmel! To this very day, Jewish worshipers conclude Yom Kippur (the Day of Atonement) by shouting this exact Carmel cry SEVEN TIMES before the final shofar blast: ‘Adonai hu ha-Elohim!’"
+        }
+      ]
+    },
+    {
+      "verse": 40,
+      "text": "And Eliu said to the people, Take the prophets of Baal; let not one of them escape. And they took them; and Eliu brings them down to the brook Kisson, and he slew them there.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And Eliu said to Achaab, Go up, and eat and drink, for [there is] a sound of the coming of rain.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And Achaab went up to eat and to drink; and Eliu went up to Carmel, and stooped to the ground, and put his face between his knees,",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "and said to his servant, Go up, and look toward the sea. And the servant looked, and said, There is nothing: and Eliu said, Do thou then go again seven times.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And the servant went again seven times: and it came to pass at the seventh time, that, behold, a little cloud like the sole of a man's foot brought water; and he said, Go up, and say to Achaab, Make ready thy chariot, and go down, lest the rain overtake thee.",
+      "highlights": [
+        {
+          "phrase": "a little cloud like the sole of a man's foot",
+          "tag": "PERSEVERING PRAYER BREAKING THE DROUGHT (JAS 5:18)",
+          "confidence": "locked",
+          "hebrew": "הִנֵּה־עָב קְטַנָּה כְּכַף־אִישׁ עֹלָה מִיָּם — hinneh-‘av qetannah ke-khaf-ish ‘olah miyyam (“Behold, a tiny cloud like a man’s hand/palm is rising out of the sea”)",
+          "lxx_greek": "ἰδοὺ νεφέλη μικρὰ ὡς ἴχνος ἀνδρὸς ἀνάγουσα ὕδωρ — idou nephelē mikra hōs ichnos andros anagousa hydōr (“behold, a little cloud like the footprint/sole of a man bringing up water”)",
+          "nt_anchor": "Jas 5:17–18; Luke 18:1; Zech 4:10",
+          "plain_english": "Even though God had already promised rain in v. 1 (‘I will bring rain upon the earth’), Elijah didn’t sit back lazily—he climbed Carmel, bowed with his face between his knees, and prayed SEVEN TIMES until a fist-sized mist rose off the Mediterranean Sea! James 5:17–18 lifts up this exact moment as the model of earnest, persistent prayer: ‘And he prayed again, and the heaven gave rain, and the earth brought forth her fruit.’"
+        }
+      ]
+    },
+    {
+      "verse": 45,
+      "text": "And it came to pass in the meanwhile, that the heaven grew black with clouds and wind, and there was a great rain. And Achaab wept, and went to Jezrael.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And the hand of the Lord [was] upon Eliu, and he girt up his loins, and ran before Achaab to Jezrael.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why Elijah Executed the 450 Prophets of Baal at Kishon (v. 40)",
+      "body": "These were not harmless private dissenters—they were state-funded idolatrous officers who had actively participated in Jezebel’s murderous purge of YHWH’s prophets (18:4, 13) and lured Israel into capital apostasy under Deuteronomy 13:1–5 & 18:20. Only AFTER Baal’s state priesthood was removed did the covenant curse of drought lift and the heavens pour out rain (vv. 41–45)."
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "book": "1 Kings",
+  "chapter": 2,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "On his deathbed after forty years as king, David charges young Solomon with the exact secret of lasting kingship—walking wholeheartedly in the written Law of Moses (Deut 17:18–20)—while entrusting him to clear unfinished bloodguilt left by Joab and Shimei and to honor Barzillai’s faithful sons. When Adonijah makes a veiled bid for the throne by requesting David’s attendant Abishag through Queen Mother Bathsheba, Solomon decisively secures the kingdom: executing Adonijah and murderous Joab, removing Abiathar in exact fulfillment of 1 Samuel 2:31–35 (establishing Zadok’s priestly line!), and executing oath-breaking Shimei.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the days of David drew near that he should die: and he addressed his son Solomon, saying, I go the way of all the earth:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "but be thou strong, and shew thyself a man;",
+      "highlights": [
+        {
+          "phrase": "be thou strong, and shew thyself a man",
+          "tag": "DAVID’S DYING CHARGE · COURAGE IN TORAH",
+          "confidence": "locked",
+          "hebrew": "וְחָזַקְתָּ וְהָיִיתָ לְאִישׁ — ve-chazaqta ve-hayita le-ish (“Therefore be strong, and prove yourself a man!”)",
+          "lxx_greek": "καὶ ἰσχύσεις, καὶ ἔσῃ εἰς ἄνδρα — kai ischyseis, kai esē eis andra (“and you shall be strong, and show yourself a man”)",
+          "nt_anchor": "Josh 1:6–9; 1 Cor 16:13; 2 Tim 2:1",
+          "plain_english": "Echoing Moses’s charge to Joshua (Josh 1:6–9) and echoed verbatim by Paul to Corinth (‘Quit you like men, be strong,’ 1 Cor 16:13), David defines true biblical manhood not by machismo or brute violence, but immediately in v. 3 by courageous, unswerving fidelity to God’s written Word!"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "and keep the charge of the Lord thy God, to walk in his ways, to keep the commandments and the ordinances and the judgments which are written in the law of Moses; that thou mayest understand what thou shalt do in all things that I command thee:",
+      "highlights": [
+        {
+          "phrase": "keep the commandments and the ordinances and the judgments which are written in the law of Moses",
+          "tag": "TORAH AS THE CONSTITUTION OF THE KING (DEUT 17:18–20)",
+          "confidence": "locked",
+          "hebrew": "לִשְׁמֹר חֻקֹּתָיו מִצְוֺתָיו וּמִשְׁפָּטָיו וְעֵדְוֺתָיו כַּכָּתוּב בְּתוֹרַת מֹשֶׁה — lishmor chuqqotav mitsvotav u-mishpatav ve-‘edvotav kakkatuv be-torat Mosheh (“to keep His statutes, His commandments, His judgments, and His testimonies, as written in the Torah of Moses”)",
+          "lxx_greek": "φυλάσσειν τὰς ἐντολὰς αὐτοῦ καὶ τὰ δικαιώματα καὶ τὰ κρίματα τὰ γεγραμμένα ἐν νόμῳ Μωυσέως — phylassein tas entolas autou kai ta dikaiōmata kai ta krimata ta gegrammena en nomō Mōyseōs (“to keep His commandments and ordinances and judgments written in the law of Moses”)",
+          "nt_anchor": "Deut 17:18–20; Josh 1:8; Ps 1:2–3; 1 Kgs 2:4",
+          "plain_english": "Notice the hinge of ALL of 1–2 Kings: God’s promise of an eternal dynasty to David (2 Sam 7) is unconditional, yet any individual royal son’s peace and throne depends on walking before YHWH ‘in truth with all their heart’ according to the Law of Moses (v. 4)! Every single king from Solomon to Zedekiah will be measured against this exact yardstick."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "that the Lord may confirm his word which he spoke, saying, If thy children shall take heed to their way to walk before me in truth with all their heart, [I promise thee], saying, there shall not fail thee a man on the throne of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Moreover thou knowest all that Joab the son of Saruia did to me, what he did to the two captains of the forces of Israel, to Abenner the son of Ner, and to Amessai the son of Jether, that he slew them, and shed the blood of war in peace, and put innocent blood on his girdle that was about his loins, and on his sandal that was on his foot.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Therefore thou shalt deal [with him] according to thy wisdom, and thou shalt not bring down his grey hairs in peace to the grave.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "But thou shalt deal kindly with the sons of Berzelli the Galaadite, and they shall be among those that eat at thy table; for thus they drew nigh to me when I fled from the face of thy brother Abessalom.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And, behold, [there is] with thee Semei the son of Gera, a Benjamite of Baurim: and he cursed me with a grievous curse in the day when I went into the camp; and he came down to Jordan to meet me, and I swore to him by the Lord, saying, I will not put thee to death with the sword.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "But thou shalt by no means hold him guiltless, for thou art a wise man, and wilt know what thou shalt do to him, and shalt bring down his grey hairs with blood to the grave.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And David slept with his fathers, and was buried in the city of David.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the days which David reigned over Israel [were] forty years; he reigned seven years in Chebron, and thirty-three years in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Solomon sat on the throne of his father David, and his kingdom was established greatly.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Adonias the son of Aggith came in to Bersabee the mother of Solomon, and did obeisance to her: and she said, Dost thou enter peaceably? and he said, Peaceably:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "I have business with thee. And she said to him, Say on.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And he said to her, Thou knowest that the kingdom was mine, and all Israel turned their face toward me for a king; but the kingdom was turned [from me] and became my brother's: for it was [appointed] to him from the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And now I make one request of thee, do not turn away thy face. And Bersabee said to him, Speak [on].",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he said to her, Speak, I pray thee, to king Solomon, for he will not turn away his face from thee, and let him give me Abisag the Somanite for a wife.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "let him give me Abisag the Somanite for a wife",
+          "note": "In ancient Near Eastern royal protocol (compare 2 Sam 3:7; 16:21–22), taking a former king’s harem attendant amounted to claiming his royal title! Solomon instantly saw through Adonijah’s honeyed plea (‘ask for him the kingdom also!’ v. 22)."
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And Bersabee said, Well; I will speak for thee to the king.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Bersabee went in to king Solomon to speak to him concerning Adonias; and the king rose up to meet her, and kissed her, and sat on the throne, and a throne was set for the mother of the king, and she sat on his right hand.",
+      "highlights": [
+        {
+          "phrase": "a throne was set for the mother of the king, and she sat on his right hand",
+          "tag": "THE ‘GEBIRAH’ (QUEEN MOTHER) IN DAVID’S COURT",
+          "confidence": "locked",
+          "hebrew": "וַיָּשֶׂם כִּסֵּא לְאֵם הַמֶּלֶךְ וַתֵּשֶׁב לִימִינוֹ — vayyasem kisse le-em ha-melekh vatteshev limino (“and he had a throne set for the king’s mother, and she sat at his right hand”)",
+          "lxx_greek": "καὶ ἐτέθη θρόνος τῇ μητρὶ τοῦ βασιλέως, καὶ ἐκάθισεν ἐκ δεξιῶν αὐτοῦ — kai etethē thronos tē mētri tou basileōs, kai ekathisen ek dexiōn autou (“and a throne was set for the mother of the king, and she sat at his right hand”)",
+          "nt_anchor": "1 Kgs 15:13; 2 Kgs 24:12; Ps 45:9; Jer 13:18",
+          "plain_english": "Because ancient kings had multiple wives, the supreme honored female office in the Judean monarchy was NEVER one wife, but the Gebirah (‘Great Lady / Queen Mother’)—which is why almost every Judahite king’s entry in 1–2 Kings explicitly records his mother’s name! Notice too Solomon’s discernment: he showed Bathsheba the highest filial honor yet refused an unwise request that threatened the throne."
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And she said to him, I ask of thee one little request; turn not away my face from thee. And the king said to her, Ask, my mother, and I will not reject thee.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And she said, Let, I pray thee, Abisag the Somanite be given to Adonias thy brother to wife.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And king Solomon answered and said to his mother, And why hast thou asked Abisag for Adonias? ask for him the kingdom also; for he [is] my elder brother, and he has for his companion Abiathar the priest, and Joab the son of Saruia the commander-in-chief.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And king Solomon swore by the Lord, saying, God do so to me, and more also, [if it be not] that Adonias has spoken this word against his own life.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And now [as] the Lord lives who has established me, and set me on the throne of my father David, and he has made me a house, as the Lord spoke, this day shall Adonias be put to death.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "So king Solomon sent by the hand of Banæas the son of Jodae, and he slew him, and Adonias died in that day.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And the king said to Abiathar the priest, Depart thou quickly to Anathoth to thy farm, for thou art worthy of death this day; but I will not slay thee, because thou hast borne the ark of the covenant of the Lord before my father, and because thou wast afflicted in all things wherein my father was afflicted.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And Solomon removed Abiathar from being a priest of the Lord, that the word of the Lord might be fulfilled, which he spoke concerning the house of Heli in Selom.",
+      "highlights": [
+        {
+          "phrase": "removed Abiathar from being a priest of the Lord, that the word of the Lord might be fulfilled, which he spoke concerning the house of Heli in Selom",
+          "tag": "EXACT FULFILLMENT OF 1 SAM 2:31–35 & RISE OF ZADOK!",
+          "confidence": "locked",
+          "hebrew": "וַיְגָרֶשׁ שְׁלֹמֹה אֶת־אֶבְיָתָר מִהְיוֹת כֹּהֵן לַיהוָה לְמַלֵּא אֶת־דְּבַר יְהוָה אֲשֶׁר דִּבֶּר עַל־בֵּית עֵלִי בְּשִׁלֹה — vaygaresh Shelomoh et-Evyatar mihyot kohen la-YHWH le-malle et-devar YHWH asher dibber ‘al-beit ‘Eli be-Shiloh (“So Solomon expelled Abiathar from being priest to YHWH, fulfilling the word of YHWH that He had spoken concerning the house of Eli at Shiloh”)",
+          "lxx_greek": "Καὶ ἐξέβαλε Σαλωμὼν τὸν Ἀβιάθαρ τοῦ μὴ εἶναι ἱερέα τοῦ Κυρίου, πληρωθῆναι τὸ ῥῆμα Κυρίου, ὃ ἐλάλησεν ἐπὶ τὸν οἶκον Ἠλὶ ἐν Σηλώμ — Kai exebale Salōmōn ton Abiathar tou mē einai hierea tou Kyriou, plērōthēnai to rhēma Kyriou, ho elalēsen epi ton oikon Ēli en Sēlōm (“And Solomon removed Abiathar from being a priest of the Lord, that the word of the Lord might be fulfilled which He spoke concerning the house of Eli in Shiloh”)",
+          "nt_anchor": "1 Sam 2:30–35; Ezek 44:15; Jer 1:1; 1 Kgs 2:35",
+          "plain_english": "Over a full CENTURY after God warned Eli at Shiloh (1 Sam 2:31–35), not a single syllable of prophecy falls to the ground! Because Abiathar joined Adonijah’s coup, Solomon mercifully spares his life (honoring his faithful service carrying the Ark during David’s exile, v. 26!) and banishes him to Anathoth—incidentally the priestly hometown of the prophet JEREMIAH centuries later (Jer 1:1)!—while installing ZADOK as sole High Priest (v. 35, founding the faithful Zadokite priesthood praised in Ezekiel 44:15!)."
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And the report came to Joab son of Saruia; for Joab had turned after Adonias, and he went not after Solomon: and Joab fled to the tabernacle of the Lord, and caught hold of the horns of the altar.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And it was told Solomon, saying, Joab has fled to the tabernacle of the Lord, and lo! he has hold of the horns of the altar. And king Solomon sent to Joab, saying, What ails thee, that thou hast fled to the altar? and Joab said, Because I was afraid of thee, and fled for refuge to the Lord. And Solomon sent Banæas son of Jodae, saying, Go and slay him, and bury him.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And Banæas son of Jodae came to Joab to the tabernacle of the Lord, and said to him, Thus says the king, Come forth. And Joab said, I will not come forth, for I will die here. And Banæas son of Jodae returned and spoke to the king, saying, Thus has Joab spoken, and thus has he answered me.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And the king said to him, Go, and do to him as he has spoken, and kill him: and thou shalt bury him, and thou shalt remove this day the blood which he shed without cause, from me and from the house of my father.",
+      "highlights": [
+        {
+          "phrase": "remove this day the blood which he shed without cause",
+          "tag": "TORAH STRIPS ALTAR ASYLUM FROM MURDERERS (EXOD 21:14)",
+          "confidence": "locked",
+          "hebrew": "וַהֲסִירֹתָ דְּמֵי חִנָּם אֲשֶׁר שָׁפַךְ יוֹאָב מֵעָלַי וּמֵעַל בֵּית אָבִי — va-hasirota demei chinnam asher shafakh Yo’av me‘alai u-me‘al beit avi (“and thus remove the innocent blood that Joab shed without cause from me and from my father’s house”)",
+          "lxx_greek": "καὶ ἐξαρεῖς σήμερον τὸ αἷμα ὃ δωρεὰν ἐξέχεεν ἀπ’ ἐμοῦ καὶ ἀπὸ τοῦ οἴκου τοῦ πατρός μου — kai exareis sēmeron to haima ho dōrean execheen ap’ emou kai apo tou oikou tou patros mou (“and you shall remove this day the blood which he shed without cause from me and from my father’s house”)",
+          "nt_anchor": "Exod 21:14; Num 35:33; 2 Sam 3:27; 20:10",
+          "plain_english": "Why did Solomon order Benaiah to execute Joab right at the bronze altar while he clung to its horns? Because Exodus 21:14 explicitly commands: ‘If a man come presumptuously upon his neighbour, to slay him with guile; thou shalt take him FROM MINE ALTAR, that he may die!’ Joab had murdered both Abner and Amasa in cold blood during peacetime—no ritual symbol can shield unrepentant bloodguilt from justice."
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "And the Lord has returned upon his own head the blood of his unrighteousness, inasmuch as he attacked two men more righteous and better than himself, and slew them with the sword, and my father David knew not of their blood, [even] Abenner the son of Ner the commander-in-chief of Israel, and Amessa the son of Jether the commander-in-chief of Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And their blood is returned upon his head, and upon the head of his seed for ever: but to David, and his seed, and his house, and his throne, may there be peace for ever from the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "So Banæas son of Jodae went up, and attacked him, and slew him, and buried him in his house in the wilderness.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And the king appointed Banæas son of Jodae in his place over the host; and the kingdom was established in Jerusalem; and [as for] Sadoc the priest, the king appointed him to be high priest in the room of Abiathar. And Solomon son of David reigned over Israel and Juda in Jerusalem:",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And the king called Semei, and said to him, Build thee a house in Jerusalem, and dwell there, and thou shalt not go out thence any whither.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And it shall come to pass in the day that thou shalt go forth and cross over the brook Kedron, know assuredly that thou shalt certainly die: thy blood shall be upon thine head. And the king caused him to swear in that day.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "cross over the brook Kedron",
+          "note": "Solomon showed remarkable mercy by granting traitorous Shimei lifetime house-arrest within Jerusalem’s walls—and Shimei sealed his own fate three years later by violating his own sworn oath in YHWH’s Name (vv. 42–43)!"
+        }
+      ]
+    },
+    {
+      "verse": 38,
+      "text": "And Semei said to the king, Good [is] the word that thou hast spoken, my lord O king: thus will thy servant do. And Semei dwelt in Jerusalem three years.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And it came to pass after the three years, that two servants of Semei ran away to Anchus son of Maacha king of Geth: and it was told Semei, saying, Behold, thy servants [are] in Geth.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And Semei rose up, and saddled his ass, and went to Geth to Anchus to seek out his servants: and Semei went, and brought his servants out of Geth.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And it was told Solomon, saying, Semei is gone out of Jerusalem to Geth, and has brought back his servants.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And the king sent and called Semei, and said to him, Did I not adjure thee by the Lord, and testify to thee, saying, In whatsoever day thou shalt go out of Jerusalem, and go to the right or left, know certainly that thou shalt assuredly die?",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And why hast thou not kept the oath of the Lord, and the commandment which I commanded thee?",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And the king said to Semei, Thou knowest all thy mischief which thy heart knows, which thou didst to David my father: and the Lord has recompensed thy mischief on thine [own] head.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "And king Solomon [is] blessed, and the throne of David shall be established before the Lord for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And Solomon commanded Banæas the son of Jodae, and he went forth and slew him.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why 1 Kings 2 Sets Up Solomon’s Reign With Clean Justice",
+      "body": "Notice how Solomon handled his four threats with surgical discrimination—NOT reckless tyranny: (1) Adonijah was pardoned on probation (1:52) and died only after scheming again via Abishag; (2) Abiathar was SPARED death out of gratitude for suffering with David; (3) Joab received overdue Torah justice under Exod 21:14 for two peacetime murders; and (4) Shimei was given generous terms and fell solely by breaking his own sworn oath. Thus ‘the kingdom was established in the hand of Solomon’ (v. 46)."
+    }
+  ]
+}

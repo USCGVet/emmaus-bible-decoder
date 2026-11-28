@@ -1,0 +1,213 @@
+{
+  "book": "1 Kings",
+  "chapter": 14,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "In Brenton’s Septuagint, 1 Kings 14 focuses directly on Southern Judah under Solomon’s son Rehoboam (vv. 21–31; note that MT 14:1–20—Ahijah’s doom upon Jeroboam’s house—is relocated into LXX 12:24 in Codex Vaticanus!). Born of Solomon’s Ammonite wife Naamah, Rehoboam plunges Judah into Canaanite high places until God raises up Pharaoh Shishak (Shoshenq I, confirmed by his Karnak victory wall in Egypt!) in Rehoboam’s fifth year (~925 BC) to strip Solomon’s Temple gold—forcing Rehoboam to forge cheap bronze replacements in an unforgettable emblem of faded glory.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Roboam son of Solomon ruled over Juda. Roboam was forty and one years old when he began to reign, and he reigned seventeen years in the city Jerusalem, which the Lord chose to put his name there out of all the tribes of Israel: and his mother's name [was] Naama the Ammonitess.",
+      "highlights": [
+        {
+          "phrase": "his mother's name [was] Naama the Ammonitess",
+          "tag": "BITTER FRUIT OF SOLOMON’S FOREIGN MARRIAGES",
+          "confidence": "locked",
+          "hebrew": "וְשֵׁם אִמּוֹ נַעֲמָה הָעַמֹּנִית — ve-shem immo Na‘amah ha-‘Ammonit (“and his mother’s name was Naamah the Ammonitess”)",
+          "lxx_greek": "καὶ ὄνομα τῆς μητρὸς αὐτοῦ Νααμὰ ἡ Ἀμμανῖτις — kai onoma tēs mētros autou Naama hē Ammanitis (“and his mother’s name was Naama the Ammonitess”)",
+          "nt_anchor": "1 Kgs 11:1, 5; 1 Kgs 14:31; Deut 7:3–4",
+          "plain_english": "Notice why the inspired historian repeats this detail TWICE—at BOTH the beginning (v. 21) and closing obituary (MT v. 31) of Rehoboam’s reign! Solomon’s son and heir had been raised under the influence of an Ammonite Queen Mother from the worshipers of Molech (11:5), fulfilling Moses’s exact warning in Deuteronomy 7:3–4 that forbidden unions turn the next generation’s heart after pagan abominations (vv. 22–24)."
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And Roboam did evil in the sight of the Lord; and he provoked him in all the things which their fathers did in their sins which they sinned.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And they built for themselves high places, and pillars, and [planted] groves on every high hill, and under every shady tree.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And there was a conspiracy in the land, and they did according to all the abominations of the nations which the Lord removed from before the children of Israel.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "there was a conspiracy in the land",
+          "note": "Sharp MT ⇄ LXX delta! Standard Hebrew MT reads ‘qadesh’ (‘male cultic shrine prostitutes,’ matching 15:12!), whereas the Greek translator read a similar consonant word ‘qesher’ (‘conspiracy’)—two faces of Judah’s moral decay!"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And it came to pass in the fifth year of the reign of Roboam, Susakim king of Egypt came up against Jerusalem;",
+      "highlights": [
+        {
+          "phrase": "in the fifth year of the reign of Roboam, Susakim king of Egypt came up against Jerusalem",
+          "tag": "925 BC PHARAOH SHOSHENQ I · KARNAK WALL ARCHAEOLOGY!",
+          "confidence": "locked",
+          "hebrew": "וַיְהִי בַּשָּׁנָה הַחֲמִישִׁית לַמֶּלֶךְ רְחַבְעָם עָלָה שִׁישַׁק מֶלֶךְ־מִצְרַיִם עַל־יְרוּשָׁלִָם — vayhi bashshanah ha-chamishit lammelekh Rechav‘am ‘alah Shishaq melekh-Mitsrayim ‘al-Yerushalayim (“And it came to pass in the fifth year of King Rehoboam that Shishak king of Egypt came up against Jerusalem”)",
+          "lxx_greek": "Καὶ ἐγένετο ἐν τῷ ἐνιαυτῷ τῷ πέμπτῳ βασιλεύοντος Ῥοβοάμ, ἀνέβη Σουσακὶμ βασιλεὺς Αἰγύπτου ἐπὶ Ἰερουσαλήμ — Kai egeneto en tō eniautō tō pemptō basileuontos Rhoboam, anebē Sousakim basileus Aigyptou epi Ierousalēm (“And it came to pass in the fifth year of the reign of Roboam, Susakim king of Egypt came up against Jerusalem”)",
+          "nt_anchor": "2 Chr 12:1–9; 1 Kgs 11:40; 2 Sam 8:7 (LXX)",
+          "plain_english": "A rock-solid archaeological synchronism anchoring Old Testament chronology! On the massive south outer wall of the Temple of Amun at Karnak (Luxor, Egypt)—still visible today!—Pharaoh Shoshenq I (founder of Egypt’s 22nd Dynasty, biblical Shishak/Susakim!) carved a giant relief triumph-list naming over 150 Levantine towns captured in his ~925 BC Canaan campaign (including Megiddo, Beth-Horon, Aijalon, and Gibeon)—and notice Jerusalem itself is NOT listed as destroyed because Rehoboam bought him off by surrendering Solomon’s Temple gold (v. 26; 2 Chr 12:5–8)!"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "and took all the treasures of the house of the Lord, and the treasures of the king's house, and the golden spears which David took out of the hand of the sons of Adrazaar king of Suba, and brought them into Jerusalem, even all that he took, [and] the golden shields which Solomon had made, [and carried them away into Egypt.]",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the golden shields which Solomon had made",
+          "note": "Notice Brenton’s LXX also recalls ‘the golden spears which David took from Hadadezer king of Zobah’ (matching the exact LXX note back in 2 Sam 8:7!)—a century of wealth stripped in one week of unfaithfulness."
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "And king Roboam made brazen shields instead of them; and the chiefs of the body guard, who kept the gate of the house of the king, were placed in charge over them.",
+      "highlights": [
+        {
+          "phrase": "king Roboam made brazen shields instead of them",
+          "tag": "REPLACING GOLD WITH BRONZE · EMBLEM OF DECLINE",
+          "confidence": "locked",
+          "hebrew": "וַיַּעַשׂ הַמֶּלֶךְ רְחַבְעָם תַּחְתָּם מָגִנֵּי נְחֹשֶׁת — vayya‘as ha-melekh Rechav‘am tachtam maginnei nechoshet (“And King Rehoboam made in their place shields of bronze”)",
+          "lxx_greek": "καὶ ἐποίησεν ὁ βασιλεὺς Ῥοβοὰμ δόρατα χαλκᾶ ἀντ’ αὐτῶν — kai epoiēsen ho basileus Rhoboam dorata chalka ant’ autōn (“and King Roboam made brazen shields/spears instead of them”)",
+          "nt_anchor": "1 Kgs 10:17; 2 Chr 12:9–10; Rev 3:17–18; 2 Tim 3:5",
+          "plain_english": "What an unforgettable parable of institutional spiritual decline! Only FIVE YEARS after Solomon’s death, every ounce of Solomon’s glittering golden shields (10:16–17) was hauled off to Egypt—yet rather than repenting deeply, Rehoboam forged cheap shiny BRONZE imitations and kept parading them ceremonially whenever he walked into church (v. 28), hoping nobody would notice the glory had vanished! Compare Revelation 3:17–18: ‘I counsel thee to buy of Me GOLD tried in the fire!’"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "And it came to pass when the king went into the house of the Lord, that the body guard took them up, and fixed them in the chamber of the body guard.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And the rest of the history of Roboam, and all that he did, behold, are they not written in the book of the chronicles of the kings of Juda?",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And there was war between Roboam and Jeroboam continually.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And Roboam slept with his fathers, and was buried with his fathers in the city of David: and Abiu his son reigned in his stead.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why Brenton’s LXX of 1 Kings 14 Begins at Verse 21",
+      "body": "Readers comparing KJV/MT with Brenton’s Septuagint will notice that vv. 1–20 of MT 1 Kings 14 (Jeroboam’s wife disguising herself to visit blind prophet Ahijah at Shiloh about her dying son Abijah—the one child ‘in whom some good thing was found toward YHWH’!) do not appear here in Codex Vaticanus. Instead, the Old Greek edition wove an alternate version of that exact scene into its longer summary right after 1 Kings 12:24 (LXX 12:24g–n)! Comparing both preserves the full picture of Ahijah’s solemn oracle fulfilled by Baasha in chapter 15."
+    }
+  ]
+}
