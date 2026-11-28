@@ -75,17 +75,26 @@ const lifted = [
   liftFunction('buildInlineVerseRefRegex'),
   liftConst('INLINE_VERSE_REF_REGEX'),
   liftFunction('mapToCodexVerse'),
+  liftFunction('englishVerseNumber'),
+  liftFunction('chapterUsesLxxVerseNumbers'),
   liftFunction('resolveInlineVerseMatch'),
   liftFunction('decodeBasicEntities'),
   liftFunction('textBeforePart'),
   liftFunction('textAfterPart'),
   liftFunction('linkifyVerseRefsInHtml'),
+  liftFunction('verseRefAnchor'),
+  liftConst('REF_CONTINUATION_RE'),
+  liftConst('LOCAL_VERSE_RE'),
+  liftFunction('isBookNumberPrefix'),
+  liftFunction('resolveLocalVerseRef'),
+  liftFunction('linkifyTextPart'),
   liftFunction('formatInlineMarkdown'),
   liftFunction('parseVerseReference')
 ].join('\n\n');
 
 const V = require(path.join(ROOT, 'versification.js'));
-const sandbox = { window: { EmmausVersification: V }, console };
+// `state` stands in for the app state: bare “v. N” refs link to the chapter currently being scanned
+const sandbox = { window: { EmmausVersification: V }, console, state: { chapterData: null, currentId: null } };
 vm.createContext(sandbox);
 vm.runInContext(`${lifted}\nthis.formatInlineMarkdown = formatInlineMarkdown;\nthis.parseVerseReference = parseVerseReference;`, sandbox);
 
@@ -109,6 +118,8 @@ const files = fs
 
 for (const file of files) {
   const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'chapters', file), 'utf8'));
+  sandbox.state.chapterData = data;
+  sandbox.state.currentId = file.replace(/\.json$/, '');
   for (const [p, s] of strings(data)) {
     if (!/\d/.test(s)) continue;
     const html = sandbox.formatInlineMarkdown(s);
@@ -179,6 +190,7 @@ for (const r of review) {
   console.log(`  ${r.file.padEnd(28)} ${r.label.padEnd(40)} … ${snip}`);
 }
 if (jsonOut) {
-  fs.writeFileSync(jsonOut, JSON.stringify(rows.map(({ html, htmlIndex, ...rest }) => rest), null, 1));
+  const keepHtml = args.includes('--with-html');
+  fs.writeFileSync(jsonOut, JSON.stringify(keepHtml ? rows : rows.map(({ html, htmlIndex, ...rest }) => rest), null, 1));
   console.log(`\nWrote ${rows.length} rows to ${jsonOut}`);
 }

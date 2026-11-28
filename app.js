@@ -1246,6 +1246,22 @@
     });
   }
 
+  /** For OT chapters numbered like Brenton’s LXX: the English (KJV) number of a codex verse, or null if identical */
+  function englishVerseNumber(book, chapter, verse) {
+    const V = window.EmmausVersification;
+    const slug = String(book || '').toLowerCase().replace(/\s+/g, '_');
+    if (!V || !V.hasBook(slug)) return null;
+    const e = V.codexToKjv(slug, Number(chapter), Number(verse));
+    if (e.c === Number(chapter) && e.v === Number(verse)) return null;
+    return e.c === Number(chapter) ? `${e.v}` : `${e.c}:${e.v}`;
+  }
+
+  function chapterUsesLxxVerseNumbers(book, chapter) {
+    const V = window.EmmausVersification;
+    const slug = String(book || '').toLowerCase().replace(/\s+/g, '_');
+    return Boolean(V && V.hasBook(slug) && V.chapterShifted(slug, Number(chapter)));
+  }
+
   function resolveInlineVerseMatch(rawBookStr, num1Str, num2Str, num3Str, ctx = {}) {
     const cleanBk = String(rawBookStr || '').trim().toLowerCase().replace(/\./g, '').replace(/\s+/g, ' ');
     const n1 = parseInt(num1Str, 10);
@@ -1267,8 +1283,12 @@
       };
     }
 
-    const canonicalBook = BOOK_ALIASES[cleanBk] || ALL_BOOKS.find((b) => b.book.toLowerCase() === cleanBk)?.book;
+    let canonicalBook = BOOK_ALIASES[cleanBk] || ALL_BOOKS.find((b) => b.book.toLowerCase() === cleanBk)?.book;
     if (!canonicalBook) return null;
+    // KJV Apocrypha prints the Letter of Jeremiah as “Baruch 6”
+    if (canonicalBook === 'Baruch' && n1 === 6 && n2 != null) {
+      return resolveInlineVerseMatch('Letter of Jeremiah', String(n2), null, num3Str, ctx);
+    }
     const meta = BOOK_META_BY_NAME[canonicalBook];
     if (!meta) return null;
 
@@ -1297,13 +1317,17 @@
         ? `${canonicalBook} ${chapter}:${startVerse}–${endVerse}`
         : `${canonicalBook} ${chapter}:${startVerse}`;
     let note = '';
-    const mapped = meta.testament === 'OT' ? mapToCodexVerse(canonicalBook, chapter, startVerse, endVerse, ctx) : null;
+    const mapped = meta.testament !== 'NT' ? mapToCodexVerse(canonicalBook, chapter, startVerse, endVerse, ctx) : null;
     if (mapped) {
       chapter = mapped.chapter;
       startVerse = mapped.startVerse;
       endVerse = mapped.endVerse;
       label = mapped.label;
-      if (mapped.notInLxx) note = 'This verse has no exact counterpart in Brenton’s LXX; the closest codex verse is shown.';
+      if (mapped.letteredLxx) {
+        note = `Brenton prints this as LXX ${mapped.letteredLxx}, a lettered verse this codex chapter does not include yet; the closest codex verse is shown.`;
+      } else if (mapped.notInLxx) {
+        note = 'This verse has no exact counterpart in Brenton’s LXX; the closest codex verse is shown.';
+      }
     }
     const chapterId = `${slug}_${chapter}`;
     return {
@@ -1358,26 +1382,146 @@
         continue;
       }
       if (insideAnchor > 0) continue;
-      let beforeParts = null;
-      let afterParts = null;
-      parts[i] = part.replace(INLINE_VERSE_REF_REGEX, (fullMatch, bk, n1, n2, n3, offset) => {
-        // Plain-text surroundings (across <code>/<strong> tags) let the resolver honour “LXX …” and “[MT x:y]”
-        if (beforeParts === null) beforeParts = textBeforePart(parts, i);
-        if (afterParts === null) afterParts = textAfterPart(parts, i);
-        const before = (beforeParts + decodeBasicEntities(part.slice(0, offset))).slice(-24);
-        const after = (decodeBasicEntities(part.slice(offset + fullMatch.length)) + afterParts).slice(0, 64);
-        const resolved = resolveInlineVerseMatch(bk, n1, n2, n3, { before, after });
-        if (!resolved) return fullMatch;
-        const cls = resolved.isST ? 'inline-verse-ref is-st-ref' : 'inline-verse-ref';
-        const noteAttr = resolved.note ? ` data-ref-note="${escapeHtml(resolved.note)}"` : '';
-        return `<a href="#${escapeHtml(resolved.chapterId)}:${resolved.startVerse}" class="${cls}" data-ref-chapter="${escapeHtml(
-          resolved.chapterId
-        )}" data-ref-start="${resolved.startVerse}" data-ref-end="${resolved.endVerse}" data-ref-label="${escapeHtml(
-          resolved.label
-        )}"${noteAttr}>${fullMatch}</a>`;
-      });
+      parts[i] = linkifyTextPart(parts, i);
     }
     return parts.join('');
+  }
+
+  function verseRefAnchor(resolved, text) {
+    const cls = resolved.isST ? 'inline-verse-ref is-st-ref' : 'inline-verse-ref';
+    const noteAttr = resolved.note ? ` data-ref-note="${escapeHtml(resolved.note)}"` : '';
+    return `<a href="#${escapeHtml(resolved.chapterId)}:${resolved.startVerse}" class="${cls}" data-ref-chapter="${escapeHtml(
+      resolved.chapterId
+    )}" data-ref-start="${resolved.startVerse}" data-ref-end="${resolved.endVerse}" data-ref-label="${escapeHtml(
+      resolved.label
+    )}"${noteAttr}>${text}</a>`;
+  }
+
+  // “; 17:7” / “, 13” right after a reference continues it with the same book (and chapter for a bare verse).
+  // A bare 1–4 followed by a word is a numbered book (“, 2 Sam 7:12”), and “1,000” is a number — neither continues.
+  const REF_CONTINUATION_RE = /^(\s*[;,]\s*)(?:(\d{1,3}):)?(\d{1,3})(?:\s*([-–—])\s*(\d{1,3}))?(?![\d:])(?!,\d)/;
+  // “v. 5” / “vv. 6–8” — a verse of the chapter being read (its own notes are written against its verses)
+  const LOCAL_VERSE_RE = /\b(vv?)\.\s?(\d{1,3})(?:\s*[-–—]\s*(\d{1,3}))?(?![\d:])/g;
+
+  function isBookNumberPrefix(match, rest) {
+    return !match[2] && /^[1-4]$/.test(match[3]) && /^\s+[A-Za-z]/.test(rest);
+  }
+
+  /** Link a bare “v. N” to the open chapter. Labels next to it pick the numbering: KJV/Eng. ⇒ English, LXX/MT ⇒ LXX. */
+  function resolveLocalVerseRef(vStart, vEnd, before, after) {
+    const d = state.chapterData;
+    if (!d || !d.book || !Array.isArray(d.verses) || !state.currentId) return null;
+    if (/^\s+(?:of|in|from)\s/i.test(after)) return null; // “v. 3 of Psalm 22” is about another passage
+    const book = d.book;
+    const ch = Number(d.chapter);
+    const slug = book.toLowerCase().replace(/\s+/g, '_');
+    const V = window.EmmausVersification;
+    const prev = before.replace(/[\s`*(\[]+$/, '');
+    const engLabel = /(?:KJV|Eng\.?|English)$/.test(prev) || /^[\s`*]*\(?\s*(?:KJV|Eng\b)/.test(after);
+    const lxxLabel = /(?:^|[^A-Za-z])(?:LXX|MT|Brenton)$/.test(prev) || /^[\s`*]*\(?\s*(?:LXX|MT)\b/.test(after);
+    let s = vStart;
+    let e = Math.max(vStart, vEnd || vStart);
+    if (V && V.hasBook(slug) && (engLabel || lxxLabel)) {
+      const scheme = engLabel ? 'kjv' : 'lxx';
+      const srcCh = scheme === 'lxx' ? V.codexToLxx(slug, ch, d.verses[0]?.verse || 1).c : ch;
+      const a = V.toCodex(slug, srcCh, s, scheme);
+      const b = V.toCodex(slug, srcCh, e, scheme);
+      if (a.c !== ch) return null;
+      s = a.v;
+      e = b.c === ch ? Math.max(a.v, b.v) : a.v;
+    }
+    if (!d.verses.some((v) => v.verse === s)) return null;
+    let engNote = '';
+    if (V && V.hasBook(slug) && V.chapterShifted(slug, ch)) {
+      const es = V.codexToKjv(slug, ch, s);
+      const ee = V.codexToKjv(slug, ch, e);
+      if (es.c !== ch || es.v !== s || ee.v !== e) {
+        engNote = ` (Eng. ${es.c}:${es.v}${e > s ? (ee.c === es.c ? `–${ee.v}` : `–${ee.c}:${ee.v}`) : ''})`;
+      }
+    }
+    return {
+      chapterId: state.currentId,
+      startVerse: s,
+      endVerse: e,
+      isST: BOOK_META_BY_NAME[book]?.testament === 'ST',
+      label: `${book} ${ch}:${s}${e > s ? `–${e}` : ''}${engNote}`,
+      note: ''
+    };
+  }
+
+  /** Link every reference in one text part of the rendered HTML (tags already split off) */
+  function linkifyTextPart(parts, i) {
+    const part = parts[i];
+    let beforeParts = null;
+    let afterParts = null;
+    const ctxBefore = (upto) => {
+      if (beforeParts === null) beforeParts = textBeforePart(parts, i);
+      return (beforeParts + decodeBasicEntities(part.slice(0, upto))).slice(-24);
+    };
+    const ctxAfter = (from) => {
+      if (afterParts === null) afterParts = textAfterPart(parts, i);
+      return (decodeBasicEntities(part.slice(from)) + afterParts).slice(0, 64);
+    };
+
+    // 1. Book references (+ their continuations)
+    const spans = [];
+    const re = new RegExp(INLINE_VERSE_REF_REGEX.source, 'gi');
+    let m;
+    while ((m = re.exec(part))) {
+      const [fullMatch, bk, n1, n2, n3] = m;
+      const offset = m.index;
+      // Plain-text surroundings (across <code>/<strong> tags) let the resolver honour “LXX …” and “[MT x:y]”
+      const before = ctxBefore(offset);
+      let pos = offset + fullMatch.length;
+      const resolved = resolveInlineVerseMatch(bk, n1, n2, n3, { before, after: ctxAfter(pos) });
+      if (!resolved) continue;
+      spans.push({ start: offset, end: pos, html: verseRefAnchor(resolved, fullMatch) });
+      let chapter = n2 != null ? parseInt(n1, 10) : 1;
+      let cm;
+      while ((cm = REF_CONTINUATION_RE.exec(part.slice(pos)))) {
+        const rest = part.slice(pos + cm[0].length);
+        if (isBookNumberPrefix(cm, rest)) break;
+        const ch = cm[2] ? parseInt(cm[2], 10) : chapter;
+        const r2 = resolveInlineVerseMatch(bk, String(ch), cm[3], cm[5], { before, after: ctxAfter(pos + cm[0].length) });
+        if (!r2) break;
+        spans.push({ start: pos + cm[1].length, end: pos + cm[0].length, html: verseRefAnchor(r2, cm[0].slice(cm[1].length)) });
+        chapter = ch;
+        pos += cm[0].length;
+      }
+      re.lastIndex = pos;
+    }
+
+    // 2. Bare “v. N” references to the open chapter (outside the book references found above)
+    const localRe = new RegExp(LOCAL_VERSE_RE.source, 'g');
+    while ((m = localRe.exec(part))) {
+      const offset = m.index;
+      let pos = offset + m[0].length;
+      if (spans.some((s) => offset < s.end && pos > s.start)) continue;
+      const before = ctxBefore(offset);
+      const resolved = resolveLocalVerseRef(parseInt(m[2], 10), m[3] ? parseInt(m[3], 10) : null, before, ctxAfter(pos));
+      if (!resolved) continue;
+      spans.push({ start: offset, end: pos, html: verseRefAnchor(resolved, m[0]) });
+      let cm;
+      while ((cm = REF_CONTINUATION_RE.exec(part.slice(pos)))) {
+        if (cm[2] || isBookNumberPrefix(cm, part.slice(pos + cm[0].length))) break;
+        const r2 = resolveLocalVerseRef(parseInt(cm[3], 10), cm[5] ? parseInt(cm[5], 10) : null, before, ctxAfter(pos + cm[0].length));
+        if (!r2) break;
+        spans.push({ start: pos + cm[1].length, end: pos + cm[0].length, html: verseRefAnchor(r2, cm[0].slice(cm[1].length)) });
+        pos += cm[0].length;
+      }
+      localRe.lastIndex = pos;
+    }
+
+    if (!spans.length) return part;
+    spans.sort((a, b) => a.start - b.start);
+    let out = '';
+    let at = 0;
+    for (const s of spans) {
+      if (s.start < at) continue;
+      out += part.slice(at, s.start) + s.html;
+      at = s.end;
+    }
+    return out + part.slice(at);
   }
 
   function formatInlineMarkdown(str = '') {
@@ -1477,7 +1621,7 @@
     let codexChapter = chapter;
     let codexVerse = verse;
     let codexEndVerse = endVerse;
-    if (BOOK_META_BY_NAME[canonicalBook]?.testament === 'OT' && m[3]) {
+    if (BOOK_META_BY_NAME[canonicalBook] && BOOK_META_BY_NAME[canonicalBook].testament !== 'NT' && m[3]) {
       const rawStr = String(raw);
       const refEnd = rawStr.indexOf(m[0]) >= 0 ? rawStr.indexOf(m[0]) + m[0].length : -1;
       const mapped = mapToCodexVerse(canonicalBook, chapter, verse, endVerse, {
@@ -2747,6 +2891,11 @@
       : String(lxxCh) !== String(d.chapter)
       ? `${lxxBookPrefix}MT ${d.chapter} ⇄ LXX ${lxxCh}`
       : `${lxxBookPrefix}MT ${d.chapter} = LXX ${lxxCh}`;
+    const lxxVerseNums = !isST && !isNT && chapterUsesLxxVerseNumbers(d.book, d.chapter);
+    if (lxxVerseNums) dom.metaMapping.textContent += ' · LXX verse numbers';
+    dom.metaMapping.title = lxxVerseNums
+      ? 'Verses here are numbered as in Brenton’s Septuagint; the small “Eng.” number under a verse number gives its English (KJV) verse.'
+      : '';
     updatePickerTrigger();
 
     const titleSuffix = d.chapter_subtitle ? ` — ${d.chapter_subtitle}` : '';
@@ -3130,11 +3279,17 @@
 
         const isActive = activeVerseNum === v.verse && state.lensMode !== 'veiled';
         const hasVisible = visibleHls.length > 0;
+        const engNum = englishVerseNumber(state.chapterData.book, state.chapterData.chapter, v.verse);
+        const engHtml = engNum
+          ? `<span class="verse-eng" title="In English (KJV) Bibles this is ${escapeHtml(
+              `${state.chapterData.book} ${engNum.includes(':') ? engNum : `${state.chapterData.chapter}:${engNum}`}`
+            )}">Eng.<br />${escapeHtml(engNum)}</span>`
+          : '';
 
         return `
           <div class="verse-row ${isActive ? 'is-active' : ''} ${hasVisible ? 'has-visible-hl' : ''}" data-verse="${v.verse}">
             <div class="verse-rail">${railHtml}</div>
-            <div class="verse-num">${v.verse}</div>
+            <div class="verse-num">${v.verse}${engHtml}</div>
             <div class="verse-text">${buildAnnotatedVerseHtml(v)}</div>
           </div>
         `;
@@ -4566,21 +4721,19 @@
   async function fetchChapterDataForPreview(chapterId) {
     if (!chapterId) return null;
     if (state.cache[chapterId]) return state.cache[chapterId];
-    if (EMBEDDED_CHAPTERS[chapterId]) {
-      state.cache[chapterId] = EMBEDDED_CHAPTERS[chapterId];
-      return state.cache[chapterId];
-    }
     if (vrefFetchPromises[chapterId]) return vrefFetchPromises[chapterId];
 
+    // Live Brenton/KJV chapter file first; the embedded (WEB) samples are only an offline file:// fallback
     const entry = getManifestById(chapterId);
     const fileUrl = entry?.file || `chapters/${chapterId}.json`;
     vrefFetchPromises[chapterId] = fetch(fileUrl, { cache: 'no-cache' })
       .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
-        if (data) state.cache[chapterId] = data;
-        return data;
-      })
       .catch(() => null)
+      .then((data) => {
+        const result = data || EMBEDDED_CHAPTERS[chapterId] || null;
+        if (result) state.cache[chapterId] = result;
+        return result;
+      })
       .finally(() => {
         delete vrefFetchPromises[chapterId];
       });
@@ -4671,14 +4824,14 @@
         ? 'KJV · GNT'
         : entry.lxxDiff
         ? `MT ${entry.chapter} ⇄ ${entry.lxxLabel}`
-        : `Brenton ${entry.lxxLabel || 'LXX'}`
+        : `Brenton ${entry.lxxLabel || 'LXX'}${chapterUsesLxxVerseNumbers(entry.book, entry.chapter) ? ' · LXX verse nos.' : ''}`
       : 'Codex';
     if (dom.vrefPopGoBtn) {
       dom.vrefPopGoBtn.textContent = `Open ${displayLabel} →`;
     }
 
     const noteHtml = note ? `<p class="vref-pop-more">${escapeHtml(note)}</p>` : '';
-    const cached = state.cache[chapterId] || EMBEDDED_CHAPTERS[chapterId];
+    const cached = state.cache[chapterId];
     if (cached) {
       dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverBody(cached, vStart, vEnd);
     } else {

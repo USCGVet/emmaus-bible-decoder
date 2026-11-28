@@ -42,7 +42,10 @@ OT chapter files mix numbering systems (Psalms, Malachi and Jeremiah follow Engl
 Writing convention for notes:
 - `Micah 5:2` — plain refs use **English (KJV) numbering**.
 - `LXX Psalm 117:22` — an `LXX` (or `Brenton`) prefix means **LXX numbering**.
-- `Psalm 15:10 [MT 16:10]`, `Micah 5:2 (LXX 5:1)`, `Exod 22:17 MT / KJV 22:18` — a bracketed or labelled alternate is honoured automatically.
+- `Psalm 15:10 [KJV 16:10]`, `Micah 5:2 (LXX 5:1)`, `Exod 22:17 MT / KJV 22:18` — a bracketed or labelled alternate is honoured automatically. Use `MT` only for true Hebrew numbering (Hebrew counts Psalm titles as verses) and `KJV` for English numbering.
+- `Deut 13:6; 17:7; 19:19` / `Jer 51:7, 13` — every item in a list links; a bare `v. 5` / `vv. 6–8` links to the chapter being read (`KJV v. 3` = English numbering).
+- In chapters numbered like Brenton’s LXX, a small **Eng.** number under each verse number gives its English (KJV) verse.
+- Brenton’s *lettered* verses (e.g. Tobit 4:7a–l, 3 Kingdoms 12:24a–z, Proverbs 24:22a–t) are not yet in the chapter files; references to them say so in the popover.
 
 Tools:
 - `python tools/build_versification.py` — rebuilds the verse map in `versification.js` (run after adding or re-numbering OT chapters; downloads public-domain Brenton/KJV texts into `tools/versification_src/` once).

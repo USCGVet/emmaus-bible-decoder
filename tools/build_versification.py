@@ -81,10 +81,36 @@ BOOKS = [
     ('Haggai', 'haggai', 'HAG', 'HAG', 'HAG', 'HAG'),
     ('Zechariah', 'zechariah', 'ZEC', 'ZEC', 'ZEC', 'ZEC'),
     ('Malachi', 'malachi', 'MAL', 'MAL', 'MAL', 'MAL'),
+    # Second Temple / deuterocanonical books with both a KJV-Apocrypha and a Brenton text
+    ('Tobit', 'tobit', 'TOB', 'TOB', 'TOB', 'TOB'),
+    ('Judith', 'judith', 'JDT', 'JDT', 'JDT', 'JDT'),
+    ('Wisdom of Solomon', 'wisdom_of_solomon', 'WIS', 'WIS', 'WIS', 'WIS'),
+    ('Sirach', 'sirach', 'SIR', 'SIR', 'SIR', 'SIR'),
+    ('Baruch', 'baruch', 'BAR', 'BAR', 'BAR', 'BAR'),
+    ('1 Esdras', '1_esdras', '1ES', '1ES', '1ES', '1ES'),
+    ('Prayer of Manasseh', 'prayer_of_manasseh', 'PRM', 'PRM', 'MAN', 'MAN'),
+    ('1 Maccabees', '1_maccabees', '1MA', '1MA', '1MA', '1MA'),
+    ('2 Maccabees', '2_maccabees', '2MA', '2MA', '2MA', '2MA'),
+    ('Susanna', 'susanna', 'SUS', 'SUS', 'SUS', 'SUS'),
+    ('Bel and the Dragon', 'bel_and_the_dragon', 'BEL', 'BEL', 'BEL', 'BEL'),
 ]
 
 BONUS = 0.2          # preference for the chapter's chosen numbering hypothesis in the one-to-one matching
 FUZZY_MIN = 0.45     # minimum similarity for a fuzzy codex->Brenton text match
+# narrative books where the LXX moves passages far from their English position (Exod 35-40, 3 Kgdms 4-7 ...)
+FAR_SEARCH_BOOKS = {'exodus', 'numbers', 'joshua', '1_samuel', '2_samuel', '1_kings', '2_kings',
+                    '1_chronicles', '2_chronicles', 'nehemiah'}
+# hand-verified English -> codex relocations the automatic matcher misses: (slug, ch, v) -> (codex ch, codex v)
+MANUAL_KJV = {
+    # Exodus 37-38: the ark, mercy seat, altar and silver sockets sit in different LXX chapters
+    ('exodus', 37, 1): (38, 1), ('exodus', 37, 3): (38, 3), ('exodus', 37, 5): (38, 4), ('exodus', 37, 6): (38, 5),
+    ('exodus', 38, 1): (38, 22), ('exodus', 38, 3): (38, 23),
+    ('exodus', 38, 8): (38, 26),  # the laver from the women's mirrors
+    ('exodus', 38, 27): (39, 4),
+    # 3 Kingdoms 7: Solomon's own palace (Eng. 7:1-12) follows the temple furnishings as LXX 7:38-50
+    ('1_kings', 7, 1): (7, 38), ('1_kings', 7, 2): (7, 39), ('1_kings', 7, 6): (7, 43), ('1_kings', 7, 9): (7, 46),
+    ('1_kings', 7, 12): (7, 49), ('1_kings', 7, 15): (7, 3), ('1_kings', 7, 16): (7, 4),
+}
 
 
 # ----------------------------------------------------------------------------- sources
@@ -231,7 +257,7 @@ def main():
             return None
         return (e[1], e[2])
 
-    data = {'books': {}, 'kjv': {}, 'lxx': {}, 'codexLxx': {}, 'codexKjv': {}, 'kjvNone': {}}
+    data = {'books': {}, 'kjv': {}, 'lxx': {}, 'codexLxx': {}, 'codexKjv': {}, 'kjvNone': {}, 'kjvLettered': {}}
     totals = collections.Counter()
 
     for book, slug, kcode, bcode, ecode, lcode in BOOKS:
@@ -347,6 +373,53 @@ def main():
                 continue
             c_used[cv] = k
             k_used[k] = cv
+        # far search: the LXX moves whole passages (Exod 35-40, 3 Kingdoms, Prov 24-31 ...). English verses still
+        # unmatched or only weakly matched look across nearby chapters for a clearly better, unique counterpart.
+        def shared_words(a, b):
+            return len(set(toks(a)) & set(toks(b)))
+
+        # Only narrative books where the LXX relocates passages; in poetry recurring wording misleads the search.
+        far_rounds = 4 if slug in FAR_SEARCH_BOOKS else 0
+        for _ in range(far_rounds):
+            ksim = {k: sim(C[cv], K[k]) for k, cv in k_used.items()}
+            csim = {cv: ksim[k] for k, cv in k_used.items() if c_used.get(cv) == k}
+            moved = 0
+            for k in sorted(K):
+                if k in C and omitted(C[k]):
+                    continue  # the codex keeps an honest “[Omitted in the Septuagint]” placeholder here
+                cur = ksim.get(k, 0.0)
+                if cur >= 0.15:
+                    continue
+                scored = sorted(((sim(C[cv], K[k]), cv) for cv in C
+                                 if abs(cv[0] - k[0]) <= 6 and not omitted(C[cv])), reverse=True)
+                if not scored:
+                    continue
+                best_s, best_cv = scored[0]
+                second = scored[1][0] if len(scored) > 1 else 0.0
+                if best_s < 0.35 or best_s - second < 0.08 or best_s < cur + 0.2:
+                    continue
+                if shared_words(C[best_cv], K[k]) < 2:
+                    continue  # one shared word stem is not evidence (e.g. “beseech” / “Beseleel”)
+                if best_s <= csim.get(best_cv, 0.0) + 0.05:
+                    continue  # that codex verse already matches its own English verse as well or better
+                old_k = c_used.get(best_cv)
+                if old_k is not None and k_used.get(old_k) == best_cv and ksim.get(old_k, 0.0) < 0.25:
+                    del k_used[old_k]  # a weak previous claim gives way; a decent one keeps sharing the verse
+                    ksim.pop(old_k, None)
+                prev_cv = k_used.get(k)
+                if prev_cv is not None and c_used.get(prev_cv) == k:
+                    del c_used[prev_cv]
+                    csim.pop(prev_cv, None)
+                k_used[k] = best_cv
+                c_used[best_cv] = k
+                ksim[k] = csim[best_cv] = best_s
+                moved += 1
+                totals['far_moves'] += 1
+            if not moved:
+                break
+        for (mslug, mc, mv), target in MANUAL_KJV.items():
+            if mslug == slug and target in C:
+                k_used[(mc, mv)] = target
         # leftovers: English verse merged into a neighbouring LXX verse
         merged = set()
         for k in sorted(K):
@@ -438,6 +511,23 @@ def main():
                 data[key][slug] = r
         if none:
             data['kjvNone'][slug] = set_runs(none)
+            # Some “missing” English verses ARE in Brenton, as lettered verses (Tob 4:7a-l, 3 Kgdms 12:24a-z ...)
+            # that the codex chapter files do not include. Record them so the popover can say so honestly.
+            lettered = [(key, t) for key, t in bv.items() if key[2]]
+            hits = []
+            for k in sorted(none):
+                best, bs = None, 0.0
+                for key, t in lettered:
+                    if abs(key[0] - k[0]) > 3:
+                        continue
+                    s = sim(t, K[k])
+                    if s > bs:
+                        best, bs = key, s
+                if best and bs >= 0.4:
+                    hits.append([k[0], k[1], f'{best[0]}:{best[1]}{best[2]}'])
+            if hits:
+                data['kjvLettered'][slug] = hits
+                totals['kjv_lettered'] += len(hits)
         totals['kjv_remapped'] += len(kjv_entries)
         totals['kjv_merged'] += len(merged)
         totals['kjv_not_in_lxx'] += len(none)
@@ -453,8 +543,9 @@ def main():
         f.write(js)
     print('  codex->Brenton text matches:', dict((k, totals[k]) for k in ('exact', 'fuzzy', 'unmatched', 'omitted')))
     print('  English refs remapped:', totals['kjv_remapped'], '| merged into neighbour:', totals['kjv_merged'],
-          '| no LXX counterpart:', totals['kjv_not_in_lxx'])
-    print('  LXX refs remapped:', totals['lxx_remapped'])
+          '| no LXX counterpart:', totals['kjv_not_in_lxx'], '(of which Brenton lettered verses missing from codex:',
+          str(totals['kjv_lettered']) + ')')
+    print('  LXX refs remapped:', totals['lxx_remapped'], '| far re-orderings found:', totals['far_moves'])
     print(f'  wrote {os.path.relpath(OUT_JS, ROOT)} ({len(payload) // 1024} KB data)')
 
 
