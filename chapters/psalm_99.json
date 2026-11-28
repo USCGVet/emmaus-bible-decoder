@@ -1,0 +1,138 @@
+{
+  "book": "Psalm",
+  "chapter": 99,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The final enthronement psalm of the Book IV cycle (`Ps 93–99`), structured around a thunderous triple *Sanctus* refrain — “He is holy!” (`vv. 3, 5, 9` ↔ `Isa 6:3; Rev 4:8`) — exalting YHWH enthroned between the cherubim in Zion (`vv. 1–2`), loving righteous equity (`v. 4`), and honoring the priestly intercession of Moses, Aaron, and Samuel from the pillar of cloud (`vv. 6–8`), showing a God who is simultaneously propitious in forgiveness and uncompromisingly holy against sin.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Psalm of David. The Lord reigns;—let the people rage; [it is he] that sits upon the cherubs, let the earth be moved.",
+      "highlights": [
+        {
+          "phrase": "The Lord reigns;—let the people rage; [it is he] that sits upon the cherubs, let the earth be moved.",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "YHWH Reigns Between the Cherubim — The Mercy-Seat Throne",
+          "hebrew": "יְהוָה מָלָךְ יִרְגְּזוּ עַמִּים יֹשֵׁב כְּרוּבִים תָּנוּט הָאָרֶץ (“YHWH reigns! Let the peoples tremble; He sits enthroned upon the cherubim; let the earth quake.”)",
+          "lxx_greek": "Ὁ κύριος ἐβασίλευσεν, ὀργιζέσθωσαν λαοί· ὁ καθήμενος ἐπὶ τῶν χερουβιν, σαλευθήτω ἡ γῆ (“The Lord reigned — let peoples rage; He who sits upon the cherubim — let the earth be shaken.”)",
+          "emmaus_note": "Hebrew `yirgezu` (“tremble/quake”) is rendered by the LXX as `ὀργιζέσθωσαν` (“let the peoples rage”) — directly echoed in `Revelation 11:18` (“And the nations were angry [`ὠργίσθησαν`], and Thy wrath is come”) right after the seventh trumpet announces that the kingdoms of this world have become the kingdom of our Lord and His Christ (`Rev 11:15–17`)! Enthroned over the golden cherubim of the Mercy Seat (`Exod 25:22`), YHWH unites cosmic sovereignty with atoning blood.",
+          "cross_refs": [
+            "Revelation 11:15-18",
+            "Exodus 25:22",
+            "Psalm 80:1",
+            "Isaiah 37:16"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "The Lord is great in Sion, and is high over all the people.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Let them give thanks to thy great name; for it is terrible and holy.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the king's honour loves judgment; thou hast prepared equity, thou hast wrought judgment and justice in Jacob.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And the king's honour loves judgment;",
+          "note": "MT reads `וְעֹז מֶלֶךְ מִשְׁפָּט אָהֵב` (“And the strength of the King loves justice”); LXX reads `τιμὴ βασιλέως` (“the honor of the King”). Unlike pagan tyrants whose might makes right, Israel’s King measures His honor by righteous justice."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Exalt ye the Lord our God, and worship [at] his footstool; for he is holy.",
+      "highlights": [
+        {
+          "phrase": "Exalt ye the Lord our God, and worship [at] his footstool; for he is holy.",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "Triple “He Is Holy!” — The Earthly Sanctus Echoing Isaiah 6 & Revelation 4",
+          "hebrew": "רוֹמְמוּ יְהוָה אֱלֹהֵינוּ וְהִשְׁתַּחֲווּ לַהֲדֹם רַגְלָיו קָדוֹשׁ הוּא (“Exalt YHWH our God and bow down at His footstool; holy is He!”)",
+          "lxx_greek": "ὑψοῦτε κύριον τὸν θεὸν ἡμῶν καὶ προσκυνεῖτε τῷ ὑποποδίῳ τῶν ποδῶν αὐτοῦ, ὅτι ἅγιός ἐστιν (“Exalt the Lord our God and worship His footstool, because He is holy.”)",
+          "emmaus_note": "`Psalm 99` is built in three deliberate stanzas (`vv. 1–3, 4–5, 6–9`), each culminating in the Trisagion declaration: “it is holy” (`v. 3`), “for He is holy” (`v. 5`), “for YHWH our God is holy” (`v. 9`) — Israel’s liturgical answer on earth to the seraphim’s triple “Holy, holy, holy!” in `Isaiah 6:3` and the four living creatures in `Revelation 4:8`. “His footstool” (`hadom raglav`) refers to the Ark of the Covenant in Zion (`1 Chr 28:2; Ps 132:7`) and ultimately the earth itself (`Isa 66:1; Matt 5:35`).",
+          "cross_refs": [
+            "Isaiah 6:3",
+            "Revelation 4:8",
+            "1 Chronicles 28:2",
+            "Matthew 5:35"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Moses and Aaron among his priests, and Samuel among them that call upon his name; they called upon the Lord, and he heard them.",
+      "highlights": [
+        {
+          "phrase": "Moses and Aaron among his priests, and Samuel among them that call upon his name; they called upon the Lord, and he heard them.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Moses, Aaron & Samuel — Intercessors Before the Pillar of Cloud",
+          "hebrew": "מֹשֶׁה וְאַהֲרֹן בְּכֹהֲנָיו וּשְׁמוּאֵל בְּקֹרְאֵי שְׁמוֹ קֹרִאים אֶל־יְהוָה וְהוּא יַעֲנֵם (“Moses and Aaron were among His priests, Samuel also was among those who called upon His name; they called to YHWH and He answered them.”)",
+          "lxx_greek": "Μωϋσῆς καὶ Ααρων ἐν τοῖς ἱερεῦσιν αὐτοῦ, καὶ Σαμουηλ ἐν τοῖς ἐπικαλουμένοις τὸ ὄνομα αὐτοῦ· ἐπεκαλοῦντο τὸν κύριον, καὶ αὐτὸς εἰσήκουσεν αὐτῶν (“Moses and Aaron among His priests, and Samuel among those calling upon His name; they called upon the Lord, and He Himself heard them.”)",
+          "emmaus_note": "Calling Moses one of God’s “priests” (`kohanim`) recalls his pre-Aaronic priestly ministry at Sinai (`Exod 24:6–8; Lev 8`) when he sprinkled the blood of the covenant and consecrated Aaron himself. Pairing Moses and Samuel as supreme intercessors reappears in `Jeremiah 15:1` (“Though Moses and Samuel stood before Me”), pointing forward to the greater Priest-Prophet who ever lives to make intercession (`Heb 7:25`).",
+          "cross_refs": [
+            "Jeremiah 15:1",
+            "Exodus 24:6-8",
+            "1 Samuel 7:9",
+            "Hebrews 7:25"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "He spoke to them in a pillar of cloud; they kept his testimonies, and the ordinances which he gave them.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "O Lord our God, thou heardest them; O God, thou becamest propitious to them, though thou didst take vengeance on all their devices.",
+      "highlights": [
+        {
+          "phrase": "O God, thou becamest propitious to them, though thou didst take vengeance on all their devices.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "Propitious Yet Holy — Forgiving Sinners While Judging Sin",
+          "hebrew": "אֵל נֹשֵׂא הָיִיתָ לָהֶם וְנֹקֵם עַל־עֲלִילוֹתָם (“A forgiving [sin-bearing] God You were to them, yet an avenger of their wrongdoings.”)",
+          "lxx_greek": "ὁ θεός, σὺ εὐίλατος ἐγίνου αὐτοῖς καὶ ἐκδικῶν ἐπὶ πάντα τὰ ἐπιτηδεύματα αὐτῶν (“O God, You became propitious to them, and avenging upon all their practices.”)",
+          "emmaus_note": "Hebrew `El nose` (“a sin-lifting / forgiving God,” `Exod 34:7`) is translated by the LXX with the rare mercy-seat adjective `εὐίλατος` (“propitious / reconciled,” from the same root as `ἱλαστήριον`, `Rom 3:25`). God forgave Israel (and even Moses and Aaron personally!) while still disciplining their rebellious devices (`Num 14:20–23; 20:12`). Only at the Cross do `εὐίλατος` (propitious forgiveness) and `ἐκδικῶν` (full justice against sin) meet without either compromising the other (`Rom 3:25–26`).",
+          "cross_refs": [
+            "Exodus 34:6-7",
+            "Romans 3:25-26",
+            "Numbers 14:20-23",
+            "Hebrews 12:6"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Exalt ye the Lord our God, and worship at his holy mountain; for the Lord our God is holy.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "worship at his holy mountain; for the Lord our God is holy.",
+          "note": "Third and climactic Trisagion refrain (`vv. 3, 5, 9`), shifting from “worship at His footstool” (`v. 5`) up to “worship at His holy mountain” (`v. 9`, Mount Zion / heavenly Jerusalem, `Heb 12:22`)."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 98,
+  "exhibits": [
+    {
+      "title": "Psalm 99’s Three-Part Liturgical Architecture — The Earthly Trisagion",
+      "body": "`Psalm 99` closes the Book IV Royal Enthronement sequence (`Ps 93, 95–99`) with an unmistakable threefold holiness structure: **Stanza 1 (`vv. 1–3`)** celebrates YHWH’s universal Majesty in Zion → *“for it is holy”*; **Stanza 2 (`vv. 4–5`)** celebrates YHWH’s righteous Equity in Jacob → *“for He is holy”*; **Stanza 3 (`vv. 6–9`)** celebrates YHWH’s forgiving-yet-chastening Covenant Fellowship through Moses, Aaron, and Samuel → *“for the Lord our God is holy.”* Just as `Isaiah 6:3` and `Revelation 4:8` surround the heavenly throne with a threefold *Holy*, `Psalm 99` teaches the earthly congregation to echo heaven’s song."
+    }
+  ]
+}

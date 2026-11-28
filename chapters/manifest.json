@@ -3598,6 +3598,28 @@
       "subtitle": "The Secret Place of the Most High (LXX Psalm 90) — Sheltered Under His Wings (vv. 1–4 → Job "
     },
     {
+      "id": "psalm_92",
+      "file": "chapters/psalm_92.json",
+      "book": "Psalm",
+      "chapter": 92,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 92",
+      "lxxLabel": "LXX 91",
+      "subtitle": "The Sole Sabbath-Day Psalm — Fresh Anointing Oil (`v. 10` — Personal Note!) & Fruitful Old A"
+    },
+    {
+      "id": "psalm_93",
+      "file": "chapters/psalm_93.json",
+      "book": "Psalm",
+      "chapter": 93,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 93",
+      "lxxLabel": "LXX 92",
+      "subtitle": "“THE LORD REIGNS!” — Eternal Throne Above Roaring Chaos Waters (`vv. 1–5` = `LXX 92:1–5`) — "
+    },
+    {
       "id": "psalm_94",
       "file": "chapters/psalm_94.json",
       "book": "Psalm",
@@ -3609,6 +3631,83 @@
       "subtitle": "Paul’s Hidden Anti-Boasting Courtroom Behind Romans 11: A Second Temple Wednesday Psalm (LXX"
     },
     {
+      "id": "psalm_95",
+      "file": "chapters/psalm_95.json",
+      "book": "Psalm",
+      "chapter": 95,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 95",
+      "lxxLabel": "LXX 94",
+      "subtitle": "“TODAY, If Ye Will Hear His Voice!” (`vv. 7–11` — Personal Note: Verbatim LXX Quote in `Hebr"
+    },
+    {
+      "id": "psalm_96",
+      "file": "chapters/psalm_96.json",
+      "book": "Psalm",
+      "chapter": 96,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 96",
+      "lxxLabel": "LXX 95",
+      "subtitle": "Preaching the Gospel Among All Nations, Pagan Gods = Demons (`v. 5` → `1 Cor 10:20`) & Justi"
+    },
+    {
+      "id": "psalm_97",
+      "file": "chapters/psalm_97.json",
+      "book": "Psalm",
+      "chapter": 97,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 97",
+      "lxxLabel": "LXX 96",
+      "subtitle": "“Worship Him, All Ye His Angels!” (`v. 7` → Verbatim LXX Deity Lock in `Hebrews 1:6`!) & Lig"
+    },
+    {
+      "id": "psalm_98",
+      "file": "chapters/psalm_98.json",
+      "book": "Psalm",
+      "chapter": 98,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 98",
+      "lxxLabel": "LXX 97",
+      "subtitle": "The cosmic victory hymn of YHWH’s uncovered Holy Arm (`v. 1` ↔ `Isa 52:10`), revealing salva"
+    },
+    {
+      "id": "psalm_99",
+      "file": "chapters/psalm_99.json",
+      "book": "Psalm",
+      "chapter": 99,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 99",
+      "lxxLabel": "LXX 98",
+      "subtitle": "The final enthronement psalm of the Book IV cycle (`Ps 93–99`), structured around a thundero"
+    },
+    {
+      "id": "psalm_100",
+      "file": "chapters/psalm_100.json",
+      "book": "Psalm",
+      "chapter": 100,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 100",
+      "lxxLabel": "LXX 99",
+      "subtitle": "The grand liturgical doxology closing the Royal Enthronement cycle (`Ps 93–100`) and the ONL"
+    },
+    {
+      "id": "psalm_101",
+      "file": "chapters/psalm_101.json",
+      "book": "Psalm",
+      "chapter": 101,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 101",
+      "lxxLabel": "LXX 100",
+      "subtitle": "David’s “Prince’s Mirror” — a royal coronation oath of personal and national integrity (`vv."
+    },
+    {
       "id": "psalm_102",
       "file": "chapters/psalm_102.json",
       "book": "Psalm",
@@ -3618,6 +3717,50 @@
       "label": "Psalm 102",
       "lxxLabel": "LXX 101",
       "subtitle": "A prophetic lament of the afflicted Messiah and exiled Zion: locking Zion’s restoration expl"
+    },
+    {
+      "id": "psalm_103",
+      "file": "chapters/psalm_103.json",
+      "book": "Psalm",
+      "chapter": 103,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 103",
+      "lxxLabel": "LXX 102",
+      "subtitle": "David’s soaring hymn of pure praise — containing not a single petition or complaint — summon"
+    },
+    {
+      "id": "psalm_104",
+      "file": "chapters/psalm_104.json",
+      "book": "Psalm",
+      "chapter": 104,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 104",
+      "lxxLabel": "LXX 103",
+      "subtitle": "The poetic twin of `Genesis 1` — tracing all six Days of Creation from light (`v. 2`) and up"
+    },
+    {
+      "id": "psalm_105",
+      "file": "chapters/psalm_105.json",
+      "book": "Psalm",
+      "chapter": 105,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 105",
+      "lxxLabel": "LXX 104",
+      "subtitle": "Israel’s great historical praise-charter tracing YHWH’s unbroken faithfulness from the **Eve"
+    },
+    {
+      "id": "psalm_106",
+      "file": "chapters/psalm_106.json",
+      "book": "Psalm",
+      "chapter": 106,
+      "testament": "OT",
+      "section": "Psalms & Wisdom",
+      "label": "Psalm 106",
+      "lxxLabel": "LXX 105",
+      "subtitle": "The sober penitential twin to `Psalm 105` — closing **Book IV of the Psalter (`Ps 90–106`)**"
     },
     {
       "id": "psalm_107",

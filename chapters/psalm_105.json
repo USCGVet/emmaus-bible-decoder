@@ -1,0 +1,334 @@
+{
+  "book": "Psalm",
+  "chapter": 105,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Israel’s great historical praise-charter tracing YHWH’s unbroken faithfulness from the **Everlasting Covenant to Abraham, Isaac, Jacob & the Land of Canaan (`vv. 8–11`)** through the providential sufferings and exaltation of **Joseph (`vv. 17–22`)**, the Egyptian hostility and deception (`v. 25`), the signs of **Moses and Aaron (`vv. 26–36`)**, and the **Cloven Rock pouring rivers in dry places (`v. 41`)**. Integrates ALL THREE personal study notes: **`v. 25`** (end-time deception & “the lie,” `2 Thess 2:11`), **`v. 26`** (the Two Witnesses performing signs, `Rev 11:3–6`), and **`v. 41`** (the pierced side of Jesus flowing with blood and water, `John 19:34; 1 Cor 10:4`)!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Alleluia. Give thanks to the Lord, and call upon his name; declare his works among the heathen.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Sing to him, yea, sing praises to him: tell forth all his wonderful works.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Glory in his holy name: let the heart of them that seek the Lord rejoice.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Seek ye the Lord, and be strengthened; seek his face continually.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Remember his wonderful works that he has done; his wonders, and the judgments of his mouth;",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "[ye] seed of Abraam, his servants, [ye] children of Jacob, his chosen ones.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "He is the Lord our God; his judgments are in all the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "He has remembered his covenant for ever, the word which he commanded for a thousand generations:",
+      "highlights": [
+        {
+          "phrase": "He has remembered his covenant for ever, the word which he commanded for a thousand generations:",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "The Everlasting Abrahamic Land Charter — “A Thousand Generations!”",
+          "hebrew": "זָכַר לְעוֹלָם בְּרִיתוֹ דָּבָר צִוָּה לְאֶלֶף דּוֹר (“He has remembered His covenant forever, the word He commanded for a thousand generations.”)",
+          "lxx_greek": "ἐμνήσθη εἰς τὸν αἰῶνα διαθήκης αὐτοῦ, λόγου, οὗ ἐνετείλατο εἰς χιλίας γενεάς (“He remembered unto the age His covenant, the word which He commanded unto a thousand generations.”)",
+          "emmaus_note": "Read `vv. 8–11` straight through as a steel pillar of the **Joseph Christian Charter**: YHWH swore His covenant to Abraham, confirmed His oath to Isaac, established it to Jacob as a statute, and to Israel as an *everlasting covenant* (`berit olam`), specifically naming “the land of Canaan, the line of your inheritance” for *a thousand generations*! `1 Chronicles 16:8–22` records David singing these exact verses when bringing the Ark up to Jerusalem — proving God’s promise to Israel is unconditional and irrevocable (`Rom 11:29; Luke 1:72–73`).",
+          "cross_refs": [
+            "1 Chronicles 16:15-18",
+            "Luke 1:72-73",
+            "Romans 11:28-29",
+            "Genesis 17:7-8"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "which he established as a covenant to Abraam, and [he remembered] his oath to Isaac.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And he established it to Jacob for an ordinance, and to Israel for an everlasting covenant;",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "saying, To thee will I give the land of Chanaan, the line of your inheritance:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "when they were few in number, very few, and sojourners in it.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And they went from nation to nation, and from [one] kingdom to another people.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "He suffered no man to wrong them; and he rebuked kings for their sakes:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "[saying], Touch not my anointed ones; and do my prophets no harm.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[saying], Touch not my anointed ones; and do my prophets no harm.",
+          "note": "Literally `τῶν χριστῶν μου` (“My Christs / anointed ones,” MT `בִּמְשִׁיחָי`) — referring originally to the patriarchs Abraham, Isaac, and Jacob (`Gen 12:17; 20:7` where God warns Pharaoh and Abimelech not to touch them!). Notice that God protects His covenant heirs even while they are “few in number, sojourners” (`v. 12`)."
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Moreover he called for a famine upon the land; he broke the whole support of bread.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "He sent a man before them; Joseph was sold for a slave.",
+      "highlights": [
+        {
+          "phrase": "He sent a man before them; Joseph was sold for a slave.",
+          "category": "typology",
+          "confidence": "Locked Text",
+          "headline": "Joseph Sent Ahead & Tested by Iron — Blueprint of the Rejected Savior",
+          "hebrew": "שָׁלַח לִפְנֵיהֶם אִישׁ לְעֶבֶד נִמְכַּר יוֹסֵף (“He sent a man before them; Joseph was sold as a slave.”)",
+          "lxx_greek": "ἀπέστειλεν ἔμπροσθεν αὐτῶν ἄνθρωπον, εἰς δοῦλον ἐπράθη Ιωσηφ (“He sent before them a man; Joseph was sold for a slave.”)",
+          "emmaus_note": "Notice the sovereign verb: Joseph’s brothers sold him for silver (`Gen 37:28`), yet *“HE [God] sent a man before them”* (`Gen 45:5–8; 50:20`)! Verse `18` adds a vivid detail not stated in Genesis: “his soul passed into iron” (`LXX σίδηρον διῆλθεν ἡ ψυχὴ αὐτοῦ`, MT “his neck/soul entered iron”) — echoed by Simeon’s prophecy to Mary (`Luke 2:35`, “a sword shall pierce through thine own soul also”) — until YHWH’s word tried him like fire and exalted the despised slave to be “lord over his house” (`v. 21` ↔ `Acts 7:9–10; Phil 2:7–11`).",
+          "cross_refs": [
+            "Genesis 45:5-8",
+            "Genesis 50:20",
+            "Acts 7:9-10",
+            "Philippians 2:7-11"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "They hurt his feet with fetters; his soul passed into iron,",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "his soul passed into iron,",
+          "note": "MT reads `בַּרְזֶל בָּאָה נַפְשׁוֹ` (“his soul/neck entered into iron”); LXX translates `σίδηρον διῆλθεν ἡ ψυχὴ αὐτοῦ` (“his soul passed through iron”), vividly portraying the iron collar/fetters around Joseph’s neck in Pharaoh’s dungeon."
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "until the time that his cause came on; the word of the Lord tried him as fire.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "The king sent and loosed him; [even] the prince of the people, and let him go free.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "He made him lord over his house, and ruler of all his substance;",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "to chastise his rulers at his pleasure, and to teach his elders wisdom.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Israel also came into Egypt, and Jacob sojourned in the land of Cham.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And he increased his people greatly, and made them stronger than their enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And he turned their heart to hate his people, to deal craftily with his servants.",
+      "highlights": [
+        {
+          "phrase": "And he turned their heart to hate his people, to deal craftily with his servants.",
+          "category": "prophecy",
+          "confidence": "Working Echo",
+          "headline": "“To Deal Craftily / Subtilly” — End-Time Deception & Believing “The Lie”",
+          "hebrew": "הָפַךְ לִבָּם לִשְׂנֹא עַמּוֹ לְהִתְנַכֵּל בַּעֲבָדָיו (“He turned their heart to hate His people, to deal craftily/deceitfully [le-hitnakkel] with His servants.”)",
+          "lxx_greek": "μετέστρεψεν τὴν καρδίαν αὐτῶν τοῦ μισῆσαι τὸν λαὸν αὐτοῦ, τοῦ δολιοῦσθαι ἐν τοῖς δούλοις αὐτοῦ (“He turned their heart to hate His people, to practice guile/deception against His servants.”)",
+          "emmaus_note": "Your study note connects KJV “deal subtilly” directly to end-time prophetic discernment: **“subtilly = deceive. The earth dwellers will deceive God’s people in the end times. God will make people believe ‘the lie.’”** Look at the exact lexical confirmation in both Hebrew and Greek! Hebrew `hitnakkel` (`נָכַל`, the same root used for the brothers’ *conspiracy* against Joseph in `Gen 37:18`!) means *to plot deceitfully*, and the LXX translates it `δολιοῦσθαι` (“to deal with guile/crafty deception,” same root as `δόλος`). Just as God judicially turned Pharaoh’s hardened heart over to crafty hostility against Israel so His greater deliverance would shine (`Exod 1:10; Rom 9:17`), Paul warns in **`2 Thessalonians 2:10–12`** that because the earth-dwellers refuse the love of the truth, “God shall send them strong delusion, that they should believe **a lie** [`τῷ ψεύδει` — *THE lie*!]” (`Rev 13:14`).",
+          "cross_refs": [
+            "2 Thessalonians 2:10-12",
+            "Revelation 13:14",
+            "Exodus 1:10",
+            "Genesis 37:18"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "He sent forth Moses his servant, [and] Aaron whom he had chosen.",
+      "highlights": [
+        {
+          "phrase": "He sent forth Moses his servant, [and] Aaron whom he had chosen.",
+          "category": "prophecy",
+          "confidence": "Working Echo",
+          "headline": "Moses & Aaron Sent With Plagues — Pattern of the Two Witnesses (Rev 11)",
+          "hebrew": "שָׁלַח מֹשֶׁה עַבְדּוֹ אַהֲרֹן אֲשֶׁר בָּחַר־בּוֹ (“He sent Moses His servant, and Aaron whom He had chosen.”)",
+          "lxx_greek": "ἐξαπέστειλεν Μωϋσῆν τὸν δοῦλον αὐτοῦ, Ααρων, ὃν ἐξελέξατο αὐτόν (“He sent forth Moses His servant, Aaron whom He chose.”)",
+          "emmaus_note": "Your concise note hits a bullseye of biblical typology: **“2 witnesses to do signs.”** Right after `v. 26` dispatches the prophetic pair Moses and Aaron, `vv. 27–36` catalog their miraculous signs in Egypt — including turning waters into blood (`v. 29`) and striking the earth with plagues! In **`Revelation 11:3–6`**, God dispatches His **Two Witnesses** to prophesy 1,260 days with the exact combined authority of Moses (power over waters to turn them to blood and smite the earth with all plagues) and Elijah (shutting heaven from rain and calling down fire), fulfilling the Torah’s courtroom law of `Deuteronomy 19:15` (“at the mouth of two witnesses”) before final judgment falls.",
+          "cross_refs": [
+            "Revelation 11:3-6",
+            "Exodus 7:1-20",
+            "Deuteronomy 19:15",
+            "Zechariah 4:14"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "He established among them his signs, and [his] wonders in the land of Cham.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "He sent forth darkness, and made it dark; yet they rebelled against his words.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "He turned their waters into blood, and slew their fish.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Their land produced frogs abundantly, in the chambers of their kings.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "He spoke, and the dog-fly came, and lice in all their coasts.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "He turned their rain into hail, [and sent] flaming fire in their land.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And he smote their vines and their fig-trees; and broke every tree of their coast.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "He spoke, and the locust came, and caterpillars innumerable,",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "and devoured all the grass in their land, and devoured the fruit of their ground.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "He smote also every first-born of their land, the first-fruits of all their labour.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And he brought them out with silver and gold; and there was not a feeble one among their tribes.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Egypt rejoiced at their departing; for the fear of them fell upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "He spread out a cloud for a covering to them, and fire to give them light by night.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "They asked, and the quail came, and he satisfied them with the bread of heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "He clave the rock, and the waters flowed; rivers ran in dry places.",
+      "highlights": [
+        {
+          "phrase": "He clave the rock, and the waters flowed; rivers ran in dry places.",
+          "category": "messianic",
+          "confidence": "Locked Text",
+          "headline": "The Cloven Rock & Flowing Rivers — Christ’s Pierced Side (John 19:34)",
+          "hebrew": "פָּתַח צוּר וַיָּזוּבוּ מָיִם הָלְכוּ בַּצִּיּוֹת נָהָר (“He opened/split the rock, and waters gushed out; they ran in the dry places like a river.”)",
+          "lxx_greek": "διέρρηξεν πέτραν, καὶ ἐρρύησαν ὕδατα, ἐπορεύθησαν ἐν ἀνύδροις ποταμοί (“He rent/cleft the rock, and waters flowed; rivers ran in waterless places.”)",
+          "emmaus_note": "Your study note goes straight to Calvary: **“They pierced Jesus with a spear and blood and water flowed.”** The Apostle Paul explicitly locks this typology in **`1 Corinthians 10:4`** (“they drank of that spiritual Rock that followed them: and **that Rock was Christ**”), and John records the fulfillment in **`John 19:34`** when the Roman soldier pierced Jesus’s side and “forthwith came there out **blood and water**” (`Zech 12:10; 13:1`; `John 7:37–38`, “rivers of living water”). Notice the powerful LXX verb `διέρρηξεν` (“He tore/cleft open”) — the rock had to be struck and split open before rivers could flow into the dry wilderness of human hearts.",
+          "cross_refs": [
+            "John 19:34",
+            "1 Corinthians 10:4",
+            "John 7:37-38",
+            "Exodus 17:6"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 42,
+      "text": "For he remembered his holy word, which [he promised] to Abraam his servant.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And he brought out his people with exultation, and his chosen with joy;",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "and gave them the lands of the heathen; and they inherited the labours of the people;",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "that they might keep his ordinances, and diligently seek his law.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 104,
+  "exhibits": [
+    {
+      "title": "Psalm 105’s Prophetic Exodus Arc — End-Time Deception (`v. 25`), Two Witnesses (`v. 26`), & the Pierced Rock (`v. 41`)",
+      "body": "Your three personal study notes reveal how `Psalm 105` serves as a prophetic template for both the First and Second Advents: **(1) Crafty Hostility & Strong Delusion (`v. 25`)** — Egypt’s subtle conspiracy (`hitnakkel / δολιοῦσθαι`) under judicial hardening previews the end-time deception and “the lie” of `2 Thess 2:10–12; Rev 13:14`; **(2) The Two Sign-Working Witnesses (`v. 26`)** — Moses and Aaron executing water-to-blood and plague signs (`vv. 27–36`) prefigure the Two Witnesses of `Rev 11:3–6`; and **(3) The Pierced Rock (`v. 41`)** — The cleft rock pouring rivers into dry places finds its living fulfillment when Christ’s side is pierced at Calvary (`John 19:34; 1 Cor 10:4`), securing forever the Abrahamic covenant remembered in `vv. 8–11, 42`."
+    }
+  ]
+}

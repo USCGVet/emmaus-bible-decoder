@@ -1,0 +1,117 @@
+{
+  "book": "Psalm",
+  "chapter": 100,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The grand liturgical doxology closing the Royal Enthronement cycle (`Ps 93–100`) and the ONLY psalm explicitly titled “A Psalm for Thanksgiving (`Mizmor le-Todah`)” (`v. 1` — sung as worshippers brought the peace/thanksgiving sacrifice into the Temple courts, `Lev 7:12; Heb 13:15`). It summons every nation on earth to joyful service (`vv. 1–2`), anchors creaturely humility in the celebrated MT Ketiv/Qere pair (“He made us, and not we ourselves / we are His,” `v. 3`), and grounds eternal worship in YHWH’s goodness, `chesed` mercy, and faithfulness to all generations (`vv. 4–5`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Psalm for Thanksgiving. Make a joyful noise to the Lord, all the earth.",
+      "highlights": [
+        {
+          "phrase": "A Psalm for Thanksgiving. Make a joyful noise to the Lord, all the earth.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "The Sole “Todah” (Thanksgiving) Psalm — Eucharist & Sacrifice of Praise",
+          "hebrew": "מִזְמוֹר לְתוֹדָה הָרִיעוּ לַיהוָה כָּל־הָאָרֶץ (“A Psalm for Thanksgiving [Todah]: shout joyfully to YHWH, all the earth!”)",
+          "lxx_greek": "Ψαλμὸς εἰς ἐξομολόγησιν. Ἀλαλάξατε τῷ θεῷ, πᾶσα ἡ γῆ (“A Psalm for Thanksgiving/Confession: raise a jubilant shout to God, all the earth!”)",
+          "emmaus_note": "In Leviticus (`Lev 7:12–15`), the `Todah` (“thank-offering”) was a blood-and-bread fellowship meal offered by a person rescued from death, sickness, or captivity — eaten in joy before God. Rabbinic tradition (`Leviticus Rabbah 9:7`) famously taught that in the Messianic age every sin-sacrifice will cease EXCEPT the `Todah` (Thanksgiving), which will endure forever! The New Testament fulfills this directly in the Lord’s Supper (`εὐχαριστία` = *thanksgiving*) and `Hebrews 13:15` (“let us offer the sacrifice of praise [`θυσίαν αἰνέσεως`] to God continually”).",
+          "cross_refs": [
+            "Leviticus 7:12-15",
+            "Hebrews 13:15",
+            "Psalm 50:14",
+            "Psalm 107:22"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Serve the Lord with gladness; come before his presence with exultation.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Serve the Lord with gladness;",
+          "note": "Hebrew `עִבְדוּ` (`ivdu`) means both “serve” and “worship” (`LXX δουλεύσατε`) — echoing the Exodus mandate to Pharaoh (“Let My people go that they may serve Me,” `Exod 8:1`), now expanded to *all the earth* (`v. 1`)."
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Know that the Lord he is God; he made us, and not we ourselves; [we are] his people, and the sheep of his pasture.",
+      "highlights": [
+        {
+          "phrase": "Know that the Lord he is God; he made us, and not we ourselves; [we are] his people, and the sheep of his pasture.",
+          "category": "text_variant",
+          "confidence": "Locked Text",
+          "headline": "MT Ketiv (“Not We”) vs. Qere (“We Are His”) — Both True in One Vowel!",
+          "hebrew": "דְּעוּ כִּי־יְהוָה הוּא אֱלֹהִים הוּא־עָשָׂנוּ וְלֹא [ק׳ וְלוֹ] אֲנַחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ (“Know that YHWH, He is God; He made us, and not we [Ketiv `ve-lo` / Qere `ve-lo` = ‘and His we are’]; His people and the sheep of His pasture.”)",
+          "lxx_greek": "γνῶτε ὅτι κύριος αὐτός ἐστιν ὁ θεός, αὐτὸς ἐποίησεν ἡμᾶς καὶ οὐχ ἡμεῖς, λαὸς αὐτοῦ καὶ πρόβατα τῆς νομῆς αὐτοῦ (“Know that the Lord Himself is God; He made us, and not we [ourselves]; His people and the sheep of His pasture.”)",
+          "emmaus_note": "One of the most famous and delightful textual twins in the entire Hebrew Bible! The written consonantal text (Ketiv `ולא`, *ve-lo*) — followed verbatim by the Septuagint (`καὶ οὐχ ἡμεῖς`) and the KJV — reads “and NOT we ourselves,” shattering human self-creation pride. The spoken Masoretic marginal reading (Qere `ולו`, *ve-lo*, identical pronunciation!) reads “and HIS we are,” matching the Aramaic Targum and Jerome. Both readings teach complementary halves of the same gospel truth: we did not manufacture ourselves (`Eph 2:10` — “we are His workmanship”), and we belong wholly to the Good Shepherd (`John 10:11–16`).",
+          "cross_refs": [
+            "Ephesians 2:10",
+            "John 10:11-16",
+            "Psalm 95:7",
+            "1 Corinthians 6:19-20"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Enter into his gates with thanksgiving, and his courts with hymns; give thanks to him, praise his name.",
+      "highlights": [
+        {
+          "phrase": "Enter into his gates with thanksgiving, and his courts with hymns;",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Gates of Thanksgiving — Access to the Heavenly Sanctuary",
+          "hebrew": "בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה (“Enter His gates with thanksgiving [todah], His courts with praise [tehillah].”)",
+          "lxx_greek": "εἰσέλθατε εἰς τὰς πύλας αὐτοῦ ἐν ἐξομολογήσει, εἰς τὰς αὐλὰς αὐτοῦ ἐν ὕμνοις (“Enter into His gates with thanksgiving/confession, into His courts with hymns.”)",
+          "emmaus_note": "Notice the Greek word `ἐξομολόγησις` — simultaneously meaning “open confession” and “grateful thanksgiving.” Genuine thanksgiving is the honest confession that every breath and mercy comes from YHWH. Through Jesus the Door (`John 10:9`) and the torn veil (`Heb 10:19–20`), all nations (`v. 1`) are invited through Zion’s gates (`Rev 21:24–26`) with hymns of gratitude.",
+          "cross_refs": [
+            "Hebrews 10:19-22",
+            "Psalm 118:19-20",
+            "Revelation 21:24-26"
+          ]
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "praise his name.",
+          "note": "Literally `εὐλογεῖτε` / `בָּרֲכוּ` (“bless His Name”) — acknowledging YHWH as the sole fountain of every blessing."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "For the Lord is good, his mercy is for ever; and his truth [endures] to generation and generation.",
+      "highlights": [
+        {
+          "phrase": "For the Lord is good, his mercy is for ever; and his truth [endures] to generation and generation.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "The Threefold Covenant Anchor — Good, Chesed & Truth Forever",
+          "hebrew": "כִּי־טוֹב יְהוָה לְעוֹלָם חַסְדּוֹ וְעַד־דֹּר וָדֹר אֱמוּנָתוֹ (“For YHWH is good; His steadfast love [chesed] is forever, and His faithfulness [emunah] to generation and generation.”)",
+          "lxx_greek": "ὅτι χρηστὸς κύριος, εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ, καὶ ἕως γενεᾶς καὶ γενεᾶς ἡ ἀλήθεια αὐτοῦ (“Because the Lord is good/kind, His mercy is unto the age, and unto generation and generation His truth.”)",
+          "emmaus_note": "The LXX adjective `χρηστός` (“good/gracious/kind”) is the exact term Peter borrows from `Psalm 34:8` in `1 Peter 2:3` (“tasted that the Lord is gracious [`χρηστός`]”), and which early Christians loved for its near-homophony with `Χριστός` (*Christ*). YHWH’s goodness is not a passing mood; His `chesed` and `emunah` span every generation without expiration.",
+          "cross_refs": [
+            "1 Peter 2:3",
+            "Psalm 106:1",
+            "Psalm 117:2",
+            "Lamentations 3:22-23"
+          ]
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 99,
+  "exhibits": [
+    {
+      "title": "The Famous Ketiv / Qere of Psalm 100:3 (`ולא` vs. `ולו`)",
+      "body": "In unvocalized Hebrew manuscripts, `ולא` (“and NOT”) and `ולו` (“and HIS”) differ by only a single final consonant (`א` vs. `ו`) and are pronounced identically (*ve-lo*)! The Septuagint translators (~2nd century BC) read `ולא` (`καὶ οὐχ ἡμεῖς` — “and not we ourselves”), which the KJV preserved in the text; the Masoretic scribes kept `ולא` in the sacred consonantal text (Ketiv) while noting `ולו` (“and we are His”) in the margin (Qere), matching the Aramaic Targum and `100:3b` (“His people”). Together they form a complete theology of grace: we are neither self-made nor self-owned."
+    }
+  ]
+}

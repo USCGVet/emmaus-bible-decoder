@@ -1,0 +1,284 @@
+{
+  "book": "Psalm",
+  "chapter": 104,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The poetic twin of `Genesis 1` — tracing all six Days of Creation from light (`v. 2`) and upper waters (`v. 3`) through continents, springs, vineyards, moon/sun, sea creatures (`vv. 5–26`), and human daily toil (`v. 23`). Anchored by TWO vital personal study notes: `v. 4` quoted verbatim from the LXX in **`Hebrews 1:7`** (*angels as winds and flames of fire* contrasted with the Eternal Son!) and `v. 23` uniting the **5-Passage “Work With Your Hands” Chain** (`Ps 104:23 · Acts 20:34 · 1 Cor 4:12 · Eph 4:28 · 1 Thess 4:11`), climaxing in the Spirit who renews the face of the earth (`v. 30` → `Rom 8:21`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[A Psalm] of David. Bless the Lord, O my soul. O Lord my God, thou art very great; thou hast clothed thyself with praise and honour:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "who dost robe thyself with light as with a garment; spreading out the heaven as a curtain.",
+      "highlights": [
+        {
+          "phrase": "who dost robe thyself with light as with a garment; spreading out the heaven as a curtain.",
+          "category": "cosmology",
+          "confidence": "Locked Text",
+          "headline": "Day 1 & Day 2 of Creation — Clothed in Unapproachable Light",
+          "hebrew": "עֹטֶה־אוֹר כַּשַּׂלְמָה נוֹטֶה שָׁמַיִם כַּיְרִיעָה (“Covering Yourself with light as with a garment, stretching out the heavens like a tent-curtain.”)",
+          "lxx_greek": "ἀναβαλλόμενος φῶς ὡς ἱμάτιον, ἐκτείνων τὸν οὐρανὸν ὡσεὶ δέρριν (“Wrapping Yourself in light as a cloak, stretching out the heaven like a tent-skin.”)",
+          "emmaus_note": "`Psalm 104` follows the exact sequence of `Genesis 1` Day by Day: Day 1 light (`v. 2a`), Day 2 expanse and upper waters (`vv. 2b–4`), Day 3 dry land, seas, and vegetation (`vv. 5–18`), Day 4 moon and sun (`vv. 19–23`), Day 5 sea life and Leviathan (`vv. 25–26`), Day 6 land animals and mankind (`vv. 21–24, 27–30`). Paul echoes `v. 2` in `1 Timothy 6:16` (“dwelling in the light which no man can approach unto”), while Jesus wore that very garments-of-light glory on the Mount of Transfiguration (`Matt 17:2`).",
+          "cross_refs": [
+            "Genesis 1:3-8",
+            "1 Timothy 6:16",
+            "Matthew 17:2",
+            "Isaiah 40:22"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Who covers his chambers with waters; who makes the clouds his chariot; who walks on the wings of the wind.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Who makes his angels spirits, and his ministers a flaming fire.",
+      "highlights": [
+        {
+          "phrase": "Who makes his angels spirits, and his ministers a flaming fire.",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "Verbatim LXX Quote in Hebrews 1:7 — Created Angels vs. the Eternal Son",
+          "hebrew": "עֹשֶׂה מַלְאָכָיו רוּחוֹת מְשָׁרְתָיו אֵשׁ לֹהֵט (“Making His messengers winds [or His angels spirits], His ministers a flaming fire.”)",
+          "lxx_greek": "ὁ ποιῶν τοὺς ἀγγέλους αὐτοῦ πνεύματα καὶ τοὺς λειτουργοὺς αὐτοῦ πῦρ φλέγον (“Who makes His angels spirits/winds, and His ministers a flaming fire.”)",
+          "emmaus_note": "Your study note flags **`Hebrews 1:7`**, which quotes `LXX Psalm 103:4` almost word-for-word (`ὁ ποιῶν τοὺς ἀγγέλους αὐτοῦ πνεύματα καὶ τοὺς λειτουργοὺς αὐτοῦ πῦρ φλόγα`)! Notice the profound Christological contrast the Apostle draws between `v. 4` (`Heb 1:7`) and `Ps 45:6` (`Heb 1:8`): angels are *made* (`ποιῶν`) — mutable, created servants (`λειτουργοὺς`, `Heb 1:14`) dispatched swiftly like wind and fire — whereas *unto the Son* the Father declares, “Thy throne, **O God**, is for ever and ever!” (`Ps 45:6`), and quotes `Ps 102:25–27` (`Heb 1:10–12`) naming the Son the unchanging Creator of heaven and earth.",
+          "cross_refs": [
+            "Hebrews 1:7-8",
+            "Hebrews 1:14",
+            "Psalm 45:6",
+            "Psalm 97:7"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Who establishes the earth on her sure foundation: it shall not be moved for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "The deep, as it were a garment, is his covering: the waters shall stand on the hills.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "At thy rebuke they shall flee; at the voice of thy thunder they shall be alarmed.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "They go up to the mountains, and down to the plains, to the place which thou hast founded for them.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Thou hast set a bound which they shall not pass, neither shall they turn again to cover the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "He sends forth his fountains among the valleys: the waters shall run between the mountains.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "They shall give drink to all the wild beasts of the field: the wild asses shall take [of them] to [quench] their thirst.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "By them shall the birds of the sky lodge: they shall utter a voice out of the midst of the rocks.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "He waters the mountains from his chambers: the earth shall be satisfied with the fruit of thy works.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "He makes grass to grow for the cattle, and green herb for the service of men, to bring bread out of the earth;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and wine makes glad the heart of man, to make his face cheerful with oil: and bread strengthens man's heart.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "The trees of the plain shall be full [of sap; even] the cedars of Libanus which he has planted.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "There the sparrows will build their nests; and the house of the heron takes the lead among them.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "The high mountains are a refuge for the stags, [and] the rock for the rabbits.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "He appointed the moon for seasons: the sun knows his going down.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Thou didst make darkness, and it was night; in it all the wild beasts of the forest will be abroad:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "[even] young lions roaring for prey, and to seek meat for themselves from God.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "The sun arises, and they shall be gathered together, and shall lie down in their dens.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Man shall go forth to his work, and to his labour till evening.",
+      "highlights": [
+        {
+          "phrase": "Man shall go forth to his work, and to his labour till evening.",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "Work With Your Hands — The 5-Passage Biblical Labor Dignity Chain",
+          "hebrew": "יֵצֵא אָדָם לְפָעֳלוֹ וְלַעֲבֹדָתוֹ עֲדֵי־עָרֶב (“Man goes forth to his work and to his labor until evening.”)",
+          "lxx_greek": "ἐξελεύσεται ἄνθρωπος ἐπὶ τὸ ἔργον αὐτοῦ καὶ ἐπὶ τὴν ἐργασίαν αὐτοῦ ἕως ἑσπέρας (“Man shall go forth to his work and to his labor until evening.”)",
+          "emmaus_note": "Your personal note assembles a remarkable **5-Passage “Work With Your Hands” Chain**: **`Psalm 104:23`** (honest daily work woven into the joyful rhythm of God’s good Creation — before and beyond the Fall, `Gen 2:15`), **`Acts 20:34`** (Paul testifying to the Ephesian elders that *“these hands have ministered unto my necessities, and to them that were with me”*), **`1 Corinthians 4:12`** (*“labour, working with our own hands”*), **`Ephesians 4:28`** (transforming the thief into a producer *“working with his hands the thing which is good, that he may have to give to him that needeth”*), and **`1 Thessalonians 4:11`** (*“study to be quiet, do your own business, and work with your own hands”*). Scripture dignifies honest manual labor not as a curse, but as godly stewardship and the engine of voluntary charity (`Prov 1:14; 2 Thess 3:10`).",
+          "cross_refs": [
+            "Acts 20:34",
+            "1 Corinthians 4:12",
+            "Ephesians 4:28",
+            "1 Thessalonians 4:11"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "How great are thy works, O Lord! in wisdom hast thou wrought them all: the earth is filled with thy creation.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "in wisdom hast thou wrought them all:",
+          "note": "Echoes `Proverbs 3:19; 8:22–31` and `Wisdom 9:2` — the divine Wisdom (`Chokmah / Σοφία`) through whom the Father made all things (`1 Cor 1:24; Col 1:16`)."
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "[So is] this great and wide sea: there are things creeping innumerable, small animals and great.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "There go the ships; [and] this dragon whom thou hast made to play in it.",
+      "highlights": [
+        {
+          "phrase": "[and] this dragon whom thou hast made to play in it.",
+          "category": "cosmology",
+          "confidence": "Locked Text",
+          "headline": "Leviathan as YHWH’s Plaything — Demoting the Pagan Chaos Monster",
+          "hebrew": "לִוְיָתָן זֶה־יָצַרְתָּ לְשַׂחֶק־בּוֹ (“Leviathan, which You formed to play/sport in it [or with him].”)",
+          "lxx_greek": "δράκων οὗτος, ὃν ἔπλασας ἐμπαίζειν αὐτῷ (“This dragon, whom You molded to play in it [or to mock him].”)",
+          "emmaus_note": "In Canaanite Ugaritic myth (`KTU 1.5`), *Lotan* (`Leviathan`) was a terrifying seven-headed sea-monster rivaling Baal. `Psalm 104:26` turns pagan mythology on its head with sublime humor: to the God of Israel, the mighty sea-dragon (`δράκων`) is a created creature YHWH casually formed (`yatzarta / ἔπλασας`) like a pet to splash in the ocean (`Job 41:5`)! Even when Revelation uses `ὁ δράκων` (`Rev 12:9`) for Satan, `Psalm 104:26` reminds us he is never an equal rival to the Creator.",
+          "cross_refs": [
+            "Job 41:1-5",
+            "Psalm 74:14",
+            "Isaiah 27:1",
+            "Revelation 12:9"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "All wait upon thee, to give them [their] food in due season.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "When thou hast given [it] them, they will gather [it]; and when thou hast opened thine hand, they shall all be filled with good.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "But when thou hast turned away thy face, they shall be troubled: thou wilt take away their breath, and they shall fail, and return to their dust.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Thou shalt send forth thy Spirit, and they shall be created; and thou shalt renew the face of the earth.",
+      "highlights": [
+        {
+          "phrase": "Thou shalt send forth thy Spirit, and they shall be created; and thou shalt renew the face of the earth.",
+          "category": "prophecy",
+          "confidence": "Locked Text",
+          "headline": "Send Forth Thy Spirit — New Creation & the Renewal of the Earth",
+          "hebrew": "תְּשַׁלַּח רוּחֲךָ יִבָּרֵאוּן וּתְחַדֵּשׁ פְּנֵי אֲדָמָה (“You send forth Your Spirit [Ruach], they are created [bara], and You renew the face of the ground.”)",
+          "lxx_greek": "ἐξαποστελεῖς τὸ πνεῦμά σου, καὶ κτισθήσονται, καὶ ἀνακαινιεῖς τὸ πρόσωπον τῆς γῆς (“You will send forth Your Spirit, and they shall be created, and You will renew the face of the earth.”)",
+          "emmaus_note": "Here Hebrew uses `bara` (`בָּרָא`, `Gen 1:1` — exclusive divine creation!) for the ongoing life-giving work of the Holy Spirit (`Ruach / Πνεῦμα`) sustaining every living creature (`v. 29`, returning to dust when He withdraws breath, `Eccl 12:7`), and prophetically anticipates Pentecost (`Acts 2`), personal regeneration (`Titus 3:5`, `ἀνακαίνωσις`), and the cosmic renewal of the whole earth when creation is delivered from bondage (`Rom 8:21; Rev 21:5`).",
+          "cross_refs": [
+            "Genesis 1:2",
+            "Romans 8:21",
+            "Titus 3:5",
+            "Revelation 21:5"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "Let the glory of the Lord be for ever: the Lord shall rejoice in his works;",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "who looks upon the earth, and makes it tremble; who touches the mountains, and they smoke.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "I will sing to the Lord while I live; I will sing praise to my God while I exist.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Let my meditation be sweet to him: and I will rejoice in the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Let the sinners fail from off the earth, and transgressors, so that they shall be no more. Bless the Lord, O my soul.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Bless the Lord, O my soul.",
+          "note": "The very FIRST appearance of the Hebrew word **`Hallelujah`** (`הַלְלוּ־יָהּ` — “Praise Yah!”) in the entire Bible occurs right at the close of MT `Psalm 104:35` (placed by the LXX as the opening title `Alleluia` of `Psalm 105 [LXX 104]:1`)!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 103,
+  "exhibits": [
+    {
+      "title": "Psalm 104’s Two Apostolic Anchors — Hebrews 1:7 & the 5-Passage Labor Chain",
+      "body": "Two personal study notes lock `Psalm 104` straight into New Testament doctrine and daily Christian ethics: **(1) Angels vs. the Son (`v. 4 → Heb 1:7`)** — The Epistle to the Hebrews quotes `LXX Psalm 103:4` verbatim to show that even the highest fiery angels are *created servants*, setting up the supreme contrast with the Eternal Son addressed as “God” (`Ps 45:6`) and “Creator” (`Ps 102:25`). **(2) The Creation Dignity of Working With Your Hands (`v. 23`)** — Linking `Ps 104:23` with `Acts 20:34`, `1 Cor 4:12`, `Eph 4:28`, and `1 Thess 4:11` reveals that daily productive work is part of God’s original joyful order (`vv. 14–24`), freeing believers from dependency so they have surplus to share with those in need."
+    }
+  ]
+}

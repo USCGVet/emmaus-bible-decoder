@@ -1,0 +1,224 @@
+{
+  "book": "Psalm",
+  "chapter": 103,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "David’s soaring hymn of pure praise — containing not a single petition or complaint — summoning his whole soul to bless YHWH for comprehensive forgiveness and healing (`v. 3` — anchoring the personal `1 John 2:12 · Ps 25:11 · Ps 79:9 · Ps 103` Name’s-sake forgiveness chain and `Mark 2:7` Deity Lock!), eagle-like renewal (`v. 5`), Sinai’s covenant compassion (`v. 8`), refusal to nurse a perpetual grudge (`v. 9` — personal lexical note on *chide*!), east-to-west removal of sin (`v. 12`), fatherly pity for our dust (`vv. 13–14`), and the universal heavenly throne praised by mighty angels (`vv. 19–22`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[A Psalm] of David. Bless the Lord, O my soul; and all [that is] within me, [bless] his holy name.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Bless the Lord, O my soul, and forget not all his praises:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "who forgives all thy transgressions, who heals all thy diseases;",
+      "highlights": [
+        {
+          "phrase": "who forgives all thy transgressions, who heals all thy diseases;",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "Forgiven For His Name’s Sake — 1 John 2:12 · Ps 25:11 · Ps 79:9 · Mark 2:7",
+          "hebrew": "הַסֹּלֵחַ לְכָל־עֲוֺנֵכִי הָרֹפֵא לְכָל־תַּחֲלוּאָיְכִי (“Who forgives all your iniquities, who heals all your diseases.”)",
+          "lxx_greek": "τὸν εὐιλατεύοντα πάσαις ταῖς ἀνομίαις σου, τὸν ἰώμενον πάσας τὰς νόσους σου (“Who is propitious toward / forgives all your lawlessnesses, who heals all your diseases.”)",
+          "emmaus_note": "Your study note binds `Psalm 103` directly to **`1 John 2:12`** (“your sins are forgiven you for His name’s sake”), **`Psalm 25:11`** (“For Thy name’s sake, O Lord, pardon mine iniquity”), and **`Psalm 79:9`** (“purge away our sins, for Thy name’s sake”)! Notice how `v. 1` begins by blessing “His holy Name” — because forgiveness flows from God’s own covenant character, never human merit. Furthermore, `v. 3` is a devastating **Deity Lock** in the Gospels: in `Mark 2:5–11`, when Jesus both *forgives the paralytic’s sins* and *heals his paralysis* in the same breath, the scribes rightly confess “Who can forgive sins but God only?” — because `Psalm 103:3` pairs forgiving ALL iniquities and healing ALL diseases as the exclusive prerogative of YHWH (`Exod 15:26`, `YHWH-Rapha`)!",
+          "cross_refs": [
+            "1 John 2:12",
+            "Psalm 25:11",
+            "Psalm 79:9",
+            "Mark 2:5-11"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "who redeems thy life from corruption; who crowns thee with mercy and compassion;",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "who satisfies thy desire with good things: [so that] thy youth shall be renewed like [that] of the eagle.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[so that] thy youth shall be renewed like [that] of the eagle.",
+          "note": "Echoing `Isaiah 40:31` (“mount up with wings as eagles”). In ancient Near Eastern imagery, the eagle’s periodic molting and regrowth of plumage symbolized supernatural renewal of strength and vitality."
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "The Lord executes mercy and judgment for all that are injured.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "He made known his ways to Moses, his will to the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The Lord is compassionate and pitiful, long-suffering, and full of mercy.",
+      "highlights": [
+        {
+          "phrase": "The Lord is compassionate and pitiful, long-suffering, and full of mercy.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "The Sinai Creed (Exodus 34:6) — God’s Self-Revealed Heart",
+          "hebrew": "רַחוּם וְחַנּוּן יְהוָה אֶרֶךְ אַפַּיִם וְרַב־חָסֶד (“Compassionate and gracious is YHWH, slow to anger and abounding in steadfast love [chesed].”)",
+          "lxx_greek": "οἰκτίρμων καὶ ἐλεήμων ὁ κύριος, μακρόθυμος καὶ πολυέλεος (“Compassionate and merciful is the Lord, long-suffering and abounding in mercy.”)",
+          "emmaus_note": "Right after declaring “He made known His ways to Moses” (`v. 7` — the exact prayer of `Exod 33:13`), David quotes `Exodus 34:6` verbatim! In the LXX, James quotes these very Greek adjectives (`πολύσπλαγχνος καὶ οἰκτίρμων`) in `James 5:11`, and the Greek `μακρόθυμος` (“long-suffering”) literally captures Hebrew `erekh appayim` (“long of nostrils” — slow to flare up in anger).",
+          "cross_refs": [
+            "Exodus 34:6",
+            "Exodus 33:13",
+            "James 5:11",
+            "Psalm 86:15"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "He will not be always angry; neither will he be wrathful for ever.",
+      "highlights": [
+        {
+          "phrase": "He will not be always angry; neither will he be wrathful for ever.",
+          "category": "lexical",
+          "confidence": "Locked Text",
+          "headline": "God Does Not Hold a Perpetual Grudge — “Chide” (Yariv) & Covenant Mercy",
+          "hebrew": "לֹא־לָנֶצַח יָרִיב וְלֹא לְעוֹלָם יִטּוֹר (“He will not perpetually contend/chide [yariv], nor will He keep [anger/a grudge, yittor] forever.”)",
+          "lxx_greek": "οὐκ εἰς τέλος ὀργισθήσεται, οὐδὲ εἰς τὸν αἰῶνα μηνιεῖ (“He will not be angry unto the end, neither will He cherish wrath unto the age.”)",
+          "emmaus_note": "Your lexical note nails the exact Hebrew courtroom force of KJV “He will not always chide”: **“chide is like hold a grudge or maintain a dispute continuously.”** Both Hebrew verbs confirm your insight to the letter! First, `yariv` (`רִיב`, *riv*) means to prosecute an ongoing lawsuit or keep up a contentious dispute; second, `yittor` (`נָטַר`, *natar* — the exact verb forbidden to Israel in `Lev 19:18`: “nor bear any grudge!”) literally means *to nurse a grudge / keep simmering resentment*, rendered by the LXX with `μηνιῶ` (the classical Greek verb for Achilles’s brooding, relentless grudge!). Unlike fallen men, YHWH refuses to nurse a perpetual grudge against His repentant people (`Isa 57:16; Mic 7:18`), removing our sins “as far as the east is from the west” (`v. 12`).",
+          "cross_refs": [
+            "Leviticus 19:18",
+            "Isaiah 57:16",
+            "Micah 7:18-19",
+            "Psalm 103:12"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "He has not dealt with us according to our sins, nor recompensed us according to our iniquities.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For as the heaven is high above the earth, the Lord has [so] increased his mercy toward them that fear him.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "As far as the east is from the west, [so far] has he removed our transgressions from us.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "As far as the east is from the west, [so far] has he removed our transgressions from us.",
+          "note": "Notice David did NOT say “north from south” (which meet at the poles!), but “east from west” — directions that recede from one another infinitely and never meet again once our sins are carried away by the Lamb (`John 1:29; Heb 10:17`)."
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "As a father pities [his] children, the Lord pities them that fear him.",
+      "highlights": [
+        {
+          "phrase": "As a father pities [his] children, the Lord pities them that fear him.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "Fatherly Compassion for Creatures of Dust — Womb-Deep Mercy",
+          "hebrew": "כְּרַחֵם אָב עַל־בָּנִים רִחַם יְהוָה עַל־יְרֵאָיו (“As a father has compassion [rachem] on his children, so YHWH has compassion on those who fear Him.”)",
+          "lxx_greek": "καθὼς οἰκτίρει πατὴρ υἱούς, οἰκτίρησεν κύριος τοὺς φοβουμένους αὐτόν (“Just as a father pities his sons, the Lord pitied those who fear Him.”)",
+          "emmaus_note": "Hebrew `rachem` (`רָחַם`) shares its root with `rechem` (“womb”), blending a father’s protective strength with a mother’s visceral tenderness (`Isa 49:15`). And why? `v. 14`: “For He knows our frame (`yitzrenu` — the potter’s forming in `Gen 2:7`!); He remembers that we are dust.” God does not despise human frailty; He formed it, took it upon Himself in the Incarnation (`Heb 2:14–18`), and pities His fragile children.",
+          "cross_refs": [
+            "Genesis 2:7",
+            "Isaiah 49:15",
+            "Hebrews 2:14-18",
+            "Luke 15:20"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "For he knows our frame: remember that we are dust.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "For he knows our frame: remember that we are dust.",
+          "note": "MT reads `זָכוּר כִּי־עָפָר אֲנָחְנוּ` (“He is mindful / remembers that we are dust”); LXX reads an imperative `μνήσθητι` (“remember, O Lord, that we are dust!”) — turning a comforting statement into an intimate prayer."
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "[As for] man, his days are as grass; as a flower of the field, so shall he flourish.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For the wind passes over it, and it shall not be; and it shall know its place no more.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But the mercy of the Lord is from generation to generation upon them that fear him, and his righteousness to children's children;",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "to them that keep his covenant, and remember his commandments to do them.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "The Lord has prepared his throne in the heaven; and his kingdom rules over all.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Bless the Lord, all ye his angels, mighty in strength, who perform his bidding, [ready] to hearken to the voice of his words.",
+      "highlights": [
+        {
+          "phrase": "Bless the Lord, all ye his angels, mighty in strength, who perform his bidding",
+          "category": "cosmology",
+          "confidence": "Locked Text",
+          "headline": "The Heavenly Choir — Mighty Angels Obeying the Voice of His Word",
+          "hebrew": "בָּרֲכוּ יְהוָה מַלְאָכָיו גִּבֹּרֵי כֹחַ עֹשֵׂי דְבָרוֹ לִשְׁמֹעַ בְּקוֹל דְּבָרוֹ (“Bless YHWH, O His angels, mighty ones of strength, who do His word, obeying the voice of His word.”)",
+          "lxx_greek": "εὐλογεῖτε τὸν κύριον, πάντες οἱ ἄγγελοι αὐτοῦ, δυνατοὶ ἰσχύϊ ποιοῦντες τὸν λόγον αὐτοῦ τοῦ ἀκοῦσαι τῆς φωνῆς τῶν λόγων αὐτοῦ (“Bless the Lord, all His angels, mighty in strength, doing His word, to hearken to the voice of His words.”)",
+          "emmaus_note": "Beginning with one solitary soul (`v. 1`, “Bless the Lord, O my soul”), the psalm spirals outward until the heavenly throne (`v. 19`), the mighty warrior-angels (`v. 20`), the celestial hosts (`v. 21`), and every created work across God’s dominion (`v. 22`) join the chorus — foreshadowing the concentric rings of worship around the Lamb in `Revelation 5:11–14` before returning tenderly to a single voice: “Bless the Lord, O my soul.”",
+          "cross_refs": [
+            "Revelation 5:11-14",
+            "Hebrews 1:14",
+            "Psalm 148:2"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Bless the Lord, all ye his hosts; [ye] ministers of his that do his will.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Bless the Lord, all his works, in every place of his dominion: bless the Lord, O my soul.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 102,
+  "exhibits": [
+    {
+      "title": "Psalm 103’s Forgiveness Chain (`1 John 2:12`) & Why God Refuses to Hold a Grudge (`v. 9`)",
+      "body": "Two personal study threads illuminate the heart of `Psalm 103`: **(1) Forgiveness For His Name’s Sake (`v. 3` ↔ `1 John 2:12 · Ps 25:11 · Ps 79:9`)** — Because David begins by blessing God’s *holy Name* (`v. 1`), every benefit that follows (`vv. 3–5`: forgiveness, healing, redemption from the pit, crowning with mercy, eagle renewal) rests on YHWH’s own faithfulness to His Name, culminating in Jesus forgiving and healing the paralytic (`Mark 2:5–11`). **(2) No Perpetual Grudge (`v. 9`)** — Both Hebrew verbs (`yariv` = keep up a continuous legal dispute; `yittor` = nurse a grudge, the exact verb forbidden in `Lev 19:18`) and Greek `μηνιῶ` prove that God’s discipline of His children is restorative, never vindictive."
+    }
+  ]
+}
