@@ -1,0 +1,222 @@
+{
+  "book": "Deuteronomy",
+  "chapter": 16,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Three Great Pilgrimage Festivals (Passover, Pentecost, Tabernacles) & “Justice, Justice Shall You Pursue!” — **Passover & Unleavened “Bread of Affliction” Centralized at God’s Chosen Place (`vv. 1–8` ← `1 Cor 5:7–8; Luke 22:15–19`)**, **Feast of Weeks (`Pentecost`, `vv. 9–12` ← `Acts 2:1`)**, **Feast of Tabernacles (`Sukkot`, `vv. 13–15` ← `John 7:2, 37`)**, **Three Annual Appearances Before God (`vv. 16–17`: structuring the entire Gospel of John!)**, and **Impartial Judges & “JUSTICE, JUSTICE SHALL YOU PURSUE!” (`vv. 18–20` ← `John 7:24; Matt 23:23`)**!",
+  "anchors": [
+    "typology_clock",
+    "covenant_blood",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Observe the month of new [corn], and thou shalt sacrifice the passover to the Lord thy God; because in the month of new corn thou camest out of Egypt by night.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And thou shalt sacrifice the passover to the Lord thy God, sheep and oxen in the place which the Lord thy God shall choose to have his name called upon it.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Thou shalt not eat leaven with it; seven days shalt thou eat unleavened [bread] with it, bread of affliction, because ye came forth out of Egypt in haste; that ye may remember the day of your coming forth out of the land of Egypt all the days of your life.",
+      "highlights": [
+        {
+          "phrase": "seven days shalt thou eat unleavened [bread] with it, bread of affliction, because ye came forth out of Egypt in haste;",
+          "type": "covenant_blood",
+          "preview": "PASSOVER CENTRALIZED AT JERUSALEM — “BREAD OF AFFLICTION” & WHY JESUS HAD TO DIE IN JERUSALEM ON PASSOVER! (`vv. 1–8` ← `EXODUS 12:1–14; LUKE 9:51; 13:33; 22:15–19; 1 CORINTHIANS 5:7–8`)! → Look at the **vital shift from `Exodus 12` to `Deuteronomy 16:5–6`**! In Egypt, Passover lambs were slain at private family doorposts; once inside Canaan, **`v. 5–6`** commands that **Passover may ONLY be sacrificed at the ONE place YHWH chooses (`Jerusalem`) at sunset!** That single statute explains why **every Passover in the Gospels drew hundreds of thousands of pilgrims up to Jerusalem (`Luke 2:41; John 2:13; 12:12`)** — and why **Jesus set His face like flint toward Jerusalem (`Luke 9:51; 13:33`)** to break the **“bread of affliction” (`v. 3`)** at the Last Supper (`Luke 22:19`) and die as **the True Passover Lamb (`1 Cor 5:7`)** inside the exact city God chose!",
+          "hebrew": "שִׁבְעַת יָמִים תֹּאכַל־עָלָיו מַצּוֹת לֶחֶם עֹנִי כִּי בְחִפָּזוֹן יָצָאתָ מֵאֶרֶץ מִצְרַיִם [Deut 16:3] (“Seven days you shall eat unleavened bread with it, the bread of affliction — for you came out of the land of Egypt in haste”)",
+          "lxx_greek": "ἑπτὰ ἡμέρας φάγῃ ἐπ᾽ αὐτοῦ ἄζυμα, ἄρτον κακώσεως, ὅτι ἐν σπουδῇ ἐξήλθετε ἐξ Αἰγύπτου (“Seven days you shall eat unleavened bread with it, bread of affliction, because you came out of Egypt in haste”)",
+          "nt_key": "Luke 9:51; 22:15–19; John 19:14; 1 Corinthians 5:7–8",
+          "note": "**Harmonizing `Exod 12:9` (Roast) & `Deut 16:7` (LXX: *“Boil and Roast”*):** Notice Hebrew MT `16:7` uses the general verb `bashal` (*cook/prepare*, applied to roasting in `2 Chr 35:13`: *“they cooked/roasted the passover with fire”*), while Brenton LXX harmonizes explicitly (*“boil and roast”*) — reflecting the Passover lamb + festival peace-offerings (`v. 2`: *“sheep and oxen”*) eaten across Passover week!",
+          "confidence": "locked",
+          "anchor": "covenant_blood",
+          "exhibit_id": "deut16_three_feasts_justice"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Leaven shall not be seen with thee in all thy borders for seven days, and there shall not be left of the flesh which thou shalt sacrifice at even on the first day until the morning.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Thou shalt not have power to sacrifice the passover in any of the cities, which the Lord thy God gives thee.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But in the place which the Lord thy God shall choose, to have his name called there, thou shalt sacrifice the passover at even at the setting of the sun, at the time when thou camest out of Egypt.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "thou shalt sacrifice the passover at even at the setting of the sun, at the time when thou camest out of Egypt.",
+          "greek": "θύσεις τὸ πάσχα ἑσπέρας πρὸς δυσμὰς ἡλίου ἐν τῷ καιρῷ, ᾧ ἐξῆλθες ἐξ Αἰγύπτου",
+          "tag": "Jerusalem Sunset Passover — The Exact Hour Christ Died (`Mark 15:34–37`)",
+          "tip": "Centralizing Passover in Jerusalem at evening twilight (`v. 6`) set the exact prophetic stage for **Christ’s Passion Week in Jerusalem** (`John 19:14; Luke 22:15`)."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And thou shalt boil and roast and eat it in the place, which the Lord thy God shall choose; and thou shalt return in the morning, and go to thy house.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Six days shalt thou eat unleavened bread, and on the seventh day is a holiday, a feast to the Lord thy God: thou shalt not do in it any work, save what must be done by any one.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Seven weeks shalt thou number to thyself; when thou hast begun [to put] the sickle to the corn, thou shalt begin to number seven weeks.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And thou shalt keep the feast of weeks to the Lord thy God, accordingly as thy hand has power in as many things as the Lord thy God shall give thee.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And thou shalt rejoice before the Lord thy God, thou and thy son, and thy daughter, thy man-servant and thy maid-servant, and the Levite, and the stranger, and the orphan, and the widow which dwells among you, in whatsoever place the Lord thy God shall choose, that his name should be called there.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And thou shalt remember that thou wast a servant in the land of Egypt, and thou shalt observe and do these commands.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Thou shalt keep for thyself the feast of tabernacles seven days, when thou gatherest in [thy produce] from thy corn-floor and thy wine-press.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And thou shalt rejoice in thy feast, thou, and thy son, and thy daughter, thy man-servant, and thy maid-servant, and the Levite, and the stranger, and the orphan, and the widow that is in thy cities.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And thou shalt rejoice in thy feast, thou, and thy son, and thy daughter, thy man-servant, and thy maid-servant, and the Levite, and the stranger, and the orphan, and the widow",
+          "greek": "καὶ εὐφρανθήσῃ ἐν τῇ ἑορτῇ σου, σὺ καὶ ὁ υἱός σου καὶ ἡ θυγάτηρ σου, ὁ παῖς σου καὶ ἡ παιδίσκη σου καὶ ὁ Λευίτης καὶ ὁ προσήλυτος καὶ ὁ ὀρφανὸς καὶ ἡ χήρα",
+          "tag": "Every Class & Stranger Welcomed to Sukkot’s Joy (`Gal 3:28; Rev 7:9`)",
+          "tip": "Notice **seven categories of people** named together in BOTH Pentecost (`v. 11`) and Tabernacles (`v. 14`): parents, children, male & female servants, Levites, Gentile strangers, orphans, and widows — **nobody left outside God’s joy**!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Seven days shalt thou keep a feast to the Lord thy God in the place which the Lord thy God shall choose for himself; and if the Lord thy God shall bless thee in all thy fruits, and in every work of thy hands, then thou shalt rejoice.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Three times in the year shall all thy males appear before the Lord thy God in the place which the Lord shall choose in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles: thou shalt not appear before the Lord thy God empty.",
+      "highlights": [
+        {
+          "phrase": "Three times in the year shall all thy males appear before the Lord thy God in the place which the Lord shall choose in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles:",
+          "type": "typology_clock",
+          "preview": "THE THREE PILGRIMAGE FESTIVALS (*SHALOSH REGALIM*) — THE EXACT NARRATIVE CLOCK OF JOHN’S GOSPEL & ACTS! (`vv. 9–17` ← `EXODUS 23:14–17; JOHN 2:13; 7:2, 37; ACTS 2:1; 20:16; 1 CORINTHIANS 16:8`)! → Look at the **three nationwide reunions** that pulsed through Israel’s soul every year (`v. 16`): **(1) Unleavened Bread / Passover (`vv. 1–8`, Spring Barley)** → fulfilled at **Calvary & Resurrection (`1 Cor 5:7; 15:20`)**; **(2) Feast of Weeks / Pentecost (`vv. 9–12`, Summer Wheat — 50 days later)** → fulfilled when **the Holy Spirit fell on Jerusalem’s pilgrims (`Acts 2:1–11`)**; and **(3) Feast of Tabernacles / Sukkot (`vv. 13–15`, Autumn Ingathering of Grapes & Olives)** → previewed at **Jesus’s Living Water proclamation (`John 7:37`)** and awaiting **full global ingathering when Christ tabernacles among the nations (`Zech 14:16; Rev 21:3`)**! Notice `v. 17` sets the timeless principle of giving: **`“Each one according to his ability, according to the blessing of the Lord thy God”`** — quoted by Paul in **`2 Corinthians 8:12`**!",
+          "hebrew": "שָׁלוֹשׁ פְּעָמִים בַּשָּׁנָה יֵרָאֶה כָל־זְכוּרְךָ אֶת־פְּנֵי יְהוָה אֱלֹהֶיךָ ... בְּחַג הַמַּצּוֹת וּבְחַג הַשָּׁבֻעוֹת וּבְחַג הַסֻּכּוֹת [Deut 16:16] (“Three times a year all your males shall appear before YHWH your God ... at the Feast of Unleavened Bread, at the Feast of Weeks, and at the Feast of Booths”)",
+          "lxx_greek": "Τρεῖς καιροὺς τοῦ ἐνιαυτοῦ ὀφθήσεται πᾶν ἀρσενικόν σου ἐναντίον Κυρίου τοῦ θεοῦ σου ... ἐν τῇ ἑορτῇ τῶν ἀζύμων καὶ ἐν τῇ ἑορτῇ τῶν ἑβδομάδων καὶ ἐν τῇ ἑορτῇ τῆς σκηνοπηγίας (“Three times in the year all your males shall appear before the Lord your God ... in the feast of unleavened bread, in the feast of weeks, and in the feast of tabernacles”)",
+          "nt_key": "John 2:13; 7:2, 37; Acts 2:1–11; 2 Corinthians 8:12; Zechariah 14:16",
+          "note": "**Proportional Generosity (`v. 17` → `2 Cor 8:12`):** Nobody comes empty-handed (`v. 16`), yet nobody is crushed beyond their means — **God measures gifts strictly “according to the blessing He has given thee” (`v. 17`)**!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "deut16_three_feasts_justice"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "Each one according to his ability, according to the blessing of the Lord thy God which he has given thee.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Thou shalt make for thyself judges and officers in thy cities, which the Lord thy God gives thee in [thy] tribes, and they shall judge the people with righteous judgment:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "they shall not wrest judgment, nor favour persons, nor receive a gift; for gifts blind the eyes of the wise, and pervert the words of the righteous.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Thou shalt justly pursue justice, that ye may live, and go in and inherit the land which the Lord thy God gives thee.",
+      "highlights": [
+        {
+          "phrase": "Thou shalt justly pursue justice, that ye may live, and go in and inherit the land which the Lord thy God gives thee.",
+          "type": "lxx_bridge",
+          "preview": "“JUSTICE, JUSTICE SHALL YOU PURSUE!” (`צֶדֶק צֶדֶק תִּרְדֹּף`) — GOD’S ANTI-CORRUPTION COURTROOM CHARTER! (`vv. 18–20` ← `EXODUS 23:8; AMOS 5:24; MICAH 6:8; MATTHEW 23:23; JOHN 7:24`)! → Right after Israel’s three joyful festivals, Moses immediately launches **Deuteronomy’s Constitutional Charter of Civic Leadership (`16:18–18:22`: Judges, Kings, Priests, Prophets!)** — starting with **local judges (`v. 18`)**, forbidding bribes because **`“gifts blind the eyes of the wise”` (`v. 19`)**, and thundering one of the most celebrated sentences in legal history (`v. 20`): **`Hebrew: צֶדֶק צֶדֶק תִּרְדֹּף` (`“JUSTICE, JUSTICE — ONLY JUSTICE — shall you pursue!”` / LXX: `“Thou shalt JUSTLY pursue justice!”`)**! Notice the double lesson the sages drew from repeating *justice* twice: **even pursuing a righteous goal MUST be done by righteous means — NEVER by crooked shortcuts, partiality, or bribes (`John 7:24`: *“judge righteous judgment!”*)**!",
+          "hebrew": "צֶדֶק צֶדֶק תִּרְדֹּף לְמַעַן תִּחְיֶה וְיָרַשְׁתָּ אֶת־הָאָרֶץ אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ [Deut 16:20] (“Justice, and only justice, you shall pursue, that you may live and inherit the land that YHWH your God is giving you”)",
+          "lxx_greek": "δικαίως τὸ δίκαιον διώξῃ, ἵνα ζῆτε καὶ εἰσελθόντες κληρονομήσητε τὴν γῆν, ἣν Κύριος ὁ θεός σου δίδωσίν σοι (“Justly shall you pursue what is just, so that you may live and enter in and inherit the land which the Lord your God gives you”)",
+          "nt_key": "Amos 5:24; Micah 6:8; Matthew 23:23; John 7:24; Romans 12:17",
+          "note": "**No Asherah Poles Beside God’s Altar (`vv. 21–22`):** Notice why `vv. 21–22` immediately follow righteous courts — **corrupt worship and corrupt justice ALWAYS rot together!**",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "deut16_three_feasts_justice"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Thou shalt not plant for thyself a grove; thou shalt not plant for thyself any tree near the altar of thy God.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Thou shalt not set up for thyself a pillar, which the Lord thy God hates.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Deuteronomy 16 (`22 vv`)** cleanly verse-for-verse — notice **`v. 1`** translating Hebrew *Month of Abib* (*fresh green grain ears*, `Nisan`) transparently as **`“the month of new [corn]”` (`τὸν μῆνα τῶν νέων`)**, and **`v. 20`** preserving the emphatic Hebrew double-noun **`צֶדֶק צֶדֶק` (`tzedek tzedek`)** as **`“δικαίως τὸ δίκαιον διώξῃ”` (*“Thou shalt justly pursue justice!”*)**!",
+  "exhibits": [
+    {
+      "id": "deut16_three_feasts_justice",
+      "type": "table",
+      "title": "Deuteronomy 16 — The Three Pilgrimage Feasts (*Shalosh Regalim*) & Pursuing Justice",
+      "subtitle": "Mapping Israel’s annual worship calendar and the opening pillar of Deuteronomy’s leadership constitution.",
+      "verses": [
+        3,
+        6,
+        14,
+        16,
+        20
+      ],
+      "columns": [
+        "Deuteronomy 16 Pillar",
+        "MT / LXX Key",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "1. Passover & Unleavened Bread (vv. 1–8)",
+          "Centralized at Jerusalem; *“bread of affliction”*",
+          "**`Luke 22:15–19`**; **`1 Cor 5:7–8`**"
+        ],
+        [
+          "2. Feast of Weeks / Pentecost (vv. 9–12)",
+          "7 weeks (`50 days`) from sickle; joyful remembrance of Egypt",
+          "**`Acts 2:1–11`** (Spirit poured out on pilgrims!)"
+        ],
+        [
+          "3. Feast of Tabernacles / Sukkot (vv. 13–17)",
+          "All 7 social groups rejoicing; proportional giving (`v. 17`)",
+          "**`John 7:2, 37`**; `2 Cor 8:12`; `Zech 14:16`"
+        ],
+        [
+          "**“Justice, Justice Shall You Pursue!” (vv. 18–20)**",
+          "No bribes (`v. 19`); righteous means for righteous ends (`צֶדֶק צֶדֶק`)",
+          "**`John 7:24`**; `Matt 23:23`; `Amos 5:24`"
+        ]
+      ]
+    }
+  ]
+}

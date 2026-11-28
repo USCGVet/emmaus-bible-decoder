@@ -1,0 +1,207 @@
+{
+  "book": "Deuteronomy",
+  "chapter": 26,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Firstfruits Creed (“A Wandering Aramean/Syrian Was My Father!”), Charity Tithe Integrity & Sealing the Mutual Covenant — **Bringing the Basket of Firstfruits Before God’s Altar (`vv. 1–4, 10` ← `1 Cor 15:20`)**, **ISRAEL’S HISTORICAL CREED (`v. 5` — Personal Note on Jacob the “Syrian” & Isaiah 10’s End-Times “Assyrian” + MT *“Wandering Aramean”* vs. LXX *“Abandoned Syria”*!)**, **The Third-Year Tithe Integrity Prayer (`vv. 12–15`)**, and **THE MUTUAL COVENANT VOWS CLOSING `DEUT 12–26` (`vv. 16–19`: “Thou hast chosen God ... and the Lord has chosen thee to be His treasured people!” ← `Titus 2:14; 1 Pet 2:9`)**!",
+  "anchors": [
+    "personal_note",
+    "lxx_bridge",
+    "covenant_blood"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it shall be when thou shalt have entered into the land, which the Lord thy God gives thee to inherit it, and thou shalt have inherited it, and thou shalt have dwelt upon it,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "that thou shalt take of the first of the fruits of thy land, which the Lord thy God gives thee, and thou shalt put them into a basket, and thou shalt go to the place which the Lord thy God shall choose to have his name called there.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And thou shalt come to the priest who shall be in those days, and thou shalt say to him, I testify this day to the Lord my God, that I am come into the land which the Lord sware to our fathers to give to us.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the priest shall take the basket out of thine hands, and shall set it before the altar of the Lord thy God:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "and he shall answer and say before the Lord thy God, My father abandoned Syria, and went down into Egypt, and sojourned there with a small number, and became there a mighty nation and a great multitude.",
+      "highlights": [
+        {
+          "phrase": "My father abandoned Syria, and went down into Egypt, and sojourned there with a small number, and became there a mighty nation and a great multitude.",
+          "type": "personal_note",
+          "preview": "ISRAEL’S FIRSTFRUITS CREED — PERSONAL NOTE ON “A SYRIAN” (JACOB) vs. ISAIAH 10’S END-TIMES “ASSYRIAN” + MT/LXX DELTA! (`vv. 5–9` ← `GENESIS 28–31; 46:27; ISAIAH 10:5–27; HOSEA 12:12`)! → **Your personal study note** pauses right on **`v. 5`** to track a striking biblical distinction: **`“A Syrian. Jacob/Israel. Father of the people of Israel. In the end times ‘the Assyrian’ is the anti-christ. Isaiah 10.”`** Look how **carefully Hebrew geography distinguishes the two**: Jacob is called **`אֲרַמִּי` (*an Aramean / Syrian*, KJV: *“A Syrian ready to perish was my father”*; LXX: *“My father abandoned Syria”*)** because Abraham’s clan came from **Aram-Naharaim / Paddan-Aram** (`Gen 24:10; 28:2`) where Jacob spent 20 humble years herding Laban’s sheep before descending to Egypt (`v. 5`) — whereas **`Assyria` (`Ashur` in `Isaiah 10:5, 24; Micah 5:5`)** was the brutal Mesopotamian superpower that invaded Israel from the north, becoming a classic prophetic foreshadow of the end-time **Beast / Antichrist** (`Mic 5:5–6`)! Every harvest, Israel recited **`vv. 5–9`** (still the centerpiece of the **Passover Seder Haggadah** today!) to remember **they began as humble, perishing nomads saved purely by YHWH’s outstretched arm (`v. 8`)!**",
+          "hebrew": "אֲרַמִּי אֹבֵד אָבִי וַיֵּרֶד מִצְרַיְמָה וַיָּגָר שָׁם בִּמְתֵי מְעָט וַיְהִי־שָׁם לְגוֹי גָּדוֹל עָצוּם וָרָב [Deut 26:5] (“A wandering/perishing Aramean [Syrian] was my father; and he went down into Egypt and sojourned there, few in number, and there he became a nation, great, mighty, and populous”)",
+          "lxx_greek": "Συρίαν ἀπέβαλεν ὁ πατήρ μου καὶ κατέβη εἰς Αἴγυπτον καὶ παρῴκησεν ἐκεῖ ἐν ἀριθμῷ βραχεῖ καὶ ἐγένετο ἐκεῖ εἰς ἔθνος μέγα καὶ πλῆθος πολύ (“My father abandoned Syria and went down into Egypt and sojourned there with a small number, and became there a mighty nation and a great multitude”)",
+          "nt_key": "Genesis 46:27; Isaiah 10:5–27; Micah 5:5–6; Acts 7:15–17; 13:17",
+          "note": "**Personal Note Honored (`Syrian vs. Assyrian`):** Notice how **Aram (`Syria`)** and **Assyria (`Ashur`)** are distinct in Hebrew, yet both converge prophetically across the northern Euphrates corridor (`Isa 10; Mic 5:5`) — while `Deut 26:5` humbles every believer to remember our small, helpless roots before God rescued us (`1 Cor 1:26–29`)!",
+          "confidence": "locked",
+          "anchor": "personal_note",
+          "exhibit_id": "deut26_firstfruits_creed_vow"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And the Egyptians afflicted us, and humbled us, and imposed hard tasks on us:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "and we cried to the Lord our God, and the Lord heard our voice, and saw our humiliation, and our labour, and our affliction.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the Lord brought us out of Egypt himself with his great strength, and his mighty hand, and his high arm, and with great visions, and with signs, and with wonders.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And he brought us into this place, and gave us this land, a land flowing with milk and honey.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And now, behold, I have brought the first of the fruits of the land, which thou gavest me, O Lord, a land flowing with milk and honey: and thou shalt leave it before the Lord thy God, and thou shalt worship before the Lord thy God;",
+      "highlights": [
+        {
+          "phrase": "And now, behold, I have brought the first of the fruits of the land, which thou gavest me, O Lord, a land flowing with milk and honey:",
+          "type": "typology_clock",
+          "preview": "WORSHIP BEGINS WITH GRATITUDE — THE FIRSTFRUITS BASKET BEFORE GOD’S ALTAR (`vv. 1–11` ← `PROVERBS 3:9; 1 CORINTHIANS 15:20, 23; JAMES 1:18; REVELATION 14:4`)! → Before an Israelite farmer ever bit into his first ripe fig or loaf of new wheat in Canaan, **he packed the very first produce into a basket (`v. 2`), walked to God’s sanctuary, recited his salvation story (`vv. 5–9`), set the basket down in worship (`v. 10`), and threw a feast with the Levite and the immigrant stranger (`v. 11`)!** Why? Because **gratitude cures amnesia!** And in the New Testament, **resurrected Jesus Himself becomes `“the FIRSTFRUITS of them that slept”` (`1 Cor 15:20`)**, followed by believers as God’s redeemed firstfruits (`Jas 1:18; Rev 14:4`)!",
+          "hebrew": "וְעַתָּה הִנֵּה הֵבֵאתִי אֶת־רֵאשִׁית פְּרִי הָאֲדָמָה אֲשֶׁר־נָתַתָּה לִּי יְהוָה [Deut 26:10] (“And behold, now I bring the first of the fruit of the ground, which You, O YHWH, have given me”)",
+          "lxx_greek": "καὶ νῦν ἰδοὺ ἐνήνοχα τὴν ἀπαρχὴν τῶν γενημάτων τῆς γῆς, ἧς ἔδωκάς μοι, Κύριε, γῆν ῥέουσαν γάλα καὶ μέλι (“And now behold I have brought the firstfruits [aparchen] of the produce of the land which You gave me, O Lord, a land flowing with milk and honey”)",
+          "nt_key": "Proverbs 3:9; 1 Corinthians 15:20, 23; James 1:18; Revelation 14:4",
+          "note": "**Exact NT Greek Noun (`ἀπαρχή` = Firstfruits):** Paul uses this exact LXX word **`ἀπαρχή`** in **`1 Cor 15:20`** (*“Christ the firstfruits”*) and **`Rom 8:23`** (*“firstfruits of the Spirit”*)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "deut26_firstfruits_creed_vow"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "and thou shalt rejoice in all the good [things], which the Lord thy God has given thee, [thou] and thy family, and the Levite, and the stranger that is within thee.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And when thou shalt have completed all the tithings of thy fruits in the third year, thou shalt give the second tenth to the Levite, and stranger, and fatherless, and widow; and they shall eat it in thy cities, and be merry.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "thou shalt give the second tenth to the Levite, and stranger, and fatherless, and widow; and they shall eat it in thy cities, and be merry.",
+          "greek": "καὶ δώσεις τὸ δεύτερον ἐπιδέκατον τῷ Λευίτῃ καὶ τῷ προσηλύτῳ καὶ τῷ ὀρφανῷ καὶ τῇ χήρᾳ, καὶ φάγονται ἐν ταῖς πόλεσίν σου καὶ εὐφρανθήσονται",
+          "tag": "LXX Explicitly Calls It “The Second Tenth” (`τὸ δεύτερον ἐπιδέκατον`)",
+          "tip": "Notice the Septuagint clarifies Israel’s tithe structure explicitly here (*“the second tenth”* in the third year — matching `Tobit 1:7–8` and `Josephus, Ant. 4.240`!), ensuring the poor eat and *rejoice*!"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And thou shalt say before the Lord thy God, I have fully collected the holy things out of my house, and I have given them to the Levite, and the stranger, and the orphan, and the widow, according to all the commands which thou didst command me: I did not transgress thy command, and I did not forget it.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And in my distress I did not eat of them, I have not gathered of them for an unclean purpose, I have not given of them to the dead; I have hearkened to the voice of the Lord our God, I have done as thou hast commanded me.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "I have not given of them to the dead;",
+          "greek": "οὐκ ἔδωκα ἀπ᾽ αὐτῶν τῷ τεθνηκότι",
+          "tag": "Rejecting Pagan Food-Offerings to Dead Ancestors (`Ps 106:28`)",
+          "tip": "Canaanites and Egyptians placed food offerings on tombs to feed ancestral spirits (`Ps 106:28` — *“ate the sacrifices of the dead”*); Israel’s holy tithes were strictly for the **Living God and living neighbors**!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Look down from thy holy house, from heaven, and bless thy people Israel, and the land which thou hast given them, as thou didst swear to our fathers, to give to us a land flowing with milk and honey.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "On this day the Lord thy God charged thee to keep all the ordinances and judgments; and ye shall observe and do them, with all your heart, and with all your soul.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Thou hast chosen God this day to be thy God, and to walk in all his ways, and to observe his ordinances and judgments, and to hearken to his voice.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the Lord has chosen thee this day that thou shouldest be to him a peculiar people, as he said, to keep his commands;",
+      "highlights": [
+        {
+          "phrase": "And the Lord has chosen thee this day that thou shouldest be to him a peculiar people, as he said, to keep his commands;",
+          "type": "covenant_blood",
+          "preview": "CLOSING THE LAW CODE (`DEUT 12–26`) WITH WEDDING VOWS — “YOU CHOSE YHWH, AND YHWH CHOSE YOU!” (`vv. 16–19` ← `EXODUS 19:5–6; TITUS 2:14; 1 PETER 2:9; 1 JOHN 4:19`)! → Look at the breathtaking **reciprocal covenant exchange** sealing Moses’s entire central law code (`chs. 12–26`) like a marriage ceremony (`vv. 17–19`)! **Verse 17:** **`“THOU hast chosen/avouched God this day to be thy God!”`** **Verse 18:** **`“AND THE LORD has chosen/avouched thee this day to be to Him a treasured people (`λαὸν περιούσιον`),”`** lifting them *“for praise, renown, and glory”* (`v. 19`)! **Neither cold bureaucracy nor one-sided coercion** — covenant with God is a **mutual “I DO” of love and faithfulness**, fulfilled in Christ’s redeemed people (`Titus 2:14; 1 Pet 2:9`)!",
+          "hebrew": "וַיהוָה הֶאֱמִירְךָ הַיּוֹם לִהְיוֹת לוֹ לְעַם סְגֻלָּה כַּאֲשֶׁר דִּבֶּר־לָךְ וְלִשְׁמֹר כָּל־מִצְוֺתָיו [Deut 26:18] (“And YHWH has declared today that you are a people for His treasured possession [segullah], as He has promised you, and that you are to keep all His commandments”)",
+          "lxx_greek": "καὶ Κύριος εἵλατό σε σήμερον γενέσθαι σε αὐτῷ λαὸν περιούσιον, καθάπερ εἶπεν, φυλάσσειν πάσας τὰς ἐντολὰς αὐτοῦ [echoed in Titus 2:14 & 1 Pet 2:9!] (“And the Lord has chosen you today to become to Him a treasured/peculiar people, just as He said, to keep all His commandments”)",
+          "nt_key": "Exodus 19:5–6; Titus 2:14; 1 Peter 2:9; 1 John 4:19",
+          "note": "**Unique Hebrew Verb (`הֶאֱמִיר` / `he’emir`, ONLY here in the whole Bible!):** Used symmetrically in `v. 17` and `v. 18` — literally *“solemnly declare/pledge one another in mutual vow”*!",
+          "confidence": "locked",
+          "anchor": "covenant_blood",
+          "exhibit_id": "deut26_firstfruits_creed_vow"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "and that thou shouldest be above all nations, as he has made thee renowned, and a boast, and glorious, that thou shouldest be a holy people to the Lord thy God, as he has spoken.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Deuteronomy 26 (`19 vv`)** cleanly verse-for-verse — watch the **fascinating MT ↔ LXX verb delta in `v. 5`**: Hebrew MT reads **`אֲרַמִּי אֹבֵד אָבִי`** (*“A wandering/perishing Aramean [Syrian] was my father”* — Jacob fleeing Laban and famine!), while the Septuagint reads the verb transitively as **`Συρίαν ἀπέβαλεν ὁ πατήρ μου`** (*“My father abandoned Syria”*, echoed in Targum Onkelos’s *“Laban the Aramean sought to destroy my father”*)!",
+  "exhibits": [
+    {
+      "id": "deut26_firstfruits_creed_vow",
+      "type": "table",
+      "title": "Deuteronomy 26 — The Firstfruits Creed (“A Wandering Aramean”), Tithe Prayer & Mutual Vows",
+      "subtitle": "Closing Deuteronomy’s central code (`chs. 12–26`) with gratitude, charity integrity, and covenant commitment.",
+      "verses": [
+        5,
+        10,
+        12,
+        14,
+        18
+      ],
+      "columns": [
+        "Deuteronomy 26 Ceremony",
+        "MT / LXX / Study Note Key",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Historical Salvation Creed (vv. 5–9)",
+          "**Personal Note:** Jacob the Aramean/*Syrian* (`MT: wandering` vs. `LXX: abandoned Syria`) vs. `Isa 10` *Assyrian* Antichrist!",
+          "`Acts 7:15–17; 13:17`; `Isa 10`; `Mic 5:5`"
+        ],
+        [
+          "Firstfruits Basket of Gratitude (vv. 1–4, 10–11)",
+          "LXX **`ἀπαρχή`** (*firstfruits*) offered with worship & feasting",
+          "**`1 Cor 15:20, 23`** (Christ the Firstfruits!); `Jas 1:18`"
+        ],
+        [
+          "3rd-Year Tithe Integrity Prayer (vv. 12–15)",
+          "LXX *“second tenth”* (`Tobit 1:7`); NO offerings to the dead (`v. 14`)",
+          "`2 Cor 9:7–11`; `Jas 1:27`"
+        ],
+        [
+          "Mutual Covenant Wedding Vows (vv. 16–19)",
+          "Unique reciprocal Hebrew verb (`he’emir`) + LXX **`λαὸν περιούσιον`**",
+          "**`Titus 2:14; 1 Pet 2:9`**; `1 John 4:19`"
+        ]
+      ]
+    }
+  ]
+}

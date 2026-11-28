@@ -1,0 +1,217 @@
+{
+  "book": "Deuteronomy",
+  "chapter": 19,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Accessible Roads to the Cities of Refuge, Moving Landmarks, **THE TWO-OR-THREE WITNESSES RULE (`Matt 18:16; 2 Cor 13:1`)** & Proportional Perjury Justice (*Lex Talionis*) — **Surveyed Roads to the Cities of Refuge (`vv. 1–10` ← `Heb 6:18`: e.g., an accidental flying axe-head `v. 5`!)**, **No Sanctuary for Premeditated Murder (`vv. 11–13`)**, **Respecting Ancestral Property Landmarks (`v. 14`)**, **“BY THE MOUTH OF TWO OR THREE WITNESSES SHALL EVERY WORD BE ESTABLISHED!” (`v. 15` → QUOTED 5× IN THE NT!)**, and **Perjurers Suffering the Exact Penalty They Plotted Against Their Brother (`vv. 16–21` ← `Matt 5:38; Susanna 61–62`)**!",
+  "anchors": [
+    "lxx_bridge",
+    "typology_clock",
+    "covenant_blood"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when the Lord thy God shall have destroyed the nations, which God gives thee, [even] the land, and ye shall inherit them, and dwell in their cities, and in their houses,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "thou shalt separate for thyself three cities in the midst of thy land, which the Lord thy God gives thee.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Take a survey of thy way, and thou shalt divide the coasts of thy land, which the Lord thy God apportions to thee, into three parts, and there shall be there a refuge for every manslayer.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And this shall be the ordinance of the manslayer, who shall flee thither, and shall live, whosoever shall have smitten his neighbour ignorantly, whereas he hated him not in times past.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And whosoever shall enter with his neighbour into the thicket, to gather wood, if the hand of him that cuts wood with the axe should be violently shaken, and the axe head falling off from the handle should light on his neighbour, and he should die, he shall flee to one of these cities, and live.",
+      "highlights": [
+        {
+          "phrase": "and the axe head falling off from the handle should light on his neighbour, and he should die, he shall flee to one of these cities, and live.",
+          "type": "covenant_blood",
+          "preview": "OPEN ROADS TO REFUGE FOR THE ACCIDENTAL SLAYER — PREPARING THE WAY TO CHRIST (`HEBREWS 6:18`)! (`vv. 1–10` ← `NUMBERS 35:9–28; JOSHUA 20:1–9; ISAIAH 40:3; HEBREWS 6:18`)! → Notice the **astonishing practical compassion of `vv. 3–6`**! God not only appointed **Cities of Refuge** evenly spaced across the three geographical regions of Canaan (`v. 3` — adding three more if Israel’s borders ever expanded, `vv. 8–9`), He literally ordered Israel to **survey and maintain clear, unobstructed highways (`v. 3`: *“prepare the way”*)** so a terrified man whose axe-head flew off accidentally (`v. 5`) would NEVER stumble or take a wrong turn while fleeing the hot-hearted avenger (`v. 6`)! Ancient Jewish sages (`Mishnah Makkot 2:5`) record that every road junction posted huge signs reading **`MIKLAT! MIKLAT!` (*REFUGE! REFUGE!*)** — what a breathtaking picture of **gospel preaching clearing every stumbling block off the road to Christ (`Isa 40:3; Heb 6:18`)**!",
+          "hebrew": "וְנָשַׁל הַבַּרְזֶל מִן־הָעֵץ וּמָצָא אֶת־רֵעֵהוּ וָמֵת הוּא יָנוּס אֶל־אַחַת הֶעָרִים־הָאֵלֶּה וָחָי [Deut 19:5] (“And the iron head slips from the handle and strikes his neighbor so that he dies, he may flee to one of these cities and live”)",
+          "lxx_greek": "καὶ ἐκπεσὸν τὸ σιδήριον ἀπὸ τοῦ ξύλου τύχῃ τοῦ πλησίον, καὶ ἀποθάνῃ, οὗτος καταφεύξεται εἰς μίαν τῶν πόλεων τούτων καὶ ζήσεται (“And the iron head falling off the handle lights on his neighbor and he dies, he shall flee for refuge to one of these cities and live”)",
+          "nt_key": "Numbers 35:9–28; Joshua 20:1–9; Isaiah 40:3; Hebrews 6:18",
+          "note": "**Zero Sanctuary for Malice (`vv. 11–13`):** Notice how Torah balances **mercy for accidents (`vv. 4–6`)** with **uncompromising justice for premeditated hatred (`vv. 11–13`: elders literally hand a scheming murderer out of the refuge city)**!",
+          "confidence": "locked",
+          "anchor": "covenant_blood",
+          "exhibit_id": "deut19_refuge_witnesses_perjury"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Lest the avenger of blood pursue after the slayer, because his heart is hot, and overtake him, if the way be too long, and slay him, though there is to this man no sentence of death, because he hated him not in time past.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Therefore I charge thee, saying, Thou shalt separate for thyself three cities.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And if the Lord shall enlarge thy borders, as he sware to thy fathers, and the Lord shall give to thee all the land which he said he would give to thy fathers;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "if thou shalt hearken to do all these commands, which I charge thee this day, to love the Lord thy God, to walk in all his ways continually; thou shalt add for thyself yet three cities to these three.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "So innocent blood shall not be spilt in the land, which the Lord thy God gives thee to inherit, and there shall not be in thee one guilty of blood.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But if there should be in thee a man hating his neighbour, and he should lay wait for him, and rise up against him, and smite him, that he die, and he should flee to one of these cities,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "then shall the elders of his city send, and take him thence, and they shall deliver him into the hands of the avengers of blood, and he shall die.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Thine eye shall not spare him; so shalt thou purge innocent blood from Israel, and it shall be well with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Thou shalt not move the landmarks of thy neighbour, which thy fathers set in the inheritance, in which thou hast obtained a share in the land, which the Lord thy God gives thee to inherit.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Thou shalt not move the landmarks of thy neighbour, which thy fathers set in the inheritance,",
+          "greek": "Οὐ μετακινήσεις ὅρια τοῦ πλησίον σου, ἃ ἔστησαν οἱ πατέρες σου ἐν τῇ κληρονομίᾳ σου",
+          "tag": "Sacred Property Rights & Doctrinal Landmarks (`Prov 22:28; Hos 5:10`)",
+          "tip": "Shifting a boundary stone at night stole a poor family’s livelihood (`Deut 27:17; Prov 22:28`) — safeguarding God-given private inheritance (`Ezek 46:18`)!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "One witness shall not stand to testify against a man for any iniquity, or for any fault, or for any sin which he may commit; by the mouth of two witnesses, or by the mouth of three witnesses, shall every word be established.",
+      "highlights": [
+        {
+          "phrase": "by the mouth of two witnesses, or by the mouth of three witnesses, shall every word be established.",
+          "type": "lxx_bridge",
+          "preview": "“BY THE MOUTH OF TWO OR THREE WITNESSES” — THE BEDROCK OF BIBLICAL EVIDENCE QUOTED 5× IN THE NEW TESTAMENT! (`v. 15` ← `MATTHEW 18:16; JOHN 8:17; 2 CORINTHIANS 13:1; 1 TIMOTHY 5:19; HEBREWS 10:28`)! → **Look at the universal scope of `v. 15`!** Earlier (`Num 35:30; Deut 17:6`), the Two-Witness rule guarded capital trials; **here in `Deuteronomy 19:15`, Moses widens it to EVERY charge, accusation, or dispute (`“for ANY iniquity, or for ANY fault, or for ANY sin”`)!** Now watch how **Jesus and Paul elevate `Deut 19:15` verbatim**: (1) **Jesus on church reconciliation (`Matt 18:16`)** — bring two or three witnesses; (2) **Jesus defending His divine mission (`John 8:17–18`)** — the Father AND the Son are two agreeing witnesses; (3) **Paul warning Corinth (`2 Cor 13:1`)** — quoting LXX verbatim; and (4) **Paul shielding elders from lone gossip (`1 Tim 5:19`)** — *“against an elder receive NOT an accusation, but before two or three witnesses!”*",
+          "hebrew": "עַל־פִּי שְׁנֵי עֵדִים אוֹ עַל־פִּי שְׁלֹשָׁה־עֵדִים יָקוּם דָּבָר [Deut 19:15] (“Only on the evidence of two witnesses or of three witnesses shall a charge be established”)",
+          "lxx_greek": "ἐπὶ στόματος δύο μαρτύρων καὶ ἐπὶ στόματος τριῶν μαρτύρων σταθήσεται πᾶν ῥῆμα [quoted verbatim in Matt 18:16 & 2 Cor 13:1!] (“By the mouth of two witnesses and by the mouth of three witnesses shall every word be established”)",
+          "nt_key": "Matthew 18:16; John 8:17; 2 Corinthians 13:1; 1 Timothy 5:19; Hebrews 10:28",
+          "note": "**Antidote to Slander & Cancel Culture:** God’s justice NEVER convicts anyone on anonymous whispers or a lone partisan accuser — **corroborated eyewitness evidence is a divine command!**",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "deut19_refuge_witnesses_perjury"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "And if an unjust witness rise up against a man, alleging iniquity against him;",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "then shall the two men between whom the controversy is, stand before the Lord, and before the priests, and before the judges, who may be in those days.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the judges shall make diligent inquiry, and, behold, [if] an unjust witness has borne unjust testimony; [and] has stood up against his brother;",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "then shall ye do to him as he wickedly devised to do against his brother, and thou shalt remove the evil from yourselves.",
+      "highlights": [
+        {
+          "phrase": "then shall ye do to him as he wickedly devised to do against his brother, and thou shalt remove the evil from yourselves.",
+          "type": "typology_clock",
+          "preview": "MIRROR-PENALTY FOR PERJURY (`vv. 16–21`) — THE TRUE COURTROOM MEANING OF “EYE FOR EYE” (`MATT 5:38`)! (`vv. 16–21` ← `ESTHER 7:10; DANIEL 6:24; SUSANNA 61–62; MATTHEW 5:38–39`)! → Look at **HOW God crushed false accusations (`vv. 16–21`)**: if a malicious liar tries to frame an innocent neighbor in court (`v. 16`), both men stand **`“before the Lord, and before the priests and judges”` (`v. 17`)**, and if thorough cross-examination exposes perjury (`v. 18`), **the perjurer receives the EXACT sentence he tried to pin on his victim (`v. 19`)** — dramatically played out by **Haman hanging on his own gallows (`Esther 7:10`)** and **young Daniel exposing the two lying elders in the Second Temple book of `Susanna vv. 61–62` (`quoting Deut 19:19 verbatim!`)**! AND notice **`v. 21` (`life for life, eye for eye`)** appears right here as a **JUDGE’S SENTENCING CAP** — stopping blood-feuds from escalating beyond equal justice — which **Jesus (`Matt 5:38–39`)** explicitly frees individuals from twisting into personal street retaliation!",
+          "hebrew": "וַעֲשִׂיתֶם לוֹ כַּאֲשֶׁר זָמַם לַעֲשׂוֹת לְאָחִיו וּבִעַרְתָּ הָרָע מִקִּרְבֶּךָ [Deut 19:19] (“Then you shall do to him as he had meant to do to his brother; so you shall purge the evil from your midst”)",
+          "lxx_greek": "καὶ ποιήσετε αὐτῷ ὃν τρόπον ἐπονηρεύσατο ποιῆσαι κατὰ τοῦ ἀδελφοῦ αὐτοῦ, καὶ ἐξαρεῖς τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν [cited directly in LXX Susanna 61–62!] (“And you shall do to him in the way he wickedly plotted to do against his brother, and you shall remove the evil one from yourselves”)",
+          "nt_key": "Esther 7:10; Daniel 6:24; Matthew 5:38–39; 1 Corinthians 5:13",
+          "note": "**Second Temple Witness (`Susanna 61–62` in Greek Daniel):** When Daniel cross-examined the two corrupt elders separately and exposed their perjury, the assembly literally quoted **`Deuteronomy 19:19`**: *“they did unto them in such sort as they maliciously intended to do to their neighbor, according to the law of Moses!”*",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "deut19_refuge_witnesses_perjury"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And the rest shall hear and fear, and do no more according to this evil thing in the midst of you.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Thine eye shall not spare him: [thou shalt exact] life for life, eye for eye, tooth for tooth, hand for hand, foot for foot.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[thou shalt exact] life for life, eye for eye, tooth for tooth, hand for hand, foot for foot.",
+          "greek": "ψυχὴν ἀντὶ ψυχῆς, ὀφθαλμὸν ἀντὶ ὀφθαλμοῦ, ὀδόντα ἀντὶ ὀδόντος, χεῖρα ἀντὶ χειρός, πόδα ἀντὶ ποδός",
+          "tag": "Judicial Proportionality Cap — Never Personal Vengeance (`Matt 5:38–39`)!",
+          "tip": "In a brutal world where Lamech killed a boy for a bruise (`Gen 4:23`), **`eye for eye`** strictly capped court sentences at proportionate justice (`never MORE than equal!`) — while Jesus calls disciples to overcome evil with personal grace (`Matt 5:38–42`)."
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Deuteronomy 19 (`21 vv`)** cleanly verse-for-verse — watch **`v. 15` (`ἐπὶ στόματος δύο μαρτύρων καὶ ἐπὶ στόματος τριῶν μαρτύρων σταθήσεται πᾶν ῥῆμα`)**, one of the **single most-quoted Torah sentences across the entire New Testament** (`Matt 18:16; 2 Cor 13:1; 1 Tim 5:19; Heb 10:28; John 8:17`)!",
+  "exhibits": [
+    {
+      "id": "deut19_refuge_witnesses_perjury",
+      "type": "table",
+      "title": "Deuteronomy 19 — Clear Roads to Refuge, Two-or-Three Witnesses & Perjury Justice",
+      "subtitle": "Torah’s gold-standard legal architecture echoed directly across the Gospels, Paul, and Second Temple courts.",
+      "verses": [
+        5,
+        14,
+        15,
+        19,
+        21
+      ],
+      "columns": [
+        "Deuteronomy 19 Statute",
+        "MT / LXX / Second Temple Key",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Maintained Roads to Refuge (vv. 1–10)",
+          "`MIKLAT` signposts (`Mishnah Makkot 2:5`) for accidental slayers",
+          "`Isa 40:3`; **`Heb 6:18`** (fleeing for refuge to Christ!)"
+        ],
+        [
+          "Don’t Move Ancestral Landmarks (v. 14)",
+          "Protecting every family’s God-given property line (`Prov 22:28`)",
+          "`Ezek 46:18`; `2 Tim 1:13`"
+        ],
+        [
+          "**Two or Three Witnesses (v. 15)**",
+          "Applies to EVERY charge — exact LXX quoted verbatim across NT!",
+          "**`Matt 18:16; John 8:17; 2 Cor 13:1; 1 Tim 5:19; Heb 10:28`**"
+        ],
+        [
+          "Perjury Mirror-Justice & Proportionality (vv. 16–21)",
+          "Perjurer suffers plotted sentence (`Susanna 61–62`!); `eye for eye` = court cap",
+          "`Matt 5:38–39`; `1 Cor 5:13`"
+        ]
+      ]
+    }
+  ]
+}
