@@ -1919,7 +1919,7 @@
             quickJump.verseNum ? `data-canon-verse="${quickJump.verseNum}"` : ''
           }><span>Jump straight to <strong>${escapeHtml(quickJump.entry.label)}${
             quickJump.verseNum ? `:${quickJump.verseNum}` : ''
-          }</strong></span><span style="font-family:var(--font-mono);font-size:11px;color:var(--accent-gold);">${escapeHtml(
+          }</strong></span><span style="font-family:var(--font-mono);font-size:0.88em;color:var(--accent-gold);">${escapeHtml(
             quickJump.entry.lxxLabel || ''
           )} ↵</span></button>`
         : '';
@@ -2013,7 +2013,7 @@
           quickJump.verseNum ? `data-canon-verse="${quickJump.verseNum}"` : ''
         }><span>Jump straight to <strong>${escapeHtml(quickJump.entry.label)}${
           quickJump.verseNum ? `:${quickJump.verseNum}` : ''
-        }</strong></span><span style="font-family:var(--font-mono);font-size:11px;color:var(--accent-gold);">${escapeHtml(
+        }</strong></span><span style="font-family:var(--font-mono);font-size:0.88em;color:var(--accent-gold);">${escapeHtml(
           quickJump.entry.lxxLabel || ''
         )} ↵</span></button>`
       : '';
@@ -2046,7 +2046,7 @@
                 </div>
                 <div class="picker-book-meta">
                   <span>${chCount} ch</span>
-                  <span>${shifted ? '<span class="picker-shift-tag" title="Has shifted LXX chapter numbering">⇄ LXX</span>' : isSTSec ? '<span style="color:var(--accent-purple);font-size:10px;">✦ 2T</span>' : ''}${
+                  <span>${shifted ? '<span class="picker-shift-tag" title="Has shifted LXX chapter numbering">⇄ LXX</span>' : isSTSec ? '<span style="color:var(--accent-purple);font-weight:700;">✦ 2T</span>' : ''}${
                     hasNotes ? ' <span style="color:var(--accent-emerald);" title="Contains personal notes">●</span>' : ''
                   }</span>
                 </div>
@@ -2807,7 +2807,7 @@
         return `
           <article class="popup-panel-card type-${escapeHtml(hl.type)} ${isSel ? 'is-selected' : ''} ${isFocused ? 'is-focused' : ''}" data-popup-signal-id="${escapeHtml(sig.uid)}" data-select-signal="${escapeHtml(sig.uid)}">
             <div class="gloss-panel-head">
-              <span class="type-badge type-${escapeHtml(hl.type)}" style="padding:2px 8px;font-size:9.5px;">
+              <span class="type-badge type-${escapeHtml(hl.type)}" style="padding:2px 8px;font-size:calc(10px * var(--text-scale));">
                 <span class="badge-glyph">${cat.glyph}</span>
                 <span>${escapeHtml(cat.label)}</span>
               </span>
