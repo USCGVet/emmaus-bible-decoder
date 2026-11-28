@@ -1,0 +1,338 @@
+{
+  "book": "Matthew",
+  "chapter": 25,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "The Olivet Finale — Ten Virgins & Unborrowable Oil at Midnight (`vv. 1–13`), Parable of the Talents Rewarding Proportional Faithfulness (`vv. 14–30`), and the Judgment of the Sheep & Goats Before the Son of Man’s Throne of Glory (`vv. 31–46` ← `Joel 3:2, 12; Ezek 34:17; 1 Enoch 62:2–5`) — Bringing His Olivet Discourse (`chs. 24–25`) to its awe-inspiring courtroom summit, Jesus demands Spirit-filled readiness before the Bridegroom’s midnight cry, active stewardship rather than fearful burial of gifts, and tangible mercy toward *“the least of these My brethren”* when ALL nations stand separated before His glorious throne!",
+  "anchors": [
+    "typology_clock",
+    "second_temple",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then shall the kingdom of heaven be likened unto ten virgins, which took their lamps, and went forth to meet the bridegroom.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And five of them were wise, and five were foolish.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "They that were foolish took their lamps, and took no oil with them:",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But the wise took oil in their vessels with their lamps.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "While the bridegroom tarried, they all slumbered and slept.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him.",
+      "highlights": [
+        {
+          "phrase": "And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him.",
+          "type": "typology_clock",
+          "preview": "TEN VIRGINS AT MIDNIGHT — UNBORROWABLE OIL BEFORE THE SHUT WEDDING DOOR (`vv. 1–13` ← `ZECHARIAH 4:2–6; MATTHEW 7:23; ROMANS 8:9; 1 THESSALONIANS 4:16–17`)! → Look at the chilling mirror held up to the visible professing Church in **`vv. 1–13`**: **ALL TEN** virgins carried wedding torches, wore bridal attire, expected the same Bridegroom, and fell asleep while He delayed (`v. 5`)! What separated the five who entered the banquet from the five shut outside hearing **`“I know you not”` (`v. 12`)**? **EXTRA OIL IN THEIR VESSELS (`v. 4` — symbolizing genuine, personal indwelling life of the Holy Spirit, `Zech 4:2–6; Rom 8:9`)!** You CANNOT borrow your parents’ faith, your spouse’s Spirit, or your church’s reputation at midnight (`v. 9`) — once the Bridegroom arrives (`1 Thess 4:16`), **`“the door was shut”` (`v. 10`)**!",
+          "hebrew": "לֹא בְחַיִל וְלֹא בְכֹחַ כִּי אִם־בְּרוּחִי [Zech 4:6] (“Not by might, nor by power, but by My Spirit”)",
+          "lxx_greek": "μέσης δὲ νυκτὸς κραυγὴ γέγονεν· Ἰδοὺ ὁ νυμφίος, ἐξέρχεσθε εἰς ἀπάντησιν αὐτοῦ (“But at midnight there was a cry, ‘Here is the bridegroom! Come out to meet him!’”)",
+          "nt_key": "Zechariah 4:2–6; Matthew 7:21–23; Luke 13:25; Romans 8:9; 1 Thessalonians 4:16–17; Revelation 19:7–9",
+          "note": "Notice the exact Greek noun **`ἀπάντησιν`** (`“go out to MEET him”`, `v. 6`) — the SAME civic royal-welcome term Paul uses in **`1 Thessalonians 4:17`** (*“to meet the Lord in the air”*)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "matt25_throne_nations"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Then all those virgins arose, and trimmed their lamps.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the foolish said unto the wise, Give us of your oil; for our lamps are gone out.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "But the wise answered, saying, Not so; lest there be not enough for us and you: but go ye rather to them that sell, and buy for yourselves.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And while they went to buy, the bridegroom came; and they that were ready went in with him to the marriage: and the door was shut.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Afterward came also the other virgins, saying, Lord, Lord, open to us.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "But he answered and said, Verily I say unto you, I know you not.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For the kingdom of heaven is as a man travelling into a far country, who called his own servants, and delivered unto them his goods.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And unto one he gave five talents, to another two, and to another one; to every man according to his several ability; and straightway took his journey.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And unto one he gave five talents, to another two, and to another one; to every man according to his several ability;",
+          "greek": "καὶ ᾧ μὲν ἔδωκεν πέντε τάλαντα, ᾧ δὲ δύο, ᾧ δὲ ἕν, ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν",
+          "tag": "Even One Talent = 20 Years’ Pay!",
+          "tip": "Don’t picture *“one talent”* as a tiny coin — one silver talent equaled **6,000 daily wages (~20 years of working income!)**. Even the smallest stewardship God places in your lap is an immense royal trust!"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Then he that had received the five talents went and traded with the same, and made them other five talents.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And likewise he that had received two, he also gained other two.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "But he that had received one went and digged in the earth, and hid his lord’s money.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "After a long time the lord of those servants cometh, and reckoneth with them.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And so he that had received five talents came and brought other five talents, saying, Lord, thou deliveredst unto me five talents: behold, I have gained beside them five talents more.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "His lord said unto him, Well done, thou good and faithful servant: thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy lord.",
+      "highlights": [
+        {
+          "phrase": "Well done, thou good and faithful servant: thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy lord.",
+          "type": "legal_covenant",
+          "preview": "THE TALENTS — PROPORTIONAL FAITHFULNESS vs. FEARFUL DISTORTION OF GOD’S CHARACTER (`vv. 14–30` ← `1 CORINTHIANS 4:2; 2 TIMOTHY 2:12; REVELATION 2:26`)! → Watch how the **Ten Virgins (`inner readiness`)** pair with the **Talents (`active faithfulness while waiting`)**! First, notice **BOTH** the 5-talent servant (`v. 21`) AND the 2-talent servant (`v. 23`) hear the **EXACT SAME word-for-word celebration** — God never judges you for not having someone else’s five talents; He rewards **100% faithfulness with what He actually placed in YOUR hands (`v. 15`)**! Second, look at WHY the 1-talent man buried his massive fortune in dirt (`vv. 24–25`): he harbored a **twisted, slanderous caricature of God** (*“I knew Thee that Thou art a hard, greedy man!”*)! Fearful distrust paralyzes obedience; knowing our generous Master fuels bold Kingdom investment!",
+          "hebrew": "בְּכָל־בֵּיתִי נֶאֱמָן הוּא [Num 12:7] (“He is faithful in all My house”)",
+          "lxx_greek": "Εὖ, δοῦλε ἀγαθὲ καὶ πιστέ, ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω· εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου (“Well done, good and faithful servant! You have been faithful over a little; I will set you over much. Enter into the joy of your master”)",
+          "nt_key": "Numbers 12:7; Luke 19:12–27; 1 Corinthians 4:2; 2 Timothy 2:12; Revelation 2:26",
+          "note": "Notice **`v. 21`** reveals that **Heaven isn’t boring harp-sitting on a cloud**: faithful stewardship in this short life promotes us to **joyful Kingdom leadership (`“ruler over many things!”`)** in Messiah’s reign!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "matt25_throne_nations"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "He also that had received two talents came and said, Lord, thou deliveredst unto me two talents: behold, I have gained two other talents beside them.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "His lord said unto him, Well done, good and faithful servant; thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy lord.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Then he which had received the one talent came and said, Lord, I knew thee that thou art an hard man, reaping where thou hast not sown, and gathering where thou hast not strawed:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And I was afraid, and went and hid thy talent in the earth: lo, there thou hast that is thine.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "His lord answered and said unto him, Thou wicked and slothful servant, thou knewest that I reap where I sowed not, and gather where I have not strawed:",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Thou oughtest therefore to have put my money to the exchangers, and then at my coming I should have received mine own with usury.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Take therefore the talent from him, and give it unto him which hath ten talents.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "For unto every one that hath shall be given, and he shall have abundance: but from him that hath not shall be taken away even that which he hath.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And cast ye the unprofitable servant into outer darkness: there shall be weeping and gnashing of teeth.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "When the Son of man shall come in his glory, and all the holy angels with him, then shall he sit upon the throne of his glory:",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And before him shall be gathered all nations: and he shall separate them one from another, as a shepherd divideth his sheep from the goats:",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And he shall set the sheep on his right hand, but the goats on the left.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Then shall the King say unto them on his right hand, Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world:",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "For I was an hungred, and ye gave me meat: I was thirsty, and ye gave me drink: I was a stranger, and ye took me in:",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Naked, and ye clothed me: I was sick, and ye visited me: I was in prison, and ye came unto me.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Then shall the righteous answer him, saying, Lord, when saw we thee an hungred, and fed thee? or thirsty, and gave thee drink?",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "When saw we thee a stranger, and took thee in? or naked, and clothed thee?",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "Or when saw we thee sick, or in prison, and came unto thee?",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And the King shall answer and say unto them, Verily I say unto you, Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.",
+      "highlights": [
+        {
+          "phrase": "And the King shall answer and say unto them, Verily I say unto you, Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.",
+          "type": "second_temple",
+          "preview": "SHEEP & GOATS — THE JOSEPH CHRISTIAN CHARTER COURTROOM OF ALL NATIONS! (`vv. 31–46` ← `EZEKIEL 34:17; JOEL 3:2, 12; ZECHARIAH 2:8; 1 ENOCH 62:2–5; ACTS 9:4`)! → Stand in awe before the grand finale of Jesus’s Olivet Discourse! **(1) `1 Enoch 62` & `Joel 3` Throne:** When the Son of Man returns with ALL the holy angels to sit on **`“the throne of His glory”` (`v. 31` — matching `1 Enoch 62:2–5; 69:27`!)**, **`“ALL NATIONS (`πάντα τὰ ἔθνη`)”`** are assembled before Him (`Joel 3:2, 12` Valley of Jehoshaphat) and divided like **`Ezekiel 34:17`**’s sheep and goats! **(2) Who Are “The Least of These My Brethren”?** Look carefully at the **THREE groups** present: **Sheep**, **Goats**, and **`“these My brethren”`** (`v. 40`) — honoring BOTH **Christ’s persecuted Jewish brethren during Tribulation (`Joel 3:2; Zech 2:8` — the very Joseph Charter test of Gentile mercy toward Israel!)** AND **persecuted Messianic believers (`Matt 10:40–42; 12:49–50; Acts 9:4`)**! **(3) Equal Eternity (`v. 46`):** Notice Jesus uses the **EXACT SAME Greek adjective `αἰώνιον` (`eternal`)** for BOTH **`“everlasting punishment (`κόλασιν αἰώνιον`)”`** AND **`“eternal life (`ζωὴν αἰώνιον`)”`** — showing how dead-serious how we treat Christ’s people really is!",
+          "hebrew": "וְקִבַּצְתִּי אֶת־כָּל־הַגּוֹיִם ... וְנִשְׁפַּטְתִּי עִמָּם שָׁם עַל־עַמִּי [Joel 3:2] · בֵּין־שֶׂה לָשֶׂה [Ezek 34:17] (“I will gather all the nations ... and enter into judgment with them there on behalf of My people ... between sheep and goats”)",
+          "lxx_greek": "ἐφ’ ὅσον ἐποιήσατε ἑνὶ τούτων τῶν ἀδελφῶν μου τῶν ἐλαχίστων, ἐμοὶ ἐποιήσατε (“Truly I say to you, as you did it to one of the least of these My brothers, you did it to Me”)",
+          "second_temple_bridge": "1 Enoch 62:2–5 & 69:27 explicitly portray 'the Son of Man sitting on the throne of His glory' judging all kings and nations of the earth — the exact royal phrase Jesus takes onto His own lips in Matthew 25:31!",
+          "nt_key": "Ezekiel 34:17; Joel 3:2, 12; Zechariah 2:8; Matthew 10:40–42; Acts 9:4; Romans 11:28; Revelation 20:11–15",
+          "note": "Notice the humble surprise of the **Sheep (`vv. 37–39`)**: they weren’t keeping a self-righteous checklist trying to earn Heaven — they simply loved Christ’s hungry, imprisoned, persecuted brothers from genuine faith (`Jas 2:18`), and King Jesus counts every cup of water as done **directly to HIM**!",
+          "confidence": "locked",
+          "anchor": "second_temple",
+          "exhibit_id": "matt25_throne_nations"
+        }
+      ]
+    },
+    {
+      "verse": 41,
+      "text": "Then shall he say also unto them on the left hand, Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels:",
+          "greek": "Πορεύεσθε ἀπ’ ἐμοῦ οἱ κατηραμένοι εἰς τὸ πῦρ τὸ αἰώνιον τὸ ἡτοιμασμένον τῷ διαβόλῳ καὶ τοῖς ἀγγέλοις αὐτοῦ",
+          "tag": "Hell Wasn’t Designed for Humans!",
+          "tip": "Contrast **`v. 34`** (*the Kingdom was **`prepared for YOU`** from creation!*) with **`v. 41`** (*everlasting fire was **`prepared for the devil and his angels`**, `1 Enoch 10; Rev 20:10`!*): God created humanity for His joyful Kingdom — humans enter Satan’s fire only by stubbornly refusing Christ!"
+        }
+      ]
+    },
+    {
+      "verse": 42,
+      "text": "For I was an hungred, and ye gave me no meat: I was thirsty, and ye gave me no drink:",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "I was a stranger, and ye took me not in: naked, and ye clothed me not: sick, and in prison, and ye visited me not.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "Then shall they also answer him, saying, Lord, when saw we thee an hungred, or athirst, or a stranger, or naked, or sick, or in prison, and did not minister unto thee?",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "Then shall he answer them, saying, Verily I say unto you, Inasmuch as ye did it not to one of the least of these, ye did it not to me.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And these shall go away into everlasting punishment: but the righteous into life eternal.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Matthew 25:31–46 unites **THREE monumental biblical & Second Temple throne streams**: **`Ezekiel 34:17`** (*YHWH separating sheep from goats*), **`Joel 3:2, 12`** (*gathering ALL nations into the Valley of Jehoshaphat over how they treated God’s people!*), and **`1 Enoch 62:2–5 & 69:27`** (*“the Son of Man sitting upon **the throne of His glory**”* — exact wording echoed in **`v. 31`**!)!",
+  "exhibits": [
+    {
+      "id": "matt25_throne_nations",
+      "type": "table",
+      "title": "Matthew 25 — Three Olivet Verdicts: Readiness, Faithfulness & Mercy",
+      "subtitle": "How Matthew 25 closes Jesus’s great final discourse before Passion Week.",
+      "verses": [
+        6,
+        15,
+        21,
+        40,
+        41
+      ],
+      "columns": [
+        "Matthew 25 Scene",
+        "OT / Second Temple Anchor",
+        "Eternal Standard"
+      ],
+      "rows": [
+        [
+          "Ten Virgins (vv. 1–13)",
+          "Zech 4:2–6 oil; `1 Thess 4:17` (`ἀπάντησιν`)",
+          "Personal Spirit-readiness cannot be borrowed at midnight!"
+        ],
+        [
+          "Talents (vv. 14–30)",
+          "Num 12:7; 1 talent = ~20 yrs’ pay",
+          "Proportional faithfulness earns equal ‘Well done!’ & Kingdom rule"
+        ],
+        [
+          "Sheep & Goats (vv. 31–46)",
+          "Ezek 34:17; Joel 3:2, 12; `1 Enoch 62:2–5`",
+          "Nations judged by concrete mercy to ‘the least of these My brethren’!"
+        ]
+      ]
+    }
+  ]
+}

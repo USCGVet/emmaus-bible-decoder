@@ -1,0 +1,307 @@
+{
+  "book": "Matthew",
+  "chapter": 23,
+  "testament": "NT",
+  "translation": "KJV",
+  "chapter_summary": "Moses’s Seat & Rejecting Prideful Religious Titles (`vv. 1–12`), The Seven Thunderous Woes — Tithing Herbs While Neglecting `Micah 6:8`’s Justice, Mercy & Faith, Straining Gnats & Whitewashed Tombs (`vv. 13–33`), Requiring All Righteous Martyr Blood From Abel to Zechariah (`vv. 34–36` ← `Isa 1:21; Jer 51:49; Luke 11:48–51; Rev 18:24`), and Messiah’s Weeping Lament Over Jerusalem & His Unbreakable Covenant “UNTIL” (`vv. 37–39` ← `Ps 91:4; 118:26; Hos 5:15`) — Delivering His sharpest public indictment against hypocritical religious elites who shut Heaven’s door on ordinary people, Jesus tracks all Tanakh martyr blood from Genesis to Chronicles before breaking into tender mother-hen tears and sealing Israel’s guaranteed future welcome with `Psalm 118:26`!",
+  "anchors": [
+    "typology_clock",
+    "legal_covenant",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then spake Jesus to the multitude, and to his disciples,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Saying, The scribes and the Pharisees sit in Moses’ seat:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "All therefore whatsoever they bid you observe, that observe and do; but do not ye after their works: for they say, and do not.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For they bind heavy burdens and grievous to be borne, and lay them on men’s shoulders; but they themselves will not move them with one of their fingers.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "But all their works they do for to be seen of men: they make broad their phylacteries, and enlarge the borders of their garments,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And love the uppermost rooms at feasts, and the chief seats in the synagogues,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And greetings in the markets, and to be called of men, Rabbi, Rabbi.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And call no man your father upon the earth: for one is your Father, which is in heaven.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And call no man your father upon the earth: for one is your Father, which is in heaven.",
+          "greek": "καὶ πατέρα μὴ καλέσητε ὑμῶν ἐπὶ τῆς γῆς, εἷς γάρ ἐστιν ὑμῶν ὁ πατὴρ ὁ οὐράνιος",
+          "tag": "No Prideful Religious Pedestals!",
+          "tip": "Read `vv. 8–12` together: Jesus isn’t banning calling your biological dad 'father' (`or Paul’s affectionate humble mentoring metaphor in 1 Cor 4:15`) — He forbids **ego-inflating religious authority titles** (`Rabbi / Father / Master`) that place human clergy on God’s pedestal above fellow **`“brethren”`** (`v. 8`)!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Neither be ye called masters: for one is your Master, even Christ.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But he that is greatest among you shall be your servant.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And whosoever shall exalt himself shall be abased; and he that shall humble himself shall be exalted.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "But woe unto you, scribes and Pharisees, hypocrites! for ye shut up the kingdom of heaven against men: for ye neither go in yourselves, neither suffer ye them that are entering to go in.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Woe unto you, scribes and Pharisees, hypocrites! for ye devour widows’ houses, and for a pretence make long prayer: therefore ye shall receive the greater damnation.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Woe unto you, scribes and Pharisees, hypocrites! for ye compass sea and land to make one proselyte, and when he is made, ye make him twofold more the child of hell than yourselves.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Woe unto you, ye blind guides, which say, Whosoever shall swear by the temple, it is nothing; but whosoever shall swear by the gold of the temple, he is a debtor!",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Ye fools and blind: for whether is greater, the gold, or the temple that sanctifieth the gold?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And, Whosoever shall swear by the altar, it is nothing; but whosoever sweareth by the gift that is upon it, he is guilty.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Ye fools and blind: for whether is greater, the gift, or the altar that sanctifieth the gift?",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Whoso therefore shall swear by the altar, sweareth by it, and by all things thereon.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And whoso shall swear by the temple, sweareth by it, and by him that dwelleth therein.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And he that shall swear by heaven, sweareth by the throne of God, and by him that sitteth thereon.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Woe unto you, scribes and Pharisees, hypocrites! for ye pay tithe of mint and anise and cummin, and have omitted the weightier matters of the law, judgment, mercy, and faith: these ought ye to have done, and not to leave the other undone.",
+      "highlights": [
+        {
+          "phrase": "for ye pay tithe of mint and anise and cummin, and have omitted the weightier matters of the law, judgment, mercy, and faith:",
+          "type": "legal_covenant",
+          "preview": "THE WEIGHTIER MATTERS OF TORAH (`MICAH 6:8`) & THE ARAMAIC GNAT/CAMEL PUN (`vv. 13–28` ← `LEVITICUS 11; MICAH 6:8; ZECHARIAH 7:9`)! → Look at the surgical satire running through Jesus’s **Seven Woes (`vv. 13–33`)**! These hypocritical scribes obsessively counted every tenth leaf of backyard spice-herbs (`mint, dill, cumin`) — yet trampled **`Micah 6:8`**’s foundational pillars (**`justice, mercy, and faithfulness`**)! In **`v. 24`**, Jesus triggers a laugh-out-loud **Aramaic wordplay**: *“You strain out a tiny unclean **`gnat` (`qalma`)** from your wine-cup while gulping down the largest unclean animal in Israel — a **`camel` (`gamla`)**!”* Notice Jesus NEVER mocked obeying small commandments (`“these ought ye to have done, and NOT to leave the other undone”`, `v. 23`) — He exposed polishing the **outside of the cup** (`v. 25`) while harboring greed, pride, and cruelty inside!",
+          "hebrew": "עֲשׂוֹת מִשְׁפָּט וְאַהֲבַת חֶסֶד וְהַצְנֵעַ לֶכֶת [Mic 6:8] (“To do justice, and to love mercy/kindness, and to walk humbly”)",
+          "lxx_greek": "καὶ ἀφήκατε τὰ βαρύτερα τοῦ νόμου, τὴν κρίσιν καὶ τὸ ἔλεος καὶ τὴν πίστιν (“And you have neglected the weightier matters of the law: justice and mercy and faithfulness”)",
+          "nt_key": "Leviticus 11:4; Micah 6:8; Zechariah 7:9; Mark 12:33; James 2:13",
+          "note": "Notice **`v. 13`** (`“ye shut up the kingdom of heaven against men”`) & **`v. 15`** (making converts twice the children of Gehenna!): toxic legalism doesn’t merely fail to save its teachers — it actively poisons seekers trying to find God!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "matt23_woes_until"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "Ye blind guides, which strain at a gnat, and swallow a camel.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Woe unto you, scribes and Pharisees, hypocrites! for ye make clean the outside of the cup and of the platter, but within they are full of extortion and excess.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Thou blind Pharisee, cleanse first that which is within the cup and platter, that the outside of them may be clean also.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Woe unto you, scribes and Pharisees, hypocrites! for ye are like unto whited sepulchres, which indeed appear beautiful outward, but are within full of dead men’s bones, and of all uncleanness.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "for ye are like unto whited sepulchres, which indeed appear beautiful outward, but are within full of dead men’s bones,",
+          "greek": "ὅτι παρομοιάζετε τάφοις κεκονιαμένοις, οἵτινες ἔξωθεν μὲν φαίνονται ὡραῖοι ἔσωθεν δὲ γέμουσιν ὀστέων νεκρῶν",
+          "tag": "Passover Whitewashed Graves",
+          "tip": "Every spring right before **Passover** (`the EXACT week Jesus spoke this!`), Jerusalem crews painted roadside tombs gleaming white with lime (`Mishnah Shekalim 1:1`) so pilgrims wouldn’t accidentally step on a grave and incur 7-day corpse defilement (`Num 19:16`)! Sparkling white religion hiding spiritual rot inside!"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "Even so ye also outwardly appear righteous unto men, but within ye are full of hypocrisy and iniquity.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Woe unto you, scribes and Pharisees, hypocrites! because ye build the tombs of the prophets, and garnish the sepulchres of the righteous,",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And say, If we had been in the days of our fathers, we would not have been partakers with them in the blood of the prophets.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Wherefore ye be witnesses unto yourselves, that ye are the children of them which killed the prophets.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "Fill ye up then the measure of your fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Ye serpents, ye generation of vipers, how can ye escape the damnation of hell?",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Wherefore, behold, I send unto you prophets, and wise men, and scribes: and some of them ye shall kill and crucify; and some of them shall ye scourge in your synagogues, and persecute them from city to city:",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "That upon you may come all the righteous blood shed upon the earth, from the blood of righteous Abel unto the blood of Zacharias son of Barachias, whom ye slew between the temple and the altar.",
+      "highlights": [
+        {
+          "phrase": "That upon you may come all the righteous blood shed upon the earth, from the blood of righteous Abel unto the blood of Zacharias son of Barachias, whom ye slew between the temple and the altar.",
+          "type": "typology_clock",
+          "preview": "RIGHTEOUS BLOOD FROM ABEL TO ZECHARIAH — `ISAIAH 1:21`, `JEREMIAH 51:49`, `LUKE 11:48–51`, & `REVELATION 18:24`! (`vv. 34–36` ← `GENESIS 4:8; 2 CHRONICLES 24:20–22; ISAIAH 1:21; JEREMIAH 51:49; REVELATION 18:24`)! → Your personal study note unites all five prophetic blood-guilt passages (`Isa 1:21; Jer 51:49; Matt 23:35; Luke 11:48–51; Rev 18:24`)! Look at the awesome **Hebrew Bible A-to-Z bracket** inside **`v. 35`**: in the traditional Jewish canonical order, **Abel (`Gen 4:8`)** is the VERY FIRST martyr in the first book (`Genesis`), and **Zechariah (`2 Chr 24:20–22`, stoned right between the Temple sanctuary and bronze altar crying *“YHWH look upon it and require it!”* — with “son of Barachias” preserving either Jehoiada’s priestly family lineage or a patrilineal echo of Zechariah 1:1!)** is the VERY LAST martyr in the final Hebrew book (`2 Chronicles`)! Because that hardened elite generation was about to **fill up the measure of their fathers (`v. 32`)** by murdering Messiah and His apostles (`v. 34`), the accumulated reckoning fell squarely on **`“THIS generation”` (`v. 36`, AD 70 — echoing `Isa 1:21`: *“How is the faithful city become an harlot ... murderers!”*)** — a pattern ultimately fulfilled on a global scale against **Mystery Babylon (`Jer 51:49 → Rev 18:24`)**!",
+          "hebrew": "אֵיכָה הָיְתָה לְזוֹנָה קִרְיָה נֶאֱמָנָה ... מְרַצְּחִים [Isa 1:21] · יֵרֶא יְהוָה וְיִדְרֹשׁ [2 Chr 24:22] (“How the faithful city has become a whore ... murderers! ... May YHWH see and avenge!”)",
+          "lxx_greek": "ὅπως ἔλθῃ ἐφ’ ὑμᾶς πᾶν αἷμα δίκαιον ἐκχυννόμενον ἐπὶ τῆς γῆς ἀπὸ τοῦ αἵματος Ἅβελ τοῦ δικαίου ἕως τοῦ αἵματος Ζαχαρίου (“So that on you may come all the righteous blood shed on earth, from the blood of righteous Abel to the blood of Zechariah”)",
+          "nt_key": "Genesis 4:8–10; 2 Chronicles 24:20–22; Isaiah 1:21; Jeremiah 51:49; Luke 11:48–51; Revelation 18:24",
+          "note": "Hold **`vv. 35–36`** right beside **`vv. 37–39`** so nobody twists Jesus’s fierce indictment of unrepentant leaders into anti-Jewish hatred: **the exact mouth that pronounces AD 70 judgment (`v. 36`) instantly melts into aching tears (`v. 37`) and promises Israel’s future restoration (`v. 39`)!**",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "matt23_woes_until"
+        }
+      ]
+    },
+    {
+      "verse": 36,
+      "text": "Verily I say unto you, All these things shall come upon this generation.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Behold, your house is left unto you desolate.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord.",
+      "highlights": [
+        {
+          "phrase": "For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord.",
+          "type": "typology_clock",
+          "preview": "THE SUPREME JOSEPH CHARTER ANCHOR — MESSIAH’S WEEPING LAMENT & HIS COVENANT “UNTIL”! (`vv. 37–39` ← `RUTH 2:12; PSALM 91:4; 118:26; JEREMIAH 22:5; HOSEA 5:15; ZECHARIAH 12:10; ROMANS 11:26–29`)! → Right before walking out of Herod’s Temple for the VERY LAST TIME (`24:1`), Jesus weeps over Jerusalem with the heart of YHWH Himself (`v. 37` — sheltering Israel beneath mother-hen **`wings`**, echoing `Deut 32:11; Ruth 2:12; Ps 91:4`!). Look closely at the **two unbreakable halves of `vv. 38–39`**: **(1) Temporary Desolation (`v. 38` ← `Jer 22:5`):** *“Behold, your house is left unto you desolate”* (`AD 70`). **(2) Irrevocable Future Welcome (`v. 39` ← `Hos 5:15` + verbatim `LXX Ps 117:26`):** Jesus does NOT say *“You are cast off forever!”* He binds His own glorious Return to **Israel’s future repentant welcome**: **`“Ye shall not see Me henceforth, UNTIL (`ἕως ἄν`) ye shall say, ‘Blessed is He that cometh in the name of the LORD!’”`** — refuting BOTH Replacement Theology AND Full Preterism in a single verse (`Zech 12:10; Rom 11:26`)!",
+          "hebrew": "עַד אֲשֶׁר־יֶאְשְׁמוּ וּבִקְשׁוּ פָנָי [Hos 5:15] · בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה [Ps 118:26] (“UNTIL they acknowledge their guilt and seek My face ... Blessed is He who comes in the name of YHWH!”)",
+          "lxx_greek": "οὐ μή με ἴδητε ἀπ’ ἄρτι ἕως ἂν εἴπητε· Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου [LXX Ps 117:26 verbatim!] (“You will not see Me again, UNTIL you say, ‘Blessed is He who comes in the name of the Lord!’”)",
+          "nt_key": "Ruth 2:12; Psalm 91:4; 118:26; Jeremiah 22:5; Hosea 5:15; Zechariah 12:10; Luke 13:34–35; Romans 11:26–29",
+          "note": "Notice the bridge straight into **`Matthew 24:1`**: Jesus walks out of the desolate Temple (`23:38`), climbs the Mount of Olives, and immediately answers the disciples’ question about **WHEN** His `23:39` Return will happen!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "matt23_woes_until"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Matthew 23 balances **prophetic thunder** with **covenant tears**: **`vv. 23–24`** echo **`Micah 6:8`** (*justice, mercy, faithfulness*) with an unforgettable Aramaic pun (**`gnat` [`qalma`] vs. `camel` [`gamla`]**!), **`v. 35`** spans the entire Hebrew Tanakh from **`Genesis 4:8` (Abel)** to **`2 Chronicles 24:20–22` (Zechariah)**, and **`v. 39`** quotes **LXX `Psalm 117:26` [MT `118:26`]** verbatim to lock in Jerusalem’s future repentant welcome!",
+  "exhibits": [
+    {
+      "id": "matt23_woes_until",
+      "type": "table",
+      "title": "Matthew 23 — Seven Woes, Abel-to-Zechariah Blood & Messiah’s “Until”",
+      "subtitle": "How Jesus balances fierce honesty against corrupt elites with weeping covenant love for Jerusalem.",
+      "verses": [
+        9,
+        23,
+        27,
+        35,
+        39
+      ],
+      "columns": [
+        "Matthew 23 Section",
+        "OT / Historical Key",
+        "Kingdom Message"
+      ],
+      "rows": [
+        [
+          "One Father, One Master (vv. 1–12)",
+          "Moses’s Seat vs. humble brotherhood",
+          "Greatest among you must be servant — zero prideful religious pedestals!"
+        ],
+        [
+          "Seven Woes & White Tombs (vv. 13–33)",
+          "`Mic 6:8`; Aramaic `qalma/gamla`; Passover lime",
+          "Justice, mercy & faithfulness outrank performative outward polish"
+        ],
+        [
+          "Abel to Zechariah Blood (vv. 34–36)",
+          "Gen 4:8 → 2 Chr 24:22; Isa 1:21; Jer 51:49; Rev 18:24",
+          "AD 70 reckoning on unrepentant elites & ultimate Babylon pattern"
+        ],
+        [
+          "Mother-Hen Tears & “UNTIL” (vv. 37–39)",
+          "Ps 91:4; Jer 22:5; Hos 5:15; `LXX Ps 117:26`",
+          "Joseph Charter lock: Israel WILL one day welcome her returning King!"
+        ]
+      ]
+    }
+  ]
+}
