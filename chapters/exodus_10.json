@@ -1,0 +1,257 @@
+{
+  "book": "Exodus",
+  "chapter": 10,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Telling Your Children & Grandchildren YHWH’s Wonders (`vv. 1–2`), Pharaoh’s Own Officials Pleading: “Knowest Thou Not That Egypt Is Destroyed?” (`vv. 3–7`), Compromise #3 (“Leave Your Children Behind!”) Refused Flat (`vv. 8–11`), **Plague #8 — Unprecedented Locust Swarm Devouring Every Green Leaf Left by the Hail (`vv. 12–20` ← `Joel 1–2; Rev 9:3–7`)**, **Plague #9 — Three Days of Tangible Darkness Over Sun-Worshipping Egypt While ALL Israel Had Light (`vv. 21–23` ← `Matt 27:45; Rev 16:10`)**, and Compromise #4 Refused: **“NOT A HOOF SHALL BE LEFT BEHIND!” (`vv. 24–29`)** — Exodus 10 plunges Pharaoh’s empire into pitch-black darkness that can literally be felt, humiliating Egypt’s supreme Sun-god **Ra**, exposing hollow crocodile-tear confessions (`v. 16`), and showcasing Moses’s uncompromising devotion to rescue every child and every hoof for YHWH!",
+  "anchors": [
+    "typology_clock",
+    "legal_covenant",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Lord spoke to Moses, saying, Go in to Pharao: for I have hardened his heart and the heart of his servants, that these signs may come upon them; in order",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "that ye may relate in the ears of your children, and to your children's children, in how many things I have mocked the Egyptians, and my wonders which I wrought among them; and ye shall know that I [am] the Lord.",
+      "highlights": [
+        {
+          "phrase": "that ye may relate in the ears of your children, and to your children's children, in how many things I have mocked the Egyptians, and my wonders which I wrought among them; and ye shall know that I [am] the Lord.",
+          "type": "legal_covenant",
+          "preview": "GENERATIONAL MEMORY — WHY GOD DEALT DECISIVELY WITH EGYPT (`vv. 1–2` ← `DEUTERONOMY 6:6–7; PSALM 78:4–7; ROMANS 9:17`)! → Ever wondered why God stretched out ten escalating plagues instead of simply teleporting Israel out of Egypt on Day One? **`Exodus 10:1–2`** gives the breathtaking multi-generational answer: so Israel could **tell their children and grandchildren forever (`Ps 78:4–7`)** how YHWH systematically humiliated every false god on earth — and notice **`v. 7`**, even Pharaoh’s own terrified cabinet ministers finally break ranks and yell at their stubborn emperor: **`“How long shall this man be a snare to us?! Don’t you even realize YET that EGYPT IS DESTROYED?!”`** Pride blinds tyrants even when their whole kingdom lies in ashes!",
+          "hebrew": "וּלְמַעַן תְּסַפֵּר בְּאָזְנֵי בִנְךָ וּבֶן־בִּנְךָ אֵת אֲשֶׁר הִתְעַלַּלְתִּי בְּמִצְרַיִם [Exod 10:2] (“and that you may tell in the hearing of your son and of your grandson how I have dealt harshly/made sport of the Egyptians”)",
+          "lxx_greek": "ὅπως διηγήσησθε εἰς τὰ ὦτα τῶν τέκνων ὑμῶν καὶ τοῖς τέκνοις τῶν τέκνων ὑμῶν, ὅσα ἐμπέπαιχα τοῖς Αἰγυπτίοις (“so that you may recount in the ears of your children and your children’s children all the things in which I have mocked the Egyptians”)",
+          "nt_key": "Deuteronomy 6:6–7; Psalm 78:4–7; 105:27–36; Romans 9:17",
+          "note": "Notice **Pharaoh’s fake confession in `v. 16–17`**: he cries *“I have sinned — take away this DEATH!”* (`v. 17`), proving he only hated the **consequences** of sin, NOT the sin itself — the classic contrast between **worldly sorrow** (`2 Cor 7:10`) and true repentance!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "exod10_darkness_hoof"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And Moses and Aaron went in before Pharao, and they said to him, These things saith the Lord God of the Hebrews, How long dost thou refuse to reverence me? Send my people away, that they may serve me.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But if thou wilt not send my people away, behold, at this hour to-morrow I will bring an abundance of locusts upon all thy coasts.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And they shall cover the face of the earth, and thou shalt not be able to see the earth; and they shall devour all that is left of the abundance of the earth, which the hail has left you, and shall devour every tree that grows for you on the land.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And thy houses shall be filled, and the houses of thy servants, and all the houses in all the land of the Egyptians; things which thy fathers have never seen, nor their forefathers, from the day that they were upon the earth until this day. And Moses turned away and departed from Pharao.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the servants of Pharao say to him, How long shall this be a snare to us? send away the men, that they may serve their God; wilt thou know that Egypt is destroyed?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they brought back both Moses and Aaron to Pharao; and he said to them, Go and serve the Lord your God; but who are they that are going with you?",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Moses said, We will go with the young and the old, with our sons, and daughters, and sheep, and oxen, for it is a feast of the Lord.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "We will go with the young and the old, with our sons, and daughters, and sheep, and oxen, for it is a feast of the Lord.",
+          "greek": "Σὺν τοῖς νεανίσκοις καὶ πρεσβυτέροις πορευσόμεθα, σὺν τοῖς υἱοῖς καὶ θυγατράσιν",
+          "tag": "Refusing to Leave the Children in Egypt!",
+          "tip": "Pharaoh tried to keep Israel’s **children** as hostages (`v. 10–11`) knowing parents would soon drift back — Moses fiercely insists **every generation belongs together at the feast of the LORD!**"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And he said to them, So let the Lord be with you: as I [will] send you away, [must I send away] your store also? see that evil is attached to you.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Not so, but let the men go and serve God, for this ye yourselves seek; and they cast them out from the presence of Pharao.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the Lord said to Moses, Stretch out thine hand over the land of Egypt, and let the locust come up on the land, and it shall devour every herb of the land, and all the fruit of the trees, which the hail left.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Moses lifted up his rod towards heaven, and the Lord brought a south wind upon the earth, all that day and all that night: the morning dawned, and the south wind brought up the locusts,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "and brought them up over all the land of Egypt. And they rested in very great abundance over all the borders of Egypt. Before them there were not such locusts, neither after them shall there be.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Before them there were not such locusts, neither after them shall there be.",
+          "greek": "τοιαύτη ἀκρὶς οὐ γέγονεν προτέρα τοιαύτη, καὶ μετὰ ταῦτα οὐκ ἔσται οὕτως",
+          "tag": "Prophetic Blueprint of `Joel 2:2` & `Rev 9:3–7`!",
+          "tip": "Just as Egypt’s locust swarm stripped every remaining blade of grass (`v. 15`, destroying harvest-god **Min/Seth**!), **Joel 2:2** and **Revelation 9:3–11** echo this exact unmatched-swarms idiom for the Day of the LORD!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And they covered the face of the earth, and the land was wasted, and they devoured all the herbage of the land, and all the fruit of the trees, which was left by the hail: there was no green thing left on the trees, nor on all the herbage of the field, in all the land of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Pharao hasted to call Moses and Aaron, saying, I have sinned before the Lord your God, and against you;",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "pardon therefore my sin yet this time, and pray to the Lord your God, and let him take away from me this death.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Moses went forth from Pharao, and prayed to God.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the Lord brought in the opposite direction a strong wind from the sea, and took up the locusts and cast them into the Red Sea, and there was not one locust left in all the land of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And the Lord hardened the heart of Pharao, and he did not send away the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the Lord said to Moses, Stretch out thy hand to heaven, and let there be darkness over the land of Egypt—darkness that may be felt.",
+      "highlights": [
+        {
+          "phrase": "Stretch out thy hand to heaven, and let there be darkness over the land of Egypt—darkness that may be felt.",
+          "type": "typology_clock",
+          "preview": "PLAGUE #9 — THREE DAYS OF TANGIBLE DARKNESS CRUSHING SUN-GOD `RA`, WHILE ALL ISRAEL HAD LIGHT (`vv. 21–23` ← `MATTHEW 27:45; JOHN 8:12; 2 CORINTHIANS 4:6; REVELATION 16:10`)! → Look at the supreme theological knockout blow of **Plague #9**: Egypt’s highest, mightiest deity was **`Ra / Amun-Ra`**, the invincible Sun-God — and Pharaoh himself claimed the royal title **`“Son of Ra”`**! Without a word of warning, Moses lifts his hand toward the blazing Egyptian sky (`v. 21`), and for **THREE FULL DAYS** YHWH switches off Egypt’s sun under **`ψηλαφητὸν σκότος` (`“darkness so thick it can be FELT / GROPED!”`)** — paralyzing every Egyptian in total terror in bed (`v. 23`, echoed vividly in **Second Temple `Wisdom of Solomon 17:1–21`** describing Egypt’s haunting guilt-soaked night!). YET right across the Delta line in Goshen (`v. 23`): **`“ALL the children of Israel HAD LIGHT in all their dwellings!”`** Prefiguring BOTH **Calvary’s midday darkness (`Matt 27:45`)**, **Jesus the Light of the World (`John 8:12`)**, AND the **Fifth Bowl of Wrath (`Rev 16:10`: *the kingdom of the Beast became full of darkness!*)**!",
+          "hebrew": "וִיהִי חֹשֶׁךְ עַל־אֶרֶץ מִצְרַיִם וְיָמֵשׁ חֹשֶׁךְ ... וּלְכָל־בְּנֵי יִשְׂרָאֵל הָיָה אוֹר בְּמוֹשְׁבֹתָם [Exod 10:21, 23] (“that there may be darkness over the land of Egypt, a darkness to be felt ... but all the people of Israel had light where they lived”)",
+          "lxx_greek": "καὶ γενηθήτω σκότος ἐπὶ γῆν Αἰγύπτου, ψηλαφητὸν σκότος ... πᾶσι δὲ τοῖς υἱοῖς Ἰσραὴλ ἦν φῶς ἐν πᾶσιν οἷς κατεγίνοντο (“and let there be darkness over the land of Egypt — palpable darkness! ... but for all the sons of Israel there was light wherever they lived”)",
+          "nt_key": "Wisdom 17:1–21; Matthew 27:45; John 8:12; 2 Corinthians 4:6; Colossians 1:13; Revelation 16:10",
+          "note": "Notice **Second Temple `Wisdom of Solomon 17:2–18:4`** devotes nearly two full chapters meditating on this exact plague: *“Over Egypt alone was spread a heavy night, an image of that darkness which should afterward receive them — yet for Thy holy ones there was a VERY GREAT LIGHT!”*",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "exod10_darkness_hoof"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And Moses stretched out his hand to heaven, and there was darkness very black, even a storm over all the land of Egypt three days.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And for three days no man saw his brother, and no man rose up from his bed for three days: but all the children of Israel had light in all the places where they were.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And Pharao called Moses and Aaron, saying, Go, serve the Lord your God, only leave your sheep and your oxen, and let your store depart with you.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And Moses said, Nay, but thou shalt give to us whole burnt-offerings and sacrifices, which we will sacrifice to the Lord our God.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And our cattle shall go with us, and we will not leave a hoof behind, for of them we will take to serve the Lord our God: but we know not in what manner we shall serve the Lord our God, until we arrive there.",
+      "highlights": [
+        {
+          "phrase": "And our cattle shall go with us, and we will not leave a hoof behind,",
+          "type": "legal_covenant",
+          "preview": "“NOT A HOOF LEFT BEHIND!” — DEFEATING ALL FOUR OF PHARAOH’S TIMELESS COMPROMISES (`vv. 8–11, 24–29` ← `JOSHUA 24:15; MATTHEW 6:24; ACTS 16:31; 2 CORINTHIANS 6:17`)! → Trace ALL FOUR clever traps Pharaoh used to keep partial ownership over Israel — and recognize how the exact same four compromises tempt believers today: **(1) `8:21`:** *“Sacrifice **IN Egypt**”* (stay mixed with the world); **(2) `8:24`:** *“Go, just **don’t go very far**”* (keep one foot near old sins); **(3) `10:11`:** *“Let the **MEN** go, leave your **CHILDREN** in Egypt!”* (let the culture raise your kids while parents attend church!); and **(4) `10:24`:** *“Take your kids, just **leave your FLOCKS/POSSESSIONS** behind!”* (keep your heart and wallet anchored to Egypt!). Watch Moses thunder back in **`vv. 9 & 26`**: **`“We will go with our YOUNG AND OLD, sons and daughters, flocks and herds — NOT ONE SINGLE HOOF SHALL BE LEFT BEHIND!”`** Every child, every resource, and every ounce of devotion belongs 100% to YHWH!",
+          "hebrew": "וְגַם־מִקְנֵנוּ יֵלֵךְ עִמָּנוּ לֹא תִשָּׁאֵר פַּרְסָה [Exod 10:26] (“Our livestock also must go with us; not a hoof shall be left behind”)",
+          "lxx_greek": "καὶ τὰ κτήνη ἡμῶν πορεύσεται μεθ’ ἡμῶν, καὶ οὐχ ὑπολειψόμεθα ὁπλήν (“And our cattle shall go with us, and we will not leave behind a single hoof!”)",
+          "nt_key": "Joshua 24:15; Matthew 6:21, 24; Luke 14:33; Acts 16:31; 2 Corinthians 6:17",
+          "note": "Notice the chilling final exchange of **`vv. 28–29`**: Pharaoh snarls *“The day you see my face again, you shall DIE!”* — and Moses calmly replies **`“Thou hast spoken well: I will see thy face again NO MORE!”`** (after delivering the final midnight warning already in progress in `Exod 11:4–8`, Moses walks out in holy anger, `11:8`, leaving Pharaoh to the silent terror of Passover night!).",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "exod10_darkness_hoof"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "But the Lord hardened the heart of Pharao, and he would not let them go.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And Pharao says, Depart from me, beware of seeing my face again, for in what day thou shalt appear before me, thou shalt die.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And Moses says, Thou hast said, I will not appear in thy presence again.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Exodus 10 supplies **TWO haunting prophetic templates that feed directly into Joel and Revelation**: **`vv. 14–15`** (*unprecedented locust horde blackening the entire land*) echoes straight through **`Joel 2:2`** into the **Fifth Trumpet (`Rev 9:3–11`)**, while **`vv. 21–23`** (`ψηλαφητὸν σκότος` — **“darkness that may be FELT”** for three days!) prefigures BOTH **Calvary’s three hours of noon darkness (`Matt 27:45`)** AND the **Fifth Bowl plunging the Beast’s throne into pitch darkness (`Rev 16:10`)**!",
+  "exhibits": [
+    {
+      "id": "exod10_darkness_hoof",
+      "type": "table",
+      "title": "Exodus 10 — Locusts, Tangible Darkness & Zero Compromise With Egypt",
+      "subtitle": "How Plagues 8–9 humble Ra and display Moses’s unyielding stand for every child and every hoof.",
+      "verses": [
+        2,
+        9,
+        14,
+        21,
+        26
+      ],
+      "columns": [
+        "Exodus 10 Moment",
+        "Egyptian Idol / NT Echo",
+        "Timeless Takeaway"
+      ],
+      "rows": [
+        [
+          "Tell Children & Grandchildren (vv. 1–2)",
+          "`Ps 78:4–7`; `Rom 9:17`",
+          "God’s mighty works are meant to be retold down every generation"
+        ],
+        [
+          "Unprecedented Locusts (vv. 12–19)",
+          "Crop-gods `Seth/Osiris`; **`Joel 2:2; Rev 9:3`**",
+          "Hollow “I sinned — remove this death” (`v. 16`) is regret, not repentance"
+        ],
+        [
+          "3 Days of Palpable Darkness (vv. 21–23)",
+          "Supreme Sun-god `Ra`; `Wisdom 17`; **`Matt 27:45; Rev 16:10`**",
+          "Thick darkness covers rebellion while Light fills every dwelling of God’s people!"
+        ],
+        [
+          "Not a Hoof Left Behind! (vv. 9, 26)",
+          "Refutes ALL 4 Pharaoh compromises (`8:21, 24; 10:11, 24`)",
+          "Every child and every resource goes all the way out of Egypt to worship YHWH!"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "book": "Exodus",
+  "chapter": 37,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Crafting the Tabernacle Curtains, Inner Veil, Outer Court & Levitical Stewardship (`LXX Order` = `MT Exod 36:8–38 + 38:9–23`) — Ten Cherub-Woven Curtains & **The Inner Veil (`vv. 1–4` → `Matt 27:51; Heb 10:20`)**, The Five-Pillar Sanctuary Screen (`vv. 5–6`), **The White-Linen Courtyard & Single Twenty-Cubit Eastern Gate (`vv. 7–18` → `John 10:9`)**, and **Public Stewardship Under Ithamar, Bezalel (`Judah`) & Eliab/Oholiab (`Dan`) (`vv. 19–21` ← `2 Cor 8:20–21`)** — Exodus 37 in the Septuagint streams smoothly from priestly vestments (`LXX ch. 36`) into the woven enclosure and courtyard that frame God’s earthly dwelling!",
+  "anchors": [
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And they made ten curtains for the tabernacle;",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And they made ten curtains for the tabernacle;",
+          "greek": "Καὶ ἐποίησαν τῇ σκηνῇ δέκα αὐλαίας",
+          "tag": "LXX Streamlined Execution Report (`MT 36:8–34` Compressed!)",
+          "tip": "Unlike Hebrew MT (which repeats every cubit, loop, and clasp word-for-word from `Exod 26`), LXX `37:1–6` streamlines the curtains & veils concisely so the narrative moves briskly toward the sanctuary’s dedication!"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "of eight and twenty cubits the length of one curtain: the same [measure] was to all, and the breadth of one curtain was of four cubits.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And they made the veil of blue, and purple, and spun scarlet, and fine linen twined, the woven work with cherubs.",
+      "highlights": [
+        {
+          "phrase": "And they made the veil of blue, and purple, and spun scarlet, and fine linen twined, the woven work with cherubs.",
+          "type": "typology_clock",
+          "preview": "EXECUTING THE CHERUB-WOVEN INNER VEIL (`LXX 37:1–6` = `MT 36:8–38` ← `EXODUS 26:31–33; MATTHEW 27:51; HEBREWS 10:19–20`)! → Watch how **faithful obedience turns heavenly vision (`Exod 26`) into tangible earthly beauty (`LXX Exod 37`)**! Every thread of spun blue (`heaven`), royal purple (`kingship`), scarlet (`blood`), and pure white linen (`sinless holiness`) is woven around guarding **cherubim** and hung on four gold-overlaid pillars seated in redemption-silver sockets (`v. 4`) — standing ready until the afternoon at Golgotha when **Christ’s own body (`“the veil, that is to say, His flesh,” Heb 10:20`)** was torn from top to bottom (`Matt 27:51`) so every believer may step boldly into the Holy of Holies!",
+          "hebrew": "וַיַּעַשׂ אֶת־הַפָּרֹכֶת תְּכֵלֶת וְאַרְגָּמָן וְתוֹלַעַת שָׁנִי וְשֵׁשׁ מָשְׁזָר מַעֲשֵׂה חֹשֵׁב עָשָׂה אֹתָהּ כְּרֻבִים [Exod 36:35 MT / LXX 37:3] (“And he made the veil of blue and purple and scarlet yarns and fine twined linen; with cherubim skillfully worked into it”)",
+          "lxx_greek": "Καὶ ἐποίησαν τὸ καταπέτασμα ἐξ ὑακίνθου καὶ πορφύρας καὶ κοκκίνου κεκλωσμένου καὶ βύσσου κεκλωσμένης, ἔργον ὑφαντὸν χερουβίμ (“And they made the veil of blue and purple and spun scarlet and spun fine linen, woven work with cherubim”)",
+          "nt_key": "Exodus 26:31–33; Matthew 27:51; Mark 15:38; Hebrews 9:3; 10:19–20",
+          "note": "Notice **LXX `v. 5`** explicitly notes **cherubim woven even onto the OUTER screen of the Tabernacle door** — welcoming priests into Eden’s restored canopy from the very first step inside!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "exod37_lxx_curtains_court"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And they put it on four posts of incorruptible [wood] overlaid with gold; and their chapiters were gold, and their four sockets were silver.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And they made the veil of the door of the tabernacle of witness of blue, and purple, and spun scarlet, and fine linen twined, woven work with cherubs,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "and their posts five, and the rings; and they gilded their chapiters and their clasps with gold, and they had five sockets of brass.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And they made the court toward the south; the curtains of the court of fine linen twined, a hundred [cubits] every way,",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "and their posts twenty, and their sockets twenty;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and on the north side a hundred every way, and on the south side a hundred every way, and their posts twenty and their sockets twenty.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And on the west side curtains of fifty cubits, their posts ten and their sockets ten.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And on the east side curtains of fifty cubits of fifteen cubits behind,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and their pillars three, and their sockets three.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And at the second back on this side and on that by the gate of the court, curtains of fifteen cubits, their pillars three and their sockets three;",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "all the curtains of the tabernacle of fine linen twined.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the sockets of their pillars of brass, and their hooks of silver, and their chapiters overlaid with silver, and all the posts of the court overlaid with silver:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and the veil of the gate of the court, the work of an embroiderer of blue, and purple, and spun scarlet, and fine linen twined; the length of twenty cubits, and the height and the breadth of five cubits, made equal to the curtains of the court;",
+      "highlights": [
+        {
+          "phrase": "and the veil of the gate of the court, the work of an embroiderer of blue, and purple, and spun scarlet, and fine linen twined; the length of twenty cubits,",
+          "type": "typology_clock",
+          "preview": "BUILDING THE ONE WIDE EASTERN GATE (`LXX 37:7–18` = `MT 38:9–20` ← `EXODUS 27:9–19; JOHN 10:7–9; 14:6`)! → From the fine white-linen perimeter (`vv. 7–14`) to the silver-capped posts and bronze pegs (`vv. 15, 18`), everything in the courtyard leads the eye straight to **ONE twenty-cubit-wide royal-colored gate (`v. 16`)** facing the rising sun (`East`)! Not ten secret side doors for VIPs — **ONE wide, radiant, unmistakable Door (`John 10:9; 14:6`)** embroidered in the exact colors of the inner Veil, inviting every repentant Israelite straight to the Bronze Altar!",
+          "hebrew": "וּמָסַךְ שַׁעַר הֶחָצֵר מַעֲשֵׂה רֹקֵם תְּכֵלֶת וְאַרְגָּמָן וְתוֹלַעַת שָׁנִי וְשֵׁשׁ מָשְׁזָר עֶשְׂרִים אַמָּה אֹרֶךְ [Exod 38:18 MT / LXX 37:16] (“And the screen for the gate of the court was embroidered with needlework in blue and purple and scarlet yarns and fine twined linen. It was twenty cubits long”)",
+          "lxx_greek": "καὶ τὸ καταπέτασμα τῆς πύλης τῆς αὐλῆς ἔργον ποικιλτοῦ ἐξ ὑακίνθου καὶ πορφύρας καὶ κοκκίνου κεκλωσμένου καὶ βύσσου κεκλωσμένης, εἴκοσι πηχῶν τὸ μῆκος (“and the veil of the gate of the court, embroiderer’s work of blue and purple and spun scarlet and spun fine linen, twenty cubits long”)",
+          "nt_key": "Exodus 27:16; Psalm 100:4; John 10:7–9; 14:6; Acts 4:12",
+          "note": "Notice **`v. 18`** (`all the bronze tent-pins overlaid with silver`): even the humble unseen stakes hammered deep into desert sand were treasured and strengthened to hold God’s house steady through desert storms!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "exod37_lxx_curtains_court"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "and their pillars four, and their sockets four of brass, and their hooks of silver, and their chapiters overlaid with silver.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And all the pins of the court round about of brass, and they [were] overlaid with silver.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And this was the construction of the tabernacle of witness, accordingly as it was appointed to Moses; so that the public service should belong to the Levites, through Ithamar the son of Aaron the priest.",
+      "highlights": [
+        {
+          "phrase": "so that the public service should belong to the Levites, through Ithamar the son of Aaron the priest.",
+          "type": "lxx_bridge",
+          "preview": "LEVITICAL ACCOUNTABILITY UNDER ITHAMAR, BEZALEL & ELIAB/OHOLIAB (`LXX 37:19–21` = `MT 38:21–23` ← `NUMBERS 4:28; 2 CORINTHIANS 8:20–21; 1 CORINTHIANS 4:2`)! → Watch the **spotless institutional accountability** Moses instituted over Israel’s massive gold and silver donations! Moses did NOT handle the inventory secretly by himself — he appointed **Ithamar** (`Aaron’s youngest son, soon to be one of only two surviving priestly sons after Lev 10!`) and the **Levites** to oversee the public ledger (`v. 19`), working transparently beside **Bezalel of Judah (`v. 20`)** and **Eliab/Oholiab of Dan (`v. 21`)**! Centuries later, **Paul modeled the exact same financial integrity (`2 Cor 8:20–21`)**: *“Avoiding this, that no man should blame us in this abundance which is administered by us: providing for honest things, not only in the sight of the Lord, but also in the sight of men!”*",
+          "hebrew": "אֵלֶּה פְקוּדֵי הַמִּשְׁכָּן מִשְׁכַּן הָעֵדֻת ... עֲבֹדַת הַלְוִיִּם בְּיַד אִיתָמָר בֶּן־אַהֲרֹן הַכֹּהֵן [Exod 38:21 MT / LXX 37:19] (“These are the records of the tabernacle, the tabernacle of the testimony ... the work of the Levites under the direction of Ithamar the son of Aaron the priest”)",
+          "lxx_greek": "Καὶ αὕτη ἡ σύνταξις τῆς σκηνῆς τοῦ μαρτυρίου ... ὥστε τὴν λειτουργίαν εἶναι τῶν Λευιτῶν διὰ Ἰθαμὰρ τοῦ υἱοῦ Ἀαρὼν τοῦ ἱερέως (“And this was the construction of the tabernacle of witness ... so that the public ministry [leitourgia] should belong to the Levites through Ithamar the son of Aaron the priest”)",
+          "nt_key": "Numbers 4:28; 1 Corinthians 4:2; 2 Corinthians 8:20–21",
+          "note": "Notice the exact Greek noun in **`v. 19`**: **`λειτουργίαν` (`leitourgia` — public ministry/liturgy)**, the exact word Paul uses for generous giving and Gospel ministry in **`2 Cor 9:12; Phil 2:17`**!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "exod37_lxx_curtains_court"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And Beseleel the son of Urias of the tribe of Juda, did as the Lord commanded Moses.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And Beseleel the son of Urias of the tribe of Juda, did as the Lord commanded Moses.",
+          "greek": "καὶ Βεσελεὴλ ὁ τοῦ Οὐρίου ἐκ φυλῆς Ἰούδα ἐποίησε καθὰ συνέταξε Κύριος τῷ Μωυσῇ",
+          "tag": "Exact Obedience — Zero Improvisation After the Golden Calf!",
+          "tip": "Paired with **`v. 21` (`Eliab/Oholiab of Dan`)**, Bezalel of Judah fulfilled God’s heavenly blueprint without adding or subtracting a single thread (`Heb 8:5`)!"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And Eliab the son of Achisamach of the tribe of Dan [was there], who was chief artificer in the woven works and needle-works and embroideries, in weaving with the scarlet and fine linen.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "**Continuing the Unique `LXX Exodus 36–39` Sequence:** Where Hebrew MT `Exodus 37` narrates the Ark, Table, Menorah, and Incense Altar (which LXX places in **`LXX Exodus 38`**!), **`LXX Exodus 37` (`21 vv`)** compresses the weaving of the **ten Tabernacle curtains and Inner Veil (`vv. 1–6` = `MT 36:8–38`)**, the **Outer Court & Eastern Gate (`vv. 7–18` = `MT 38:9–20`)**, and the **Ithamar/Bezalel/Oholiab construction credit (`vv. 19–21` = `MT 38:21–23`)** into one crisp architectural unit!",
+  "exhibits": [
+    {
+      "id": "exod37_lxx_curtains_court",
+      "type": "table",
+      "title": "Exodus 37 (LXX) — Curtains, Inner Veil, Courtyard & Public Accountability",
+      "subtitle": "Mapping Brenton LXX Exodus 37 cleanly to its Hebrew MT parallels and New Testament fulfillment.",
+      "verses": [
+        1,
+        3,
+        16,
+        19,
+        20
+      ],
+      "columns": [
+        "LXX Exodus 37 Section",
+        "Hebrew MT Parallel",
+        "Spiritual & NT Significance"
+      ],
+      "rows": [
+        [
+          "10 Curtains & Cherub Inner Veil (vv. 1–6)",
+          "`MT Exod 36:8–38`",
+          "**`Matt 27:51`; `Heb 10:19–20`** (the Veil = Christ’s torn flesh!)"
+        ],
+        [
+          "Courtyard Walls & 20-Cubit Gate (vv. 7–18)",
+          "`MT Exod 38:9–20`",
+          "**`John 10:7–9`; `14:6`** (one wide Eastern Door into God’s court)"
+        ],
+        [
+          "Ithamar, Levites, Bezalel & Oholiab (vv. 19–21)",
+          "`MT Exod 38:21–23`",
+          "**`2 Cor 8:20–21`** (transparent public accountability & Spirit teamwork)"
+        ]
+      ]
+    }
+  ]
+}

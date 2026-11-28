@@ -1,0 +1,232 @@
+{
+  "book": "Exodus",
+  "chapter": 2,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Faithful Levite Parents Hiding Fair Baby Moses Three Months (`vv. 1–2` ← `Heb 11:23`), **Floating Baby Moses in a Bitumen-Sealed `ARK` (`Tebah` — Exact Word of Noah’s Ark!) & Pharaoh’s Own Daughter Paying His Mother to Nurse Him (`vv. 3–10`)**, Forty-Year-Old Moses Defending a Hebrew Brother & Rejected the First Time (`vv. 11–14` ← `Acts 7:23–28, 35`), Forty Years in Midian — Rescuing Jethro’s Seven Daughters at the Well & Naming `Gershom` (“Sojourner”) (`vv. 15–22`), and **Israel’s Groan Reaching Heaven: God Heard, Remembered, Looked & Knew (`vv. 23–25`)** — Exodus 2 displays God’s irresistible irony — using Pharaoh’s own daughter and palace treasury to raise Israel’s Liberator — while preparing Moses through forty years of lonely wilderness shepherding before God’s covenant clock strikes!",
+  "anchors": [
+    "typology_clock",
+    "legal_covenant",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And there was a certain man of the tribe of Levi, who took to wife one of the daughters of Levi.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And she conceived, and bore a male child; and having seen that he was fair, they hid him three months.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And when they could no longer hide him, his mother took for him an ark, and besmeared it with bitumen, and cast the child into it, and put it in the ooze by the river.",
+      "highlights": [
+        {
+          "phrase": "his mother took for him an ark, and besmeared it with bitumen, and cast the child into it, and put it in the ooze by the river.",
+          "type": "typology_clock",
+          "preview": "NOAH’S `ARK` (`TEBAH`) IN MINIATURE & PHARAOH PAYING MOSES’S OWN MOTHER TO RAISE HIM! (`vv. 1–10` ← `GENESIS 6:14; HEBREWS 11:23–26; ACTS 7:20–22`)! → Watch **God’s jaw-dropping cosmic humor** turn Pharaoh’s murderous Nile edict (`1:22`) completely upside down! **(1) A Waterproof `Ark` (`v. 3`):** Moses’s mother Jochebed (`6:20`) weaves a papyrus basket and seals it with pitch/bitumen — and Moses chooses the **EXACT rare Hebrew word `תֵּבָה` (`tebah` = ARK)** used ONLY for **Noah’s Ark (`Gen 6:14`)**! Just as Noah floated safely through judgment waters to launch a new humanity, baby Moses floats safely through the death-waters of the Nile to launch redeemed Israel! **(2) Royal Irony (`vv. 5–9`):** Pharaoh ordered Hebrew boys drowned in the Nile (`1:22`) — yet **Pharaoh’s OWN DAUGHTER** pulls baby Moses out, adopts him as Egypt’s prince (`Acts 7:22`: *learned in ALL the wisdom of the Egyptians!*), AND **literally pays his own Hebrew mother royal wages (`v. 9`) to nurse him and fill his heart with the God of Abraham (`Heb 11:24–26`)**!",
+          "hebrew": "וַתִּקַּח־לוֹ תֵּבַת גֹּמֶא וַתַּחְמְרָה בַחֵמָר וּבַזָּפֶת [Exod 2:3 — exact Gen 6:14 Noah’s Ark word tebah!] (“she took for him a basket [ARK — tebah!] made of bulrushes and daubed it with bitumen and pitch”)",
+          "lxx_greek": "ἔλαβεν αὐτῷ ἡ μήτηρ αὐτοῦ θῖβιν καὶ κατέχρισεν αὐτὴν ἀσφαλτοπίσσῃ (“his mother took for him a papyrus ark/basket and smeared it with bitumen-pitch”)",
+          "nt_key": "Genesis 6:14; Acts 7:20–22; Hebrews 11:23–26",
+          "note": "Notice the **dual Egyptian-Hebrew brilliance of the name `MOSES` (`v. 10`)**: in Egyptian, **`mose / mesu`** means **`“born of / son”`** (like *Thut-mose, Ra-messes* — a genuine royal palace name!), while in Hebrew **`מֹשֶׁה` (`Mosheh`)** sounds directly like **`mashah` (`“drawn out”` — AND actively, `“the One Who Draws Out”`, foreseeing him drawing Israel out of the Red Sea, `Isa 63:11`)**!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "exod2_ark_groaning"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And his sister was watching from a distance, to learn what would happen to him.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the daughter of Pharao came down to the river to bathe; and her maids walked by the river's side, and having seen the ark in the ooze, she sent her maid, and took it up.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And having opened it, she sees the babe weeping in the ark: and the daughter of Pharao had compassion on it, and said, This [is one] of the Hebrews' children.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And his sister said to the daughter of Pharao, Wilt thou that I call to thee a nurse of the Hebrews, and shall she suckle the child for thee?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the daughter of Pharao said, Go: and the young woman went, and called the mother of the child.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the daughter of Pharao said to her, Take care of this child, and suckle it for me, and I will give thee the wages; and the woman took the child, and suckled it.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And when the boy was grown, she brought him to the daughter of Pharao, and he became her son; and she called his name, Moses, saying, I took him out of the water.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and she called his name, Moses, saying, I took him out of the water.",
+          "greek": "ἐπωνόμασεν δὲ τὸ ὄνομα αὐτοῦ Μωυσῆν, λέγουσα· Ἐκ τοῦ ὕδατος αὐτὸν ἀνειλόμην",
+          "tag": "Bilingual Egyptian (`Mose` = Son) + Hebrew (`Drawn Out`) Pun!",
+          "tip": "Egyptian royal names routinely ended in **`-mose`** (*born/son*), while Hebrew **`Mosheh`** plays directly on **`mashah` (`drawn out of water`)** — marking Moses as a bilingual child of two worlds raised to rescue Israel!"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And it came to pass in that length of time, that Moses having grown, went out to his brethren the sons of Israel: and having noticed their distress, he sees an Egyptian smiting a certain Hebrew of his brethren the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And having looked round this way and that way, he sees no one; and he smote the Egyptian, and hid him in the sand.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And having gone out the second day he sees two Hebrew men fighting; and he says to the injurer, Wherefore smitest thou thy neighbour?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And he said, Who made thee a ruler and a judge over us? wilt thou slay me as thou yesterday slewest the Egyptian? Then Moses was alarmed, and said, If [it be] thus, this matter has become known.",
+      "highlights": [
+        {
+          "phrase": "Who made thee a ruler and a judge over us? wilt thou slay me as thou yesterday slewest the Egyptian?",
+          "type": "typology_clock",
+          "preview": "REJECTED THE FIRST TIME BY HIS OWN BRETHREN — STEPHEN’S TWO-COMING MESSIAH PATTERN (`vv. 11–15` ← `ACTS 7:23–29, 35; HEBREWS 11:24–26; JOHN 1:11`)! → Watch how **Apostle Paul (`Heb 11:24–26`)** and **Martyr Stephen (`Acts 7:23–35`)** decode **`Exodus 2:11–15`**! At **age 40 (`Acts 7:23`)**, Moses consciously **refused to be called the son of Pharaoh’s daughter**, choosing to share affliction with God’s people rather than Egypt’s treasures (`Heb 11:24–26` — *“esteeming the reproach of CHRIST greater riches than Egypt”*!). Yet Moses tried to launch Israel’s deliverance **in fleshly impulsiveness (`v. 12`)** forty years ahead of God’s clock — and his own oppressed Hebrew brothers spurned him (**`v. 14`: *“Who made thee a ruler and judge over us?”***)! Exactly like **Joseph (`Gen 37`)** and **Jesus (`John 1:11`)**, Israel’s Redeemer was **rejected on His first visit (`Acts 7:35`)**, went out to the Gentiles (`Midian`, rescuing 7 Gentile shepherd daughters at a well and taking **Gentile bride `Zipporah`** — just like Joseph took Asenath!), before returning in power to save Israel!",
+          "hebrew": "מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ [Exod 2:14] (“Who made you a prince and a judge over us?”)",
+          "lxx_greek": "Τίς σε κατέστησεν ἄρχοντα καὶ δικαστὴν ἐφ’ ἡμῶν; [quoted verbatim in Acts 7:27, 35!] (“Who appointed you ruler and judge over us?”)",
+          "nt_key": "Genesis 37:8; Luke 19:14; John 1:11; Acts 7:23–29, 35; Hebrews 11:24–27",
+          "note": "Notice the **three 40-year chapters of Moses’s 120-year life** (`Deut 34:7; Acts 7:23, 30`): **40 years in Pharaoh’s palace** thinking he was somebody; **40 years herding Jethro’s sheep in Midian** learning he was nobody (`3:11`); and **40 years leading Israel** discovering what God can do through a surrendered nobody!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "exod2_ark_groaning"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And Pharao heard this matter, and sought to slay Moses; and Moses departed from the presence of Pharao, and dwelt in the land of Madiam; and having come into the land of Madiam, he sat on the well.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And the priest of Madiam had seven daughters, feeding the flock of their father Jothor; and they came and drew water until they filled their pitchers, to water the flock of their father Jothor.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the shepherds came, and were driving them away; and Moses rose up and rescued them, and drew water for them, and watered their sheep.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And they came to Raguel their father; and he said to them, Why have ye come so quickly to-day?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And they said, An Egyptian delivered us from the shepherds, and drew water for us and watered our sheep.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And he said to his daughters, And where is he? and why have ye left the man? call him therefore, that he may eat bread.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Moses was established with the man, and he gave Sepphora his daughter to Moses to wife.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And the woman conceived and bore a son, and Moses called his name Gersam, saying, I am a sojourner in a strange land.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And in those days after a length of time, the king of Egypt died; and the children of Israel groaned because of their tasks, and cried, and their cry because of their tasks went up to God.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And God heard their groanings, and God remembered his covenant made with Abraam and Isaac and Jacob.",
+      "highlights": [
+        {
+          "phrase": "And God heard their groanings, and God remembered his covenant made with Abraam and Isaac and Jacob.",
+          "type": "legal_covenant",
+          "preview": "FOUR THUNDEROUS VERBS OF DIVINE REDEMPTION — GOD HEARD, REMEMBERED, LOOKED & KNEW (`vv. 23–25` ← `GENESIS 15:13–14; LUKE 1:72–73; ROMANS 11:28–29`)! → For four hundred long years Heaven seemed silent while Hebrew slaves groaned under Egyptian whips (`v. 23`) — then watch **`vv. 24–25`** drop **FOUR rapid-fire divine verbs** like thunderclaps launching the entire Exodus: **(1) God HEARD (`וַיִּשְׁמַע`) their groaning**; **(2) God REMEMBERED (`וַיִּזְכֹּר`) His sworn covenant with Abraham, Isaac, and Jacob** (echoed verbatim in Zechariah’s Messianic *Benedictus*, **`Luke 1:72–73`**!); **(3) God LOOKED UPON (`וַיַּרְא`) the sons of Israel**; and **(4) God KNEW (`וַיֵּדַע` / LXX: *was made known to them*)**! Notice WHY God acted: **NOT because Israel was spiritually spotless**, but because **God NEVER forgets a covenant oath (`Rom 11:28–29`)** — and in the VERY NEXT VERSE (`Exod 3:1–2`), the bush bursts into flame!",
+          "hebrew": "וַיִּשְׁמַע אֱלֹהִים אֶת־נַאֲקָתָם וַיִּזְכֹּר אֱלֹהִים אֶת־בְּרִיתוֹ ... וַיַּרְא ... וַיֵּדַע אֱלֹהִים [Exod 2:24–25] (“And God heard their groaning, and God remembered His covenant ... God saw ... and God knew!”)",
+          "lxx_greek": "καὶ εἰσήκουσεν ὁ θεὸς τὸν στεναγμὸν αὐτῶν, καὶ ἐμνήσθη ὁ θεὸς τῆς διαθήκης αὐτοῦ ... καὶ ἐπεῖδεν ὁ θεὸς ... καὶ ἐγνώσθη αὐτοῖς (“And God heard their groaning, and God remembered His covenant ... and God looked upon them, and was made known to them”)",
+          "nt_key": "Genesis 15:13–14; 50:24; Psalm 105:8, 42; Luke 1:72–73; Acts 7:34; Romans 11:28–29",
+          "note": "Notice **`v. 22`**: naming his firstborn son **`Gershom`** (*“a sojourner in a strange land”*), exiled prince Moses learns the exact pilgrim heart of Abraham (`Gen 23:4; Heb 11:13`) before God trusts him to shepherd a nation!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "exod2_ark_groaning"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "And God looked upon the children of Israel, and was made known to them.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And God looked upon the children of Israel, and was made known to them.",
+          "greek": "καὶ ἐπεῖδεν ὁ θεὸς τοὺς υἱοὺς Ἰσραήλ, καὶ ἐγνώσθη αὐτοῖς",
+          "tag": "MT “God Knew [Took Notice]” vs. LXX “Was Made Known to Them”",
+          "tip": "Unpointed Hebrew **`וידע`** could be read active (*“God knew [their pain]”*, MT) or passive/reflexive (*“God made Himself known to them”*, LXX) — BOTH true, introducing **`Exodus 3`**’s self-revelation of **`I AM`**!"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Exodus 2 shines with **TWO brilliant Hebrew & Septuagint word-bridges**: **(1) `v. 3`** Hebrew **`תֵּבָה` (`tebah` = *ARK*)** appears in ONLY TWO PLACES in the entire Hebrew Bible — **Noah’s Ark (`Gen 6–9`)** and **Baby Moses’s waterproofed papyrus Ark (`Exod 2:3, 5`)**, literally casting Moses as a **New Noah** delivered through waters of death! **(2) `v. 25`** where Hebrew reads **`וַיֵּדַע אֱלֹהִים` (*“And God KNEW [intimately noticed/cared]”*)**, Brenton LXX vocalizes the same consonants passively as **`καὶ ἐγνώσθη αὐτοῖς` (*“and WAS MADE KNOWN to them”*)** — bridging directly to **`Exodus 3`’s Burning Bush revelation**!",
+  "exhibits": [
+    {
+      "id": "exod2_ark_groaning",
+      "type": "table",
+      "title": "Exodus 2 — Baby Moses’s `Ark`, First Rejection & God Remembering His Oath",
+      "subtitle": "How God’s humor defeats Pharaoh’s genocide and prepares Israel’s rejected deliverer in Midian.",
+      "verses": [
+        3,
+        10,
+        14,
+        24,
+        25
+      ],
+      "columns": [
+        "Exodus 2 Scene",
+        "OT / NT Link",
+        "Redemptive Pattern"
+      ],
+      "rows": [
+        [
+          "Papyrus `Ark` (`Tebah`) on Nile (vv. 1–10)",
+          "**`Gen 6:14`** (Noah’s Ark); `Heb 11:23–26`",
+          "New Noah floats through waters of death; Pharaoh’s own treasury funds his upbringing!"
+        ],
+        [
+          "Rejected First Time → Midian (vv. 11–22)",
+          "**Verbatim `Acts 7:27, 35`**; `John 1:11`",
+          "First-coming rejection → Gentile bride (`Zipporah`) → 40 years of wilderness humility"
+        ],
+        [
+          "Heard, Remembered, Looked, Knew (vv. 23–25)",
+          "`Gen 15:13–14`; **`Luke 1:72–73`**; `Rom 11:28–29`",
+          "God’s covenant oath — never forgotten — triggers the Burning Bush (`Exod 3`)!"
+        ]
+      ]
+    }
+  ]
+}
