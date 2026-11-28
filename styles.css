@@ -406,13 +406,13 @@ body.has-trail {
 
 .picker-trigger-lxx {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 600;
-  padding: 1px 7px;
+  padding: 2px 8px;
   border-radius: 999px;
   background: var(--bg-canvas);
-  border: 1px solid var(--border-hairline);
-  color: var(--ink-muted);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
   flex-shrink: 0;
 }
 
@@ -3472,8 +3472,8 @@ body.desktop-drawer-collapsed .drawer-pull-tab {
 
 .picker-chapters-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 9px;
 }
 
 .picker-ch-tile {
@@ -3482,11 +3482,11 @@ body.desktop-drawer-collapsed .drawer-pull-tab {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 3px;
-  min-height: 58px;
-  padding: 7px 5px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-hairline);
+  gap: 5px;
+  min-height: 70px;
+  padding: 9px 7px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
   background: var(--bg-canvas);
   color: var(--ink-primary);
   cursor: pointer;
@@ -3513,17 +3513,17 @@ body.desktop-drawer-collapsed .drawer-pull-tab {
 
 .picker-ch-num {
   font-family: var(--font-mono);
-  font-size: 15px;
+  font-size: calc(17px * min(var(--text-scale), 1.25));
   font-weight: 700;
   line-height: 1.1;
 }
 
 .picker-ch-lxx {
   font-family: var(--font-mono);
-  font-size: 9.5px;
-  font-weight: 500;
-  line-height: 1.1;
-  color: var(--ink-muted);
+  font-size: calc(12.5px * min(var(--text-scale), 1.2));
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ink-secondary);
   white-space: nowrap;
   max-width: 100%;
   overflow: hidden;
@@ -3533,11 +3533,17 @@ body.desktop-drawer-collapsed .drawer-pull-tab {
 .picker-ch-tile.is-shifted .picker-ch-lxx {
   color: var(--accent-gold);
   font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent-gold-bg) 75%, var(--bg-surface));
+  border: 1px solid var(--border-gold);
 }
 
 .picker-ch-tile.is-current .picker-ch-lxx {
   color: #14120e;
-  opacity: 0.85;
+  background: rgba(20, 18, 14, 0.14);
+  border-color: rgba(20, 18, 14, 0.24);
+  opacity: 1;
   font-weight: 700;
 }
 
@@ -4208,8 +4214,8 @@ kbd {
   }
 
   .picker-trigger-lxx {
-    font-size: 9.5px;
-    padding: 1px 5px;
+    font-size: 11px;
+    padding: 1px 6px;
   }
 
   .codex-pane {
@@ -4282,12 +4288,17 @@ kbd {
   }
 
   .picker-chapters-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 6px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
   }
 
   .picker-ch-tile {
-    min-height: 54px;
+    min-height: 64px;
+    padding: 8px 5px;
+  }
+
+  .picker-ch-lxx {
+    font-size: 11.5px;
   }
 
   .chapter-pager-grid {
