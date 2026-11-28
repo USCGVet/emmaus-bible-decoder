@@ -1915,6 +1915,50 @@
       "subtitle": "Michael Arises, Old Greek vs. MT Resurrection Tiers, & The Final Nested Clocks: Great Tribul"
     },
     {
+      "id": "hosea_1",
+      "file": "chapters/hosea_1.json",
+      "book": "Hosea",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 1",
+      "lxxLabel": "LXX 1",
+      "subtitle": "Gomer & the Three Prophetic Children, Saving Judah “by YHWH Their God” & Reversing `Exodus 3"
+    },
+    {
+      "id": "hosea_2",
+      "file": "chapters/hosea_2.json",
+      "book": "Hosea",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 2",
+      "lxxLabel": "LXX 2",
+      "subtitle": "Verbatim `Romans 9:25–26` & `1 Peter 2:10`, Two Houses Under One Head, Valley of Achor, `Job"
+    },
+    {
+      "id": "hosea_3",
+      "file": "chapters/hosea_3.json",
+      "book": "Hosea",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 3",
+      "lxxLabel": "LXX 3",
+      "subtitle": "Buying Back the Adulterous Bride for a Slave’s Price, the 2,000-Year Temple-Less Exile & See"
+    },
+    {
+      "id": "hosea_4",
+      "file": "chapters/hosea_4.json",
+      "book": "Hosea",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 4",
+      "lxxLabel": "LXX 4",
+      "subtitle": "YHWH’s Covenant Lawsuit (`רִיב`), “Destroyed for Lack of Knowledge,” Corrupt Priests & `Beth"
+    },
+    {
       "id": "hosea_5",
       "file": "chapters/hosea_5.json",
       "book": "Hosea",
@@ -1935,6 +1979,39 @@
       "label": "Hosea 6",
       "lxxLabel": "LXX 6",
       "subtitle": "Follows Yahweh's withdrawal to His place (Hos 5:15) with Israel's repentance song: the dual-"
+    },
+    {
+      "id": "hosea_7",
+      "file": "chapters/hosea_7.json",
+      "book": "Hosea",
+      "chapter": 7,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 7",
+      "lxxLabel": "LXX 7",
+      "subtitle": "The Smoldering Baker’s Oven, Half-Baked “Unturned Cake,” Blind Gray Hairs & the Brainless Do"
+    },
+    {
+      "id": "hosea_8",
+      "file": "chapters/hosea_8.json",
+      "book": "Hosea",
+      "chapter": 8,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 8",
+      "lxxLabel": "LXX 8",
+      "subtitle": "The Swooping Eagle, Self-Chosen Rulers Rejecting God as King, Sowing the Wind, Anchor C “Wor"
+    },
+    {
+      "id": "hosea_9",
+      "file": "chapters/hosea_9.json",
+      "book": "Hosea",
+      "chapter": 9,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 9",
+      "lxxLabel": "LXX 9",
+      "subtitle": "The Days of Vengeance (`Luke 21:22`), Fig-Tree Firstfruits, Astonishing LXX `v. 12` (“My Fle"
     },
     {
       "id": "hosea_10",
@@ -1959,6 +2036,17 @@
       "subtitle": "The Heartbeat of God’s Irrevocable Love — “Out of Egypt I Called My Son” (`Matt 2:15` MT vs."
     },
     {
+      "id": "hosea_12",
+      "file": "chapters/hosea_12.json",
+      "book": "Hosea",
+      "chapter": 12,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 12",
+      "lxxLabel": "LXX 12",
+      "subtitle": "Counterfeit Superpower Covenants (`Isa 28:15; Dan 9:27`), Jacob Wrestling the Angel Who Is Y"
+    },
+    {
       "id": "hosea_13",
       "file": "chapters/hosea_13.json",
       "book": "Hosea",
@@ -1968,6 +2056,17 @@
       "label": "Hosea 13",
       "lxxLabel": "LXX 13",
       "subtitle": "“No Saviour Beside Me” (Expanded LXX Creator Formula → Titus 3:4–6!), the Lion-Bear-Leopard "
+    },
+    {
+      "id": "hosea_14",
+      "file": "chapters/hosea_14.json",
+      "book": "Hosea",
+      "chapter": 14,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Hosea 14",
+      "lxxLabel": "LXX 14",
+      "subtitle": "Verbatim LXX `Hebrews 13:15` (“Fruit of Our Lips!”), Dew & Evergreen Eden Blooming Like `Son"
     },
     {
       "id": "joel_1",
@@ -2012,6 +2111,94 @@
       "label": "Joel 4",
       "lxxLabel": "LXX 4",
       "subtitle": "The Valley of Jehoshaphat (“YHWH Judges”), Indicting Nations Who Scattered Israel & Divided "
+    },
+    {
+      "id": "amos_1",
+      "file": "chapters/amos_1.json",
+      "book": "Amos",
+      "chapter": 1,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Amos 1",
+      "lxxLabel": "LXX 1",
+      "subtitle": "Uzziah’s Earthquake (`Zech 14:5`), YHWH Roaring From Zion & Captive Israel Delivered to Edom"
+    },
+    {
+      "id": "amos_2",
+      "file": "chapters/amos_2.json",
+      "book": "Amos",
+      "chapter": 2,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Amos 2",
+      "lxxLabel": "LXX 2",
+      "subtitle": "Selling the Righteous for Silver, `1 Corinthians 5` Sexual Profanation, Cedar-Tall Amorite G"
+    },
+    {
+      "id": "amos_3",
+      "file": "chapters/amos_3.json",
+      "book": "Amos",
+      "chapter": 3,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Amos 3",
+      "lxxLabel": "LXX 3",
+      "subtitle": "Election Means Stricter Accountability, God’s Heavenly Divine Council (`סוֹד`) Revealed to P"
+    },
+    {
+      "id": "amos_4",
+      "file": "chapters/amos_4.json",
+      "book": "Amos",
+      "chapter": 4,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Amos 4",
+      "lxxLabel": "LXX 4",
+      "subtitle": "Five Unheeded Plagues, “Brand Plucked Out of the Fire” (`Zech 3:2; Jude 23`), “Prepare to Me"
+    },
+    {
+      "id": "amos_5",
+      "file": "chapters/amos_5.json",
+      "book": "Amos",
+      "chapter": 5,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Amos 5",
+      "lxxLabel": "LXX 5",
+      "subtitle": "The First “Day of the LORD” Warning, Rolling Justice Like a Torrent & Verbatim Stephen `Acts"
+    },
+    {
+      "id": "amos_6",
+      "file": "chapters/amos_6.json",
+      "book": "Amos",
+      "chapter": 6,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Amos 6",
+      "lxxLabel": "LXX 6",
+      "subtitle": "Woe to Complacent Zion & Samaria, Numbness to “the Calamity of Joseph,” Swearing by Himself "
+    },
+    {
+      "id": "amos_7",
+      "file": "chapters/amos_7.json",
+      "book": "Amos",
+      "chapter": 7,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Amos 7",
+      "lxxLabel": "LXX 7",
+      "subtitle": "CROWN-JEWEL LXX `v. 1` (“One Caterpillar, KING GOG!”), Intercessory Mercy, the Plumb Line of"
+    },
+    {
+      "id": "amos_8",
+      "file": "chapters/amos_8.json",
+      "book": "Amos",
+      "chapter": 8,
+      "testament": "OT",
+      "section": "The Prophets",
+      "label": "Amos 8",
+      "lxxLabel": "LXX 8",
+      "subtitle": "The Hebrew `Qayits / Qets` (“End”) Pun, Sabbath-Impatient Greed, High-Noon Calvary Darkness "
     },
     {
       "id": "amos_9",

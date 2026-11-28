@@ -1,0 +1,186 @@
+{
+  "book": "Amos",
+  "chapter": 8,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Hebrew `Qayits / Qets` (“End”) Pun, Sabbath-Impatient Greed, High-Noon Calvary Darkness & Famine of Hearing God’s Word (Completes Amos `9/9` — ALL 12 MINOR PROPHETS `12/12` COMPLETE!) — Basket of Ripe Summer Fruit [`Qayits`] Signaling “THE END [`Qets`] Has Come!” (`vv. 1–3` ← `Ezek 7:2`!), Greedy Merchants Impatient for Sabbath to End So They Can Rig Scales (`vv. 4–6`!), **The Sun Going Down at HIGH NOON & Mourning for an Only/Beloved Son (`vv. 9–10` → `Matt 27:45; Luke 23:44; Zech 12:10`!)**, and The Terrifying “Famine of Hearing the Word of the LORD” (`vv. 11–12` → `1 Sam 3:1; John 6:35; 2 Tim 4:3–4`!): Completing Amos `9/9` and sealing ALL TWELVE MINOR PROPHETS (`68/68` chapters!) in the EMMAUS Codex, Amos 8 casts a breathtaking Good Friday shadow of noon darkness right onto Golgotha!",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger",
+    "legal_covenant"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And behold a fowler's basket.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he said, What seest thou, Amos? And I said, A fowler's basket. And the Lord said to me, The end is come upon my people Israel; I will not pass by them any more.",
+      "highlights": [
+        {
+          "phrase": "And he said, What seest thou, Amos? And I said, A fowler's basket. And the Lord said to me, The end is come upon my people Israel; I will not pass by them any more.",
+          "type": "typology_clock",
+          "preview": "THE HEBREW `QAYITS` (“RIPE SUMMER FRUIT”) → `QETS` (“THE END”) PUN (`vv. 1–3` → `JEREMIAH 1:11–12; EZEKIEL 7:2; MATTHEW 13:39; REVELATION 14:15`)! → In Hebrew, the fourth vision snaps like a steel trap! God shows Amos a basket of late-summer picked figs (**`קַיִץ` / *qayits*** — already cut from the tree, just moments before spoiling!), and in the next syllable plays on the sound: **`בָּא הַקֵּץ` (*ba ha-qets* — “THE END HAS COME!”)** (`matching Ezekiel 7:2: “An end! The end has come!”` and Jesus’s harvest parable in `Matt 13:39; Rev 14:15`!). Meanwhile **LXX** reads `כְּלוּב` (*cage/basket*) as **`ἄγγος ἰξευτοῦ` (“a fowler’s basket”)** — signaling that the bird is already inside the hunter’s cage (`Amos 3:5`), turning temple songs into silent horror (`v. 3`)!",
+          "hebrew": "כְּלוּב קָיִץ ... בָּא הַקֵּץ אֶל־עַמִּי יִשְׂרָאֵל (“A basket of summer fruit [qayits] ... The end [qets] has come upon My people Israel”)",
+          "lxx_greek": "Ἄγγος ἰξευτοῦ ... Ἥκει τὸ πέρας ἐπὶ τὸν λαόν μου Ἰσραήλ (“A fowler’s basket ... The end has come upon My people Israel”)",
+          "nt_key": "Jeremiah 1:11–12; Ezekiel 7:2–6; Matthew 13:39; Revelation 14:15",
+          "note": "Notice the chilling final phrase of **v. 3**: **“many dead bodies in every place — cast out in SILENCE (`הָס` / `σιωπήν`)!”** When the ripe fruit of rebellion reaches harvest, noisy boasting (`6:5`) collapses into stunned silence!",
+          "confidence": "locked",
+          "clock": "qayits_qets_harvest",
+          "anchor": "nested_clocks",
+          "exhibit_id": "amos8_noon_famine"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And the ceilings of the temple shall howl in that day, saith the Lord God: [there shall be] many a fallen one in every place; I will bring silence upon [them].",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Hear now this, ye that oppress the poor in the morning, and drive the needy ones by tyranny from the earth,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "saying, When will the month pass away, and we shall sell, and the sabbath, and we shall open the treasure, to make the measure small, and to enlarge the weight, and make the balance unfair?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "saying, When will the month pass away, and we shall sell, and the sabbath, and we shall open the treasure, to make the measure small, and to enlarge the weight, and make the balance unfair?",
+          "greek": "λέγοντες Πότε διελεύσεται ὁ μὴν καὶ ἐμπολήσομεν, καὶ τὰ σάββατα καὶ ἀνοίξομεν θησαυρόν",
+          "tag": "Sabbath Hypocrisy",
+          "tip": "Piercing portrait of outward religiosity masking ruthless greed: merchants technically paused trading on New Moon & Sabbath while tapping their feet impatiently to go right back to shrinking the ephah measure, inflating the shekel weight, and selling chaff with the wheat (v. 6)!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "That we may buy the poor for silver, and the needy for shoes; and we will trade in every kind of fruit.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The Lord swears against the pride of Jacob, None of your works shall ever be forgotten.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And shall not the land be troubled for these things, and shall not every one who dwells in it mourn? whereas destruction shall come up as a river, and shall descend as the river of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And it shall come to pass in that day, saith the Lord God, [that] the sun shall go down at noon, and the light shall be darkened on the earth by day:",
+      "highlights": [
+        {
+          "phrase": "And it shall come to pass in that day, saith the Lord God, [that] the sun shall go down at noon, and the light shall be darkened on the earth by day:",
+          "type": "hebrews_9_trigger",
+          "preview": "THE SUN GOING DOWN AT HIGH NOON & MOURNING FOR AN ONLY SON — GOOD FRIDAY AT GOLGOTHA! (`vv. 9–10` → `ZECHARIAH 12:10; MATTHEW 27:45; MARK 15:33; LUKE 23:44; REVELATION 6:12`)! → Read **vv. 9–10** slowly and watch **Calvary (`Matt 27:45; Luke 23:44`)** jump straight off the 760 BC parchment! (1) **“In that day, I will make the SUN GO DOWN AT NOON (`בַּצָּהֳרָיִם` / `μεσημβρίας`), and darken the earth in broad daylight!”** — literally from the **sixth hour (12:00 NOON) to the ninth hour (3:00 PM)** on Passover Friday, supernatural darkness covered the land (`Luke 23:44–45`: *“the sun was darkened”*, impossible as a solar eclipse at full-moon Passover!)! (2) **“I will turn your FEASTS (`Passover!`) into mourning ... and make it like the MOURNING FOR AN ONLY/BELOVED SON (`MT: אֵבֶל יָחִיד` / `LXX: πένθος ἀγαπητοῦ`, matching `Zech 12:10` verbatim!)”**! Early church fathers (`Irenaeus, Tertullian, Cyril`) immediately recognized **Amos 8:9–10** as an unmistakable Emmaus Road prophecy of **Calvary’s noon darkness** AND the coming Day-of-the-Lord darkening (`Rev 6:12; 8:12`)!",
+          "hebrew": "וְהֵבֵאתִי הַשֶּׁמֶשׁ בַּצָּהֳרַיִם וְהַחֲשַׁכְתִּי לָאָרֶץ בְּיוֹם אוֹר ... וְשַׂמְתִּיהָ כְּאֵבֶל יָחִיד (“I will make the sun go down at noon and darken the earth in broad daylight ... I will make it like the mourning for an only son”)",
+          "lxx_greek": "δύσεται ὁ ἥλιος μεσημβρίας, καὶ συσκοτάσει ἐπὶ τῆς γῆς ἐν ἡμέρᾳ τὸ φῶς ... καὶ θήσομαι αὐτὸν ὡς πένθος ἀγαπητοῦ (“The sun shall go down at noon, and the light shall be darkened on the earth by day ... and I will make it as the mourning for a beloved [only] one”)",
+          "second_temple_bridge": "Early patristic witnesses (Irenaeus AH 4.33.12; Tertullian Against the Jews 10; Gospel of Peter 5:15) explicitly linked Amos 8:9’s noon darkness directly to Jesus’s crucifixion from the 6th to 9th hour!",
+          "nt_key": "Zechariah 12:10; Matthew 27:45; Mark 15:33; Luke 23:44–45; Revelation 6:12; 8:12",
+          "note": "Notice the exact **LXX bridge `ἀγαπητοῦ` (`v. 10`, translating Hebrew `יָחִיד` = “only-begotten/unique son,” `Gen 22:2`!)** — connecting Isaac on Moriah (`Gen 22:2`), Amos’s noon darkness (`Amos 8:9–10`), Zechariah’s Pierced One (`Zech 12:10`), and the Beloved Son crucified at high noon (`Matt 27:45`)!",
+          "confidence": "locked",
+          "clock": "noon_darkness_calvary",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "amos8_noon_famine"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "and I will turn your feasts into mourning, and all your songs into lamentation; and I will bring up sackcloth on all loins, and baldness on every head; and I will make them as the mourning of a beloved [friend], and those with them as a day of grief.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Behold, the days come, saith the Lord, that I will send forth a famine on the land, not a famine of bread, nor a thirst for water, but a famine of hearing the word of the Lord.",
+      "highlights": [
+        {
+          "phrase": "Behold, the days come, saith the Lord, that I will send forth a famine on the land, not a famine of bread, nor a thirst for water, but a famine of hearing the word of the Lord.",
+          "type": "legal_covenant",
+          "preview": "THE FAMINE OF HEARING THE WORD OF THE LORD (`vv. 11–12` ← `1 SAMUEL 3:1; AMOS 2:12; 7:16` → `MATTHEW 4:4; JOHN 6:35; 2 TIMOTHY 4:3–4`)! → The deadliest judgment God ever sends upon a culture isn’t empty grocery shelves — it is **SILENCE FROM HEAVEN**! Because Israel repeatedly gagged God’s prophets (`2:12; 7:16`: *“Prophesy not!”*), YHWH finally gives them what they demanded: **“a famine — NOT of bread, nor a thirst for water — but of HEARING THE WORD OF THE LORD (`τοῦ ἀκοῦσαι λόγον κυρίου`)!”** People stagger desperately from sea to sea and north to east searching for authentic divine truth and finding NONE (`v. 12`) — historically foreshadowing the **400 years of prophetic silence after Malachi** (`1 Macc 4:46; 9:27` lamenting “there was no prophet in Israel!”) AND warning every last-days generation (`2 Tim 4:3–4`) before **Christ the Living Word and Bread of Life (`John 6:35`)** satisfies the starving!",
+          "hebrew": "לֹא־רָעָב לַלֶּחֶם וְלֹא־צָמָא לַמַּיִם כִּי אִם־לִשְׁמֹעַ אֵת דִּבְרֵי יְהוָה (“Not a famine of bread, nor a thirst for water, but of hearing the words of YHWH”)",
+          "lxx_greek": "οὐ λιμὸν ἄρτου οὐδὲ δίψαν ὕδατος, ἀλλὰ λιμὸν τοῦ ἀκοῦσαι λόγον κυρίου (“Not a famine of bread nor a thirst for water, but a famine of hearing the word of the Lord”)",
+          "second_temple_bridge": "1 Maccabees 4:46, 9:27, and 14:41 explicitly lament that prophecy had ceased in Israel ('since the time that prophets ceased to appear among them') — registering the real intertestamental famine Amos 8:11 foretold until John the Baptist broke the 400-year silence!",
+          "nt_key": "1 Samuel 3:1; Deuteronomy 8:3; Matthew 4:4; John 6:35; 2 Timothy 4:3–4",
+          "note": "Look at the contrast closing Amos (`ch. 8` → `ch. 9`): right after this terrifying famine and collapse of idol shrines at Dan & Beersheba (`v. 14`), **Amos 9:11–15** bursts into the **rebuilt Booth of David (`verbatim Acts 15:16–17`)** and mountains dripping sweet wine — sealing **ALL 12 Minor Prophets (`12/12`)** in triumphant Messianic hope!",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "amos8_noon_famine"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And the waters shall be troubled from sea to sea, and from the north to the east shall [men] run hither and thither, seeking the word of the Lord, and they shall not find [it].",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "In that day shall the fair virgins and the young men faint for thirst;",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "they who swear by the propitiation of Samaria, and who say, Thy god, O Dan, lives; and, Thy god, O Bersabee, lives; and they shall fall, and shall no more rise again.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "they who swear by the propitiation of Samaria, and who say, Thy god, O Dan, lives; and, Thy god, O Bersabee, lives;",
+          "greek": "LXX: κατὰ τοῦ ἱλασμοῦ Σαμαρείας ('by the propitiation of Samaria') vs. MT: בְּאַשְׁמַת שֹׁמְרוֹן ('by the guilt/Ashimah of Samaria')",
+          "tag": "False Shrines",
+          "tip": "Exposes counterfeit northern shrines (Jeroboam’s calf at Dan & syncretistic pilgrimages to Beersheba) — note MT 'Ashimah' (a Syrian idol-goddess, 2 Kgs 17:30) / 'guilt' vs. LXX 'propitiation' (ἱλασμός): false atonement cannot save!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 8,
+  "lxx_structural_note": "Amos 8 opens with one of the most famous **Hebrew acoustic puns** in the prophets (**v. 1–2**): MT shows **`כְּלוּב קַיִץ` (*keluv qayits* — “basket of ripe SUMMER FRUIT”)** triggering God’s verdict **`בָּא הַקֵּץ` (*ba ha-qets* — “THE END has come!”)** (`exact same wordplay method as Jeremiah 1:11–12’s almond branch!`), whereas Brenton’s **LXX** translates `כְּלוּב` (*bird-cage/basket*) as **`ἄγγος ἰξευτοῦ` (“a fowler’s basket”)** — echoing the trap/snare of `Amos 3:5`! Then **vv. 9–10** cast an unmistakable Good Friday silhouette: **sun setting at HIGH NOON + mourning as for an ONLY/BELOVED SON (`Matt 27:45; Zech 12:10`)**!",
+  "exhibits": [
+    {
+      "id": "amos8_noon_famine",
+      "type": "table",
+      "title": "Amos 8 (Complete Book 9/9 · ALL 12 Minor Prophets Complete!) — End-Harvest, Noon Darkness & Word Famine",
+      "subtitle": "How Amos 8 moves from ripe-fruit judgment straight to Golgotha’s high-noon darkness and the 400-year prophetic silence.",
+      "verses": [
+        2,
+        5,
+        9,
+        11
+      ],
+      "columns": [
+        "Amos 8 Milestone",
+        "MT / LXX / 1 Macc Witness",
+        "NT Fulfillment"
+      ],
+      "rows": [
+        [
+          "Summer Fruit → The End (vv. 1–3)",
+          "Hebrew pun: קַיִץ (qayits) → קֵץ (qets) · Ezek 7:2",
+          "Harvest ripeness signals unavoidable end (Matt 13:39; Rev 14:15)"
+        ],
+        [
+          "Sabbath-Impatient Greed (vv. 4–6)",
+          "Shrinking measures & rigged weights",
+          "Outward holy-day observance cannot cloak economic oppression"
+        ],
+        [
+          "Sun Down at Noon & Only Son (vv. 9–10)",
+          "μεσημβρίας · πένθος ἀγαπητοῦ (Zech 12:10)",
+          "Exact Good Friday noon-to-3PM darkness at Calvary (Matt 27:45; Luke 23:44)!"
+        ],
+        [
+          "Famine of God’s Word (vv. 11–12)",
+          "λιμὸν λόγου κυρίου · 1 Macc 4:46; 9:27",
+          "400 years of silence & last-days famine healed by Christ the Bread of Life (John 6:35)"
+        ]
+      ]
+    }
+  ]
+}

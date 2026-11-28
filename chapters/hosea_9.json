@@ -1,0 +1,198 @@
+{
+  "book": "Hosea",
+  "chapter": 9,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Days of Vengeance (`Luke 21:22`), Fig-Tree Firstfruits, Astonishing LXX `v. 12` (“My Flesh Is of Them!”) & Wanderers Scattered Among Nations — Appointed Feasts (`v. 5`!), “The Days of Vengeance Are Come” Quoted by Jesus in `Luke 21:22` (`v. 7`!), Israel Found as Early Figs Before Baal-Peor (`v. 10` → `Mark 11:13`!), Astonishing LXX Incarnation Flash in `v. 12` (“My Flesh Is of Them!” vs. MT “When I Depart”!), and “Wanderers Among the Nations” Linked to `Acts 8`’s Gospel Scattering & `Isaiah 51:11`’s Joyful Return (`v. 17`!): Tracing Northern Israel’s bitter harvest of exile, Hosea 9 conceals one of the most startling Septuagint Christological surprises in the Minor Prophets!",
+  "anchors": [
+    "nested_clocks",
+    "gentile_grafting"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Rejoice not, O Israel, neither make merry, as [other] nations: for thou hast gone a-whoring from thy God; thou hast loved gifts upon every threshing-floor.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "The threshing-floor and wine-press knew them not, and the wine disappointed them.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "They dwelt not in the Lord's land: Ephraim dwelt in Egypt, and they shall eat unclean things among the Assyrians.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "They have not offered wine to the Lord, neither have their sacrifices been sweet to him, [but] as the bread of mourning to them; all that eat them shall be defiled; for their bread for their soul shall not enter into the house of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "What will ye do in the day of the general assembly, and in the day of the feast of the Lord?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "What will ye do in the day of the general assembly, and in the day of the feast of the Lord?",
+          "greek": "τί ποιήσετε ἐν ἡμέρᾳ πανηγύρεως καὶ ἐν ἡμέρᾳ ἑορτῆς τοῦ κυρίου;",
+          "tag": "Mo'edim / Feast",
+          "tip": "Hebrew מוֹעֵד (mo'ed — Appointed Feast, Anchor E!) rendered in LXX πανηγύρεως ('festal assembly' — the exact word Hebrews 12:22 uses for Heavenly Zion’s joyful assembly!): in exile Israel loses her joyful festivals until Messiah restores them!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Therefore, behold, they go forth from the trouble of Egypt, and Memphis shall receive them, and Machmas shall bury them: [as for] their silver, destruction shall inherit it; thorns [shall be] in their tents.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The days of vengeance are come, the days of thy recompense are come; and Israel shall be afflicted as the prophet that is mad, as a man deranged: by reason of the multitude of thine iniquities thy madness has abounded.",
+      "highlights": [
+        {
+          "phrase": "The days of vengeance are come, the days of thy recompense are come; and Israel shall be afflicted as the prophet that is mad, as a man deranged:",
+          "type": "lxx_bridge",
+          "preview": "“THE DAYS OF VENGEANCE ARE COME” — DIRECT SOURCE OF JESUS’S `LUKE 21:22`! (`v. 7` → `LUKE 21:22; ISAIAH 61:2; 63:4; 1 CORINTHIANS 1:18`)! → Look at the exact Septuagint Greek phrase blazing across **v. 7**: **`αἱ ἡμέραι τῆς ἐκδικήσεως` (“the DAYS OF VENGEANCE”)**! When Jesus wept over Jerusalem’s coming encirclement by Roman armies in **Luke 21:20–22**, He lifted Hosea’s exact Greek warning verbatim: **“For these are the DAYS OF VENGEANCE (`ἡμέραι ἐκδικήσεως`), that all things which are written may be fulfilled!”** Notice too how apostate crowds always mock God’s faithful watchmen (`vv. 7–8`): calling the true prophet a **“fool”** and the man of the Spirit **“mad/deranged”** — until the very storm they mocked arrives!",
+          "hebrew": "בָּאוּ יְמֵי הַפְּקֻדָּה בָּאוּ יְמֵי הַשִּׁלֻּם (“The days of punishment have come; the days of recompense have come”)",
+          "lxx_greek": "ἥκασιν αἱ ἡμέραι τῆς ἐκδικήσεως, ἥκασιν αἱ ἡμέραι τῆς ἀνταποδόσεώς σου (“The days of vengeance have come; the days of your recompense have come”)",
+          "nt_key": "Isaiah 61:2; 63:4; Luke 21:20–22; John 10:20; Acts 26:24",
+          "note": "Remember **Luke 4:19–20** (`Jesus stopping mid-sentence in Isa 61:2 right BEFORE “the day of vengeance”`)! Here Hosea names those very **days of vengeance** arriving first on Samaria (722 BC), then Jerusalem (586 BC & AD 70), and finally the Day of the Lord (`Isa 34:8`)!",
+          "confidence": "locked",
+          "clock": "days_of_vengeance",
+          "anchor": "nested_clocks",
+          "exhibit_id": "hos9_exile_flesh"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "The watchman of Ephraim [was] with God: the prophet is a crooked snare in all his ways: they have established madness in the house of God.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "They have corrupted themselves according to the days of the hill: he will remember their iniquities, he will take vengeance on their sins.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "I found Israel as grapes in the wilderness, and I saw their fathers as an early watchman in a fig-tree: they went in to Beel-phegor, and were shamefully estranged, and the abominable became as the beloved.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "I found Israel as grapes in the wilderness, and I saw their fathers as an early watchman in a fig-tree:",
+          "greek": "ὡς σταφυλὴν ἐν ἐρήμῳ εὗρον τὸν Ἰσραήλ, καὶ ὡς σκοπὸν ἐν συκῇ πρώιμον [MT: 'first-ripe fig on the fig tree']",
+          "tag": "Early Fig-Tree",
+          "tip": "Directly explains Jesus’s acted prophecy cursing the barren leafy fig tree in Mark 11:13–14! God delighted in Israel like sweet first-ripe early figs — until idolatry at Baal-Peor (Num 25) soured her fruit!"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Ephraim has flown away as a bird; their glories from the birth, and the travail, and the conception.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For even if they should rear their children, yet shall they be utterly bereaved: wherefore also there is woe to them, [though] my flesh is of them.",
+      "highlights": [
+        {
+          "phrase": "For even if they should rear their children, yet shall they be utterly bereaved: wherefore also there is woe to them, [though] my flesh is of them.",
+          "type": "lxx_bridge",
+          "preview": "ASTONISHING LXX ⇄ MT DELTA — “MY FLESH IS FROM THEM!” (`v. 12` → `JOHN 1:14; ROMANS 9:5; HEBREWS 2:14–16`)! → Your v. 12 note marks the solemn bereavement warning (`MT: “I will bereave them till NOT A MAN IS LEFT”`!). Now look at the jaw-dropping **Septuagint surprise** at the end of **v. 12**! In Masoretic Hebrew (`כִּי־גַם־אוֹי לָהֶם בְּשׂוּרִי מֵהֶם`), `בְּשׂוּרִי` (*besuri*, spelled with *sin/samekh*) means **“when I depart from them.”** Yet without vowel points, those EXACT Hebrew consonants **`ב ש ר י`** spell **`בְּשָׂרִי` (*besari* — “MY FLESH!”)** — so the 200 BC Septuagint translators rendered God’s cry: **`διότι καὶ οὐαὶ αὐτοῖς ἐστιν, ἡ σάρξ μου ἐξ αὐτῶν` (“Woe to them, EVEN THOUGH MY FLESH IS FROM THEM!”)**! Early Christians (`like Cyril of Alexandria & Tertullian`) marveled at how God’s providence tucked **Romans 9:5** (*“from whom, according to the FLESH, came the Christ!”*) right inside the pre-Christian Greek OT!",
+          "hebrew": "כִּי־גַם־אוֹי לָהֶם בְּשׂוּרִי מֵהֶם [unpointed בשרי = also 'My flesh!'] (“Woe to them indeed when I depart from them!”)",
+          "lxx_greek": "διότι καὶ οὐαὶ αὐτοῖς ἐστιν, ἡ σάρξ μου ἐξ αὐτῶν (“Wherefore also there is woe to them, though My flesh is of them”)",
+          "nt_key": "John 1:14; Romans 9:5; Hebrews 2:14–16; 1 John 4:2",
+          "note": "**Textual Honesty (`1 Cor 13:12`):** Hold both witnesses cleanly — MT’s *“when I depart from them”* carries the grim covenant warning of God’s withdrawn Presence (`cf. Ezek 10–11`), while LXX’s pre-Christian vocalization *“My flesh is from them”* stands as an unforgettable typological flash of the **Incarnation springing from Israel (`Rom 9:5`)**!",
+          "confidence": "typology",
+          "anchor": "gentile_grafting",
+          "exhibit_id": "hos9_exile_flesh"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Ephraim, [even] as I saw, gave their children for a prey; yea, Ephraim [was ready] to bring out his children to slaughter.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Give them, O Lord: what wilt thou give them? a miscarrying womb, and dry breasts.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "All their wickedness is in Galgal: for there I hated them: because of the wickedness of their practices, I will cast them out of my house, I will not love them any more: all their princes are disobedient.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Ephraim is sick, he is dried up at his roots, he shall in no wise any more bear fruit: wherefore even if they should beget [children], I will kill the desired [fruit] of their womb.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "God shall reject them, because they have not hearkened to him: and they shall be wanderers among the nations.",
+      "highlights": [
+        {
+          "phrase": "God shall reject them, because they have not hearkened to him: and they shall be wanderers among the nations.",
+          "type": "typology_clock",
+          "preview": "“WANDERERS AMONG THE NATIONS” — SCATTERED SEED & THE PROMISED JOYFUL RETURN (`v. 17` ← `DEUTERONOMY 28:64–65` → `ISAIAH 51:11; ACTS 8:1–4; JAMES 1:1`)! → Your v. 17 notes trace a profound two-sided biblical pattern of **divine scattering**: (1) In judgment (`Deut 28:64–65; Hos 9:17`), rebellious Israel becomes **`נֹדְדִים בַּגּוֹיִם` / `πλανῆται ἐν τοῖς ἔθνεσιν` (“wanderers/exiles among the nations” — English *planet* comes from `πλανήτης`, wandering star!)**; YET (2) God turns even persecution-scattering into Gospel multiplication (**`Acts 8:1–4`**, where Saul’s persecution scattered Jerusalem believers across Judea & Samaria preaching the Word — echoing `1 Sam 10`’s transformed Saul!), AND **Isaiah 51:11** promises the glorious finale: **“The ransomed/scattered ones of the LORD SHALL RETURN and come to Zion with singing and everlasting joy upon their heads!”**",
+          "hebrew": "יִמְאָסֵם אֱלֹהַי כִּי לֹא שָׁמְעוּ לוֹ וְיִהְיוּ נֹדְדִים בַּגּוֹיִם (“My God will reject them because they have not listened to Him; they shall be wanderers among the nations”)",
+          "lxx_greek": "ἀπώσεται αὐτοὺς ὁ θεός, ὅτι οὐκ εἰσήκουσαν αὐτοῦ, καὶ ἔσονται πλανῆται ἐν τοῖς ἔθνεσιν (“God shall reject them because they have not hearkened to Him, and they shall be wanderers among the nations”)",
+          "nt_key": "Deuteronomy 28:64–65; Isaiah 51:11; Acts 8:1–4; James 1:1; 1 Peter 1:1",
+          "note": "**Joseph Charter Lens:** Remember that Hosea’s rejection (`v. 17`) is **NOT the last word of the book** — five chapters later (`Hosea 14:5–8`), God swears **“I will love them freely, for My anger has turned away from them!”** Scattering precedes regathering (`Jer 31:10; Rom 11:26`)!",
+          "confidence": "locked",
+          "anchor": "gentile_grafting",
+          "exhibit_id": "hos9_exile_flesh"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 9,
+  "lxx_structural_note": "Hosea 9 holds **TWO unforgettable Septuagint treasures**: (1) **v. 7** (`ἤκασιν αἱ ἡμέραι τῆς ἐκδικήσεως` — **“the days of vengeance are come”**) supplies the exact Greek phrase Jesus lifts onto Jerusalem’s AD 70 judgment in **`Luke 21:22`** (`ἡμέραι ἐκδικήσεως`); and (2) **v. 12** features a jaw-dropping **LXX ⇄ MT divergence** — MT reads **“when I depart from them (`בְּסוּרִי מֵהֶם`)”**, while the 200 BC LXX translators vocalized the nearly identical consonants as **`בְּשָׂרִי מֵהֶם` (`ἡ σάρξ μου ἐξ αὐτῶν` — “MY FLESH IS FROM THEM!”)**, which early church fathers (`Irenaeus, Cyril`) cited directly alongside **Romans 9:5** (*Christ’s human flesh springing from Israel!*)!",
+  "exhibits": [
+    {
+      "id": "hos9_exile_flesh",
+      "type": "table",
+      "title": "Hosea 9 — Days of Vengeance, LXX Incarnation Flash & Scattered Wanderers",
+      "subtitle": "How Hosea 9 bridges Luke 21:22, Mark 11’s fig tree, Romans 9:5, Acts 8, and Isaiah 51:11.",
+      "verses": [
+        5,
+        7,
+        10,
+        12,
+        17
+      ],
+      "columns": [
+        "Hosea 9 Landmark",
+        "MT / LXX Witness",
+        "NT / Redemptive Echo"
+      ],
+      "rows": [
+        [
+          "Days of Vengeance (v. 7)",
+          "αἱ ἡμέραι τῆς ἐκδικήσεως",
+          "Lifted verbatim by Jesus over Jerusalem in Luke 21:22!"
+        ],
+        [
+          "Early Figs & Baal-Peor (v. 10)",
+          "First-ripe figs on fig tree · Num 25",
+          "Backdrop for Jesus seeking fruit on the fig tree (Mark 11:13)"
+        ],
+        [
+          "Bereavement & 'My Flesh' (v. 12)",
+          "MT: 'when I depart' vs. LXX: 'My flesh is of them'",
+          "Unpointed בשרי sparks early-church flash of Rom 9:5’s Incarnation!"
+        ],
+        [
+          "Wanderers Among Nations (v. 17)",
+          "πλανῆται ἐν τοῖς ἔθνεσιν · Deut 28:64",
+          "Echoed in Acts 8’s scattering & healed in Isa 51:11 + Hos 14!"
+        ]
+      ]
+    }
+  ]
+}
