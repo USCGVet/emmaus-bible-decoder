@@ -1,0 +1,227 @@
+{
+  "book": "Proverbs",
+  "chapter": 5,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Bitter Trap of Forbidden Honey, **“REJOICE WITH THE WIFE OF THY YOUTH!” (`vv. 15–19`)**, Living Before God’s All-Seeing Eyes & Sin’s Self-Woven Chains — **Honey Lips Ending in Wormwood & Two-Edged Sword (`vv. 1–6`)**, **Staying Far From Temptation’s Door (`vv. 7–14` ← `1 Cor 6:18; 2 Tim 2:22`)**, **Drinking From Your Own Spring & Delighting in Your Covenant Wife (`vv. 15–19` ← `Mal 2:14–15; Heb 13:4`)**, and **Every Path Open Before God’s Eyes & Sin’s Self-Binding Cords (`vv. 21–23` ← `John 8:34; Heb 4:13`)**!",
+  "anchors": [
+    "covenant_blood",
+    "typology_clock",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[My] son, attend to my wisdom, and apply thine ear to my words;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "that thou mayest keep good understanding, and the discretion of my lips gives thee a charge. Give no heed to a worthless woman;",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "for honey drops from the lips of a harlot, who for a season pleases thy palate:",
+      "highlights": [
+        {
+          "phrase": "for honey drops from the lips of a harlot, who for a season pleases thy palate:",
+          "type": "typology_clock",
+          "preview": "COUNTERFEIT HONEY ENDING IN WORMWOOD & DEATH — SEEING BEYOND TEMPTATION’S FIRST BITE! (`vv. 1–6` ← `PROVERBS 7:22–27; HEBREWS 11:25; JAMES 1:14–15`)! → Wisdom never lies by pretending sin feels awful in the first five seconds — **`v. 3` admits honestly that forbidden seduction tastes like dripping honey `“for a season”`** (`compare Hebrews 11:25: “the pleasures of sin for a SEASON”`!)! **Wisdom’s superpower is looking at the END (`v. 4`: `“AFTERWARDS”`):** that sweet bite turns instantly into **`bitter gall/wormwood and a razor two-edged sword`** slicing life, honor, wealth, and health to shreds (`vv. 4–14`)!",
+          "hebrew": "כִּי נֹפֶת תִּטֹּפְנָה שִׂפְתֵי זָרָה וְחָלָק מִשֶּׁמֶן חִכָּהּ [Prov 5:3] (“For the lips of a forbidden woman drip honey, and her speech is smoother than oil”)",
+          "lxx_greek": "μέλι γὰρ ἀποστάζει ἀπὸ χειλέων γυναικὸς πόρνης, ἣ πρὸς καιρὸν λιπαίνει σὸν φάρυγγα (“For honey drops from the lips of a harlot, who for a season smoothes/pleases your palate”)",
+          "nt_key": "Hebrews 11:25; James 1:14–15; 1 Corinthians 6:18",
+          "note": "**LXX `πρὸς καιρὸν` (*For a Brief Season*):** The exact warning echoed in **`Hebrews 11:25`** — **Moses refused the fleeting honey of Egypt’s sin to win eternal joy!**",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov5_bitter_honey_faithful_spring"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "but afterwards thou wilt find her more bitter than gall, and sharper than a two-edged sword.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For the feet of folly lead those who deal with her down to the grave with death; and her steps are not established.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For she goes not upon the paths of life; but her ways are slippery, and not easily known.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Now then, [my] son, hear me, and make not my words of none effect.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Remove thy way far from her; draw not near to the doors of her house:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Remove thy way far from her; draw not near to the doors of her house:",
+          "greek": "μακρὰν ποίησον ἀπ᾽ αὐτῆς σὴν ὁδόν, μὴ ἐγγίσῃς πρὸς θύραις οἴκων αὐτῆς",
+          "tag": "Don’t Test Your Strength on the Edge — Flee Far! (`1 Cor 6:18; 2 Tim 2:22`)",
+          "tip": "Joseph didn’t debate temptation in Potiphar’s house (`Gen 39:12`) — he **ran straight out the door!** Wisdom stays blocks away from the door of compromise (`1 Cor 6:18`)."
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "lest thou give away thy life to others, and thy substance to the merciless:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "lest strangers be filled with thy strength, and thy labours come into the houses of strangers;",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "and thou repent at last, when the flesh of thy body is consumed,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and thou shalt say, How have I hated instruction, and my heart avoided reproofs!",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "I heard not the voice of him that instructed me, and taught me, neither did I apply mine ear.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "I was almost in all evil in the midst of the congregation and assembly.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Drink waters out of thine own vessels, and out of thine own springing wells.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Let not waters out of thy fountain be spilt by thee, but let thy waters go into thy streets.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Let them be only thine own, and let no stranger partake with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Let thy fountain of water be [truly] thine own; and rejoice with the wife of thy youth.",
+      "highlights": [
+        {
+          "phrase": "Let thy fountain of water be [truly] thine own; and rejoice with the wife of thy youth.",
+          "type": "covenant_blood",
+          "preview": "CELEBRATING COVENANT MARRIAGE — “DRINK FROM YOUR OWN SPRING & REJOICE WITH THE WIFE OF THY YOUTH!” (`vv. 15–19` ← `GENESIS 2:24; MALACHI 2:14–15; 1 CORINTHIANS 7:2–5; EPHESIANS 5:25; HEBREWS 13:4`)! → **Look at God’s glorious POSITIVE cure for lust (`vv. 15–19`)!** Scripture NEVER treats God-designed marital intimacy as shameful — it celebrates it as **pure, overflowing spring water (`v. 15`)** and commands husbands with glowing warmth: **`“REJOICE WITH THE WIFE OF THY YOUTH — be ravished/intoxicated ALWAYS with her love!”` (`vv. 18–19`)**! Just as **Hebrews `13:4`** declares **`“Marriage is honourable in all, and the bed undefiled”`**, lifelong fidelity to ONE covenant spouse is both our greatest earthly delight and our living mirror of Christ’s faithfulness to His Bride (`Eph 5:25–32`)!",
+          "hebrew": "יְהִי־מְקוֹרְךָ בָרוּךְ וּשְׂמַח מֵאֵשֶׁת נְעוּרֶךָ [Prov 5:18] (“Let your fountain be blessed, and rejoice in the wife of your youth”)",
+          "lxx_greek": "ἡ πηγή σου τοῦ ὕδατος ἔστω σοι ἰδία, καὶ συνευφραίνου μετὰ γυναικὸς τῆς ἐκ νεότητός σου (“Let your fountain of water be truly your own, and rejoice together with the wife of your youth”)",
+          "nt_key": "Malachi 2:14–15; 1 Corinthians 7:2–5; Ephesians 5:25; Hebrews 13:4",
+          "note": "**LXX `συνευφραίνου` (*Rejoice TOGETHER*):** Mutual delight, lifelong loyalty, and honoring the wife who walked beside you from youth (`Mal 2:14–15`)!",
+          "confidence": "locked",
+          "anchor": "covenant_blood",
+          "exhibit_id": "prov5_bitter_honey_faithful_spring"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Let [thy] loving hart and thy graceful colt company with thee, and let her be considered thine own, and be with thee at all times; for ravished with her love thou shalt be greatly increased.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Be not intimate with a strange woman, neither fold thyself in the arms of a woman not thine own.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For the ways of a man are before the eyes of God, and he looks on all his paths.",
+      "highlights": [
+        {
+          "phrase": "For the ways of a man are before the eyes of God, and he looks on all his paths.",
+          "type": "lxx_bridge",
+          "preview": "EVERY SECRET PATH NAKED BEFORE GOD’S EYES (`vv. 21–23` ← `JOB 31:4; PSALM 139:1–4; JOHN 8:34; HEBREWS 4:13; 2 PETER 2:19`)! → Temptation whispers its oldest lie: *“Nobody sees!”* **`Proverbs 5:21`** switches on Heaven’s floodlight: **`“The ways of a man are directly BEFORE THE EYES OF GOD!”`** — echoed directly in **`Hebrews 4:13`** (*“all things are naked and opened unto the eyes of Him with whom we have to do”*)! And **`v. 22`** warns that secret sin doesn’t need external handcuffs — **it weaves its own prison chains around the sinner’s soul (`John 8:34; 2 Pet 2:19`)** until **Christ snaps every cord (`John 8:36`)!**",
+          "hebrew": "כִּי נֹכַח עֵינֵי יְהוָה דַּרְכֵי־אִישׁ וְכָל־מַעְגְּלֹתָיו מְפַלֵּס [Prov 5:21] (“For a man’s ways are before the eyes of YHWH, and He ponders/watches all his paths”)",
+          "lxx_greek": "ἐνώπιον γάρ εἰσιν τῶν τοῦ θεοῦ ὀφθαλμῶν ὁδοὶ ἀνδρός, εἰς δὲ πάσας τὰς τροχιὰς αὐτοῦ σκοπεύει (“For the ways of a man are before the eyes of God, and He watches over all his paths”)",
+          "nt_key": "John 8:34–36; Hebrews 4:13; 2 Peter 2:19",
+          "note": "**The Ultimate Cure (`v. 21`):** Living consciously in the loving presence of God (`Coram Deo`) kills hidden compromise at the root!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "prov5_bitter_honey_faithful_spring"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "Iniquities ensnare a man, and every one is bound in the chains of his own sins.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Iniquities ensnare a man, and every one is bound in the chains of his own sins.",
+          "greek": "παρανομίαι ἄνδρα ἀγρεύουσιν, σειραῖς δὲ τῶν ἑαυτοῦ ἁμαρτιῶν ἕκαστος σφίγγεται",
+          "tag": "Sin’s Self-Woven Slavery (`John 8:34; 2 Pet 2:19`)",
+          "tip": "Every indulged sin adds another strand to a rope that eventually binds its own maker (`John 8:34`: *“whosoever committeth sin is the servant of sin”*) — ONLY the Son sets free indeed (`John 8:36`)!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "Such a man dies with the uninstructed; and he is cast forth from the abundance of his own substance, and has perished through folly.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Proverbs 5 (`23 vv`)** cleanly verse-for-verse — watch the **razor-sharp contrast inside Wisdom literature**: forbidden **`honey` (`μέλι`, `v. 3`)** turning to **`gall and a two-edged sword` (`v. 4`)** vs. covenant **`honeycomb` (`Song 4:11`)** bringing lifelong joy with the wife of your youth (`v. 18`)!",
+  "exhibits": [
+    {
+      "id": "prov5_bitter_honey_faithful_spring",
+      "type": "table",
+      "title": "Proverbs 5 — Forbidden Honey, Faithful Covenant Spring & God’s All-Seeing Eyes",
+      "subtitle": "Guarding marriage and purity by seeing sin’s bitter end and celebrating God’s pure gift.",
+      "verses": [
+        3,
+        8,
+        18,
+        21,
+        22
+      ],
+      "columns": [
+        "Proverbs 5 Warning / Gift",
+        "Wisdom Principle",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Sweet Lips → Bitter Wormwood (vv. 3–6)",
+          "Judge temptation by its *afterwards*, not its brief first taste",
+          "**`Heb 11:25`**; `Jas 1:14–15`"
+        ],
+        [
+          "Stay Far From the Door (vv. 8–14)",
+          "Refuse to flirt with edges — flee early like Joseph",
+          "**`1 Cor 6:18; 2 Tim 2:22`**"
+        ],
+        [
+          "Rejoice With Wife of Your Youth (vv. 15–19)",
+          "Pure, lifelong marital delight is God’s own antidote to lust",
+          "`Mal 2:14–15`; `Eph 5:25`; **`Heb 13:4`**"
+        ],
+        [
+          "Before God’s Eyes & Sin’s Chains (vv. 21–23)",
+          "No hidden roads; sin traps its own maker until Christ frees",
+          "**`Heb 4:13`**; **`John 8:34–36`**; `2 Pet 2:19`"
+        ]
+      ]
+    }
+  ]
+}

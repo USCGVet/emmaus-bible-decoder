@@ -1,0 +1,304 @@
+{
+  "book": "Proverbs",
+  "chapter": 24,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Rescuing the Condemned, Rendering According to Works (`Rom 2:6`), Rising Seven Times & Fearing God and King (`1 Pet 2:17`) — **Building a House by Wisdom (`v. 3` → `Matt 7:24`)**, **Duty to Rescue Those Led to Death & God Rendering to Every Man According to His Works (`vv. 11–12` — Quoted in `Rom 2:6; 2 Tim 4:14; Rev 22:12`!)**, **The Righteous Falling Seven Times Yet Rising Again (`v. 16` ← `Ps 37:24; Mic 7:8; 2 Cor 4:8–9`)**, **Refusing to Gloat Over a Fallen Enemy (`v. 17` ← `Exod 23:4; Matt 5:44`)**, and **“Fear God and the King!” (`v. 21` → `1 Pet 2:17`)**!",
+  "anchors": [
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[My] son, envy not bad men, nor desire to be with them.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For their heart meditates falsehoods, and their lips speak mischiefs.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "A house is built by wisdom, and is set up by understanding.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "A house is built by wisdom, and is set up by understanding.",
+          "greek": "μετὰ σοφίας οἰκοδομεῖται οἶκος καὶ μετὰ συνέσεως ἀνορθοῦται",
+          "tag": "Wise Builder on the Rock (`Matt 7:24–25; 1 Cor 3:10`)",
+          "tip": "Echoes Lady Wisdom’s house (`Prov 9:1`) and Jesus’s wise man building his house upon the rock (`Matt 7:24`)!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "By discretion the chambers are filled with all precious and excellent wealth.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "A wise man is better than a strong man; and a man who has prudence than a large estate.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "War is carried on with generalship, and aid is supplied to the heart of a counsellor.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Wisdom and good understanding are in the gates of the wise: the wise turn not aside from the mouth of the Lord,",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "but deliberate in council. Death befalls uninstructed [men].",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "The fool also dies in sins; and uncleanness [attaches] to a pestilent man.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "He shall be defiled in the evil day, and in the day of affliction, until he be utterly consumed.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Deliver them that are led away to death, and redeem them that are appointed to be slain; spare not [thy help].",
+      "highlights": [
+        {
+          "phrase": "Deliver them that are led away to death, and redeem them that are appointed to be slain; spare not [thy help].",
+          "type": "typology_clock",
+          "preview": "MORAL DUTY TO RESCUE THE INNOCENT — PLUS `v. 12` QUOTED VERBATIM IN `ROMANS 2:6` & `REV 22:12`! (`vv. 11–12` ← `PSALM 62:12; MATTHEW 16:27; ROMANS 2:6; 2 TIMOTHY 4:14; REVELATION 22:12`)! → One of the most courageous bystander-accountability passages in all of Scripture! You cannot shrug **`“I did not know!”` (`v. 12`)** while innocent blood is marched to slaughter (from unborn life to persecuted neighbors — cf. `Lev 20:4–5` & `Esth 4:14`)! And look right into **`v. 12`**: **`“who renders to every man according to his works”` (`ὃς ἀποδίδωσιν ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ`)** — **quoted word-for-word by Paul (`Rom 2:6; 2 Tim 4:14`) and by the Risen Jesus Himself (`Matt 16:27; Rev 22:12`)**!",
+          "hebrew": "הַצֵּל לְקֻחִים לַמָּוֶת וּמָטִים לַהֶרֶג אִם־תַּחְשׂוֹךְ [Prov 24:11] (“Rescue those being taken away to death, and hold back those stumbling to the slaughter”)",
+          "lxx_greek": "ῥῦσαι ἀγομένους εἰς θάνατον καὶ ἐκπρίου κτεινομένους, μὴ φείσῃ (“Deliver those being led away to death, and ransom/redeem those being slain — do not hold back!”)",
+          "nt_key": "Matthew 16:27; Romans 2:6; 2 Timothy 4:14; Revelation 22:12",
+          "note": "**LXX `ἐκπρίου` (*Buy Out / Ransom*):** Literally *“pay the ransom price to buy them out from slaughter”* — mirroring Christ’s own rescue mission (`Mark 10:45; Gal 3:13`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov24_rescue_seven_enemy_king"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "But if thou shouldest say, I know not this man; know that the Lord knows the hearts of all; and he that formed breath for all, he knows all things, who renders to every man according to his works.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "who renders to every man according to his works.",
+          "greek": "ὃς ἀποδίδωσιν ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ",
+          "tag": "Verbatim Quote in `Rom 2:6`, `2 Tim 4:14` & `Rev 22:12`!",
+          "tip": "Exact Greek clause quoted by Paul (`Rom 2:6`) and the returning Jesus (`Rev 22:12`) — zero hiding behind *“I didn’t know”*!"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "[My] son, eat honey, for the honeycomb is good, that thy throat may be sweetened.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Thus shalt thou perceive wisdom in thy soul: for if thou find it, thine end shall be good, and hope shall not fail thee.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Bring not an ungodly man into the dwelling of the righteous: neither be deceived by the feeding of the belly.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For a righteous man will fall seven times, and rise [again]: but the ungodly shall be without strength in troubles.",
+      "highlights": [
+        {
+          "phrase": "For a righteous man will fall seven times, and rise [again]: but the ungodly shall be without strength in troubles.",
+          "type": "typology_clock",
+          "preview": "FALLING SEVEN TIMES YET RISING AGAIN — UNQUENCHABLE COVENANT RESILIENCE (`v. 16` ← `PSALM 37:24; MICAH 7:8; 2 CORINTHIANS 4:8–9`)! → The Bible never pretends righteous believers live immune from blows, setbacks, or calamity (`Job 1–2; Ps 34:19`). The decisive difference between the righteous and the wicked is NOT never getting knocked down — it is **getting back up by God’s sustaining hand!** Echoing **`Micah 7:8`** (*“Rejoice not against me, O mine enemy: when I fall, I shall arise”*) and **`2 Corinthians 4:9`** (*“cast down, but not destroyed”*), resurrection power belongs to those who trust the Lord!",
+          "hebrew": "כִּי שֶׁבַע יִפּוֹל צַדִּיק וָקָם וּרְשָׁעִים יִכָּשְׁלוּ בְרָעָה [Prov 24:16] (“For seven times a righteous man falls and rises again, but the wicked stumble in calamity”)",
+          "lxx_greek": "ἑπτάκις γὰρ πεσεῖται ὁ δίκαιος καὶ ἀναστήσεται, οἱ δὲ ἀσεβεῖς ἀσθενήσουσιν ἐν κακοῖς (“For seven times the righteous shall fall and shall rise up again, but the ungodly shall grow weak in evils”)",
+          "nt_key": "2 Corinthians 4:8–9; Philippians 1:6; Jude 24",
+          "note": "**LXX `ἀναστήσεται`:** Exact New Testament verb of **RESURRECTION** — every rising from trial rehearses the ultimate rising from the grave!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov24_rescue_seven_enemy_king"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "If thine enemy should fall, rejoice not over him, neither be elated at his overthrow.",
+      "highlights": [
+        {
+          "phrase": "If thine enemy should fall, rejoice not over him, neither be elated at his overthrow.",
+          "type": "typology_clock",
+          "preview": "REFUSING TO GLOAT OVER A FALLEN ENEMY — OT MERCY ETHIC & THE JOSEPH CHARTER (`vv. 17–18` ← `EXODUS 23:4–5; OBADIAH 1:12; JOB 31:29; MATTHEW 5:44; ROMANS 12:19–20`)! → Long before the Sermon on the Mount, Old Testament Wisdom strictly outlawed gloating (`Schadenfreude`) when an enemy crashes! Compare **`Obadiah 1:12`** — where Edom’s defining crime was gloating over Judah’s fall — and **`Exodus 23:4`** (helping an enemy’s stray ox). Even in righteous justice, believers pray for repentance rather than delighting in another human’s ruin (`Ezek 33:11; Matt 5:44`)!",
+          "hebrew": "בִּנְפֹל אֹיִבְךָ אַל־תִּשְׂמָח וּבִכָּשְׁלוֹ אַל־יָגֵל לִבֶּךָ [Prov 24:17] (“When your enemy falls do not rejoice, and when he stumbles let not your heart be glad”)",
+          "lxx_greek": "ἐὰν πέσῃ ὁ ἐχθρός σου, μὴ ἐπιχαρῇς αὐτῷ, ἐν δὲ τῷ ὑποσκελίσματι αὐτοῦ μὴ ἐπαίρου (“If your enemy falls, do not gloat over him, and at his tripping do not be lifted up”)",
+          "nt_key": "Matthew 5:44; Romans 12:19–20; 1 Corinthians 13:6",
+          "note": "**Anti-Edom Heart (`Obad 1:12`):** Gloating over another’s calamity turns God’s displeasure straight onto the gloater (`v. 18`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov24_rescue_seven_enemy_king"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "For the Lord will see [it], and it will not please him, and he will turn away his wrath from him.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Rejoice not in evil-doers, neither be envious of sinners.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For the evil man shall have no posterity: and the light of the wicked shall be put out.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "[My] son, fear God and the king; and do not disobey either of them.",
+      "highlights": [
+        {
+          "phrase": "[My] son, fear God and the king; and do not disobey either of them.",
+          "type": "lxx_bridge",
+          "preview": "“FEAR GOD AND THE KING” — DIRECTLY ECHOED IN `1 PETER 2:17` & `ROMANS 13:1–7`! (`vv. 21–22` ← `MATTHEW 22:21; ROMANS 13:1–7; 1 PETER 2:13–17`)! → Notice the **exact order** Solomon sets down — **GOD FIRST, then the king!** Peter distills this exact verse for Christians living under Nero in **`1 Peter 2:17`**: **`“Fear God. Honour the king”`** (honoring lawful civic order wherever it does not contradict God, while ALWAYS reserving ultimate obedience for God alone whenever kings defy heaven, `Acts 5:29`)!",
+          "hebrew": "יְרָא־אֶת־יְהוָה בְּנִי וָמֶלֶךְ עִם־שׁוֹנִים אַל־תִּתְעָרָב [Prov 24:21] (“Fear YHWH, my son, and the king; do not meddle with those given to change/rebellion”)",
+          "lxx_greek": "φοβοῦ τὸν θεόν, υἱέ, καὶ βασιλέα, καὶ μηθετέρῳ αὐτῶν ἀπειθήσῃς (“Fear God, son, and the king, and disobey neither of them”)",
+          "nt_key": "Matthew 22:21; Acts 5:29; Romans 13:1–7; 1 Peter 2:17",
+          "note": "**Civic Peace Without Tyranny:** Compare `v. 24` right below (`“He that says of the ungodly, He is righteous, shall be cursed by peoples”`) — Proverbs honors lawful authority while demanding righteous courts!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "prov24_rescue_seven_enemy_king"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "For they will suddenly punish the ungodly, and who can know the vengeance [inflicted] by both?",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And this thing I say to you that are wise [for you] to learn: It is not good to have respect of persons in judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "He that says of the ungodly, He is righteous, shall be cursed by peoples, and hateful among the nations.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "But they that reprove [him] shall appear more excellent, and blessing shall come upon them;",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "and [men] will kiss lips that answer well.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Prepare thy works for [thy] going forth, and prepare thyself for the field; and come after me, and thou shalt rebuild thine house.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Be not a false witness against thy [fellow] citizen, neither exaggerate with thy lips.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Say not, As he has treated me, so will I treat him, and I will avenge myself on him for that wherein he has injured me.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Say not, As he has treated me, so will I treat him,",
+          "greek": "μὴ εἴπῃς Ὃν τρόπον ἐχρήσατό μοι χρήσομαι αὐτῷ",
+          "tag": "OT Rejection of Personal Revenge (`Rom 12:17, 19`)",
+          "tip": "Outlaws vindictive tit-for-tat payback centuries before `Romans 12:17` (*“Recompense to no man evil for evil”*)!"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "text": "A foolish man is like a farm, and a senseless man is like a vineyard.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "If thou let him alone, he will altogether remain barren and covered with weeds; and he becomes destitute, and his stone walls are broken down.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "Afterwards I reflected, I looked that I might receive instruction.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "[The sluggard says], I slumber a little, and I sleep a little, and for a little while I fold my arms across [my] breast.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "But if thou do this, thy poverty will come speedily; and thy want like a swift courier.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "In **Brenton’s Old Greek Septuagint**, `PRO 24` spans `62 verses` because the ancient Greek translators grouped **Agur (`MT 30:15–33` = `LXX 24:35–53`)** and **King Lemuel (`MT 31:1–9` = `LXX 24:54–62`)** directly after `Proverbs 24:34`! To keep English Bible chapters aligned cleanly for cross-study, this file displays **`LXX PRO 24:1–34` (= `MT Proverbs 24:1–34`)**, while `LXX 24:35–53` is mapped directly into **`Proverbs 30`** and `LXX 24:54–62` is united with `31:10–31` in **`Proverbs 31`**!",
+  "exhibits": [
+    {
+      "id": "prov24_rescue_seven_enemy_king",
+      "type": "table",
+      "title": "Proverbs 24 — Rescuing the Doomed, Rising Seven Times & Fearing God First",
+      "subtitle": "LXX `PRO 24:1–34` aligned cleanly to MT 24 (with `24:35–62` mapped into Proverbs 30 & 31).",
+      "verses": [
+        3,
+        11,
+        12,
+        16,
+        17,
+        21,
+        29
+      ],
+      "columns": [
+        "Proverbs 24 Pillar",
+        "MT / LXX Witness",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Rescue Those Led to Death (vv. 11–12)",
+          "LXX `ἐκπρίου` (*ransom*); `v. 12` verbatim **`ἀποδίδωσιν ἑκάστῳ κατὰ τὰ ἔργα`**",
+          "`Matt 16:27`; **`Rom 2:6`**; `Rev 22:12`"
+        ],
+        [
+          "Fall Seven Times, Rise Again (v. 16)",
+          "LXX **`ἀναστήσεται`** (*resurrection rising!*, `Mic 7:8`)",
+          "**`2 Cor 4:8–9`**; `Jude 24`"
+        ],
+        [
+          "Do Not Gloat Over Fallen Enemy (v. 17)",
+          "Anti-Edom / Joseph Charter ethic (`Exod 23:4; Obad 1:12`)",
+          "`Matt 5:44`; `Rom 12:17–20`"
+        ],
+        [
+          "Fear God and the King (v. 21)",
+          "God first, lawful civic honor second (`Acts 5:29`)",
+          "**`1 Pet 2:17`**; `Rom 13:1–7`"
+        ]
+      ]
+    }
+  ]
+}

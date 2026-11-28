@@ -1,0 +1,265 @@
+{
+  "book": "Proverbs",
+  "chapter": 28,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Lion-Bold Righteousness, Obedience & Prayer, Confession Finding Mercy (`1 John 1:9`) & Never Trusting Your Own Heart — **Guilty Paranoia vs. Lion-Hearted Confidence (`v. 1` ← `Lev 26:36; Heb 10:19`)**, **Ignoring Torah Makes Prayer Abominable (`v. 9` ← `Ps 66:18; 1 John 3:22`)**, **Hiding Sin Fails While Confessing & Forsaking Finds Mercy (`v. 13` ← `Ps 32:3–5; 1 John 1:8–9`)**, and **Trusting Your Own Heart Is Folly (`v. 26` ← `Jer 17:9; Prov 3:5`)**!",
+  "anchors": [
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The ungodly [man] flees when no one pursues: but the righteous is confident as a lion.",
+      "highlights": [
+        {
+          "phrase": "The ungodly [man] flees when no one pursues: but the righteous is confident as a lion.",
+          "type": "typology_clock",
+          "preview": "PARANOID GUILT VS. LION-HEARTED CONFIDENCE (`v. 1` ← `LEVITICUS 26:36; ACTS 4:13, 29; HEBREWS 10:19; REVELATION 5:5`)! → A guilty conscience manufactures invisible pursuers out of every rustling leaf (`Lev 26:36`), whereas **a heart washed clean in Christ stands bold as a lion!** Look at the apostles in **`Acts 4:13, 29`** — fishermen who fled in terror at Gethsemane stood fearless before the Sanhedrin once reconciled by the risen **Lion of the Tribe of Judah (`Rev 5:5; Heb 10:19`)**!",
+          "hebrew": "נָסוּ וְאֵין־רֹדֵף רָשָׁע וְצַדִּיקִים כִּכְפִיר יִבְטָח [Prov 28:1] (“The wicked flee when no one pursues, but the righteous are as bold as a young lion”)",
+          "lxx_greek": "φεύγει ἀσεβὴς μηδενὸς διώκοντος, δίκαιος δὲ ὥσπερ λέων πέποιθεν (“An ungodly man flees when no one pursues, but a righteous man is confident like a lion”)",
+          "nt_key": "Acts 4:13, 29; Hebrews 10:19; 1 John 3:21",
+          "note": "**Clean Conscience Courage:** True boldness springs not from ego, but from having nothing left to hide before God.",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov28_lion_law_confess_heart"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "By reason of the sins of ungodly men quarrels arise; but a wise man will quell them.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "A bold man oppresses the poor by ungodly deeds. As an impetuous and unprofitable rain,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "so they that forsake the law praise ungodliness; but they that love the law fortify themselves with a wall.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "they that forsake the law praise ungodliness; but they that love the law fortify themselves with a wall.",
+          "greek": "οὕτως οἱ ἐγκαταλείποντες τὸν νόμον ἐγκωμιάζουσιν ἀσέβειαν, οἱ δὲ ἀγαπῶντες τὸν νόμον περιοικοδομοῦσιν ἑαυτοῖς τεῖχος",
+          "tag": "Culture-War Diagnosis (`Rom 1:32`!)",
+          "tip": "Abandoning God’s Law never produces neutrality — rebels actively **applaud/praise ungodliness** (exact climax of **`Romans 1:32`**, *“have pleasure in them that do them”*)!"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Evil men will not understand judgment: but they that seek the Lord will understand everything.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "A poor man walking in truth is better than a rich liar.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "A wise son keeps the law: but he that keeps up debauchery dishonours his father.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "He that increases his wealth by usuries and [unjust] gains, gathers it for him that pities the poor.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He that turns away his ear from hearing the law, even he has made his prayer abominable.",
+      "highlights": [
+        {
+          "phrase": "He that turns away his ear from hearing the law, even he has made his prayer abominable.",
+          "type": "lxx_bridge",
+          "preview": "REFUSING GOD’S WORD MAKES PRAYER ABOMINABLE (`v. 9` ← `PSALM 66:18; ISAIAH 1:15; ZECHARIAH 7:11–13; 1 JOHN 3:22`)! → Prayer is a two-way covenant relationship, never a magic vending machine! To plug your ears against what God has already spoken in Scripture (`Torah / νόμος`) and then demand that God open His ears to your requests is spiritual insult — branded **`βδελυκτή` (*abominable*)**! Compare **`Psalm 66:18`** (*“If I regard iniquity in my heart, the Lord will not hear me”*) and **`1 John 3:22`**.",
+          "hebrew": "מֵסִיר אָזְנוֹ מִשְּׁמֹעַ תּוֹרָה גַּם־תְּפִלָּתוֹ תּוֹעֵבָה [Prov 28:9] (“He who turns away his ear from hearing Torah — even his prayer is an abomination”)",
+          "lxx_greek": "ὁ ἐκκλίνων τὸ οὖς αὐτοῦ τοῦ μὴ εἰσακοῦσαι νόμου, καὶ αὐτὸς τὴν προσευχὴν αὐτοῦ ἐβδέλυξεν (“He who turns away his ear from hearing the law, even he has made his prayer abominable”)",
+          "nt_key": "John 9:31; 1 Peter 3:7; 1 John 3:22",
+          "note": "**Hearing Before Asking:** Listening humbly to God’s Word is the surest fuel for answered prayer.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "prov28_lion_law_confess_heart"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "He that causes upright men to err in an evil way, himself shall fall into destruction: transgressors also shall pass by prosperity, but shall not enter into it.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "A rich man is wise in his own conceit; but an intelligent poor man will condemn him.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "By reason of the help of righteous men great glory arises: but in the places of the ungodly men are caught.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "He that covers his own ungodliness shall not prosper: but he that blames [himself] shall be loved.",
+      "highlights": [
+        {
+          "phrase": "He that covers his own ungodliness shall not prosper: but he that blames [himself] shall be loved.",
+          "type": "typology_clock",
+          "preview": "THE GOSPEL LAW OF CONFESSION — `PSALM 32:3–5` & `1 JOHN 1:8–9`! (`v. 13` ← `PSALM 32:3–5; 51:1–4; LUKE 18:13–14; 1 JOHN 1:8–9`)! → Cover-ups always rot from the inside out — from Adam’s fig leaves (`Gen 3:7`) to David’s silent agonizing bones (`Ps 32:3–4`). **Hebrew MT** delivers the golden Gospel promise: **`“whoso confesseth and forsaketh them shall obtain mercy (`yerucham`)”`** — and **LXX** adds an equally warm embrace: **`“he who honestly reproves himself shall be LOVED (`ἀγαπηθήσεται`)!”`** Notice BOTH verbs in MT (`confess AND forsake` — never cheap excuses, yet total welcome at the Cross, **`1 John 1:9`**)!",
+          "hebrew": "מְכַסֶּה פְשָׁעָיו לֹא יַצְלִיחַ וּמוֹדֶה וְעֹזֵב יְרֻחָם [Prov 28:13] (“He who covers his transgressions will not prosper, but he who confesses and forsakes them will receive mercy”)",
+          "lxx_greek": "ὁ ἐπικαλύπτων ἀσέβειαν ἑαυτοῦ οὐκ εὐοδωθήσεται, ὁ δὲ ἐξηγούμενος ἐλέγχους ἀγαπηθήσεται (“He who covers his own ungodliness shall not prosper, but he who declares reproofs against himself shall be loved”)",
+          "nt_key": "Luke 18:13–14; James 5:16; 1 John 1:8–9",
+          "note": "**End of Cover-Ups:** When we expose our own sin in repentance, God covers it with Christ’s blood; when we hide it, God exposes it in judgment!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov28_lion_law_confess_heart"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Blessed is the man who religiously fears always: but the hard of heart shall fall into mischiefs.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Blessed is the man who religiously fears always: but the hard of heart shall fall into mischiefs.",
+          "greek": "μακάριος ἀνὴρ ὃς καταπτήσσει πάντα δι᾽ εὐλάβειαν, ὁ δὲ σκληρὸς τὴν καρδίαν ἐμπεσεῖται κακοῖς",
+          "tag": "Tender Reverence vs. Hardened Heart (`Heb 3:15`)",
+          "tip": "LXX uses **`εὐλάβεια` (*godly reverence*)** — exact word describing Christ’s Gethsemane prayer in **`Hebrews 5:7`**!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "A hungry lion and a thirsty wolf [is he], who, being poor, rules over a poor nation.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "A king in need of revenues is a great oppressor: but he that hates injustice shall live a long time.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "He that becomes surety for a man charged with murder shall be an exile, and not in safety.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "He that walks justly is assisted: but he that walks in crooked ways shall be entangled [therein].",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "He that tills his own land shall be satisfied with bread: but he that follows idleness shall have plenty of poverty.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "A man worthy of credit shall be much blessed: but the wicked shall not be unpunished.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "He that reverences not the persons of the just is not good: such a one will sell a man for a morsel of bread.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "An envious man makes haste to be rich, and knows not that the merciful man will have the mastery over him.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "He that reproves a man's ways shall have more favour than he that flatters with the tongue.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "He that casts off father or mother, and thinks he sins not; the same is partaker with an ungodly man.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "An unbelieving man judges rashly: but he that trusts in the Lord will act carefully.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "He that trusts to a bold heart, such an one is a fool: but he that walks in wisdom shall be safe.",
+      "highlights": [
+        {
+          "phrase": "He that trusts to a bold heart, such an one is a fool: but he that walks in wisdom shall be safe.",
+          "type": "typology_clock",
+          "preview": "“FOLLOW YOUR HEART” DEMOLISHED — `JEREMIAH 17:9` & `PROVERBS 3:5` (`v. 26` ← `PROVERBS 3:5; JEREMIAH 17:9; MARK 7:21–23`)! → Modern culture’s #1 commandment (*“Just trust your heart!”*) is diagnosed bluntly by Solomon as **pure folly**! Why? Because **`“the heart is deceitful above all things, and desperately wicked”` (`Jer 17:9`)**, and out of the fallen human heart stream every evil thought (`Mark 7:21–23`). True safety comes ONLY from distrusting our self-willed impulses and walking in God’s revealed Wisdom (**Christ**, `1 Cor 1:30`)!",
+          "hebrew": "בּוֹטֵחַ בְּלִבּוֹ הוּא כְסִיל וְהוֹלֵךְ בְּחָכְמָה הוּא יִמָּלֵט [Prov 28:26] (“He who trusts in his own heart is a fool, but he who walks in wisdom will be delivered”)",
+          "lxx_greek": "ὃς πέποιθεν θραδείᾳ καρδίᾳ, ὁ τοιοῦτος ἄφρων· ὃς δὲ πορεύεται σοφίᾳ, σωθήσεται (“He who trusts in a bold/rash heart — such a one is a fool; but he who walks in wisdom shall be saved”)",
+          "nt_key": "Mark 7:21–23; 1 Corinthians 1:30; 2 Corinthians 10:5",
+          "note": "**LXX `σωθήσεται`:** Literally *“shall be saved/rescued”* — walking in God’s Word rather than private feelings saves the soul!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov28_lion_law_confess_heart"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "He that gives to the poor shall not be in want: but he that turns away his eye [from him] shall be in great distress.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "In the places of ungodly [men] the righteous mourn: but in their destruction the righteous shall be multiplied.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Proverbs 28 (`28 vv`)** — notice how **`v. 4`** renders keeping Torah as **`“fortifying themselves with a wall”`** (`περιοικοδομοῦσιν ἑαυτοῖς τεῖχος`), and **`v. 13`** turns confessing and forsaking sin into **`“he that blames/reproves himself shall be loved!”`**",
+  "exhibits": [
+    {
+      "id": "prov28_lion_law_confess_heart",
+      "type": "table",
+      "title": "Proverbs 28 — Lion-Bold Faith, Prayer & Torah, Confession Mercy & Heart Discernment",
+      "subtitle": "Clean conscience boldness and Gospel repentance rooted deep in Solomon’s proverbs.",
+      "verses": [
+        1,
+        4,
+        9,
+        13,
+        14,
+        26
+      ],
+      "columns": [
+        "Proverbs 28 Pillar",
+        "MT / LXX Witness",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Bold as a Lion (v. 1)",
+          "Guilty paranoia (`Lev 26:36`) vs. clean conscience boldness",
+          "`Acts 4:13, 29`; **`Heb 10:19`**; `Rev 5:5`"
+        ],
+        [
+          "Refusing Law Ruins Prayer (v. 9)",
+          "Rebellious prayer branded `to'evah / βδελυκτή` (`Ps 66:18`)",
+          "`John 9:31`; `1 John 3:22`"
+        ],
+        [
+          "Confess & Forsake → Mercy (v. 13)",
+          "MT *mercy* (`yerucham`); LXX *shall be loved* (`ἀγαπηθήσεται`)",
+          "`Luke 18:13–14`; **`1 John 1:8–9`**"
+        ],
+        [
+          "Trusting Own Heart = Folly (v. 26)",
+          "Refutes *“follow your heart”* (`Jer 17:9; Prov 3:5`)",
+          "`Mark 7:21–23`; `1 Cor 1:30`"
+        ]
+      ]
+    }
+  ]
+}

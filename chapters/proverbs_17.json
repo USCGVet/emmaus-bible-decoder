@@ -1,0 +1,279 @@
+{
+  "book": "Proverbs",
+  "chapter": 17,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Refining Furnace, True Friendship & Building a High Gate Seeks Destruction (`v. 19` — Personal Note & MT⇄LXX Witness!) — **Wise Servant Ruling Over Foolish Masters (`v. 2` ← User Stewardship Chain `Acts 20:32; 2 Tim 2:12`)**, **Refining Pot for Silver & YHWH Testing Hearts (`v. 3` → `Zech 13:9; Mal 3:3; 1 Pet 1:7`)**, **A Friend for Every Season & Brothers Born for Adversity (`v. 17` → `John 15:13–15`)**, **Personal Note on MT `17:19` “He That Exalts His Gate Seeks Destruction” — Prideful Wall-Building vs. Humble Security (`v. 19` ← `Gen 11:4; Obad 1:3–4`)**, and **A Joyful Heart as Medicine (`v. 22` → `Phil 4:4`)**!",
+  "anchors": [
+    "personal_note",
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Better is a morsel with pleasure in peace, than a house [full] of many good things and unjust sacrifices, with strife.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "A wise servant shall have rule over foolish masters, and shall divide portions among brethren.",
+      "highlights": [
+        {
+          "phrase": "A wise servant shall have rule over foolish masters, and shall divide portions among brethren.",
+          "type": "typology_clock",
+          "preview": "FAITHFUL STEWARDSHIP EARNING INHERITANCE — LINKED TO YOUR `ACTS 20:32` & `2 TIM 2:12` STUDY CHAIN! (`v. 2` ← `GENESIS 39:4; MATTHEW 25:21; ACTS 20:32; 2 TIMOTHY 2:12`)! → Just as **Joseph** rose from Hebrew slave to govern Potiphar’s house and Pharaoh’s kingdom (`Gen 39–41`), Solomon declares that character and competence outweigh bare birthright! Notice the balanced contrast with **`Prov 19:10`**: Proverbs opposes *arrogant, foolish* servants seizing thrones by envy, yet celebrates a **`wise, faithful servant` (`οἰκέτης νοήμων`)** entrusted with stewardship and inheritance alongside the sons — foreshadowing faithful Gentile and Jewish believers sharing Christ’s inheritance (`Acts 20:32; Rom 8:17; 2 Tim 2:12`)!",
+          "hebrew": "עֶבֶד־מַשְׂכִּיל יִמְשֹׁל בְּבֵן מֵבִישׁ וּבְתוֹךְ אַחִים יַחֲלֹק נַחֲלָה [Prov 17:2] (“A wise servant will rule over a shameful son, and will share an inheritance among brothers”)",
+          "lxx_greek": "οἰκέτης νοήμων κρατήσει δεσποτῶν ἀφρόνων, ἐν δὲ ἀδελφοῖς διελεῖται μέρη (“An intelligent servant shall rule over foolish masters, and among brothers shall divide portions”)",
+          "nt_key": "Matthew 25:21; Acts 20:32; Romans 8:17; 2 Timothy 2:12",
+          "note": "**Joseph Pattern:** Wisdom and integrity turn captivity into royal stewardship (`Gen 41:39–44`).",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov17_furnace_friend_highgate"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "As silver and gold are tried in a furnace, so are choice hearts with the Lord.",
+      "highlights": [
+        {
+          "phrase": "As silver and gold are tried in a furnace, so are choice hearts with the Lord.",
+          "type": "typology_clock",
+          "preview": "THE REFINER’S FURNACE — `ZECH 13:9`, `MAL 3:3` & `1 PETER 1:7`! (`v. 3` ← `PSALM 66:10; ZECHARIAH 13:9; MALACHI 3:3; 1 PETER 1:7; REVELATION 3:18`)! → Gold and silver never lose value in the crucible — they lose only dross! Solomon’s metallurgy image flows straight into **`Zechariah 13:9`**, **`Malachi 3:3`** (Messiah sitting as a refiner of silver), and **`1 Peter 1:7`** (*“the trial of your faith, being much more precious than of gold that perisheth, though it be tried with fire”*) — confirming that trials test and purify God’s **`choice hearts` (`ἐκλεκταὶ καρδίαι`)** rather than destroying them!",
+          "hebrew": "מַצְרֵף לַכֶּסֶף וְכוּר לַזָּהָב וּבֹחֵן לִבּוֹת יְהוָה [Prov 17:3] (“The refining pot is for silver and the furnace for gold, and YHWH tests hearts”)",
+          "lxx_greek": "ὥσπερ δοκιμάζεται ἐν καμίνῳ ἄργυρος καὶ χρυσός, οὕτως ἐκλεκταὶ καρδίαι παρὰ κυρίῳ (“As silver and gold are tested in a furnace, so are choice hearts with the Lord”)",
+          "nt_key": "1 Peter 1:7; 1 Thessalonians 2:4; Revelation 3:18",
+          "note": "**Metallurgy of Faith:** The Refiner watches the furnace closely until He sees His own reflection in the purified metal.",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov17_furnace_friend_highgate"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "A bad man hearkens to the tongue of transgressors: but a righteous man attends not to false lips.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "He that laughs at the poor provokes him that made him; and he that rejoices at the destruction of another shall not be held guiltless: but he that has compassion shall find mercy.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Children's children are the crown of old men; and their fathers are the glory of children.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Faithful lips will not suit a fool; nor lying lips a just man.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Instruction is to them that use it a gracious reward: and whithersoever it may turn, it shall prosper.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He that conceals injuries seeks love; but he that hates to hide [them] separates friends and kindred.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "A threat breaks down the heart of a wise man; but a fool, though scourged, understands not.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Every bad man stirs up strifes: but the Lord will send out against him an unmerciful messenger.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Care may befall a man of understanding; but fools will meditate evils.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Whoso rewards evil for good, evil shall not be removed from his house.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Rightful rule gives power to words; but sedition and strife precede poverty.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "He that pronounces the unjust just, and the just unjust, is unclean and abominable with God.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "He that pronounces the unjust just, and the just unjust, is unclean and abominable with God.",
+          "greek": "ὃς δίκαιον κρίνει τὸν ἄδικον, ἄδικον δὲ τὸν δίκαιον, ἀκάθαρτος καὶ βδελυκτὸς παρὰ θεῷ",
+          "tag": "The Gospel Dilemma Solved ONLY at Calvary (`Rom 3:26; 4:5`)!",
+          "tip": "How can God remain righteous while **`“justifying the ungodly”` (`Rom 4:5`)** without violating `Prov 17:15`? ONLY because Christ bore the full penalty so God stays **`“just, and the justifier”` (`Rom 3:26`)**!"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Why has the fool wealth? for a senseless man will not be able to purchase wisdom.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Have thou a friend for every time, and let brethren be useful in distress; for on this account are they born.",
+      "highlights": [
+        {
+          "phrase": "Have thou a friend for every time, and let brethren be useful in distress; for on this account are they born.",
+          "type": "typology_clock",
+          "preview": "A BROTHER BORN FOR ADVERSITY — JONATHAN, DAVID & CHRIST THE STEADFAST FRIEND (`v. 17` ← `1 SAMUEL 18:1–4; JOHN 15:13–15; HEBREWS 2:11`)! → Fair-weather flatterers vanish the hour trouble strikes (`Prov 19:4, 7`), whereas true covenant friendship is forged precisely for dark nights (`εἰς ἀνάγκας`, *for times of distress*)! Jesus crowns this proverb in the Upper Room — **`“Greater love hath no man than this, that a man lay down his life for his friends... I have called you friends”` (`John 15:13–15`)** — and becomes our elder **`Brother`** born into our flesh to deliver us in our deepest distress (`Heb 2:11–18`)!",
+          "hebrew": "בְּכָל־עֵת אֹהֵב הָרֵעַ וְאָח לְצָרָה יִוָּלֵד [Prov 17:17] (“A friend loves at all times, and a brother is born for adversity”)",
+          "lxx_greek": "εἰς πάντα καιρὸν φίλος ὑπαρχέτω σοι, ἀδελφοὶ δὲ ἐν ἀνάγκαις χρήσιμοι ἔστωσαν· τούτου γὰρ χάριν γεννῶνται (“Let a friend be yours for every season, and let brothers be helpful in distresses; for on this account they are born”)",
+          "nt_key": "John 15:13–15; Hebrews 2:11, 17–18",
+          "note": "**Covenant Loyalty:** True brotherhood is measured not at banquets, but when storms hit.",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov17_furnace_friend_highgate"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "A foolish man applauds and rejoices over himself, [as he] also that becomes surety would make himself responsible for his own friends.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "A lover of sin rejoices in strifes;",
+      "highlights": [
+        {
+          "phrase": "A lover of sin rejoices in strifes;",
+          "type": "personal_note",
+          "preview": "BUILDING A HIGH GATE SEEKS DESTRUCTION — PERSONAL NOTE + MT⇄LXX WITNESS ON ARROGANT WALL-BUILDING! (`v. 19` — PERSONAL NOTE! ← `GENESIS 11:4; OBADIAH 1:3–4; PROVERBS 18:11; MATTHEW 23:12`)! → **Your personal study note zeroes straight in on Hebrew MT `17:19`’s piercing second clause:** **`“Building a high gate seeks destruction. Build the wall... is bad.”`** Notice first the **MT⇄LXX difference**: Brenton’s Greek shortens `v. 19` to *“A lover of sin rejoices in strifes;”* — omitting the exact Hebrew phrase **`מַגְבִּיהַּ פִּתְחוֹ מְבַקֶּשׁ־שָׁבֶר` (`magbiah pitcho mevaqqesh-shaver` = *“he who makes his doorway/gate high seeks shattering/destruction”*)**! Why does building an ostentatiously towering gate invite collapse? Both **physically and spiritually**: in the ancient Near East, flashy high gates advertised arrogant wealth and invited raiders (whereas modest low gates protected households), AND spiritually, towering self-made monuments and prideful walls (`Babel` in `Gen 11:4`; Edom’s eagle-nest fortresses in `Obad 1:3–4`; the rich man’s imagined *“high wall”* in `Prov 18:11`) provoke God’s humbling judgment (`Prov 16:18; 18:12`) — contrasting with the **humble Narrow Gate (`Matt 7:14`)** and **God Himself as a Wall of Fire (`Zech 2:5`)**!",
+          "hebrew": "אֹהֵב פֶּשַׁע אֹהֵב מַצָּה מַגְבִּיהַּ פִּתְחוֹ מְבַקֶּשׁ־שָׁבֶר [Prov 17:19] (“He who loves transgression loves strife; he who makes his gate high seeks destruction”)",
+          "lxx_greek": "φιλαμαρτήμων χαίρει μάχαις (“A lover of sin rejoices in strifes [LXX omits MT clause on exalting the gate]”)",
+          "nt_key": "Matthew 7:13–14; 23:12; Luke 12:18–20; James 4:6",
+          "note": "**Personal Note Honored (`v. 19`):** Comparing MT alongside Brenton LXX preserves the exact `high gate / wall` pride warning — true security rests never in boasting towers or boastful walls, but in the Name of the Lord (`Prov 18:10`)!",
+          "confidence": "locked",
+          "anchor": "personal_note",
+          "exhibit_id": "prov17_furnace_friend_highgate"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "and the hard-hearted man comes not in for good. A man of a changeful tongue will fall into mischiefs;",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "and the heart of a fool is grief to its possessor. A father rejoices not over an uninstructed son; but a wise son gladdens his mother.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "A glad heart promotes health; but the bones of a sorrowful man dry up.",
+      "highlights": [
+        {
+          "phrase": "A glad heart promotes health; but the bones of a sorrowful man dry up.",
+          "type": "lxx_bridge",
+          "preview": "JOYFUL HEART AS MEDICINE — PSYCHOSOMATIC WISDOM (`v. 22` ← `NEHEMIAH 8:10; PROVERBS 16:24; PHILIPPIANS 4:4–7`)! → Three thousand years before modern stress physiology, Solomon diagnosed the link between chronic despair (*“drying up the bones”*) and covenant joy (*“good medicine”*, MT `gehah` / LXX `εὐεκτεῖν`, *sound vigor*) — echoing Nehemiah’s battle cry **`“the joy of YHWH is your strength!”` (`Neh 8:10; Phil 4:4`)**!",
+          "hebrew": "לֵב שָׂמֵחַ יֵיטִב גֵּהָה וְרוּחַ נְכֵאָה תְּיַבֶּשׁ־גָּרֶם [Prov 17:22] (“A joyful heart makes good medicine, but a crushed spirit dries up the bones”)",
+          "lxx_greek": "καρδία εὐφραινομένη εὐεκτεῖν ποιεῖ, ἀνδρὸς δὲ λυπηροῦ ξηραίνεται τὰ ὀστᾶ (“A rejoicing heart causes sound health, but the bones of a sorrowful man dry up”)",
+          "nt_key": "Philippians 4:4–7; 1 Thessalonians 5:16",
+          "note": "**Soul-Body Unity:** Gratitude and joy in Christ are active medicine against bitterness and despair.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "prov17_furnace_friend_highgate"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "The ways of a man who unjustly receives gifts in [his] bosom do not prosper; and an ungodly man perverts the ways of righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "The countenance of a wise man is sensible; but the eyes of a fool [go] to the ends of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "A foolish son [is a cause of] anger to his father, and grief to her that bore him.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "[It is] not right to punish a righteous man, nor [is it] holy to plot against righteous princes.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "He that forbears to utter a hard word is discreet, and a patient man is wise.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Wisdom shall be imputed to a fool who asks after wisdom: and he who holds his peace shall seem to be sensible.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and he who holds his peace shall seem to be sensible.",
+          "greek": "ἐνεὸν δέ τις ἑαυτὸν ποιήσας δόξει φρόνιμος εἶναι",
+          "tag": "Classic Maxim of Restrained Speech (`Jas 1:19`)",
+          "tip": "Even a fool earns a reputation for wisdom the moment he keeps his mouth shut — listening first before answering (`Prov 18:13; Jas 1:19`)!"
+        }
+      ]
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Proverbs 17 (`28 vv`)** — spotlighting an important **MT⇄LXX compression at `v. 19`**: Brenton shortens `v. 19` to *“A lover of sin rejoices in strifes;”* (omitting Hebrew MT’s second half **`“he that exalteth his gate seeketh destruction”`**, directly anchored in the personal study note below!), while preserving the classic faithful-servant (`v. 2`), furnace (`v. 3`), and steadfast-friend (`v. 17`) maxims.",
+  "exhibits": [
+    {
+      "id": "prov17_furnace_friend_highgate",
+      "type": "table",
+      "title": "Proverbs 17 — Refining Furnace, Gospel Justice Paradox & High-Gate Pride (`v. 19`)",
+      "subtitle": "Personal study note on MT high-gate warning + core Messianic and stewardship threads.",
+      "verses": [
+        2,
+        3,
+        15,
+        17,
+        19,
+        22
+      ],
+      "columns": [
+        "Proverbs 17 Witness",
+        "MT / LXX / Study Note Key",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Wise Servant Sharing Inheritance (v. 2)",
+          "Joseph pattern; linked to user’s `Acts 20:32 / 2 Tim 2:12` chain",
+          "`Matt 25:21`; `Acts 20:32`; `2 Tim 2:12`"
+        ],
+        [
+          "Furnace Refining Hearts (v. 3)",
+          "Silver/gold crucible (`Zech 13:9; Mal 3:3`)",
+          "**`1 Pet 1:7`**; `Rev 3:18`"
+        ],
+        [
+          "Justifying the Wicked Abomination (v. 15)",
+          "Sets up the courtroom tension resolved ONLY by the Cross!",
+          "**`Rom 3:26; 4:5`**"
+        ],
+        [
+          "**Exalting High Gate Seeks Ruin (v. 19)**",
+          "**Personal Note (`Build the wall... is bad`):** Preserved in Hebrew MT (omitted in LXX!) — prideful Babel-fortress warning",
+          "`Matt 7:14; 23:12`; `Luke 12:18–20`"
+        ]
+      ]
+    }
+  ]
+}

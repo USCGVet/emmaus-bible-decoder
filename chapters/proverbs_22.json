@@ -1,0 +1,270 @@
+{
+  "book": "Proverbs",
+  "chapter": 22,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "A Good Name, Equal Dignity Before the Creator, the Hidden LXX “Cheerful Giver” (`2 Cor 9:7`!) & Ancient Landmarks — **A Fair Name Above Silver & Gold (`v. 1` ← `Eccl 7:1; 1 Tim 3:7`)**, **Rich & Poor Equally Made by YHWH (`v. 2` → `Jas 2:1–6`)**, **Pity on the Poor + SMOKING-GUN LXX `22:8a` (*“God Blesses a Cheerful Giver”* — Direct Source of `2 Cor 9:7`!) (`v. 9`)**, and **Never Removing the Ancient Landmarks (`v. 28` ← `Deut 19:14; 27:17; Jude 3`)**!",
+  "anchors": [
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A fair name is better than much wealth, and good favour is above silver and gold.",
+      "highlights": [
+        {
+          "phrase": "A fair name is better than much wealth, and good favour is above silver and gold.",
+          "type": "lxx_bridge",
+          "preview": "INTEGRITY ABOVE SILVER AND GOLD — `ECCL 7:1` & `1 TIMOTHY 3:7` (`v. 1` ← `ECCLESIASTES 7:1; 1 TIMOTHY 3:7; 3 JOHN 12`)! → Wealth can vanish overnight (`Prov 23:5`), whereas an unblemished **`good name` (`shem / ὄνομα καλόν`)** earned through lifelong truthfulness outlasts every earthly treasury — echoed in **`Eccl 7:1`** and Paul’s requirement that church overseers have **`“a good report of them which are without”` (`1 Tim 3:7`)**!",
+          "hebrew": "נִבְחָר שֵׁם מֵעֹשֶׁר רָב מִכֶּסֶף וּמִזָּהָב חֵן טוֹב [Prov 22:1] (“A good name is to be chosen rather than great riches, and loving favor rather than silver and gold”)",
+          "lxx_greek": "αἱρετώτερον ὄνομα καλὸν ἢ πλοῦτος πολύς, ὑπὲρ δὲ ἀργύριον καὶ χρυσίον χάρις ἀγαθή (“A fair name is more to be chosen than much wealth, and above silver and gold is good grace/favor”)",
+          "nt_key": "1 Timothy 3:7; 3 John 12; Revelation 2:17",
+          "note": "**MT `v. 6` Companion:** Remember Hebrew MT `22:6` (omitted in Brenton LXX): *“Train up a child in the way he should go: and when he is old, he will not depart from it”* (`Eph 6:4; 2 Tim 3:15`)!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "prov22_name_cheerful_landmarks"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "The rich and the poor meet together; but the Lord made them both.",
+      "highlights": [
+        {
+          "phrase": "The rich and the poor meet together; but the Lord made them both.",
+          "type": "typology_clock",
+          "preview": "EQUAL IMAGE-BEARING DIGNITY BEFORE THE CREATOR — REFUTING BOTH SNOBBERY & CLASS WARFARE (`v. 2` ← `GENESIS 1:27; JOB 31:15; PROVERBS 29:13; JAMES 2:1–6; GALATIANS 3:28`)! → Scripture rejects BOTH arrogant elitism that despises the poor AND bitter class hatred that dehumanizes the productive — because **both stand side by side under ONE Maker (`עֹשֵׂה כֻלָּם יְהוָה`)**! James pulls this exact equality straight into the Church assembly (`Jas 2:1–9`): never show partiality toward a gold ring while shaming a poor brother!",
+          "hebrew": "עָשִׁיר וָרָשׁ נִפְגָּשׁוּ עֹשֵׂה כֻלָּם יְהוָה [Prov 22:2] (“Rich and poor meet together; YHWH is the Maker of them all”)",
+          "lxx_greek": "πλούσιος καὶ πτωχὸς συνήντησαν ἀλλήλοις, ἀμφοτέρους δὲ ὁ κύριος ἐποίησεν (“Rich and poor have met each other, and the Lord made both of them”)",
+          "nt_key": "Galatians 3:28; James 1:9–10; 2:1–6",
+          "note": "**Level Ground at the Cross:** Every human being carries equal worth as God’s image-bearer (`Gen 1:27`).",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov22_name_cheerful_landmarks"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "An intelligent man seeing a bad man severely punished is himself instructed, but fools pass by and are punished.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "The fear of the Lord is the offspring of wisdom, and wealth, and glory, and life.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Thistles and snares are in perverse ways; but he that keeps his soul will refrain from them.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The rich will rule over the poor, and servants will lend to their own masters.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The rich will rule over the poor,",
+          "greek": "πλούσιοι πτωχῶν ἄρξουσιν",
+          "tag": "MT Classic: “The Borrower Is Servant to the Lender!”",
+          "tip": "Hebrew MT reads **`“and the borrower is slave to the lender”`** — timeless financial liberty wisdom harmonized with **`Rom 13:8`** (*“Owe no man any thing, but to love one another”*)!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "He that sows wickedness shall reap troubles; and shall fully receive the punishment of his deeds.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He that has pity on the poor shall himself be maintained; for he has given of his own bread to the poor.",
+      "highlights": [
+        {
+          "phrase": "He that has pity on the poor shall himself be maintained; for he has given of his own bread to the poor.",
+          "type": "lxx_bridge",
+          "preview": "SHARING ONE’S OWN BREAD + SMOKING-GUN LXX `22:8a` (“GOD LOVETH A CHEERFUL GIVER” IN `2 COR 9:7`!) (`vv. 8–9` ← `2 CORINTHIANS 9:7; LUKE 6:38; ACTS 20:35`)! → Look right between **`v. 8` and `v. 9`**: major Septuagint codices (*Vaticanus* and *Alexandrinus*) preserve an extraordinary extra couplet **`LXX Proverbs 22:8a`** — **`ἄνδρα ἱλαρὸν καὶ δότην εὐλογεῖ ὁ θεός` (*“God blesses a CHEERFUL and generous man”*)** — which **Paul quotes directly in `2 Corinthians 9:7` (`ἱλαρὸν γὰρ δότην ἀγαπᾷ ὁ θεός` = *“for God loveth a cheerful giver”*)**! Notice how **`v. 9`** then reinforces genuine Christian charity: **`“he has given of HIS OWN bread”`** (voluntary generosity from one’s own table, never seizing a neighbor’s goods!).",
+          "hebrew": "טוֹב־עַיִן הוּא יְבֹרָךְ כִּי־נָתַן מִלַּחְמוֹ לַדָּל [Prov 22:9] (“He who has a bountiful/good eye will be blessed, for he gives of his bread to the poor”)",
+          "lxx_greek": "ἄνδρα ἱλαρὸν καὶ δότην εὐλογεῖ ὁ θεός [LXX 22:8a] · ὁ ἐλεῶν πτωχὸν αὐτὸς διατραφήσεται, τῶν γὰρ ἑαυτοῦ ἄρτων ἔδωκεν τῷ πτωχῷ (“God blesses a cheerful and generous man; he who pities a poor man shall himself be nourished, for he gave of his own bread to the poor”)",
+          "nt_key": "2 Corinthians 9:7; Luke 6:38; Matthew 6:22–23",
+          "note": "**Smoking-Gun `2 Cor 9:7` Link:** The phrase **`ἱλαρὸν δότην` (*cheerful giver*)** appears nowhere in the Hebrew MT — ONLY in **Septuagint `Proverbs 22:8a`**!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "prov22_name_cheerful_landmarks"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Cast out a pestilent person from the council, and strife shall go out with him; for when he sits in the council he dishonours all.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "The Lord loves holy hearts, and all blameless persons are acceptable with him: a king rules with his lips.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "But the eyes of the Lord preserve discretion; but the transgressor despises [wise] words.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The sluggard makes excuses, and says, [There is] a lion in the ways, and murderers in the streets.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "The mouth of a transgressor is a deep pit; and he that is hated of the Lord shall fall into it.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Folly is attached to the heart of a child, but the rod and instruction are [then] far from him.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "He that oppresses the poor, increases his own substance, yet gives to the rich so as to make it less.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Incline thine ear to the words of wise men: hear also my word, and apply thine heart,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "that thou mayest know that they are good: and if thou lay them to heart, they shall also gladden thee on thy lips.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "That thy hope may be in the Lord, and he may make thy way known to thee.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And do thou too repeatedly record them for thyself on the table of thine heart, for counsel and knowledge.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And do thou too repeatedly record them for thyself on the table of thine heart,",
+          "greek": "καὶ σὺ δὲ ἀπόγραψαι αὐτὰ σεαυτῷ τρισσῶς ἐπὶ τὸ πλάτος τῆς καρδίας σου",
+          "tag": "MT `Shalishim` = “Thirty Sayings” (`Prov 22:17–24:22`!)",
+          "tip": "Hebrew `shalishim` (*thirty* — LXX *threefold/repeatedly*) marks the famous 30-saying collection (`22:17–24:22`), mirroring ancient Egyptian wisdom (`Amenemope`) redeemed under the fear of YHWH!"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "I therefore teach thee truth, and knowledge good to hear; that thou mayest answer words of truth to them that question thee.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Do no violence to the poor, for he is needy: neither dishonour the helpless [man] in the gates.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For the Lord will plead his cause, and thou shalt deliver thy soul in safety.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Be not companion to a furious man; neither lodge with a passionate man:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "lest thou learn of his ways, and get snares to thy soul.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Become not surety from respect of a man's person.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For if those have not whence to give compensation, they will take the bed [that is] under thee.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Remove not the old landmarks, which thy fathers placed.",
+      "highlights": [
+        {
+          "phrase": "Remove not the old landmarks, which thy fathers placed.",
+          "type": "typology_clock",
+          "preview": "DO NOT MOVE THE ANCIENT LANDMARKS — PROPERTY RIGHTS & UNCHANGEABLE BIBLICAL FOUNDATIONS (`v. 28` ← `DEUTERONOMY 19:14; 27:17; PROVERBS 23:10; JEREMIAH 6:16; JUDE 3`)! → Directly echoing Torah’s curse on land-theft (`Deut 19:14; 27:17`), moving boundary stones stole a family’s God-given inheritance (`Prov 23:10–11` warns that YHWH Himself is the orphan’s `Go'el` Redeemer!). Spiritually, it stands alongside **`Jeremiah 6:16`** (*“ask for the old paths”*) and **`Jude 3`** (*“contend for the faith once delivered unto the saints”*): guard the apostolic boundaries Scripture set down!",
+          "hebrew": "אַל־תַּסֵּג גְּבוּל עוֹלָם אֲשֶׁר עָשׂוּ אֲבוֹתֶיךָ [Prov 22:28] (“Do not move the ancient boundary stone which your fathers set”)",
+          "lxx_greek": "μὴ μέταιρε ὅρια αἰώνια ἃ ἔθεντο οἱ πατέρες σου (“Do not shift eternal boundaries which your fathers set”)",
+          "nt_key": "Jeremiah 6:16; 1 Timothy 6:20; Jude 3",
+          "note": "**LXX `ὅρια αἰώνια`:** Literally *“eternal boundaries”* — defending both honest private inheritance and timeless covenant truth.",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov22_name_cheerful_landmarks"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "It is fit that an observant man and [one] diligent in his business should attend on kings, and not attend on slothful men.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Proverbs 22 (`28 vv` — omitting MT `v. 6` *“Train up a child in the way he should go”*)** and launches the **“Words of the Wise”** section at `v. 17` (`22:17–24:22` — classic 30-saying wisdom collection!). **Major Septuagint Gem:** Between `v. 8` and `v. 9`, Codices *Vaticanus* and *Alexandrinus* preserve **`LXX 22:8a`** (*“God blesses a cheerful and generous man”*) — **Paul’s verbatim Old Testament source for `2 Corinthians 9:7` (*“God loveth a cheerful giver”*)**!",
+  "exhibits": [
+    {
+      "id": "prov22_name_cheerful_landmarks",
+      "type": "table",
+      "title": "Proverbs 22 — Good Name, LXX `22:8a` Cheerful Giver (`2 Cor 9:7`) & Eternal Landmarks",
+      "subtitle": "Where Paul’s “cheerful giver” actually comes from — plus property & doctrinal boundaries.",
+      "verses": [
+        1,
+        2,
+        7,
+        9,
+        20,
+        28
+      ],
+      "columns": [
+        "Proverbs 22 Pillar",
+        "MT / LXX Witness",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Good Name Above Gold (v. 1)",
+          "`Eccl 7:1` + MT `22:6` child training (`omitted in Brenton`)",
+          "`1 Tim 3:7`; `Eph 6:4`"
+        ],
+        [
+          "Rich & Poor Made by YHWH (v. 2)",
+          "Equal human dignity before ONE Creator (`Gen 1:27`)",
+          "`Gal 3:28`; **`Jas 2:1–6`**"
+        ],
+        [
+          "**Cheerful Giver (`LXX 22:8a`) & Pity (v. 9)**",
+          "**SMOKING-GUN LXX `22:8a`:** `ἱλαρὸν δότην` (*cheerful giver*) absent from MT!",
+          "**`2 Cor 9:7`**; `Luke 6:38`"
+        ],
+        [
+          "Ancient Landmarks (v. 28)",
+          "`Deut 19:14; 27:17` — LXX **`ὅρια αἰώνια`** (*eternal boundaries*)",
+          "`Jer 6:16`; **`Jude 3`**"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "book": "Proverbs",
+  "chapter": 10,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Proverbs of Solomon Begin — Love Covering All Sins (`v. 12` — Personal Note & MT⇄LXX Witness!) — **Righteousness Delivering From Death (`v. 2` ← `Tobit 4:10; 12:9; Luke 12:15–21`)**, **Love Covers All Sins — Royal Law & Enemy-Love Chain (`v. 12` — Personal Note: `Prov 10:12 ↔ Jas 2:8 ↔ Matt 5:44–45` + MT Quoted by `1 Pet 4:8` & `Jas 5:20` vs. LXX Paraphrase!)**, **Restraining Many Words (`v. 19` → `Matt 6:7; Jas 1:19; 3:2`)**, and **YHWH’s Unburdened Blessing Adding No Sorrow (`v. 22` ← `Gen 3:17; Matt 6:33`)**!",
+  "anchors": [
+    "personal_note",
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A wise son makes [his] father glad: but a foolish son is a grief to his mother.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Treasures shall not profit the lawless: but righteousness shall deliver from death.",
+      "highlights": [
+        {
+          "phrase": "Treasures shall not profit the lawless: but righteousness shall deliver from death.",
+          "type": "lxx_bridge",
+          "preview": "RIGHTEOUSNESS DELIVERS FROM DEATH — QUOTED IN SECOND TEMPLE `TOBIT` & ECHOED BY JESUS! (`v. 2` ← `TOBIT 4:10; 12:9; LUKE 12:15–21; ROMANS 5:17–21; 2 CORINTHIANS 5:21`)! → Because Hebrew **`צְדָקָה` (`tsedaqah` = *righteousness*)** came in Second Temple speech to embrace tangible mercy/almsgiving, **`Tobit 4:10 & 12:9`** quote this exact proverb verbatim (*“almsgiving/righteousness delivers from death”*)! Jesus unpacks line one in the **Parable of the Rich Fool (`Luke 12:15–21`)**, while the Gospel crowns line two: not self-boasting merit, but **Christ’s imputed righteousness rescues sinners out of death (`Rom 5:17–21; 2 Cor 5:21`)**!",
+          "hebrew": "לֹא־יוֹעִילוּ אוֹצְרוֹת רֶשַׁע וּצְדָקָה תַּצִּיל מִמָּוֶת [Prov 10:2] (“Treasures of wickedness do not profit, but righteousness delivers from death”)",
+          "lxx_greek": "οὐκ ὠφελήσουσιν θησαυροὶ ἀνόμους, δικαιοσύνη δὲ ῥύσεται ἐκ θανάτου (“Treasures shall not profit the lawless, but righteousness shall rescue out of death”)",
+          "nt_key": "Luke 12:15–21; Romans 5:17–21; 2 Corinthians 5:21",
+          "note": "**Second Temple Witness (`Tobit 4:10; 12:9`):** Shows how deeply Solomon’s proverbs shaped Jewish ethics between Malachi and Matthew.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "prov10_love_covers_sins_chain"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "The Lord will not famish a righteous soul: but he will overthrow the life of the ungodly.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Poverty brings a man low: but the hands of the vigorous make rich.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "A wise son is saved from heat: but a lawless son is blighted of the winds in harvest.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "The blessing of the Lord is upon the head of the just: but untimely grief shall cover the mouth of the ungodly.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The memory of the just is praised; but the name of the ungodly [man] is extinguished.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The memory of the just is praised;",
+          "greek": "μνήμη δικαίων μετ᾽ ἐγκωμίων",
+          "tag": "Root of “May His Memory Be for a Blessing” (`Zikhrono Livrakhah`)",
+          "tip": "Source of the classic Jewish memorial blessing — enduring covenant faithfulness outlives every wicked dynasty!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "A wise man in heart will receive commandments; but he that is unguarded in his lips shall be overthrown in his perverseness.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He that walks simply, walks confidently; but he that perverts his ways shall be known.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "He that winks with his eyes deceitfully, procures griefs for men; but he that reproves boldly is a peacemaker.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "[There is] a fountain of life in the hand of a righteous man; but destruction shall cover the mouth of the ungodly.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[There is] a fountain of life in the hand of a righteous man;",
+          "greek": "πηγὴ ζωῆς ἐν χειρὶ δικαίου",
+          "tag": "MT: “MOUTH of the Righteous” (`John 7:38` Living Water!)",
+          "tip": "Hebrew MT reads *“The **mouth** of the righteous is a fountain of life”* (LXX reads *“hand”*) — anticipating rivers of living water flowing from believers (`John 7:38`)!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Hatred stirs up strife; but affection covers all that do not love strife.",
+      "highlights": [
+        {
+          "phrase": "Hatred stirs up strife; but affection covers all that do not love strife.",
+          "type": "personal_note",
+          "preview": "LOVE COVERS ALL SINS — PERSONAL ROYAL-LAW CHAIN (`PROV 10:12 ↔ JAS 2:8 ↔ MATT 5:44–45`) & SMOKING-GUN MT⇄LXX DELTA (`1 PET 4:8; JAS 5:20`)! → **Your personal study note locks three great pillars of Scripture into one unbroken chain:** **`Proverbs 10:12`** (*“Hatred stirreth up strifes: but love covereth all sins”*) ↔ **`James 2:8`** (*“the royal law... Thou shalt love thy neighbour as thyself”* from `Lev 19:18`) ↔ **`Matthew 5:44–45`** (*“Love your enemies... that ye may be the children of your Father which is in heaven”*). **AND LOOK AT THE TEXTUAL TREASURE ON THIS VERSE:** Brenton’s Septuagint softens the line to **`“affection covers all that do not love strife”`**, whereas **Hebrew MT reads `וְעַל כָּל־פְּשָׁעִים תְּכַסֶּה אַהֲבָה` (*“over all transgressions/sins love covers”*)** — and **BOTH `1 Peter 4:8` (*“charity shall cover the multitude of sins”*) and `James 5:20` quote the HEBREW MT tradition directly!** Love never calls evil good; rather, refusing hatred’s itch to broadcast and weaponize wounds, love covers sins with reconciling grace — mirroring Christ’s atoning blood (`Ps 32:1; Rom 4:7`)!",
+          "hebrew": "שִׂנְאָה תְּעֹרֵר מְדָנִים וְעַל כָּל־פְּשָׁעִים תְּכַסֶּה אַהֲבָה [Prov 10:12] (“Hatred stirs up strifes, but upon all transgressions/sins love covers”)",
+          "lxx_greek": "μῖσος ἐγείρει νεῖκος, πάντας δὲ τοὺς μὴ φιλονεικοῦντας καλύπτει φιλία (“Hatred arouses strife, but affection covers all who are not contentious”)",
+          "nt_key": "Leviticus 19:18; Matthew 5:44–45; James 2:8; 5:20; 1 Peter 4:8",
+          "note": "**Balanced Textual Witness:** Whereas `1 Peter 4:18` quotes **LXX `Proverbs 11:31`** word-for-word, right here in **`1 Peter 4:8`** the exact same Apostle follows **Hebrew MT `Proverbs 10:12`** — proving the Apostles knew and drew freely from BOTH the Hebrew and Greek Bible!",
+          "confidence": "locked",
+          "anchor": "personal_note",
+          "exhibit_id": "prov10_love_covers_sins_chain"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "He that brings forth wisdom from his lips smites the fool with a rod.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "The wise will hide discretion; but the mouth of the hasty draws near to ruin.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "The wealth of rich men is a strong city; but poverty is the ruin of the ungodly.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "The works of the righteous produce life; but the fruits of the ungodly [produce] sins.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Instruction keeps the right ways of life; but instruction unchastened goes astray.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Righteous lips cover enmity; but they that utter railings are most foolish.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "By a multitude of words thou shalt not escape sin; but if thou refrain thy lips thou wilt be prudent.",
+      "highlights": [
+        {
+          "phrase": "By a multitude of words thou shalt not escape sin; but if thou refrain thy lips thou wilt be prudent.",
+          "type": "lxx_bridge",
+          "preview": "RESTRAINING MANY WORDS (`POLYLOGIA`) — `MATT 6:7`, `JAS 1:19; 3:2` & CHRIST’S AUDIT OF SPEECH! (`v. 19` ← `ECCLESIASTES 5:2; MATTHEW 6:7; 12:36; JAMES 1:19, 26; 3:2`)! → Look at the exact Greek LXX noun **`πολυλογία` (`polylogia` = *much-speaking*)**: Jesus uses that exact rare word in **`Matthew 6:7`** to rebuke pagan babbling in prayer! Anchoring **`Eccl 5:2`** and **`James 1:19; 3:2`** (*“swift to hear, slow to speak... If any man offend not in word, the same is a perfect man”*), Solomon warns that unchecked talk multiplies transgression — for every idle word enters heaven’s audit (`Matt 12:36`).",
+          "hebrew": "בְּרֹב דְּבָרִים לֹא יֶחְדַּל־פָּשַׁע וְחֹשֵׂךְ שְׂפָתָיו מַשְׂכִּיל [Prov 10:19] (“In a multitude of words transgression does not cease, but he who restrains his lips is prudent”)",
+          "lxx_greek": "ἐκ πολυλογίας οὐκ ἐκφεύξῃ ἁμαρτίαν, φειδόμενος δὲ χειλέων νοήμων ἔσῃ (“Out of much-speaking you shall not escape sin, but sparing your lips you shall be prudent”)",
+          "nt_key": "Matthew 6:7; 12:36; James 1:19; 3:2",
+          "note": "**Guarded Tongue:** True wisdom speaks cleanly, truthfully, and sparingly — knowing words carry life or death (`Prov 18:21`).",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "prov10_love_covers_sins_chain"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "The tongue of the just is tried silver; but the heart of the ungodly shall fail.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "The lips of the righteous know sublime [truths]: but the foolish die in want.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "The blessing of the Lord is upon the head of the righteous; it enriches [him], and grief of heart shall not be added to [it].",
+      "highlights": [
+        {
+          "phrase": "The blessing of the Lord is upon the head of the righteous; it enriches [him], and grief of heart shall not be added to [it].",
+          "type": "typology_clock",
+          "preview": "YHWH’S UNBURDENED BLESSING — REVERSING ADAM’S TOILFUL SORROW (`ETSEV`)! (`v. 22` ← `GENESIS 3:17; PSALM 127:2; MATTHEW 6:33; 1 TIMOTHY 6:6`)! → Hebrew **`עֶצֶב` (`etsev` = *painful toil / anxious sorrow*)** echoes Adam’s curse over the thorny soil in **`Genesis 3:17`** and **`Psalm 127:2`** (*“bread of sorrows”*). Stolen or greedy gain always smuggles secret misery inside the house, whereas **God’s covenant blessing brings quiet peace alongside provision** — anticipating **`Matthew 6:33`** and **`1 Timothy 6:6`** (*“godliness with contentment is great gain”*)!",
+          "hebrew": "בִּרְכַּת יְהוָה הִיא תַעֲשִׁיר וְלֹא־יוֹסִף עֶצֶב עִמָּהּ [Prov 10:22] (“The blessing of YHWH — it makes rich, and He adds no painful toil/sorrow with it”)",
+          "lxx_greek": "εὐλογία κυρίου ἐπὶ κεφαλὴν δικαίου· αὕτη πλουτίζει, καὶ οὐ μὴ προστεθῇ αὐτῇ λύπη ἐν καρδίᾳ (“The blessing of the Lord is upon the head of the righteous; this enriches, and grief of heart shall by no means be added to it”)",
+          "nt_key": "Matthew 6:33; 1 Timothy 6:6–8",
+          "note": "**Edenic Reversal:** God’s blessing lifts the anxious curse of restless striving — giving rest alongside fruitful work.",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "prov10_love_covers_sins_chain"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "A fool does mischief in sport; but wisdom brings forth prudence for a man.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "The ungodly is engulphed in destruction; but the desire of the righteous is acceptable.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "When the storm passes by, the ungodly vanishes away; but the righteous turns aside and escapes for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "As a sour grape is hurtful to the teeth, and smoke to the eyes, so iniquity hurts those that practise it.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "The fear of the Lord adds [length] of days: but the years of the ungodly shall be shortened.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Joy rests long with the righteous: but the hope of the ungodly shall perish.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "The fear of the Lord is a strong hold of the saints: but ruin [comes] to them that work wickedness.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "The righteous shall never fail: but the ungodly shall not dwell in the earth.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The righteous shall never fail: but the ungodly shall not dwell in the earth.",
+          "greek": "δίκαιος τὸν αἰῶνα οὐκ ἐνδώσει, ἀσεβεῖς δὲ οὐκ οἰκήσουσιν γῆν",
+          "tag": "Direct Wisdom Root of `Matt 5:5` (“Inherit the Earth”)",
+          "tip": "Parallels **`Psalm 37:11`** and Jesus’s Beatitude **`“Blessed are the meek: for they shall inherit the earth”` (`Matt 5:5`)**!"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "The mouth of the righteous drops wisdom: but the tongue of the unjust shall perish.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "The lips of just men drop grace: but the mouth of the ungodly is perverse.",
+      "highlights": []
+    }
+  ],
+  "lxx_structural_note": "Brenton LXX tracks **Proverbs 10 (`32 vv`)** — launching Solomon’s main antithetic proverb collection (`chs. 10–22`). Look closely at **`v. 12`**, one of the clearest cases where **NT Apostles (`1 Pet 4:8; Jas 5:20`) follow the Hebrew MT (`“love covers all sins”`) rather than the Old Greek LXX paraphrase (`“affection covers all who do not love strife”`)**!",
+  "exhibits": [
+    {
+      "id": "prov10_love_covers_sins_chain",
+      "type": "table",
+      "title": "Proverbs 10 — Love Covering All Sins (`v. 12`), Guarded Speech & Sorrow-Free Blessing",
+      "subtitle": "Personal Royal-Law study chain + rare case where NT Apostles quote Hebrew MT over LXX.",
+      "verses": [
+        2,
+        11,
+        12,
+        19,
+        22,
+        30
+      ],
+      "columns": [
+        "Proverbs 10 Maxim",
+        "MT / LXX / Study Note Witness",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "Righteousness Delivers From Death (v. 2)",
+          "Quoted verbatim in **`Tobit 4:10; 12:9`**",
+          "`Luke 12:15–21`; `Rom 5:17–21`; `2 Cor 5:21`"
+        ],
+        [
+          "**Love Covers All Sins (v. 12)**",
+          "**Personal Note (`Prov 10:12 ↔ Jas 2:8 ↔ Matt 5:44–45`)** + **MT (`all sins`) quoted in `1 Pet 4:8; Jas 5:20`** vs. LXX paraphrase!",
+          "**`Matt 5:44–45`; `Jas 2:8; 5:20`; `1 Pet 4:8`**"
+        ],
+        [
+          "Multitude of Words (v. 19)",
+          "Exact LXX noun **`πολυλογία`** used by Jesus in `Matt 6:7`",
+          "`Matt 6:7; 12:36`; `Jas 1:19; 3:2`"
+        ],
+        [
+          "YHWH’s Blessing Without Sorrow (v. 22)",
+          "Hebrew `etsev` reverses Adam’s anxious toil (`Gen 3:17`)",
+          "`Matt 6:33`; `1 Tim 6:6`"
+        ]
+      ]
+    }
+  ]
+}
