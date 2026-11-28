@@ -451,6 +451,9 @@ body.has-trail {
   top: calc(100% + 8px);
   right: 0;
   width: min(296px, calc(100vw - 24px));
+  max-height: calc(100dvh - 76px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
@@ -1267,7 +1270,7 @@ body.has-trail {
   position: fixed;
   z-index: 120;
   width: min(360px, calc(100vw - 24px));
-  max-height: min(340px, calc(100dvh - 84px));
+  max-height: min(300px, 44dvh);
   display: flex;
   flex-direction: column;
   background: var(--bg-elevated);
@@ -1616,19 +1619,28 @@ body.has-trail {
 .micro-tooltip {
   position: fixed;
   z-index: 120;
-  max-width: min(350px, calc(100vw - 24px));
-  max-height: min(230px, 38dvh);
+  width: min(350px, calc(100vw - 24px));
+  max-height: min(205px, 34dvh);
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
-  padding: 10px 13px;
+  padding: 10px 13px 9px;
   border-radius: var(--radius-md);
   background: var(--bg-tooltip);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 3px solid var(--accent-gold);
   color: #f1ece2;
   box-shadow: var(--shadow-float);
   pointer-events: none;
   opacity: 0;
   transform: translateY(6px);
-  transition: opacity 0.16s ease, transform 0.16s var(--ease-out);
+  transition: opacity 0.14s ease, transform 0.14s var(--ease-out);
 }
+
+.micro-tooltip.type-lxx_bridge { border-color: rgba(229, 185, 92, 0.36); border-left-color: var(--accent-gold); }
+.micro-tooltip.type-legal_covenant { border-color: rgba(98, 160, 255, 0.36); border-left-color: var(--accent-blue); }
+.micro-tooltip.type-second_temple { border-color: rgba(190, 140, 255, 0.36); border-left-color: var(--accent-purple); }
+.micro-tooltip.type-typology_clock { border-color: rgba(68, 212, 157, 0.36); border-left-color: var(--accent-emerald); }
 
 .micro-tooltip.visible {
   opacity: 1;
@@ -1636,6 +1648,7 @@ body.has-trail {
 }
 
 .tooltip-meta {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1655,13 +1668,85 @@ body.has-trail {
 }
 
 .tooltip-body {
-  font-size: calc(12.5px * min(var(--text-scale), 1.2));
-  line-height: 1.48;
+  flex: 1 1 auto;
+  min-height: 0;
+  font-size: calc(12.5px * min(var(--text-scale), 1.15));
+  line-height: 1.45;
   color: #e6e0d4;
   display: -webkit-box;
-  -webkit-line-clamp: 5;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+.tooltip-hint {
+  flex-shrink: 0;
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: #b5afa2;
+}
+
+/* Color Filter Pills inside Side Panel All-Popups View */
+.popup-filter-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.popup-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-canvas);
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.popup-filter-pill:hover {
+  border-color: var(--border-subtle);
+  color: var(--ink-primary);
+}
+
+.popup-filter-pill.active {
+  background: var(--bg-elevated);
+  border-color: var(--border-gold);
+  color: var(--ink-primary);
+}
+
+.popup-panel-card {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-left: 3px solid var(--accent-gold);
+  cursor: pointer;
+  transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.popup-panel-card:hover {
+  background: var(--bg-elevated);
+}
+
+.popup-panel-card.type-lxx_bridge { border-left-color: var(--accent-gold); }
+.popup-panel-card.type-legal_covenant { border-left-color: var(--accent-blue); }
+.popup-panel-card.type-second_temple { border-left-color: var(--accent-purple); }
+.popup-panel-card.type-typology_clock { border-left-color: var(--accent-emerald); }
+
+.popup-panel-card.is-selected {
+  box-shadow: 0 0 0 1px var(--border-gold);
+  background: var(--bg-elevated);
 }
 
 /* Side Panel Sub-Switch & Green Word Notes Cards */
@@ -1791,13 +1876,6 @@ body.has-trail {
   margin-top: 16px;
   padding-top: 14px;
   border-top: 1px solid var(--border-hairline);
-}
-
-.tooltip-hint {
-  margin-top: 6px;
-  font-family: var(--font-mono);
-  font-size: 9.5px;
-  color: #9b9588;
 }
 
 /* ==========================================================================

@@ -975,7 +975,8 @@
     activeGlossId: null,
     pinnedGlossId: null,
     glossHideTimer: null,
-    decoderView: 'signals', // 'signals' | 'glosses'
+    decoderView: 'signals', // 'signals' | 'popups' | 'glosses'
+    popupColorFilter: 'all', // 'all' | 'lxx_bridge' | 'legal_covenant' | 'second_temple' | 'typology_clock' | 'gloss'
     focusedGlossId: null,
     theme: localStorage.getItem('emmaus_theme') || 'vigil',
     textScale: parseFloat(localStorage.getItem('emmaus_scale')) || 1.0
@@ -2020,6 +2021,15 @@
     applyChapterData(data);
   }
 
+  function normalizeHighlightType(rawType, tag = '') {
+    if (rawType && CATEGORY_META[rawType]) return rawType;
+    const t = `${rawType || ''} ${tag || ''}`.toLowerCase();
+    if (/second|enoch|wisdom|sirach|macc|qumran|targum|temple|josephus|intertest/.test(t)) return 'second_temple';
+    if (/clock|typol|prophe|messia|shadow|resurrect|day|feast|calendar|millen|third|temple/.test(t)) return 'typology_clock';
+    if (/covenant|legal|charter|graft|israel|law|justice|blood|personal|hebrews_9|politeia|mercy|faith|oath/.test(t)) return 'legal_covenant';
+    return 'lxx_bridge';
+  }
+
   function applyChapterData(data) {
     state.chapterData = data;
     state.activeFilter = 'all';
@@ -2030,6 +2040,7 @@
     let glossCounter = 0;
     (data.verses || []).forEach((v) => {
       (v.highlights || []).forEach((hl, idx) => {
+        hl.type = normalizeHighlightType(hl.type, hl.tag);
         flat.push({
           uid: `v${v.verse}_h${idx}`,
           verseNum: v.verse,
@@ -2051,6 +2062,7 @@
     state.flatSignals = flat;
     state.glossMap = glossMap;
     state.decoderView = 'signals';
+    state.popupColorFilter = 'all';
     state.focusedGlossId = null;
     hideGlossPopover(true);
     state.selectedUid = flat.length ? flat[0].uid : null;
@@ -2547,17 +2559,103 @@
 
   function renderDecoderSubbar() {
     const glossList = getOrderedGlossEntries();
-    if (!glossList.length) return '';
+    const totalPopups = state.flatSignals.length + glossList.length;
+    if (!totalPopups) return '';
     return `
       <div class="decoder-subbar" role="group" aria-label="Decoder view mode">
         <button type="button" class="decoder-sub-btn ${state.decoderView === 'signals' ? 'active' : ''}" data-decoder-view="signals">
-          <span>Signals (${state.flatSignals.length})</span>
+          <span>Active Card</span>
         </button>
-        <button type="button" class="decoder-sub-btn is-gloss-tab ${state.decoderView === 'glosses' ? 'active' : ''}" data-decoder-view="glosses">
-          <span class="gloss-sample" aria-hidden="true">1</span>
-          <span>Word Notes (${glossList.length})</span>
+        <button type="button" class="decoder-sub-btn ${state.decoderView === 'popups' ? 'active' : ''}" data-decoder-view="popups">
+          <span>All Popups (${totalPopups})</span>
         </button>
+        ${
+          glossList.length
+            ? `<button type="button" class="decoder-sub-btn is-gloss-tab ${state.decoderView === 'glosses' ? 'active' : ''}" data-decoder-view="glosses">
+                <span class="gloss-sample" aria-hidden="true">1</span>
+                <span>Words (${glossList.length})</span>
+              </button>`
+            : ''
+        }
       </div>
+    `;
+  }
+
+  function renderAllPopupsPanelView() {
+    const glossList = getOrderedGlossEntries();
+    const cf = state.popupColorFilter || 'all';
+
+    // Build combined verse-ordered list of ALL colored highlight popups + green Word Notes
+    const items = [];
+    state.flatSignals.forEach((sig) => {
+      items.push({ kind: 'signal', verseNum: sig.verseNum, type: sig.hl.type, sig });
+    });
+    glossList.forEach((entry) => {
+      items.push({ kind: 'gloss', verseNum: entry.verseNum, type: 'gloss', entry });
+    });
+    items.sort((a, b) => a.verseNum - b.verseNum || (a.kind === 'signal' ? -1 : 1));
+
+    const counts = {
+      all: items.length,
+      lxx_bridge: state.flatSignals.filter((s) => s.hl.type === 'lxx_bridge').length,
+      legal_covenant: state.flatSignals.filter((s) => s.hl.type === 'legal_covenant').length,
+      second_temple: state.flatSignals.filter((s) => s.hl.type === 'second_temple').length,
+      typology_clock: state.flatSignals.filter((s) => s.hl.type === 'typology_clock').length,
+      gloss: glossList.length
+    };
+
+    const filterBtns = [
+      { key: 'all', label: `All (${counts.all})`, dot: 'swatch-all' },
+      counts.lxx_bridge ? { key: 'lxx_bridge', label: `Gold (${counts.lxx_bridge})`, dot: 'swatch-lxx_bridge' } : null,
+      counts.legal_covenant ? { key: 'legal_covenant', label: `Blue (${counts.legal_covenant})`, dot: 'swatch-legal_covenant' } : null,
+      counts.second_temple ? { key: 'second_temple', label: `Purple (${counts.second_temple})`, dot: 'swatch-second_temple' } : null,
+      counts.typology_clock ? { key: 'typology_clock', label: `Green (${counts.typology_clock})`, dot: 'swatch-typology_clock' } : null,
+      counts.gloss ? { key: 'gloss', label: `¹ Words (${counts.gloss})`, dot: 'swatch-typology_clock' } : null
+    ]
+      .filter(Boolean)
+      .map(
+        (b) => `
+          <button type="button" class="popup-filter-pill ${cf === b.key ? 'active' : ''}" data-popup-color-filter="${b.key}">
+            <span class="swatch ${b.dot}" style="width:7px;height:7px;border-radius:50%;display:inline-block;"></span>
+            <span>${escapeHtml(b.label)}</span>
+          </button>
+        `
+      )
+      .join('');
+
+    const visible = cf === 'all' ? items : items.filter((it) => it.type === cf);
+
+    const cardsHtml = visible
+      .map((it) => {
+        if (it.kind === 'gloss') {
+          return renderGlossPanelCard(it.entry, { focused: state.focusedGlossId === it.entry.id });
+        }
+        const sig = it.sig;
+        const hl = sig.hl;
+        const cat = CATEGORY_META[hl.type] || CATEGORY_META.lxx_bridge;
+        const isSel = state.selectedUid === sig.uid;
+        const fullText = hl.preview || hl.note || '';
+        return `
+          <article class="popup-panel-card type-${escapeHtml(hl.type)} ${isSel ? 'is-selected' : ''}" data-select-signal="${escapeHtml(sig.uid)}">
+            <div class="gloss-panel-head">
+              <span class="type-badge type-${escapeHtml(hl.type)}" style="padding:2px 8px;font-size:9.5px;">
+                <span class="badge-glyph">${cat.glyph}</span>
+                <span>${escapeHtml(cat.label)}</span>
+              </span>
+              <span class="signal-verse-tag">v.${sig.verseNum} · Open Card →</span>
+            </div>
+            <h3 class="gloss-panel-phrase">“${escapeHtml(hl.phrase)}”</h3>
+            <p class="gloss-panel-body">${formatInlineMarkdown(fullText)}</p>
+          </article>
+        `;
+      })
+      .join('');
+
+    const d = state.chapterData;
+    return `
+      <div class="section-kicker" style="margin-bottom:8px;">All Hover Popups · ${escapeHtml(d.book)} ${d.chapter}</div>
+      <div class="popup-filter-bar" role="group" aria-label="Filter popups by color">${filterBtns}</div>
+      <div class="gloss-panel-list">${cardsHtml || '<p style="color:var(--ink-muted);font-size:13px;">No popups in this category.</p>'}</div>
     `;
   }
 
@@ -2594,6 +2692,11 @@
   function renderDecoderTab() {
     const glossList = getOrderedGlossEntries();
     const subbarHtml = renderDecoderSubbar();
+
+    if (state.decoderView === 'popups') {
+      dom.inspectorBody.innerHTML = `${subbarHtml}${renderAllPopupsPanelView()}`;
+      return;
+    }
 
     if (state.decoderView === 'glosses' && glossList.length) {
       const d = state.chapterData;
@@ -3548,7 +3651,7 @@
     }
   }
 
-  function showTooltip(targetEl, uid) {
+  function showTooltip(targetEl, uid, evt = null) {
     if (state.lensMode === 'veiled') return;
     const sig = getSignalByUid(uid);
     if (!sig) return;
@@ -3556,12 +3659,19 @@
     const cat = CATEGORY_META[sig.hl.type] || CATEGORY_META.lxx_bridge;
     const conf = CONFIDENCE_META[sig.hl.confidence || 'high'] || CONFIDENCE_META.high;
 
+    dom.tooltip.classList.remove('type-lxx_bridge', 'type-legal_covenant', 'type-second_temple', 'type-typology_clock');
+    dom.tooltip.classList.add(`type-${sig.hl.type}`);
+
     dom.tooltipType.innerHTML = `<span style="color:${cat.colorVar};">${cat.glyph}</span> <span style="color:${cat.colorVar};">${escapeHtml(cat.label)}</span>`;
     dom.tooltipConf.textContent = conf.label;
 
-    const rawBody = String(sig.hl.preview || sig.hl.note || '').trim();
+    const rawBody = String(sig.hl.preview || sig.hl.note || '')
+      .replace(/\*\*([^*]+)\*\*/g, '$1')
+      .replace(/`([^`]+)`/g, '$1')
+      .replace(/\s+/g, ' ')
+      .trim();
     const compactBody =
-      rawBody.length > 220 ? `${rawBody.slice(0, 217).replace(/\s+\S*$/, '')}…` : rawBody;
+      rawBody.length > 165 ? `${rawBody.slice(0, 162).replace(/\s+\S*$/, '')}…` : rawBody;
     dom.tooltipBody.textContent = compactBody;
 
     dom.tooltip.classList.add('visible');
@@ -3569,15 +3679,19 @@
 
     const rect = targetEl.getBoundingClientRect();
     const tipRect = dom.tooltip.getBoundingClientRect();
+    const minTop = Math.max(64, (document.querySelector('.topbar')?.offsetHeight || 58) + 8);
+    const maxTop = Math.max(minTop, window.innerHeight - tipRect.height - 12);
 
-    let left = rect.left + rect.width / 2 - tipRect.width / 2;
+    const anchorX = evt && typeof evt.clientX === 'number' ? evt.clientX : rect.left + rect.width / 2;
+    const anchorTopY = evt && typeof evt.clientY === 'number' ? evt.clientY - 14 : rect.top;
+    const anchorBotY = evt && typeof evt.clientY === 'number' ? evt.clientY + 18 : rect.bottom;
+
+    let left = anchorX - tipRect.width / 2;
     left = Math.max(12, Math.min(left, window.innerWidth - tipRect.width - 12));
 
-    let top = rect.top - tipRect.height - 10;
-    if (top < 64) top = rect.bottom + 10;
-    if (top + tipRect.height > window.innerHeight - 12) {
-      top = Math.max(64, window.innerHeight - tipRect.height - 12);
-    }
+    let top = anchorTopY - tipRect.height - 10;
+    if (top < minTop) top = anchorBotY + 10;
+    top = Math.max(minTop, Math.min(top, maxTop));
 
     dom.tooltip.style.left = `${left}px`;
     dom.tooltip.style.top = `${top}px`;
@@ -3965,7 +4079,7 @@
       }
       const hl = e.target.closest('.hl');
       if (hl && !hl.classList.contains('is-filtered-out') && !state.pinnedGlossId) {
-        showTooltip(hl, hl.dataset.uid);
+        showTooltip(hl, hl.dataset.uid, e);
       }
     });
 
@@ -4025,6 +4139,13 @@
         if (state.decoderView === 'signals') state.focusedGlossId = null;
         renderDecoderTab();
         dom.inspectorBody.scrollTop = 0;
+        return;
+      }
+
+      const popupFilterBtn = e.target.closest('[data-popup-color-filter]');
+      if (popupFilterBtn) {
+        state.popupColorFilter = popupFilterBtn.dataset.popupColorFilter;
+        renderDecoderTab();
         return;
       }
 
