@@ -975,6 +975,8 @@
     activeGlossId: null,
     pinnedGlossId: null,
     glossHideTimer: null,
+    decoderView: 'signals', // 'signals' | 'glosses'
+    focusedGlossId: null,
     theme: localStorage.getItem('emmaus_theme') || 'vigil',
     textScale: parseFloat(localStorage.getItem('emmaus_scale')) || 1.0
   };
@@ -1040,11 +1042,14 @@
     tooltipConf: $('#tooltipConf'),
     tooltipBody: $('#tooltipBody'),
     glossPopover: $('#glossPopover'),
+    glossPopNum: $('#glossPopNum'),
     glossPopTag: $('#glossPopTag'),
     glossPopGreek: $('#glossPopGreek'),
+    glossPopHebrew: $('#glossPopHebrew'),
     glossPopPhrase: $('#glossPopPhrase'),
     glossPopTip: $('#glossPopTip'),
     glossPopClose: $('#glossPopClose'),
+    glossPopOpenPanel: $('#glossPopOpenPanel'),
     themeToggleBtn: $('#themeToggleBtn'),
     themeIcon: $('#themeIcon'),
     themeLabel: $('#themeLabel'),
@@ -2045,6 +2050,8 @@
     });
     state.flatSignals = flat;
     state.glossMap = glossMap;
+    state.decoderView = 'signals';
+    state.focusedGlossId = null;
     hideGlossPopover(true);
     state.selectedUid = flat.length ? flat[0].uid : null;
 
@@ -2494,10 +2501,118 @@
     else if (state.activeTab === 'clocks') renderClocksTab();
   }
 
+  function normalizeGloss(g = {}, isNT = false) {
+    return {
+      phrase: g.phrase || '',
+      tag: g.tag || (isNT ? 'GNT Note' : 'LXX Note'),
+      greek: g.greek || g.lxx_greek || '',
+      hebrew: g.hebrew || '',
+      tip: g.tip || g.note || ''
+    };
+  }
+
+  function getOrderedGlossEntries() {
+    return Object.values(state.glossMap || {}).sort((a, b) => a.num - b.num);
+  }
+
+  function renderGlossPanelCard(entry, { focused = false } = {}) {
+    const isNT = state.chapterData?.testament === 'NT';
+    const g = normalizeGloss(entry.gloss, isNT);
+    const heb = g.hebrew ? splitScriptAndGloss(g.hebrew) : { script: '', gloss: '' };
+    const grk = g.greek ? splitScriptAndGloss(g.greek) : { script: '', gloss: '' };
+    return `
+      <article class="gloss-panel-card ${focused ? 'is-focused' : ''}" data-gloss-panel-id="${escapeHtml(entry.id)}">
+        <div class="gloss-panel-head">
+          <div class="gloss-panel-left">
+            <span class="gloss-pop-num">${entry.num}</span>
+            <span class="gloss-pop-tag">${escapeHtml(g.tag)}</span>
+          </div>
+          <button class="meta-pill-btn" type="button" data-jump-verse="${entry.verseNum}" style="border-color:rgba(68,212,157,0.4);color:var(--accent-emerald);" title="Scroll Scripture to verse ${entry.verseNum}">v. ${entry.verseNum} ↗</button>
+        </div>
+        <h3 class="gloss-panel-phrase">“${escapeHtml(g.phrase)}”</h3>
+        ${
+          heb.script || grk.script
+            ? `<div class="gloss-panel-langs">
+                ${heb.script ? `<div class="gloss-panel-hebrew">${escapeHtml(heb.script)}</div>` : ''}
+                ${heb.gloss ? `<div class="pipe-translit" style="margin-top:0;">${escapeHtml(heb.gloss)}</div>` : ''}
+                ${grk.script ? `<div class="gloss-panel-greek">${escapeHtml(grk.script)}</div>` : ''}
+                ${grk.gloss ? `<div class="pipe-translit" style="margin-top:0;">${escapeHtml(grk.gloss)}</div>` : ''}
+              </div>`
+            : ''
+        }
+        <p class="gloss-panel-body">${formatInlineMarkdown(g.tip)}</p>
+      </article>
+    `;
+  }
+
+  function renderDecoderSubbar() {
+    const glossList = getOrderedGlossEntries();
+    if (!glossList.length) return '';
+    return `
+      <div class="decoder-subbar" role="group" aria-label="Decoder view mode">
+        <button type="button" class="decoder-sub-btn ${state.decoderView === 'signals' ? 'active' : ''}" data-decoder-view="signals">
+          <span>Signals (${state.flatSignals.length})</span>
+        </button>
+        <button type="button" class="decoder-sub-btn is-gloss-tab ${state.decoderView === 'glosses' ? 'active' : ''}" data-decoder-view="glosses">
+          <span class="gloss-sample" aria-hidden="true">1</span>
+          <span>Word Notes (${glossList.length})</span>
+        </button>
+      </div>
+    `;
+  }
+
+  function renderDecoderVerseGlossesBlock(verseNum) {
+    const glossList = getOrderedGlossEntries();
+    const verseGlosses = glossList.filter((e) => e.verseNum === verseNum);
+    if (!verseGlosses.length) return '';
+    return `
+      <div class="decoder-verse-glosses">
+        <div class="personal-note-head" style="margin-bottom:10px;">
+          <div class="section-kicker" style="margin:0;color:var(--accent-emerald);">Word Notes on v.${verseNum} (${verseGlosses.length})</div>
+          <button class="meta-pill-btn" type="button" data-decoder-view="glosses" style="border-color:rgba(68,212,157,0.4);color:var(--accent-emerald);">All ${glossList.length} Word Notes →</button>
+        </div>
+        <div class="gloss-panel-list">
+          ${verseGlosses.map((entry) => renderGlossPanelCard(entry)).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  function openGlossInSidePanel(gid) {
+    const entry = state.glossMap[gid];
+    if (!entry) return;
+    hideGlossPopover(true);
+    state.activeTab = 'decoder';
+    state.decoderView = 'glosses';
+    state.focusedGlossId = gid;
+    renderInspector();
+    openInspectorDrawer({ tab: 'decoder' });
+    const card = dom.inspectorBody.querySelector(`[data-gloss-panel-id="${gid}"]`);
+    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
   function renderDecoderTab() {
+    const glossList = getOrderedGlossEntries();
+    const subbarHtml = renderDecoderSubbar();
+
+    if (state.decoderView === 'glosses' && glossList.length) {
+      const d = state.chapterData;
+      dom.inspectorBody.innerHTML = `
+        ${subbarHtml}
+        <div class="section-kicker" style="margin-bottom:10px;color:var(--accent-emerald);">
+          Green Inline Word Notes · ${escapeHtml(d.book)} ${d.chapter} (${glossList.length})
+        </div>
+        <div class="gloss-panel-list">
+          ${glossList.map((entry) => renderGlossPanelCard(entry, { focused: state.focusedGlossId === entry.id })).join('')}
+        </div>
+      `;
+      return;
+    }
+
     const sig = getSignalByUid(state.selectedUid);
     if (!sig) {
       dom.inspectorBody.innerHTML = `
+        ${subbarHtml}
         <div style="padding:32px 8px;text-align:center;color:var(--ink-muted);">
           <p style="font-family:var(--font-display);font-size:22px;color:var(--ink-primary);margin-bottom:8px;">Select an Illuminated Phrase</p>
           <p style="font-size:13px;line-height:1.6;">Click any highlighted phrase in the chapter to trace its Hebrew (MT) → Septuagint (LXX) → New Testament Key transmission.</p>
@@ -2565,6 +2680,7 @@
     const stage3Title = isNT ? '03 · Linked OT & NT Anchors' : '03 · New Testament & Cross-Ref Keys';
 
     dom.inspectorBody.innerHTML = `
+      ${subbarHtml}
       ${returnBarHtml}
 
       <div class="badge-row">
@@ -2630,7 +2746,7 @@
 
       <div class="analysis-box">
         <div class="section-kicker">Decoder Analysis</div>
-        <p class="analysis-text">${escapeHtml(hl.note || '')}</p>
+        <p class="analysis-text">${formatInlineMarkdown(hl.note || '')}</p>
 
         ${(() => {
           const mentionsCharter = /Joseph Christian|Joseph posture|Replacement Theology|supersession/i.test(
@@ -2662,6 +2778,7 @@
         })()}
       </div>
 
+      ${renderDecoderVerseGlossesBlock(sig.verseNum)}
       ${renderDecoderPersonalNotesBlock(sig.verseNum)}
     `;
   }
@@ -3343,7 +3460,11 @@
     if (!uid) return;
     state.selectedUid = uid;
     state.activePeekRef = null;
-    if (switchToDecoder) state.activeTab = 'decoder';
+    if (switchToDecoder) {
+      state.activeTab = 'decoder';
+      state.decoderView = 'signals';
+      state.focusedGlossId = null;
+    }
 
     // Ensure lens isn't veiled when actively inspecting a signal
     if (state.lensMode === 'veiled') setLensMode('decoded');
@@ -3437,7 +3558,11 @@
 
     dom.tooltipType.innerHTML = `<span style="color:${cat.colorVar};">${cat.glyph}</span> <span style="color:${cat.colorVar};">${escapeHtml(cat.label)}</span>`;
     dom.tooltipConf.textContent = conf.label;
-    dom.tooltipBody.textContent = sig.hl.preview || sig.hl.note || '';
+
+    const rawBody = String(sig.hl.preview || sig.hl.note || '').trim();
+    const compactBody =
+      rawBody.length > 220 ? `${rawBody.slice(0, 217).replace(/\s+\S*$/, '')}…` : rawBody;
+    dom.tooltipBody.textContent = compactBody;
 
     dom.tooltip.classList.add('visible');
     dom.tooltip.setAttribute('aria-hidden', 'false');
@@ -3446,10 +3571,13 @@
     const tipRect = dom.tooltip.getBoundingClientRect();
 
     let left = rect.left + rect.width / 2 - tipRect.width / 2;
-    left = Math.max(14, Math.min(left, window.innerWidth - tipRect.width - 14));
+    left = Math.max(12, Math.min(left, window.innerWidth - tipRect.width - 12));
 
     let top = rect.top - tipRect.height - 10;
-    if (top < 68) top = rect.bottom + 10;
+    if (top < 64) top = rect.bottom + 10;
+    if (top + tipRect.height > window.innerHeight - 12) {
+      top = Math.max(64, window.innerHeight - tipRect.height - 12);
+    }
 
     dom.tooltip.style.left = `${left}px`;
     dom.tooltip.style.top = `${top}px`;
@@ -3477,12 +3605,23 @@
     state.activeGlossId = gid;
     if (pin) state.pinnedGlossId = gid;
 
-    const g = entry.gloss;
-    dom.glossPopTag.textContent = g.tag || 'LXX Note';
-    dom.glossPopGreek.textContent = g.greek || '';
-    dom.glossPopGreek.hidden = !g.greek;
+    const isNT = state.chapterData?.testament === 'NT';
+    const g = normalizeGloss(entry.gloss, isNT);
+    const heb = g.hebrew ? splitScriptAndGloss(g.hebrew) : { script: '', gloss: '' };
+    const grk = g.greek ? splitScriptAndGloss(g.greek) : { script: '', gloss: '' };
+    if (dom.glossPopNum) dom.glossPopNum.textContent = String(entry.num);
+    dom.glossPopTag.textContent = g.tag;
+    dom.glossPopGreek.textContent = grk.script || '';
+    dom.glossPopGreek.hidden = !grk.script;
+    if (dom.glossPopHebrew) {
+      dom.glossPopHebrew.textContent = heb.script || '';
+      dom.glossPopHebrew.hidden = !heb.script;
+    }
     dom.glossPopPhrase.textContent = `“${g.phrase}”`;
-    dom.glossPopTip.textContent = g.tip || '';
+    dom.glossPopTip.innerHTML = formatInlineMarkdown(g.tip);
+
+    const scrollBox = dom.glossPopover.querySelector('.gloss-pop-scroll');
+    if (scrollBox) scrollBox.scrollTop = 0;
 
     dom.glossPopover.classList.toggle('is-pinned', Boolean(state.pinnedGlossId));
     dom.glossPopover.classList.add('visible');
@@ -3494,15 +3633,15 @@
 
     const rect = anchorEl.getBoundingClientRect();
     const popRect = dom.glossPopover.getBoundingClientRect();
+    const minTop = Math.max(64, (document.querySelector('.topbar')?.offsetHeight || 58) + 8);
+    const maxTop = Math.max(minTop, window.innerHeight - popRect.height - 12);
 
     let left = rect.left + rect.width / 2 - popRect.width / 2;
-    left = Math.max(14, Math.min(left, window.innerWidth - popRect.width - 14));
+    left = Math.max(12, Math.min(left, window.innerWidth - popRect.width - 12));
 
     let top = rect.top - popRect.height - 10;
-    if (top < 64) top = rect.bottom + 10;
-    if (top + popRect.height > window.innerHeight - 12) {
-      top = Math.max(64, window.innerHeight - popRect.height - 12);
-    }
+    if (top < minTop) top = rect.bottom + 10;
+    top = Math.max(minTop, Math.min(top, maxTop));
 
     dom.glossPopover.style.left = `${left}px`;
     dom.glossPopover.style.top = `${top}px`;
@@ -3862,6 +4001,14 @@
       hideGlossPopover(true);
     });
 
+    if (dom.glossPopOpenPanel) {
+      dom.glossPopOpenPanel.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const gid = state.pinnedGlossId || state.activeGlossId;
+        if (gid) openGlossInSidePanel(gid);
+      });
+    }
+
     // Inspector tabs
     document.querySelectorAll('.tab-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -3870,8 +4017,17 @@
       });
     });
 
-    // Delegated clicks inside Inspector (Blueprint items, Clock rings, Jump pills, Verse Ref Chips)
+    // Delegated clicks inside Inspector (Blueprint items, Clock rings, Jump pills, Verse Ref Chips, Word Notes toggle)
     dom.inspectorBody.addEventListener('click', (e) => {
+      const decViewBtn = e.target.closest('[data-decoder-view]');
+      if (decViewBtn) {
+        state.decoderView = decViewBtn.dataset.decoderView;
+        if (state.decoderView === 'signals') state.focusedGlossId = null;
+        renderDecoderTab();
+        dom.inspectorBody.scrollTop = 0;
+        return;
+      }
+
       const refChip = e.target.closest('[data-ref-jump]');
       if (refChip) {
         const rawRef = refChip.dataset.refJump;

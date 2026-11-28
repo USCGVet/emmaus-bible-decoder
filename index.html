@@ -19,7 +19,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
   <!-- TOP COMMAND BAR -->
@@ -269,18 +269,25 @@
     <div class="tooltip-hint">Click to trace MT → LXX → NT</div>
   </div>
 
-  <!-- FLOATING LXX WORD GLOSS POPOVER (ISV-Style Hover / Click-to-Pin) -->
+  <!-- FLOATING LXX WORD GLOSS POPOVER (Scrollable Viewport-Clamped + Side Panel Jump) -->
   <div id="glossPopover" class="gloss-popover" role="dialog" aria-label="LXX word nuance" aria-hidden="true">
     <div class="gloss-pop-head">
       <div class="gloss-pop-meta">
+        <span id="glossPopNum" class="gloss-pop-num">1</span>
         <span id="glossPopTag" class="gloss-pop-tag"></span>
         <span id="glossPopGreek" class="gloss-pop-greek"></span>
       </div>
       <button id="glossPopClose" class="gloss-pop-close" type="button" aria-label="Close word note" title="Close (Esc)">✕</button>
     </div>
-    <div id="glossPopPhrase" class="gloss-pop-phrase"></div>
-    <div id="glossPopTip" class="gloss-pop-tip"></div>
-    <div id="glossPopHint" class="gloss-pop-hint">Click number to pin</div>
+    <div class="gloss-pop-scroll">
+      <div id="glossPopPhrase" class="gloss-pop-phrase"></div>
+      <div id="glossPopHebrew" class="gloss-pop-hebrew" hidden></div>
+      <div id="glossPopTip" class="gloss-pop-tip"></div>
+    </div>
+    <div class="gloss-pop-foot">
+      <span id="glossPopHint" class="gloss-pop-hint">Click number to pin</span>
+      <button id="glossPopOpenPanel" class="gloss-pop-panel-btn" type="button">Read in Side Panel →</button>
+    </div>
   </div>
 
   <!-- 2D BOOK -> CHAPTER NAVIGATOR MODAL (66 Books · 1,190 Chapters · Aligned LXX Mapping) -->
@@ -455,6 +462,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=12"></script>
 </body>
 </html>
