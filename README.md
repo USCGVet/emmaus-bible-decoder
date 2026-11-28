@@ -34,6 +34,8 @@ python -m http.server 8765 --bind 127.0.0.1
 
 Open `http://127.0.0.1:8765/` (or validate all chapter JSON files and mandatory English glosses with `python tools/chapter_tool.py validate`).
 
+**Auto-update (no Ctrl+F5):** `index.html` loads `styles.css`, `versification.js` and `app.js` through a small loader that versions each file by its live server ETag, and reloads a stale cached page once — so visitors get a new deploy on their next normal visit. No `?v=` numbers to bump; if you add a new CSS/JS file, list it in the loader’s `ASSETS`.
+
 ### Verse references & LXX numbering
 OT chapter files mix numbering systems (Psalms, Malachi and Jeremiah follow English/KJV numbers; Micah 5, Isaiah 9, Hosea, Joel, Genesis 32, Numbers 16–17, Daniel 3 … follow Brenton’s LXX numbers). Every inline reference and chip is resolved through `versification.js`, so the hover/jump opens the verse the point is actually made from (e.g. `Micah 5:2` → codex Micah 5 v. 1, shown as “Micah 5:2 (LXX 5:1)”).
 

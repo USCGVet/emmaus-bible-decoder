@@ -34,7 +34,89 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles.css?v=22" />
+  <!--
+    AUTO-UPDATE LOADER — no Ctrl+F5 needed after a deploy.
+    GitHub Pages lets browsers cache every file for ~10 minutes, and a fixed ?v= on app.js/styles.css
+    keeps old code around until someone bumps it by hand. Instead, each asset is asked for its current
+    fingerprint (ETag) straight from the server (cache bypassed) and loaded under that fingerprint, so a
+    new deploy is picked up on the next normal page open. If this page itself came from a stale cache,
+    it reloads once from the network. Add new CSS/JS files to ASSETS below (order matters for JS).
+  -->
+  <style>html.emmaus-booting body { visibility: hidden; }</style>
+  <script>
+    (function () {
+      var ASSETS = { css: ['styles.css'], js: ['versification.js', 'app.js'] };
+      var doc = document.documentElement;
+      var online = location.protocol === 'http:' || location.protocol === 'https:';
+      var store = {
+        get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+        set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+      };
+      function hash(s) {
+        var x = 0;
+        for (var i = 0; i < s.length; i++) x = (x * 31 + s.charCodeAt(i)) | 0;
+        return (x >>> 0).toString(36);
+      }
+      function fingerprint(url) {
+        if (!online || !window.fetch) return Promise.resolve(online ? String(Date.now()) : '');
+        return fetch(url, { method: 'HEAD', cache: 'no-store' })
+          .then(function (r) { var t = r.headers.get('ETag') || r.headers.get('Last-Modified'); return t ? hash(t) : String(Date.now()); })
+          .catch(function () { return String(Date.now()); });
+      }
+      function versioned(url, v) { return v ? url + '?v=' + v : url; }
+
+      // 1. Is this page a stale copy from the browser cache? Reload it once from the network.
+      var url = new URL(location.href);
+      var reloaded = url.searchParams.has('fresh');
+      if (reloaded) {
+        url.searchParams.delete('fresh');
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      }
+      if (online && window.fetch) {
+        var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
+        var fromCache = nav.transferSize === 0 && nav.decodedBodySize > 0;
+        fingerprint(url.pathname).then(function (pageTag) {
+          var known = store.get('emmaus_page_tag');
+          store.set('emmaus_page_tag', pageTag);
+          if (fromCache && known && known !== pageTag && !reloaded) {
+            url.searchParams.set('fresh', pageTag);
+            location.replace(url.toString());
+          }
+        });
+      }
+
+      // 2. Stylesheets: hide the page until they arrive (max 4 s) so there is no unstyled flash.
+      doc.classList.add('emmaus-booting');
+      var reveal = function () { doc.classList.remove('emmaus-booting'); };
+      setTimeout(reveal, 4000);
+      var cssLeft = ASSETS.css.length;
+      ASSETS.css.forEach(function (href) {
+        fingerprint(href).then(function (v) {
+          var link = document.createElement('link');
+          link.rel = 'stylesheet';
+          link.href = versioned(href, v);
+          link.onload = link.onerror = function () { if (--cssLeft <= 0) reveal(); };
+          document.head.appendChild(link);
+        });
+      });
+
+      // 3. Scripts: fingerprint in parallel, then run in order once the page markup is parsed.
+      var tags = Promise.all(ASSETS.js.map(fingerprint));
+      var domReady = new Promise(function (resolve) {
+        if (document.readyState !== 'loading') resolve();
+        else document.addEventListener('DOMContentLoaded', resolve);
+      });
+      Promise.all([tags, domReady]).then(function (r) {
+        ASSETS.js.forEach(function (src, i) {
+          var s = document.createElement('script');
+          s.src = versioned(src, r[0][i]);
+          s.async = false;
+          document.body.appendChild(s);
+        });
+      });
+    })();
+  </script>
+  <noscript><link rel="stylesheet" href="styles.css" /></noscript>
 </head>
 <body>
   <!-- TOP COMMAND BAR -->
@@ -505,7 +587,6 @@
     </div>
   </div>
 
-  <script src="versification.js?v=1"></script>
-  <script src="app.js?v=23"></script>
+  <!-- versification.js + app.js are loaded by the auto-update loader in <head> -->
 </body>
 </html>

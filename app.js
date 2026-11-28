@@ -4574,7 +4574,7 @@
 
     const entry = getManifestById(chapterId);
     const fileUrl = entry?.file || `chapters/${chapterId}.json`;
-    vrefFetchPromises[chapterId] = fetch(fileUrl)
+    vrefFetchPromises[chapterId] = fetch(fileUrl, { cache: 'no-cache' })
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         if (data) state.cache[chapterId] = data;
