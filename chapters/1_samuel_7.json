@@ -1,0 +1,153 @@
+{
+  "book": "1 Samuel",
+  "chapter": 7,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "After twenty long years of spiritual longing while the Ark rests quietly at Kiriath-Jearim, Samuel summons all Israel to Mizpah for wholehearted repentance—putting away Baals and Ashtoreths, fasting, and pouring out water before YHWH. When the Philistines attack during worship, Samuel offers a spotless sucking lamb and cries out; YHWH Himself thunders from heaven in fulfillment of Hannah’s song (2:10), routing Philistia and turning the site of Israel’s worst defeat into ‘Ebenezer’—‘Hitherto has the Lord helped us!’",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the men of Cariathiarim come, and bring up the ark of the covenant of the Lord: and they bring it into the house of Aminadab in the hill; and they sanctified Eleazar his son to keep the ark of the covenant of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And it came to pass from the time that the ark was in Cariathiarim, the days were multiplied, and [the time] was twenty years; and all the house of Israel looked after the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Samuel spoke to all the house of Israel, saying, If ye do with all your heart return to the Lord, take away the strange gods from the midst of you, and the groves, and prepare your hearts to [serve] the Lord, and serve him only; and he shall deliver you from the hand of the Philistines.",
+      "highlights": [
+        {
+          "phrase": "prepare your hearts to [serve] the Lord, and serve him only",
+          "tag": "REPENTANCE BEFORE DELIVERANCE",
+          "confidence": "locked",
+          "hebrew": "וְהָכִינוּ לְבַבְכֶם אֶל־יְהוָה וְעִבְדֻהוּ לְבַדּוֹ — ve-hakhinu levavkhem el-YHWH ve-‘ivduhu levaddo (“and direct/establish your heart to YHWH, and serve Him alone”)",
+          "lxx_greek": "καὶ ἑτοιμάσατε τὰς καρδίας ὑμῶν πρὸς Κύριον, καὶ δουλεύσατε αὐτῷ μόνῳ — kai hetoimasate tas kardias hymōn pros Kyrion, kai douleusate autō monō (“and prepare your hearts toward the Lord, and serve Him alone”)",
+          "nt_anchor": "Deut 6:13; Matt 4:10; Josh 24:14; Jas 4:8",
+          "plain_english": "In chapter 4 Israel tried to win a war with an Ark in their camp while Baals sat in their homes—and lost 30,000 men. Here Samuel strips away every religious shortcut: first cast out the idols and serve YHWH ALONE (the exact LXX wording ‘autō monō’ Jesus later quotes to Satan in Matt 4:10 / Luke 4:8), and THEN God Himself fights for Israel."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the children of Israel took away Baalim and the groves of Astaroth, and served the Lord only.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And Samuel said, Gather all Israel to Massephath, and I will pray for you to the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And they were gathered together to Massephath, and they drew water, and poured it out upon the earth before the Lord. And they fasted on that day, and said, We have sinned before the Lord. And Samuel judged the children of Israel in Massephath.",
+      "highlights": [
+        {
+          "phrase": "drew water, and poured it out upon the earth before the Lord",
+          "tag": "POURING OUT THE SOUL IN REPENTANCE",
+          "confidence": "locked",
+          "hebrew": "וַיִּשְׁאֲבוּ־מַיִם וַיִּשְׁפְּכוּ לִפְנֵי יְהוָה — vayyish’avu-mayim vayyishpekhu lifnei YHWH (“and they drew water and poured it out before YHWH”)",
+          "lxx_greek": "καὶ ὑδρεύονται ὕδωρ, καὶ ἐξέχεαν ἐπὶ τὴν γῆν ἐνώπιον Κυρίου — kai hydreuontai hydōr, kai exechean epi tēn gēn enōpion Kyriou (“and they draw water, and poured it out upon the earth before the Lord”)",
+          "nt_anchor": "Lam 2:19; Ps 62:8; 2 Sam 14:14; John 7:37–38",
+          "plain_english": "This rare, deeply moving ritual enacted Israel’s total contrition: like water poured on the ground that cannot be gathered up again (2 Sam 14:14), Israel emptied out its pride and poured out its heart like water before the face of the Lord (Lam 2:19). Targum Jonathan translates it directly as ‘they poured out their hearts in repentance like water before YHWH.’"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And the Philistines heard that all the children of Israel were gathered together to Massephath: and the lords of the Philistines went up against Israel: and the children of Israel heard, and they feared before the Philistines.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the children of Israel said to Samuel, Cease not to cry to the Lord thy God for us, and he shall save us out of the hand of the Philistines.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Samuel took a sucking lamb, and offered it up as a whole-burnt-offering with all the people to the Lord: and Samuel cried to the Lord for Israel, and the Lord heard him.",
+      "highlights": [
+        {
+          "phrase": "took a sucking lamb, and offered it up as a whole-burnt-offering",
+          "tag": "SPOTLESS LAMB & INTERCESSORY CRY",
+          "confidence": "locked",
+          "hebrew": "וַיִּקַּח שְׁמוּאֵל טְלֵה חָלָב אֶחָד וַיַּעֲלֵהוּ עוֹלָה כָּלִיל לַיהוָה — vayyiqqach Shemu’el teleh chalav echad vayya‘alehu ‘olah kalil la-YHWH (“and Samuel took one suckling lamb and offered it up as a wholly consumed burnt offering to YHWH”)",
+          "lxx_greek": "καὶ ἔλαβε Σαμουὴλ ἄρνα γαλαθηνὸν ἕνα, καὶ ἀνήνεγκεν αὐτὸν ὁλοκαύτωσιν — kai elabe Samouēl arna galathēnon hena, kai anēnenken auton holokautōsin (“and Samuel took one suckling lamb, and offered it up as a whole-burnt-offering”)",
+          "nt_anchor": "John 1:29; Heb 7:25; 1 Pet 1:19; Ps 99:6",
+          "plain_english": "At the exact moment the Philistines close in to slaughter a praying, unarmed Israel, Samuel does not grab a sword—he offers one spotless suckling lamb wholly to God and cries out in intercession (remembered in Ps 99:6: ‘Samuel among them that call upon His name’). Victory comes through the sacrifice of the Lamb and the cry of the faithful Intercessor."
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And Samuel was offering the whole-burnt-offering; and the Philistines drew near to war against Israel; and the Lord thundered with a mighty sound in that day upon the Philistines, and they were confounded and overthrown before Israel.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the Lord thundered with a mighty sound",
+          "note": "Direct fulfillment of Hannah’s prophecy in 1 Sam 2:10 (‘The Lord has gone up to the heavens, and has thundered’)! God’s own voice from heaven shatters the enemy while Israel stands beside the burnt-offering Lamb."
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And the men of Israel went forth out of Massephath, and pursued the Philistines, and smote them to the parts under Bæthchor.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Samuel took a stone, and set it up between Massephath and the old [city]; and he called the name of it Abenezer, stone of the helper; and he said, Hitherto has the Lord helped us.",
+      "highlights": [
+        {
+          "phrase": "called the name of it Abenezer, stone of the helper; and he said, Hitherto has the Lord helped us.",
+          "tag": "EBENEZER · REDEEMING THE SITE OF DEFEAT",
+          "confidence": "locked",
+          "hebrew": "וַיִּקְרָא אֶת־שְׁמָהּ אֶבֶן הָעָזֶר וַיֹּאמַר עַד־הֵנָּה עֲזָרָנוּ יְהוָה — vayyiqra et-shemah Even ha-‘Ezer vayyomar ‘ad-hennah ‘azaranu YHWH (“and he called its name Stone of the Help [Ebenezer], and said, ‘Thus far YHWH has helped us’”)",
+          "lxx_greek": "καὶ ἐκάλεσε τὸ ὄνομα αὐτοῦ Ἀβενέζερ, λίθος τοῦ βοηθοῦ, καὶ εἶπεν, Ἕως ἐνταῦθα ἐβοήθησεν ἡμῖν Κύριος — kai ekalese to onoma autou Abenezer, lithos tou boēthou, kai eipen, Heōs entautha eboēthēsen hēmin Kyrios (“and he called its name Abenezer, Stone of the Helper, and said, ‘Up to this point the Lord has helped us’”)",
+          "nt_anchor": "1 Sam 4:1; Acts 26:22; Heb 13:6; 1 Pet 2:6",
+          "plain_english": "Look at the breathtaking geography of grace: ‘Ebenezer’ was the EXACT battlefield where Israel suffered its most humiliating defeat in chapter 4! God brings His repentant people back to the very spot of their failure and turns it into a permanent monument of mercy: ‘Up to here the Lord has helped us’—echoed in Paul’s testimony before Agrippa (Acts 26:22, ‘Having therefore obtained help of God, I continue unto this day’) and immortalized in the hymn ‘Here I raise my Ebenezer.’"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "So the Lord humbled the Philistines, and they did not any more come into the border of Israel; and the hand of the Lord was against the Philistines all the days of Samuel.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the cities which the Philistines took from the children of Israel were restored; and they restored them to Israel from Ascalon to Azob: and they took the coast of Israel out of the hand of the Philistines; and there was peace between Israel and the Amorite.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Samuel judged Israel all the days of his life.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And he went year by year, and went round Bæthel, and Galgala, and Massephath; and he judged Israel in all these consecrated places.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "went round Bæthel, and Galgala, and Massephath",
+          "note": "Samuel became Israel’s first circuit-riding prophet-judge—uniting Bethel (Jacob’s altar), Gilgal (Joshua’s covenant memorial), Mizpah (national repentance), and Ramah (his home) into a spiritual spine before the monarchy."
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And his return was to Armathaim, because there was his house; and there he judged Israel, and built there an altar to the Lord.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why 1 Samuel 4 and 1 Samuel 7 Are Deliberate Mirror Images",
+      "body": "Compare 1 Sam 4 and 1 Sam 7 side by side: (1) Same enemy (Philistines) and same location (Ebenezer); (2) In ch. 4 Israel trusts the Ark as a charm with unrepentant priests and loses 30,000 men; in ch. 7 the Ark isn’t even brought to Mizpah, yet Israel casts away idols, fasts, sacrifices a lamb, and prays—and YHWH thunders from heaven to rout Philistia! The message is unmistakable: God’s presence is never captured by symbols, and never withheld from a contrite heart."
+    }
+  ]
+}

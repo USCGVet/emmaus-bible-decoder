@@ -1,0 +1,183 @@
+{
+  "book": "2 Samuel",
+  "chapter": 16,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Fleeing down the eastern slope of the Mount of Olives, David meets two sharp tests: first Ziba’s smooth slander tricks an exhausted king into rashly seizing Mephibosheth’s estate; then Shimei of Saul’s clan pelts David with stones and curses—yet David refuses Abishai’s sword with extraordinary Christlike meekness (‘let him curse... perhaps YHWH will repay me good for his cursing’). Back in Jerusalem, bitter Ahithophel advises Absalom to burn every bridge by violating David’s ten concubines on the very same palace roof where David once gazed at Bathsheba—fulfilling Nathan’s word in 12:11–12 to the letter.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And David passed on a little way from Ros; and, behold, Siba the servant of Memphibosthe [came] to meet him; and he had a couple of asses laden, and upon them two hundred loaves, and a hundred [bunches of] raisins, and a hundred [cakes of] dates, and a bottle of wine.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the king said to Siba, What meanest thou by these? and Siba said, The asses [are] for the household of the king to sit upon, and the loaves and the dates [are] for the young men to eat, and the wine [is] for them that are faint in the wilderness to drink.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the king said, And where [is] the son of thy master? and Siba said to the king, Behold, he remains in Jerusalem; for he said, To-day shall the house of Israel restore to me the kingdom of my father.",
+      "highlights": [
+        {
+          "phrase": "To-day shall the house of Israel restore to me the kingdom of my father.",
+          "tag": "ZIBA’S SLANDER & THE DANGER OF ONE-SIDED JUDGMENT",
+          "confidence": "locked",
+          "hebrew": "הַיּוֹם יָשִׁיבוּ לִי בֵּית יִשְׂרָאֵל אֵת מַמְלְכוּת אָבִי — hayyom yashivu li beit Yisra’el et mamlekhut avi (“Today the house of Israel will restore to me the kingdom of my father!”)",
+          "lxx_greek": "Σήμερον ἐπιστρέψουσί μοι ὁ οἶκος Ἰσραὴλ τὴν βασιλείαν τοῦ πατρός μου — Sēmeron epistrepsousi moi ho oikos Israēl tēn basileian tou patros mou (“Today shall the house of Israel restore to me the kingdom of my father”)",
+          "nt_anchor": "Prov 18:17; 2 Sam 19:24–30; Deut 19:15",
+          "plain_english": "Ziba brings timely raisins and wine to a weary fugitive king—then slips in a poisonous lie against crippled Mephibosheth! Without hearing the other side (Prov 18:17: ‘He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him’), David impulsively hands Mephibosheth’s whole inheritance over to his scheming servant (v. 4)—only discovering Ziba’s deceit when unwashed, grieving Mephibosheth meets him in 19:24–28!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the king said to Siba, Behold, all Memphibosthe's property [is] thine. And Siba did obeisance and said, My lord, O king, let me find grace in thine eyes.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And king David came to Baurim; and, behold, there came out from thence a man of the family of the house of Saul, and his name [was] Semei the son of Gera. He came forth and cursed as he went,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "and cast stones at David, and at all the servants of king David: and all the people and all the mighty men were on the right and left hand of the king.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And thus Semei said when he cursed him, Go out, go out, thou bloody man, and man of sin.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The Lord has returned upon thee all the blood of the house of Saul, because thou hast reigned in his stead; and the Lord has given the kingdom into the hand of Abessalom thy son: and, behold, thou [art taken] in thy mischief, because thou [art] a bloody man.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Abessa the son of Saruia said to the king, Why does this dead dog curse my lord the king? let me go over now and take off his head.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Why does this dead dog curse my lord the king?",
+          "note": "Abishai’s instant solution to every problem (1 Sam 26:8; 2 Sam 16:9; 19:21) is ‘Let me cut off his head!’ David’s greatness shines in restraining his fiery nephews and trusting God’s justice."
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And the king said, What have I to do with you, ye sons of Saruia? even let him alone, and so let him curse, for the Lord has told him to curse David: and who shall say, Why hast thou done thus?",
+      "highlights": [
+        {
+          "phrase": "even let him alone, and so let him curse, for the Lord has told him to curse David",
+          "tag": "MEEKNESS UNDER UNJUST REVILING (1 PET 2:23)",
+          "confidence": "locked",
+          "hebrew": "כֹּה יְקַלֵּל כִּי יְהוָה אָמַר לוֹ קַלֵּל אֶת־דָּוִד — koh yeqallel ki YHWH amar lo qallel et-David (“So let him curse, for YHWH has said to him, ‘Curse David’”)",
+          "lxx_greek": "ἄφετε αὐτόν, καὶ οὕτως καταράσθω, ὅτι Κύριος εἶπεν αὐτῷ καταρᾶσθαι τὸν Δαυίδ — aphete auton, kai houtōs karasthō, hoti Kyrios eipen autō katarasthai ton Dauid (“let him alone, and so let him curse, for the Lord has told him to curse David”)",
+          "nt_anchor": "1 Pet 2:23; Matt 5:44; Rom 12:14; Job 1:21",
+          "plain_english": "Watch David’s spiritual grandeur shining through humiliation! Shimei’s specific accusation (‘blood of the house of Saul,’ v. 8) was completely FALSE—David was 100% innocent of Saul’s blood—YET David knew he WAS guilty of Uriah’s blood and humbly recognized God’s sovereign disciplining hand behind Shimei’s stones! Refusing Abishai’s violent impulse to behead Shimei, David models the Suffering King of 1 Peter 2:23: ‘who, when He was reviled, reviled not again.’"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And David said to Abessa and to all his servants, Behold, my son who came forth out of my bowels seeks my life; still more now may the son of Benjamin: let him curse, because the Lord has told him.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "If by any means the Lord may look on my affliction, thus shall he return me good for his cursing this day.",
+      "highlights": [
+        {
+          "phrase": "If by any means the Lord may look on my affliction, thus shall he return me good for his cursing this day.",
+          "tag": "GOD TURNING CURSES INTO BLESSING (DEUT 23:5)",
+          "confidence": "locked",
+          "hebrew": "אוּלַי יִרְאֶה יְהוָה בְּעֹנְיִי וְהֵשִׁיב יְהוָה לִי טוֹבָה תַּחַת קִלְלָתוֹ הַיּוֹם הַזֶּה — ulai yir’eh YHWH be-‘onyi ve-heshiv YHWH li tovah tachat qillelato hayyom hazzeh (“Perhaps YHWH will look upon my affliction, and YHWH will repay me good instead of his cursing this day”)",
+          "lxx_greek": "εἴπως ἴδοι Κύριος ἐν τῇ ταπεινώσει μου, καὶ ἐπιστρέψει μοι ἀγαθὰ ἀντὶ τῆς κατάρας αὐτοῦ τῇ ἡμέρᾳ ταύτῃ — eipōs idoi Kyrios en tē tapeinōsei mou, kai epistrepsei moi agatha anti tēs kataras autou tē hēmera tautē (“if by any means the Lord may look on my affliction, thus He shall return me good for his cursing this day”)",
+          "nt_anchor": "Deut 23:5; Neh 13:2; Rom 8:28; Matt 5:11–12",
+          "plain_english": "Just as YHWH turned Balaam’s curse into a blessing for Israel (Deut 23:5; Neh 13:2—a core pillar of the Joseph Charter!), David commits his hurt to the righteous Judge, confident that God can turn human malice into refining grace (Rom 8:28)."
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And David and all the men with him went on the way: and Semei went by the side of the hill next to him, cursing as he went, and casting stones at him, and sprinkling him with dirt.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the king, and all the people with him, came away and refreshed themselves there.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Abessalom and all the men of Israel went into Jerusalem, and Achitophel with him.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And it came to pass when Chusi the chief friend of David came to Abessalom, that Chusi said to Abessalom, Let the king live.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Abessalom said to Chusi, [Is] this thy kindness to thy friend? why wentest thou not forth with thy friend?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Chusi said to Abessalom, Nay, but following whom the Lord, and this people, and all Israel have chosen,—his will I be, and with him will I dwell.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And again, whom shall I serve? should I not in the presence of his son? As I served in the sight of thy father, so will I be in thy presence.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Abessalom said to Achitophel, Deliberate among yourselves concerning what we should do.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Achitophel said to Abessalom, Go in to thy father's concubines, whom he left to keep his house; and all Israel shall hear that thou hast dishonoured thy father; and the hands of all that are with thee shall be strengthened.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And they pitched a tent for Abessalom on the roof, and Abessalom went in to his father's concubines in the sight of all Israel.",
+      "highlights": [
+        {
+          "phrase": "pitched a tent for Abessalom on the roof, and Abessalom went in to his father's concubines in the sight of all Israel",
+          "tag": "LITERAL FULFILLMENT OF NATHAN’S WORD (12:11–12)",
+          "confidence": "locked",
+          "hebrew": "וַיַּטּוּ לְאַבְשָׁלוֹם הָאֹהֶל עַל־הַגָּג וַיָּבֹא אַבְשָׁלוֹם אֶל־פִּלַגְשֵׁי אָבִיו לְעֵינֵי כָּל־יִשְׂרָאֵל — vayyattu le-Avshalom ha-ohel ‘al-ha-gag vayyavo Avshalom el-pilagshei aviv le-‘einei kol-Yisra’el (“so they pitched a tent for Absalom on the roof, and Absalom went in to his father’s concubines in the sight of all Israel”)",
+          "lxx_greek": "Καὶ ἔπηξαν τῷ Ἀβεσσαλὼμ τὴν σκηνὴν ἐπὶ τὸ δῶμα, καὶ εἰσῆλθεν Ἀβεσσαλὼμ πρὸς τὰς παλλακὰς τοῦ πατρὸς αὐτοῦ κατ’ ὀφθαλμοὺς παντὸς Ἰσραήλ — Kai epēxan tō Abessalōm tēn skēnēn epi to dōma, kai eisēlthen Abessalōm pros tas pallakas tou patros autou kat’ ophthalmous pantos Israēl (“And they pitched the tent for Absalom on the roof, and Absalom went in to his father’s concubines in the sight of all Israel”)",
+          "nt_anchor": "2 Sam 12:11–12; 2 Sam 11:2; Gal 6:7",
+          "plain_english": "Shudder at the exact, surgical precision of divine justice: on the VERY SAME PALACE ROOF where David walked in secret lust for Bathsheba (11:2)—and at the cold advice of Bathsheba’s OWN grandfather Ahithophel!—Absalom violates David’s concubines in broad daylight before all Israel, fulfilling Nathan’s word verbatim: ‘Thou didst it secretly, but I will do this thing before all Israel, and before this sun’ (12:12)!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And the counsel of Achitophel, which he counselled in former days, [was] as if one should enquire of the word of God: so [was] all the counsel of Achitophel both to David and also to Abessalom.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "as if one should enquire of the word of God",
+          "note": "Sets up the breathtaking suspense of chapter 17: Ahithophel’s strategic intellect was almost supernaturally sharp—meaning ONLY a direct act of God could overturn his lethal advice in the very next scene!"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why Shimei’s Curse Turned Into David’s Purification",
+      "body": "Notice the contrast between David in chapter 11 and David in chapter 16: at the height of wealth and power in Jerusalem (ch. 11), David grew soft, arrogant, and deaf to conscience. Here—barefoot, weeping, pelted with dirt and stones in Bahurim—David is spiritually awake, tender, humble, and radiant with faith! Affliction stripped away palace pride and gave Israel back its shepherd-psalmist."
+    }
+  ]
+}

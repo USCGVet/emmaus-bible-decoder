@@ -1,0 +1,213 @@
+{
+  "book": "2 Samuel",
+  "chapter": 11,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The devastating midpoint pivot of David’s life! Staying idle in Jerusalem during the spring campaign against Rabbah, David spots Bathsheba (granddaughter of his own chief counselor Ahithophel!) bathing, sends and takes her, and—when pregnancy threatens exposure—tries to manipulate her intensely loyal Hittite husband Uriah before ordering Joab to murder him on the battlefield. Through twenty-seven dark verses God’s Name is never once spoken—until the final thunderclap sentence breaks the silence: ‘But the thing which David did was evil in the eyes of the Lord.’",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass when the time of the year for kings going out [to battle] had come round, that David sent Joab, and his servants with him, and all Israel; and they destroyed the children of Ammon, and besieged Rabbath: but David remained at Jerusalem.",
+      "highlights": [
+        {
+          "phrase": "but David remained at Jerusalem",
+          "tag": "IDLENESS AT THE POST OF DUTY",
+          "confidence": "locked",
+          "hebrew": "וְדָוִד יוֹשֵׁב בִּירוּשָׁלִָם — ve-David yoshev bi-Yerushalayim (“while David remained sitting in Jerusalem”)",
+          "lxx_greek": "καὶ Δαυὶδ ἐκάθισεν ἐν Ἰερουσαλήμ — kai Dauid ekathisen en Ierousalēm (“and David sat/remained in Jerusalem”)",
+          "nt_anchor": "1 Cor 10:12; Jas 1:14–15; 1 Pet 5:8",
+          "plain_english": "Every detail of vv. 1–2 whispers warning: it is ‘the time when kings go forth to battle,’ yet David is lounging off his couch in the late afternoon while his soldiers risk their lives in Ammon! Notice how James 1:14–15 maps David’s exact downward staircase: idle ease → lingering glance → sending → taking → conceiving sin → covering up → murder → death."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And it came to pass toward evening, that David arose off his couch, and walked on the roof of the king's house, and saw from the roof a woman bathing; and the woman was very beautiful to look upon.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And David sent and enquired about the woman: and [one] said, [Is] not this Bersabee the daughter of Eliab, the wife of Urias the Chettite?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Bersabee the daughter of Eliab, the wife of Urias the Chettite",
+          "note": "Explosive hidden family tie! Check 2 Samuel 23:34: ‘Eliam the son of AHITHOPHEL the Gilonite’! Bathsheba was the granddaughter of David’s own most brilliant counselor Ahithophel—revealing WHY Ahithophel later joined Absalom’s coup with chilling personal fury (2 Sam 15–17)!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And David sent messengers, and took her, and went in to her, and he lay with her: and she was purified from her uncleanness, and returned to her house.",
+      "highlights": [
+        {
+          "phrase": "David sent messengers, and took her, and went in to her",
+          "tag": "ACTING LIKE THE SELFISH KING OF 1 SAMUEL 8",
+          "confidence": "locked",
+          "hebrew": "וַיִּשְׁלַח דָּוִד מַלְאָכִים וַיִּקָּחֶהָ וַתָּבוֹא אֵלָיו וַיִּשְׁכַּב עִמָּהּ — vayyishlach David mal’akhim vayyiqqacheha vattavo elav vayyishkav ‘immah (“so David sent messengers and TOOK her, and she came to him, and he lay with her”)",
+          "lxx_greek": "καὶ ἀπέστειλε Δαυὶδ ἀγγέλους, καὶ ἔλαβεν αὐτήν, καὶ εἰσῆλθε πρὸς αὐτήν, καὶ ἐκοιμήθη μετ’ αὐτῆς — kai apesteile Dauid angelous, kai elaben autēn, kai eisēlthen pros autēn, kai ekoimēthē met’ autēs (“and David sent messengers, and took her, and went in to her, and lay with her”)",
+          "nt_anchor": "1 Sam 8:11–17; Exod 20:14, 17; Gen 3:6; 2 Sam 12:4",
+          "plain_english": "Watch the ugly verb ‘SENT and TOOK’—repeated again and again in chapter 11 (vv. 1, 3, 4, 6, 14, 27)! Even though the servant bluntly warned David in v. 3—‘Is not this Bathsheba, daughter of Eliam, WIFE OF URIAH the Hittite?’ (both Eliam and Uriah were listed among David’s elite 37 Mighty Men in 2 Sam 23:34, 39!)—David abused absolute royal power to ‘take’ another man’s wife, becoming the very grasping despot Samuel warned about in 1 Samuel 8!"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And the woman conceived; and she sent and told David, and said, I am with child.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And David sent to Joab, saying, Send me Urias the Chettite; and Joab sent Urias to David.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And Urias arrived and went in to him, and David asked him how Joab was, and how the people were, and how the war went on.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And David said to Urias, Go to thy house, and wash thy feet: and Urias departed from the house of the king, and a portion [of meat] from the king followed him.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Urias slept at the door of the king with the servants of his lord, and went not down to his house.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they brought David word, saying, Urias has not gone down to his house. And David said to Urias, Art thou not come from a journey? why hast thou not gone down to thy house?",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And Urias said to David, The ark, and Israel, and Juda dwell in tents; and my lord Joab, and the servants of my lord, are encamped in the open fields; and shall I go into my house to eat and drink, and lie with my wife? how [should I do this? as] thy soul lives, I will not do this thing.",
+      "highlights": [
+        {
+          "phrase": "The ark, and Israel, and Juda dwell in tents; and my lord Joab, and the servants of my lord, are encamped in the open fields",
+          "tag": "GENTILE URIAH SHAMING ISRAEL’S KING",
+          "confidence": "locked",
+          "hebrew": "הָאָרוֹן וְיִשְׂרָאֵל וִיהוּדָה יֹשְׁבִים בַּסֻּכּוֹת וַאדֹנִי יוֹאָב וְעַבְדֵי אֲדֹנִי עַל־פְּנֵי הַשָּׂדֶה חֹנִים — ha-aron ve-Yisra’el vi-Yehudah yoshevim bassukkot va-doni Yo’av ve-‘avdei adoni ‘al-penei ha-sadeh chonim (“The ark and Israel and Judah dwell in booths, and my lord Joab and the servants of my lord are camping in the open field!”)",
+          "lxx_greek": "Ἡ κιβωτός, καὶ Ἰσραήλ, καὶ Ἰούδα κατοικοῦσιν ἐν σκηναῖς, καὶ ὁ κύριός μου Ἰωὰβ καὶ οἱ δοῦλοι τοῦ κυρίου μου ἐπὶ προσώπου τοῦ ἀγροῦ παρεμβάλλουσι — Hē kibōtos, kai Israēl, kai Iouda katoikousin en skēnais, kai ho kyrios mou Iōab kai hoi douloi tou kyriou mou epi prosōpou tou agrou paremballousi (“The ark, and Israel, and Judah dwell in tents, and my lord Joab and the servants of my lord are encamped in the open fields”)",
+          "nt_anchor": "Matt 1:6; 1 Sam 21:5; Deut 23:9–10",
+          "plain_english": "What a scorching moral contrast! Uriah wasn’t even born an Israelite—he was a Hittite Gentile convert whose very name means ‘YHWH is My Light’! Even when David got him drunk (v. 13), drunk Uriah possessed more covenant honor, warrior solidarity, and loyalty to the Ark than sober King David did! And never forget Matthew 1:6: in Jesus’s own genealogy, the Holy Spirit deliberately honors this faithful martyr by naming Bathsheba ‘her that had been the wife of URIAS’!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And David said to Urias, Remain here to-day also, and to-morrow I will let thee go. So Urias remained in Jerusalem that day and the day following.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And David called him, and he ate before him and drank, and he made him drunk: and he went out in the evening to lie upon his bed with the servants of his lord, and went not down to his house.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the morning came, and David wrote a letter to Joab, and sent it by the hand of Urias.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And he wrote in the letter, saying, Station Urias in front of the severe [part] of the fight, and retreat from behind him, so shall he be wounded and die.",
+      "highlights": [
+        {
+          "phrase": "Station Urias in front of the severe [part] of the fight, and retreat from behind him, so shall he be wounded and die.",
+          "tag": "URIAH CARRYING HIS OWN DEATH WARRANT",
+          "confidence": "locked",
+          "hebrew": "הָבוּ אֶת־אוּרִיָּה אֶל־מוּל פְּנֵי הַמִּלְחָמָה הַחֲזָקָה וְשַׁבְתֶּם מֵאַחֲרָיו וְנִכָּה וָמֵת — havu et-Uriyyah el-mul penei ha-milchamah ha-chazaqah ve-shavtem me-acharav ve-nikkah va-met (“Place Uriah at the forefront of the fiercest fighting, and pull back from behind him, that he may be struck down and die”)",
+          "lxx_greek": "Εἰσάγαγε τὸν Οὐρίαν ἐξ ἐναντίας τοῦ πολέμου τοῦ κραταιοῦ, καὶ ἀποστράφητε ἀπὸ ὄπισθεν αὐτοῦ, καὶ πληγήσεται καὶ ἀποθανεῖται — Eisagage ton Ourian ex enantias tou polemou tou krataiou, kai apostraphēte apo opisthen autou, kai plēgēsetai kai apothaneitai (“Station Uriah opposite the fierce battle, and turn back from behind him, and he shall be smitten and die”)",
+          "nt_anchor": "Exod 20:13; 2 Sam 12:9; 1 Kgs 15:5",
+          "plain_english": "David knew Uriah was so incorruptibly honorable he would never break the wax seal of his king’s letter—so David weaponized Uriah’s own fidelity to deliver his own murder order! Worse, David now put himself permanently in Joab’s moral debt (giving Joab blackmail leverage over David for the rest of his reign!) and callously shrugged off the deaths of innocent soldiers with a cynical shrug in v. 25 (‘the sword devours one as well as another’)."
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "And it came to pass while Joab was watching against the city, that he set Urias in a place where he knew that valiant men were.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the men of the city went out, and fought with Joab: and some of the people of the servants of David fell, and Urias the Chettite died also.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Joab sent, and reported to David all the events of the war, so as to tell them to the king.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And he charged the messenger, saying, When thou hast finished reporting all the events of the war to the king,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "then it shall come to pass if the anger of the king shall arise, and he shall say to thee, Why did ye draw nigh to the city to fight? knew ye not that they would shoot from off the wall?",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Who smote Abimelech the son of Jerobaal son of Ner? did not a woman cast a piece of a millstone upon him from above the wall, and he died in Thamasi? why did ye draw near to the wall? then thou shalt say, Thy servant Urias the Chettite is also dead.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Who smote Abimelech the son of Jerobaal",
+          "note": "Direct historical recall of Judges 9:53! Notice Joab knew David studied Israel’s military history closely—and crafted his battlefield report knowing the exact moment the words ‘Uriah is dead’ would extinguish David’s anger."
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And the messenger of Joab went to the king to Jerusalem, and he came and reported to David all that Joab told him, all the affairs of the war. And David was very angry with Joab, and said to the messenger, Why did ye draw nigh to the wall to fight? knew ye not that ye would be wounded from off the wall? Who smote Abimelech the son of Jerobaal? did not a woman cast upon him a piece of millstone from the wall, and he died in Thamasi? why did ye draw near to the wall?",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And the messenger said to David, The men prevailed against us, and they came out against us into the field, and we came upon them even to the door of the gate.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the archers shot at thy servants from off the wall, and some of the king's servants died, and thy servant Urias the Chettite is dead also.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And David said to the messenger, Thus shalt thou say to Joab, Let not the matter be grievous in thine eyes, for the sword devours one way at one time and another way at another: strengthen thine array against the city, and destroy it, and strengthen him.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And the wife of Urias heard that Urias her husband was dead, and she mourned for her husband.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And the time of mourning expired, and David sent and took her into his house, and she became his wife, and bore him a son: but the thing which David did was evil in the eyes of the Lord.",
+      "highlights": [
+        {
+          "phrase": "the thing which David did was evil in the eyes of the Lord",
+          "tag": "HEAVEN’S THUNDERCLAP VERDICT",
+          "confidence": "locked",
+          "hebrew": "וַיֵּרַע הַדָּבָר אֲשֶׁר־עָשָׂה דָוִד בְּעֵינֵי יְהוָה — vayyera‘ ha-davar asher-‘asah David be-‘einei YHWH (“but the thing that David had done was evil in the eyes of YHWH”)",
+          "lxx_greek": "καὶ πονηρὸν ἐφάνη τὸ ῥῆμα ὃ ἐποίησε Δαυὶδ ἐν ὀφθαλμοῖς Κυρίου — kai ponēron ephanē to rhēma ho epoiēse Dauid en ophthalmois Kyriou (“but the thing which David did appeared evil in the eyes of the Lord”)",
+          "nt_anchor": "Heb 4:13; Num 32:23; Ps 51:4; Gal 6:7",
+          "plain_english": "For an entire year David thought the cover-up had worked flawlessly: Uriah was buried as a war hero, the grieving widow was respectfully married into the palace, and a baby boy was born! No court in Israel dared question an absolute king. Then the final twelve words of chapter 11 shatter the illusion: ‘But the thing which David did was EVIL in the eyes of YHWH’—proving God holds His most beloved saints to the exact same moral law as everyone else (Heb 4:13)."
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why the Bible’s Brutal Honesty About David Proves Its Inspiration",
+      "body": "Ancient Near Eastern royal annals from Egypt, Assyria, and Babylon NEVER recorded a king’s shameful moral collapses—they carved only flawless propaganda onto palace walls. Yet Israel’s own Sacred Scripture immortalizes its greatest hero’s worst year—adultery, deceit, drunkenness, and cold-blooded betrayal of a loyal soldier—without flinching! Only a Scripture authored by the Holy Spirit of Truth tells the unvarnished truth about human kings so our hope rests solely in David’s sinless Son, Jesus Christ."
+    }
+  ]
+}

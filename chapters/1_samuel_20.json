@@ -1,0 +1,278 @@
+{
+  "book": "1 Samuel",
+  "chapter": 20,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Knowing ‘there is but a step between me and death,’ David meets Jonathan to test whether Saul’s murderous rage is permanent during the New Moon royal banquet. Renewing an everlasting covenant of steadfast mercy (chesed) extending to Jonathan’s future descendants, Jonathan risks his own life when Saul hurls a spear at him at the table—and uses the prearranged three-arrow signal to bid his tearful, selfless farewell to the rightful king.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And David fled from Navath in Rama, and comes into the presence of Jonathan; and he said, What have I done, and what [is] my fault, and wherein have I sinned before thy father, that he seeks my life?",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Jonathan said to him, Far be it from thee: thou shalt not die: behold, my father will not do any thing great or small without discovering it to me; and why should my father hide this matter from me? this thing is not [so].",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And David answered Jonathan, and said, Thy father knows surely that I have found grace in thy sight, and he said, Let not Jonathan know this, lest he refuse his consent: but [as] the Lord lives and thy soul lives, as I said, [the space] is filled up between me and death.",
+      "highlights": [
+        {
+          "phrase": "[the space] is filled up between me and death",
+          "tag": "‘BUT A STEP BETWEEN ME AND DEATH’",
+          "confidence": "locked",
+          "hebrew": "כִּי כְפֶשַׂע בֵּינִי וּבֵין הַמָּוֶת — ki khe-fesa‘ beini u-vein ha-mavet (“truly there is as it were a single step between me and death”)",
+          "lxx_greek": "ἐμπέπλησται ἀνὰ μέσον ἐμοῦ καὶ τοῦ θανάτου — empeplēstai ana meson emou kai tou thanatou (“the space is filled up [i.e., virtually zero] between me and death”)",
+          "nt_anchor": "2 Cor 1:8–9; Ps 116:3; Jas 4:14",
+          "plain_english": "David’s stark proverb—‘there is but a single stride between me and death’—captures the fragility of mortal life under persecution. Every breath David took from this day forward depended not on court politics, but solely on the unseen hand of God."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And Jonathan said to David, What does thy soul desire, and what shall I do for thee?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And David said to Jonathan, Behold, to-morrow [is] the new moon, and I shall not on any account sit down to eat, but thou shalt let me go, and I will hide in the plain till the evening.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "to-morrow [is] the new moon",
+          "note": "The monthly New Moon (Rosh Chodesh, Num 10:10; 28:11–15) was a festive two-day royal sacrifice and ceremonial banquet where all court officials were expected to be ritually clean (v. 26) and present."
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And if thy father do in anywise enquire for me, then shalt thou say, David earnestly asked leave of me to run to Bethleem his city, for [there is] there a yearly sacrifice for all the family.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "If he shall say thus, Well,— [all is] safe for thy servant: but if he shall answer harshly to thee, know that evil is determined by him.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And thou shalt deal mercifully with thy servant; for thou hast brought thy servant into a covenant of the Lord with thyself: and if there is iniquity in thy servant, slay me thyself; but why dost thou thus bring me to thy father?",
+      "highlights": [
+        {
+          "phrase": "brought thy servant into a covenant of the Lord with thyself",
+          "tag": "‘COVENANT OF YHWH’ & CHESED LOYALTY",
+          "confidence": "locked",
+          "hebrew": "וְעָשִׂיתָ חֶסֶד עַל־עַבְדֶּךָ כִּי בִּבְרִית יְהוָה הֵבֵאתָ אֶת־עַבְדְּךָ עִמָּךְ — ve-‘asita chesed ‘al-‘avdekha ki bi-verit YHWH heveta et-‘avdekha ‘immakh (“therefore deal in steadfast mercy [chesed] with your servant, for into a covenant of YHWH you have brought your servant with you”)",
+          "lxx_greek": "καὶ ποιήσεις ἔλεος μετὰ τοῦ δούλου σου, ὅτι εἰς διαθήκην Κυρίου εἰσήγαγες τὸν δοῦλόν σου μετὰ σεαυτοῦ — kai poiēseis eleos meta tou doulou sou, hoti eis diathēkēn Kyriou eisēgages ton doulon sou meta seautou (“and you shall deal mercifully with your servant, for into a covenant of the Lord you have brought your servant with yourself”)",
+          "nt_anchor": "2 Sam 9:1, 7; Prov 18:24; John 15:13–15",
+          "plain_english": "Notice the deeply sacred foundation of David and Jonathan’s bond: it is explicitly ‘a covenant of YHWH’ anchored in chesed (covenant-keeping lovingkindness). Far from modern distortions, Scripture presents their bond as the supreme biblical model of sacrificial, oath-bound covenant brotherhood centered in God’s kingship (Prov 18:24: ‘there is a friend that sticketh closer than a brother’)."
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And Jonathan said, That be far from thee: for if I surely know that evil is determined by my father to come upon thee, although it should not be against thy cities, I will tell thee.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And David said to Jonathan, Who can tell me if thy father should answer roughly?",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And Jonathan said to David, Go, and abide in the field. And they went out both into the field.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Jonathan said to David, The Lord God of Israel knows that I will sound my father as I have an opportunity, three several times, and, behold, [if good] should be determined concerning David, and I do not send to thee to the field,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "God do so to Jonathan and more also: as I shall [also] report the evil to thee, and make it known to thee, and I will let thee go; and thou shalt depart in peace, and the Lord shall be with thee, as he was with my father.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And if indeed I continue to live, then shalt thou deal mercifully with me; and if I indeed die,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "thou shalt not withdraw thy mercy from my house for ever: and if thou doest not, when the Lord cuts off the enemies of David each from the face of the earth,",
+      "highlights": [
+        {
+          "phrase": "thou shalt not withdraw thy mercy from my house for ever",
+          "tag": "OATH THAT LATER SAVED MEPHIBOSHETH (2 SAM 9)",
+          "confidence": "locked",
+          "hebrew": "וְלֹא־תַכְרִת אֶת־חַסְדְּךָ מֵעִם בֵּיתִי עַד־עוֹלָם — ve-lo-takhrit et-chasdekha me-‘im beiti ‘ad-‘olam (“and you shall never cut off your steadfast mercy [chesed] from my house forever”)",
+          "lxx_greek": "καὶ οὐκ ἐξαρεῖς τὸ ἔλεός σου ἀπὸ τοῦ οἴκου μου ἕως εἰς τὸν αἰῶνα — kai ouk exareis to eleos sou apo tou oikou mou heōs eis ton aiōna (“and you shall not withdraw your mercy from my house forever”)",
+          "nt_anchor": "2 Sam 9:1–13; 2 Sam 21:7; Rom 5:8",
+          "plain_english": "In ancient Near Eastern dynastic changes, a new king routinely slaughtered every survivor of the old royal family to eliminate rivals. Jonathan already knows David will sit on Israel’s throne—and secures an everlasting oath of chesed for his children. Years later, King David honors this exact vow to the letter by seating Jonathan’s crippled son Mephibosheth at the king’s own table forever (2 Sam 9:7)—a radiant Gospel picture of God welcoming broken sinners to His table for the sake of a Covenant made with Another!"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "[should it happen] that the name of Jonathan be discovered by the house of David, then let the Lord seek out the enemies of David.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Jonathan swore yet again to David, because he loved the soul of him that loved him.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Jonathan said, To-morrow [is] the new moon, and thou wilt be enquired for, because thy seat will be observed as vacant.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And thou shalt stay three days, and watch an opportunity, and shalt come to thy place where thou mayest hide thyself in the day of thy business, and thou shalt wait by that ergab.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "wait by that ergab",
+          "note": "Brenton keeps the LXX transliteration ‘ergab’ (Hebrew argav — ‘stone mound/cairn’), whereas MT reads ‘the stone Ezel’ (‘stone of departure’). Notice v. 41 also preserves ‘argab’ (‘David arose from the argab’—confirming the Hebrew noun for a stone heap!)."
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And I will shoot three arrows, aiming them at a mark.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And behold, I [will] send a lad, saying, Go find me the arrow.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "If I should expressly say to the lad, The arrow [is] here, and on this side of thee, take it; [then] come, for it is well with thee, and there is no reason [for fear, as] the Lord lives: [but] if I should say thus to the young man, The arrow [is] on that side of thee, and beyond; go, for the Lord hath sent thee away.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And as for the word which thou and I have spoken, behold, the Lord [is] witness between me and thee for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "So David hides himself in the field, and the [new] month arrives, and the king comes to the table to eat.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And he sat upon his seat as in former times, even on his seat by the wall, and he went before Jonathan; and Abenner sat on one side of Saul, and the place of David was empty.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And Saul said nothing on that day, for he said, It seems to have fallen out that he is not clean, because he has not purified himself.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And it came to pass on the morrow, on the second day of the month, that the place of David was empty; and Saul said to Jonathan his son, Why has not the son of Jessæ attended both yesterday and to-day at the table?",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And Jonathan answered Saul, and said to him, David asked leave of me to go as far as Bethleem his city;",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "and he said, Let me go, I pray thee, for we have a family sacrifice in the city, and my brethren have sent for me; and now, if I have found grace in thine eyes, I will even go over and see my brethren: therefore he is not present at the table of the king.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And Saul was exceedingly angry with Jonathan, and said to him, Thou son of traitorous damsels! for do I not know that thou art an accomplice with the son of Jessæ to thy shame, and to the shame of thy mother's nakedness?",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "For so long as the son of Jessæ lives upon the earth, thy kingdom shall not be established: now then send and take the young man, for he shall surely die.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And Jonathan answered Saul, Why is he to die? what has he done?",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And Saul lifted up his spear against Jonathan to slay him: so Jonathan knew that this evil was determined on by his father to slay David.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And Jonathan sprang up from the table in great anger, and did not eat bread on the second [day] of the month, for he grieved bitterly for David, because his father determined [on mischief] against him.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And morning came, and Jonathan went out to the field, as he appointed [to do] for a signal to David, and a little boy [was] with him.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And he said to the boy, Run, find me the arrows which I shoot: and the boy ran, and [Jonathan] shot an arrow, and sent it beyond [him].",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And the boy came to the place where the arrow was which Jonathan shot; and Jonathan cried out after the lad, and said, The arrow [is] on that side of thee and beyond thee.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And Jonathan cried out after his boy, saying, Make all speed, and stay not. And Jonathan's boy gathered up the arrows, and brought the arrows to his master.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "And the boy knew nothing, only Jonathan and David [knew].",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And Jonathan gave his weapons to his boy, and said to his boy, Go, enter into the city.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And when the lad went in, then David arose from the argab, and fell upon his face, and did obeisance to him three times, and they kissed each other, and wept for each other, for a great while.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And Jonathan said to David, Go in peace, and as we have both sworn in the name of the Lord, saying, The Lord shall be witness between me and thee, and between my seed and thy seed for ever—[even so let it be].",
+      "highlights": [
+        {
+          "phrase": "The Lord shall be witness between me and thee, and between my seed and thy seed for ever",
+          "tag": "ETERNAL COVENANT WITNESS",
+          "confidence": "locked",
+          "hebrew": "יְהוָה יִהְיֶה בֵּינִי וּבֵינֶךָ וּבֵין זַרְעִי וּבֵין זַרְעֲךָ עַד־עוֹלָם — YHWH yihyeh beini u-veinekha u-vein zar‘i u-vein zar‘akha ‘ad-‘olam (“YHWH shall be [witness] between me and you, and between my seed and your seed forever”)",
+          "lxx_greek": "Κύριος ἔσται μάρτυς ἀνὰ μέσον ἐμοῦ καὶ σοῦ, καὶ ἀνὰ μέσον τοῦ σπέρματός μου καὶ τοῦ σπέρματός σου ἕως αἰῶνος — Kyrios estai martys ana meson emou kai sou, kai ana meson tou spermatos mou kai tou spermatos sou heōs aiōnos (“The Lord shall be witness between me and you, and between my seed and your seed forever”)",
+          "nt_anchor": "Gen 31:49–50; 2 Sam 1:26; Heb 6:17–18",
+          "plain_english": "After Saul hurls his spear at his OWN son at the table (v. 33)—proving his bloodlust has now eclipsed even paternal love—Jonathan warns David with the far-shot arrow (‘beyond thee!’). They weep and part, meeting only once more in this life (23:16), yet their covenant endures across generations."
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Saul’s Three Spear-Throws — The Anatomy of Hardening",
+      "body": "Watch the tragic arc of Saul’s spear: first he tries to pin David to the wall in a sudden dark mood (MT 18:11); next he hurls it again after swearing an oath to spare David (19:10); and finally here in 20:33 he hurls his spear at his OWN noble son Jonathan just for asking ‘Why should he die? What has he done?’ Unchecked jealousy never stays confined to one enemy—eventually it turns against everyone who loves truth."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "book": "1 Samuel",
+  "chapter": 6,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "After seven plague-stricken months, the Philistine priests warn their own rulers not to harden their hearts like Pharaoh in Egypt and devise an airtight miracle test: yoking two untrained nursing cows to a new cart with five golden tumors and five golden mice, leaving their calves shut up at home. Against every maternal instinct, the lowing cows march straight up the road to Beth-Shemesh—where Israel rejoices, yet learns a sobering lesson about God’s unapproachable holiness when irreverence brings sudden judgment.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the ark was seven months in the country of the Philistines, and their land brought forth swarms of mice.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the Philistines call their priests, and their prophets, and their enchanters, saying, What shall we do to the ark of the Lord? teach us wherewith we shall send it away to its place.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And they said, If ye send away the ark of the covenant of the Lord God of Israel, do not on any account send it away empty, but by all means render to it an offering for the plague; and then shall ye be healed, and an atonement shall be made for you: should not his hand be [thus] stayed from off you?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And they say, What [is] the offering for the plague [which] we shall return to it? and they said,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "According to the number of the lords of the Philistines, five golden emerods, for the plague was on you, and on your rulers, and on the people; and golden mice, the likeness of the mice that destroy your land: and ye shall give glory to the Lord, that he may lighten his hand from off you, and from off your gods, and from off your land.",
+      "highlights": [
+        {
+          "phrase": "ye shall give glory to the Lord",
+          "tag": "‘GIVE GLORY TO GOD’ COVENANT FORMULA",
+          "confidence": "locked",
+          "hebrew": "וּנְתַתֶּם לֵאלֹהֵי יִשְׂרָאֵל כָּבוֹד — u-netattem le-Elohei Yisra’el kavod (“and you shall give glory to the God of Israel”)",
+          "lxx_greek": "καὶ δώσετε τῷ Κυρίῳ δόξαν — kai dōsete tō Kyriō doxan (“and you shall give glory to the Lord”)",
+          "nt_anchor": "Josh 7:19; John 9:24; Rev 14:7; 16:9",
+          "plain_english": "In biblical idiom, ‘Give glory to God’ is a solemn legal call to confess truth and acknowledge God’s righteous hand (Josh 7:19 to Achan; John 9:24 to the healed blind man; Rev 14:7 to every nation). Even pagan Philistine diviners recognize that the glory that departed Shiloh (1 Sam 4:22) has now vindicated itself in Philistia."
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And why do ye harden your hearts, as Egypt and Pharao hardened their hearts? [was it] not [so] when he mocked them, [that] they let the people go, and they departed?",
+      "highlights": [
+        {
+          "phrase": "why do ye harden your hearts, as Egypt and Pharao hardened their hearts?",
+          "tag": "PHILISTINE PRIESTS PREACH EXODUS THEOLOGY",
+          "confidence": "locked",
+          "hebrew": "וְלָמָּה תְכַבְּדוּ אֶת־לְבַבְכֶם כַּאֲשֶׁר כִּבְּדוּ מִצְרַיִם וּפַרְעֹה אֶת־לִבָּם — ve-lammah tekhabbedu et-levavkhem ka-asher kibbedu Mitsrayim u-Far‘oh et-libbam (“and why should you make heavy/harden your hearts as Egypt and Pharaoh hardened their hearts?”)",
+          "lxx_greek": "καὶ ἱνατί βαρύνετε τὰς καρδίας ὑμῶν, ὡς ἐβάρυνεν Αἴγυπτος καὶ Φαραὼ τὴν καρδίαν αὐτῶν — kai hinati barynete tas kardias hymōn, hōs ebarynen Aigyptos kai Pharaō tēn kardian autōn (“and why do you weigh down/harden your hearts, as Egypt and Pharaoh hardened their heart?”)",
+          "nt_anchor": "Exod 7:14; 8:15; 10:2; Heb 3:8, 15",
+          "plain_english": "What a breathtaking Hebrew pun! The verb for ‘harden’ (kavad — ‘to make heavy’) comes from the exact same root as kavod (‘glory’ in v. 5) and God’s ‘heavy’ hand (5:6, 11)! Either a nation gives YHWH kavod (glory), or they make their own hearts kaved (heavy/hard) like Pharaoh until God’s heavy hand breaks them. Here pagan Philistines actually learn the Exodus lesson faster than Pharaoh did."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And now take wood and make a new waggon, and take two cows, that have calved for the first time, without their calves; and do ye yoke the cows to the waggon, and lead away the calves from behind them home.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And ye shall take the ark and put it on the waggon; and ye shall restore to it the golden articles for the trespass-offering in a coffer by the side of it: and ye shall let it go, and send it away, and ye shall depart.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And ye shall see, if it shall go the way of its coasts along by Bæthsamys, he has brought upon us this great affliction; and if not, then shall we know that his hand has not touched us, but this [is a] chance [which] has happened to us.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the Philistines did so; and they took two cows that had calved for the first time, and yoked them to the waggon, and shut up their calves at home.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And they set the ark of the Lord, and the coffer, and the golden mice, on the waggon.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the cows went straight on the way to the way of Bæthsamys, they went along one track; and laboured, and turned not aside to the right hand or to the left, and the lords of the Philistines went after it as far as the coasts of Bæthsamys.",
+      "highlights": [
+        {
+          "phrase": "went straight on the way to the way of Bæthsamys",
+          "tag": "MIRACLE AGAINST MATERNAL INSTINCT",
+          "confidence": "locked",
+          "hebrew": "וַיִּשַּׁרְנָה הַפָּרוֹת בַּדֶּרֶךְ עַל־דֶּרֶךְ בֵּית שֶׁמֶשׁ — vayyisharnah ha-parot bad-derekh ‘al-derekh Beit-Shemesh (“and the cows went straight in the way, along the road to Beth-Shemesh”)",
+          "lxx_greek": "καὶ κατεύθυναν αἱ βόες ἐν τῇ ὁδῷ εἰς ὁδὸν Βαιθσαμύς — kai kateuthynan hai boes en tē hodō eis hodon Baithsamys (“and the cows went straight on the road toward the road of Beth-Shemesh”)",
+          "nt_anchor": "Num 22:28; Isa 1:3; Luke 19:40",
+          "plain_english": "The Philistines stacked the test to be virtually impossible by chance: two cows that had NEVER worn a yoke, separated from their brand-new nursing calves locked behind them! Every natural instinct demanded they bolt back to their calves—yet lowing in maternal distress, they pulled straight uphill along the Sorek Valley road directly into Judahite territory, never swerving right or left, proving beyond doubt that the Creator Himself guided His Ark home."
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And the men of Bæthsamys were reaping the wheat harvest in the valley; and they lifted up their eyes, and saw the ark of the Lord, and rejoiced to meet it.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the waggon entered into the field of Osee, which was in Bæthsamys, and they set there by it a great stone; and they split the wood of the waggon, and offered up the cows for a whole-burnt-offering to the Lord.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "offered up the cows for a whole-burnt-offering",
+          "note": "Normally burnt offerings were male animals (Lev 1:3), yet in this extraordinary return of the Ark the Levites (v. 15) immediately consecrate the cart’s wood and the two consecrated cows entirely to YHWH so they will never return to common use."
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And the Levites brought up the ark of the Lord, and the coffer with it, and the golden articles upon it, and placed them on the great stone, and the men of Bæthsamys offered whole-burnt-offerings and meat-offerings on that day to the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And the five lords of the Philistines saw, and returned to Ascalon in that day.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And these [are] the golden emerods which the lords of the Philistines gave as a trespass-offering to the Lord; for Azotus one, for Gaza one, for Ascalon one, for Geth one, for Accaron one.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the golden mice according to the number of all the cities of the Philistines, belonging to the five lords, from the fenced city to the village of the Pherezite, and to the great stone, on which they placed the ark of the covenant of the Lord, that was in the field of Osee the Bæthsamysite.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the sons of Jechonias were not pleased with the men of Bæthsamys, because they saw the ark of the Lord; and [the Lord] smote among them seventy men, and fifty thousand men: and the people mourned, because the Lord had inflicted on the people a very great plague.",
+      "highlights": [
+        {
+          "phrase": "smote among them seventy men, and fifty thousand men",
+          "tag": "TEXTUAL STUDY: 70 VS. 50,070 & LXX ‘SONS OF JECHONIAS’",
+          "confidence": "locked",
+          "hebrew": "וַיַּךְ בָּעָם שִׁבְעִים אִישׁ חֲמִשִּׁים אֶלֶף אִישׁ — vayyakh ba-‘am shiv‘im ish chamishim elef ish (“and He struck among the people seventy men, fifty thousand men [syntax unusually abrupt, lacking ‘and’]”)",
+          "lxx_greek": "καὶ ἐπάταξεν ἐν αὐτοῖς ἑβδομήκοντα ἄνδρας, καὶ πεντήκοντα χιλιάδας ἀνδρῶν — kai epataxen en autois hebdomēkonta andras, kai pentēkonta chiliadas andrōn (“and He struck among them seventy men, and fifty thousand men”)",
+          "nt_anchor": "Num 4:20; 2 Sam 6:7; Heb 12:28–29",
+          "plain_english": "Two classic textual notes meet in v. 19: (1) Beth-Shemesh was a modest village that never held 50,000 inhabitants; the Hebrew text conspicuously lacks the normal word ‘and’ between ‘seventy men’ and ‘fifty thousand men,’ and Josephus (Antiquities 6.1.4) along with several Hebrew manuscripts reads simply ‘seventy men’—making ‘50,000’ a widely recognized early gloss or ‘eleph’ (‘clan/unit’) misreading. (2) Where MT says they ‘looked into the ark’ (ra’u), LXX preserves ‘the sons of Jechonias did NOT REJOICE’ (lo chadu — one consonant difference!) with the men of Beth-Shemesh when they saw the Ark. Either way, irreverent presumption before the Holy One brings swift awe (v. 20)."
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And the men of Bæthsamys said, Who shall be able to pass before this holy Lord God? and to whom shall the ark of the Lord go up from us?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Who shall be able to pass before this holy Lord God?",
+          "note": "The haunting question of the entire Old Testament (‘Who can stand before this holy God?’ — echoed in Mal 3:2 and Rev 6:17), finally answered only through the blood of Jesus giving bold access into the Holiest (Heb 10:19–22)."
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And they send messengers to the inhabitants of Cariathiarim, saying, The Philistines have brought back the ark of the Lord, go down and take it home to yourselves.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Beth-Shemesh Excavated",
+      "body": "Tel Beth-Shemesh sits right on the natural highway through the Sorek Valley linking Philistine Ekron to the hill country of Judah—exact geography matching the cow-cart’s route. Excavations have uncovered Iron Age I Israelite villages (notably devoid of pig bones, in stark contrast to nearby Philistine Ekron and Ashkelon!) alongside a remarkable large flat limestone slab inside an Iron I cultic structure that some archaeologists compare to the ‘great stone’ memory of 1 Sam 6:14–18."
+    }
+  ]
+}

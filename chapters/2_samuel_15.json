@@ -1,0 +1,263 @@
+{
+  "book": "2 Samuel",
+  "chapter": 15,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Standing daily at Jerusalem’s gate with chariots, flattery, and hollow promises, Absalom ‘steals the hearts of Israel’ and launches a nationwide coup from Hebron—joined by David’s own most trusted counselor, Ahithophel (Bathsheba’s grandfather!). Refusing to soak Jerusalem in blood or treat the Ark as a lucky charm, rejected King David walks out barefoot in tears across the Brook Kidron and up the Mount of Olives—prefiguring Jesus’s own Gethsemane night (John 18:1; Luke 22:39–42) in astonishing detail—accompanied by the radiant, Ruth-like devotion of Philistine Gentile Ittai of Gath.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass after this that Abessalom prepared for himself chariots and horses, and fifty men to run before him.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Abessalom rose early, and stood by the side of the way of the gate: and it came to pass that every man who had a cause, came to the king for judgment, and Abessalom cried to him, and said to him, Of what city art thou? And he said, Thy servant [is] of one of the tribes of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Abessalom said to him, See, thy affairs [are] right and clear, yet thou hast no one [appointed] of the king to hear thee.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Abessalom said, O that one would make me a judge in the land; then every man who had a dispute or a cause would come to me, and I would judge him!",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And it came to pass when a man came near to do him obeisance, that he stretched out his hand, and took hold of him, and kissed him.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Abessalom did after this manner to all Israel that came to the king for judgment; and Abessalom gained the hearts of the men of Israel.",
+      "highlights": [
+        {
+          "phrase": "Abessalom gained the hearts of the men of Israel",
+          "tag": "DEMAGOGUERY ‘STEALING HEARTS’ AT THE GATE",
+          "confidence": "locked",
+          "hebrew": "וַיְגַנֵּב אַבְשָׁלוֹם אֶת־לֵב אַנְשֵׁי יִשְׂרָאֵל — vaygannev Avshalom et-lev anshei Yisra’el (“so Absalom STOLE the heart of the men of Israel”)",
+          "lxx_greek": "καὶ ἐκλέπτετο Ἀβεσσαλὼμ τὴν καρδίαν ἀνδρῶν Ἰσραήλ — kai eklepteto Abessalōm tēn kardian andrōn Israēl (“and Absalom kept stealing away the heart of the men of Israel”)",
+          "nt_anchor": "Rom 16:18; Prov 26:24–25; Jude 16",
+          "plain_english": "Notice the blunt Hebrew and Greek verb: Absalom literally ‘STOLE’ (ganav / kleptō) the hearts of Israel! How does a political usurper steal hearts? Look at vv. 1–5: flashy spectacle (chariots and 50 runners), telling every complainant ‘your cause is 100% right!’ without hearing the other side, blaming the current leadership, kissing everyone’s hand, and promising effortless utopia if only he were in charge (v. 4)—even wrapping his coup in a fake religious vow at Hebron (vv. 7–8)!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And it came to pass after forty years, that Abessalom said to his father, I will go now, and pay my vows, which I vowed to the Lord in Chebron.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "after forty years",
+          "note": "Famous textual detail: Standard MT and Vaticanus LXX read ‘forty years’ (either counting from David’s boyhood anointing or a scribal slip of Heb. arba‘im ‘forty’ for arba‘ ‘four’), while Lucianic LXX, Syriac Peshitta, and Josephus (Ant. 7.9.1) read ‘FOUR years’—fitting Absalom’s 4-year campaign cleanly!"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "For thy servant vowed a vow when I dwelt at Gedsur in Syria, saying, If the Lord should indeed restore me to Jerusalem, then will I serve the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the king said to him, Go in peace. And he arose and went to Chebron.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And Abessalom sent spies throughout all the tribes of Israel, saying, When ye hear the sound of the trumpet, then shall ye say, Abessalom is become king in Chebron.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And there went with Abessalom two hundred chosen men from Jerusalem; and they went in their simplicity, and knew not anything.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Abessalom sent to Achitophel the Theconite, the counsellor of David, from his city, from Gola, where he was sacrificing: and there was a strong conspiracy; and the people with Abessalom were increasingly numerous.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And there came a messenger to David, saying, The heart of the men of Israel is gone after Abessalom.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And David said to all his servants who were with him in Jerusalem, Rise, and let us flee, for we have no refuge from Abessalom: make haste and go, lest he overtake us speedily, and bring evil upon us, and smite the city with the edge of the sword.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the king's servants said to the king, In all things which our lord the king chooses, behold [we are] thy servants.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And the king and all his house went out on foot: and the king left ten women of his concubines to keep the house.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the king and all his servants went out on foot; and abode in a distant house.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And all his servants passed on by his side, and every Chelethite, and every Phelethite, and they stood by the olive tree in the wilderness: and all the people marched near him, and all his court, and all the men of might, and all the men of war, six hundred: and they were present at his side: and every Chelethite, and every Phelethite, and all the six hundred Gittites that came on foot out of Geth, and they went on before the king.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the king said to Ethi the Gittite, Why dost thou also go with us? return, and dwell with the king, for thou art a stranger, and thou hast come forth as a sojourner out of thy place.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Whereas thou camest yesterday, shall I to-day cause thee to travel with us, and shalt thou [thus] change thy place? thou didst come forth yesterday, and to-day shall I set thee in motion to go along with us? I indeed will go whithersoever I may go: return then, and cause thy brethren to return with thee, and may the Lord deal mercifully and truly with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Ethi answered the king and said, [As] the Lord lives and as my lord the king lives, in the place wheresoever my lord shall be, whether it be for death or life, there shall thy servant be.",
+      "highlights": [
+        {
+          "phrase": "in the place wheresoever my lord shall be, whether it be for death or life, there shall thy servant be",
+          "tag": "ITTAI THE GITTITE · GENTILE LOYALTY LIKE RUTH",
+          "confidence": "locked",
+          "hebrew": "כִּי אִם־בִּמְקוֹם אֲשֶׁר יִהְיֶה־שָּׁם אֲדֹנִי הַמֶּלֶךְ אִם־לְמָוֶת אִם־לְחַיִּים כִּי־שָׁם יִהְיֶה עַבְדֶּךָ — ki im-bimqom asher yihyeh-sham adoni ha-melekh im-le-mavet im-le-chayyim ki-sham yihyeh ‘avdekha (“surely in whatever place my lord the king shall be, whether for death or for life, even there shall your servant be!”)",
+          "lxx_greek": "ὅτι ἐν τῷ τόπῳ οὗ ἐὰν ᾖ ὁ κύριός μου, καὶ ἐὰν εἰς θάνατον καὶ ἐὰν εἰς ζωήν, ὅτι ἐκεῖ ἔσται ὁ δοῦλός σου — hoti en tō topō hou ean ē ho kyrios mou, kai ean eis thanaton kai ean eis zōēn, hoti ekei estai ho doulos sou (“in whatever place my lord shall be, whether for death or for life, even there shall your servant be”)",
+          "nt_anchor": "Ruth 1:16–17; John 11:16; Matt 8:10; Rev 14:4",
+          "plain_english": "What a breathtaking spark of grace in Israel’s darkest hour! While David’s own Israelite son betrays him, who steps forward to walk into exile beside the rejected Jewish King? Ittai of GATH—a Philistine newcomer from Goliath’s very own hometown who had only arrived ‘yesterday’ (v. 20)! Speaking in the exact cadences of Ruth the Moabitess (Ruth 1:16–17), Ittai swears ‘As YHWH lives... whether in death or life, where my King goes, I go!’—foreshadowing faithful Gentiles clinging to rejected King Jesus!"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And the king said to Ethi, Come and pass over with me. So Ethi the Gittite and the king passed over, and all his servants, and all the multitude with him.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And all the country wept with a loud voice. And all the people passed by over the brook of Kedron; and the king crossed the brook Kedron: and all the people and the king passed on toward the way of the wilderness.",
+      "highlights": [
+        {
+          "phrase": "the king crossed the brook Kedron",
+          "tag": "ASTONISHING GETHSEMANE FORESHADOWING (JOHN 18:1)!",
+          "confidence": "locked",
+          "hebrew": "וְהַמֶּלֶךְ עֹבֵר בְּנַחַל קִדְרוֹן — ve-ha-melekh ‘over be-nachal Qidron (“and the king crossed over the Wadi Kidron”)",
+          "lxx_greek": "καὶ ὁ βασιλεὺς διέβαινε τὸν χειμάρρουν Κεδρών — kai ho basileus diebaine ton cheimarroun Kedrōn (“and the king crossed over the winter-brook Kedron”)",
+          "nt_anchor": "John 18:1; Luke 22:39–42; Matt 27:5; Ps 41:9",
+          "plain_english": "Stand back in goosebumps at the exact geographic and spiritual blueprint of Calvary’s Eve! Look at ALL FIVE matching details between rejected King David here and rejected King Jesus a thousand years later: (1) Both cross the EXACT SAME ‘cheimarrous Kedrōn’ (Brook Kidron, John 18:1); (2) Both ascend the Mount of Olives weeping (v. 30 ↔ Luke 19:41; 22:39); (3) Both bow in total surrender to God’s will (v. 26: ‘Let Him do to me what seems good in His eyes’ ↔ Luke 22:42: ‘Not my will, but Thine’); (4) Both are betrayed by a close table-counselor (Ahithophel, v. 31 ↔ Judas, Ps 41:9; 55:12–14); and (5) Both traitors go out and HANG THEMSELVES (2 Sam 17:23 ↔ Matt 27:5)!"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "And behold also Sadoc, and all the Levites were with him, bearing the ark of the covenant of the Lord from Bæthar: and they set down the ark of God; and Abiathar went up, until all the people had passed out of the city.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And the king said to Sadoc, Carry back the ark of God into the city: if I should find favour in the eyes of the Lord, then will he bring me back, and he will shew me it and its beauty.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "But if he should say thus, I have no pleasure in thee; behold, [here] I am, let him do to me according to that which is good in his eyes.",
+      "highlights": [
+        {
+          "phrase": "behold, [here] I am, let him do to me according to that which is good in his eyes",
+          "tag": "HUMBLE SURRENDER & REFUSAL TO EXPLOIT THE ARK",
+          "confidence": "locked",
+          "hebrew": "הִנְנִי יַעֲשֶׂה־לִּי כַּאֲשֶׁר טוֹב בְּעֵינָיו — hineni ya‘aseh-li ka-asher tov be-‘einav (“Behold, here I am! Let Him do to me according to what is good in His eyes”)",
+          "lxx_greek": "ἰδοὺ ἐγώ, ποιείτω μοι κατὰ τὸ ἀγαθὸν ἐν ὀφθαλμοῖς αὐτοῦ — idou egō, poieitō moi kata to agathon en ophthalmois autou (“behold, here am I; let Him do to me according to that which is good in His eyes”)",
+          "nt_anchor": "Luke 22:42; 1 Sam 3:18; 1 Sam 4:3; 1 Pet 5:6",
+          "plain_english": "Look how spiritually mature David shines in this crisis! Unlike Eli’s superstitious elders who dragged the Ark into battle as a lucky charm (1 Sam 4:3), David sends Zadok and the Ark BACK to Jerusalem—refusing to manipulate God, accepting whatever discipline YHWH allows, and laying his crown completely at God’s feet. And notice: David BOTH prays fervently (‘Turn Ahithophel’s counsel into foolishness!’ v. 31) AND acts wisely (sending Hushai back as a mole, v. 34)—faith and wisdom walking hand in hand!"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "And the king said to Sadoc the priest, Behold, thou shalt return to the city in peace, and Achimaas thy son, and Jonathan the son of Abiathar, your two sons with you.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Behold, I continue in arms in Araboth of the desert, until there come tidings from you to report to me.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "So Sadoc and Abiathar brought back the ark of the Lord to Jerusalem, and it continued there.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And David went up by the ascent of [the mount of] Olives, ascending and weeping, and had his head covered, and went barefooted: and all the people that were with him covered [every] man his head; and they went up, ascending and weeping.",
+      "highlights": [
+        {
+          "phrase": "David went up by the ascent of [the mount of] Olives, ascending and weeping",
+          "tag": "MOUNT OF OLIVES WEEPING · BIRTH OF PSALM 3",
+          "confidence": "locked",
+          "hebrew": "וְדָוִד עֹלֶה בְמַעֲלֵה הַזֵּיתִים עֹלֶה וּבוֹכֶה — ve-David ‘oleh ve-ma‘aleh ha-Zeitim ‘oleh u-vokheh (“and David went up by the ascent of the Mount of Olives, weeping as he went up”)",
+          "lxx_greek": "Καὶ Δαυὶδ ἀνέβαινεν ἐν τῇ ἀναβάσει τῶν Ἐλαιῶν, ἀναβαίνων καὶ κλαίων — Kai Dauid anebainen en tē anabasei tōn Elaiōn, anabainōn kai klaiōn (“And David went up by the ascent of the Mount of Olives, ascending and weeping”)",
+          "nt_anchor": "Ps 3:1–5; Luke 19:41; Zech 14:4",
+          "plain_english": "Check the superscription of Psalm 3 (‘A Psalm of David, when he fled from Absalom his son’): that very night, fleeing barefoot up the Mount of Olives with tens of thousands hunting his life, David lay down in the dust and slept in utter peace—‘I laid me down and slept; I awaked; for YHWH sustained me’ (Ps 3:5)!"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "And it was reported to David, saying, Achitophel also [is] among the conspirators with Abessalom. And David said, O Lord my God, disconcert, I pray thee, the counsel of Achitophel.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "disconcert, I pray thee, the counsel of Achitophel",
+          "note": "One of the shortest, fastest-answered prayers in Scripture! David prays one nine-word plea climbing Olivet—and literally at the top of the ridge (v. 32), God’s answer (Hushai!) is already waiting for him!"
+        }
+      ]
+    },
+    {
+      "verse": 32,
+      "text": "And David came as far as Ros, where he worshipped God: and behold, Chusi the chief friend of David came out to meet him, having rent his garment, and earth [was] upon his head.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And David said to him, If thou shouldest go over with me, then wilt thou be a burden to me;",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "but if thou shall return to the city, and shalt say to Abessalom, Thy brethren are passed over, and the king thy father is passed over after me: and now I am thy servant, O king, suffer me to live: at one time even of late I was the servant of thy father, and now I [am] thy humble servant—so shalt thou disconcert for me the counsel of Achitophel.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And, behold, [there are] there with thee Sadoc and Abiathar the priests; and it shall be that every word that thou shalt hear of the house of the king, thou shalt report it to Sadoc and Abiathar the priests.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Behold, [there are] there with them their two sons, Achimaas the son of Sadoc, and Jonathan the son of Abiathar; and by them ye shall report to me every word which ye shall hear.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "So Chusi the friend of David went into the city, and Abessalom was lately gone into Jerusalem.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why Ahithophel Betrayed David (Connecting 2 Sam 11:3 & 23:34)",
+      "body": "At first glance, Ahithophel’s sudden defection to Absalom feels shocking—he was David’s closest advisor (Ps 41:9; 55:12–14)! Piece two verses together and the motive leaps off the page: 2 Samuel 11:3 names Bathsheba ‘the daughter of Eliam,’ and 2 Samuel 23:34 names ‘Eliam, the son of AHITHOPHEL the Gilonite’! Bathsheba was Ahithophel’s own granddaughter, and Uriah his granddaughter’s husband! Ahithophel had nursed icy, vengeful hatred for years—even advising Absalom to violate David’s concubines in public on the VERY SAME PALACE ROOF where David had watched Bathsheba (16:22)!"
+    }
+  ]
+}

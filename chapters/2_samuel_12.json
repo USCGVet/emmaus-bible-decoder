@@ -1,0 +1,233 @@
+{
+  "book": "2 Samuel",
+  "chapter": 12,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "God sends Nathan the prophet with a disarming courtroom parable of a rich man stealing a poor man’s single beloved ewe lamb. When outraged David pronounces sentence on himself, Nathan drops the thunderbolt—‘Thou art the man!’—exposing every secret act and foretelling the sword that will never leave David’s house. Yet David’s immediate, excuse-free confession (‘I have sinned against the Lord’—giving birth to Psalms 51 and 32!) meets immediate forgiveness, sustaining him through his infant son’s death (‘I shall go to him’) and opening the dawn of grace as Bathsheba bears Solomon—named ‘Jedidiah, Beloved of the Lord.’",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Lord sent Nathan the prophet to David; and he went in to him, and said to him, There were two men in one city, one rich and the other poor.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the rich [man] had very many flocks and herds.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "But the poor [man had] only one little ewe lamb, which he had purchased, and preserved, and reared; and it grew up with himself and his children in common; it ate of his bread and drank of his cup, and slept in his bosom, and was to him as a daughter.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And a traveller came to the rich man, and he spared to take of his flocks and of his herds, to dress for the traveller that came to him; and he took the poor man's lamb, and dressed it for the man that came to him.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And David was greatly moved with anger against the man; and David said to Nathan, [As] the Lord lives, the man that did this thing shall surely die.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And he shall restore the lamb seven-fold, because he has not spared.",
+      "highlights": [
+        {
+          "phrase": "he shall restore the lamb seven-fold",
+          "tag": "MT FOURFOLD VS. LXX SEVENFOLD RESTITUTION",
+          "confidence": "locked",
+          "hebrew": "וְאֶת־הַכִּבְשָׂה יְשַׁלֵּם אַרְבַּעְתָּיִם — ve-et-ha-kivsah yeshallem arba‘tayim (“and the ewe lamb he shall restore fourfold”)",
+          "lxx_greek": "καὶ τὴν ἀμνάδα ἀποτίσει ἑπταπλασίονα — kai tēn amnada apotisei heptaplasiona (“and he shall repay the lamb sevenfold”)",
+          "nt_anchor": "Exod 22:1; Luke 19:8; Prov 6:31",
+          "plain_english": "Fascinating MT ⇄ LXX delta! Standard Hebrew MT reads ‘fourfold’—citing exact Torah theft law for a stolen sheep (Exod 22:1, the exact law Zacchaeus quoted in Luke 19:8!)—and eerily, David went on to lose FOUR sons (Bathsheba’s infant, Amnon, Absalom, and Adonijah)! Brenton’s Septuagint reads ‘sevenfold’ (echoing Prov 6:31 for full restitution). Either way, David condemned himself out of his own mouth!"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And Nathan said to David, Thou art the man that has done this. Thus says the Lord God of Israel, I anointed thee to be king over Israel, and I rescued thee out of the hand of Saul;",
+      "highlights": [
+        {
+          "phrase": "Thou art the man that has done this.",
+          "tag": "‘THOU ART THE MAN!’ · BRAVE PROPHETIC TRUTH",
+          "confidence": "locked",
+          "hebrew": "אַתָּה הָאִישׁ — attah ha-ish (“YOU are the man!”)",
+          "lxx_greek": "Σὺ εἶ ὁ ἀνὴρ ὁ ποιήσας τοῦτο — Sy ei ho anēr ho poiēsas touto (“You are the man who has done this!”)",
+          "nt_anchor": "Matt 14:4; Rom 2:1; Heb 4:12",
+          "plain_english": "Two tiny Hebrew words—attah ha-ish—pierced straight through a full year of royal denial! Notice Nathan’s brilliance: by telling a story first, he bypassed David’s defensive armor and let David’s own awakened conscience render the guilty verdict before revealing the mirror (exactly how Jesus used parables against the Pharisees in Matt 21:33–45!). And notice Nathan’s courage: confronting an absolute monarch who had just arranged a murder could easily have cost Nathan his head (compare John the Baptist confronting Herod in Matt 14:4)."
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "and I gave thee the house of thy lord, and the wives of thy lord into thy bosom, and I gave to thee the house of Israel and Juda; and if that had been little, I would have given thee yet more.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Why hast thou set at nought the word of the Lord, to do that which is evil in his eyes? thou hast slain Urias the Chettite with the sword, and thou hast taken his wife to be thy wife, and thou hast slain him with the sword of the children of Ammon.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now therefore the sword shall not depart from thy house for ever, because thou hast set me at nought, and thou hast taken the wife of Urias the Chettite, to be thy wife.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the sword shall not depart from thy house for ever",
+          "note": "Crucial spiritual distinction: God’s forgiveness removes eternal wrath instantly (v. 13), yet sin’s natural and disciplinary harvest still unfolds across chapters 13–20 (Amnon, Absalom’s public defilement of David’s concubines on the very same roof in 16:22, and Adonijah)—so none may treat grace lightly (Gal 6:7)."
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Thus says the Lord, Behold, I will raise up against thee evil out of thy house, and I will take thy wives before thine eyes, and will give them to thy neighbour, and he shall lie with thy wives in the sight of this sun.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For thou didst it secretly, but I will do this thing in the sight of all Israel, and before this sun.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And David said to Nathan, I have sinned against the Lord. And Nathan said to David, And the Lord has put away thy sin; thou shalt not die.",
+      "highlights": [
+        {
+          "phrase": "I have sinned against the Lord. And Nathan said to David, And the Lord has put away thy sin; thou shalt not die.",
+          "tag": "BROKEN REPENTANCE · BIRTH OF PSALMS 51 & 32",
+          "confidence": "locked",
+          "hebrew": "חָטָאתִי לַיהוָה וַיֹּאמֶר נָתָן אֶל־דָּוִד גַּם־יְהוָה הֶעֱבִיר חַטָּאתְךָ לֹא תָמוּת — chatati la-YHWH vayyomer Natan el-David gam-YHWH he‘evir chattatekha lo tamut (“I have sinned against YHWH! And Nathan said to David, ‘YHWH also has caused your sin to pass over; you shall not die’”)",
+          "lxx_greek": "Ἡμάρτηκα τῷ Κυρίῳ· καὶ εἶπε Νάθαν πρὸς Δαυίδ, Καὶ Κύριος παρεβίβασε τὸ ἁμάρτημά σου, οὐ μὴ ἀποθάνῃς — Hēmartēka tō Kyriō; kai eipe Nathan pros Dauid, Kai Kyrios parebibase to hamartēma sou, ou mē apothanēs (“I have sinned against the Lord. And Nathan said to David, ‘The Lord also has put away your sin; you shall not die’”)",
+          "nt_anchor": "Ps 51:1–4; Ps 32:1–5; 1 John 1:9; Rom 3:25",
+          "plain_english": "Here in one breath is the entire difference between Saul and David! When Samuel confronted Saul, Saul blamed the soldiers, blamed Samuel, and begged to save face before the elders (1 Sam 15:20–30). When Nathan confronted David, David offered ZERO excuses—just two Hebrew words of total brokenness: ‘Chatati la-YHWH’ (‘I have sinned against YHWH!’), pouring out Psalms 51 and 32! And watch the exact Hebrew verb Nathan speaks: ‘he‘evir’ (‘YHWH has caused your sin to PASS OVER / transferred it away’)—looking straight forward to Calvary where God laid our iniquity upon the Lamb (Isa 53:6; Rom 3:25)!"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Only because thou hast given great occasion of provocation to the enemies of the Lord by this thing, thy son also that is born to thee shall surely die.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Nathan departed to his house. And the Lord smote the child, which the wife of Urias the Chettite bore to David, and it was ill.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And David enquired of God concerning the child, and David fasted, and went in and lay all night upon the ground.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the elders of his house arose [and went] to him to raise him up from the ground, but he would not [rise], nor did he eat bread with them.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And it came to pass on the seventh day that the child died: and the servants of David were afraid to tell him that the child was dead; for they said, Behold, while the child was yet alive we spoke to him, and he hearkened not to our voice; and how should we tell him that the child is dead?—so would he do [himself] harm.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And David understood that his servants were whispering, and David perceived that the child was dead: and David said to his servants, Is the child dead? and they said, He is dead.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Then David rose up from the earth, and washed, and anointed himself, and changed his raiment, and went into the house of God, and worshipped him; and went into his own house, and called for bread to eat, and they set bread before him and he ate.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And his servants said to him, What [is] this thing that thou hast done concerning the child? while it was yet living thou didst fast, and weep, and watch: and when the child was dead thou didst rise up, and didst eat bread, and drink.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And David said, While the child yet lived, I fasted and wept; for I said, Who knows if the Lord will pity me, and the child live?",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "But now it is dead, why should I fast thus? shall I be able to bring him back again? I shall go to him, but he shall not return to me.",
+      "highlights": [
+        {
+          "phrase": "I shall go to him, but he shall not return to me.",
+          "tag": "HOPE FOR DECEASED INFANTS",
+          "confidence": "locked",
+          "hebrew": "אֲנִי הֹלֵךְ אֵלָיו וְהוּא לֹא־יָשׁוּב אֵלָי — ani holekh elav ve-hu lo-yashuv elai (“I am going to him, whereas he will not return to me”)",
+          "lxx_greek": "ἐγὼ πορεύσομαι πρὸς αὐτόν, καὶ αὐτὸς οὐκ ἀναστρέψει πρός με — egō poreusomai pros auton, kai autos ouk anastrepsei pros me (“I shall go to him, and he shall not return to me”)",
+          "nt_anchor": "Matt 18:10; 19:14; 1 Thess 4:13–14",
+          "plain_english": "David’s serene faith after his seven-day vigil of tears has comforted grieving parents for three thousand years! Notice David didn’t merely mean ‘we’ll both rot in a hole’—David rose, washed, went straight into God’s sanctuary to WORSHIP (v. 20), and found deep peace in the assurance that he would one day be reunited with his little son in God’s presence (harmonizing with Jesus’s tender words in Matt 19:14: ‘Suffer little children... for of such is the kingdom of heaven’)."
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "And David comforted Bersabee his wife, and he went in to her, and lay with her; and she conceived and bore a son, and he called his name Solomon, and the Lord loved him.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And he sent by the hand of Nathan the prophet, and called his name Jeddedi, for the Lord's sake.",
+      "highlights": [
+        {
+          "phrase": "called his name Jeddedi, for the Lord's sake",
+          "tag": "SOLOMON ‘JEDIDIAH’ · BELOVED OF YHWH",
+          "confidence": "locked",
+          "hebrew": "וַיִּקְרָא אֶת־שְׁמוֹ יְדִידְיָהּ בַּעֲבוּר יְהוָה — vayyiqra et-shemo Yedidyah ba‘avur YHWH (“and called his name Jedidiah [‘Beloved of YHWH’], because of YHWH”)",
+          "lxx_greek": "καὶ ἐκάλεσε τὸ ὄνομα αὐτοῦ Ἰεδδεδί, ἕνεκεν Κυρίου — kai ekalese to onoma autou Ieddedi, heneken Kyriou (“and called his name Jeddedi, for the Lord’s sake”)",
+          "nt_anchor": "Matt 1:6; Matt 3:17; Ps 127:2; Rom 5:20",
+          "plain_english": "Behold the staggering depth of divine grace (‘where sin abounded, grace did much more abound,’ Rom 5:20)! David names their next son Shelomoh (‘Solomon’ = ‘Peaceful/Restored’), and YHWH Himself sends the VERY SAME prophet Nathan who had brought judgment to bestow a personal heaven-sent nickname: ‘Yedidyah’ (‘Beloved of YHWH’—foreshadowing the Father’s voice over Jesus, ‘This is My BELOVED Son,’ Matt 3:17)! Out of David’s worst tragedy, God raised up the royal Messianic ancestor of Christ!"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "And Joab fought against Rabbath of the children of Ammon, and took the royal city.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And Joab sent messengers to David, and said, I have fought against Rabbath, and taken the city of waters.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And now gather the rest of the people, and encamp against the city, and take it beforehand; lest I take the city first, and my name be called upon it.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And David gathered all the people, and went to Rabbath, and fought against it, and took it.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And he took the crown of Molchom their king from off his head, and the weight of it was a talent of gold, with precious stones, and it was upon the head of David; and he carried forth very much spoil of the city.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And he brought forth the people that were in it, and put them under the saw, and under iron harrows, and axes of iron, and made them pass through the brick-kiln: and thus he did to all the cities of the children of Ammon. And David and all the people returned to Jerusalem.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "put them under the saw, and under iron harrows",
+          "note": "Hebrew syntax (using preposition b-, ‘at/with’) is widely understood as conscripting captured Ammonites into hard labor crews working WITH saws, iron picks, and brick-molds rather than torturing civilians (cf. 1 Chr 20:3)."
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Psalm 51 & Psalm 32 — The Prayer Journal Behind 2 Samuel 12:13",
+      "body": "2 Samuel 12:13 gives us only David’s public confession in two words (‘I have sinned against YHWH’). Open Psalm 51 (‘when Nathan the prophet came unto him, after he had gone in to Bathsheba’) and Psalm 32 (‘When I kept silence, my bones waxed old... I acknowledged my sin unto Thee’) to hear what was pouring out of David’s broken heart that very night: ‘Against Thee, Thee only, have I sinned... Create in me a clean heart, O God... Deliver me from bloodguiltiness!’"
+    }
+  ]
+}

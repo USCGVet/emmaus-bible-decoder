@@ -1,0 +1,178 @@
+{
+  "book": "1 Samuel",
+  "chapter": 4,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "After losing 4,000 men to the Philistines at Ebenezer, Israel’s elders treat the Ark of the Covenant like a lucky battlefield talisman—hauling it out of Shiloh without repentance under the corrupt hands of Hophni and Phinehas. Disaster strikes in one shattering day: 30,000 fall, the Ark is captured, Eli’s two sons die together, Eli breaks his neck at the gate, and Phinehas’s dying wife names her newborn ‘Ichabod’ (‘The glory has departed from Israel’).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass in those days that the Philistines gathered themselves together against Israel to war; and Israel went out to meet them and encamped at Aben-ezer, and the Philistines encamped in Aphec.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the Philistines prepare to fight with Israel, and the battle was turned against them; and the men of Israel fell before the Philistines, and there were smitten in the battle in the field four thousand men.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the people came to the camp, and the elders of Israel said, Why has the Lord caused us to fall this day before the Philistines? let us take the ark of our God out of Selom, and let it proceed from the midst of us, and it shall save us from the hand of our enemies.",
+      "highlights": [
+        {
+          "phrase": "let us take the ark of our God out of Selom",
+          "tag": "TALISMANIC RELIGION WITHOUT REPENTANCE",
+          "confidence": "locked",
+          "hebrew": "נִקְחָה אֵלֵינוּ מִשִּׁלֹה אֶת־אֲרוֹן בְּרִית יְהוָה... וְיֹשִׁעֵנוּ — niqchah eleinu mi-Shiloh et-aron berit YHWH... ve-yoshi‘enu (“let us fetch to ourselves from Shiloh the ark of the covenant of YHWH... that IT may save us”)",
+          "lxx_greek": "λάβωμεν τὴν κιβωτὸν τοῦ Θεοῦ ἡμῶν ἐκ Σηλώμ... καὶ σώσει ἡμᾶς — labōmen tēn kibōton tou Theou hēmōn ek Sēlōm... kai sōsei hēmas (“let us take the ark of our God out of Selom... and it shall save us”)",
+          "nt_anchor": "Jer 7:4, 12–14; Ps 78:60–61; Matt 3:9",
+          "plain_english": "Notice the chilling shift of pronoun: ‘Why has YHWH smitten us? Let us fetch the Ark... and IT shall save us!’ Instead of asking WHY God struck them or repenting of Shiloh’s corruption, the elders try to coerce God by dragging His holy furniture into battle. Centuries later, Jeremiah pointed straight back to this ruin when Judah similarly chanted ‘The temple of the Lord!’ as a charm: ‘Go now to my place in Shiloh, and see what I did to it for the wickedness of my people’ (Jer 7:12; Ps 78:60)."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the people sent to Selom, and they take thence the ark of the Lord who dwells between the cherubs: and both the sons of Heli, Ophni and Phinees, [were] with the ark.",
+      "highlights": [
+        {
+          "phrase": "the ark of the Lord who dwells between the cherubs",
+          "tag": "ENTHRONED BETWEEN THE CHERUBIM",
+          "confidence": "locked",
+          "hebrew": "אֲרוֹן בְּרִית־יְהוָה צְבָאוֹת יֹשֵׁב הַכְּרֻבִים — aron berit-YHWH Tseva’ot yoshev ha-keruvim (“the ark of the covenant of YHWH of Hosts who sits enthroned upon the cherubim”)",
+          "lxx_greek": "τὴν κιβωτὸν Κυρίου καθημένου χερουβίμ — tēn kibōton Kyriou kathēmenou cheroubim (“the ark of the Lord who sits enthroned on the cherubim”)",
+          "nt_anchor": "Exod 25:22; Ps 80:1; 99:1; Heb 9:5",
+          "plain_english": "The Ark was never a magical box containing a captive deity—it was the footstool and mercy-seat throne of the invisible King enthroned above the cherubim (Ps 99:1, 5). Yet Hophni and Phinehas—the very sons under divine death sentence (2:34)—escort it into battle."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And it came to pass when the ark of the Lord entered into the camp, that all Israel cried out with a loud voice, and the earth resounded.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the Philistines heard the cry, and the Philistines said, What [is] this great cry in the camp of the Hebrews: and they understood that the ark of the Lord was come into the camp.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the Philistines feared, and said, These are the Gods that are come to them into the camp.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Woe to us, O Lord, deliver us to-day, for such a thing has not happened aforetime: woe to us, who shall deliver us out of the hand of these mighty Gods? these [are] the Gods that smote Egypt with every plague, and in the wilderness.",
+      "highlights": [
+        {
+          "phrase": "smote Egypt with every plague, and in the wilderness",
+          "tag": "PAGAN MEMORY OF THE EXODUS",
+          "confidence": "locked",
+          "hebrew": "הַמַּכִּים אֶת־מִצְרַיִם בְּכָל־מַכָּה בַּמִּדְבָּר — ha-makkim et-Mitsrayim be-khol-makkah bammidbar (“who struck Egypt with every plague in the wilderness”)",
+          "lxx_greek": "οἱ πατάξαντες τὴν Αἴγυπτον ἐν πάσῃ πληγῇ, καὶ ἐν τῇ ἐρήμῳ — hoi pataxantes tēn Aigypton en pasē plēgē, kai en tē erēmō (“who struck Egypt with every plague, and in the wilderness”)",
+          "nt_anchor": "Josh 2:10; 9:9; 1 Sam 6:6",
+          "plain_english": "More than three centuries after the Red Sea, the Philistines still trembled at the memory of Egypt’s ten plagues—even getting their theology slightly garbled (‘these mighty Gods’ in plural, thinking Israel had a pantheon). Ironically, pagan Philistines showed more reverent dread of the Ark than Israel’s own corrupt priests did."
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Strengthen yourselves and behave yourselves like men, O ye Philistines, that ye may not serve the Hebrews as they have served us, but be ye men and fight with them.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they fought with them; and the men of Israel fall, and they fled every man to his tent; and there was a very great slaughter; and there fell of Israel thirty thousand fighting men.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the ark of God was taken, and both the sons of Heli, Ophni and Phinees, died.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And there ran a man of Benjamin out of the battle, and he came to Selom on that day: and his clothes [were] rent, and earth [was] upon his head.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And he came, and behold, Heli was upon the seat by the gate looking along the way, for his heart was greatly alarmed for the ark of God: and the man entered into the city to bring tidings; and the city cried out.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Heli heard the sound of the cry, and said, What [is] the voice of this cry? and the man hasted and went in, and reported to Heli.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Now Heli [was] ninety years old, and his eyes were fixed, and he saw not.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Heli said to them that stood round about him, What [is] the voice of this sound? And the man hasted and advanced to Heli, and said to him, I am he that is come out of the camp, and I have fled from the battle to-day: and Heli said, What [is] the event, [my] son?",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the young man answered and said, The men of Israel fled from the face of the Philistines, and there was a great slaughter among the people, and both thy sons are dead, and the ark of God is taken.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And it came to pass, when he mentioned the ark of God, that he fell from the seat backward near the gate, and his back was broken, and he died, for [he was] an old man and heavy: and he judged Israel twenty years.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "he judged Israel twenty years",
+          "note": "MT vs. LXX chronological detail: Masoretic Hebrew states Eli judged Israel ‘forty years,’ whereas Codex Vaticanus LXX reads ‘twenty years’—a classic textual variant in early Iron Age chronology."
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And his daughter-in-law the wife of Phinees [was] with child, [about] to bring forth; and she heard the tidings, that the ark of God was taken, and that her father-in-law and her husband were dead; and she wept and was delivered, for her pains came upon her.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And in her time she was at the point of death; and the women that stood by her, said to her, Fear not, for thou hast born a son: but she answered not, and her heart did not regard it.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And she called the child Uæbarchaboth, because of the ark of God, and because of her father-in-law, and because of her husband.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "called the child Uæbarchaboth",
+          "note": "Brenton’s Greek transliteration ‘Ouai barchabōth’ (‘Woe! Where is the glory?’) reflects Hebrew I-khavod (‘Ichabod’ — ‘No-glory / Where is glory?’)."
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "And they said, The glory of Israel is departed, forasmuch as the ark of the Lord is taken.",
+      "highlights": [
+        {
+          "phrase": "The glory of Israel is departed, forasmuch as the ark of the Lord is taken.",
+          "tag": "ICHABOD · GLORY DEPARTED & LATER RESTORED",
+          "confidence": "locked",
+          "hebrew": "גָּלָה כָבוֹד מִיִּשְׂרָאֵל כִּי נִלְקַח אֲרוֹן הָאֱלֹהִים — galah khavod mi-Yisra’el ki nilqach aron ha-Elohim (“Glory has gone into exile from Israel, for the ark of God has been taken”)",
+          "lxx_greek": "Ἀπῴκισται δόξα Ἰσραὴλ ἐν τῷ ληφθῆναι τὴν κιβωτὸν Κυρίου — Apōkistai doxa Israēl en tō lēphthēnai tēn kibōton Kyriou (“The glory of Israel has been carried into exile in the taking of the ark of the Lord”)",
+          "nt_anchor": "Ps 78:60–61; Ezek 10:18; John 1:14; Heb 1:3",
+          "plain_english": "Notice the exact Hebrew verb galah (‘gone into exile’ / Greek apōkistai, ‘deported’): God’s Glory went into exile centuries before Judah did! Eli’s unnamed daughter-in-law possessed far deeper spiritual grief than anyone else in Shiloh—mourning the loss of God’s presence even above her husband and father-in-law. Shiloh never became Israel’s sanctuary again (archaeological strata at Khirbet Seilun confirm an Iron I destruction layer around 1050 BC), yet the story of Glory does not end in Ichabod: ‘The Word became flesh and tabernacled among us, and we beheld His GLORY’ (John 1:14)."
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why God Allowed His Own Ark to Be Captured",
+      "body": "Ancient Near Eastern nations believed that capturing an enemy’s sacred emblem proved your god had defeated theirs. By letting the Philistines capture the Ark, YHWH shattered two idols at once: Israel’s idol of assuming God’s presence is an automatic good-luck charm regardless of holiness, and—in the very next chapter—Philistia’s idol Dagon, proving that the ‘captive’ Ark needs zero Israelite soldiers to topple pagan temples from the inside out."
+    }
+  ]
+}

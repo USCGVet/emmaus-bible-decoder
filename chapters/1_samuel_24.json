@@ -1,0 +1,183 @@
+{
+  "book": "1 Samuel",
+  "chapter": 24,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Hiding deep inside a cave at En-Gedi while Saul enters alone unaware, David faces the ultimate test of his calling: his men urge him to seize the throne by killing his enemy on the spot, yet David’s tender conscience smites him merely for cutting the corner of Saul’s robe. Refusing to seize God’s promise by violence against ‘the Lord’s anointed,’ David overcomes evil with good—melting even Saul’s hardened heart to tears and forcing Saul to confess, ‘Thou art more righteous than I... thou shalt surely reign!’",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And David rose up from thence, and dwelt in the narrow passes of Engaddi.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "narrow passes of Engaddi",
+          "note": "En-Gedi (‘Spring of the Wild Goat’) is a lush freshwater waterfall oasis carved into the sheer desert limestone cliffs along the western shore of the Dead Sea, honeycombed with huge natural caves—perfect refuge for 600 men."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And it came to pass when Saul returned from pursuing after the Philistines, that it was reported to him, saying, David [is] in the wilderness of Engaddi.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he took with him three thousand men, chosen out of all Israel, and went to seek David and his men in front of Saddæem.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And he came to the flocks of sheep that were by the way, and there was a cave there; and Saul went in to make preparation, and David and his men were sitting in the inner part of the cave.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the men of David said to him, Behold, this [is] the day of which the Lord spoke to thee, that he would deliver thine enemy into thy hands; and thou shalt do to him as [it is] good in thy sight. So David arose and cut off the skirt of Saul's garment secretly.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And it came to pass after this that David's heart smote him, because he had cut off the skirt of his garment.",
+      "highlights": [
+        {
+          "phrase": "David's heart smote him, because he had cut off the skirt of his garment",
+          "tag": "TENDER CONSCIENCE & SYMBOL OF TORN KINGSHIP",
+          "confidence": "locked",
+          "hebrew": "וַיַּךְ לֵב־דָּוִד אֹתוֹ עַל אֲשֶׁר כָּרַת אֶת־כָּנָף אֲשֶׁר לְשָׁאוּל — vayyakh lev-David oto ‘al asher karat et-kanaf asher le-Sha’ul (“and David’s heart struck him because he had cut off the hem/corner of Saul’s robe”)",
+          "lxx_greek": "καὶ ἐπάταξε καρδία Δαυὶδ αὐτόν, ὅτι ἀφεῖλε τὸ πτερύγιον τῆς διπλοΐδος αὐτοῦ — kai epataxe kardia Dauid auton, hoti apheile to pterygion tēs diploïdos autou (“and David’s heart struck him, because he took away the border of his mantle”)",
+          "nt_anchor": "1 Sam 15:27–28; Num 15:38; Acts 24:16",
+          "plain_english": "In ancient Near Eastern law (and Israel’s Torah, Num 15:38), the bordered hem (‘kanaf’ — literally ‘wing’) of a royal robe represented the king’s identity and authority—remember how Saul tore Samuel’s hem in 15:27! Even though Saul was actively hunting David’s life, David’s conscience stung him for taking even a symbolic piece of God’s anointed king’s authority into his own hands."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And David said to his men, The Lord forbid it me, that I should do this thing to my lord the anointed of the Lord, to lift my hand against him; for he is the anointed of the Lord.",
+      "highlights": [
+        {
+          "phrase": "lift my hand against him; for he is the anointed of the Lord",
+          "tag": "REFUSING SHORTCUTS TO GOD’S PROMISED THRONE",
+          "confidence": "locked",
+          "hebrew": "לִשְׁלֹחַ יָדִי בּוֹ כִּי־מְשִׁיחַ יְהוָה הוּא — lishloach yadi bo ki-meshiach YHWH hu (“to stretch out my hand against him, for he is YHWH’s anointed [Messiah]”)",
+          "lxx_greek": "ἐπενεγκεῖν χεῖρά μου ἐπ’ αὐτόν, ὅτι χριστὸς Κυρίου ἐστὶν οὗτος — epenenkein cheira mou ep’ auton, hoti christos Kyriou estin houtos (“to lay my hand upon him, for this man is the Lord’s Christ/anointed”)",
+          "nt_anchor": "Matt 4:8–10; Rom 13:1–2; 1 Pet 2:13–23",
+          "plain_english": "Notice the temptation David just overcame: his own comrades quoted pseudo-prophecy (‘This is the day the Lord promised!’ v. 5) urging him to take a bloody shortcut to the throne God had promised him! David proved himself a true forerunner of Jesus in the wilderness (Matt 4:8–10): a God-given crown can NEVER be seized by ungodly means."
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "So David persuaded his men by [his] words, and did not suffer them to arise and slay Saul: and Saul arose and went his way.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And David rose up [and went] after him out of the cave: and David cried after Saul, saying, [My] lord, [O] king! and Saul looked behind him, and David bowed with his face to the ground, and did obeisance to him.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And David said to Saul, Why dost thou hearken to the words of the people, saying, Behold, David seeks thy life?",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Behold, thine eyes have seen this day how that the Lord has delivered thee this day into my hands in the cave; and I would not slay thee, but spared thee, and said, I will not lift up my hand against my lord, for he is the Lord's anointed.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And behold, the skirt of thy mantle [is] in my hand, I cut off the skirt, and did not slay thee: know then and see to-day, there is no evil in my hand, nor impiety, nor rebellion; and I have not sinned against thee, yet thou layest snares for my soul to take it.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The Lord judge between me and thee, and the Lord requite thee on thyself: but my hand shall not be upon thee.",
+      "highlights": [
+        {
+          "phrase": "The Lord judge between me and thee, and the Lord requite thee on thyself: but my hand shall not be upon thee.",
+          "tag": "COMMITTING VENGEANCE TO GOD ALONE (1 PET 2:23)",
+          "confidence": "locked",
+          "hebrew": "יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶךָ וּנְקָמַנִי יְהוָה מִמֶּךָּ וְיָדִי לֹא תִהְיֶה־בָּךְ — yishpot YHWH beini u-veinekha u-neqamani YHWH mimmekka ve-yadi lo tihyeh-bakh (“may YHWH judge between me and you, and may YHWH avenge me on you; yet my own hand shall not be against you”)",
+          "lxx_greek": "Δικάσαι Κύριος ἀνὰ μέσον ἐμοῦ καὶ σοῦ, καὶ ἐκδικήσαι με Κύριος ἐκ σοῦ, καὶ ἡ χείρ μου οὐκ ἔσται ἐπὶ σέ — Dikasai Kyrios ana meson emou kai sou, kai ekdikēsai me Kyrios ek sou, kai hē cheir mou ouk estai epi se (“The Lord judge between me and you, and the Lord avenge me of you; yet my hand shall not be upon you”)",
+          "nt_anchor": "Deut 32:35; Rom 12:19; 1 Pet 2:23",
+          "plain_english": "David lives out Deuteronomy 32:35 and Romans 12:19 (‘Vengeance is Mine; I will repay, saith the Lord’) centuries before Paul wrote it—and foreshadows the Suffering Messiah of 1 Peter 2:23, ‘who, when He suffered, He threatened not; but committed Himself to Him that judgeth righteously.’"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "As the old proverb says, Transgression will proceed from the wicked ones: but my hand shall not be upon thee.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And now after whom dost thou come forth, O king of Israel? after whom dost thou pursue? after a dead dog, and after a flea?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "after a dead dog, and after a flea",
+          "note": "Self-deprecating ancient Near Eastern royal diplomacy: David humbles himself completely to expose the absurdity of Israel’s entire royal army mobilizing to hunt one harmless loyal servant."
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "The Lord be judge and umpire between me and thee, the Lord look upon and judge my cause, and rescue me out of thy hand.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And it came to pass when David had finished speaking these words to Saul, that Saul said, [Is] this thy voice, son David? and Saul lifted up his voice, and wept.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Saul said to David, Thou [art] more righteous than I, for thou hast recompensed me good, but I have recompensed thee evil.",
+      "highlights": [
+        {
+          "phrase": "Thou [art] more righteous than I, for thou hast recompensed me good, but I have recompensed thee evil.",
+          "tag": "OVERCOMING EVIL WITH GOOD (ROM 12:20–21)",
+          "confidence": "locked",
+          "hebrew": "צַדִּיק אַתָּה מִמֶּנִּי כִּי אַתָּה גְּמַלְתַּנִי הַטּוֹבָה וַאֲנִי גְּמַלְתִּיךָ הָרָעָה — tsaddiq attah mimmenni ki attah gemaltani ha-tovah va-ani gemaltikha ha-ra‘ah (“You are more righteous than I, for you have repaid me good, whereas I have repaid you evil”)",
+          "lxx_greek": "Δίκαιος σὺ ὑπὲρ ἐμέ, ὅτι σὺ ἀνταπέδωκάς μοι ἀγαθά, ἐγὼ δὲ ἀνταπέδωκά σοι κακά — Dikaios sy hyper eme, hoti sy antapedōkas moi agatha, egō de antapedōka soi kaka (“You are more righteous than I, for you have repaid me good, whereas I have repaid you evil”)",
+          "nt_anchor": "Prov 25:21–22; Rom 12:20–21; Matt 5:44",
+          "plain_english": "David’s restraint heaped ‘coals of fire’ upon Saul’s head (Prov 25:21–22; Rom 12:20), breaking through years of paranoid rage until Saul wept aloud and publicly conceded David’s coming kingdom (v. 21)! Yet notice David’s sober wisdom in v. 23: he forgave Saul and spared his life, yet did NOT foolishly walk back into Saul’s palace—he returned to the stronghold, knowing emotional tears are not yet lasting repentance."
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And thou hast told me to-day what good thou hast done me, how the Lord shut me up into thy hands to-day, and thou didst not slay me.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And if any one should find his enemy in distress, and should send him forth in a good way, then the Lord will reward him good, as thou hast done this day.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And now, behold, I know that thou shalt surely reign, and the kingdom of Israel shall be established in thy hand.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Now then swear to me by the Lord, that thou wilt not destroy my seed after me, that thou wilt not blot out my name from the house of my father.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "So David swore to Saul: and Saul departed to his place, and David and his men went up to the strong-hold of Messera.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Psalm 57 & Psalm 142 — Sung From the Dark of the Cave",
+      "body": "Both Psalm 57 (‘when he fled from Saul in the cave’) and Psalm 142 (‘A Prayer when he was in the cave’) reflect David’s nights in caves like Adullam and En-Gedi. While Saul stalked the mouth of the cavern, David sang in the pitch black: ‘My soul is among lions... Be Thou exalted, O God, above the heavens!’ (Ps 57:4–5). What looks like a dark cave to our eyes is often the resonance chamber where God tunes our deepest praise."
+    }
+  ]
+}

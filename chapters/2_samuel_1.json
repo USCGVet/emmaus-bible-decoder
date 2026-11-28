@@ -1,0 +1,203 @@
+{
+  "book": "2 Samuel",
+  "chapter": 1,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Returning to Ziklag from defeating the Amalekites, David receives news of Mount Gilboa from an opportunistic Amalekite who brings Saul’s crown and armband, boasting that he finished off the wounded king to win David’s favor. Instead of rewarding the regicide, David weeps, fasts, executes the man on his own confession for touching ‘the Lord’s anointed,’ and composes ‘The Song of the Bow’—recorded in the lost Book of Jashar (‘Book of Right’)—honoring even his fallen persecutor Saul alongside his beloved covenant brother Jonathan.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass after Saul was dead, that David returned from smiting Amalec, and David abode two days in Sekelac.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And it came to pass on the third day, that, behold, a man came from the camp, from the people of Saul, and his garments were rent, and earth [was] upon his head: and it came to pass when he went in to David, that he fell upon the earth, and did obeisance to him.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And David said to him, Whence comest thou? and he said to him, I have escaped out of the camp of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And David said to him, What [is] the matter? tell me. And he said, The people fled out of the battle, and many of the people have fallen and are dead, and Saul and Jonathan his son are dead.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And David said to the young man who brought him the tidings, How knowest thou that Saul and Jonathan his son are dead?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the young man that brought the tidings, said to him, I happened accidentally to be upon mount Gelbue; and, behold, Saul was leaning upon his spear, and, behold, the chariots and captains of horse pressed hard upon him.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he looked behind him, and saw me, and called me; and I said, Behold, [here am] I.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And he said to me, Who art thou? and I said, I am an Amalekite.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And he said to me, Stand, I pray thee, over me, and slay me, for a dreadful darkness has come upon me, for all my life [is] in me.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "So I stood over him and slew him, because I knew he would not live after he was fallen; and I took the crown that was upon his head, and the bracelet that was upon his arm, and I have brought them hither to my lord.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "took the crown that was upon his head, and the bracelet that was upon his arm",
+          "note": "How do 1 Sam 31:4 (Saul fell on his own sword) and 2 Sam 1:10 (the Amalekite claims he slew Saul) fit? Look at the Amalekite’s motive (2 Sam 4:10): he scavenged Saul’s crown and royal armband from the battlefield corpse and invented a mercy-killing tale expecting a cash reward from David—a deadly miscalculation!"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And David laid hold of his garments, and rent them; and all the men who were with him rent their garments.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And they lamented, and wept, and fasted till evening, for Saul and for Jonathan his son, and for the people of Juda, and for the house of Israel, because they were smitten with the sword.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And David said to the young man who brought the tidings to him, Whence art thou? and he said, I am the son of an Amalekite sojourner.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And David said to him, How was it thou wast not afraid to lift thy hand to destroy the anointed of the Lord?",
+      "highlights": [
+        {
+          "phrase": "How was it thou wast not afraid to lift thy hand to destroy the anointed of the Lord?",
+          "tag": "REVERENCE FOR GOD’S ANOINTED EVEN IN DEATH",
+          "confidence": "locked",
+          "hebrew": "אֵיךְ לֹא יָרֵאתָ לִשְׁלֹחַ יָדְךָ לְשַׁחֵת אֶת־מְשִׁיחַ יְהוָה — eikh lo yareta lishloach yadekha le-shachet et-meshiach YHWH (“How were you not afraid to stretch out your hand to destroy YHWH’s anointed?”)",
+          "lxx_greek": "Πῶς οὐκ ἐφοβήθης ἐπενεγκεῖν χεῖρά σου διαφθεῖραι τὸν χριστὸν Κυρίου — Pōs ouk ephobēthēs epenenkein cheira sou diaphtheirai ton christon Kyriou (“How were you not afraid to stretch forth your hand to destroy the Lord’s anointed [Christ]?”)",
+          "nt_anchor": "1 Sam 24:6; 26:9; 2 Sam 4:10; Rom 13:1–2",
+          "plain_english": "What biting historical irony! An AMALEKITE—one of the very people Saul disobediently spared back in 1 Samuel 15—now arrives claiming he gave Saul his deathblow (almost certainly a greedy lie fabricated after looting Saul’s corpse on Gilboa, compare 1 Sam 31:4–5)! Twice David refused to kill Saul when he had him dead to rights; now he executes the boastful opportunist on his own testimony (‘thy mouth has testified against thee,’ v. 16), proving before all Israel that David’s throne will never rest on assassination."
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And David called one of his young men, and said, Go and fall upon him: and he smote him, and he died.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And David said to him, Thy blood [be] upon thine own head; for thy mouth has testified against thee, saying, I have slain the anointed of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And David lamented with this lamentation over Saul and over Jonathan his son.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And he gave orders to teach it the sons of Juda: behold, it is written in the book of Right.",
+      "highlights": [
+        {
+          "phrase": "it is written in the book of Right",
+          "tag": "THE BOOK OF JASHAR (JOSH 10:13)",
+          "confidence": "locked",
+          "hebrew": "הִנֵּה כְתוּבָה עַל־סֵפֶר הַיָּשָׁר — hinneh khetuvah ‘al-sefer ha-yashar (“behold, it is written in the Book of the Upright [Sefer ha-Yashar]”)",
+          "lxx_greek": "ἰδοὺ γέγραπται ἐπὶ βιβλίου τοῦ εὐθοῦς — idou gegraptai epi bibliou tou euthous (“behold, it is written in the Book of the Upright/Right”)",
+          "nt_anchor": "Josh 10:13; 1 Kgs 8:53 (LXX)",
+          "plain_english": "Just as Joshua 10:13 cited the ancient Israelite poetic chronicle Sefer ha-Yashar (‘Book of the Upright/Right’ — KJV ‘Book of Jasher’) for the Long Day of Gibeon, 2 Samuel 1:18 cites that same lost anthology for David’s ‘Song of the Bow.’ (Note: modern books sold online as ‘The Book of Jasher’ are medieval/18th-century fabrications; the true ancient anthology did not survive outside these inspired biblical excerpts.)"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Set up a pillar, O Israel, for the slain that died upon thy high places: how are the mighty fallen!",
+      "highlights": [
+        {
+          "phrase": "how are the mighty fallen!",
+          "tag": "GENEROUS GRIEF OVER A FALLEN ENEMY",
+          "confidence": "locked",
+          "hebrew": "אֵיךְ נָפְלוּ גִבּוֹרִים — eikh nafelu gibborim (“How have the mighty fallen!”)",
+          "lxx_greek": "πῶς ἔπεσαν δυνατοί — pōs epesan dynatoi (“How have the mighty fallen!”)",
+          "nt_anchor": "Prov 24:17; Matt 5:44; 2 Sam 1:25, 27",
+          "plain_english": "Repeated three times as a tolling funeral bell (vv. 19, 25, 27), David’s elegy reveals the sheer greatness of his heart. Saul had hunted David like a wild animal for a decade—yet David refuses to gloat (Prov 24:17: ‘Rejoice not when thine enemy falleth’), utters not one bitter word about Saul’s sins, and honors everything noble Saul had ever done for Israel (vv. 23–24)!"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Tell it not in Geth, and tell it not as glad tidings in the streets of Ascalon, lest the daughters of the Philistines rejoice, lest the daughters of the uncircumcised triumph.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Tell it not in Geth, and tell it not as glad tidings in the streets of Ascalon",
+          "note": "Notice again the Greek word ‘euangelizesthe’ (‘preach glad tidings / gospel’): David grieves that pagan Philistines would celebrate the humiliation of God’s people—showing true zeal for God’s honor above personal vindication."
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Ye mountains of Gelbue, let not dew nor rain descend upon you, nor fields of first-fruits [be upon you], for there the shield of the mighty ones has been grievously assailed; the shield of Saul was not anointed with oil.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "From the blood of the slain, and from the fat of the mighty, the bow of Jonathan returned not empty; and the sword of Saul turned not back empty.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Saul and Jonathan, the beloved and the beautiful, were not divided: comely [were they] in their life, and in their death they were not divided: [they were] swifter than eagles, and they were stronger than lions.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Daughters of Israel, weep for Saul, who clothed you with scarlet together with your adorning, who added golden ornaments to your apparel.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "How are the mighty fallen in the midst of the battle! O Jonathan, even the slain ones upon thy high places!",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "I am grieved for thee, my brother Jonathan; thou wast very lovely to me; thy love to me was wonderful beyond the love of women.",
+      "highlights": [
+        {
+          "phrase": "thy love to me was wonderful beyond the love of women",
+          "tag": "SACRIFICIAL COVENANT BROTHERHOOD",
+          "confidence": "locked",
+          "hebrew": "נִפְלְאַתָה אַהֲבָתְךָ לִי מֵאַהֲבַת נָשִׁים — nifle’atah ahavatekha li me-ahavat nashim (“wonderful was your covenant love [ahavah] to me, surpassing the love of women”)",
+          "lxx_greek": "ἐθαυμαστώθη ἡ ἀγάπησίς σου ἐμοὶ ὑπὲρ ἀγάπησιν γυναικῶν — ethaumastōthē hē agapēsis sou emoi hyper agapēsin gynaikōn (“your love to me was wonderful beyond the love of women”)",
+          "nt_anchor": "1 Sam 18:3; 20:17; John 15:13; Prov 18:24",
+          "plain_english": "In ancient Near Eastern diplomacy, ahavah (‘love’) is the exact technical term for loyal covenant devotion (used of vassal-king and treaty-brother loyalty, and of God’s covenant love for Israel!). Notice David is speaking as a man who had just seen Saul’s own daughter Michal given to another man while Jonathan literally gave up a kingdom and risked his father’s spear to protect David’s life—a pure, selfless brotherhood echoing Jesus’s words: ‘Greater love hath no man than this, that a man lay down his life for his friends’ (John 15:13)."
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "How are the mighty fallen, and the weapons of war perished!",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why David Refused to Rejoice When His Persecutor Fell",
+      "body": "Anyone with a small soul would have thrown a banquet when Saul died—finally free after ten years in caves! Instead, David tore his clothes, fasted till dusk, executed the man who claimed credit for Saul’s death, and taught all Judah a song honoring Saul and Jonathan’s valor. That single day proved David’s heart was ready to unite a fractured twelve-tribe nation rather than rule as a partisan warlord."
+    }
+  ]
+}

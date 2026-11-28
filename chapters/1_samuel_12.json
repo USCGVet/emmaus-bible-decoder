@@ -1,0 +1,193 @@
+{
+  "book": "1 Samuel",
+  "chapter": 12,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "At Gilgal, aged Samuel delivers his covenant farewell address—like Moses in Deuteronomy and Joshua in Joshua 24—calling heaven and earth to witness his stainless integrity (echoed by Zacchaeus in Luke 19:8), rehearsing Israel’s deliverance from Egypt through the Judges, and calling down astonishing wheat-harvest thunder and rain to awaken Israel’s conscience. Even after exposing their sin in demanding a king, Samuel anchors Israel in the irrevocable Joseph-Charter promise: ‘For the Lord will not cast off His people for His great name’s sake’ (v. 22 → Rom 11:1–2).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And Samuel said to all Israel, Behold, I have hearkened to your voice in all things that ye have said to me, and I have set a king over you.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And now, behold, the king goes before you; and I am grown old and shall rest; and, behold, my sons [are] among you; and, behold, I have gone about before you from my youth to this day.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Behold, [here am] I, answer against me before the Lord and before his anointed: whose calf have I taken? or whose ass have I taken? or whom of you have I oppressed? or whom have I been violent with? or from whose hand have I taken a bribe, even [to] a sandal? bear witness against me, and I will make restitution to you.",
+      "highlights": [
+        {
+          "phrase": "whose calf have I taken? or whose ass have I taken?",
+          "tag": "STUDY NOTE: STAINLESS INTEGRITY & ZACCHAEUS (LUKE 19:8)",
+          "confidence": "locked",
+          "hebrew": "אֶת־שׁוֹר מִי לָקַחְתִּי וַחֲמוֹר מִי לָקַחְתִּי וְאֶת־מִי עָשַׁקְתִּי... וְאָשִׁיב לָכֶם — et-shor mi laqachti va-chamor mi laqachti ve-et-mi ‘ashaqti... ve-ashiv lakhem (“whose ox have I taken, or whose donkey have I taken, or whom have I defrauded... and I will restore it to you!”)",
+          "lxx_greek": "μόσχον τίνος εἴληφα; ἢ ὄνον τίνος εἴληφα; ἢ τίνα κατεδυνάστευσα ὑμῶν;... καὶ ἀποδώσω ὑμῖν — moschon tinos eilēpha? ē onon tinos eilēpha? ē tina katedynasteusa hymōn?... kai apodōsō hymin (“whose calf have I taken? or whose ass have I taken? or whom of you have I oppressed?... and I will make restitution to you”)",
+          "nt_anchor": "Luke 19:8; Acts 20:33; Num 16:15; Sirach 46:19",
+          "plain_english": "Study Note Parallel: Samuel’s transparent offer—‘if I have defrauded or oppressed anyone, bear witness and I will make restitution’ (echoed in Sirach 46:19 and Paul’s farewell in Acts 20:33, ‘I have coveted no man’s silver, or gold’)—provides the exact Old Testament backdrop to repentant Zacchaeus standing before Jesus in Luke 19:8: ‘If I have taken any thing from any man by false accusation, I restore him fourfold.’ Even more striking: Luke 19 contains BOTH Samuel’s restitution scene (19:8 ↔ 1 Sam 12:3) AND the Parable of the Rejected King (19:14, 27 ↔ 1 Sam 8:7; 11:12) in the VERY SAME CHAPTER!"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And they said to Samuel, Thou hast not injured us, and thou hast not oppressed us; and thou hast not afflicted us, and thou hast not taken anything from any one's hand.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And Samuel said to the people, The Lord [is] witness among you, and his anointed [is] witness this day, that ye have not found anything in my hand: and they said, [He is] witness.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Samuel spoke to the people, saying, The Lord who appointed Moses and Aaron [is] witness, who brought our fathers up out of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And now stand still, and I will judge you before the Lord; and I will relate to you all the righteousness of the Lord, the things which he has wrought among you and your fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "When Jacob and his sons went into Egypt, and Egypt humbled them, then our fathers cried to the Lord, and the Lord sent Moses and Aaron; and they brought our fathers out of Egypt, and he made them to dwell in this place.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And they forgot the Lord their God, and he sold them into the hands of Sisara captain of the host of Jabis king of Asor, and into the hands of the Philistines, and into the hands of the king of Moab; and he fought with them.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they cried to the Lord, and said, We have sinned, for we have forsaken the Lord, and have served Baalim and the groves: and now deliver us out of the hand of our enemies, and we will serve thee.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And he sent Jerobaal, and Barac, and Jephthae, and Samuel, and rescued us out of the hand of our enemies round about, and ye dwelt in security.",
+      "highlights": [
+        {
+          "phrase": "Jerobaal, and Barac, and Jephthae, and Samuel",
+          "tag": "LXX SOLVES MT’S MYSTERIOUS ‘BEDAN’",
+          "confidence": "locked",
+          "hebrew": "יְרֻבַּעַל וְאֶת־בְּדָן וְאֶת־יִפְתָּח וְאֶת־שְׁמוּאֵל — Yerubba‘al ve-et-Bedan ve-et-Yiftach ve-et-Shemu’el (“Jerubbaal [Gideon], and Bedan [unknown in Judges!], and Jephthah, and Samuel”)",
+          "lxx_greek": "τὸν Ἰεροβαάλ, καὶ τὸν Βαράκ, καὶ τὸν Ἰεφθάε, καὶ τὸν Σαμουήλ — ton Ierobaal, kai ton Barak, kai ton Iephthae, kai ton Samouēl (“Jerobaal, and Barak, and Jephthah, and Samuel”)",
+          "nt_anchor": "Heb 11:32; Judg 4:6",
+          "plain_english": "A textbook MT ⇄ LXX textual gem! Standard Hebrew MT lists an otherwise nonexistent judge named ‘Bedan’ (בדן) right between Gideon and Jephthah. Look at the Hebrew letters: Barak (ברק) and Bedan (בדן) differ by tiny graphic strokes (r/d and q/n)! Brenton’s Septuagint and the Syriac Peshitta preserve the original reading—‘Barak’—matching the exact four names listed together in Hebrews 11:32 (‘Gedeon, and of Barak, and of Samson, and of Jephthae... and Samuel’)!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And ye saw that Naas king of the children of Ammon came against you, and ye said, Nay, none but a king shall reign over us; whereas the Lord our God [is] our king.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And now behold the king whom ye have chosen; and behold, the Lord has set a king over you.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "If ye should fear the Lord, and serve him, and hearken to his voice, and not resist the mouth of the Lord, and ye and your king that reigns over you should follow the Lord, [well].",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "But if ye should not hearken to the voice of the Lord, and ye should resist the mouth of the Lord, then shall the hand of the Lord be upon you and upon your king.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And now stand still, and see this great thing, which the Lord will do before your eyes.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "[Is it] not wheat-harvest to-day? I will call upon the Lord, and he shall send thunder and rain; and know ye and see, that your wickedness [is] great which ye have wrought before the Lord, having asked for yourselves a king.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "wheat-harvest to-day? I will call upon the Lord, and he shall send thunder and rain",
+          "note": "In Israel, wheat harvest falls in May–June—the bone-dry Mediterranean summer when rain and thunderstorms are virtually nonexistent (Prov 26:1)! The sudden storm validated Samuel’s word with unmistakable divine power."
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And Samuel called upon the Lord, and the Lord sent thunders and rain in that day; and all the people feared greatly the Lord and Samuel.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And all the people said to Samuel, Pray for thy servants to the Lord thy God, and let us not die; for we have added to all our sins this iniquity, in asking for us a king.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Samuel said to the people, Fear not: ye have [indeed] wrought all this iniquity; only turn not from following the Lord, and serve the Lord with all your heart.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And turn not aside after the [gods] that are nothing, who will do nothing, and will not deliver [you], because they are nothing.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "For the Lord will not cast off his people for his great name's sake, because the Lord graciously took you to himself for a people.",
+      "highlights": [
+        {
+          "phrase": "For the Lord will not cast off his people for his great name's sake",
+          "tag": "JOSEPH CHARTER ANCHOR · VERBATIM ROMANS 11:1–2",
+          "confidence": "locked",
+          "hebrew": "כִּי לֹא־יִטֹּשׁ יְהוָה אֶת־עַמּוֹ בַּעֲבוּר שְׁמוֹ הַגָּדוֹל — ki lo-yittosh YHWH et-‘ammo ba‘avur shemo ha-gadol (“for YHWH will not forsake/cast off His people for the sake of His great Name”)",
+          "lxx_greek": "ὅτι οὐκ ἀπώσεται Κύριος τὸν λαὸν αὐτοῦ διὰ τὸ ὄνομα αὐτοῦ τὸ μέγα — hoti ouk apōsetai Kyrios ton laon autou dia to onoma autou to mega (“for the Lord will not cast off His people on account of His great Name”)",
+          "nt_anchor": "Rom 11:1–2; Ps 94:14; Ezek 36:22–23; Lev 26:44–45",
+          "plain_english": "Read the exact Greek words of LXX 1 Samuel 12:22 (‘ouk apōsetai Kyrios ton laon autou’ — mirrored in LXX Ps 93:14 [MT 94:14]) alongside Paul’s thunderous Joseph-Charter declaration in Romans 11:1–2: ‘Hath God cast away His people? God forbid! God hath NOT cast away His people [ouk apōsato ho Theos ton laon autou] which He foreknew!’ Even right after confronting Israel’s grave national sin of rejecting God’s kingship (vv. 17–20), Samuel grounds Israel’s survival not in Israel’s perfection, but in God’s own great Name and gracious election."
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And far be it from me to sin against the Lord in ceasing to pray for you: but I will serve the Lord, and shew you the good and the right way.",
+      "highlights": [
+        {
+          "phrase": "far be it from me to sin against the Lord in ceasing to pray for you",
+          "tag": "INTERCESSION AS A SACRED DUTY",
+          "confidence": "locked",
+          "hebrew": "חָלִילָה לִּי מֵחֲטֹא לַיהוָה מֵחֲדֹל לְהִתְפַּלֵּל בַּעַדְכֶם — chalilah li me-chato la-YHWH me-chadol le-hitpallel ba‘adkhem (“far be it from me to sin against YHWH by ceasing to pray for you”)",
+          "lxx_greek": "καὶ ἐμοὶ μηδαμῶς τοῦ ἁμαρτεῖν τῷ Κυρίῳ ἀνιέναι τοῦ προσεύχεσθαι περὶ ὑμῶν — kai emoi mēdamōs tou hamartein tō Kyriō anienai tou proseuchesthai peri hymōn (“and far be it from me to sin against the Lord in ceasing to pray for you”)",
+          "nt_anchor": "Rom 10:1; Heb 7:25; Jer 15:1; 1 Thess 5:17",
+          "plain_english": "Even though Israel sidelined Samuel as civil leader, he refused to grow bitter—calling failure to intercede for God’s people a ‘sin against the Lord.’ Jeremiah 15:1 later pairs Moses and Samuel as the two supreme intercessors in Israel’s history—both pointing forward to Christ who ‘ever liveth to make intercession’ (Heb 7:25)."
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "Only fear the Lord, and serve him in truth and with all your heart, for ye see what great things he has wrought with you.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "fear the Lord, and serve him in truth and with all your heart",
+          "note": "Samuel’s timeless covenant summary: gratitude for ‘what great things He has wrought’ is always the fuel of true obedience—not bare terror, but awestruck loyalty."
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "But if ye continue to do evil, then shall ye and your king be consumed.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Why Luke 19 Echoes 1 Samuel 8–12 Three Times in One Chapter",
+      "body": "Step back and marvel at the deep scriptural unity we uncovered across the user’s study notes: in Luke 19—Jesus’s final approach to Jerusalem as King—Luke weaves together (1) Zacchaeus’s restitution vow (Luke 19:8 ↔ 1 Sam 12:3), (2) the rebellious citizens crying ‘We will not have this man to reign over us’ and the demand to slay the rebels (Luke 19:14, 27 ↔ 1 Sam 8:7; 10:27; 11:12–13), and (3) the enemy besieging the city on every side (Luke 19:43 ↔ 1 Sam 11:1). Jesus deliberately presented Himself as the true Anointed King succeeding where Saul failed."
+    }
+  ]
+}

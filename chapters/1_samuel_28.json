@@ -1,0 +1,193 @@
+{
+  "book": "1 Samuel",
+  "chapter": 28,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "With the Philistine host massed at Shunem and heaven completely silent—answering neither by dreams, Urim (‘manifestations’), nor prophets—desperate King Saul disguises himself at night and violates his own royal law to consult a medium at Endor. To the necromancer’s sheer terror, God overrides her dark arts and allows the genuine spirit of deceased Samuel to ascend (confirmed by Second Temple witness Sirach 46:20!)—calling the unseen spirit ‘elohim’ (v. 13) and pronouncing Saul’s final doom on Mount Gilboa the very next day.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass in those days that the Philistines gathered themselves together with their armies to go out to fight with Israel; and Anchus said to David, Know surely, that thou shalt go forth to battle with me, [thou], and thy men.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And David said to Anchus, Thus now thou shalt know what thy servant will do. And Anchus said to David, So will I make thee captain of my body-guard continually.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Samuel died, and all Israel lamented for him, and they bury him in his city, in Armathaim. And Saul had removed those who had in them divining spirits, and the wizards, out of the land.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the Philistines assemble themselves, and come and encamp in Sonam: and Saul gathers all the men of Israel, and they encamp in Gelbue.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And Saul saw the camp of the Philistines, and he was alarmed, and his heart was greatly dismayed.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Saul enquired of the Lord; and the Lord answered him not by dreams, nor by manifestations, nor by prophets.",
+      "highlights": [
+        {
+          "phrase": "the Lord answered him not by dreams, nor by manifestations, nor by prophets",
+          "tag": "THE DEAFENING SILENCE OF HEAVEN",
+          "confidence": "locked",
+          "hebrew": "וְלֹא עָנָהוּ יְהוָה גַּם בַּחֲלֹמוֹת גַּם בָּאוּרִים גַּם בַּנְּבִיאִם — ve-lo ‘anahu YHWH gam ba-chalomot gam ba-Urim gam bannevi’im (“and YHWH did not answer him—either by dreams, or by Urim, or by prophets”)",
+          "lxx_greek": "καὶ οὐκ ἀπεκρίθη αὐτῷ Κύριος ἐν τοῖς ἐνυπνίοις, καὶ ἐν τοῖς δήλοις, καὶ ἐν τοῖς προφήταις — kai ouk apekrithē autō Kyrios en tois enypniois, kai en tois dēlois, kai en tois prophētais (“and the Lord did not answer him by dreams, nor by manifestations [Urim], nor by prophets”)",
+          "nt_anchor": "Prov 1:24–28; Amos 8:11; 1 Chr 10:13–14; 1 Sam 15:23",
+          "plain_english": "Notice the chilling fulfillment of Samuel’s warning in 15:23 (‘rebellion is as the sin of divination’): Saul had slaughtered the priests who bore the Urim (22:18, LXX ‘dēlois’ = ‘manifestations’), driven away David, and ignored Samuel while he lived. Now in terror he wants God’s tactical advice without God’s Lordship (1 Chr 10:13–14 explicitly sums up Saul’s death: ‘for asking counsel of one that had a familiar spirit... and enquired not of the Lord’)."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Then Saul said to his servants, Seek for me a woman who has in her a divining spirit, and I will go to her, and enquire of her: and his servants said to him, Behold, [there is] a woman who has in her a divining spirit at Aendor.",
+      "highlights": [
+        {
+          "phrase": "a woman who has in her a divining spirit at Aendor",
+          "tag": "NECROMANCY STRICTLY FORBIDDEN BY TORAH",
+          "confidence": "locked",
+          "hebrew": "אֵשֶׁת בַּעֲלַת־אוֹב בְּעֵין דּוֹר — eshet ba‘alat-ov be-‘Ein Dor (“a woman who is mistress of a spirit-pit/medium [ov] at En-Dor”)",
+          "lxx_greek": "γυνὴ ἐγγαστρίμυθος ἐν Ἀενδώρ — gynē engastrimythos en Aendōr (“a woman with a belly-speaking/divining spirit [ventriloquist-medium] at Endor”)",
+          "nt_anchor": "Deut 18:10–12; Lev 19:31; 20:6, 27; Isa 8:19; Acts 16:16",
+          "plain_english": "Torah strictly outlawed consulting mediums and summoning the dead (Lev 19:31; Deut 18:10–12), and Isaiah 8:19 mocks the folly of seeking the living among the dead instead of turning to the Law and Testimony! Look at the LXX Greek term engastrimythos (‘belly-speaker’ — someone through whom a familiar spirit speaks in an eerie voice, closely linked to the ‘python’ divining spirit Paul cast out in Acts 16:16!). Saul’s own servants instantly knew where an underground medium operated despite Saul’s ban."
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And Saul disguised himself, and put on other raiment, and he goes, and two men with him, and they come to the woman by night; and he said to her, Divine to me, I pray thee, by the divining spirit within thee, and bring up to me him whom I shall name to thee.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the woman said to him, Behold now, thou knowest what Saul has done, how he has cut off those who had in them divining spirits, and the wizards from the land, and why dost thou spread a snare for my life to destroy it?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And Saul swore to her, and said, [As] the Lord lives, no injury shall come upon thee on this account.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the woman said, Whom shall I bring up to thee? and he said, Bring up to me Samuel.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the woman saw Samuel, and cried out with a loud voice: and the woman said to Saul, Why hast thou deceived me? for thou art Saul.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And the king said to her, Fear not; tell me whom thou hast seen. And the woman said to him, I saw gods ascending out of the earth.",
+      "highlights": [
+        {
+          "phrase": "I saw gods ascending out of the earth",
+          "tag": "KEY HEBREW ‘ELOHIM’ INSIGHT: UNSEEN SPIRITUAL BEING",
+          "confidence": "locked",
+          "hebrew": "אֱלֹהִים רָאִיתִי עֹלִים מִן־הָאָרֶץ — elohim ra’iti ‘olim min-ha-arets (“an elohim [divine/otherworldly spirit-being] I saw ascending out of the earth”)",
+          "lxx_greek": "θεοὺς ἑώρακα ἀναβαίνοντας ἐκ τῆς γῆς — theous heōraka anabainontas ek tēs gēs (“gods [otherworldly spirits] I have seen ascending out of the earth”)",
+          "nt_anchor": "Ps 82:1, 6; Deut 32:8; Luke 24:37–39",
+          "plain_english": "A HUGE biblical-languages revelation that clears up endless confusion across the Old Testament! Why does the woman call the departed human spirit of Samuel ‘elohim’ (plural form, rendered ‘gods’)? Because in ancient Hebrew, ‘elohim’ is NOT a proper name meaning ‘omnipotent Creator’—it is a REALM-OF-RESIDENCE term meaning ‘an inhabitant of the unseen spiritual world’ (used for YHWH as Supreme Creator, for heavenly Divine Council members in Ps 82, for pagan deities, AND here for a departed human spirit ascending from Sheol!). YHWH alone is the uncreated ‘Elohim of elohim’ (Deut 10:17)."
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And he said to her, What didst thou perceive? and she said to him, An upright man ascending out of the earth, and he [was] clothed with a mantle. And Saul knew that this was Samuel, and he stooped with his face to the earth, and did obeisance to him.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "An upright man ascending out of the earth",
+          "note": "Neat single-letter MT ⇄ LXX delta: MT reads ‘ish zaqen’ (‘an OLD man,’ זָקֵן), whereas LXX read ‘ish zaqef’ (‘an UPRIGHT/ERECT man,’ זָקֵף)—one Hebrew consonant stroke apart!"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And Samuel said, Why hast thou troubled me, that I should come up? And Saul said, I am greatly distressed, and the Philistines war against me, and God has departed from me, and no longer hearkens to me either by the hand of prophets or by dreams: and now I have called thee to tell me what I shall do.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Samuel said, Why askest thou me, whereas the Lord has departed from thee, and taken part with thy neighbour?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "taken part with thy neighbour",
+          "note": "MT reads ‘and has become thine enemy’ (‘arekha), whereas LXX (and Targum/Peshitta) reads ‘and is with thy neighbour’ (le-re‘ekha)—matching v. 17 ‘thy neighbour David’ and 15:28!"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And the Lord has done to thee, as the Lord spoke by me; and the Lord will rend thy kingdom out of thy hand, and will give it to thy neighbour David,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "because thou didst not hearken to the voice of the Lord, and didst not execute his fierce anger upon Amalec, therefore the Lord has done this thing to thee this day.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the Lord shall deliver Israel with thee into the hands of the Philistines, and to-morrow thou and thy sons with thee shall fall, and the Lord shall deliver the army of Israel into the hands of the Philistines.",
+      "highlights": [
+        {
+          "phrase": "to-morrow thou and thy sons with thee shall fall",
+          "tag": "WAS IT REALLY SAMUEL? · SIRACH 46:20 WITNESS",
+          "confidence": "locked",
+          "hebrew": "וּמָחָר אַתָּה וּבָנֶיךָ עִמִּי — u-machar attah u-vanekha ‘immi [MT literally: ‘tomorrow you and your sons shall be WITH ME’ — in Sheol/the realm of the dead!] (“and tomorrow you and your sons shall be with me”)",
+          "lxx_greek": "καὶ αὔριον σὺ καὶ οἱ υἱοί σου μετὰ σοῦ πεσοῦνται — kai ayrion sy kai hoi huioi sou meta sou pesountai (“and tomorrow you and your sons with you shall fall”)",
+          "nt_anchor": "Sirach 46:20; 1 Sam 31:6; Luke 16:22–26",
+          "plain_english": "Readers have long asked: did the medium summon a demon impersonating Samuel, or did God Himself allow Samuel’s real spirit to appear? Look closely at FOUR decisive clues in the text itself: (1) The medium SCREAMS in terror the moment Samuel appears (v. 12)—proving she did NOT control or expect what happened! (2) The inspired narrator repeatedly calls him simply ‘Samuel’ without any quotation marks (vv. 12, 14, 15, 16, 20). (3) Every word he speaks is 100% pure prophetic truth invoking YHWH’s Name SEVEN TIMES and predicting Saul’s exact next-day death! (4) Second Temple Judaism’s Ben Sira (Sirach 46:20, ~180 BC) explicitly affirms it was truly Samuel: ‘Even after he fell asleep he prophesied and made known to the king his death!’ Note also MT ‘with me’ (in Sheol, the common realm of the dead before Christ’s resurrection, Luke 16:22–26) vs. LXX ‘shall fall.’"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And Saul instantly fell at his full length upon the earth, and was greatly afraid because of the words of Samuel; and there was no longer any strength in him, for he had eaten no bread all that day, and all that night.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the woman went in to Saul, and saw that he was greatly disquieted, and said to him, Behold now, thine handmaid has hearkened to thy voice, and I have put my life in my hand, and have heard the words which thou hast spoken to me.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And now hearken, I pray thee, to the voice of thine handmaid, and I will set before thee a morsel of bread, and eat, and thou shalt be strengthened, for thou wilt be going on thy way.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "But he would not eat; so his servants and the woman constrained him, and he hearkened to their voice, and rose up from the earth, and sat upon a bench.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the woman had a fat heifer in the house; and she hasted and slew it; and she took meal and kneaded it, and baked unleavened cakes.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And she brought [the meat] before Saul, and before his servants; and they ate, and rose up, and departed that night.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Saul’s Last Supper in the Dark (vv. 20–25)",
+      "body": "Watch the haunting tragic artistry of 1 Samuel 28: Saul walks into Endor at night, falls flat on the dirt floor starving and broken, eats a hurried sacrificial-like meal of fattened calf and unleavened bread prepared by a necromancer—a dark anti-Passover!—and walks straight back out into the night (‘and departed that night,’ v. 25, echoing Judas walking out of the Upper Room in John 13:30: ‘and it was night’). When a leader refuses to listen to God’s Word in the daylight, the dark offers only terror."
+    }
+  ]
+}

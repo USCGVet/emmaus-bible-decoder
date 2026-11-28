@@ -1,0 +1,208 @@
+{
+  "book": "1 Samuel",
+  "chapter": 23,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "While Saul abandons Judah’s border towns to Philistine raiders, fugitive David acts like a true king—inquiring of YHWH through Abiathar’s ephod and rescuing Keila, only to discover through God’s astonishing counterfactual foreknowledge that Keila’s citizens would betray him to Saul. In the wilderness of Ziph, Jonathan meets David one final time to ‘strengthen his hand in the Lord’ before Ziphite informers (the trigger of Psalm 54!) nearly trap David—until God’s split-second providence pulls Saul away at ‘The Divided Rock.’",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it was told David, saying, Behold, the Philistines war in Keila, and they rob, they trample on the threshing-floors.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And David enquired of the Lord, saying, Shall I go and smite these Philistines? And the Lord said, Go, and thou shalt smite these Philistines, and shalt save Keila.",
+      "highlights": [
+        {
+          "phrase": "David enquired of the Lord",
+          "tag": "INQUIRING OF GOD BEFORE EVERY STEP",
+          "confidence": "locked",
+          "hebrew": "וַיִּשְׁאַל דָּוִד בַּיהוָה — vayyish’al David ba-YHWH (“and David inquired of YHWH”)",
+          "lxx_greek": "καὶ ἐπηρώτησε Δαυὶδ διὰ τοῦ Κυρίου — kai epērōtēse Dauid dia tou Kyriou (“and David inquired through the Lord”)",
+          "nt_anchor": "Prov 3:5–6; Jas 1:5; 1 Sam 28:6",
+          "plain_english": "Notice the dramatic contrast across chapters 22–28: Saul murdered the priests and lost access to heaven’s voice, while David welcomed surviving Abiathar and his ephod (v. 6) and inquires of YHWH FOUR TIMES in this single chapter (vv. 2, 4, 10–11)! Even while hunted like an outlaw, David keeps fighting Israel’s real enemies and rescuing towns Saul neglected."
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And the men of David said to him, Behold, we are afraid here in Judea; and how shall it be if we go to Keila? shall we go after the spoils of the Philistines?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And David enquired yet again of the Lord; and the Lord answered him, and said to him, Arise and go down to Keila, for I will deliver the Philistines into thy hands.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "So David and his men with him went to Keila, and fought with the Philistines; and they fled from before him, and he carried off their cattle, and smote them with a great slaughter, and David rescued the inhabitants of Keila.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And it came to pass when Abiathar the son of Achimelech fled to David, that he went down with David to Keila, having an ephod in his hand.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And it was told Saul that David was come to Keila: and Saul said, God has sold him into my hands, for he is shut up, having entered into a city that has gates and bars.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Saul charged all the people to go down to war to Keila, to besiege David and his men.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And David knew that Saul spoke openly of mischief against him: and David said to Abiathar the priest, Bring the ephod of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And David said, Lord God of Israel, thy servant has indeed heard, that Saul seeks to come against Keila to destroy the city on my account.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Will [the place] be shut up? and now will Saul come down, as thy servant has heard? Lord God of Israel, tell thy servant. And the Lord said, It will be shut up.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Will [the place] be shut up?",
+          "note": "Remarkable window into divine omniscience! God tells David not only future facts, but exact ‘counterfactuals’—what Saul and the citizens of Keila WOULD have done if David had stayed—proving God knows every free human heart before a choice is even made (cf. Matt 11:21–23)!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And David arose, and the men with him, in number about four hundred, and they went forth from Keila, and went whithersoever they could go: and it was told Saul that David had escaped from Keila, and he forbore to come.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And he dwelt in Maserem in the wilderness, in the narrow [passes]; and dwelt in the wilderness in mount Ziph, in the dry country. And Saul sought him continually, but the Lord delivered him not into his hands.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the Lord delivered him not into his hands",
+          "note": "The quiet theological summary of David’s entire wilderness decade: Saul hunted him every single day, yet unseen divine providence kept an invisible wall around His anointed."
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And David perceived that Saul went forth to seek David; and David was in the dry mountain in the New Ziph.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Jonathan son of Saul rose, and went to David to Cæne, and strengthened his hands in the Lord.",
+      "highlights": [
+        {
+          "phrase": "Jonathan son of Saul rose, and went to David to Cæne, and strengthened his hands in the Lord",
+          "tag": "STRENGTHENING A BROTHER’S HAND IN GOD",
+          "confidence": "locked",
+          "hebrew": "וַיָּקָם יְהוֹנָתָן בֶּן־שָׁאוּל וַיֵּלֶךְ אֶל־דָּוִד חֹרְשָׁה וַיְחַזֵּק אֶת־יָדוֹ בֵּאלֹהִים — vayyaqom Yehonatan ben-Sha’ul vayyelekh el-David Chorshah vaychazzeq et-yado be-Elohim (“and Jonathan son of Saul arose and went to David at Horesh, and strengthened his hand in God”)",
+          "lxx_greek": "καὶ ἀνέστη Ἰωνάθαν υἱὸς Σαούλ, καὶ ἐπορεύθη πρὸς Δαυὶδ εἰς Καινήν, καὶ ἐκραταίωσε τὰς χεῖρας αὐτοῦ ἐν Κυρίῳ — kai anestē Iōnathan huios Saoul, kai eporeuthē pros Dauid eis Kainēn, kai ekrataiōse tas cheiras autou en Kyriō (“and Jonathan son of Saul rose, and went to David to Kaene [‘New place’], and strengthened his hands in the Lord”)",
+          "nt_anchor": "Heb 12:12; Isa 35:3; Luke 22:32; John 3:30",
+          "plain_english": "Saul’s entire army couldn’t find David—yet Jonathan walked straight to him! Their final earthly meeting contains one of the most selfless sentences ever spoken by a crown prince: ‘Fear not... thou shalt be king over Israel, and I shall be second to thee’ (v. 17). True spiritual friendship doesn’t flatter ego—it ‘strengthens a brother’s hands IN THE LORD’ by reminding him of God’s unbreakable promises (Heb 12:12; Luke 22:32)."
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And he said to him, Fear not, for the hand of Saul my father shall not find thee; and thou shalt be king over Israel, and I shall be second to thee; and Saul my father knows it.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "So they both made a covenant before the Lord; and David dwelt in Cæne, and Jonathan went to his home.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the Ziphites came up out of the dry country to Saul to the hill, saying, Behold, is not David hidden with us in Messara, in the narrows in Cæne in the hill of Echela, which is on the right of Jessæmon?",
+      "highlights": [
+        {
+          "phrase": "the Ziphites came up out of the dry country to Saul",
+          "tag": "HISTORICAL OCCASION OF PSALM 54",
+          "confidence": "locked",
+          "hebrew": "וַיַּעֲלוּ זִפִים אֶל־שָׁאוּל הַגִּבְעָתָה לֵאמֹר הֲלוֹא דָוִד מִסְתַּתֵּר עִמָּנוּ — vayya‘alu Zifim el-Sha’ul ha-Giv‘atah lemor halo David mistatter ‘immanu (“then the Ziphites went up to Saul at Gibeah, saying, ‘Is not David hiding among us?’”)",
+          "lxx_greek": "Καὶ ἀνέβησαν οἱ Ζιφαῖοι ἐκ τῆς αὐχμώδους πρὸς Σαοὺλ ἐπὶ τὸν βουνόν — Kai anebēsan hoi Ziphaioi ek tēs auchmōdous pros Saoul epi ton bounon (“And the Ziphites came up out of the dry country to Saul to the hill”)",
+          "nt_anchor": "Ps 54:1–4; Matt 26:14–16",
+          "plain_english": "Remarkably, the Ziphites belonged to David’s OWN tribe of Judah—yet betrayed him to Saul (not once, but TWICE, 23:19 & 26:1)! Out of this sting of betrayal by his own kinsmen, David wrote Psalm 54 (‘When the Ziphims came and said to Saul, Doth not David hide himself with us? ... Behold, God is mine helper!’), foreshadowing Christ betrayed by His own people and disciple (John 1:11)."
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And now [according to] all the king's desire to come down, let him come down to us; they have shut him up into the hands of the king.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Saul said to them, Blessed [be] ye of the Lord, for ye have been grieved on my account.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Go, I pray you, and make preparations yet, and notice his place where his foot shall be, quickly, in that place which ye spoke of, lest by any means he should deal craftily.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Take notice, then, and learn, and I will go with you; and it shall come to pass that if he is in the land, I will search him out among all the thousands of Juda.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the Ziphites arose, and went before Saul: and David and his men [were] in the wilderness of Maon, westward, to the right of Jessæmon.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And Saul and his men went to seek him: and they brought word to David, and he went down to the rock that was in the wilderness of Maon: and Saul heard, and followed after David to the wilderness of Maon.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And Saul and his men go on one side of the mountain, and David and his men are on the other side of the mountain: and David was hiding himself to escape from Saul: and Saul and his men encamped against David and his men, in order to take them.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And there came a messenger to Saul, saying, Haste thee, and come hither, for the Philistines have invaded the land.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "So Saul returned from following after David, and went to meet the Philistines: therefore that place was called The divided Rock.",
+      "highlights": [
+        {
+          "phrase": "that place was called The divided Rock",
+          "tag": "SELA-HAMMAHLEKOTH · SPLIT-SECOND PROVIDENCE",
+          "confidence": "locked",
+          "hebrew": "עַל־כֵּן קָרְאוּ לַמָּקוֹם הַהוּא סֶלַע הַמַּחְלְקוֹת — ‘al-ken qare’u lammaqom hahu Sela‘ ha-Machleqot (“therefore they called that place the Rock of Divisions/Escape”)",
+          "lxx_greek": "διὰ τοῦτο ἐκλήθη ὁ τόπος ἐκεῖνος, Πέτρα ἡ μερισθεῖσα — dia touto eklēthē ho topos ekeinos, Petra hē meristheisa (“therefore that place was called The Divided Rock”)",
+          "nt_anchor": "Ps 18:2; Ps 54:7; 2 Pet 2:9",
+          "plain_english": "Picture the nail-biting drama of vv. 26–28: Saul’s army wraps around one side of the desert crag while David’s 600 men scramble down the other side, seconds away from capture—and AT THAT EXACT INSTANT a breathless messenger sprints up crying, ‘Hurry! The Philistines have invaded the land!’ God didn’t send lightning from heaven; He timed a geopolitical crisis down to the exact minute to pull Saul off David’s trail—giving that cliff its unforgettable name: ‘The Rock of Escape / Division’ (2 Pet 2:9: ‘The Lord knoweth how to deliver the godly out of temptations’)."
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Saul’s Chilling Religious Blindness (vv. 7, 21)",
+      "body": "Listen to Saul’s pious vocabulary in chapter 23: ‘God has sold him into my hands!’ (v. 7) and ‘Blessed be ye of the Lord!’ to the betraying Ziphites (v. 21). Right after massacring 85 priests of God in chapter 22, Saul still sprinkles God’s Name over his murderous vendetta—a sobering reminder that religious language and ‘open doors’ never prove God approves an unrighteous path."
+    }
+  ]
+}

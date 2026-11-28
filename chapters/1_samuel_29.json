@@ -1,0 +1,113 @@
+{
+  "book": "1 Samuel",
+  "chapter": 29,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "David’s 16-month compromise in Philistia reaches a terrifying crisis: he and his 600 men are marching in the rear guard of the Philistine army headed straight for Jezreel to fight Saul and Israel! Without a miracle of deliverance, David faces an impossible choice—either slaughter his own brethren or betray his Philistine host. In sheer sovereign grace, God uses the suspicious Philistine lords to expel David from the battlefield and send him home just in time for chapter 30.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Philistines gather all their armies to Aphec, and Israel encamped in Aendor, which is in Jezrael.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Israel encamped in Aendor, which is in Jezrael",
+          "note": "MT reads ‘by the fountain [‘ayin] which is in Jezreel,’ whereas LXX reads ‘in Endor’—fitting the proximity to Mount Gilboa and Endor in chapter 28."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And the lords of the Philistines went on by hundreds and thousands, and David and his men went on in the rear with Anchus.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the lords of the Philistines said, Who [are] these that pass by? And Anchus said to the captains of the Philistines, [Is] not this David the servant of Saul king of Israel? he has been with us some time, even this second year, and I have not found any fault in him from the day that he attached himself to me even until this day.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "this second year",
+          "note": "Confirms Hebrew MT 27:7 (‘a full year and four months’): David had been living under Achish’s roof well over a year before this providential release."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the captains of the Philistines were displeased at him, and they say to him, Send the man away, and let him return to his place, where thou didst set him; and let him not come with us to the war, and let him not be a traitor in the camp: and wherewith will he be reconciled to his master? will it not be with the heads of those men?",
+      "highlights": [
+        {
+          "phrase": "Send the man away, and let him return to his place",
+          "tag": "PROVIDENTIAL RESCUE FROM AN IMPOSSIBLE TRAP",
+          "confidence": "locked",
+          "hebrew": "הָשֵׁב אֶת־הָאִישׁ וְיָשֹׁב אֶל־מְקוֹמוֹ... וְלֹא־יֵרֵד עִמָּנוּ בַּמִּלְחָמָה — hashev et-ha-ish ve-yashov el-meqomo... ve-lo-yered ‘immanu bammilchamah (“send the man back, that he may return to his place... let him not go down with us into the battle”)",
+          "lxx_greek": "Ἀπόστρεψον τὸν ἄνδρα, καὶ ἀποστραφήτω εἰς τὸν τόπον αὐτοῦ... καὶ μὴ ἐρχέσθω μεθ’ ἡμῶν εἰς τὸν πόλεμον — Apostrepson ton andra, kai apostraphētō eis ton topon autou... kai mē erchesthō meth’ hēmōn eis ton polemon (“Turn back the man, and let him return to his place... and let him not come with us to the war”)",
+          "nt_anchor": "1 Cor 10:13; Prov 21:1; 2 Pet 2:9",
+          "plain_english": "Just as God timed a Philistine raid to rescue David from Saul at the Divided Rock (23:27), here God uses the distrust of pagan warlords to rescue David from his OWN foolish entanglement! Look at 1 Corinthians 10:13 in living color: God ‘will with the temptation also make a way to escape.’ Had David marched onto Mount Gilboa, he would either have spilled Israelite blood (forever disqualifying himself as Israel’s king!) or been cut down from behind."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "[Is] not this David whom they celebrated in dances, saying, Saul has smitten his thousands, and David his ten thousands?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Anchus called David, and said to him, [As] the Lord lives, thou [art] right and approved in my eyes, and [so is] thy going out and thy coming in with me in the army, and I have not found [any] evil to charge against thee from the day that thou camest to me until this day: but thou art not approved in the eyes of the lords.",
+      "highlights": [
+        {
+          "phrase": "I have not found [any] evil to charge against thee",
+          "tag": "BLAMELESS TESTIMONY EVEN AMONG PAGANS",
+          "confidence": "locked",
+          "hebrew": "לֹא־מָצָאתִי בְךָ רָעָה מִיּוֹם בֹּאֲךָ אֵלַי עַד־הַיּוֹם הַזֶּה — lo-matsati vekha ra‘ah miyyom bo’akha elai ‘ad-hayyom hazzeh (“I have not found evil in you from the day of your coming to me until this day”)",
+          "lxx_greek": "οὐχ εὕρηκα κακίαν προσθεῖναί σοι ἀφ’ ἧς ἡμέρας ἥκεις πρός με ἕως τῆς ἡμέρας ταύτης — ouch heurēka kakian prostheinai soi aph’ hēs hēmeras hēkeis pros me heōs tēs hēmeras tautēs (“I have not found any evil to charge against you from the day you came to me until this day”)",
+          "nt_anchor": "Luke 23:4; 1 Pet 2:12; 1 Sam 29:9",
+          "plain_english": "Notice the rich dramatic irony: Philistine King Achish swears ‘As YHWH lives!’ (using Israel’s covenant Name!) and testifies three times (vv. 3, 6, 9) that he has found ‘no fault’ in David—even while David’s double-meaning response in v. 8 (‘why may I not go fight against the enemies of my lord the king?’—deliberately ambiguous as to WHICH king he means!) keeps him out of direct falsehood while escaping cleanly."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Now then return and go in peace, thus thou shalt not do evil in the sight of the lords of the Philistines.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And David said to Anchus, What have I done to thee? and what hast thou found in thy servant from the [first] day that I was before thee even until this day, that I should not come and war against the enemies of the lord my king?",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And Anchus answered David, I know that thou [art] good in my eyes, but the lords of the Philistines say, He shall not come with us to the war.",
+      "highlights": [
+        {
+          "phrase": "I know that thou [art] good in my eyes",
+          "tag": "‘AS AN ANGEL OF GOD’ (MT ADDITION)",
+          "confidence": "locked",
+          "hebrew": "יָדַעְתִּי כִּי טוֹב אַתָּה בְּעֵינַי כְּמַלְאַךְ אֱלֹהִים — yada‘ti ki tov attah be-‘einai ke-mal’akh Elohim (“I know that you are good in my sight as an angel of God”)",
+          "lxx_greek": "Οἶδα ὅτι ἀγαθὸς σὺ ἐν ὀφθαλμοῖς μου — Oida hoti agathos sy en ophthalmois mou (“I know that you are good in my eyes”)",
+          "nt_anchor": "2 Sam 14:17; 19:27; Gal 4:14",
+          "plain_english": "Notice that Hebrew MT adds the famous court compliment ‘as an angel of God’ (the exact phrase later spoken to King David in 2 Sam 14:17; 19:27 and echoed by Paul to the Galatians in Gal 4:14: ‘received me as an angel of God’!), omitted in Codex Vaticanus LXX. Being rejected by the Philistine lords proved to be David’s greatest mercy—sending him marching three days south to Ziklag at the exact moment his family needed rescue!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Now then rise up early in the morning, thou and the servants of thy lord that are come with thee, and go to the place where I appointed you, and entertain no evil thought in thy heart, for thou [art] good in my sight: and rise early for your journey when it is light, and depart.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "So David arose early, he and his men, to depart and guard the land of the Philistines: and the Philistines went up to Jezrael to battle.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Closed Doors That Save Our Lives",
+      "body": "Have you ever been rejected by people who distrusted you, only to discover days later that their ‘no’ saved you from disaster? When the Philistine captains slammed the door in David’s face at Aphek, God was accomplishing TWO miracles at once: keeping David’s hands completely clean of Saul and Jonathan’s blood on Mount Gilboa (ch. 31), AND getting David back to burning Ziklag just in time to catch the Amalekite raiders before his wives and children vanished forever into slave markets (ch. 30)!"
+    }
+  ]
+}

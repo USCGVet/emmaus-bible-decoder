@@ -1,0 +1,128 @@
+{
+  "book": "1 Samuel",
+  "chapter": 5,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The Philistines carry the captured Ark as a war trophy into the temple of Dagon at Ashdod (Azotus), expecting to celebrate their god’s triumph—only to discover YHWH needs no human army to fight His battles. Twice Dagon crashes face-down before the Ark, the second time decapitated and handless on the threshold, while a devastating plague of tumors and mice sweeps Ashdod, Gath, and Ekron/Ascalon until the terrified Philistine lords beg to send the Ark back.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the Philistines took the ark of God, and brought it from Abenezer to Azotus.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the Philistines took the ark of the Lord, and brought it into the house of Dagon, and set it by Dagon.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the people of Azotus rose early, and entered into the house of Dagon; and looked, and behold, Dagon had fallen on his face before the ark of the Lord: and they lifted up Dagon, and set him in his place. And the hand of the Lord was heavy upon the Azotians, and he plagued them, and he smote them in their secret parts, Azotus and her coasts.",
+      "highlights": [
+        {
+          "phrase": "Dagon had fallen on his face before the ark of the Lord",
+          "tag": "IDOLS PROSTRATE BEFORE THE CAPTIVE ARK",
+          "confidence": "locked",
+          "hebrew": "דָּגוֹן נֹפֵל לְפָנָיו אַרְצָה לִפְנֵי אֲרוֹן יְהוָה — Dagon nofel le-fanav artsah lifnei aron YHWH (“Dagon was fallen upon his face to the ground before the ark of YHWH”)",
+          "lxx_greek": "Δαγὼν πεπτωκὼς ἐπὶ πρόσωπον αὐτοῦ ἐνώπιον κιβωτοῦ Κυρίου — Dagōn peptōkōs epi prosōpon autou enōpion kibōtou Kyriou (“Dagon had fallen on his face before the ark of the Lord”)",
+          "nt_anchor": "Isa 46:1–2; Phil 2:10–11; Col 2:15",
+          "plain_english": "Witty, devastating biblical satire: Dagon’s worshipers have to pick their fallen god up and prop him back on his pedestal (echoed in Isaiah 46:1–7, where helpless idols must be carried on beasts, whereas YHWH carries His people). Even when Israel’s army lies shattered, the captive Ark makes pagan deities bow face-down—foreshadowing Christ’s seeming ‘defeat’ at the Cross, where He disarmed principalities and powers from inside the enemy’s own stronghold (Col 2:15)."
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "smote them in their secret parts",
+          "note": "Hebrew Ketiv reads ‘ofalim (‘swellings/tumors,’ possibly buboes of bubonic plague), while Masoretic scribes read the polite Qere euphemism techorim (‘hemorrhoids/emerods’)."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And it came to pass when they rose early in the morning, behold, Dagon had fallen on his face before the ark of the covenant of the Lord; and the head of Dagon and both the palms of his hands [were] cut off each before the threshold, and both the wrists of his hands had fallen on the floor of the porch; only the stump of Dagon was left.",
+      "highlights": [
+        {
+          "phrase": "the head of Dagon and both the palms of his hands [were] cut off",
+          "tag": "HEAD & HANDS SEVERED ON THE THRESHOLD",
+          "confidence": "locked",
+          "hebrew": "רֹאשׁ דָּגוֹן וּשְׁתֵּי כַּפּוֹת יָדָיו כְּרֻתוֹת אֶל־הַמִּפְתָּן — rosh Dagon u-shetei kappot yadav kerutot el-ha-miftan (“the head of Dagon and both palms of his hands were cut off upon the threshold”)",
+          "lxx_greek": "ἡ κεφαλὴ Δαγὼν καὶ ἀμφότερα τὰ ἴχνη χειρῶν αὐτοῦ ἀφῃρημένα καθ’ ἓν ἐπὶ τὰ ἐμπρόσθια ἀμαφεθ — hē kephalē Dagōn kai amphotera ta ichnē cheirōn autou aphērēmena kath’ hen epi ta emprosthia amapheth (“the head of Dagon and both palms of his hands were cut off each before the threshold”)",
+          "nt_anchor": "Gen 3:15; 1 Sam 17:51; Isa 2:18",
+          "plain_english": "In ancient Near Eastern warfare, severing an enemy’s head (wisdom/authority) and hands (power/action) declared total, irreversible defeat—leaving only Dagon’s torso (‘stump’). The exact same judgment will soon fall on Dagon’s Philistine champion Goliath when David severs his head with his own sword (1 Sam 17:51)."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Therefore the priests of Dagon, and every one that enters into the house of Dagon, do not tread upon the threshold of the house of Dagon in Azotus until this day, for they step over.",
+      "highlights": [
+        {
+          "phrase": "do not tread upon the threshold of the house of Dagon",
+          "tag": "ORIGIN OF ZEPHANIAH 1:9 SUPERSTITION",
+          "confidence": "locked",
+          "hebrew": "לֹא־יִדְרְכוּ כֹהֲנֵי דָגוֹן... עַל־מִפְתַּן דָּגוֹן — lo-yidrekhu kohanei Dagon... ‘al-miftan Dagon (“the priests of Dagon do not tread upon the threshold of Dagon”)",
+          "lxx_greek": "οὐκ ἐπιβαίνουσιν οἱ ἱερεῖς Δαγὼν... ἐπὶ βαθμὸν οἴκου Δαγών — ouk epibainousin hoi hiereis Dagōn... epi bathmon oikou Dagōn (“the priests of Dagon do not step upon the threshold of the house of Dagon”)",
+          "nt_anchor": "Zeph 1:9",
+          "plain_english": "Instead of repenting and turning to the living God who shattered Dagon, the Ashdodite priests invented a superstitious taboo—leaping over the temple threshold where their idol’s head and hands fell! Centuries later, Zephaniah 1:9 condemns Judahite syncretists who imported this very Philistine rite into Jerusalem: ‘I will punish all those who leap over the threshold.’"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And the hand of the Lord was heavy upon Azotus, and he brought evil upon them, and it burst out upon them into the ships, and mice sprang up in the midst of their country, and there was a great and indiscriminate mortality in the city.",
+      "highlights": [
+        {
+          "phrase": "mice sprang up in the midst of their country",
+          "tag": "LXX PRESERVES THE RODENT PLAGUE HERE",
+          "confidence": "locked",
+          "hebrew": "וַיַּךְ אֹתָם בָּעֳפָלִים [MT waits until 6:4 to mention mice] — vayyakh otam ba-‘ofalim (“and He struck them with tumors/swellings”)",
+          "lxx_greek": "καὶ μέσον τῆς χώρας αὐτῆς ἀνεφύησαν μύες — kai meson tēs chōras autēs anephyēsan myes (“and in the midst of their country mice sprang up”)",
+          "nt_anchor": "1 Sam 6:4–5; Exod 8–9",
+          "plain_english": "Important MT ⇄ LXX catch! In the standard Hebrew text, the five golden mice of 1 Samuel 6:4 appear out of nowhere without any earlier mention of mice in chapter 5. Brenton’s Septuagint (and the Old Latin) preserves the missing sentence right here in 5:6—‘and mice sprang up in the midst of their country, and it burst out upon them into the ships’—vividly matching bubonic plague outbreaks carried by rodents along Mediterranean port cities like Ashdod and Ascalon."
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And the men of Azotus saw that [it was] so, and they said, The ark of the God of Israel shall not abide with us, for his hand [is] heavy upon us and upon Dagon our god.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they send and gather the lords of the Philistines to them, and say, What shall we do to the ark of the God of Israel? and the Gittites say, Let the ark of God come over to us; and the ark of the God of Israel came to Geth.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And it came to pass after it went about to Geth, that the hand of the Lord comes upon the city, a very great confusion; and he smote the men of the city small and great, and smote them in their secret parts: and the Gittites made to themselves images of emerods.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they send away the ark of God to Ascalon; and it came to pass when the ark of God went into Ascalon, that the men of Ascalon cried out, saying, Why have ye brought back the ark of the God of Israel to us, to kill us and our people?",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "went into Ascalon",
+          "note": "MT vs. LXX city name: Hebrew MT routes the Ark from Ashdod → Gath → Ekron, whereas LXX routes it Ashdod (Azotus) → Gath → Ascalon (Ashkelon), another of the five Philistine pentapolis cities."
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And they send and gather the lords of the Philistines, and they said, Send away the ark of the God of Israel, and let it lodge in its place; and let it not slay us and our people.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For there was a very great confusion in all the city, when the ark of the God of Israel entered there; and those who lived and died not were smitten with emerods; and the cry of the city went up to heaven.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "title": "Dagon Was a Grain God—Not Originally a Fish God",
+      "body": "Medieval folk etymology linked Dagon to Hebrew dag (‘fish’), picturing a merman deity. Modern inscriptions from Mari, Ebla, and Ugarit (second millennium BC) prove that Dagan was actually the supreme West Semitic god of grain (Hebrew dagan = ‘grain/corn’) and fertility, father of Baal, adopted by the Sea Peoples (Philistines) when they settled Canaan’s fertile coastal plain. YHWH struck Dagon on his own home turf—smashing the grain-god’s statue and sending field mice to ravage Philistia’s grain harvest!"
+    }
+  ]
+}
