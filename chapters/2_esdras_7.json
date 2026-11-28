@@ -171,14 +171,22 @@
       "text": "For my son Jesus will be revealed with those who are with him, and those who remain will rejoice four hundred years.",
       "highlights": [
         {
-          "phrase": "rejoice four hundred years",
-          "type": "typology_clock",
-          "preview": "Early Jewish apocalyptic expectation of a finite intermediate Messianic Kingdom prior to the New Creation (cf. Rev 20:4–6)!",
-          "hebrew": "יְמוֹת הַמָּשִׁיחַ (yemot ha-Mashiach — “the Days of the Messiah”)",
-          "lxx_greek": "βασιλεία τοῦ χριστοῦ (basileia tou christou — “intermediate Messianic reign”)",
-          "nt_key": "Revelation 20:4–6; 1 Corinthians 15:24–28; Genesis 15:13; Psalm 90:15",
-          "note": "Proves that a two-stage eschatology—an earthly Messianic Kingdom followed by final resurrection and New Creation—was ALREADY a vibrant First-Century Jewish framework alongside Revelation 20's 1,000-year reign (400 yrs here derives from matching Israel's 400-year Egyptian affliction in Gen 15:13 per Ps 90:15!).",
-          "confidence": "strong_echo"
+          "phrase": "my son Jesus will be revealed with those who are with him, and those who remain will rejoice four hundred years",
+          "type": "second_temple",
+          "preview": "TEXTUAL HONESTY + REVELATION 20 BRIDGE: Temporary Messianic Kingdom (400 yrs -> Rev 20's 1,000 yrs) & Latin Christian copyist gloss 'Jesus' for 'the Messiah'!",
+          "hebrew": "מְשִׁיחִי (original Jewish text: “my son the Messiah”, preserved in Syriac/Ethiopic!)",
+          "lxx_greek": "ἐβασίλευσαν μετὰ τοῦ Χριστοῦ χίλια ἔτη (Rev 20:4 — “reigned with Christ a thousand years”)",
+          "second_temple_bridge": "Notice the textual honesty clue: Latin Vulgate scribes wrote 'my son Jesus' (v. 28), whereas older Syriac/Arabic/Ethiopic witnesses preserve the original Jewish reading 'my son the Messiah'!",
+          "nt_key": "Genesis 15:13; Psalm 90:15; 1 Corinthians 15:24–28; Revelation 20:4–13",
+          "note": "Written around AD 100 (the exact decade of Revelation!), **2 Esdras 7:28–32** proves First-Century Jewish apocalypticism already expected a **temporary earthly Messianic kingdom** (400 years here, matching Genesis 15:13; 1,000 years in **Revelation 20:4**!) followed by a **general resurrection** where earth, dust, and the secret chambers deliver up the dead (**v. 32** → **Revelation 20:13**)! (And notice the copyist footnote: *“Jesus”* in the Latin text is a later Christian gloss over the original *“Messiah.”*)",
+          "confidence": "locked"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "my son Jesus",
+          "tag": "Latin Copyist Gloss",
+          "tip": "Textual honesty note: the **Latin Vulgate** (behind WEB/KJV 2 Esdras) reads *“my son Jesus”*, whereas the Syriac and Ethiopic versions preserve the original Jewish text **“my son the Messiah”** (cf. v. 29 *“my son Christ/Messiah”*)!"
         }
       ]
     },
@@ -487,18 +495,7 @@
     {
       "verse": 85,
       "text": "The fifth way, they will see the dwelling places of the others guarded by angels, with great quietness.",
-      "highlights": [
-        {
-          "phrase": "guarded by angels, with great quietness",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 86,

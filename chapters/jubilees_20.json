@@ -16,7 +16,7 @@
         {
           "phrase": "the forty-second jubilee, in the first",
           "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "preview": "[Jubilees 20:1] Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
           "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
           "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
           "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
@@ -30,9 +30,9 @@
       "text": "And he commanded them that they should observe the way of the Lord; that they should work righteousness, and love each his neighbour, and act on this manner amongst all men; that they should each so walk with regard to them as to do judgment and righteousness on the earth.",
       "highlights": [
         {
-          "phrase": "to do judgment and righteousness on",
+          "phrase": "to do judgment and righteousness on the earth",
           "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "preview": "[Jubilees 20:2] Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
           "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
           "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
           "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
@@ -54,18 +54,7 @@
     {
       "verse": 5,
       "text": "And he told them of the judgment of the giants, and the judgment of the Sodomites, how they had been judged on account of their wickedness, and had died on account of their fornication, and uncleanness, and mutual corruption through fornication.",
-      "highlights": [
-        {
-          "phrase": "of the giants, and the judgment",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 6,
@@ -75,18 +64,7 @@
     {
       "verse": 7,
       "text": "I implore you, my sons, love the God of heaven And cleave ye to all His commandments. And walk not after their idols, and after their uncleannesses,",
-      "highlights": [
-        {
-          "phrase": "after their idols, and after their",
-          "type": "second_temple",
-          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
-          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
-          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
-          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
-          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 8,

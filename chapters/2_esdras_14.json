@@ -118,18 +118,7 @@
     {
       "verse": 20,
       "text": "Behold, I will go, as you have commanded me, and reprove the people who now live, but who will warn those who will be born afterward? For the world is set in darkness, and those who dwell in it are without light.",
-      "highlights": [
-        {
-          "phrase": "set in darkness, and those who",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 21,
@@ -149,18 +138,7 @@
     {
       "verse": 24,
       "text": "But prepare for yourself many tablets, and take with you Sarea, Dabria, Selemia, Ethanus, and Asiel, these five, which are ready to write swiftly;",
-      "highlights": [
-        {
-          "phrase": "yourself many tablets, and take with",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 25,
@@ -280,19 +258,28 @@
         {
           "phrase": "The first books that you have written, publish openly, and let the worthy and unworthy read them",
           "type": "legal_covenant",
-          "preview": "Historic ~AD 95 Jewish testimony to the fixed 24-book (= 39 OT) public Canon distinct from 70 extra-canonical books!",
-          "hebrew": "כ״ד סִפְרֵי הַקֹּדֶשׁ (24 Sifrei ha-Qodesh — “the 24 sacred scrolls of the Tanakh”)",
-          "lxx_greek": "εἴκοσι τέσσαρα βιβλία (eikosi tessara biblia — “24 public canonical books”, 94 minus 70)",
+          "preview": "OLDEST EXPLICIT WITNESS TO THE 24-BOOK HEBREW CANON (= OUR 39 PROTESTANT OT BOOKS) VS. 70 HIDDEN APOCALYPTIC BOOKS!",
+          "hebrew": "כ״ד סְפָרִים (24 sefarim — “twenty-four canonical scrolls of the Hebrew Tanakh”)",
+          "lxx_greek": "τὰ εἴκοσι τέσσαρα βιβλία (ta eikosi tessara biblia — “the twenty-four canonical Old Testament books”)",
+          "second_temple_bridge": "Look at the arithmetic in vv. 44–46: Ezra dictates 94 books; 70 are set aside as hidden apocalyptic books, leaving EXACTLY 24 open public books — the traditional Jewish Tanakh canon (identical to the 39 Protestant OT books when Samuel, Kings, Chronicles, Ezra-Nehemiah, and the 12 Minor Prophets are counted as single scrolls)!",
           "nt_key": "Luke 24:44; Romans 3:2; 2 Timothy 3:16",
-          "note": "Do the arithmetic in vv. 44–46: 94 total books minus 70 hidden esoteric books = **24 public canonical books** (the exact Hebrew count of our 39 Protestant OT books, combining 1–2 Sam, 1–2 Kgs, 1–2 Chr, Ezra-Neh, and the 12 Minor Prophets!). Together with Josephus (*Against Apion* 1.38–40), 2 Esdras 14 proves First-Century Judaism drew a razor-sharp boundary between the closed public Canon and secondary Second Temple literature!",
-          "confidence": "locked"
+          "note": "**2 Esdras 14:44–46** (c. AD 100) draws a crystal-clear line right inside Second Temple literature itself! Out of 94 scrolls, **24 books** are published openly for everyone (**the exact Hebrew Bible / Protestant Old Testament canon**!), while the remaining **70 apocalyptic books** (like 2 Esdras itself!) occupy a separate secondary tier—the very distinction EMMAUS preserves between the 66-book Canon and the 23 Second Temple witnesses!",
+          "confidence": "locked",
+          "exhibit_id": "2esdras14_canon_24"
         }
       ]
     },
     {
       "verse": 46,
       "text": "but keep the last seventy, that you may deliver them to those who are wise among your people;",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "keep the last seventy",
+          "tag": "94 − 70 = 24 Canon!",
+          "tip": "94 total scrolls (v. 44) minus 70 esoteric books (v. 46) = **24 open canonical books**—the oldest explicit numeric witness to the exact **24-book Hebrew Tanakh** (= all 39 Protestant Old Testament books)!"
+        }
+      ]
     },
     {
       "verse": 47,
@@ -303,6 +290,41 @@
       "verse": 48,
       "text": "I did so.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "2esdras14_canon_24",
+      "type": "table",
+      "title": "2 Esdras 14:44–46 — The Oldest Witness to the 24-Book Hebrew Bible Canon",
+      "subtitle": "How Second Temple Judaism itself separated the 24 open canonical Scriptures from 70 secondary apocalyptic writings",
+      "verses": [
+        22,
+        45,
+        46
+      ],
+      "columns": [
+        "Canon Count",
+        "How the Scrolls Are Grouped",
+        "Equivalent in Modern Bibles"
+      ],
+      "rows": [
+        [
+          "24 Open Books (2 Esdras 14:44–46 & Talmud)",
+          "Torah (5) + Prophets (8: Josh, Judg, Sam, Kgs, Isa, Jer, Ezek, Twelve) + Writings (11).",
+          "**Exact same 39 Old Testament books** as modern Protestant Bibles!"
+        ],
+        [
+          "22 Books (Josephus, Against Apion 1.8 & Jubilees 2:23)",
+          "Same 24 scrolls, pairing Ruth with Judges and Lamentations with Jeremiah (matching the 22 Hebrew letters).",
+          "**Exact same 39 Old Testament books** — zero books added or lost!"
+        ],
+        [
+          "70 Secondary Books (2 Esdras 14:46)",
+          "Apocalyptic & wisdom writings (like 2 Esdras, 1 Enoch, Jubilees) valued for historical insight, distinct from public Scripture.",
+          "Mirrors EMMAUS's **Canon vs. Second Temple** separation!"
+        ]
+      ]
     }
   ]
 }

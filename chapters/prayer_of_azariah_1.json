@@ -64,18 +64,7 @@
     {
       "verse": 6,
       "text": "For we have sinned and committed iniquity, departing from thee. In all things have we trespassed, and not obeyed thy commandments,",
-      "highlights": [
-        {
-          "phrase": "obeyed thy commandments",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ],
+      "highlights": [],
       "lxx_verse": 29
     },
     {
@@ -195,14 +184,34 @@
     {
       "verse": 26,
       "text": "But the angel of the Lord came down into the oven together with Azarias and his fellows, and smote the flame of the fire out of the oven;",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "angel of the Lord came down into the oven together with Azarias and his fellows, and smote the flame of the fire out of the oven",
+          "type": "lxx_bridge",
+          "preview": "LXX expansion of Daniel 3:24–25 — Christ-like Angel turning Nebuchadnezzar's furnace into a cool whistling dew-wind!",
+          "hebrew": "דָּמֵה לְבַר־אֱלָהִין (Aramaic Dan 3:25 — “like a son of the gods”)",
+          "lxx_greek": "ἄγγελος δὲ κυρίου συγκατέβη ἅμα τοῖς περὶ τὸν Αζαριαν εἰς τὴν κάμινον… ὡσεὶ πνεῦμα δρόσου διασυρίζον (“the angel of the Lord descended into the furnace… like a whistling wind of dew”)",
+          "nt_key": "Daniel 3:24–27; Isaiah 43:2; Hebrews 11:34",
+          "note": "In the Greek Septuagint, this 67-verse liturgical insertion sits directly between **Daniel 3:23** and **3:24**—filling the silence inside the fiery furnace with Azariah's confession of covenant faithfulness and the miraculous **“moist whistling wind of dew”** (`πνεῦμα δρόσου διασυρίζον`, v. 27), fulfilling **Isaiah 43:2** (*“when you walk through fire you shall not be burned”*) and echoed in **Hebrews 11:34** (*“quenched the power of fire”*)!",
+          "confidence": "locked",
+          "exhibit_id": "azariah_furnace_benedicite"
+        }
+      ],
       "lxx_verse": 49
     },
     {
       "verse": 27,
       "text": "and made the midst of the furnace as it had been a moist whistling wind, so that the fire touched them not at all, neither hurt nor troubled them.",
       "highlights": [],
-      "lxx_verse": 50
+      "lxx_verse": 50,
+      "glosses": [
+        {
+          "phrase": "moist whistling wind",
+          "greek": "πνεῦμα δρόσου διασυρίζον",
+          "tag": "LXX Daniel 3:50",
+          "tip": "Literally *“a whistling wind of dew”*! Inside a furnace heated seven times hotter (Daniel 3:19), the presence of the Angel of the LORD turns lethal flame into cool morning breeze (cf. Isaiah 43:2; Hebrews 11:34)."
+        }
+      ]
     },
     {
       "verse": 28,
@@ -249,24 +258,25 @@
     {
       "verse": 35,
       "text": "O ye heavens, bless ye the Lord: praise and exalt him above all for ever.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "O ye heavens, bless ye the Lord: praise and exalt him above all for ever",
+          "type": "lxx_bridge",
+          "preview": "THE BENEDICITE ('Song of the Three') -> Creation-wide praise chorus bridging Psalm 148 to Revelation 5:13!",
+          "hebrew": "הַלְלוּ אֶת־יְהוָה מִן־הַשָּׁמַיִם (Ps 148:1 — “Praise YHWH from the heavens”)",
+          "lxx_greek": "εὐλογεῖτε, οὐρανοί, τὸν κύριον, ὑμνεῖτε καὶ ὑπερυψοῦτε αὐτὸν εἰς τοὺς αἰῶνας (“Bless the Lord, O heavens; sing praise and highly exalt Him forever”)",
+          "nt_key": "Psalm 148:1–13; Psalm 136:1; Revelation 5:13",
+          "note": "Modeled antiphonally on **Psalm 136** and **Psalm 148**, the Song of the Three summons heaven, angels, sun, moon, lightning, whales, birds, and the spirits of the righteous to praise God—a cosmic doxology echoed in **Revelation 5:13** (*“every creature in heaven and on earth and under the earth and in the sea”*).",
+          "confidence": "strong_echo",
+          "exhibit_id": "azariah_furnace_benedicite"
+        }
+      ],
       "lxx_verse": 58
     },
     {
       "verse": 36,
       "text": "O ye angels of the Lord, bless ye the Lord: praise and exalt him above all for ever.",
-      "highlights": [
-        {
-          "phrase": "O ye angels of the Lord",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ],
+      "highlights": [],
       "lxx_verse": 59
     },
     {
@@ -432,5 +442,41 @@
       "lxx_verse": 90
     }
   ],
-  "chapter_subtitle": "Song of the Three Young Men"
+  "chapter_subtitle": "Song of the Three Young Men",
+  "exhibits": [
+    {
+      "id": "azariah_furnace_benedicite",
+      "type": "table",
+      "title": "Prayer of Azariah & Song of the Three (LXX Daniel 3:24–90)",
+      "subtitle": "How the Greek Septuagint links Daniel 3's furnace deliverance to Isaiah 43:2, Psalm 148, and Revelation 5:13",
+      "verses": [
+        1,
+        26,
+        27,
+        35
+      ],
+      "columns": [
+        "Section",
+        "Verified Rahlfs LXX Feature",
+        "Canonical Parallel"
+      ],
+      "rows": [
+        [
+          "Azariah's Confession (vv. 1–22)",
+          "Confesses exile is just yet pleads for mercy *for Abraham's, Isaac's, and Israel's sake* + *a contrite heart* (v. 16).",
+          "**Psalm 51:17** (broken and contrite heart) & **Daniel 9:4–19**."
+        ],
+        [
+          "Angel & Dew-Wind (vv. 26–27)",
+          "`ἄγγελος κυρίου συγκατέβη… ὡσεὶ πνεῦμα δρόσου διασυρίζον` inside the furnace.",
+          "**Daniel 3:25**, **Isaiah 43:2**, and **Hebrews 11:34** (*quenched the power of fire*)."
+        ],
+        [
+          "Benedicite Hymn (vv. 35–68)",
+          "Cosmic liturgy summoning heavens, angels, weather, beasts, and righteous souls to bless the Lord.",
+          "**Psalm 148**, **Psalm 136**, and **Revelation 5:13** (every creature in creation praising the Lamb)."
+        ]
+      ]
+    }
+  ]
 }

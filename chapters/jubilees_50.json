@@ -17,18 +17,7 @@
     {
       "verse": 2,
       "text": "And I told thee of the Sabbaths of the land on Mount Sinai, and I told thee of the jubilee years in the sabbaths of years: but the year thereof have I not told thee till ye enter the land which ye are to possess.",
-      "highlights": [
-        {
-          "phrase": "of the jubilee years in the",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 3,
@@ -69,7 +58,18 @@
     {
       "verse": 8,
       "text": "And the man that does any work on it shall die: whoever desecrates that day, whoever lies with (his) wife, or whoever says he will do something on it, that he will set out on a journey thereon in regard to any buying or selling: and whoever draws water thereon which he had not prepared for himself on the sixth day, and whoever takes up any burden to carry it out of his tent or out of his house shall die.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "whoever desecrates that day, whoever lies with (his) wife, or whoever says he will do something on it, that he will set out on a journey",
+          "type": "legal_covenant",
+          "preview": "ULTRA-STRICT QUMRAN/SECOND TEMPLE SABBATH FENCING -> Explains WHY religious leaders clashed fiercely with Jesus over Sabbath healing & plucking grain (Mark 2:23–3:6)!",
+          "hebrew": "שַׁבָּת (Shabbat — “Sabbath rest”, Exod 20:8–11)",
+          "lxx_greek": "τὸ σάββατον διὰ τὸν ἄνθρωπον ἐγένετο (Mark 2:27 — “The Sabbath was made for man, not man for the Sabbath”)",
+          "nt_key": "Exodus 20:8–11; Matthew 12:1–14; Mark 2:23–3:6; Luke 13:14–16",
+          "note": "Reading **Jubilees 50:8–12** lets you step straight into First-Century Sabbath controversies! Jubilees prescribes the death penalty even for *talking* about a future journey, fasting, or marital intimacy on Shabbat—far beyond Moses' Torah. When Jesus heals a withered hand and declares **“The Sabbath was made for man, not man for the Sabbath; so the Son of Man is Lord even of the Sabbath”** (**Mark 2:27–28**), He is smashing these suffocating extra-biblical fences while honoring God's true rest!",
+          "confidence": "locked"
+        }
+      ]
     },
     {
       "verse": 9,
@@ -100,18 +100,7 @@
     {
       "verse": 12,
       "text": "And every man who does any work thereon, or goes a journey, or tills (his) farm, whether in his house or any other place, and whoever lights a fire, or rides on any beast, or travels by ship on the sea, and whoever strikes or kills anything, or slaughters a beast or a bird, or whoever catches an animal or a bird or a fish, or whoever fasts or makes war on the Sabbaths:",
-      "highlights": [
-        {
-          "phrase": "lights a fire, or rides on",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 13,

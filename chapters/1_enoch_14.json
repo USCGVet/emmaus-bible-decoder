@@ -12,18 +12,7 @@
     {
       "verse": 1,
       "text": "The book of the words of righteousness, and of the reprimand of the eternal Watchers in accordance with the command of the Holy Great One in that vision.",
-      "highlights": [
-        {
-          "phrase": "the eternal Watchers in accordance with",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 2,
@@ -85,18 +74,7 @@
     {
       "verse": 9,
       "text": "And I went in till I drew nigh to a wall which is built of crystals and surrounded by tongues of fire: and it began to affright me. And I went into the tongues of fire and drew nigh to a large house which was built of crystals: and the walls of the house were like a tesselated floor (made) of crystals, and its groundwork was of crystal.",
-      "highlights": [
-        {
-          "phrase": "tongues of fire: and it began",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 11,
@@ -138,13 +116,13 @@
       "text": "And I looked and saw therein a lofty throne: its appearance was as crystal, and the wheels thereof as the shining sun, and there was the vision of cherubim.",
       "highlights": [
         {
-          "phrase": "lofty throne: its appearance was as crystal, and the wheels thereof as the shining sun",
-          "type": "typology_clock",
-          "preview": "Crystal throne + fiery wheels + cherubim uniting Ezekiel 1, Daniel 7:9, and Revelation 4:2–6!",
-          "hebrew": "כְּעֵין הַקֶּרַח הַנּוֹרָא / אוֹפַנִּים (ke-ein ha-qerach / ofannim — “like awesome crystal / wheels”, Ezek 1:15–22)",
-          "lxx_greek": "θρόνον ὑψηλόν, καὶ τὸ εἶδος αὐτοῦ ὡσεὶ κρυστάλλινον, καὶ τροχὸς ὡς ἡλίου λάμποντος (thronon hypsēlon… krystallinon — “a lofty crystal throne with sun-bright wheels”)",
-          "nt_key": "Revelation 4:2–6; Daniel 7:9–10; Ezekiel 1:15–28",
-          "note": "Shows how Second Temple visionaries fused Ezekiel 1's crystal/cherubim-chariot with Daniel 7's flaming throne—creating the exact heavenly-temple vocabulary John inherits in Revelation 4–5.",
+          "phrase": "lofty throne: its appearance was as crystal, and the wheels thereof as the shining sun, and there was the vision of cherubim",
+          "type": "prophetic_link",
+          "preview": "ENOCH'S CRYSTAL THRONE & FIERY WHEELS -> Bridges Ezekiel 1 & Daniel 7:9–10 straight into Revelation 4:2–6!",
+          "hebrew": "כִּסֵּא / אוֹפַנִּים / כְּרוּבִים (kisse / ofannim / keruvim — “throne / wheels / cherubim”, Ezek 1 & Dan 7:9)",
+          "lxx_greek": "θρόνος ὑψηλός… τὸ εἶδος αὐτοῦ ὡσεὶ κρύσταλλος (“a lofty throne… its appearance like crystal”)",
+          "nt_key": "Ezekiel 1:15–28; Daniel 7:9–10; Hebrews 12:22; Revelation 4:2–6; Revelation 5:11",
+          "note": "One of the earliest heavenly-ascension throne visions outside the Bible (3rd c. BC, attested at Qumran!): **crystal throne**, **blazing wheels**, **cherubim**, **garment whiter than snow (v. 20)**, and **ten thousand times ten thousand** standing before the Great Glory (v. 22)—directly illuminating **Daniel 7:9–10**, **Hebrews 12:22**, and **Revelation 4–5**!",
           "confidence": "locked"
         }
       ]
@@ -169,13 +147,13 @@
       "text": "The flaming fire was round about Him, and a great fire stood before Him, and none around could draw nigh Him: ten thousand times ten thousand (stood) before Him, yet He needed no counselor.",
       "highlights": [
         {
-          "phrase": "ten thousand times ten thousand (stood) before Him",
+          "phrase": "ten thousand times ten thousand (stood) before Him, yet He needed no counselor",
           "type": "lxx_bridge",
-          "preview": "μύριαι μυριάδες → Echoes Daniel 7:10 and Revelation 5:11's angelic host encircling the Throne!",
-          "hebrew": "רִבּוֹ רִבְוָן קָדָמוֹהִי יְקוּמוּן (ribbo rivan — “ten thousand times ten thousand stood before Him”, Dan 7:10)",
-          "lxx_greek": "μύριαι μυριάδες ἐνώπιον αὐτοῦ ἦσαν (myriai myriades enōpion autou ēsan — “myriads of myriads stood before Him”)",
-          "nt_key": "Revelation 5:11; Daniel 7:10; Hebrews 12:22",
-          "note": "The exact Danielic court census echoed in Revelation 5:11 ('ten thousand times ten thousand, and thousands of thousands') praising the slain Lamb.",
+          "preview": "Myriads before the Throne + 'needed no counselor' -> Echoes Daniel 7:10, Isaiah 40:13, Romans 11:34 & Revelation 5:11!",
+          "hebrew": "רִבּוֹ רִבְבָן (Dan 7:10 — “ten thousand times ten thousand”)",
+          "lxx_greek": "μύριαι μυριάδες ἐνώπιον αὐτοῦ (“myriads of myriads before Him”)",
+          "nt_key": "Isaiah 40:13–14; Daniel 7:10; Romans 11:34; Hebrews 12:22; Revelation 5:11",
+          "note": "Fuses **Daniel 7:10**'s vast angelic host with **Isaiah 40:13–14** (*“who has been His counselor?”* → **Romans 11:34**)—underscoring that God's Divine Council serves Him in awe, never advising or limiting Him!",
           "confidence": "locked"
         }
       ]

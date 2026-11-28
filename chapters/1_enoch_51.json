@@ -22,6 +22,25 @@
           "nt_key": "Matthew 19:28; Matthew 25:31; John 5:27; Revelation 1:13",
           "note": "This Second Temple messianic title bridges Daniel 7:13–14 and Isaiah 42:1 directly into First-Century expectation—explaining why Jesus’ self-designation as the enthroned “Son of Man” judging the nations (Matt 25:31; John 5:27) carried unmistakable divine courtroom weight.",
           "confidence": "strong_echo"
+        },
+        {
+          "phrase": "the earth also give back that which has been entrusted to it, And Sheol also shall give back that which it has received",
+          "type": "prophetic_link",
+          "preview": "STUNNING RESURRECTION PARALLEL: 'Sheol shall give back what it received' -> Almost verbatim Revelation 20:13 ('Death and Hades gave up the dead')!",
+          "hebrew": "שְׁאוֹל (Sheol — “the underworld realm of the dead / Hades”)",
+          "lxx_greek": "ὁ θάνατος καὶ ὁ ᾅδης ἔδωκαν τοὺς νεκροὺς τοὺς ἐν αὐτοῖς (Rev 20:13 — “Death and Hades gave up the dead who were in them”)",
+          "nt_key": "Isaiah 26:19; Daniel 12:2; John 5:28–29; Revelation 20:13; 2 Esdras 7:32; 2 Baruch 50:2",
+          "note": "Read **1 Enoch 51:1** right next to **Revelation 20:13** (and **2 Esdras 7:32** / **2 Baruch 50:2**): across First-Century Jewish apocalyptic literature, the universal resurrection is pictured as **Earth and Sheol/Hades surrendering the deposit of the dead** to stand before the **Elect One seated on God's throne** (v. 3 → **Matthew 25:31**)!",
+          "confidence": "locked"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Sheol also shall give back that which it has received",
+          "hebrew": "שְׁאוֹל (Sheol)",
+          "greek": "ὁ ᾅδης ἔδωκεν τοὺς νεκρούς (Rev 20:13)",
+          "tag": "Rev 20:13 Mirror",
+          "tip": "Nearly identical phrasing to **Revelation 20:13** (*“and Death and Hades delivered up the dead which were in them”*)! Compare also **2 Esdras 7:32** and **2 Baruch 50:2**."
         }
       ]
     },
@@ -49,18 +68,7 @@
     {
       "verse": 4,
       "text": "And in those days shall the mountains leap like rams, And the hills also shall skip like lambs satisfied with milk, And the faces of all the angels in heaven shall be lighted up with joy. [51:5b] And the earth shall rejoice, c. And the righteous shall dwell upon it, d. And the elect shall walk thereon.",
-      "highlights": [
-        {
-          "phrase": "all the angels in heaven shall",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     }
   ]
 }

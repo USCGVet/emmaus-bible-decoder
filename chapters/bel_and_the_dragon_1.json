@@ -43,18 +43,7 @@
     {
       "verse": 5,
       "text": "Who answered and said, Because I may not worship idols made with hands, but the living God, who hath created the heaven and the earth, and hath sovereignty over all flesh.",
-      "highlights": [
-        {
-          "phrase": "not worship idols made with hands",
-          "type": "second_temple",
-          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
-          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
-          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
-          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
-          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 6,
@@ -99,7 +88,27 @@
     {
       "verse": 14,
       "text": "So when they were gone forth, the king set meats before Bel. Now Daniel had commanded his servants to bring ashes, and those they strewed throughout all the temple in the presence of the king alone: then went they out, and shut the door, and sealed it with the king's signet, and so departed.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "commanded his servants to bring ashes, and those they strewed throughout all the temple in the presence of the king alone",
+          "type": "second_temple",
+          "preview": "WORLD'S FIRST LOCKED-ROOM FORENSIC MYSTERY -> Daniel scatters fine ash to catch corrupt priests sneaking through hidden trapdoors!",
+          "hebrew": "אֵפֶר (epher — “fine ash”)",
+          "lxx_greek": "κατασῆσαι ὅλον τὸν ναὸν σποδῷ (“to sift/scatter fine ash over the entire temple floor”)",
+          "nt_key": "1 Kings 18:27; Isaiah 44:9–20; Acts 19:24–27",
+          "note": "Before Sherlock Holmes ever existed, **Bel and the Dragon** (LXX Daniel ch. 14) presented the oldest locked-room detective story in literature! King Cyrus seals the temple door with his signet ring, convinced Bel eats 40 sheep and 6 jars of wine nightly—until Daniel sifts fine ash (`σποδῷ`) across the floor, revealing footprints of 70 priests, wives, and children entering through secret trapdoors beneath the altar (v. 21)!",
+          "confidence": "strong_echo",
+          "exhibit_id": "bel_dragon_forensics"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "strewed throughout all the temple",
+          "greek": "κατασῆσαι ὅλον τὸν ναὸν σποδῷ",
+          "tag": "Ancient Forensics",
+          "tip": "Greek **`κατασήθω`** means *“to sift fine powder evenly”*—creating an invisible footprint trap that exposed the hidden trapdoors beneath Bel's table (v. 21)!"
+        }
+      ]
     },
     {
       "verse": 15,
@@ -222,14 +231,15 @@
       "text": "Then the angel of the Lord took him by the crown, and bare him by the hair of his head, and through the vehemency of his spirit set him in Babylon over the den.",
       "highlights": [
         {
-          "phrase": "by the crown, and bare him",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
+          "phrase": "angel of the Lord took him by the crown, and bare him by the hair of his head, and through the vehemency of his spirit set him in Babylon over the den",
+          "type": "lxx_bridge",
+          "preview": "HABAKKUK SNATCHED BY THE SPIRIT -> Bridges Ezekiel 8:3 ('by a lock of my head') to Philip transported in Acts 8:39!",
+          "hebrew": "וַיִּקָּחֵנִי בְּצִיצִת רֹאשִׁי (Ezek 8:3 — “took me by a lock of my head”)",
+          "lxx_greek": "ἐπιλαβόμενος αὐτοῦ ὁ ἄγγελος κυρίου τοῦ Αμβακουμ τῆς κόμης αὐτοῦ τῆς κεφαλῆς (“the angel of the Lord took Habakkuk by the hair of his head”)",
+          "nt_key": "1 Kings 18:12; Ezekiel 8:3; Daniel 6:16–22; Acts 8:39",
+          "note": "Directly echoing **Ezekiel 8:3** (the Spirit lifting Ezekiel by a lock of hair from Babylon to Jerusalem), the angel whisks the prophet **Habakkuk** from Judea to Babylon to feed Daniel in the lions' den—part of the exact prophetic *Spirit-transport* tradition behind **Acts 8:39** (*“the Spirit of the Lord caught Philip away”*)!",
+          "confidence": "strong_echo",
+          "exhibit_id": "bel_dragon_forensics"
         }
       ]
     },
@@ -262,6 +272,41 @@
       "verse": 42,
       "text": "And he drew him out, and cast those that were the cause of his destruction into the den: and they were devoured in a moment before his face.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "bel_dragon_forensics",
+      "type": "table",
+      "title": "Bel and the Dragon (LXX Daniel 14): Temple Fraud Exposed & Spirit-Transport",
+      "subtitle": "Anti-idolatry forensics and prophetic deliverance linking Ezekiel 8:3, Daniel 6, and Acts 8:39",
+      "verses": [
+        14,
+        21,
+        36
+      ],
+      "columns": [
+        "Episode",
+        "Verified Rahlfs LXX Detail",
+        "Canonical Echo"
+      ],
+      "rows": [
+        [
+          "Bel's Secret Trapdoors (vv. 14, 21)",
+          "Daniel sifts ash (`σποδῷ`) across the sealed temple floor, exposing the priests' midnight theft.",
+          "Echoes **Isaiah 44:9–20** & **Acts 19:24–27** (exposing profitable idol fraud)."
+        ],
+        [
+          "The Living Dragon Burst (vv. 23–27)",
+          "Daniel feeds the worshipped serpent cakes of pitch, fat, and hair—proving even a *living* creature is not God.",
+          "Expands Israel's critique beyond stone idols to creature-worship (**Romans 1:23–25**)."
+        ],
+        [
+          "Habakkuk Airlifted (v. 36)",
+          "Angel lifts Habakkuk by the hair (`τῆς κόμης`) to feed Daniel in the den.",
+          "Mirrors **Ezekiel 8:3** and anticipates **Acts 8:39** (Spirit snatching Philip away)."
+        ]
+      ]
     }
   ]
 }

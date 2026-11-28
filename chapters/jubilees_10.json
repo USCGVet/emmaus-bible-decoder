@@ -14,14 +14,16 @@
       "text": "And in the third week of this jubilee the unclean demons began to lead astray the children of the sons of Noah, and to make to err and destroy them.",
       "highlights": [
         {
-          "phrase": "the unclean demons began to lead",
+          "phrase": "the unclean demons began to lead astray the children of the sons of Noah",
           "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
+          "preview": "Noah's post-Flood demon crisis -> Directly explains Luke 8:31 (demons begging NOT to be sent to the Abyss) & Matthew 8:29 ('before the time')!",
+          "hebrew": "רוּחוֹת טְמֵאוֹת / מַשְׂטֵמָה (unclean spirits / Mastema = “hostility/adversary”)",
+          "lxx_greek": "πνεύματα ἀκάθαρτα / ἄβυσσος (Luke 8:29–31 — “unclean spirits / the Abyss”)",
+          "second_temple_bridge": "Jubilees (preserved in 14+ Hebrew manuscripts at Qumran!) narrates why some evil spirits are already locked in the Abyss while others still torment earth until judgment.",
+          "nt_key": "Matthew 8:29; Luke 8:31; Revelation 9:1–2; Revelation 20:1–3; 1 Enoch 15:8–11",
+          "note": "Right after the Flood, Noah prays desperately (vv. 3–6) for God to lock up all the disembodied spirits of the Watchers' offspring (**“the Watchers, the fathers of these spirits,” v. 5**) in the place of condemnation so they cannot destroy humanity again.",
+          "confidence": "locked",
+          "exhibit_id": "jub10_mastema_abyss"
         }
       ]
     },
@@ -33,18 +35,7 @@
     {
       "verse": 3,
       "text": "And he prayed before the Lord his God, and said: 'God of the spirits of all flesh, who hast shown mercy unto me And hast saved me and my sons from the waters of the flood, And hast not caused me to perish as Thou didst the sons of perdition; For Thy grace has been great towards me, And great has been Thy mercy to my soul; Let Thy grace be lift up upon my sons, And let not wicked spirits rule over them Lest they should destroy them from the earth.",
-      "highlights": [
-        {
-          "phrase": "hast shown mercy unto me And",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 4,
@@ -82,14 +73,23 @@
       "text": "And the chief of the spirits, Mastêmâ, came and said: 'Lord, Creator, let some of them remain before me, and let them harken to my voice, and do all that I shall say unto them; for if some of them are not left to me, I shall not be able to execute the power of my will on the sons of men; for these are for corruption and leading astray before my judgment, for great is the wickedness of the sons of men.'",
       "highlights": [
         {
-          "phrase": "before my judgment, for great is",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
+          "phrase": "chief of the spirits, Mastêmâ, came and said: 'Lord, Creator, let some of them remain before me",
+          "type": "second_temple",
+          "preview": "Mastema ('Prince of Hostility' = Satan, v. 11) negotiates on God's sovereign leash -> Echoes Job 1–2 & Luke 22:31!",
+          "hebrew": "מַשְׂטֵמָה (Mastemah — “animosity/enmity”, Hosea 9:7–8; Qumran title for Satan/Beliar)",
+          "lxx_greek": "ὁ ἄρχων τῶν δαιμονίων (Matt 12:24 — “the prince/chief of the demons”)",
+          "nt_key": "Job 1:12; Hosea 9:7; Matthew 12:24; Luke 22:31; 2 Corinthians 12:7",
+          "note": "Notice the exact title **`chief of the spirits, Mastema`** (explicitly equated with **Satan** in v. 11!)—the same hierarchy behind the Pharisees' phrase *“the prince of the demons”* (Matthew 12:24). Just like **Job 1–2** and **Luke 22:31** (*“Satan demanded to sift you”*), Mastema cannot move an inch without the Creator's permission!",
+          "confidence": "locked",
+          "exhibit_id": "jub10_mastema_abyss"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Mastêmâ",
+          "hebrew": "מַשְׂטֵמָה (enmity / adversary)",
+          "tag": "Qumran Satan Title",
+          "tip": "From Hebrew root **שׂטם** (*s-t-m*, “bear animosity,” cf. Hosea 9:7–8). In Jubilees and the Dead Sea Scrolls, **Mastema** is the chief prosecuting/accusing spirit—explicitly called **Satan** three verses later in Jubilees 10:11!"
         }
       ]
     },
@@ -117,7 +117,19 @@
     {
       "verse": 11,
       "text": "And we did according to all His words: all the malignant evil ones we bound in the place of condemnation and a tenth part of them we left that they might be subject before Satan on the earth.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "all the malignant evil ones we bound in the place of condemnation and a tenth part of them we left that they might be subject before Satan on the earth",
+          "type": "second_temple",
+          "preview": "90% BOUND IN THE ABYSS, 10% LEFT ON EARTH -> The exact reason Legion begged Jesus NOT to send them into the Abyss (Luke 8:31)!",
+          "hebrew": "מְקוֹם הַמִּשְׁפָּט (meqom ha-mishpat — “place of condemnation / the Abyss”)",
+          "lxx_greek": "μὴ ἐπιτάξῃ αὐτοῖς εἰς τὴν ἄβυσσον ἀπελθεῖν (Luke 8:31 — “that He would not command them to depart into the Abyss”)",
+          "nt_key": "Matthew 8:29; Luke 8:31; Revelation 9:1–11; Revelation 20:1–3",
+          "note": "What a lightbulb moment for **Luke 8:31** and **Matthew 8:29**! In Jubilees 10:9–11, God binds **nine-tenths** of the evil spirits in the Abyss and leaves **one-tenth** free under Satan until the appointed judgment. When Jesus steps onto the Gadarene shore, the remaining demons panic—*“Have you come to torment us **before the time**?”* and beg Him not to throw them early into **the Abyss** (`ἄβυσσον`) with the bound 90%!",
+          "confidence": "locked",
+          "exhibit_id": "jub10_mastema_abyss"
+        }
+      ]
     },
     {
       "verse": 12,
@@ -243,6 +255,43 @@
       "verse": 36,
       "text": "And he called his dwelling-place, and the dwelling-place of his sons, Media, after the name of their father Madai.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "jub10_mastema_abyss",
+      "type": "table",
+      "title": "Mastema, Noah's Prayer & the 9/10 Abyss Binding (Jubilees 10)",
+      "subtitle": "Why Gospel demons fear the Abyss and ask Jesus about being tormented before the appointed time",
+      "verses": [
+        1,
+        5,
+        8,
+        9,
+        11
+      ],
+      "columns": [
+        "Jubilees 10 Motif",
+        "Textual Detail",
+        "Gospel / Revelation Echo"
+      ],
+      "rows": [
+        [
+          "Origin of the Spirits (v. 5)",
+          "Noah calls the Watchers *“the fathers of these spirits”* — matching 1 Enoch 15:8–11.",
+          "Explains the explosion of disembodied *unclean spirits* (`πνεύματα ἀκάθαρτα`) in Matthew–Luke."
+        ],
+        [
+          "Mastema = Satan (vv. 8, 11)",
+          "*“Chief of the spirits”* asks God to leave a portion under his authority on earth.",
+          "Matches **Job 1:12**, **Matthew 12:24** (*prince of demons*), and **Luke 22:31** (Satan on God's sovereign leash)."
+        ],
+        [
+          "9/10 Bound in the Abyss (v. 11)",
+          "Nine-tenths locked in the place of condemnation; one-tenth left until judgment.",
+          "Unlocks **Matthew 8:29** (*“before the time”*), **Luke 8:31** (*“do not command us into the Abyss”*), and **Revelation 9:1–2** (Abyss unlocked!)."
+        ]
+      ]
     }
   ]
 }

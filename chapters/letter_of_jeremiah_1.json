@@ -29,14 +29,23 @@
       "text": "Now shall ye see in Babylon gods of silver, and of gold, and of wood, borne upon shoulders, which cause the nations to fear.",
       "highlights": [
         {
-          "phrase": "cause the nations to fear",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
+          "phrase": "gods of silver, and of gold, and of wood, borne upon shoulders, which cause the nations to fear",
+          "type": "second_temple",
+          "preview": "Exposing Babylonian idols carried on human shoulders -> Echoes Jeremiah 10:5, Isaiah 46:7, and Paul's Areopagus speech (Acts 17:29)!",
+          "hebrew": "עַל־כָּתֵף יִשָּׂאֻהוּ (Isa 46:7 — “they lift it onto the shoulder and carry it”)",
+          "lxx_greek": "θεοὺς ἀργυροῦς καὶ χρυσοῦς καὶ ξυλίνους ἐπ᾿ ὤμοις αἰρομένους (“gods of silver, gold, and wood carried on shoulders”)",
+          "nt_key": "Isaiah 46:6–7; Jeremiah 10:3–5; Acts 17:29; 1 Corinthians 12:2; Revelation 9:20",
+          "note": "Written as a biting Diaspora survival guide against Babylonian temple pageantry, the **Letter of Jeremiah** expands **Jeremiah 10:1–16** and **Isaiah 44–46** into a tenfold refrain (*“how then can anyone think they are gods?”*)—supplying the exact anti-idolatry vocabulary Paul deploys in **Acts 17:29** (*“we ought not to think the divine being is like gold or silver or stone”*) and **1 Corinthians 12:2** (*“mute idols”*).",
+          "confidence": "strong_echo",
+          "exhibit_id": "epjer_idol_satire"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "gods of silver, and of gold, and of wood",
+          "greek": "θεοὺς ἀργυροῦς καὶ χρυσοῦς καὶ ξυλίνους",
+          "tag": "Acts 17:29 & Rev 9:20",
+          "tip": "Direct echo of the triad in **Acts 17:29** (Paul at Athens) and **Revelation 9:20** (*idols of gold, silver, bronze, stone, and wood, which cannot see or hear or walk*)."
         }
       ]
     },
@@ -159,7 +168,19 @@
     {
       "verse": 26,
       "text": "They are borne upon shoulders, having no feet, whereby they declare unto men that they be nothing worth.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "They are borne upon shoulders, having no feet, whereby they declare unto men that they be nothing worth",
+          "type": "second_temple",
+          "preview": "Helpless statues that cannot walk or save themselves -> Directly echoed in Psalm 115:4–8 & 1 Corinthians 8:4 ('an idol is nothing')!",
+          "hebrew": "אֱלִילִים (elilim — “nothings / worthless idols”)",
+          "lxx_greek": "ἄποδες ὄντες ἐπ᾿ ὤμοις φέρονται (“being footless, they are carried on shoulders”)",
+          "nt_key": "Psalm 115:4–8; Isaiah 46:7; 1 Corinthians 8:4",
+          "note": "Notice the razor-sharp irony: pagan worshipers must **carry** their own gods on their shoulders—whereas YHWH declares in **Isaiah 46:4**, ***“Even to your old age I am He… I have made, and I will bear; I will carry and will save!”***",
+          "confidence": "strong_echo",
+          "exhibit_id": "epjer_idol_satire"
+        }
+      ]
     },
     {
       "verse": 27,
@@ -219,18 +240,7 @@
     {
       "verse": 38,
       "text": "They can shew no mercy to the widow, nor do good to the fatherless.",
-      "highlights": [
-        {
-          "phrase": "shew no mercy to the widow",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 39,
@@ -417,6 +427,42 @@
       "verse": 73,
       "text": "Better therefore is the just man that hath no idols: for he shall be far from reproach.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "epjer_idol_satire",
+      "type": "table",
+      "title": "Letter of Jeremiah: Diaspora Anti-Idolatry Satire From Jeremiah 10 to Acts 17",
+      "subtitle": "How Second Temple polemic prepared Jewish believers and Paul's Gentile mission to confront pagan temples",
+      "verses": [
+        4,
+        26,
+        27,
+        45
+      ],
+      "columns": [
+        "Letter of Jeremiah Motif",
+        "Old Testament Root",
+        "New Testament Deployment"
+      ],
+      "rows": [
+        [
+          "Carried on shoulders, no feet (vv. 4, 26)",
+          "Isaiah 46:6–7; Jeremiah 10:5",
+          "**Revelation 9:20** (*cannot see, hear, or walk*)."
+        ],
+        [
+          "Made by carpenters & goldsmiths (v. 45)",
+          "Isaiah 44:12–17; Psalm 115:4",
+          "**Acts 17:29** (*not gold, silver, or stone formed by art and human imagination*) & **Acts 19:26**."
+        ],
+        [
+          "Cannot rise if fallen (v. 27)",
+          "1 Samuel 5:3–4 (Dagon falling flat before the Ark)",
+          "**1 Corinthians 8:4** (*an idol has no real existence*) & **1 Corinthians 12:2** (*mute idols*)."
+        ]
+      ]
     }
   ]
 }

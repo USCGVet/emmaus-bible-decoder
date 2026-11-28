@@ -12,18 +12,7 @@
     {
       "verse": 1,
       "text": "Then said the Most High, the Holy and Great One spake, and sent Uriel to the son of Lamech, and said to him:",
-      "highlights": [
-        {
-          "phrase": "and sent Uriel to the son",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 2,
@@ -40,14 +29,25 @@
       "text": "And again the Lord said to Raphael: 'Bind Azâzêl hand and foot, and cast him into the darkness: and make an opening in the desert, which is in Dûdâêl, and cast him therein.",
       "highlights": [
         {
-          "phrase": "Bind Azâzêl hand and foot, and cast him into the darkness",
+          "phrase": "Bind Azâzêl hand and foot, and cast him into the darkness: and make an opening in the desert, which is in Dûdâêl, and cast him therein",
           "type": "second_temple",
-          "preview": "Directly illuminates Jude 6 ('everlasting chains under darkness'), 2 Peter 2:4 (Tartarus), & Revelation 20:1–3!",
-          "hebrew": "עֲזָאזֵל (Azazel — “Azazel”, Lev 16:8–10)",
-          "lxx_greek": "δῆσον τὸν Αζαηλ ποσὶν καὶ χερσίν, καὶ βάλε αὐτὸν εἰς τὸ σκότος (dēson ton Azaēl… kai bale auton eis to skotos — “bind Azazel feet and hands and cast him into darkness”)",
-          "nt_key": "Jude 1:6; 2 Peter 2:4; Matthew 22:13; Revelation 20:1–3; Leviticus 16:8–10",
-          "note": "Notice the triple resonance: (1) Azazel recalls the Day of Atonement scapegoat wilderness rite (Lev 16:8–10), (2) 'bind hand and foot and cast into darkness' echoes Matthew 22:13 and Jude 6, and (3) 'cast into the fire' on judgment day (v. 6) parallels Matthew 25:41 ('everlasting fire, prepared for the devil and his angels')!",
-          "confidence": "locked"
+          "preview": "Leviticus 16's Yom Kippur Scapegoat ('for Azazel') + Revelation 20:1–3's Binding in the Abyss!",
+          "hebrew": "לַעֲזָאזֵל הַמִּדְבָּרָה (Lev 16:10 — “for Azazel into the wilderness”, H5799)",
+          "lxx_greek": "δῆσον τὸν Αζαηλ ποσὶν καὶ χερσὶν καὶ βάλε αὐτὸν εἰς τὸ σκότος (“Bind Asael hand and foot and cast him into the darkness”)",
+          "second_temple_bridge": "Links Leviticus 16:8–10 (sending the sin-bearing scapegoat out to 'Azazel' in the wilderness) with Revelation 20:1–3 (angel descending with a chain to bind the Dragon in the Abyss!).",
+          "nt_key": "Leviticus 16:8–10; Matthew 22:13; 2 Peter 2:4; Jude 1:6; Revelation 20:1–3",
+          "note": "Why did Leviticus 16:8–10 cast lots between one goat *“for YHWH”* and a second goat *“for Azazel”* (`לַעֲזָאזֵל`) sent out into the rocky wilderness? **1 Enoch 10:4–8** shows how Second Temple Jews read that ritual: **Azazel** was a rebel Watcher chief bound hand and foot and hurled into jagged desert darkness (**“to him ascribe all sin,” v. 8**)—a direct literary forerunner to **Matthew 22:13** (*“bind him hand and foot and cast him into outer darkness”*) and **Revelation 20:1–3**!",
+          "confidence": "locked",
+          "exhibit_id": "enoch10_azazel_abyss"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Bind Azâzêl hand and foot",
+          "hebrew": "עֲזָאזֵל (Lev 16:8–10)",
+          "greek": "δῆσον τὸν Αζαηλ ποσὶν καὶ χερσίν",
+          "tag": "Yom Kippur & Rev 20",
+          "tip": "Direct bridge between **Leviticus 16:10** (the Yom Kippur goat sent *“for Azazel”* into the wilderness), **Matthew 22:13** (*“bind him hand and foot and cast him into darkness”*), and **Revelation 20:1–3** (Satan bound in the Abyss)!"
         }
       ]
     },
@@ -98,13 +98,15 @@
       "highlights": [
         {
           "phrase": "bind them fast for seventy generations in the valleys of the earth, till the day of their judgement",
-          "type": "lxx_bridge",
-          "preview": "Imprisoned pre-Flood rebellious angels awaiting final judgment → Exact backdrop of 1 Peter 3:19–20 & 2 Peter 2:4!",
-          "hebrew": "בְּבֵית הַסֹּהַר עַד יוֹם הַדִּין (be-veit ha-sohar ad yom ha-din — “imprisoned until the day of judgment”)",
-          "lxx_greek": "δῆσον αὐτοὺς ἑβδομήκοντα γενεὰς εἰς τὰς νάπας τῆς γῆς μέχρι ἡμέρας κρίσεως αὐτῶν (dēson autous… mechri hēmeras kriseōs — “bind them seventy generations until their judgment day”)",
-          "nt_key": "1 Peter 3:19–20; 2 Peter 2:4; Jude 1:6; Isaiah 24:21–22",
-          "note": "Both 1 Peter 3:19–20 ('the spirits in prison; which sometime were disobedient… in the days of Noah') and 2 Peter 2:4 ('delivered them into chains of darkness, to be reserved unto judgment') speak directly inside this Enochic tradition—where the pre-Flood Watchers are locked in subterranean detention while Noah's generation is judged by the Flood!",
-          "confidence": "locked"
+          "type": "second_temple",
+          "preview": "EXACT SOURCE BEHIND 2 PETER 2:4 ('Tartarus / chains of gloom'), JUDE 1:6 ('eternal chains'), AND 1 PETER 3:19 ('spirits in prison')!",
+          "hebrew": "שִׁבְעִים דֹּרוֹת (shiv'im dorot — “seventy generations until final judgment”)",
+          "lxx_greek": "δῆσον αὐτοὺς ἑβδομήκοντα γενεὰς εἰς τὰς νάπας τῆς γῆς μέχρι ἡμέρας κρίσεως αὐτῶν (“bind them seventy generations in the valleys of the earth until the day of their judgment”)",
+          "second_temple_bridge": "Compare Jude 1:6 ('kept in eternal chains under gloomy darkness until the judgment of the great day') and 2 Peter 2:4 ('cast them into Tartarus and committed them to chains of gloomy darkness to be kept until the judgment')!",
+          "nt_key": "1 Peter 3:19–20; 2 Peter 2:4; Jude 1:6; Revelation 20:1–3",
+          "note": "Read **1 Enoch 10:12** right beside **2 Peter 2:4** and **Jude 1:6**—the parallel is practically word-for-word! This imprisoned generation of Genesis 6 Watchers is also the exact group of **“spirits in prison (`πνεύμασιν ἐν φυλακῇ`) who disobeyed in the days of Noah”** to whom the risen Christ proclaimed triumph in **1 Peter 3:19–20**.",
+          "confidence": "locked",
+          "exhibit_id": "enoch10_azazel_abyss"
         }
       ]
     },
@@ -137,18 +139,7 @@
     {
       "verse": 18,
       "text": "And then shall the whole earth be tilled in righteousness, and shall all be planted with trees and be full of blessing.",
-      "highlights": [
-        {
-          "phrase": "tilled in righteousness, and shall all",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 19,
@@ -164,6 +155,41 @@
       "verse": 21,
       "text": "And all the children of men shall become righteous, and all nations shall offer adoration and shall praise Me, and all shall worship Me. And the earth shall be cleansed from all defilement, and from all sin, and from all punishment, and from all torment, and I will never again send (them) upon it from generation to generation and for ever.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "enoch10_azazel_abyss",
+      "type": "table",
+      "title": "Azazel, Tartarus & the Spirits in Prison: 1 Enoch 10 Across the New Testament",
+      "subtitle": "Side-by-side verbal parallels linking 1 Enoch 10 with Leviticus 16, 1–2 Peter, Jude, and Revelation",
+      "verses": [
+        4,
+        8,
+        12
+      ],
+      "columns": [
+        "1 Enoch 10 Detail",
+        "Canonical Parallel",
+        "How It Unlocks the NT"
+      ],
+      "rows": [
+        [
+          "Bind Azazel hand and foot; cast into darkness (v. 4)",
+          "Leviticus 16:8–10; Matthew 22:13; Revelation 20:1–3",
+          "Explains the Yom Kippur scapegoat wilderness-banishment imagery and the angelic binding of Satan in the Abyss."
+        ],
+        [
+          "To him ascribe all sin (v. 8)",
+          "Leviticus 16:21–22",
+          "Mirrors the High Priest confessing Israel's sins over the Azazel-goat before driving it into the desert."
+        ],
+        [
+          "Bind them fast in the valleys of the earth till the day of judgment (v. 12)",
+          "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20",
+          "Direct lexical blueprint for *Tartarus*, *eternal chains under gloom*, and the *spirits in prison* from Noah's day."
+        ]
+      ]
     }
   ]
 }

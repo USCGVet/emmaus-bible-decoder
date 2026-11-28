@@ -5,7 +5,7 @@
   "st_category": "SECOND TEMPLE · ENOCHIC",
   "translation": "R. H. Charles (1912/1917 · Public Domain)",
   "manifest_badge": "1 En 22",
-  "chapter_summary": "Enoch visits the **divided chambers of Sheol/Hades** in the west—showing a luminous **bright spring of water** reserved for the righteous separated from the dark holding places of sinners (**vv. 3, 9, 13**) — the exact Second Temple map behind Jesus’ parable of **Lazarus & the Rich Man (Luke 16:19–31)**!",
+  "chapter_summary": "Enoch visits the **divided chambers of Sheol/Hades** in the west: a luminous **bright spring of water** for the righteous separated from the dark holding places of sinners (**vv. 3, 9, 11–13**) and **Abel's spirit crying from below** (**vv. 5–7**) — the exact Second Temple map behind **Luke 16:19–31**, **1 Peter 3:19**, **Hebrews 12:22–24** (Christ's blood speaking better than Abel's!), and **Revelation 20:13–14**!",
   "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
   "anchors": [],
   "verses": [
@@ -24,21 +24,31 @@
       "text": "Then Raphael answered, one of the holy angels who was with me, and said unto me: 'These hollow places have been created for this very purpose, that the spirits of the souls of the dead should assemble therein, yea that all the souls of the children of men should assemble here. And these places have been made to receive them till the day of their judgement and till their appointed period ⌈till the period appointed⌉, till the great judgement (comes) upon them.'",
       "highlights": [
         {
-          "phrase": "Then Raphael answered, one of",
+          "phrase": "These hollow places have been created for this very purpose, that the spirits of the souls of the dead should assemble therein",
           "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
+          "preview": "Pre-Cross holding chambers of Sheol/Hades awaiting the Day of Judgment -> Direct backdrop to Luke 16:22–26 & Revelation 20:13!",
+          "hebrew": "שְׁאוֹל (Sheol — “the underworld holding realm of the dead”, H7585)",
+          "lxx_greek": "ᾅδης · τὰ πνεύματα τῶν ψυχῶν τῶν νεκρῶν (Hades — “Hades · the spirits of the souls of the dead”)",
+          "second_temple_bridge": "Attested in Aramaic at Qumran (4QEnᵈ / 4Q206)! Second Temple Judaism understood Sheol/Hades NOT as annihilation and NOT as Gehenna, but as a temporary holding realm until final resurrection.",
+          "nt_key": "Luke 16:22–26; Acts 2:27; Revelation 1:18; Revelation 20:13–14",
+          "note": "In **1 Enoch 22:1–4**, the archangel Raphael shows Enoch deep hollows inside a western rock mountain where departed spirits wait until **the great judgment**. Notice the vital biblical distinction: **Hades (`ᾅδης` = Hebrew `שְׁאוֹל`)** is the temporary holding jail before final sentencing, whereas **Gehenna / the Lake of Fire** is the final sentence after the Great White Throne (Revelation 20:13–14, where Death and Hades themselves are cast into the Lake of Fire!).",
+          "confidence": "locked",
+          "exhibit_id": "enoch22_afterlife_arc"
         }
       ]
     },
     {
       "verse": 5,
       "text": "I saw the spirits of the children of men who were dead, and their voice went forth to heaven and made suit.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "made suit",
+          "greek": "ἐντυγχάνω / κράζω",
+          "tag": "Courtroom Cry",
+          "tip": "Legal courtroom language: Abel's spirit petitions God's court from below (cf. Genesis 4:10). Contrast Hebrews 12:24, where Jesus' sprinkled blood speaks a **better** word from Heavenly Mount Zion — mercy instead of vengeance!"
+        }
+      ]
     },
     {
       "verse": 6,
@@ -48,7 +58,20 @@
     {
       "verse": 7,
       "text": "And he answered me saying: 'This is the spirit which went forth from Abel, whom his brother Cain slew, and he makes his suit against him till his seed is destroyed from the face of the earth, and his seed is annihilated from amongst the seed of men.'",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "This is the spirit which went forth from Abel, whom his brother Cain slew, and he makes his suit against him",
+          "type": "hebrews_9_trigger",
+          "preview": "STUNNING CONTRAST: Abel's spirit crying from underground Sheol (1 Enoch 22:5–7) vs. Christ's better blood & perfected saints UP in Heavenly Mount Zion (Hebrews 12:22–24)!",
+          "hebrew": "קוֹל דְּמֵי אָחִיךָ צֹעֲקִים אֵלַי מִן־הָאֲדָמָה (Gen 4:10 — “the voice of your brother's blood cries to Me from the ground”)",
+          "lxx_greek": "πνεύμασι δικαίων τετελειωμένων… κρεῖττον λαλοῦντι παρὰ τὸν Ἅβελ (Heb 12:23–24 — “spirits of the righteous made perfect… speaking better than Abel”)",
+          "second_temple_bridge": "Pre-Cross Enochic cosmology pictures Abel's spirit waiting below in Sheol filing a courtroom lawsuit (v. 5, 7) against Cain's line — echoing Genesis 4:10.",
+          "nt_key": "Genesis 4:10; Hebrews 9:8; Hebrews 11:4; Hebrews 12:22–24; Revelation 6:9–10",
+          "note": "Compare **1 Enoch 22:5–7** directly with **Hebrews 12:22–24**! Before the Cross, the righteous dead (even Abel!) are pictured below in Sheol crying out for vindication because *the way into the heavenly Holy of Holies was not yet open* (Hebrews 9:8, 12). After Calvary, **Hebrews 12:22–24** unveils the dramatic upgrade: **“the spirits of just men made perfect”** are now UP in **Heavenly Mount Zion** alongside **“the blood of sprinkling, that speaks better things than that of Abel”**—pardon instead of vengeance!",
+          "confidence": "locked",
+          "exhibit_id": "enoch22_afterlife_arc"
+        }
+      ]
     },
     {
       "verse": 8,
@@ -62,12 +85,22 @@
         {
           "phrase": "spirits of the dead might be separated. And such a division has been made for the spirits of the righteous, in which there is the bright spring of water",
           "type": "second_temple",
-          "preview": "Divided Hades compartments + bright spring of water for the righteous → Direct background to Luke 16:22–26!",
-          "hebrew": "שְׁאוֹל / מְעוֹן צַדִּיקִים (Sheol — “divided chambers of Sheol”)",
-          "lxx_greek": "χωρισθῶσιν τὰ πνεύματα τῶν νεκρῶν… πηγὴ τοῦ ὕδατος φῶς (chōristhōsin ta pneumata… pēgē tou hydatos — “that the spirits of the dead be separated… a bright spring of water”)",
-          "nt_key": "Luke 16:19–31; 1 Peter 3:19; 2 Peter 2:9; Revelation 6:9–11",
-          "note": "In Luke 16:19–31, Jesus steps directly into this exact Second Temple topography of Hades: a great gulf separating the comforted righteous from the tormented wicked, with the rich man begging for a single drop of water to cool his tongue!",
-          "confidence": "locked"
+          "preview": "Divided Hades compartments + bright spring of water for the righteous -> Direct background to Luke 16:22–26 (Abraham's Bosom vs. the rich man begging for one drop of water)!",
+          "hebrew": "שְׁאוֹל / מַעְיַן אוֹר (Sheol — “divided chambers of Sheol / bright spring of water”)",
+          "lxx_greek": "χωρισθῶσιν τὰ πνεύματα τῶν νεκρῶν… πηγὴ τοῦ ὕδατος φῶς (Greek Panopolis MS — “that the spirits of the dead be separated… a bright spring of water”)",
+          "second_temple_bridge": "Whereas 1 Enoch 22 divides Sheol into 3–4 hollows, Jesus in Luke 16:22–26 deliberately collapses the afterlife into STRICTLY TWO sides separated by one uncrossable chasm — no middle purgatorial compartment!",
+          "nt_key": "Luke 16:19–31; Luke 23:43; 2 Corinthians 12:2–4; Philippians 1:23",
+          "note": "In **Luke 16:19–31**, Jesus steps straight into this exact First-Century map of Hades: the righteous comforted beside water/refreshment (**Abraham's bosom**) and the rich man across an uncrossable **great chasm (`χάσμα μέγα`)** begging for a single drop of water! After the Cross, **Paradise (`παράδεισος`)** is explicitly up in the **Third Heaven** (2 Corinthians 12:2–4; Revelation 2:7), and believers go immediately to be *with Christ* (2 Corinthians 5:8; Philippians 1:23).",
+          "confidence": "locked",
+          "exhibit_id": "enoch22_afterlife_arc"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "bright spring of water",
+          "greek": "πηγὴ τοῦ ὕδατος φῶς",
+          "tag": "Luke 16:24 Link",
+          "tip": "Preserved in the Akhmim/Panopolis Greek manuscript of 1 Enoch 22! Explains why the tormented rich man in Luke 16:24 specifically looks across the chasm toward Abraham's bosom begging for **a single drop of water**."
         }
       ]
     },
@@ -81,32 +114,22 @@
       "text": "Here their spirits shall be set apart in this great pain till the great day of judgement and punishment and torment of those who curse for ever, and retribution for their spirits. There He shall bind them for ever.",
       "highlights": [
         {
-          "phrase": "judgement and punishment and torment of",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
+          "phrase": "set apart in this great pain till the great day of judgement and punishment and torment",
+          "type": "prophetic_link",
+          "preview": "Conscious intermediate torment in Hades awaiting the Great White Throne -> Directly echoed by Luke 16:23–24, 2 Peter 2:9, and Revelation 20:11–15!",
+          "hebrew": "יוֹם הַדִּין (Yom ha-Din — “the Day of Judgment”)",
+          "lxx_greek": "ὑπάρχων ἐν βασάνοις · εἰς ἡμέραν κρίσεως κολαζομένους τηρεῖν (Luke 16:23 & 2 Pet 2:9 — “being in torments · kept under punishment until the day of judgment”)",
+          "nt_key": "Luke 16:23–24; 2 Peter 2:9; Revelation 20:11–15",
+          "note": "Notice the exact Greek-to-Second-Temple wording echoed by Peter in **2 Peter 2:9**: the Lord knows how *“to keep the unrighteous under punishment until the day of judgment.”* In Revelation 20:13–14, once Paradise has shifted upward to heaven, **Hades** remains solely as this holding cell until it surrenders its dead at the **Great White Throne** and is itself cast into the **Lake of Fire**.",
+          "confidence": "locked",
+          "exhibit_id": "enoch22_afterlife_arc"
         }
       ]
     },
     {
       "verse": 12,
       "text": "And such a division has been made for the spirits of those who make their suit, who make disclosures concerning their destruction, when they were slain in the days of the sinners.",
-      "highlights": [
-        {
-          "phrase": "they were slain in the days",
-          "type": "second_temple",
-          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
-          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
-          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
-          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
-          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 13,
@@ -116,17 +139,58 @@
     {
       "verse": 14,
       "text": "Then I blessed the Lord of glory and said: 'Blessed be my Lord, the Lord of righteousness, who ruleth for ever.'",
-      "highlights": [
-        {
-          "phrase": "Lord of righteousness, who ruleth for",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "enoch22_afterlife_arc",
+      "type": "table",
+      "title": "From Sheol's Hollows to Heavenly Zion: The Complete Biblical Afterlife Map",
+      "subtitle": "Tracing Sheol/Hades, Abraham's Bosom, 1 Peter 3:19, Heavenly Paradise, and the Lake of Fire across Second Temple & Canonical Scripture",
+      "verses": [
+        3,
+        7,
+        9,
+        11,
+        13
+      ],
+      "columns": [
+        "Stage / Passage",
+        "Location & Population",
+        "Key Greek / Hebrew & Theological Meaning"
+      ],
+      "rows": [
+        [
+          "1. Pre-Cross Sheol / Hades\n(1 Enoch 22:1–13; Luke 16:19–31)",
+          "Divided holding chambers below: comforted righteous (Abraham's Bosom / bright spring) vs. tormented wicked across a fixed chasm.",
+          "Hebrew **שְׁאוֹל** (*Sheol*) = LXX **ᾅδης** (*Hades*). Notice Jesus simplifies Enoch's 3–4 hollows into **strictly two** irreversible sides in Luke 16:26."
+        ],
+        [
+          "2. Christ Enters Hades\n(Acts 2:27, 31; Matthew 12:40; Luke 23:43)",
+          "Jesus genuinely dies, enters the realm of the dead (*heart of the earth* / Hades), and promises the thief *“Today with me in Paradise.”*",
+          "Acts 2:27 quotes Psalm 16:10: `οὐκ ἐγκαταλείψεις τὴν ψυχήν μου εἰς ᾅδην` (*“You will not abandon my soul to Hades”*)."
+        ],
+        [
+          "3. Victory Heralded to Bound Spirits\n(1 Peter 3:18–22; Colossians 2:15)",
+          "Christ proclaims royal triumph to the **imprisoned spirits** (`πνεύμασιν ἐν φυλακῇ`) who sinned in Noah's day (Gen 6 Watchers).",
+          "Verb is **`ἐκήρυξεν`** (*heralded victory*), NOT `εὐηγγελίσθη` (*offered second-chance salvation*). Connects directly to 1 Enoch 10:12, 2 Peter 2:4, and Jude 1:6."
+        ],
+        [
+          "4. Sanctuary Opened & Captivity Led\n(Hebrews 9:8, 12; Ephesians 4:8–10; Matthew 27:52–53)",
+          "Christ's blood opens the heavenly Holy of Holies once for all; classic synthesis links *“led captivity captive”* with relocating OT saints upward.",
+          "Note the honest exegetical nuance on Ephesians 4:8–9: *“led captivity captive”* (Psalm 68:18) can picture parading defeated foes OR liberating OT captives; Hebrews 9–12 clearly marks the pre- vs. post-Cross shift."
+        ],
+        [
+          "5. Post-Cross Intermediate State\n(2 Corinthians 12:2–4; Philippians 1:23; Hebrews 12:22–24)",
+          "Redeemed souls go directly **up** to **Paradise = Third Heaven / Heavenly Mount Zion** (*spirits of just men made perfect*, contrasting Abel in 1 Enoch 22:7!).",
+          "Only the torment/holding side of Hades remains active for the unredeemed dead (2 Peter 2:9). Believers in heaven still await bodily resurrection (1 Corinthians 15:51–54)."
+        ],
+        [
+          "6. Final Sentencing & New Creation\n(Revelation 20:4–15; Revelation 21:1–4)",
+          "First Resurrection = saints (v. 6). Second Resurrection (Great White Throne) = **Hades surrenders its dead**, then Death & Hades are cast into the **Lake of Fire**.",
+          "Hades = temporary county holding jail; **Gehenna / Lake of Fire** = permanent eternal sentence. Death and Hades are abolished forever in the New Heaven and New Earth."
+        ]
       ]
     }
   ]

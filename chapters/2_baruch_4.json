@@ -33,7 +33,18 @@
     {
       "verse": 3,
       "text": "It is not this building which is now built in your midst; (it is) that which will be revealed with Me, that which was prepared beforehand from the time when I took counsel to make Paradise, and showed it to Adam berfore he sinned, but when he transgressed the commandment, it was removed from him, as also Paradise.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "It is not this building which is now built in your midst; (it is) that which will be revealed with Me, that which was prepared beforehand from the time when I took counsel to make Paradise",
+          "type": "second_temple",
+          "preview": "THE HEAVENLY JERUSALEM PREPARED WITH PARADISE & SHOWN TO ABRAHAM -> Direct Second Temple parallel to Hebrews 11:10, 16, Galatians 4:26, and Revelation 21:2!",
+          "hebrew": "יְרוּשָׁלַיִם שֶׁל מַעְלָה (Yerushalayim shel ma'lah — “Jerusalem Above”, Gal 4:26)",
+          "lxx_greek": "ἡ δὲ ἄνω Ἰερουσαλὴμ ἐλευθέρα ἐστίν (Gal 4:26; Rev 21:2 — “the Jerusalem above is free / New Jerusalem”)",
+          "nt_key": "Isaiah 49:16; Galatians 4:26; Hebrews 11:10; Hebrews 11:16; Hebrews 12:22; Revelation 21:2",
+          "note": "Composed right after Rome burned Herod's Temple in AD 70, **2 Baruch 4:2–4** comforts grieving Jews by revealing that the true city engraved on God's palms (**Isaiah 49:16**) is the **Heavenly Jerusalem**, prepared before creation and shown to **Abraham**—explaining why **Hebrews 11:10** says Abraham *“was looking forward to the city that has foundations, whose designer and builder is God”*!",
+          "confidence": "locked"
+        }
+      ]
     },
     {
       "verse": 4,

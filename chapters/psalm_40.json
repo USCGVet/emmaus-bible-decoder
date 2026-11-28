@@ -86,7 +86,16 @@
           "exhibit_id": "psa40_body_and_scroll"
         }
       ],
-      "lxx_verse": 7
+      "lxx_verse": 7,
+      "glosses": [
+        {
+          "phrase": "a body hast thou prepared me",
+          "hebrew": "MT Ps 40:7: אָזְנַיִם כָּרִיתָ לִּי (ears You dug/pierced for me)",
+          "greek": "LXX Codices B/S/A & Heb 10:5: σῶμα δὲ κατηρτίσω μοι (a body You prepared for me)",
+          "tag": "MT vs. LXX -> Heb 10:5",
+          "tip": "Verified WLC MT vs. Greek uncials! MT reads *“ears You dug/pierced for me”* (echoing the willing bondservant's pierced ear in **Exodus 21:6**—total obedience!), while the major Greek Septuagint manuscripts (`Vaticanus, Sinaiticus, Alexandrinus`) render that whole-life obedience idiom as **`σῶμα δὲ κατηρτίσω μοι`** (*“a body You prepared for me”*)—quoted verbatim in **Hebrews 10:5** for the Incarnation!"
+        }
+      ]
     },
     {
       "verse": 7,

@@ -32,18 +32,7 @@
     {
       "verse": 5,
       "text": "My son, be mindful of the Lord our God all thy days, and let not thy will be set to sin, or to transgress his commandments: do uprightly all thy life long, and follow not the ways of unrighteousness.",
-      "highlights": [
-        {
-          "phrase": "transgress his commandments: do uprightly all",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 6,
@@ -55,13 +44,14 @@
       "text": "Give alms of thy substance; and when thou givest alms, let not thine eye be envious, neither turn thy face from any poor, and the face of God shall not be turned away from thee.",
       "highlights": [
         {
-          "phrase": "Give alms of thy substance; and when thou givest alms, let not thine eye be envious",
+          "phrase": "Give alms of thy substance; and when thou givest alms, let not thine eye be envious, neither turn thy face from any poor",
           "type": "second_temple",
-          "preview": "Almsgiving (ἐλεημοσύνη) in Second Temple piety (Matt 6:1–4; Acts 10:4) + note on Codex Sinaiticus v. 15 lacuna.",
-          "hebrew": "צְדָקָה (tzedaqah — “righteousness / almsgiving”)",
-          "lxx_greek": "ἐκ τῶν ὑπαρχόντων σοι ποίει ἐλεημοσύνην (ek tōn hyparchontōn soi poiei eleēmosynēn — “out of your possessions practice almsgiving/mercy”)",
-          "nt_key": "Matthew 6:1–4; Matthew 7:12; Luke 11:41; Acts 10:4",
-          "note": "In Second Temple Jewish usage, Hebrew tzedaqah ('righteousness') came to mean charitable almsgiving (Greek ἐλεημοσύνη)—explaining why Matthew 6:1–2 links 'righteousness' directly to 'alms,' and why Cornelius's prayers and alms ascend as a memorial in Acts 10:4 (cf. Tob 12:12–15). In Vaticanus's longer form of this speech, Tobit 4:15 states the negative Golden Rule ('what thou hatest, do to no man'), which Jesus elevates into positive active love in Matthew 7:12.",
+          "preview": "Second Temple almsgiving ethics & Sinaiticus vs. Alexandrinus Tobit 4:15 Golden Rule bridge to Matthew 7:12!",
+          "hebrew": "צְדָקָה (tsedaqah — “righteousness / almsgiving”)",
+          "lxx_greek": "ἐκ τῶν ὑπαρχόντων σοι ποίει ἐλεημοσύνην (“From your possessions practice almsgiving [eleēmosynē]”)",
+          "second_temple_bridge": "Note a cool textual fact: Codex Alexandrinus / KJV Apocrypha preserves Tobit 4:15 ('Do to no one what you yourself hate' — the negative form of Jesus' positive Golden Rule in Matthew 7:12!), whereas Codex Sinaiticus omits vv. 7b–19a due to a copyist's eye-skip.",
+          "nt_key": "Deuteronomy 15:7–11; Matthew 6:1–4; Matthew 7:12; Luke 14:13–14",
+          "note": "In Second Temple Judaism, **almsgiving (`ἐλεημοσύνη` = Hebrew `צְדָקָה`)** stood alongside prayer and fasting as a core pillar of covenant loyalty—the exact three practices Jesus addresses in **Matthew 6:1–18**! (And in the longer Greek Alexandrinus text of Tobit 4:15 sits the famous negative Golden Rule echoed and flipped into active love by Jesus in **Matthew 7:12**.)",
           "confidence": "strong_echo"
         }
       ]

@@ -45,6 +45,15 @@
           "confidence": "locked",
           "anchor": "hebrews_9_trigger"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "a body hast thou prepared me",
+          "greek": "σῶμα δὲ κατηρτίσω μοι (SBLGNT Heb 10:5)",
+          "hebrew": "MT Ps 40:7: אָזְנַיִם כָּרִיתָ לִּי (ears You dug for me)",
+          "tag": "Ps 40:6 LXX Unlock",
+          "tip": "Why does Hebrews 10:5 say **“a body”** (`σῶμα`) when Hebrew Psalm 40:6 says **“ears”** (`אָזְנַיִם`)? Hebrews quotes the major Greek Septuagint codices (`B, S, A`), which translated the Hebrew synecdoche of total willing obedience (*pierced/opened ears*, Exodus 21:6) into the whole obedient **body** Christ offered on the Cross (Hebrews 10:10)!"
+        }
       ]
     },
     {
@@ -282,5 +291,40 @@
       "highlights": []
     }
   ],
-  "lxx_structural_note": "Hebrews 10 is an extraordinary showcase of Apostolic Septuagint dependence: v. 5 quotes LXX Psalm 39:7 (‘a body you prepared for me,’ where MT reads ‘ears’), v. 30 lifts Deuteronomy 32:35–36, and v. 37 fuses LXX Isaiah 26:20’s rare idiom μικρὸν ὅσον ὅσον verbatim with LXX Habakkuk 2:3."
+  "lxx_structural_note": "Hebrews 10 is an extraordinary showcase of Apostolic Septuagint dependence: v. 5 quotes LXX Psalm 39:7 (‘a body you prepared for me,’ where MT reads ‘ears’), v. 30 lifts Deuteronomy 32:35–36, and v. 37 fuses LXX Isaiah 26:20’s rare idiom μικρὸν ὅσον ὅσον verbatim with LXX Habakkuk 2:3.",
+  "exhibits": [
+    {
+      "id": "heb10_body_prepared",
+      "type": "table",
+      "title": "Hebrews 10:5 & Psalm 40:6 — 'Ears You Dug' (MT) vs. 'A Body You Prepared' (LXX)",
+      "subtitle": "Lexicon-verified manuscript audit showing how Psalm 40:6–8 unlocks the Incarnation and once-for-all sacrifice",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        "Textual Witness",
+        "Exact Reading",
+        "How Both Unite in Christ"
+      ],
+      "rows": [
+        [
+          "WLC Hebrew MT\n(Psalm 40:7)",
+          "`אָזְנַיִם כָּרִיתָ לִּי` (*“ears You dug/opened for me”*, H241 + H3738).",
+          "Echoes **Exodus 21:6** (the loving bondservant's pierced ear) & **Isaiah 50:5** — absolute, willing bodily obedience over ritual animal slaughter."
+        ],
+        [
+          "Greek LXX Codices B, S, A\n(Psalm 39:7)",
+          "`σῶμα δὲ κατηρτίσω μοι` (*“but a body You fashioned/prepared for me”*; Rahlfs prints `ὠτία` “ears”).",
+          "Translates the part-for-whole Hebrew idiom (*listening ear*) into the **whole obedient body** ready to do God's will."
+        ],
+        [
+          "SBLGNT Hebrews 10:5–10",
+          "Quotes `σῶμα δὲ κατηρτίσω μοι` verbatim as Messiah's words *“when He comes into the world.”*",
+          "Animal sacrifices repeated yearly could never erase guilt (vv. 1–4); **“we have been sanctified through the offering of the body of Jesus Christ once for all”** (Hebrews 10:10)!"
+        ]
+      ]
+    }
+  ]
 }

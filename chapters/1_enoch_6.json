@@ -21,12 +21,14 @@
         {
           "phrase": "angels, the children of the heaven, saw and lusted after them",
           "type": "second_temple",
-          "preview": "Standard Second Temple Jewish reading of Gen 6:2 ('sons of God' = rebellious heavenly Watchers) assumed in Jude 6 & 2 Pet 2:4!",
-          "hebrew": "בְּנֵי הָאֱלֹהִים (benei ha-Elohim — “sons of God / heavenly beings”, Gen 6:2)",
-          "lxx_greek": "οἱ ἄγγελοι υἱοὶ οὐρανοῦ (hoi angeloi huioi ouranou — “the angels, sons of heaven”)",
-          "nt_key": "Jude 1:6–7; 2 Peter 2:4; Genesis 6:1–4; 1 Peter 3:19–20",
-          "note": "Jude 6–7 ('the angels which kept not their first estate, but left their own habitation… going after strange flesh') and 2 Peter 2:4 ('the angels that sinned') directly presuppose this universal Second Temple understanding of Genesis 6:1–4.",
-          "confidence": "locked"
+          "preview": "Genesis 6:1–4 'Sons of God' understood across Second Temple Judaism as rebellious heavenly Watchers -> Quoted by 2 Peter 2:4 & Jude 1:6!",
+          "hebrew": "בְּנֵי־הָאֱלֹהִים (Gen 6:2 — “sons of God”, LXX Codex A: ἄγγελοι τοῦ θεοῦ “angels of God”)",
+          "lxx_greek": "οἱ ἄγγελοι υἱοὶ οὐρανοῦ (1 Enoch 6:2 Greek — “the angels, sons of heaven”)",
+          "second_temple_bridge": "Confirmed in Aramaic Dead Sea Scrolls (4QEnᵃ / 4Q201)! Both Jude 1:6 (“angels who did not keep their proper domain”) and 2 Peter 2:4 treat Genesis 6:1–4 through this exact Watcher lens.",
+          "nt_key": "Genesis 6:1–4; 2 Peter 2:4; Jude 1:6; 1 Corinthians 11:10",
+          "note": "In **Genesis 6:1–4**, the concise Hebrew phrase *bene ha-Elohim* (“sons of God,” always meaning heavenly council members in Job 1:6; 2:1; 38:7) left later readers asking *who* they were. **1 Enoch 6** (3rd c. BC, found in 11 Aramaic manuscripts at Qumran) preserves the standard Second Temple Jewish understanding directly assumed by **2 Peter 2:4** and **Jude 1:6**.",
+          "confidence": "locked",
+          "exhibit_id": "enoch6_hermon_gates"
         }
       ]
     },
@@ -38,18 +40,7 @@
     {
       "verse": 4,
       "text": "And they all answered him and said: 'Let us all swear an oath, and all bind ourselves by mutual imprecations not to abandon this plan but to do this thing.'",
-      "highlights": [
-        {
-          "phrase": "swear an oath, and all bind",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 5,
@@ -61,14 +52,25 @@
       "text": "And they were in all two hundred; who descended in the days of Jared on the summit of Mount Hermon, and they called it Mount Hermon, because they had sworn and bound themselves by mutual imprecations upon it.",
       "highlights": [
         {
-          "phrase": "descended in the days of Jared on the summit of Mount Hermon",
-          "type": "typology_clock",
-          "preview": "Mount Hermon = ground zero of cosmic rebellion → the EXACT mountain where Jesus claimed 'gates of Hades shall not prevail' & was Transfigured (Matt 16–17)!",
-          "hebrew": "הַר חֶרְמוֹן / חֵרֶם (Har Chermon / cherem — “Mount Hermon / oath-curse”)",
-          "lxx_greek": "εἰς τὴν κορυφὴν τοῦ ὄρους Ερμωνιειμ (eis tēn koryphēn tou orous Hermōnieim — “on the summit of Mount Hermon”)",
-          "nt_key": "Matthew 16:13–18; Matthew 17:1–5; Psalm 68:15–16; Genesis 6:4",
-          "note": "Mind-blowing biblical geography: Caesarea Philippi sits at the southwestern foot of Mount Hermon! When Jesus marches His disciples up to Hermon, asks 'Who do men say that I am?', declares 'the gates of Hades shall not prevail against my assembly' (Matt 16:18), and six days later unveils His blazing glory on the high mountain above (Matt 17:1–2), He is planting His royal banner straight on the ancient headquarters of the Genesis 6 Watchers!",
-          "confidence": "strong_echo"
+          "phrase": "descended in the days of Jared on the summit of Mount Hermon, and they called it Mount Hermon, because they had sworn and bound themselves by mutual imprecations upon it",
+          "type": "second_temple",
+          "preview": "MOUNT HERMON = GROUND ZERO OF THE WATCHER OATH -> Explains WHY Jesus stood at the foot of Hermon (Caesarea Philippi) to defy 'the Gates of Hades' (Matt 16:18) & be Transfigured (Matt 17:1)!",
+          "hebrew": "חֶרְמוֹן ← חֵרֶם (Chermon <- cherem — wordplay on “oath-curse / ban”, H2764; יֶרֶד Jared = “descent”, H3382)",
+          "lxx_greek": "ἐπὶ τὴν κορυφὴν τοῦ ὄρους Ερμωνιειμ… ἀνεθεμάτισαν ἀλλήλους (“on the summit of Mount Hermon… they bound one another under a curse-oath”)",
+          "second_temple_bridge": "Caesarea Philippi (Paneas/Banias) sits directly at the base of Mount Hermon, beside a yawning cavern worshipped as a pagan entrance to the underworld — the literal 'Gates of Hades'!",
+          "nt_key": "Genesis 6:1–4; Psalm 89:12; Matthew 16:13–18; Matthew 17:1–5; 2 Peter 1:17–18",
+          "note": "Notice the double Hebrew pun in **1 Enoch 6:6**: **Jared** (`יֶרֶד`) sounds like *yarad* (**“descend”**), and **Mount Hermon** (`חֶרְמוֹן`) puns on *cherem* (**“curse/ban-oath”**)! Now jump to **Matthew 16:13–18**: Jesus walks His disciples 25 miles north out of Galilee straight to **Caesarea Philippi at the foot of Mount Hermon**—ancient Bashan, ground zero of cosmic rebellion—and declares war on enemy headquarters: ***“the gates of Hades shall not prevail against My church!”*** Six days later (**Matthew 17:1–2**), He climbs that *high mountain* (Hermon!) and unveils His blazing divine glory right on the Watchers' landing zone!",
+          "confidence": "locked",
+          "exhibit_id": "enoch6_hermon_gates"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "summit of Mount Hermon",
+          "hebrew": "הַר חֶרְמוֹן (חֵרֶם = oath/ban)",
+          "greek": "ὄρος Ερμωνιειμ",
+          "tag": "Matt 16:18 & 17:1",
+          "tip": "Caesarea Philippi sits right at Mount Hermon's base! Jesus marched to the Watchers' mythical landing ground to declare **“the gates of Hades shall not prevail”** (Matthew 16:18), then climbed Hermon six days later to be **Transfigured** (Matthew 17:1–2)!"
         }
       ]
     },
@@ -81,6 +83,45 @@
       "verse": 8,
       "text": "These are their chiefs of tens.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "enoch6_hermon_gates",
+      "type": "table",
+      "title": "Mount Hermon: From the Watcher Oath (1 Enoch 6) to the Gates of Hades & Transfiguration",
+      "subtitle": "How Second Temple geography illuminates Matthew 16:13–18, Matthew 17:1–5, and Bashan in the Psalms",
+      "verses": [
+        2,
+        6
+      ],
+      "columns": [
+        "Location / Text",
+        "Cosmic Geography & Wordplay",
+        "New Testament Reversal"
+      ],
+      "rows": [
+        [
+          "1 Enoch 6:6\nMount Hermon & Jared",
+          "200 Watchers *descend* (`Jared` = descent) on **Mount Hermon** (`cherem` = curse-oath) in ancient Bashan.",
+          "Establishes Mount Hermon / Bashan as the symbolic headquarters of supernatural rebellion."
+        ],
+        [
+          "Psalm 68:15–18 & Psalm 22:12\nMountain of Bashan",
+          "Bashan (Hermon's region, kingdom of giant King Og, Deuteronomy 3:11) envies Mount Zion; *“strong bulls of Bashan”* surround the Messiah on the cross.",
+          "In Psalm 68:18 (quoted in Ephesians 4:8), YHWH triumphs over Bashan's powers and ascends Mount Zion."
+        ],
+        [
+          "Matthew 16:13–18\nCaesarea Philippi",
+          "Jesus marches north to the foot of **Mount Hermon**, beside the pagan grotto of Pan called the *Gates of Hades*.",
+          "Peter confesses *“You are the Christ, the Son of the living God”* — and Jesus declares **the gates of Hades will not withstand His church's advance!**"
+        ],
+        [
+          "Matthew 17:1–5\nThe High Mountain",
+          "Six days after Caesarea Philippi, Jesus climbs the *“high mountain”* (Mount Hermon rises 9,232 ft directly overhead!).",
+          "Christ unveils His blazing divine glory with Moses and Elijah — reclaiming the Watchers' landing ground as His Father's throne-mountain (2 Peter 1:17–18)."
+        ]
+      ]
     }
   ]
 }

@@ -17,18 +17,7 @@
     {
       "verse": 2,
       "text": "Hear, O Lord, and have mercy; for thou art merciful: and have pity upon us, because we have sinned before thee.",
-      "highlights": [
-        {
-          "phrase": "and have mercy; for thou art",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 3,
@@ -109,18 +98,7 @@
     {
       "verse": 16,
       "text": "Where are the princes of the heathen, and such as ruled the beasts upon the earth;",
-      "highlights": [
-        {
-          "phrase": "of the heathen, and such as",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 17,
@@ -170,18 +148,7 @@
     {
       "verse": 26,
       "text": "There were the giants famous from the beginning, that were of so great stature, and so expert in war.",
-      "highlights": [
-        {
-          "phrase": "were the giants famous from the",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 27,
@@ -198,14 +165,15 @@
       "text": "Who hath gone up into heaven, and taken her, and brought her down from the clouds?",
       "highlights": [
         {
-          "phrase": "Who hath gone up into heaven, and taken her, and brought her down from the clouds",
+          "phrase": "Who hath gone up into heaven, and taken her, and brought her down from the clouds?",
           "type": "lxx_bridge",
-          "preview": "τίς ἀνέβη εἰς τὸν οὐρανόν → Second Temple bridge from Deut 30:12 straight to Paul's Romans 10:6 ('bring Christ down')!",
-          "hebrew": "מִי יַעֲלֶה־לָּנוּ הַשָּׁמַיְמָה (mi ya’aleh-lanu ha-shamaymah — “Who shall go up to heaven for us?”, Deut 30:12)",
-          "lxx_greek": "τίς ἀνέβη εἰς τὸν οὐρανὸν καὶ ἔλαβεν αὐτὴν (tis anebē eis ton ouranon kai elaben autēn — “who has gone up into heaven and taken her?”)",
-          "nt_key": "Romans 10:6–8; John 3:13; Deuteronomy 30:12–14",
-          "note": "Deuteronomy 30:12 asked who would ascend to heaven to bring down the commandment; Baruch 3:29–30 applies it to heavenly Wisdom; Paul in Romans 10:6–8 applies it directly to Christ descending in the Incarnation!",
-          "confidence": "locked"
+          "preview": "Echoes Deuteronomy 30:12 & directly parallels Paul's Christ-exegesis in Romans 10:6–7!",
+          "hebrew": "מִי יַעֲלֶה־לָּנוּ הַשָּׁמַיְמָה (Deut 30:12 — “Who will ascend into heaven for us?”)",
+          "lxx_greek": "τίς ἀνέβη εἰς τὸν οὐρανὸν καὶ ἔλαβεν αὐτὴν καὶ κατεβίβασεν αὐτὴν ἐκ τῶν νεφελῶν (“Who ascended into heaven and took her and brought her down from the clouds?”)",
+          "nt_key": "Deuteronomy 30:12–14; Proverbs 30:4; John 3:13; Romans 10:6–8",
+          "note": "Baruch re-reads **Deuteronomy 30:12** (*“Who will go up to heaven to fetch the commandment?”*) in terms of divine **Wisdom** descending to earth—the exact interpretive move Paul makes for **Christ** in **Romans 10:6–7** (*“Who will ascend into heaven?—that is, to bring Christ down”*)!",
+          "confidence": "locked",
+          "exhibit_id": "baruch3_wisdom_incarnation"
         }
       ]
     },
@@ -251,13 +219,58 @@
         {
           "phrase": "Afterward did he shew himself upon earth, and conversed with men",
           "type": "second_temple",
-          "preview": "ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη → Cited by early Christians alongside John 1:14!",
-          "hebrew": "נִרְאָה בָאָרֶץ וְהִתְהַלֵּךְ בִּבְנֵי אָדָם (nir’ah va-aretz — “appeared on earth and walked among mortals”)",
-          "lxx_greek": "μετὰ τοῦτο ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη (epi tēs gēs ōphthē kai en tois anthrōpois synanestraphē — “appeared upon earth and lived/conversed among men”)",
-          "nt_key": "John 1:14; 1 Timothy 3:16; Philippians 2:7",
-          "note": "In Baruch's immediate context, the subject is Wisdom/Torah given to Jacob—yet early Christian apologists (Irenaeus, Lactantius, Athanasius) marveled at how its exact Greek wording ('appeared on earth and dwelt among men') anticipated the Incarnation of Christ (John 1:14; 1 Tim 3:16).",
-          "confidence": "strong_echo"
+          "preview": "FAMOUS EARLY-CHURCH INCARNATION BRIDGE -> 'Appeared on earth and lived among humans' (John 1:14!)",
+          "hebrew": "וַיִּשְׁכֹּן בְּתוֹכֵנוּ (va-yishkon be-tokhenu — “tabernacling and dwelling among humanity”)",
+          "lxx_greek": "μετὰ τοῦτο ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη (Rahlfs Bar 3:38 — “After this she/He appeared on earth and lived among humans”)",
+          "second_temple_bridge": "Quoted constantly by Irenaeus, Clement of Alexandria, and Athanasius alongside John 1:14 ('the Word became flesh and dwelt among us')!",
+          "nt_key": "Deuteronomy 30:12; Proverbs 8:31; John 1:14; Philippians 2:7; 1 Timothy 3:16",
+          "note": "In Baruch's original Jewish setting, v. 37 describes **God's Wisdom / Torah** appearing on earth and dwelling among humanity (`ἐν τοῖς ἀνθρώποις συνανεστράφη`, *lived/conversed among mortals*). Early Christians saw in this verse an astonishing linguistic anticipation of **John 1:14** (*“the Word became flesh and tabernacled among us”*) and **1 Timothy 3:16** (*“manifested in the flesh”*)!",
+          "confidence": "locked",
+          "exhibit_id": "baruch3_wisdom_incarnation"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "shew himself upon earth, and conversed with men",
+          "greek": "ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη",
+          "tag": "John 1:14 Echo",
+          "tip": "Rahlfs LXX Baruch 3:38! Note `ὤφθη` (*appeared/was seen*, same aorist passive as 1 Timothy 3:16!) + `συνανεστράφη` (*walked/dwelt alongside mortals*). Early Fathers prized this as a Second Temple bridge to **John 1:14**."
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "baruch3_wisdom_incarnation",
+      "type": "table",
+      "title": "Baruch 3:29–37 — Wisdom Descending From Heaven to Dwell Among Humanity",
+      "subtitle": "How Baruch bridges Deuteronomy 30:12 to Romans 10:6–7 and John 1:14",
+      "verses": [
+        29,
+        36,
+        37
+      ],
+      "columns": [
+        "Baruch 3 Verse",
+        "Verified Rahlfs LXX Greek",
+        "New Testament Parallel"
+      ],
+      "rows": [
+        [
+          "v. 29 (Who ascended to heaven?)",
+          "`τίς ἀνέβη εἰς τὸν οὐρανὸν… καὶ κατεβίβασεν αὐτήν`",
+          "**Romans 10:6** (Paul applies Deut 30:12 directly to Christ's descent) & **John 3:13**."
+        ],
+        [
+          "v. 36 (Given to Jacob/Israel)",
+          "God found the whole way of knowledge and gave it to Israel His beloved.",
+          "**Romans 3:2; 9:4** (Israel entrusted with the oracles of God)."
+        ],
+        [
+          "v. 37 (LXX 3:38 · Appeared on earth)",
+          "`ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη`",
+          "**John 1:14** (*dwelt among us*) & **1 Timothy 3:16** (*manifested in the flesh*, same verb `ὤφθη`!)."
+        ]
       ]
     }
   ]

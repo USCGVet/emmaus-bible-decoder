@@ -28,18 +28,7 @@
     {
       "verse": 2,
       "text": "For the aspect of those who now act wickedly shall become worse than is that of such as suffer torment.",
-      "highlights": [
-        {
-          "phrase": "as suffer torment",
-          "type": "second_temple",
-          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
-          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
-          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
-          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
-          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 3,
@@ -65,18 +54,7 @@
     {
       "verse": 5,
       "text": "When therefore they see those, over whom they are now exalted, (but) who shall then be exalted and glorified more than they, they shall respectively be transformed, the latter into the splendour of angels, and the former will mainly waste away in wonder at the visions and in the beholding of the forms.",
-      "highlights": [
-        {
-          "phrase": "splendour of angels, and the former",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 6,
@@ -104,12 +82,12 @@
       "highlights": [
         {
           "phrase": "made like unto the angels, and be made equal to the stars",
-          "type": "lxx_bridge",
-          "preview": "ἰσάγγελοι ('equal to the angels') → Exact parallel to Jesus' answer to the Sadducees in Luke 20:36 & Paul's star-glory in 1 Cor 15:41!",
-          "hebrew": "כַּכּוֹכָבִים לְעוֹלָם וָעֶד (ka-kokhavim le-olam va-ed — “like the stars forever and ever”, Dan 12:3)",
-          "lxx_greek": "ἰσάγγελοι γάρ εἰσιν (isangeloi gar eisin — “for they are equal unto the angels”, Luke 20:36)",
-          "nt_key": "Luke 20:36; 1 Corinthians 15:41; Matthew 13:43; Daniel 12:3",
-          "note": "Unites Daniel 12:3 ('shine as the stars'), Jesus' reply to the Sadducees (Luke 20:36, 'equal unto the angels'), and Matthew 13:43 ('shine forth as the sun in the kingdom of their Father')!",
+          "type": "prophetic_link",
+          "preview": "'EQUAL TO THE ANGELS & STARS' -> Direct parallel to Jesus' Resurrection teaching in Luke 20:36 ('isangeloi') & 1 Corinthians 15:41–44!",
+          "hebrew": "כַּכּוֹכָבִים (Dan 12:3 — “shine like the stars”)",
+          "lxx_greek": "ἰσάγγελοι γάρ εἰσιν (Luke 20:36 — “for they are equal to the angels”)",
+          "nt_key": "Daniel 12:3; Matthew 13:43; Luke 20:36; 1 Corinthians 15:41–44; Philippians 3:21",
+          "note": "Just as Paul compares resurrection bodies to the differing glories of sun, moon, and stars (**1 Corinthians 15:41–44**) and Jesus calls the resurrected **“equal to the angels” (`ἰσάγγελοι`, Luke 20:36)**, **2 Baruch 50–51** teaches a two-step transformation: first the earth restores the dead in recognizable form (`ch. 50:2`), then the righteous are transformed into radiant angelic splendor (`ch. 51:10`)!",
           "confidence": "locked"
         }
       ]

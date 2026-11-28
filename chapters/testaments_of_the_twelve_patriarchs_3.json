@@ -93,18 +93,7 @@
     {
       "verse": 15,
       "text": "In the third are the hosts of the armies which are ordained for the day of judgment, to work vengeance on the spirits of deceit and of Beliar.",
-      "highlights": [
-        {
-          "phrase": "and of Beliar",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 16,
@@ -661,7 +650,20 @@
     {
       "verse": 122,
       "text": "And after their punishment shall have come from the Lord, then will the Lord raise up to the priesthood a new Priest, to whom all the words of the Lord shall be revealed; and He shall execute a judgment of truth upon the earth, in the fulness of days.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "then will the Lord raise up to the priesthood a new Priest, to whom all the words of the Lord shall be revealed",
+          "type": "second_temple",
+          "preview": "TESTAMENT OF LEVI 18 ('A NEW PRIEST') -> Pre-NT Qumran/Second Temple expectation of a coming Messiah-Priest fulfilling Hebrews 7!",
+          "hebrew": "כֹּהֵן חָדָשׁ (kohen chadash — “New Priest”, cf. Qumran Aramaic Levi 4Q213)",
+          "lxx_greek": "ἐγερεῖ κύριος ἱερέα καινόν (“the Lord will raise up a new Priest”)",
+          "second_temple_bridge": "Note textual honesty: fragments of Aramaic Levi were discovered at Qumran (pre-Christian!), while the surviving Greek Testaments also carry Christian editorial touches in some lines — making it a fascinating window into Jewish-Christian Messianic dialogue.",
+          "nt_key": "Psalm 110:4; Hebrews 7:11–17; Hebrews 8:1–6; Matthew 3:16–17",
+          "note": "In **Testament of Levi 18** (`vv. 122–131` here), the Levitical priesthood itself announces that it will give way to an eternal **New Priest** (`ἱερέα καινόν`) whose star rises like a king (`v. 123`), over whom **the heavens open with the Father's voice** (`v. 126`), who brings sin to an end (`v. 129`), and who **binds Beliar** (`v. 131`)—remarkably paralleling **Hebrews 7:11–17** (the Melchizedek priesthood replacing Levi's)!",
+          "confidence": "locked",
+          "exhibit_id": "t12p_levi_new_priest"
+        }
+      ]
     },
     {
       "verse": 123,
@@ -681,7 +683,19 @@
     {
       "verse": 126,
       "text": "The heavens shall be opened, and from the temple of glory shall the sanctification come upon Him with the Father's voice, as from Abraham the father of Isaac.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "The heavens shall be opened, and from the temple of glory shall the sanctification come upon Him with the Father's voice",
+          "type": "second_temple",
+          "preview": "HEAVENS OPENED + SPIRIT/SANCTIFICATION + THE FATHER'S VOICE -> Astonishing parallel to Jesus' Baptism at the Jordan (Matthew 3:16–17)!",
+          "hebrew": "נִפְתְּחוּ הַשָּׁמַיִם (Ezek 1:1 — “the heavens were opened”)",
+          "lxx_greek": "οἱ οὐρανοὶ ἀνοιγήσονται, καὶ ἐκ τοῦ ναοῦ τῆς δόξης ἥξει ἐπ᾿ αὐτὸν ἁγίασμα μετὰ φωνῆς πατρικῆς (“the heavens shall be opened, and from the temple of glory sanctification shall come upon Him with a Father's voice”)",
+          "nt_key": "Isaiah 64:1; Ezekiel 1:1; Matthew 3:16–17; Mark 1:10–11; Luke 3:21–22",
+          "note": "Read **v. 126** beside **Matthew 3:16–17**! Whether reflecting pre-Christian Jewish Messianic hope (grounded in Isaiah 11:2 & 64:1) or early Jewish-Christian transmission, all three signs of Jesus' Jordan baptism appear together: **(1) heavens torn open, (2) consecrating Spirit descending from God's glory, and (3) the Father's approving voice** (even compared to Abraham and Isaac on Mount Moriah — Genesis 22:2, *“your beloved son”*!).",
+          "confidence": "locked",
+          "exhibit_id": "t12p_levi_new_priest"
+        }
+      ]
     },
     {
       "verse": 127,
@@ -721,12 +735,22 @@
         {
           "phrase": "Beliar shall be bound by Him, and He shall give power to His children to tread upon the evil spirits",
           "type": "second_temple",
-          "preview": "Binding Beliar + authority to 'tread upon evil spirits' → Exact twin to Luke 10:19 & Revelation 20:2!",
-          "hebrew": "בְּלִיַּעַל (Beliya’al — “Beliar / Worthless Adversary”)",
-          "lxx_greek": "ὁ Βελιάρ δεθήσεται ὑπ᾽ αὐτοῦ, καὶ δώσει ἐξουσίαν τοῖς τέκνοις αὐτοῦ τοῦ πατεῖν ἐπὶ τὰ πονηρὰ πνεύματα (dōsei exousian… patein epi ta ponēra pneumata — “give authority to tread upon evil spirits”)",
-          "nt_key": "Luke 10:19; 2 Corinthians 6:15; Revelation 20:2; Matthew 12:29",
-          "note": "Compare Luke 10:19 ('Behold, I give unto you power [ἐξουσίαν] to tread [πατεῖν] on serpents and scorpions, and over all the power of the enemy') and 2 Corinthians 6:15 ('what concord hath Christ with Belial/Beliar?')!",
-          "confidence": "locked"
+          "preview": "BINDING BELIAR & TREADING ON EVIL SPIRITS -> Exact parallel to Luke 10:19 & Revelation 20:2!",
+          "hebrew": "בְּלִיַּעַל (Belial/Beliar — “worthlessness / Lawless One”, 2 Cor 6:15)",
+          "lxx_greek": "ὁ Βελιαρ δεθήσεται ὑπ᾿ αὐτοῦ, καὶ δώσει ἐξουσίαν τοῖς τέκνοις αὐτοῦ τοῦ πατεῖν ἐπὶ τὰ πονηρὰ πνεύματα (“Beliar shall be bound by Him, and He shall give authority to His children to tread upon the evil spirits”)",
+          "nt_key": "Psalm 91:13; Luke 10:19; 2 Corinthians 6:15; Revelation 20:2",
+          "note": "Compare word-for-word with **Luke 10:19** (*“Behold, I have given you authority to tread on serpents and scorpions, and over all the power of the enemy”*) and **Revelation 20:2** (binding Satan)—using **Beliar**, the exact Qumran name for Satan that Paul uses in **2 Corinthians 6:15** (*“What accord has Christ with Beliar?”*)!",
+          "confidence": "locked",
+          "exhibit_id": "t12p_levi_new_priest"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Beliar shall be bound by Him",
+          "hebrew": "בְּלִיַּעַל (Qumran name for Satan)",
+          "greek": "ὁ Βελιαρ δεθήσεται ὑπ᾿ αὐτοῦ",
+          "tag": "2 Cor 6:15 & Luke 10:19",
+          "tip": "**Beliar** (Hebrew *Belial*) is the Dead Sea Scrolls' signature title for Satan—and the exact spelling Paul uses in **2 Corinthians 6:15**! The next clause mirrors **Luke 10:19** (*giving authority to tread on evil spirits*)."
         }
       ]
     },
@@ -771,5 +795,47 @@
       "highlights": []
     }
   ],
-  "chapter_subtitle": "Testament of Levi · Priesthood & Heavenly Temple"
+  "chapter_subtitle": "Testament of Levi · Priesthood & Heavenly Temple",
+  "exhibits": [
+    {
+      "id": "t12p_levi_new_priest",
+      "type": "table",
+      "title": "Testament of Levi 18 (Ch. 3:122–131): The Coming Priest-King, Baptism & Binding of Beliar",
+      "subtitle": "Remarkable Messianic parallels between Testament of Levi, Qumran Aramaic Levi, the Gospels, Hebrews, and Revelation",
+      "verses": [
+        57,
+        122,
+        123,
+        126,
+        131
+      ],
+      "columns": [
+        "Testament of Levi Verse",
+        "Messianic Feature",
+        "New Testament Parallel"
+      ],
+      "rows": [
+        [
+          "v. 57 & v. 122 (New Priest-King)",
+          "A new Priest-King arises from Judah establishing a priesthood for all the Gentiles.",
+          "**Psalm 110:4** & **Hebrews 7:11–17** (Christ from Judah holds an eternal priesthood)."
+        ],
+        [
+          "v. 123 (His Star shall arise)",
+          "Messiah's star rises in heaven like a king (echoing Numbers 24:17).",
+          "**Matthew 2:2** (*we saw His star*) & **Revelation 22:16** (*Bright Morning Star*)."
+        ],
+        [
+          "v. 126 (Heavens open + Father's voice)",
+          "Heavens open, sanctification descends, and the Father's voice speaks (like Abraham over Isaac).",
+          "**Matthew 3:16–17** & **Mark 1:10–11** (*You are My beloved Son*)."
+        ],
+        [
+          "v. 131 (Beliar bound + treading spirits)",
+          "Beliar is bound and Messiah's children receive authority to tread on evil spirits.",
+          "**Luke 10:19**, **2 Corinthians 6:15**, and **Revelation 20:2**."
+        ]
+      ]
+    }
+  ]
 }

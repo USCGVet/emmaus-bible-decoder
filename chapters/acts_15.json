@@ -140,7 +140,16 @@
     {
       "verse": 17,
       "text": "That the residue of men might seek after the Lord, and all the Gentiles, upon whom my name is called, saith the Lord, who doeth all these things.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "residue of men might seek after the Lord",
+          "greek": "ὅπως ἂν ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων τὸν κύριον",
+          "hebrew": "MT Amos 9:12: יִירְשׁוּ אֱדוֹם (possess Edom) vs. LXX: יִדְרְשׁוּ אָדָם (mankind seek)",
+          "tag": "James Quotes LXX!",
+          "tip": "At the first Church Council in Jerusalem, James quotes the **Greek Septuagint** of **Amos 9:11–12**—reading unpointed Hebrew `אדם` as **mankind (`Adam`)** instead of *Edom*, and `ידרשו` (*seek*) instead of *possess* (`יירשו`)! That single LXX reading settled Gentile inclusion without circumcision."
+        }
+      ]
     },
     {
       "verse": 18,

@@ -164,7 +164,16 @@
           "exhibit_id": "psa22_calvary_matrix"
         }
       ],
-      "lxx_verse": 17
+      "lxx_verse": 17,
+      "glosses": [
+        {
+          "phrase": "they pierced my hands and my feet",
+          "hebrew": "MT: כָּאֲרִי (like a lion) · DSS 5/6ḤevPs: כארו (they pierced!)",
+          "greek": "ὤρυξαν χεῖράς μου καὶ πόδας (Rahlfs Ps 21:17)",
+          "tag": "DSS + LXX Lock",
+          "tip": "Verified WLC MT vs. Nahal Hever Dead Sea Scroll (`5/6ḤevPs`, 1st c. AD) & Rahlfs LXX! Late medieval MT vocalized `כארי` as *“like a lion”* (notice even WLC's morph analyzer tags it under verb root `H3738` *karah*, “dig/pierce”!), whereas BOTH the pre-Christian **Septuagint** (`ὤρυξαν`) and the **Dead Sea Scroll** (`כארו`) read **“they pierced my hands and my feet”** — written centuries before Roman crucifixion!"
+        }
+      ]
     },
     {
       "verse": 17,

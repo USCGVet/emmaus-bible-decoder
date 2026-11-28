@@ -68,18 +68,7 @@
     {
       "verse": 10,
       "text": "and she put it in her bag of meat: so they twain went together according to their custom [unto prayer]: and when they passed the camp, they compassed the valley, and went up the mountain of Bethulia, and came to the gates thereof.",
-      "highlights": [
-        {
-          "phrase": "custom [unto prayer]: and when they",
-          "type": "second_temple",
-          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
-          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
-          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
-          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
-          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 11,
@@ -94,34 +83,12 @@
     {
       "verse": 13,
       "text": "And then they ran all together, both small and great, for it was strange unto them that she was come: so they opened the gate, and received them, and made a fire for a light, and stood round about them.",
-      "highlights": [
-        {
-          "phrase": "made a fire for a light",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 14,
       "text": "Then she said to them with a loud voice, Praise, praise God, praise God, I say, for he hath not taken away his mercy from the house of Israel, but hath destroyed our enemies by mine hands this night.",
-      "highlights": [
-        {
-          "phrase": "away his mercy from the house",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 15,
@@ -141,7 +108,28 @@
     {
       "verse": 18,
       "text": "Then said Ozias unto her, O daughter, blessed art thou of the most high God above all the women upon the earth; and blessed be the Lord God, which hath created the heavens and the earth, which hath directed thee to the cutting off of the head of the chief of our enemies.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "blessed art thou of the most high God above all the women upon the earth",
+          "type": "lxx_bridge",
+          "preview": "EXACT GREEK BLESSING ECHOED TO MARY IN LUKE 1:42 + CRUSHING THE ENEMY'S HEAD (GENESIS 3:15 & JUDGES 5:24)!",
+          "hebrew": "תְּבֹרַךְ מִנָּשִׁים (Judges 5:24 — Jael “most blessed of women”)",
+          "lxx_greek": "εὐλογητὴ σύ θύγατερ τῷ θεῷ τῷ ὑψίστῳ παρὰ πάσας τὰς γυναῖκας τὰς ἐπὶ τῆς γῆς… εἰς τραῦμα κεφαλῆς ἄρχοντος ἐχθρῶν ἡμῶν (“Blessed are you, daughter, by the Most High God above all women on earth… for the wounding of the head of the ruler of our enemies”)",
+          "second_temple_bridge": "Connects Judges 5:24 (Jael crushing Sisera's head) and Genesis 3:15 (crushing the serpent's head) directly to Elizabeth's Spirit-filled greeting to Mary in Luke 1:42 ('Blessed are you among women!')!",
+          "nt_key": "Genesis 3:15; Judges 5:24; Luke 1:42; Luke 1:46–55; Romans 16:20",
+          "note": "Read Ozias's Greek exclamation in **Judith 13:18** (`εὐλογητὴ σὺ… παρὰ πάσας τὰς γυναῖκας`) right next to **Luke 1:42** (`εὐλογημένη σὺ ἐν γυναιξίν`)! Like **Jael** in Judges 5:24, Judith delivers Israel by striking *“the head of the ruler of our enemies”* (`τραῦμα κεφαλῆς ἄρχοντος ἐχθρῶν`), foreshadowing **Mary** carrying the Seed who crushes the serpent's head (**Genesis 3:15; Romans 16:20**)!",
+          "confidence": "locked",
+          "exhibit_id": "judith_mary_crushed_head"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "cutting off of the head of the chief of our enemies",
+          "greek": "εἰς τραῦμα κεφαλῆς ἄρχοντος ἐχθρῶν ἡμῶν",
+          "tag": "Gen 3:15 & Luke 1:42",
+          "tip": "Literally *“unto the wounding of the head of the ruler of our enemies”*! Pairs the **blessed among women** refrain (Judges 5:24 -> Luke 1:42) with the Genesis 3:15 head-crushing victory theme."
+        }
+      ]
     },
     {
       "verse": 19,
@@ -152,6 +140,39 @@
       "verse": 20,
       "text": "And God turn these things to thee for a perpetual praise, to visit thee in good things, because thou hast not spared thy life for the affliction of our nation, but hast revenged our ruin, walking a straight way before our God. And all the people said, So be it, so be it.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "judith_mary_crushed_head",
+      "type": "table",
+      "title": "Judith in the Septuagint: From Jael (Judges 5) to Mary's Blessing (Luke 1) & Mark 9:48",
+      "subtitle": "Key Rahlfs LXX parallels linking Judith 13 & 16 with the Gospels",
+      "verses": [
+        18
+      ],
+      "columns": [
+        "Judith Passage",
+        "Verified Rahlfs LXX Greek",
+        "Canonical Bridge"
+      ],
+      "rows": [
+        [
+          "Judith 13:18\nBlessed Above All Women",
+          "`εὐλογητὴ σύ… παρὰ πάσας τὰς γυναῖκας τὰς ἐπὶ τῆς γῆς`",
+          "Bridges **Judges 5:24** (Jael) straight into Elizabeth's greeting to Mary in **Luke 1:42**."
+        ],
+        [
+          "Judith 13:18\nWounding the Ruler's Head",
+          "`εἰς τραῦμα κεφαλῆς ἄρχοντος ἐχθρῶν ἡμῶν`",
+          "Echoes **Genesis 3:15** and **Romans 16:20** (*the God of peace will soon crush Satan under your feet*)."
+        ],
+        [
+          "Judith 16:17\nFire and Worms Forever",
+          "`δοῦναι πῦρ καὶ σκώληκας εἰς σάρκας αὐτῶν`",
+          "Bridges **Isaiah 66:24** to Jesus' warning about Gehenna in **Mark 9:48** (*where their worm does not die and the fire is not quenched*)."
+        ]
+      ]
     }
   ]
 }

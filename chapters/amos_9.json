@@ -125,9 +125,10 @@
       "glosses": [
         {
           "phrase": "remnant of men",
-          "greek": "κατάλοιποι τῶν ἀνθρώπων",
-          "tag": "LXX ⇄ MT",
-          "tip": "LXX read Heb. Adam ('mankind') for Edom, and 'seek' (darash) for 'possess' (yarash) — quoted verbatim by James in Acts 15:17!"
+          "hebrew": "MT: יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם (possess Edom) · Vorlage: יִדְרְשׁוּ שְׁאֵרִית אָדָם (mankind seek)",
+          "greek": "ὅπως ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων",
+          "tag": "1-Letter LXX Unlock (Acts 15:17)",
+          "tip": "Verified WLC MT vs. Rahlfs LXX! Look at the two 1-letter shifts: Hebrew **`יִירְשׁוּ`** (*possess*) vs. **`יִדְרְשׁוּ`** (*seek*) and **`אֱדוֹם`** (*Edom*, unpointed `אדם`) vs. **`אָדָם`** (*mankind*, `אדם`)! James quotes the **Septuagint** reading verbatim at the Jerusalem Council (**Acts 15:16–17**) to prove Gentiles are welcomed into David's rebuilt tabernacle!"
         }
       ]
     },

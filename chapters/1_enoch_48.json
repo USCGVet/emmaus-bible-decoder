@@ -46,13 +46,13 @@
       "text": "Yea, before the sun and the signs were created, Before the stars of the heaven were made, His name was named before the Lord of Spirits.",
       "highlights": [
         {
-          "phrase": "before the sun and the signs were created, Before the stars of the heaven were made, His name was named",
+          "phrase": "before the sun and the signs were created, Before the stars of the heaven were made, His name was named before the Lord of Spirits",
           "type": "second_temple",
-          "preview": "Pre-existent Son of Man named before creation → Mirrors John 17:5, 24 & Ephesians 1:4!",
-          "hebrew": "לִפְנֵי־שֶׁמֶשׁ יִנּוֹן שְׁמוֹ (lifnei-shemesh yinnon shemo — “before the sun His name endures”, Ps 72:17)",
-          "lxx_greek": "πρὸ τοῦ ἡλίου διαμένει τὸ ὄνομα αὐτοῦ (pro tou hēliou diamenei to onoma autou — “before the sun His name abides”)",
-          "nt_key": "John 17:5; John 1:1–2; 1 Peter 1:20; Psalm 72:17",
-          "note": "Fuses Psalm 72:17, Proverbs 8:22–26, and Daniel 7:13 into a pre-existent heavenly Son of Man—explaining how Jesus' claim in John 17:5 ('the glory which I had with thee before the world was') spoke into an already-formed Jewish messianic grammar.",
+          "preview": "PRE-EXISTENT SON OF MAN BEFORE THE STARS -> Direct Second Temple backdrop to John 1:1, John 17:5, and 1 Peter 1:20!",
+          "hebrew": "בַּר אֱנָשׁ (Dan 7:13 — “Son of Man”)",
+          "lxx_greek": "πρὸ τοῦ τὸν κόσμον εἶναι (John 17:5 — “before the world existed”)",
+          "nt_key": "Psalm 72:17; Proverbs 8:22–30; Micah 5:2; John 1:1–2; John 17:5; 1 Peter 1:20",
+          "note": "Watch how pre-Christian/1st-century Jewish Messianic expectation in the *Parables of Enoch* already envisioned the Daniel 7 **Son of Man** as **chosen and hidden before creation** (vv. 3, 6), a **“light of the Gentiles”** (v. 4 → Isaiah 42:6; Luke 2:32), and worshipped by all earth's dwellers (v. 5)—explaining why Jesus' favorite self-title (*Son of Man*) was loaded with heavenly majesty!",
           "confidence": "locked"
         }
       ]
@@ -81,7 +81,15 @@
     {
       "verse": 6,
       "text": "And for this reason hath he been chosen and hidden before Him, Before the creation of the world and for evermore.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "chosen and hidden before Him, Before the creation of the world",
+          "greek": "προεγνωσμένου μὲν πρὸ καταβολῆς κόσμου (1 Pet 1:20)",
+          "tag": "John 17:5 & 1 Pet 1:20",
+          "tip": "Direct conceptual match to **1 Peter 1:20** (*“foreknown before the foundation of the world, but made manifest in the last times for your sake”*) and **John 17:5** (*“the glory I had with You before the world existed”*)!"
+        }
+      ]
     },
     {
       "verse": 7,

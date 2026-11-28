@@ -138,12 +138,30 @@
           "anchor": "nested_clocks",
           "exhibit_id": "luke4_wilderness_and_comma"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "recovering of sight to the blind",
+          "greek": "καὶ τυφλοῖς ἀνάβλεψιν (verbatim Rahlfs LXX Isa 61:1!)",
+          "hebrew": "MT Isa 61:1: וְלַאֲסוּרִים פְּקַח־קוֹחַ (opening of prison to the bound)",
+          "tag": "LXX Verbatim Match",
+          "tip": "Verified SBLGNT vs. Rahlfs LXX! While Hebrew Isaiah 61:1 reads *“opening of prison to the bound”* (`פְּקַח־קוֹחַ`, literally *wide-opening* — used elsewhere of opening blind eyes!), the **Septuagint** explicitly translated it **`τυφλοῖς ἀνάβλεψιν`** (*“recovery of sight to the blind”*)—which Luke 4:18 quotes word-for-word!"
+        }
       ]
     },
     {
       "verse": 19,
       "text": "To preach the acceptable year of the Lord.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "To preach the acceptable year of the Lord.",
+          "greek": "κηρύξαι ἐνιαυτὸν κυρίου δεκτόν",
+          "hebrew": "שְׁנַת־רָצוֹן לַיהוָה (Isa 61:2 — STOP before 'day of vengeance'!)",
+          "tag": "2,000-Year Comma",
+          "tip": "STOP AND MARVEL! In **Isaiah 61:2**, the very next six words after *“acceptable year of the Lord”* are **“and the day of vengeance of our God.”** Jesus deliberately **stopped mid-sentence, rolled up the scroll, and sat down (v. 20)**—separating His First Coming (the Jubilee age of grace) from His Second Coming (the Day of Vengeance, Revelation 19:15) by a 2,000-year comma!"
+        }
+      ]
     },
     {
       "verse": 20,

@@ -142,21 +142,24 @@
       "highlights": [
         {
           "phrase": "by the blood of those pious ones, and their propitiatory death",
-          "type": "lxx_bridge",
-          "preview": "διὰ τοῦ αἵματος τῶν εὐσεβῶν ἐκείνων καὶ τοῦ ἱλαστηρίου θανάτου → Exact rare Greek hilastērion + blood pair Paul applies to Christ in Romans 3:25!",
-          "hebrew": "כַּפֹּרֶת / כֹּפֶר (kapporet / kofer — “mercy seat / atoning ransom”)",
-          "lxx_greek": "διὰ τοῦ αἵματος τῶν εὐσεβῶν ἐκείνων καὶ τοῦ ἱλαστηρίου θανάτου αὐτῶν (dia tou haimatos… kai tou hilastēriou thanatou — “through their blood and propitiatory death”)",
-          "nt_key": "Romans 3:25; 1 John 2:2; Hebrews 9:5; Leviticus 16:15",
-          "note": "In Exodus 25 & Leviticus 16, ἱλαστήριον names the gold Mercy Seat sprinkled with blood on Yom Kippur. 4 Maccabees 17:22 shows that Greek-speaking Jews ALREADY understood ἱλαστήριον + 'blood' as substitutionary atoning death—illuminating why Paul's Roman audience immediately grasped Romans 3:25 ('whom God hath set forth to be a propitiation [ἱλαστήριον] through faith in his blood')!",
-          "confidence": "locked"
+          "type": "hebrews_9_trigger",
+          "preview": "ELECTRIFYING PAULINE VOCABULARY LOCK: 'ἱλαστήριον' (PROPITIATION / MERCY-SEAT) THROUGH BLOOD -> THE EXACT GREEK TERM IN ROMANS 3:25!",
+          "hebrew": "כַּפֹּרֶת (kapporet — “Yom Kippur Mercy Seat / Atoning Lid”, Lev 16:14–15)",
+          "lxx_greek": "διὰ τοῦ αἵματος τῶν εὐσεβῶν ἐκείνων καὶ τοῦ ἱλαστηρίου τοῦ θανάτου αὐτῶν (“through the blood of those devout ones and the propitiatory/mercy-seat [hilastērion] offering of their death”)",
+          "second_temple_bridge": "Outside Exodus/Leviticus (the golden Mercy Seat lid of the Ark), 4 Maccabees 17:22 is the ONLY surviving First-Century Greek Jewish text calling a human death 'hilastērion' (propitiation through blood) — proving Paul's exact vocabulary in Romans 3:25 was immediately intelligible to Greek-speaking synagogues!",
+          "nt_key": "Leviticus 16:14–15; Isaiah 53:10; Romans 3:25; Hebrews 9:5; 1 John 2:2",
+          "note": "This single verse (**4 Maccabees 17:22**) is famous among New Testament scholars! In the Septuagint Torah, **`ἱλαστήριον` (*hilastērion*)** denotes the **golden Mercy Seat** sprinkled with Yom Kippur blood (Leviticus 16; Hebrews 9:5). Here in 1st-century Diaspora Judaism, the author applies **`ἱλαστήριον`** + **`αἷμα` (blood)** + **`ἀντίψυχον` (life-for-life ransom, v. 21)** to sacrificial martyrdom—giving us the exact Greek conceptual bridge into **Romans 3:25**, where Paul reveals that **only the sinless Messiah's blood** is the true cosmic **`ἱλαστήριον`** that actually takes away the sin of the world!",
+          "confidence": "locked",
+          "exhibit_id": "4macc17_hilasterion_bridge"
         }
       ],
       "glosses": [
         {
           "phrase": "propitiatory death",
-          "greek": "ἱλαστηρίου θανάτου (hilastēriou)",
-          "tag": "Rom 3:25 Key",
-          "tip": "Same Greek word ἱλαστήριον ('propitiation / mercy seat') Paul pairs with 'blood' in Romans 3:25!"
+          "greek": "διὰ τοῦ αἵματος… καὶ τοῦ ἱλαστηρίου τοῦ θανάτου",
+          "hebrew": "כַּפֹּרֶת (Mercy Seat, Lev 16)",
+          "tag": "Romans 3:25 Exact Word",
+          "tip": "Verified Rahlfs LXX Greek **`ἱλαστήριον`** (*hilastērion*, Mercy Seat / propitiation)! Alongside `ἀντίψυχον` (*ransom*, v. 21), this proves 1st-century Greek-speaking Jews already understood *blood-propitiation* language—which Paul fulfills uniquely in Christ in **Romans 3:25**!"
         }
       ]
     },
@@ -169,6 +172,41 @@
       "verse": 24,
       "text": "And they proved to be to him noble and brave for land battles and sieges; and he conquered and stormed the towns of all his enemies.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "4macc17_hilasterion_bridge",
+      "type": "table",
+      "title": "4 Maccabees 17:21–22 & Romans 3:25 — The Greek 'Hilasterion' (Propitiation) Bridge",
+      "subtitle": "Tracing the Yom Kippur Mercy Seat word from Leviticus 16 through 1st-century Jewish Greek straight into Paul's Gospel",
+      "verses": [
+        20,
+        21,
+        22
+      ],
+      "columns": [
+        "Text",
+        "Exact Greek / Hebrew Term",
+        "Theological Shift"
+      ],
+      "rows": [
+        [
+          "Leviticus 16:14–15 (LXX)",
+          "`ἱλαστήριον` = Hebrew `כַּפֹּרֶת` (*kapporet*, Mercy Seat lid of the Ark).",
+          "Annual blood sprinkled on the Mercy Seat covers Israel's covenant sin."
+        ],
+        [
+          "4 Maccabees 17:21–22 (1st c. AD)",
+          "`ἀντίψυχον` (ransom) + `διὰ τοῦ αἵματος… καὶ τοῦ ἱλαστηρίου τοῦ θανάτου`",
+          "Applies Yom Kippur *hilasterion* + blood directly to vicarious human death for Israel."
+        ],
+        [
+          "Romans 3:25 & Hebrews 9:5, 12",
+          "God set forth Christ as **`ἱλαστήριον`** *through faith in His blood* (`ἐν τῷ αὐτοῦ αἵματι`).",
+          "Paul fulfills what mortal martyrs could only shadow: the sinless Son's once-for-all blood satisfies divine justice for Jew and Gentile alike!"
+        ]
+      ]
     }
   ]
 }

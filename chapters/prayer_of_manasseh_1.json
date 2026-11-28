@@ -33,18 +33,7 @@
     {
       "verse": 3,
       "text": "that hast bound the sea with the word of thy commandment; that hast closed the abyss and sealed it with thy fearful and glorious name;",
-      "highlights": [
-        {
-          "phrase": "closed the abyss and sealed it",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 4,
@@ -54,34 +43,12 @@
     {
       "verse": 5,
       "text": "because the magnificence of thy glory is unendurable and irresistible the wrath of thy threatening against sinners:",
-      "highlights": [
-        {
-          "phrase": "irresistible the wrath of thy threatening",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 6,
       "text": "the mercy of thy promise is both immeasurable and inscrutable;",
-      "highlights": [
-        {
-          "phrase": "the mercy of thy promise",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 7,
@@ -93,14 +60,16 @@
       "text": "Surely thou, O Lord, the God of the just, hast not appointed repentance for the just, for Abraham and Isaac and Jacob who have not sinned against thee; but thou hast appointed repentance for me a sinner:",
       "highlights": [
         {
-          "phrase": "hast not appointed repentance for the just",
+          "phrase": "hast not appointed repentance for the just, for Abraham and Isaac and Jacob who have not sinned against thee; but thou hast appointed repentance for me a sinner",
           "type": "second_temple",
-          "preview": "οὐκ ἔθου μετάνοιαν δικαίοις… ἀλλὰ ἔθου μετάνοιαν ἐπ᾽ ἐμοὶ τῷ ἁμαρτωλῷ → Direct mirror of Luke 5:32!",
-          "hebrew": "תְּשׁוּבָה לַחֹטְאִים (teshuvah la-chot’im — “repentance appointed for sinners”)",
-          "lxx_greek": "οὐκ ἔθου μετάνοιαν δικαίοις… ἀλλὰ ἔθου μετάνοιαν ἐπ᾽ ἐμοὶ τῷ ἁμαρτωλῷ (ouk ethou metanoian dikaiois… alla emoi tō hamartōlō — “not repentance for the righteous, but for me the sinner”)",
-          "nt_key": "Luke 5:32; Luke 15:7; 1 Timothy 1:15; 2 Chronicles 33:12–13",
-          "note": "Compare Jesus' famous reply to the Pharisees in Luke 5:32 ('I came not to call the righteous [δικαίους], but sinners [ἁμαρτωλούς] to repentance [μετάνοιαν]')—echoing the exact liturgical polarity of Prayer of Manasseh 8!",
-          "confidence": "locked"
+          "preview": "DIRECT ECHO BEHIND JESUS' WORDS IN LUKE 5:32 ('I have not come to call the righteous, but sinners to repentance')!",
+          "hebrew": "תְּשׁוּבָה (teshuvah — “repentance / returning”)",
+          "lxx_greek": "οὐκ ἔθου μετάνοιαν δικαίοις… ἀλλ᾿ ἔθου μετάνοιαν ἐμοὶ τῷ ἁμαρτωλῷ (Rahlfs Ode 12:8 — “You have not appointed repentance for the righteous… but You appointed repentance for me, the sinner”)",
+          "second_temple_bridge": "2 Chronicles 33:12–19 explicitly mentions that wicked King Manasseh prayed in bronze chains in Babylon and his prayer was recorded in the Chronicles — this beloved Second Temple prayer (preserved in LXX Odes 12) supplies the devotional meditation on that miracle of grace!",
+          "nt_key": "2 Chronicles 33:12–19; Luke 5:32; Luke 15:7; 1 Timothy 1:15",
+          "note": "King Manasseh was the most blood-stained idolater in Judah's history (**2 Kings 21**)—yet in **2 Chronicles 33:12–19** he humbled himself in Babylonian chains and God actually forgave him! Look at **v. 8** right beside **Luke 5:32** (*“I have not come to call the righteous, but sinners to repentance”*) and **1 Timothy 1:15** (*“Christ Jesus came into the world to save sinners, of whom I am the foremost”*): no sinner is beyond God's mercy when they truly turn!",
+          "confidence": "locked",
+          "exhibit_id": "prman_2chr33_repentance"
         }
       ]
     },
@@ -121,12 +90,21 @@
         {
           "phrase": "I bend the knee of my heart",
           "type": "lxx_bridge",
-          "preview": "κλίνω γόνυ καρδίας → Iconic Second Temple metaphor of inward humility echoing Eph 3:14 & Phil 2:10.",
-          "hebrew": "כְּרִיעַת הַלֵּב (keri’at ha-lev — “bowing the knee of the heart”)",
-          "lxx_greek": "κλίνω γόνυ καρδίας δεόμενος τῆς παρὰ σοῦ χρηστότητος (klinō gony kardias — “I bow the knee of my heart, entreating Your kindness”)",
-          "nt_key": "Ephesians 3:14; Philippians 2:10; Romans 2:4; Psalm 51:17",
-          "note": "Even chained in iron fetters in Babylon so he could not physically kneel, Manasseh 'bends the knee of his heart'—a jewel of ancient Jewish penitential prose appealing to God's χρηστότης ('kindness', cf. Rom 2:4).",
-          "confidence": "strong_echo"
+          "preview": "UNFORGETTABLE METAPHOR ('κλίνω γόνυ καρδίας') -> Echoed in Ephesians 3:14 ('I bow my knees before the Father') & Psalm 51:17!",
+          "hebrew": "לֵב־נִשְׁבָּר וְנִדְכֶּה (Ps 51:17 — “a broken and contrite heart”)",
+          "lxx_greek": "καὶ νῦν κλίνω γόνυ καρδίας δεόμενος τῆς παρὰ σοῦ χρηστότητος (Rahlfs Ode 12:11 — “and now I bend the knee of my heart, imploring Your kindness”)",
+          "nt_key": "2 Chronicles 33:12–13; Psalm 51:17; Ephesians 3:14; Philippians 2:10",
+          "note": "Chained down in heavy iron shackles (v. 10) so he could barely bow his physical body, Manasseh prays **`κλίνω γόνυ καρδίας`**—**“I bend the knee of my heart!”** One of the tenderest expressions of genuine inward repentance in all ancient Jewish literature.",
+          "confidence": "locked",
+          "exhibit_id": "prman_2chr33_repentance"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "bend the knee of my heart",
+          "greek": "κλίνω γόνυ καρδίας",
+          "tag": "Rahlfs Ode 12:11",
+          "tip": "Literally *“I bow the knee of the heart”*! Weighed down by Babylonian iron chains (v. 10, 2 Chronicles 33:11), Manasseh models inward surrender that no prison chain can block (cf. Psalm 51:17; Ephesians 3:14)."
         }
       ]
     },
@@ -149,6 +127,41 @@
       "verse": 15,
       "text": "and I will praise thee continually all the days of my life: for all the host of the heavens sings to thee, and thine is the glory for ever and ever. Amen.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "prman_2chr33_repentance",
+      "type": "table",
+      "title": "Prayer of Manasseh: Unlocking the 2 Chronicles 33 Cliffhanger & Luke 5:32",
+      "subtitle": "How LXX Ode 12 meditates on Judah's worst king receiving mercy and prepares the Gospel vocabulary of repentance",
+      "verses": [
+        7,
+        8,
+        11
+      ],
+      "columns": [
+        "Verse",
+        "Verified Rahlfs LXX Greek (Ode 12)",
+        "Canonical Bridge"
+      ],
+      "rows": [
+        [
+          "v. 7 (Compassionate Lord)",
+          "Echoes Exodus 34:6–7: God is compassionate, longsuffering, abounding in mercy.",
+          "**Exodus 34:6**, **Joel 2:13**, and **2 Chronicles 33:12–13**."
+        ],
+        [
+          "v. 8 (Repentance for sinners)",
+          "`οὐκ ἔθου μετάνοιαν δικαίοις… ἀλλ᾿ ἔθου μετάνοιαν ἐμοὶ τῷ ἁμαρτωλῷ`",
+          "**Luke 5:32** (*not the righteous, but sinners to repentance*) & **1 Timothy 1:15**."
+        ],
+        [
+          "v. 11 (Knee of my heart)",
+          "`καὶ νῦν κλίνω γόνυ καρδίας` — inward bowing inside iron chains.",
+          "**2 Chronicles 33:11–19**, **Psalm 51:17**, and **Ephesians 3:14**."
+        ]
+      ]
     }
   ]
 }

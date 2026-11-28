@@ -49,32 +49,23 @@
     {
       "verse": 4,
       "text": "For He has created the world on behalf of His people. But He was not pleased to manifest this purpose of creation from the foundation of the world, in order that the Gentiles might thereby be convicted, yea to their own humiliation might by (their) arguments convict one another.",
-      "highlights": [
-        {
-          "phrase": "that the Gentiles might thereby be",
-          "type": "typology_clock",
-          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
-          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
-          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
-          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
-          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 5,
       "text": "Accordingly He designed and devised me, and He prepared me before the foundation of the world, that I should be the mediator of His covenant.",
       "highlights": [
         {
-          "phrase": "prepared me before the foundation of the world, that I should be the mediator of His covenant",
-          "type": "legal_covenant",
-          "preview": "Moses called 'mediator of His covenant' (μεσίτης διαθήκης) before the world's foundation → Contrast with Jesus in Hebrews 8:6, 9:15 & 1 Peter 1:20!",
-          "hebrew": "מֵלִיץ הַבְּרִית (melitz ha-berit — “mediator/arbiter of the covenant”)",
-          "lxx_greek": "μεσίτης τῆς διαθήκης αὐτοῦ πρὸ καταβολῆς κόσμου (mesitēs tēs diathēkēs autou pro katabolēs kosmou — “mediator of His covenant before the foundation of the world”)",
-          "nt_key": "Hebrews 9:15; Hebrews 8:6; Galatians 3:19; 1 Peter 1:20; Jude 1:9",
-          "note": "What Second Temple Judaism exalted in Moses ('mediator of His covenant, foreordained before the foundation of the world'), the New Testament fulfills infinitely higher in Christ—the Mediator of the New Covenant (Heb 9:15) foreordained before the foundation of the world (1 Pet 1:20)!",
-          "confidence": "locked"
+          "phrase": "He prepared me before the foundation of the world, that I should be the mediator of His covenant",
+          "type": "second_temple",
+          "preview": "MOSES AS 'MEDIATOR OF HIS COVENANT' -> Direct background to Galatians 3:19 & Hebrews 8:6 (Jesus as Mediator of a BETTER Covenant)!",
+          "hebrew": "בְּרִית (berit — “covenant”)",
+          "lxx_greek": "μεσίτης διαθήκης (Latin: arbiter testamenti illius — “mediator of His covenant”)",
+          "second_temple_bridge": "Notice how Galatians 3:19 ('ordained through angels by the hand of a mediator') and Hebrews 8:6 ('Mediator of a better covenant') draw directly on this exact Second Temple title for Moses!",
+          "nt_key": "Galatians 3:19; 1 Timothy 2:5; Hebrews 8:6; Hebrews 9:15; Hebrews 12:24",
+          "note": "In **Assumption (Testament) of Moses 1:5**, Moses tells Joshua he was appointed **“mediator of His covenant”** (*arbiter testamenti*). The book of Hebrews picks up that exact high Second Temple view of Moses—honoring him as faithful servant in God's house (Hebrews 3:5), then revealing **Jesus** as the infinitely greater **Mediator of a better covenant** (Hebrews 8:6; 12:24)!",
+          "confidence": "locked",
+          "exhibit_id": "asmos_jude9_michael"
         }
       ]
     },
@@ -91,7 +82,66 @@
     {
       "verse": 8,
       "text": "and you shall set these in order and anoint them with oil of cedar and put them away in earthen vessels in the place which He made from the beginning of the creation of the world, that His name should be called upon until the day of repentance in the visitation wherewith the Lord will visit them in the consummation of the end of the days.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "anoint them with oil of cedar and put them away in earthen vessels",
+          "type": "second_temple",
+          "preview": "PRESERVING SCROLLS IN EARTHENWARE JARS -> LITERALLY HOW THE DEAD SEA SCROLLS SURVIVED 2,000 YEARS AT QUMRAN!",
+          "hebrew": "כְּלִי־חָרֶשׂ (Jer 32:14 — “earthenware jar”)",
+          "lxx_greek": "ἐν ἀγγείῳ ὀστρακίνῳ (“in an earthen vessel”)",
+          "nt_key": "Jeremiah 32:14; 2 Corinthians 4:7",
+          "note": "Just like **Jeremiah 32:14** (*“put these deeds in an earthenware vessel that they may last a long time”*), Moses instructs Joshua to coat scrolls in cedar oil and seal them in **clay jars**—the exact archaeological preservation technique used by the Qumran community that kept the **Dead Sea Scrolls** intact until 1947!",
+          "confidence": "locked",
+          "exhibit_id": "asmos_jude9_michael"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "put them away in earthen vessels",
+          "hebrew": "כְּלִי־חָרֶשׂ (Jer 32:14)",
+          "tag": "Dead Sea Scrolls Method",
+          "tip": "Cedar-oil treatment + sealed clay jars (`Jeremiah 32:14`) was the exact ancient archival method that preserved the **Qumran Dead Sea Scrolls** for 2,000 years—and inspires Paul's metaphor in **2 Corinthians 4:7** (*“treasure in earthen vessels”*)!"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "asmos_jude9_michael",
+      "type": "table",
+      "title": "Assumption of Moses & Jude 9: The Lost Ending Behind Archangel Michael's Dispute",
+      "subtitle": "How this 1st-century AD Jewish testament illuminates Jude 1:9, Galatians 3:19, Hebrews 8:6, and the Qumran jar method",
+      "verses": [
+        5,
+        8
+      ],
+      "columns": [
+        "Feature / Passage",
+        "Textual & Historical Fact",
+        "New Testament Link"
+      ],
+      "rows": [
+        [
+          "Lost Ending -> **Jude 1:9**",
+          "The sole surviving 6th-c. Latin manuscript breaks off mid-sentence at ch. 12. Early Fathers (Clement of Alexandria, Origen, Gelasius) report that the missing ending narrated **Archangel Michael disputing with the Devil over Moses' body**!",
+          "Directly explains **Jude 1:9** (*“When the archangel Michael, contending with the devil, disputed about the body of Moses… he said, ‘The Lord rebuke you!’”* — echoing **Zechariah 3:2**)."
+        ],
+        [
+          "Mediator of the Covenant (1:5)",
+          "Calls Moses *mediator of His covenant* (`arbiter testamenti`).",
+          "**Galatians 3:19** & **Hebrews 8:6** (Jesus is Mediator of a *better* covenant)."
+        ],
+        [
+          "Cedar Oil & Clay Jars (1:8)",
+          "Scrolls preserved in sealed earthenware vessels.",
+          "**Jeremiah 32:14**, Qumran Dead Sea Scrolls jars, and **2 Corinthians 4:7**."
+        ],
+        [
+          "Kingdom Appearing & Angel Avenging (10:1–2)",
+          "God's Kingdom appears across all creation, the devil has an end, and the heavenly Angel's hands are filled to avenge His people.",
+          "**Daniel 12:1**, **Revelation 12:7–12**, and **Revelation 20:10**."
+        ]
+      ]
     }
   ]
 }

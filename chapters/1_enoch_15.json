@@ -12,34 +12,12 @@
     {
       "verse": 1,
       "text": "And He answered and said to me, and I heard His voice: 'Fear not, Enoch, thou righteous man and scribe of righteousness: approach hither and hear my voice.",
-      "highlights": [
-        {
-          "phrase": "scribe of righteousness: approach hither and",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 2,
       "text": "And go, say to the Watchers of heaven, who have sent thee to intercede for them: \"You should intercede\" for men, and not men for you:",
-      "highlights": [
-        {
-          "phrase": "to the Watchers of heaven, who",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 3,
@@ -95,12 +73,22 @@
         {
           "phrase": "giants, who are produced from the spirits and flesh, shall be called evil spirits upon the earth",
           "type": "second_temple",
-          "preview": "Explains the Second Temple Jewish belief about where 'unclean/evil spirits' (πνεύματα πονηρά) in the Gospels came from!",
-          "hebrew": "רוּחוֹת רָעוֹת / נְפִילִים (ruchot ra’ot / Nephilim — “evil spirits from the hybrid giants”)",
-          "lxx_greek": "οἱ γίγαντες… πνεύματα πονηρὰ ἐπὶ τῆς γῆς κληθήσονται (hoi gigantes… pneumata ponēra — “the giants shall be called evil spirits on the earth”)",
-          "nt_key": "Matthew 12:43–45; Luke 8:31; Matthew 8:29; Genesis 6:4",
-          "note": "Notice how vividly this illuminates the Gospels! Unlike the Old Testament (where demons rarely possess individuals), First-Century Judea is saturated with 'unclean/evil spirits' seeking dry places and desperate to inhabit physical bodies (Matt 12:43; Mark 5:12) while dreading being sent to the 'abyss' before the appointed time (Luke 8:31; Matt 8:29)!",
-          "confidence": "locked"
+          "preview": "WHERE DO DEMONS COME FROM? -> Second Temple cosmology explains why NT demons (daimonia) suddenly roam earth begging NOT to be sent to the Abyss (Matt 8:29; Luke 8:31)!",
+          "hebrew": "נְפִלִים / שֵׁדִים (Nefilim / shedim — “giants / evil spirits”)",
+          "lxx_greek": "οἱ γίγαντες οἱ γεννηθέντες ἀπὸ πνευμάτων καὶ σαρκός, πνεύματα πονηρὰ ἐπὶ τῆς γῆς (“the giants begotten of spirits and flesh shall be called evil spirits upon the earth”)",
+          "second_temple_bridge": "The Old Testament never explains how demons originated — yet in the Gospels Jesus confronts 'unclean spirits' everywhere seeking bodies (Matthew 12:43–45). 1 Enoch 15:8–11 + Jubilees 10:1–11 preserve the exact First-Century Jewish answer!",
+          "nt_key": "Genesis 6:4; Matthew 8:29; Matthew 12:43–45; Luke 8:31; Jubilees 10:1–11",
+          "note": "Notice a fascinating mystery between Malachi and Matthew: the Old Testament almost never mentions demon possession, yet the Gospels open with **unclean spirits (`πνεύματα ἀκάθαρτα`)** roaming dry places desperate to inhabit human or even pig bodies (Matthew 12:43; Mark 5:12)! **1 Enoch 15:8–11** explains why First-Century Jews understood them as **earthbound disembodied spirits of the Flood-drowned Nephilim**—hybrid beings neither welcome in heaven nor resting in Sheol, forever hungering and afflicting humanity until final judgment.",
+          "confidence": "locked",
+          "exhibit_id": "enoch15_origin_demons"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "evil spirits upon the earth",
+          "greek": "πνεύματα πονηρὰ ἐπὶ τῆς γῆς",
+          "tag": "Origin of Demons",
+          "tip": "Distinct from the **Watchers** (fallen angels locked in Tartarus, 2 Peter 2:4 / Jude 1:6): in Enochic & Qumran cosmology, earth-roaming **demons / unclean spirits** are the disembodied spirits of their drowned Nephilim offspring (see also Jubilees 10:5–11)!"
         }
       ]
     },
@@ -117,7 +105,55 @@
     {
       "verse": 11,
       "text": "And the spirits of the giants afflict, oppress, destroy, attack, do battle, and work destruction on the earth, and cause trouble: they take no food, but nevertheless hunger and thirst, and cause offences. And these spirits shall rise up against the children of men and against the women, because they have proceeded from them.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "they take no food, but nevertheless hunger and thirst, and cause offences",
+          "type": "second_temple",
+          "preview": "Restless, disembodied hunger -> Illuminates Jesus' description of an unclean spirit wandering 'through waterless places seeking rest' (Matthew 12:43)!",
+          "hebrew": "רוּחוֹת רָעוֹת (ruchot ra'ot — “evil/restless spirits”)",
+          "lxx_greek": "μὴ ἐσθίοντα ἀλλὰ ἀσιτοῦντα καὶ διψῶντα (“taking no food, yet fasting/hungering and thirsting”)",
+          "nt_key": "Matthew 12:43–45; Mark 5:12; Luke 11:24",
+          "note": "Because these hybrid spirits lost their physical bodies in the Flood yet retain earthly cravings (vv. 9–11), they wander earth seeking embodiment—shedding vivid cultural light on **Matthew 12:43** (*“When the unclean spirit has gone out of a person, it passes through waterless places seeking rest”*) and Legion begging to enter even swine (**Mark 5:12**).",
+          "confidence": "strong_echo",
+          "exhibit_id": "enoch15_origin_demons"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "enoch15_origin_demons",
+      "type": "table",
+      "title": "Why the Gospels Suddenly Overflow With Demons: 1 Enoch 15 & Jubilees 10",
+      "subtitle": "How Second Temple Jewish cosmology distinguished Fallen Watchers from Earthbound Unclean Spirits",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "columns": [
+        "Entity / Category",
+        "Second Temple Witness",
+        "New Testament Echo"
+      ],
+      "rows": [
+        [
+          "Rebellious Watchers (Fallen Angels)",
+          "1 Enoch 6–10; Jubilees 5:6 — Bound in dark subterranean chains until final judgment.",
+          "2 Peter 2:4 (Tartarus); Jude 1:6 (eternal chains); 1 Peter 3:19 (spirits in prison)."
+        ],
+        [
+          "Disembodied Nephilim Spirits (Demons)",
+          "1 Enoch 15:8–11 — Spirits emerging from slain giants; roam earth hungering without bodies.",
+          "Matthew 12:43–45 (unclean spirit wandering waterless places seeking rest); Mark 5:12 (begging for bodies)."
+        ],
+        [
+          "9/10 Bound vs. 1/10 Left Under Mastema",
+          "Jubilees 10:5–11 — At Noah's prayer, 90% are locked in the Abyss; 10% left under Mastema/Satan till judgment.",
+          "Matthew 8:29 (*“Have you come to torment us before the time?”*); Luke 8:31 (begging Jesus not to command them into the **Abyss**!)."
+        ]
+      ]
     }
   ]
 }

@@ -377,18 +377,7 @@
     {
       "verse": 74,
       "text": "And now, my children, in what things so ever I command you hearken to your father, and keep all my sayings to perform the ordinances of the Lord, and to obey the command of the Lord God.",
-      "highlights": [
-        {
-          "phrase": "perform the ordinances of the Lord",
-          "type": "legal_covenant",
-          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
-          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
-          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
-          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
-          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 75,
@@ -494,18 +483,7 @@
     {
       "verse": 93,
       "text": "Observe therefore, my children, moderation in wine; for there are in it four evil spirits—of lust, of wrath, of riot, of filthy lucre.",
-      "highlights": [
-        {
-          "phrase": "it four evil spirits—of lust, of",
-          "type": "second_temple",
-          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
-          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
-          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
-          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
-          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
-          "confidence": "strong_echo"
-        }
-      ]
+      "highlights": []
     },
     {
       "verse": 94,
@@ -681,7 +659,19 @@
     {
       "verse": 126,
       "text": "And after these things shall a Star arise to you from Jacob in peace, and a Man shall rise from my seed, like the Sun of righteousness, walking with the sons of men in meekness and righteousness, and no sin shall be found in Him.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "a Star arise to you from Jacob in peace, and a Man shall rise from my seed, like the Sun of righteousness, walking with the sons of men in meekness and righteousness, and no sin shall be found in Him",
+          "type": "second_temple",
+          "preview": "TESTAMENT OF JUDAH 24: Star of Jacob (Num 24:17) + Sun of Righteousness (Mal 4:2) + Sinless Man (1 Pet 2:22)!",
+          "hebrew": "דָּרַךְ כּוֹכָב מִיַּעֲקֹב (Num 24:17 — “a Star shall come out of Jacob”)",
+          "lxx_greek": "ἀνατελεῖ ὑμῖν ἄστρον ἐξ Ιακωβ ἐν εἰρήνῃ… ὡς ἥλιος δικαιοσύνης… καὶ πᾶσα ἁμαρτία οὐχ εὑρεθήσεται ἐν αὐτῷ (“a star shall rise from Jacob… like the Sun of righteousness… and no sin shall be found in Him”)",
+          "nt_key": "Numbers 24:17; Isaiah 11:1–2; Malachi 4:2; Matthew 2:2; 1 Peter 2:22; Revelation 22:16",
+          "note": "In **Testament of Judah 24** (`vv. 126–129`), four Old Testament prophecies fuse into a single royal portrait: **Numbers 24:17** (*Star from Jacob*), **Malachi 4:2** (*Sun of Righteousness*), **Isaiah 11:1–10** (*Branch/Root bringing salvation to the Gentiles*, vv. 128–129), and **Isaiah 53:9** (*no sin found in Him* → **1 Peter 2:22**). Notice how v. 127 also echoes **heavens opening to pour out the Spirit from the Holy Father** (Acts 2:33)!",
+          "confidence": "locked",
+          "exhibit_id": "t12p_judah_star_branch"
+        }
+      ]
     },
     {
       "verse": 127,
@@ -691,7 +681,27 @@
     {
       "verse": 128,
       "text": "This is the Branch of God Most High, and this the Well-spring unto life for all flesh.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "This is the Branch of God Most High, and this the Well-spring unto life for all flesh",
+          "type": "prophetic_link",
+          "preview": "THE BRANCH (Zech 3:8; Jer 23:5) + FOUNTAIN OF LIVING WATER FOR ALL FLESH (John 4:14; 7:37–38)!",
+          "hebrew": "צֶמַח (Tsemach — “The Branch”, Zech 3:8; 6:12)",
+          "lxx_greek": "οὗτος ὁ βλαστὸς θεοῦ ὑψίστου, καὶ αὕτη ἡ πηγὴ εἰς ζωὴν πάσης σαρκός (“This is the Branch of God Most High, and this the fountain unto life for all flesh”)",
+          "nt_key": "Isaiah 11:1; Jeremiah 23:5; Zechariah 3:8; John 4:14; John 7:38; Revelation 21:6",
+          "note": "Combines the royal Messianic title **Branch** (`צֶמַח`, Jeremiah 23:5; Zechariah 3:8) with **“Well-spring unto life for all flesh”** (`πηγὴ εἰς ζωὴν`)—directly echoing Jesus' promise in **John 4:14** (*“a spring of water welling up to eternal life”*) and **Revelation 21:6**!",
+          "confidence": "locked",
+          "exhibit_id": "t12p_judah_star_branch"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Well-spring unto life for all flesh",
+          "greek": "πηγὴ εἰς ζωὴν πάσης σαρκός",
+          "tag": "John 4:14 Echo",
+          "tip": "Greek **`πηγὴ εἰς ζωήν`** (*fountain unto life*) mirrors Jesus' words to the Samaritan woman in **John 4:14** (`πηγὴ ὕδατος ἁλλομένου εἰς ζωὴν αἰώνιον`)—extending Messiah's living water to **all flesh** (Gentiles included, v. 129)!"
+        }
+      ]
     },
     {
       "verse": 129,
@@ -750,5 +760,41 @@
       "highlights": []
     }
   ],
-  "chapter_subtitle": "Testament of Judah · Courage, Kingship & the Star"
+  "chapter_subtitle": "Testament of Judah · Courage, Kingship & the Star",
+  "exhibits": [
+    {
+      "id": "t12p_judah_star_branch",
+      "type": "table",
+      "title": "Testament of Judah 24 (Ch. 4:126–129): Star of Jacob, Branch & Fountain of Life",
+      "subtitle": "How Testament of Judah fuses Numbers 24, Isaiah 11, Malachi 4, and Zechariah 3 into one Messianic vision",
+      "verses": [
+        126,
+        127,
+        128,
+        129
+      ],
+      "columns": [
+        "Verse",
+        "OT Messianic Title Fused",
+        "New Testament Fulfillment"
+      ],
+      "rows": [
+        [
+          "v. 126 (Star & Sun)",
+          "Numbers 24:17 (*Star from Jacob*) + Malachi 4:2 (*Sun of Righteousness*) + sinless Man.",
+          "**Matthew 2:2**, **1 Peter 2:22**, and **Revelation 22:16**."
+        ],
+        [
+          "v. 127 (Heavens opened)",
+          "Heavens open to pour out the Spirit of grace from the Holy Father.",
+          "**Matthew 3:16–17** & **Acts 2:33** (Spirit poured out on sons in truth)."
+        ],
+        [
+          "vv. 128–129 (Branch & Sceptre)",
+          "Isaiah 11:1–10 + Genesis 49:10 + Zechariah 3:8 — *fountain of life* saving Gentiles who call on the Lord.",
+          "**John 4:14**, **Romans 10:13**, and **Romans 15:12**."
+        ]
+      ]
+    }
+  ]
 }
