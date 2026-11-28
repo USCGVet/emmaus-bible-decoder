@@ -1,0 +1,171 @@
+{
+  "book": "Jubilees",
+  "chapter": 42,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 42",
+  "chapter_summary": "Jubilees 42 (25 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; cosmic order, creation patterns, and appointed times. Opening with “And in the first year of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in the first year of the third week of the forty-fifth jubilee the famine began to come into the [2171 A.M.] land, and the rain refused to be given to the earth, for none whatever fell.",
+      "highlights": [
+        {
+          "phrase": "the forty-fifth jubilee the famine began",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And the earth grew barren, but in the land of Egypt there was food, for Joseph had gathered the seed of the land in the seven years of plenty and had preserved it.",
+      "highlights": [
+        {
+          "phrase": "And the earth grew barren, but",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And the Egyptians came to Joseph that he might give them food, and he opened the store-houses where was the grain of the first year, and he sold it to the people of the land for gold.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "<Now the famine was very sore in the land of Canaan>, and Jacob heard that there was food in Egypt, and he sent his ten sons that they should procure food for him in Egypt; but Benjamin he did not send, and <the ten sons of Jacob> arrived <in Egypt> among those that went (there).",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And Joseph recognised them, but they did not recognise him, and he spake unto them and questioned them, and he said unto them; 'Are ye not spies and have ye not come to explore the approaches of the land? 'And he put them in ward.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And after that he set them free again, and detained Simeon alone and sent off his nine brothers.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he filled their sacks with corn, and he put their gold in their sacks, and they did not know.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And he commanded them to bring their younger brother, for they had told him their father was living and their younger brother.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And they went up from the land of Egypt and they came to the land of Canaan; and they told their father all that had befallen them, and how the lord of the country had spoken roughly to them, and had seized Simeon till they should bring Benjamin.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And Jacob said: 'Me have ye bereaved of my children! Joseph is not and Simeon also is not, and ye will take Benjamin away. On me has your wickedness come.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "'And he said: 'My son will not go down with you lest perchance he fall sick; for their mother gave birth to two sons, and one has perished, and this one also ye will take from me. If perchance he took a fever on the road, ye would bring down my old age with sorrow unto death.'",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For he saw that their money had been returned to every man in his sack, and for this reason he feared to send him.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And the famine increased and became sore in the land of Canaan, and in all lands save in the land of Egypt, for many of the children of the Egyptians had stored up their seed for food from the time when they saw Joseph gathering seed together and putting it in storehouses and preserving it for the years of famine.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the people of Egypt fed themselves thereon during the first year of their famine.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "But when Israel saw that the famine was very sore in the land, and that there was no deliverance, he said unto his sons: 'Go again, and procure food for us that we die not.'",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And they said: 'We shall not go; unless our youngest brother go with us, we shall not go.'",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Israel saw that if he did not send him with them, they should all perish by reason of the famine",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Reuben said: 'Give him into my hand, and if I do not bring him back to thee, slay my two sons instead of his soul.'",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And he said unto him: 'He shall not go with thee.' And Judah came near and said: 'Send him with me, and if I do not bring him back to thee, let me bear the blame before thee all the days of my life.'",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And he sent him with them in the second year of this week on the [2172 A.m.] first day of the month, and they came to the land of Egypt with all those who went, and (they had) presents in their hands, stacte and almonds and terebinth nuts and pure honey.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And they went and stood before Joseph, and he saw Benjamin his brother, and he knew him, and said unto them: 'Is this your youngest brother?' And they said unto him: 'It is he.' And he said 'The Lord be gracious to thee, my son!'",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And he sent him into his house and he brought forth Simeon unto them and he made a feast for them, and they presented to him the gift which they had brought in their hands.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And they eat before him and he gave them all a portion, but the portion of Benjamin was seven times larger than that of any of theirs.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And they eat and drank and arose and remained with their asses.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And Joseph devised a plan whereby he might learn their thoughts as to whether thoughts of peace prevailed amongst them, and he said to the steward who was over his house: 'Fill all their sacks with food, and return their money unto them into their vessels, and my cup, the silver cup out of which I drink, put it in the sack of the youngest, and send them away.'",
+      "highlights": [
+        {
+          "phrase": "into their vessels, and my cup",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

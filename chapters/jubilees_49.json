@@ -1,0 +1,172 @@
+{
+  "book": "Jubilees",
+  "chapter": 49,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 49",
+  "chapter_summary": "Jubilees 49 (23 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Remember the commandment which the Lord…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Remember the commandment which the Lord commanded thee concerning the passover, that thou shouldst celebrate it in its season on the fourteenth of the first month, that thou shouldst kill it before it is evening, and that they should eat it by night on the evening of the fifteenth from the time of the setting of the sun.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For on this night -the beginning of the festival and the beginning of the joy- ye were eating the passover in Egypt, when all the powers of Mastêmâ had been let loose to slay all the first-born in the land of Egypt, from the first-born of Pharaoh to the first-born of the captive maid-servant in the mill, and to the cattle.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And this is the sign which the Lord gave them: Into every house on the lintels of which they saw the blood of a lamb of the first year, into (that) house they should not enter to slay, but should pass by (it), that all those should be saved that were in the house because the sign of the blood was on its lintels.",
+      "highlights": [
+        {
+          "phrase": "saw the blood of a lamb",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the powers of the Lord did everything according as the Lord commanded them, and they passed by all the children of Israel, and the plague came not upon them to destroy from amongst them any soul either of cattle, or man, or dog.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the plague was very grievous in Egypt, and there was no house in Egypt where there was not one dead, and weeping and lamentation.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And all Israel was eating the flesh of the paschal lamb, and drinking the wine, and was lauding, and blessing, and giving thanks to the Lord God of their fathers, and was ready to go forth from under the yoke of Egypt, and from the evil bondage.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And remember thou this day all the days of thy life, and observe it from year to year all the days of thy life, once a year, on its day, according to all the law thereof, and do not adjourn (it) from day to day, or from month to month.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For it is an eternal ordinance, and engraven on the heavenly tablets regarding all the children of Israel that they should observe it every year on its day once a year, throughout all their generations; and there is no limit of days, for this is ordained for ever.",
+      "highlights": [
+        {
+          "phrase": "the heavenly tablets regarding all the",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And the man who is free from uncleanness, and does not come to observe it on occasion of its day, so as to bring an acceptable offering before the Lord, and to eat and to drink before the Lord on the day of its festival, that man who is clean and close at hand shall be cut off: because he offered not the oblation of the Lord in its appointed season, he shall take the guilt upon himself.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Let the children of Israel come and observe the passover on the day of its fixed time, on the fourteenth day of the first month, between the evenings, from the third part of the day to the third part of the night, for two portions of the day are given to the light, and a third part to the evening.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "This is that which the Lord commanded thee that thou shouldst observe it between the evenings.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And it is not permissible to slay it during any period of the light, but during the period bordering on the evening, and let them eat it at the time of the evening, until the third part of the night, and whatever is left over of all its flesh from the third part of the night and onwards, let them burn it with fire.",
+      "highlights": [
+        {
+          "phrase": "it with fire",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And they shall not cook it with water, nor shall they eat it raw, but roast on the fire: they shall eat it with diligence, its head with the inwards thereof and its feet they shall roast with fire, and not break any bone thereof; for of the children of Israel no bone shall be crushed.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For this reason the Lord commanded the children of Israel to observe the passover on the day of its fixed time, and they shall not break a bone thereof; for it is a festival day, and a day commanded, and there may be no passing over from day to day, and month to month, but on the day of its festival let it be observed.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And do thou command the children of Israel to observe the passover throughout their days, every year, once a year on the day of its fixed time, and it shall come for a memorial well pleasing before the Lord, and no plague shall come upon them to slay or to smite in that year in which they celebrate the passover in its season in every respect according to His command.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And they shall not eat it outside the sanctuary of the Lord, but before the sanctuary of the Lord, and all the people of the congregation of Israel shall celebrate it in its appointed season.",
+      "highlights": [
+        {
+          "phrase": "outside the sanctuary of the Lord",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And every man who has come upon its day shall eat it in the sanctuary of your God before the Lord from twenty years old and upward; for thus is it written and ordained that they should eat it in the sanctuary of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And when the children of Israel come into the land which they are to possess, into the land of Canaan, and set up the tabernacle of the Lord in the midst of the land in one of their tribes until the sanctuary of the Lord has been built in the land, let them come and celebrate the passover in the midst of the tabernacle of the Lord, and let them slay it before the Lord from year to year.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And in the days when the house has been built in the name of the Lord in the land of their inheritance, they shall go there and slay the passover in the evening, at sunset, at the third part of the day.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And they shall offer its blood on the threshold of the altar, and shall place its fat on the fire which is upon the altar, and they shall eat its flesh roasted with fire in the court of the house which has been sanctified in the name of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And they may not celebrate the passover in their cities, nor in any place save before the tabernacle of the Lord, or before His house where His name hath dwelt; and they shall not go astray from the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And do thou, Moses, command the children of Israel to observe the ordinances of the passover, as it was commanded unto thee; declare thou unto them every year and the day of its days, and the festival of unleavened bread, that they should eat unleavened bread seven days, (and) that they should observe its festival, and that they bring an oblation every day during those seven days of joy before the Lord on the altar of your God.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For ye celebrated this festival with haste when ye went forth from Egypt till ye entered into the wilderness of Shur; for on the shore of the sea ye completed it.",
+      "highlights": []
+    }
+  ]
+}

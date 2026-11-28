@@ -1,0 +1,212 @@
+{
+  "book": "Wisdom of Solomon",
+  "chapter": 18,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 18",
+  "chapter_summary": "Poetic Passover-night vision where God’s **“Almighty Word (ὁ παντοδύναμος λόγος) leaped from heaven out of Thy royal throne”** carrying **“a sharp sword”**—the stunning pre-Christian prototype behind **Revelation 19:13–15** and **Hebrews 4:12**.",
+  "lxx_structural_note": "Composed in Alexandrian Jewish Greek (~1st c. BC). One of the richest linguistic mirrors of the New Testament: Paul's Romans 1 idolatry indictment (Wis 13–14), Ephesians 6 armor of God (Wis 5:17–20), Hebrews 1:3 apaugasma ('radiance of glory', Wis 7:26), and Matthew 27:43 ('he trusted in God', Wis 2:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Nevertheless thy saints had a very great light, whose voice they hearing, and not seeing their shape, because they also had not suffered the same things, they counted them happy.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "But for that they did not hurt them [now], of whom they had been wronged before, they thanked them, and besought them pardon for that they had been enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Instead whereof thou gavest them a burning pillar of fire, both to be a guide of the unknown journey, and a harmless sun to entertain them honourably.",
+      "highlights": [
+        {
+          "phrase": "pillar of fire, both to be",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "For they were worthy to be deprived of light, and imprisoned in darkness, who had kept thy sons shut up, by whom the uncorrupt light of the law was to be given unto the world.",
+      "highlights": [
+        {
+          "phrase": "the uncorrupt light of the law",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And when they had determined to slay the babes of the saints, one child being cast forth, and saved, to reprove them, thou tookest away the multitude of their children, and destroyedst them all together in a mighty water.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Of that night were our fathers certified afore, that assuredly knowing unto what oaths they had given credence, they might afterwards be of good cheer.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For wherewith thou didst punish our adversaries, by the same thou didst glorify us, whom thou hadst called.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For the righteous children of good men did sacrifice secretly, and with one consent made a holy law, that the saints should be like partakers of the same good and evil, the fathers now singing out the songs of praise.",
+      "highlights": [
+        {
+          "phrase": "men did sacrifice secretly, and with",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "But on the other side there sounded an ill according cry of the enemies, and a lamentable noise was carried abroad for children that were bewailed.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "The master and the servant were punished after one manner; and like as the king, so suffered the common person.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "So they all together had innumerable dead with one kind of death; neither were the living sufficient to bury them: for in one moment the noblest offspring of them was destroyed.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For whereas they would not believe any thing by reason of the enchantments; upon the destruction of the firstborn, they acknowledged this people to be the sons of God.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For while all things were in quiet silence, and that night was in the midst of her swift course,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "thine Almighty word leaped from heaven out of thy royal throne, as a fierce man of war into the midst of a land of destruction,",
+      "highlights": [
+        {
+          "phrase": "thine Almighty word leaped from heaven out of thy royal throne",
+          "type": "lxx_bridge",
+          "preview": "ὁ παντοδύναμός σου λόγος ἀπ᾽ οὐρανῶν ἐκ θρόνων βασιλείων → Directly foreshadows Christ the Logos riding from heaven in Rev 19:11–15!",
+          "hebrew": "דְּבַר־יְהוָה הַגִּבּוֹר (devar-YHWH ha-gibbor — “mighty Warrior-Word of YHWH”)",
+          "lxx_greek": "ὁ παντοδύναμός σου λόγος ἀπ᾽ οὐρανῶν ἐκ θρόνων βασιλείων (ho pantodynamos sou logos ap’ ouranōn ek thronōn basileiōn — “Thine all-powerful Word leaped from heaven out of royal thrones”)",
+          "nt_key": "Revelation 19:13–15; Hebrews 4:12; John 1:1",
+          "note": "In the entire pre-Christian Greek Bible, nowhere else is God's Word (ὁ λόγος) portrayed as a descending Divine Warrior from the heavenly throne wielding a sharp sword (v. 16, ξίφος ὀξύ)—forming a breathtaking bridge to Revelation 19:13–15 ('His name is called The Word of God… out of his mouth goeth a sharp sword') and Hebrews 4:12 ('the word of God is… sharper than any two-edged sword').",
+          "confidence": "locked"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "Almighty word",
+          "greek": "ὁ παντοδύναμός σου λόγος",
+          "tag": "Rev 19:13 Key",
+          "tip": "Personifies God's Logos leaping from the royal heavenly throne as a warrior wielding a sharp sword—direct forerunner of Revelation 19:13–15."
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "and brought thine unfeigned commandment as a sharp sword, and standing up filled all things with death; and it touched the heaven, but it stood upon the earth.",
+      "highlights": [
+        {
+          "phrase": "unfeigned commandment as a sharp sword",
+          "type": "second_temple",
+          "preview": "ξίφος ὀξύ → Word of God as a piercing sharp sword spanning heaven and earth (Heb 4:12; Rev 1:16; 19:15).",
+          "hebrew": "חֶרֶב חַדָּה (cherev chaddah — “sharp sword”, Isa 49:2)",
+          "lxx_greek": "ξίφος ὀξὺ τὴν ἀνυπόκριτον ἐπιταγήν σου (xiphos oxy tēn anypokriton epitagēn sou — “a sharp sword, Thine unfeigned decree”)",
+          "nt_key": "Hebrews 4:12; Revelation 1:16; Revelation 19:15; Isaiah 49:2",
+          "note": "Touches heaven while standing upon earth—echoing the Angel of the LORD with drawn sword (1 Chr 21:16) and anticipating the cosmic angel of Revelation 10 and the Warrior Logos of Revelation 19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "Then suddenly visions of horrible dreams troubled them sore, and terrors came upon them unlooked for.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And one thrown here, and another there, half dead, shewed the cause of his death.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "For the dreams that troubled them did foreshew this, lest they should perish, and not know why they were afflicted.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Yea, the tasting of death touched the righteous also, and there was a destruction of the multitude in the wilderness: but the wrath endured not long.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For then the blameless man made haste, and stood forth to defend them; and bringing the shield of his proper ministry, even prayer, and the propitiation of incense, set himself against the wrath, and so brought the calamity to an end, declaring that he was thy servant.",
+      "highlights": [
+        {
+          "phrase": "ministry, even prayer, and the propitiation",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "So he overcame the destroyer, not with might of body, nor force of arms, but with a word subdued him that punished, alleging the oaths and covenants made with the fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For when the dead were now fallen down by heaps one upon another, standing between, he stayed the wrath, and parted the way to the living.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "For in the long garment was the whole world, and in the four rows of the stones was the glory of the fathers graven, and thy Majesty upon the diadem of his head.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Unto these the destroyer gave place, and they were afraid of them: for it was enough that they only tasted of the wrath.",
+      "highlights": []
+    }
+  ]
+}

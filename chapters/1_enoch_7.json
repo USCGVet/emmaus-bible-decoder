@@ -1,0 +1,65 @@
+{
+  "book": "1 Enoch",
+  "chapter": 7,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 7",
+  "chapter_summary": "1 Enoch 7 (6 verses) traces Watchers, cosmic rebellion, and angelic mediation; cosmic order, creation patterns, and appointed times. Opening with “And all the others together with…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And all the others together with them took unto themselves wives, and each chose for himself one, and they began to go in unto them and to defile themselves with them, and they taught them charms and enchantments, and the cutting of roots, and made them acquainted with plants.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And they became pregnant, and they bare great giants, whose height was three thousand ells:",
+      "highlights": [
+        {
+          "phrase": "bare great giants, whose height was",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Who consumed all the acquisitions of men. And when men could no longer sustain them,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "the giants turned against them and devoured mankind.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And they began to sin against birds, and beasts, and reptiles, and fish, and to devour one another's flesh, and drink the blood.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Then the earth laid accusation against the lawless ones.",
+      "highlights": [
+        {
+          "phrase": "Then the earth laid accusation against",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

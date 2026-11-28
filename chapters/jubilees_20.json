@@ -1,0 +1,122 @@
+{
+  "book": "Jubilees",
+  "chapter": 20,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 20",
+  "chapter_summary": "Jubilees 20 (13 verses) traces Watchers, cosmic rebellion, and angelic mediation; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “And in the forty-second jubilee, in…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in the forty-second jubilee, in the first year of the seventh week, Abraham called Ishmael, [2052 (2045?) A.M.] and his twelve sons, and Isaac and his two sons, and the six sons of Keturah, and their sons.",
+      "highlights": [
+        {
+          "phrase": "the forty-second jubilee, in the first",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And he commanded them that they should observe the way of the Lord; that they should work righteousness, and love each his neighbour, and act on this manner amongst all men; that they should each so walk with regard to them as to do judgment and righteousness on the earth.",
+      "highlights": [
+        {
+          "phrase": "to do judgment and righteousness on",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "That they should circumcise their sons, according to the covenant which He had made with them, and not deviate to the right hand or the left of all the paths which the Lord had commanded us; and that we should keep ourselves from all fornication and uncleanness, [and renounce from amongst us all fornication and uncleanness].",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And if any woman or maid commit fornication amongst you, burn her with fire and let them not commit fornication with her after their eyes and their heart; and let them not take to themselves wives from the daughters of Canaan; for the seed of Canaan will be rooted out of the land.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And he told them of the judgment of the giants, and the judgment of the Sodomites, how they had been judged on account of their wickedness, and had died on account of their fornication, and uncleanness, and mutual corruption through fornication.",
+      "highlights": [
+        {
+          "phrase": "of the giants, and the judgment",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "'And guard yourselves from all fornication and uncleanness, And from all pollution of sin, Lest ye make our name a curse, And your whole life a hissing, And all your sons to be destroyed by the sword, And ye become accursed like Sodom, And all your remnant as the sons of Gomorrah.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "I implore you, my sons, love the God of heaven And cleave ye to all His commandments. And walk not after their idols, and after their uncleannesses,",
+      "highlights": [
+        {
+          "phrase": "after their idols, and after their",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And make not for yourselves molten or graven gods; For they are vanity, And there is no spirit in them; For they are work of (men's) hands, And all who trust in them, trust in nothing.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Serve them not, nor worship them, But serve ye the most high God, and worship Him continually: And hope for His countenance always, And work uprightness and righteousness before Him, That He may have pleasure in you and grant you His mercy, And send rain upon you morning and evening, And bless all your works which ye have wrought upon the earth, And bless thy bread and thy water, And bless the fruit of thy womb and the fruit of thy land, And the herds of thy cattle, and the flocks of thy sheep.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And ye will be for a blessing on the earth, And all nations of the earth will desire you, And bless your sons in my name, That they may be blessed as I am.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And he gave to Ishmael and to his sons, and to the sons of Keturah, gifts, and sent them away from Isaac his son, and he gave everything to Isaac his son.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And Ishmael and his sons, and the sons of Keturah and their sons, went together and dwelt from Paran to the entering in of Babylon in all the land which is towards the East facing the desert.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And these mingled with each other, and their name was called Arabs, and Ishmaelites.",
+      "highlights": []
+    }
+  ]
+}

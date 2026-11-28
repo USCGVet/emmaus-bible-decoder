@@ -1,0 +1,81 @@
+{
+  "book": "Psalm 151",
+  "chapter": 1,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX Ps 151",
+  "chapter_summary": "The supernumerary **Psalm 151** appended to the Greek Septuagint—independently confirmed in **Hebrew at Qumran (11QPsᵃ)**! Recounts David’s humble youth tending sheep, his anointing over his tall brothers, and his slaying of Goliath with the giant’s own sword.",
+  "lxx_structural_note": "For centuries scholars wondered if Psalm 151 was a late Greek composition—until the Dead Sea Scrolls yielded the authentic Hebrew original in 11QPsᵃ (11Q5, preserved as Psalms 151A & 151B), proving the Septuagint translated a genuine Hebrew Second Temple psalm!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "This Psalm is a genuine one of David, though supernumerary, [composed] when he fought in single combat with Goliad. I was small among my brethren, and youngest in my father's house: I tended my father's sheep.",
+      "highlights": [
+        {
+          "phrase": "I was small among my brethren, and youngest in my father's house: I tended my father's sheep",
+          "type": "lxx_bridge",
+          "preview": "Confirmed in Hebrew at Qumran (11QPsᵃ): David the overlooked shepherd chosen as Messiah-king!",
+          "hebrew": "קָטָן הָיִיתִי מֵאַחַי וְצָעִיר מִבְּנֵי אָבִי (qatan hayiti me-achai — “smaller than my brothers, youngest of my father’s sons”, 11QPsᵃ)",
+          "lxx_greek": "μικρὸς ἤμην ἐν τοῖς ἀδελφοῖς μου καὶ νεώτερος ἐν τῷ οἴκῳ τοῦ πατρός μου (mikros ēmēn en tois adelphois mou — “I was small among my brothers”)",
+          "nt_key": "1 Samuel 16:11; John 10:11; Acts 13:22; 1 Corinthians 1:27",
+          "note": "In 11QPsᵃ, David adds that even the mountains and hills cannot witness to God as his lyre does—highlighting the shepherd-king typology fulfilled by Jesus the Good Shepherd (John 10:11).",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "My hands formed a musical instrument, and my fingers tuned a psaltery.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And who shall tell my Lord? the Lord himself, he himself hears.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "He sent forth his angel, and took me from my father's sheep, and he anointed me with the oil of his anointing.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "My brothers were handsome and tall; but the Lord did not take pleasure in them.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "I went forth to meet the Philistine; and he cursed me by his idols.",
+      "highlights": [
+        {
+          "phrase": "by his idols",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "But I drew his own sword, and beheaded him, and removed reproach from the children of Israel.",
+      "highlights": [
+        {
+          "phrase": "drew his own sword, and beheaded him, and removed reproach from the children of Israel",
+          "type": "typology_clock",
+          "preview": "Defeating the serpent-scaled giant with his own weapon → Hebrews 2:14 (through death destroying him who had the power of death)!",
+          "hebrew": "הָסֵר חֶרְפָּה מִבְּנֵי יִשְׂרָאֵל (haser cherpah mi-benei Yisrael — “removing reproach from Israel’s sons”)",
+          "lxx_greek": "ἐσπασάμην τὴν παρ᾽ αὐτοῦ μάχαιραν καὶ ἀπεκεφάλισα αὐτὸν καὶ ἦρα ὄνειδος ἐξ υἱῶν Ισραηλ (espasamēn tēn par’ autou machairan — “I drew his own sword and removed reproach”)",
+          "nt_key": "Hebrews 2:14–15; 1 Samuel 17:51; Colossians 2:15",
+          "note": "David defeats Goliath using the enemy's own sword—an unforgettable typological shadow of Christ defeating death by entering death itself (Heb 2:14) and disarming the hostile powers (Col 2:15).",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

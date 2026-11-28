@@ -1,0 +1,70 @@
+{
+  "book": "Psalms of Solomon",
+  "chapter": 12,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · MESSIANIC",
+  "translation": "G. B. Gray / R. H. Charles (1913 · Public Domain)",
+  "manifest_badge": "Ps Sol 12",
+  "chapter_summary": "Psalms of Solomon 12 (7 verses) traces final courtroom judgment, Kingdom vindication, and the nations; intertestamental narrative and covenant witness. Opening with “[Of Solomon. Against the tongue of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 2:11; Revelation 2:27; Revelation 19:15; Matthew 1:1.",
+  "lxx_structural_note": "Eighteen Pharisaic-era hymns composed ~63–40 BC after Pompey's desecration of Jerusalem. Crucial witness to pre-Christian Jewish messianic expectation: Psalms of Solomon 17–18 depicts the sinless Son of David shattering nations with an iron rod (Ps 2:9) and is the earliest extant text calling him 'Christ the Lord' (Christos Kyrios, 17:32 → Luke 2:11).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[Of Solomon. Against the tongue of transgressors.] O Lord, deliver my soul from (the) lawless and wicked man, From the tongue that is lawless and slanderous, and speaketh lies and deceit.",
+      "highlights": [
+        {
+          "phrase": "[Of Solomon. Against the tongue of",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Manifoldly twisted are the words of the tongue of the wicked man, Even as among a people a fire that burneth up their beauty.",
+      "highlights": [
+        {
+          "phrase": "people a fire that burneth up",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "So he delights to fill houses with a lying tongue, To cut down the trees of gladness which setteth on fire transgressors,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "To involve households in warfare by means of slanderous lips. May God remove far from the innocent the lips of transgressors by (bringing them to) want And may the bones of slanderers be scattered (far) away from them that fear the Lord!",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "In flaming fire perish the slanderous tongue (far) away from the pious!",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "May the Lord preserve the quiet soul that hateth the unrighteous; And may the Lord establish the man that followeth peace at home.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The salvation of the Lord be upon Israel His servant for ever; And let the sinners perish together at the presence of the Lord; But let the Lord's pious ones inherit the promises of the Lord.",
+      "highlights": []
+    }
+  ]
+}

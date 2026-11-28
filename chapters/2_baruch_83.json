@@ -1,0 +1,172 @@
+{
+  "book": "2 Baruch",
+  "chapter": 83,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 83",
+  "chapter_summary": "2 Baruch 83 (23 verses) traces personified Wisdom, divine Word, and revelation; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “For the Most High will assuredly…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "For the Most High will assuredly hasten His times, and He will assuredly bring on His hours.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And He will assuredly judge those who are in His world, and will visit in truth all things by means of all their hidden works.",
+      "highlights": [
+        {
+          "phrase": "visit in truth all things by",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And He will assuredly examine the secret thoughts, and that which is laid up in the secret chambers of all the members of man, and will make (them) manifest in the presence of all with reproof.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Let none therefore of these present things ascend into your hearts, but above all let us be expectant, because that which is promised to us will come. wi",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And let us not now look unto the delights of the Gentiles in the present, but let us remember what has been promised to us in the end.",
+      "highlights": [
+        {
+          "phrase": "of the Gentiles in the present",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "For the ends of the times and of the seasons and whatsoever is with them shall assuredly pass by.",
+      "highlights": [
+        {
+          "phrase": "of the seasons and whatsoever is",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "The consummation, moreover, of the age shall then show the great might of its ruler, when all things come to judgement.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Do ye therefore prepare your hearts for that which before ye believed, lest ye come to be in bondage in both worlds, so that ye be led away captive here and be tormented there.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For that which exists now or which has passed away, or which is to come in all these things, neither is the evil fully evil, nor again the good fully good.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For all healthinesses of this time are turning into diseases.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And all might of this time is turning into weakness, and all the force of this time is turning into misery.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And every energy of youth is turning into old age and consummation, and every beauty of gracefulness of this time is turning faded and hateful.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And every proud dominion of the present is turning into humiliation and shame.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And every praise of the glory of this time is turning into the shame of silence, and every splendour and insolence of this time is turning into voiceless ruin.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And every delight and joy of this time is turning to worms and corruption.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And every clamour of the pride of this time is turning into dust and stillness.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And every possession of riches of this time is being turned into Sheol alone.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And all the rapine of passion of this time is turning into involuntary death, and every passion of the lusts of this time is turning into a judgement of torment.",
+      "highlights": [
+        {
+          "phrase": "judgement of torment",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "And every artifice and craftiness of this time is turning into a proof of the truth.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And every sweetness of unguents of this time is turning into judgement and condemnation.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And every love of lying is turning to shame through truth.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Since therefore all these things are done now, does anyone think that they will not be avenged?",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "But the consummation of all things will come to the truth.]",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "book": "Wisdom of Solomon",
+  "chapter": 6,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 6",
+  "chapter_summary": "Wisdom of Solomon 6 (25 verses) traces bodily resurrection and immortality of the righteous; personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy. Opening with “Hear therefore, O ye kings, and…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 1:19–32; Hebrews 1:3; Ephesians 6:13–17; Matthew 27:43.",
+  "lxx_structural_note": "Composed in Alexandrian Jewish Greek (~1st c. BC). One of the richest linguistic mirrors of the New Testament: Paul's Romans 1 idolatry indictment (Wis 13–14), Ephesians 6 armor of God (Wis 5:17–20), Hebrews 1:3 apaugasma ('radiance of glory', Wis 7:26), and Matthew 27:43 ('he trusted in God', Wis 2:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Hear therefore, O ye kings, and understand; learn, ye that be judges of the ends of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Give ear, ye that rule the people, and glory in the multitude of nations.",
+      "highlights": [
+        {
+          "phrase": "multitude of nations",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For power is given you of the Lord, and sovereignty from the Highest, who shall try your works, and search out your counsels.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Because, being ministers of his kingdom, ye have not judged aright, nor kept the law, nor walked after the counsel of God;",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "horribly and speedily shall he come upon you: for a sharp judgment shall be to them that be in high places.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For mercy will soon pardon the meanest: but mighty men shall be mightily tormented.",
+      "highlights": [
+        {
+          "phrase": "For mercy will soon pardon",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "For he which is Lord over all shall fear no man's person, neither shall he stand in awe of any man's greatness: for he hath made the small and great, and careth for all alike.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But a sore trial shall come upon the mighty.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Unto you therefore, O kings, do I speak, that ye may learn wisdom, and not fall away.",
+      "highlights": [
+        {
+          "phrase": "may learn wisdom, and not fall",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "For they that keep holiness holily shall be judged holy: and they that have learned such things shall find what to answer.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Wherefore set your affection upon my words; desire them, and ye shall be instructed.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Wisdom is glorious, and never fadeth away: yea, she is easily seen of them that love her, and found of such as seek her.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "She preventeth them that desire her, in making herself first known unto them.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Whoso seeketh her early shall have no great travail: for he shall find her sitting at his doors.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "To think therefore upon her is the perfection of wisdom: and whoso watcheth for her shall quickly be without care.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For she goeth about seeking such as are worthy of her, sheweth herself favourably unto them in the ways, and meeteth them in every thought.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For the very true beginning of her is the desire of discipline; and the care of discipline is love;",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and love is the keeping of her laws; and the giving heed unto her laws is the assurance of incorruption;",
+      "highlights": [
+        {
+          "phrase": "assurance of incorruption",
+          "type": "typology_clock",
+          "preview": "Second Temple resurrection & incorruption vocabulary mirroring 1 Cor 15 and Hebrews 11:35.",
+          "hebrew": "תְּחִיַּת הַמֵּתִים / חַיֵּי עוֹלָם (techiyat ha-metim / chayyei olam — “resurrection of the dead / eternal life”)",
+          "lxx_greek": "ἀνάστασις / ἀφθαρσία / ἀθανασία (anastasis / aphtharsia / athanasia — “resurrection / incorruption / immortality”)",
+          "nt_key": "Hebrews 11:35; 1 Corinthians 15:42–54; John 5:28–29; Daniel 12:2",
+          "note": "Between Daniel 12:2 and the New Testament, Jewish resurrection hope sharpened around Greek ἀνάστασις (anastasis) and ἀφθαρσία (incorruption)—laying the exact vocabulary Paul deploys in 1 Corinthians 15:42–54 and Hebrews 11:35’s “better resurrection.”",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "and incorruption maketh us near unto God:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "therefore the desire of wisdom bringeth to a kingdom.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "If your delight be then in thrones and sceptres, O ye kings of the people, honour wisdom, that ye may reign for evermore.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "As for wisdom, what she is, and how she came up, I will tell you, and will not hide mysteries from you: but will seek her out from the beginning of her nativity, and bring the knowledge of her into light, and will not pass over the truth.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Neither will I go with consuming envy; for such a man shall have no fellowship with wisdom.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "But the multitude of the wise is the welfare of the world: and a wise king is the upholding of the people.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Receive therefore instruction through my words, and it shall do you good.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "book": "4 Maccabees",
+  "chapter": 11,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · WISDOM",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 11",
+  "chapter_summary": "4 Maccabees 11 (25 verses) traces personified Wisdom, divine Word, and revelation; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “And when he had died, disfigured…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 3:25; Hebrews 11:35; Hebrews 12:1–4; 1 Corinthians 9:24–27.",
+  "lxx_structural_note": "Hellenistic Jewish philosophical discourse on devout reason mastering the passions, climaxing in the martyrdom of Eleazar and the seven brothers. Uses the rare Greek propitiation term hilastērion for voluntary atoning blood (4 Macc 17:22 → Rom 3:25).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when he had died, disfigured in his torments, the fifth leaped forward, and said,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "I intend not, O tyrant, to get excused from the torment which is in behalf of virtue.",
+      "highlights": [
+        {
+          "phrase": "from the torment which is in",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "But I have come of my own accord, that by the death of me, you may owe heavenly vengeance a punishment for more crimes.",
+      "highlights": [
+        {
+          "phrase": "owe heavenly vengeance a punishment for",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "O thou hater of virtue and of men, what have we done that thou thus revellest in our blood?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Does it seem evil to thee that we worship the Founder of all things, and live according to his surpassing law?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But this is worthy of honours, not of torments;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "As he said this, the spearbearers bound him, and drew him to the catapelt:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "to which binding him at his knees, and fastening them with iron fetters, they bent down his loins upon the wedge of the wheel; and his body was then dismembered, scorpion-fashion.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "With his breath thus confined, and his body strangled, he said,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "A great favour thou bestowest upon us, O tyrant, by enabling us to manifest our adherence to the law by means of nobler sufferings.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "He also being dead, the sixth, quite a youth, was brought out; and on the tyrant asking him whether he would eat and be delivered, he said,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "I am indeed younger than my brothers, but in understanding I am as old;",
+      "highlights": [
+        {
+          "phrase": "but in understanding I am as",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "for having been born and reared unto the same end, we are bound to die also in behalf of the same cause.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "So that if thou think proper to torment us for not eating the unclean;—torment!",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "As he said this, they brought him to the wheel.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Extended upon which, with limbs racked and dislocated, he was gradually roasted from beneath.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And having heated sharp spits, they approached them to his back; and having transfixed his sides, they burned away his entrails.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And he, while tormented, said, O period good and holy, in which, for the sake of religion, we brothers have been called to the contest of pain, and have not been conquered.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For religious understanding, O tyrant, is unconquered.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Armed with upright virtue, I also shall depart with my brethren.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "I, too, bearing with me a great avenger, O deviser of tortures, and enemy of the truly pious.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "We six youths have destroyed thy tyranny.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "For is not your inability to overrule our reasoning, and to compel us to eat the unclean, thy destruction?",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Your fire is cold to us, your catapelts are painless, and your violence harmless.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For the guards not of a tyrant but of a divine law are our defenders: through this we keep our reasoning unconquered.",
+      "highlights": []
+    }
+  ]
+}

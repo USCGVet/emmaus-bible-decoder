@@ -1,0 +1,352 @@
+{
+  "book": "2 Esdras",
+  "chapter": 10,
+  "testament": "ST",
+  "st_category": "APOCRYPHA · 4 EZRA",
+  "translation": "World English Bible (Public Domain · 4 Ezra)",
+  "manifest_badge": "4 Ezra 10",
+  "chapter_summary": "2 Esdras 10 (59 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with ““So it came to pass that…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Revelation 6:10–11; Romans 5:12–19; Romans 8:19–22; Revelation 19:11–16.",
+  "lxx_structural_note": "Also known as 4 Ezra (core chs. 3–14 written ~AD 90–100 after Jerusalem's destruction, framed by chs. 1–2 and 15–16). Parallel contemporary to Revelation & Paul: souls crying 'How long?' (4:35 → Rev 6:10), creation groaning (6:55 → Rom 8:22), and the Man rising on clouds with fire from His mouth (13:3–10 → Rev 19:15).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "“So it came to pass that when my son was entered into his wedding chamber, he fell down and died.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Then we all put out the lamps, and all my neighbors rose up to comfort me. I remained quiet until the second day at night.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "It came to pass, when they had all stopped consoling me, encouraging me to be quiet, then rose I up by night, and fled, and came here into this field, as you see.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Now I don’t intend to return into the city, but to stay here, and not eat or drink, but to continually mourn and fast until I die.”",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Then I left the reflections I was engaged in, and answered her in anger,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "“You most foolish woman, don’t you see our mourning, and what has happened to us?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For Zion the mother of us all is full of sorrow, and much humbled.",
+      "highlights": [
+        {
+          "phrase": "For Zion the mother of",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "It is right now to mourn deeply, since we all mourn, and to be sorrowful, since we are all in sorrow, but you are mourning for one son.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Ask the earth, and she will tell you that it is she which ought to mourn for so many that grow upon her.",
+      "highlights": [
+        {
+          "phrase": "Ask the earth, and she will",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "For out of her, all had their beginnings, and others will come; and, behold, almost all of them walk into destruction, and the multitude of them is utterly doomed.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Who then should mourn more, she who has lost so great a multitude, or you, who are grieved but for one?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "But if you say to me, ‘My lamentation is not like the earth’s, for I have lost the fruit of my womb, which I brought forth with pains, and bare with sorrows;’",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "but it is with the earth after the manner of the earth. The multitude present in it has gone as it came.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Then say I to you, ‘Just as you have brought forth with sorrow, even so the earth also has given her fruit, namely, people, ever since the beginning to him who made her.’",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Now therefore keep your sorrow to yourself, and bear with a good courage the adversities which have happened to you.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For if you will acknowledge the decree of God to be just, you will both receive your son in time, and will be praised among women.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Go your way then into the city to your husband.”",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "She said to me, “I won’t do that. I will not go into the city, but I will die here.”",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "So I proceeded to speak further to her, and said,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "“Don’t do so, but allow yourself to be persuaded by reason of the adversities of Zion; and be comforted by reason of the sorrow of Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For you see that our sanctuary has been laid waste, our altar broken down, our temple destroyed,",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "our lute has been brought low, our song is put to silence, our rejoicing is at an end, the light of our candlestick is put out, the ark of our covenant is plundered, our holy things are defiled, and the name that we are called is profaned. Our free men are despitefully treated, our priests are burned, our Levites have gone into captivity, our virgins are defiled and our wives ravished, our righteous men carried away, our little ones betrayed, our young men are brought into bondage, and our strong men have become weak.",
+      "highlights": [
+        {
+          "phrase": "end, the light of our candlestick",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "What is more than all, the seal of Zion has now lost the seal of her honor, and is delivered into the hands of those who hate us.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Therefore shake off your great heaviness, and put away from yourself the multitude of sorrows, that the Mighty One may be merciful to you again, and the Most High may give you rest, even ease from your troubles.”",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "It came to pass while I was talking with her, behold, her face suddenly began to shine exceedingly, and her countenance flashed like lightning, so that I was very afraid of her, and wondered what this meant.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Behold, suddenly she made a great and very fearful cry, so that the earth shook at the noise.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "I looked, and behold, the woman appeared to me no more, but there was a city built, and a place shown itself from large foundations. Then I was afraid, and cried with a loud voice,",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "“Where is Uriel the angel, who came to me at the first? For he has caused me to fall into this great trance, and my end has turned into corruption, and my prayer a reproach!”",
+      "highlights": [
+        {
+          "phrase": "Where is Uriel the angel, who",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "As I was speaking these words, behold, the angel who had come to me at first came to me, and he looked at me.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Behold, I lay as one who had been dead, and my understanding was taken from me. He took me by the right hand, and comforted me, and set me on my feet, and said to me,",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "“What ails you? Why are you so troubled? Why is your understanding and the thoughts of your heart troubled?”",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "I said, “Because you have forsaken me; yet I did according to your words, and went into the field, and, behold, I have seen, and still see, that which I am not able to explain.”",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "He said to me, “Stand up like a man, and I will instruct you.”",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Then I said, “Speak on, my Lord; only don’t forsake me, lest I die before my time.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "For I have seen what I didn’t know, and hear what I don’t know.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Or is my sense deceived, or my soul in a dream?",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Now therefore I beg you to explain to your servant what this vision means.”",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "He answered me, “Listen to me, and I will inform you, and tell you about the things you are afraid of, for the Most High has revealed many secret things to you.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "He has seen that your way is righteous, because you are continually sorry for your people, and make great lamentation for Zion.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "This therefore is the meaning of the vision.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "The woman who appeared to you a little while ago, whom you saw mourning, and began to comfort her,",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "but now you no longer see the likeness of the woman, but a city under construction appeared to you,",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "and she told you of the death of her son, this is the interpretation:",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "This woman, whom you saw, is Zion, whom you now see as a city being built.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "She told you that she had been barren for thirty years because there were three thousand years in the world in which there was no offering as yet offered in her.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And it came to pass after three thousand years that Solomon built the city and offered offerings. It was then that the barren bore a son.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "She told you that she nourished him with great care. That was the dwelling in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "When she said to you, ‘My son died when he entered into his marriage chamber, and that misfortune befell her,’ this was the destruction that came to Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "Behold, you saw her likeness, how she mourned for her son, and you began to comfort her for what has happened to her. These were the things to be opened to you.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "For now the Most High, seeing that you are sincerely grieved and suffer from your whole heart for her, has shown you the brightness of her glory and the attractiveness of her beauty.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "Therefore I asked you to remain in the field where no house was built,",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "for I knew that the Most High would show this to you.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "Therefore I commanded you to come into the field, where no foundation of any building was.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "For no human construction could stand in the place in which the city of the Most High was to be shown.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "Therefore don’t be afraid nor let your heart be terrified, but go your way in and see the beauty and greatness of the building, as much as your eyes are able to see.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "Then will you hear as much as your ears may comprehend.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "For you are more blessed than many, and are called by name to be with the Most High, like only a few.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "But tomorrow at night you shall remain here,",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "and so the Most High will show you those visions in dreams of what the Most High will do to those who live on the earth in the last days.” So I slept that night and another, as he commanded me.",
+      "highlights": []
+    }
+  ]
+}

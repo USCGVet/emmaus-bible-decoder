@@ -1,0 +1,75 @@
+{
+  "book": "1 Enoch",
+  "chapter": 17,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 17",
+  "chapter_summary": "1 Enoch 17 (8 verses) traces final courtroom judgment, Kingdom vindication, and the nations; cosmic order, creation patterns, and appointed times. Opening with “And they took and brought me…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And they took and brought me to a place in which those who were there were like flaming fire, and, when they wished, they appeared as men.",
+      "highlights": [
+        {
+          "phrase": "like flaming fire, and, when they",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And they brought me to the place of darkness, and to a mountain the point of whose summit reached to heaven.",
+      "highlights": [
+        {
+          "phrase": "reached to heaven",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And I saw the places of the luminaries and the treasuries of the stars and of the thunder and in the uttermost depths, where were a fiery bow and arrows and their quiver, and a fiery sword and all the lightnings.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And they took me to the living waters, and to the fire of the west, which receives every setting of the sun.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And I came to a river of fire in which the fire flows like water and discharges itself into the great sea towards the west.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "I saw the great rivers and came to the great river and to the great darkness, and went to the place where no flesh walks.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "I saw the mountains of the darkness of winter and the place whence all the waters of the deep flow.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "I saw the mouths of all the rivers of the earth and the mouth of the deep.",
+      "highlights": []
+    }
+  ]
+}

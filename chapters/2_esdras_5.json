@@ -1,0 +1,337 @@
+{
+  "book": "2 Esdras",
+  "chapter": 5,
+  "testament": "ST",
+  "st_category": "APOCRYPHA · 4 EZRA",
+  "translation": "World English Bible (Public Domain · 4 Ezra)",
+  "manifest_badge": "4 Ezra 5",
+  "chapter_summary": "2 Esdras 5 (56 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with ““Nevertheless, concerning the signs, behold, the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Revelation 6:10–11; Romans 5:12–19; Romans 8:19–22; Revelation 19:11–16.",
+  "lxx_structural_note": "Also known as 4 Ezra (core chs. 3–14 written ~AD 90–100 after Jerusalem's destruction, framed by chs. 1–2 and 15–16). Parallel contemporary to Revelation & Paul: souls crying 'How long?' (4:35 → Rev 6:10), creation groaning (6:55 → Rom 8:22), and the Man rising on clouds with fire from His mouth (13:3–10 → Rev 19:15).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "“Nevertheless, concerning the signs, behold, the days will come when those who dwell on earth will be taken with great amazement, and the way of truth will be hidden, and the land will be barren of faith.",
+      "highlights": [
+        {
+          "phrase": "way of truth will be hidden",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Iniquity will be increased above what now you see, and beyond what you have heard long ago.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "The land that you now see ruling will be a trackless waste, and men will see it desolate.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But if the Most High grants you to live, you will see troubles after the third period. The sun will suddenly shine in the night, and the moon in the day.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Blood will drop out of wood, and the stone will utter its voice. The peoples will be troubled, and the stars will fall.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "He will rule whom those who dwell on the earth don’t expect, and the birds will fly away together.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The Sodomite sea will cast out fish, and make a noise in the night, which many have not known; but all will hear its voice.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "There will also be chaos in many places. Fires will break out often, and the wild animals will change their places, and women will bring forth monsters.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Salt waters will be found in the sweet, and all friends will destroy one another. Then reason will hide itself, and understanding withdraw itself into its chamber.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "It will be sought by many, and won’t be found. Unrighteousness and lack of restraint will be multiplied on earth.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "One country will ask another, ‘Has righteousness, or a man that does righteousness, gone through you?’ And it will say, ‘No.’",
+      "highlights": [
+        {
+          "phrase": "another, ‘Has righteousness, or a man",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "It will come to pass at that time that men will hope, but won’t obtain. They will labor, but their ways won’t prosper.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "I am permitted to show you such signs. If you will pray again, and weep as now, and fast seven days, you will hear yet greater things than these.”",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Then I woke up, and an extreme trembling went through my body, and my mind was so troubled that it fainted.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "So the angel who had come to talk with me held me, comforted me, and set me on my feet.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "In the second night, it came to pass that Phaltiel the captain of the people came to me, saying, “Where have you been? Why is your face sad?",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Or don’t you know that Israel is committed to you in the land of their captivity?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Get up then, and eat some bread, and don’t forsake us, like a shepherd who leaves the flock in the power of cruel wolves.”",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Then said I to him, “Go away from me and don’t come near me for seven days, and then you shall come to me.” He heard what I said and left me.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "So I fasted seven days, mourning and weeping, like Uriel the angel had commanded me.",
+      "highlights": [
+        {
+          "phrase": "weeping, like Uriel the angel had",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "After seven days, the thoughts of my heart were very grievous to me again,",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and my soul recovered the spirit of understanding, and I began to speak words before the Most High again.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "I said, “O sovereign Lord of all the woods of the earth, and of all the trees thereof, you have chosen one vine for yourself.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Of all the lands of the world you have chosen one country for yourself. Of all the flowers of the world, you have chosen one lily for yourself.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Of all the depths of the sea, you have filled one river for yourself. Of all built cities, you have consecrated Zion for yourself.",
+      "highlights": [
+        {
+          "phrase": "have consecrated Zion for yourself",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "Of all the birds that are created you have named for yourself one dove. Of all the livestock that have been made, you have provided for yourself one sheep.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Among all the multitudes of peoples you have gotten yourself one people. To this people, whom you loved, you gave a law that is approved by all.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Now, O Lord, why have you given this one people over to many, and have dishonored the one root above others, and have scattered your only one among many?",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Those who opposed your promises have trampled down those who believed your covenants.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "If you really do hate your people so much, they should be punished with your own hands.”",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Now when I had spoken these words, the angel that came to me the night before was sent to me,",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "and said to me, “Hear me, and I will instruct you. Listen to me, and I will tell you more.”",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "I said, “Speak on, my Lord.” Then said he to me, “You are very troubled in mind for Israel’s sake. Do you love that people more than he who made them?”",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "I said, “No, Lord; but I have spoken out of grief; for my heart is in agony every hour while I labor to comprehend the way of the Most High, and to seek out part of his judgment.”",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "He said to me, “You can’t.” And I said, “Why, Lord? Why was I born? Why wasn’t my mother’s womb my grave, that I might not have seen the travail of Jacob, and the wearisome toil of the people of Israel?”",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "He said to me, “Count for me those who haven’t yet come. Gather together for me the drops that are scattered abroad, and make the withered flowers green again for me.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Open for me the chambers that are closed, and bring out the winds for me that are shut up in them. Or show me the image of a voice. Then I will declare to you the travail that you asked to see.”",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And I said, “O sovereign Lord, who may know these things except he who doesn’t have his dwelling with men?",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "As for me, I lack wisdom. How can I then speak of these things you asked me about?”",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "Then said he to me, “Just as you can do none of these things that I have spoken of, even so you can’t find out my judgment, or the end of the love that I have promised to my people.”",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "I said, “But, behold, O Lord, you have made the promise to those who are alive at the end. What should they do who have been before us, or we ourselves, or those who will come after us?”",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "He said to me, “I will compare my judgment to a ring. Just as there is no slowness of those who are last, even so there is no swiftness of those who be first.”",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "So I answered, “Couldn’t you make them all at once that have been made, and that are now, and that are yet to come, that you might show your judgment sooner?”",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "Then he answered me, “The creature may not move faster than the creator, nor can the world hold them at once who will be created in it.”",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "And I said, “How have you said to your servant, that you will surely make alive at once the creature that you have created? If therefore they will be alive at once, and the creation will sustain them, even so it might now also support them to be present at once.”",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And he said to me, “Ask the womb of a woman, and say to her, ‘If you bear ten children, why do you it at different times?’ Ask her therefore to give birth to ten children at once.”",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "I said, “She can’t, but must do it each in their own time.”",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "Then said he to me, “Even so, I have given the womb of the earth to those who are sown in it in their own times.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "For just as a young child may not give birth, neither she who has grown old any more, even so have I organized the world which I created.”",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "I asked, “Seeing that you have now shown me the way, I will speak before you. Is our mother, of whom you have told me, still young? Or does she now draw near to old age?”",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "He answered me, “Ask a woman who bears children, and she will tell you.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "Say to her, ‘Why aren’t they whom you have now brought forth like those who were before, but smaller in stature?’",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "She also will answer you, ‘Those who are born in the strength of youth are different from those who are born in the time of old age, when the womb fails.’",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "Consider therefore you also, how you are shorter than those who were before you.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "So are those who come after you smaller than you, as born of the creature which now begins to be old, and is past the strength of youth.”",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "Then I said, “Lord, I implore you, if I have found favor in your sight, show your servant by whom you visit your creation.”",
+      "highlights": []
+    }
+  ]
+}

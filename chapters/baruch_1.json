@@ -1,0 +1,167 @@
+{
+  "book": "Baruch",
+  "chapter": 1,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 1",
+  "chapter_summary": "Baruch 1 (22 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “And these are the words of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 10:6–8; 1 Corinthians 10:20; John 1:14; Galatians 4:26.",
+  "lxx_structural_note": "Attributed to Jeremiah's scribe Baruch during the Babylonian exile; weaves Daniel 9's penitential prayer, Deuteronomy 30's heavenly Wisdom ('who has gone up to heaven?', Bar 3:29 → Rom 10:6), and Isaiah's comfort of Zion into Second Temple liturgy.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And these are the words of the book, which Baruch the son of Nerias, the son of Maasias, the son of Sedecias, the son of Asadias, the son of Chelcias, wrote in Babylon,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "in the fifth year, and in the seventh day of the month, what time as the Chaldeans took Jerusalem, and burnt it with fire.",
+      "highlights": [
+        {
+          "phrase": "Chaldeans took Jerusalem, and burnt it",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And Baruch did read the words of this book in the hearing of Jechonias the son of Joachim king of Juda, and in the ears of all the people that came to hear the book,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "and in the hearing of the nobles, and of the king's sons, and in the hearing of the elders, and of all the people, from the lowest unto the highest, even of all them that dwelt at Babylon by the river Sud.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Whereupon they wept, fasted, and prayed before the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "They made also a collection of money according to every man's power:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "and they sent it to Jerusalem unto Joachim the high priest, the son of Chelcias, son of Salom, and to the priests, and to all the people which were found with him at Jerusalem,",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "at the same time when he received the vessels of the house of the Lord, that were carried out of the temple, to return them into the land of Juda, the tenth day of [the month] Sivan, [namely], silver vessels, which Sedecias the son of Josias king of Juda had made,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "after that Nabuchodonosor king of Babylon had carried away Jechonias, and the princes, and the captives, and the mighty men, and the people of the land, from Jerusalem, and brought them unto Babylon.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And they said, Behold, we have sent you money to buy you burnt offerings, and sin offerings, and incense, and prepare ye manna, and offer upon the altar of the Lord our God;",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "and pray for the life of Nabuchodonosor king of Babylon, and for the life of Balthasar his son, that their days may be upon earth as the days of heaven:",
+      "highlights": [
+        {
+          "phrase": "be upon earth as the days",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "and the Lord will give us strength, and lighten our eyes, and we shall live under the shadow of Nabuchodonosor king of Babylon, and under the shadow of Balthasar his son, and we shall serve them many days, and find favour in their sight.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Pray for us also unto the Lord our God, for we have sinned against the Lord our God; and unto this day the fury of the Lord and his wrath is not turned from us.",
+      "highlights": [
+        {
+          "phrase": "and his wrath is not turned",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And ye shall read this book which we have sent unto you, to make confession in the house of the Lord, upon the feasts and solemn days.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And ye shall say, To the Lord our God [belongeth] righteousness, but unto us the confusion of faces, as [it is come to pass] this day, unto them of Juda, and to the inhabitants of Jerusalem,",
+      "highlights": [
+        {
+          "phrase": "God [belongeth] righteousness, but unto us",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "and to our kings, and to our princes, and to our priests, and to our prophets, and to our fathers:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "for we have sinned before the Lord,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and disobeyed him, and have not hearkened unto the voice of the Lord our God, to walk in the commandments that he gave us openly:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "since the day that the Lord brought our forefathers out of the land of Egypt, unto this present day, we have been disobedient unto the Lord our God, and we have been negligent in not hearing his voice.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Wherefore the evils cleaved unto us, and the curse, which the Lord appointed by Moses his servant at the time that he brought our fathers out of the land of Egypt, to give us a land that floweth with milk and honey, like as [it is to see] this day.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Nevertheless we have not hearkened unto the voice of the Lord our God, according unto all the words of the prophets, whom he sent unto us:",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "but every man followed the imagination of his own wicked heart, to serve strange gods, and to do evil in the sight of the Lord our God.",
+      "highlights": []
+    }
+  ]
+}

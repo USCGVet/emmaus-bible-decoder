@@ -1,0 +1,212 @@
+{
+  "book": "Sirach",
+  "chapter": 37,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 37",
+  "chapter_summary": "Sirach 37 (31 verses) traces personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy; resisting idolatry and faithful endurance under trial. Opening with “Every friend saith, I am his…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Every friend saith, I am his friend also: but there is a friend, which is only a friend in name.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Is it not a grief unto death, when a companion and friend is turned to an enemy?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "O wicked imagination, whence camest thou in to cover the earth with deceit?",
+      "highlights": [
+        {
+          "phrase": "cover the earth with deceit",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "There is a companion, which rejoiceth in the prosperity of a friend, but in the time of trouble will be against him.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "There is a companion, which helpeth his friend for the belly, and taketh up the buckler against the enemy.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Forget not thy friend in thy mind, and be not unmindful of him in thy riches.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Every counsellor extolleth counsel; but there is some that counselleth for himself.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Beware of a counsellor, and know before what need he hath; for he will counsel for himself; lest he cast the lot upon thee,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and say unto thee, Thy way is good: and afterward he stand on the other side, to see what shall befall thee.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Consult not with one that suspecteth thee: and hide thy counsel from such as envy thee.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Neither consult with a woman touching her of whom she is jealous; neither with a coward in matters of war; nor with a merchant concerning exchange; nor with a buyer of selling; nor with an envious man of thankfulness; nor with an unmerciful man touching kindness; nor with the slothful for any work; nor with an hireling for a year of finishing work; nor with an idle servant of much business: hearken not unto these in any matter of counsel.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "But be continually with a godly man, whom thou knowest to keep the commandments of the Lord, whose mind is according to thy mind, and will sorrow with thee, if thou shalt miscarry.",
+      "highlights": [
+        {
+          "phrase": "keep the commandments of the Lord",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And let the counsel of thine own heart stand: for there is no man more faithful unto thee than it;",
+      "highlights": [
+        {
+          "phrase": "man more faithful unto thee than",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "for a man's mind is sometime wont to tell him more than seven watchmen, that sit above in an high tower.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And above all this pray to the most High, that he will direct thy way in truth.",
+      "highlights": [
+        {
+          "phrase": "way in truth",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Let reason go before every enterprize, and counsel before every action.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The countenance is a sign of changing of the heart.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Four manners of things appear: good and evil, life and death: but the tongue ruleth over them continually.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "There is one that is wise and teacheth many, and yet is unprofitable to himself.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "There is one that sheweth wisdom in words, and is hated: he shall be destitute of all food.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For grace is not given him from the Lord; because he is deprived of all wisdom.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Another is wise to himself; and the fruits of understanding are commendable in his mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "A wise man instructeth his people; and the fruits of his understanding fail not.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "A wise man shall be filled with blessing; and all they that see him shall count him happy.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "The days of the life of man may be numbered; but the days of Israel are innumerable.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "A wise man shall inherit glory among his people, and his name shall be perpetual.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "My son, prove thy soul in thy life, and see what is evil for it, and give not that unto it.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "For all things are not profitable for all men, neither hath every soul pleasure in every thing.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Be not insatiable in any dainty thing, nor too greedy upon meats:",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "for excess of meats bringeth sickness, and surfeiting will turn into choler.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "By surfeiting have many perished; but he that taketh heed prolongeth his life.",
+      "highlights": []
+    }
+  ]
+}

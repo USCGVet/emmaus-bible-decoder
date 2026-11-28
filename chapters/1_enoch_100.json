@@ -1,0 +1,122 @@
+{
+  "book": "1 Enoch",
+  "chapter": 100,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 100",
+  "chapter_summary": "1 Enoch 100 (13 verses) traces Watchers, cosmic rebellion, and angelic mediation; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “And in those days in one…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in those days in one place the fathers together with their sons shall be smitten And brothers one with another shall fall in death Till the streams flow with their blood.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For a man shall not withhold his hand from slaying his sons and his sons' sons, And the sinner shall not withhold his hand from his honoured brother: From dawn till sunset they shall slay one another.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And the horse shall walk up to the breast in the blood of sinners, And the chariot shall be submerged to its height.",
+      "highlights": [
+        {
+          "phrase": "in the blood of sinners, And",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "In those days the angels shall descend into the secret places And gather together into one place all those who brought down sin And the Most High will arise on that day of judgement To execute great judgement amongst sinners.",
+      "highlights": [
+        {
+          "phrase": "days the angels shall descend into",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And over all the righteous and holy He will appoint guardians from amongst the holy angels To guard them as the apple of an eye, Until He makes an end of all wickedness and all sin, And though the righteous sleep a long sleep, they have nought to fear.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And (then) the children of the earth shall see the wise in security, And shall understand all the words of this book, And recognize that their riches shall not be able to save them In the overthrow of their sins.",
+      "highlights": [
+        {
+          "phrase": "of the earth shall see the",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Woe to you, sinners, on the day of strong anguish, Ye who afflict the righteous and burn them with fire: Ye shall be requited according to your works.",
+      "highlights": [
+        {
+          "phrase": "them with fire: Ye shall be",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Woe to you, ye obstinate of heart, Who watch in order to devise wickedness: Therefore shall fear come upon you And there shall be none to help you.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Woe to you, ye sinners, on account of the words of your mouth, And on account of the deeds of your hands which your godlessness as wrought, In blazing flames burning worse than fire shall ye burn.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And now, know ye that from the angels He will inquire as to your deeds in heaven, from the sun and from the moon and from the stars in reference to your sins because upon the earth ye execute judgement on the righteous.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And He will summon to testify against you every cloud and mist and dew and rain; for they shall all be withheld because of you from descending upon you, and they shall be mindful of your sins.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And now give presents to the rain that it be not withheld from descending upon you, nor yet the dew, when it has received gold and silver from you that it may descend.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "When the hoar-frost and snow with their chilliness, and all the snow-storms with all their plagues fall upon you, in those days ye shall not be able to stand before them.",
+      "highlights": []
+    }
+  ]
+}

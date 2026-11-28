@@ -1,0 +1,171 @@
+{
+  "book": "4 Maccabees",
+  "chapter": 7,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · WISDOM",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 7",
+  "chapter_summary": "4 Maccabees 7 (25 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “The reasoning of our father Eleazar…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 3:25; Hebrews 11:35; Hebrews 12:1–4; 1 Corinthians 9:24–27.",
+  "lxx_structural_note": "Hellenistic Jewish philosophical discourse on devout reason mastering the passions, climaxing in the martyrdom of Eleazar and the seven brothers. Uses the rare Greek propitiation term hilastērion for voluntary atoning blood (4 Macc 17:22 → Rom 3:25).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The reasoning of our father Eleazar, like a first-rate pilot, steering the vessel of piety in the sea of passions,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and flouted by the threats of the tyrant, and overwhelmed with the breakers of torture,",
+      "highlights": [
+        {
+          "phrase": "breakers of torture",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "in no way shifted the rudder of piety till it sailed into the harbour of victory over death.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Not so has ever a city, when besieged, held out against many and various machines, as did that holy man, when his pious soul was tried with the fiery trial of tortures and rackings, move his besiegers through the religious reasoning that shielded him.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For father Eleazar, projecting his disposition, broke the raging waves of the passions as with a jutting promontory.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "O priest, worthy of the priesthood! thou didst not pollute thy sacred teeth; nor make thy appetite, which had always embraced the clean and lawful, a partaker of profanity.",
+      "highlights": [
+        {
+          "phrase": "of the priesthood! thou didst not",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "O harmonizer with the law, and sage devoted to a divine life!",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Of such a character ought those to be who perform the duties of the law at the risk of their own blood, and defend it with generous sweat by sufferings even unto death.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Thou, father, hast gloriously established our right government by thy endurance; and making of much account our service past, prevented its destruction, and, by thy deeds, hast made credible the words of philosophy.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "O aged man of more power than tortures, elder more vigorous than fire, greatest king over the passions, Eleazar!",
+      "highlights": [
+        {
+          "phrase": "vigorous than fire, greatest king over",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "For as father Aaron, armed with a censer, hastening through the consuming fire, vanquished the flame-bearing angel,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "so Eleazar, the descendant of Aaron, wasted away by the fire, did not give up his reasoning.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And, what is most wonderful, though an old man, though the labours of his body were now spent, and his fibres were relaxed, and his sinews worn out, he recovered youth.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "By the spirit of reasoning, and the reasoning of Isaac, he rendered powerless the many-headed instrument.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "O blessed old age, and reverend hoar head, and life obedient to the law, which the faithful seal of death perfected.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "If, then, an old man, through religion, despised tortures even unto death, confessedly religious reasoning is ruler of the passions.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But perhaps some might say, It is not all who conquer passions, as all do not possess wise reasoning.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "But they who have meditated upon religion with their whole heart, these alone can master the passions of the flesh:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "they who believe that to God they die not; for, as our forefathers, Abraham, Isaac, Jacob, they live to God.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "This circumstance, then, is by no means an objection, that some who have weak reasoning, are governed by their passions:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "since what person, walking religiously by the whole rule of philosophy, and believing in God,",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and knowing that it is a blessed thing to endure all kinds of hardships for virtue, would not, for the sake of religion, master his passion?",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For the wise and brave man only is lord over his passions.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Whence it is, that even boys, imbued with the philosophy of religious reasoning, have conquered still more bitter tortures:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "for when the tyrant was manifestly vanquished in his first attempt, in being unable to force the old man to eat the unclean thing,—",
+      "highlights": []
+    }
+  ]
+}

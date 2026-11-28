@@ -1,0 +1,202 @@
+{
+  "book": "2 Maccabees",
+  "chapter": 9,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 9",
+  "chapter_summary": "2 Maccabees 9 (29 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “About that time came Antiochus with…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Hebrews 11:3; Hebrews 11:35; 2 Thessalonians 2:1; Revelation 11:19.",
+  "lxx_structural_note": "Theological abridgment of Jason of Cyrene's history. Directly illuminates Hebrews 11:35 ('tortured, not accepting deliverance, that they might obtain a better resurrection' — 2 Macc 7), creation ex nihilo (2 Macc 7:28 → Heb 11:3), and Jeremiah hiding the Ark/vessels until God's episynagōgē gathering (2 Macc 2:4–8 → 2 Thess 2:1).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "About that time came Antiochus with dishonour out of the country of Persia.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For he had entered the [city] called Persepolis, and went about to rob the temple, and to hold the city; whereupon the multitude running to defend themselves with their weapons put them to flight; and so it happened, that Antiochus being put to flight of the inhabitants returned with shame.",
+      "highlights": [
+        {
+          "phrase": "rob the temple, and to hold",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Now when he came to Ecbatane, news was brought him what had happened unto Nicanor and Timotheus.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Then swelling with anger, he thought to avenge upon the Jews the disgrace done unto him by those that made him flee. Therefore commanded he his chariotman to drive without ceasing, and to dispatch the journey, the judgment of God now following him. For he had spoken proudly in this sort, That he would come to Jerusalem, and make it a common burying place of the Jews.",
+      "highlights": [
+        {
+          "phrase": "journey, the judgment of God now",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "But the Lord Almighty, the God of Israel, smote him with an incurable and invisible plague: for as soon as he had spoken these words, a pain of the bowels that was remediless came upon him, and sore torments of the inner parts;",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "and that most justly: for he had tormented other men's bowels with many and strange torments.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Howbeit he nothing at all ceased from his bragging, but still was filled with pride, breathing out fire in his rage against the Jews, and commanding to haste the journey: but it came to pass that he fell down from his chariot, carried violently; so that having a sore fall, all the members of his body were much pained.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And thus he that a little afore thought he might command the waves of the sea, (so proud was he beyond the condition of men) and weigh the high mountains in a balance, was now cast on the ground, and carried in an horselitter, shewing forth unto all the manifest power of God.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "So that the worms rose up out of the body of this wicked man, and whiles he lived in sorrow and pain, his flesh fell away, and the filthiness of his smell was noisome to all his army.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the man, that thought a little afore he could reach to the stars of heaven, no man could endure to carry for his intolerable stink.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Here therefore, being plagued, he began to leave off his great pride, and to come to the knowledge [of himself] by the scourge of God, his pain increasing every moment.",
+      "highlights": [
+        {
+          "phrase": "to the knowledge [of himself] by",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And when he himself could not abide his own smell, he said these words, It is meet to be subject unto God, and that a man that is mortal should not proudly think of himself, as if he were God.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "This wicked person vowed also unto the Lord, who now no more would have mercy upon him, saying thus,",
+      "highlights": [
+        {
+          "phrase": "would have mercy upon him, saying",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "That the holy city (to the which he was going in haste, to lay it even with the ground, and to make it a common burying place,) he would set at liberty:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and as touching the Jews, whom he had judged not worthy so much as to be buried, but to be cast out with their children to be devoured of the fowls and wild beasts, he would make them all equals to the citizens of Athens:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and the holy temple, which before he had spoiled, he would garnish with goodly gifts, and restore all the holy vessels with many more, and out of his own revenue defray the charges belonging to the sacrifices:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "yea, and that also he would become a Jew himself, and go through all the world that was inhabited, and declare the power of God.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "But for all this his pains would not cease: for the just judgment of God was come upon him: therefore despairing of his health, he wrote unto the Jews the letter underwritten, containing the form of a supplication, after this manner:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Antiochus, king and governor, to the good Jews his citizens wisheth much joy, health, and prosperity:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "if ye and your children fare well, and your affairs be to your contentment, I give very great thanks to God, having my hope in heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "As for me, I was weak, or else I would have remembered kindly your honour and good will. Returning out of Persia, and being taken with a grievous disease, I thought it necessary to care for the common safety of all:",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "not distrusting mine health, but having great hope to escape this sickness.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "But considering that even my father, at what time he led an army into the high countries, appointed a successor,",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "to the end that, if any thing fell out contrary to expectation, or if any tidings were brought that were grievous, they of the land, knowing to whom the state was left, might not be troubled:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Again, considering how that the princes that are borderers and neighbours unto my kingdom wait for opportunities, and expect what shall be the event, I have appointed my son Antiochus king, whom I often committed and commended unto many of you, when I went up into the high provinces; to whom I have written as followeth:",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Therefore I pray and request you to remember the benefits that I have done unto you generally, and in special, and that every man will be still faithful to me and my son.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For I am persuaded that he understanding my mind will favourably and graciously yield to your desires.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Thus the murderer and blasphemer having suffered most grievously, as he entreated other men, so died he a miserable death in a strange country in the mountains.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And Philip, that was brought up with him, carried away his body, who also fearing the son of Antiochus went into Egypt to Ptolemeus Philometor.",
+      "highlights": []
+    }
+  ]
+}

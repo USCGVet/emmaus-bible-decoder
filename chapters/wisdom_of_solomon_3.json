@@ -1,0 +1,152 @@
+{
+  "book": "Wisdom of Solomon",
+  "chapter": 3,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 3",
+  "chapter_summary": "Wisdom of Solomon 3 (19 verses) traces bodily resurrection and immortality of the righteous; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with “But the souls of the righteous…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 1:19–32; Hebrews 1:3; Ephesians 6:13–17; Matthew 27:43.",
+  "lxx_structural_note": "Composed in Alexandrian Jewish Greek (~1st c. BC). One of the richest linguistic mirrors of the New Testament: Paul's Romans 1 idolatry indictment (Wis 13–14), Ephesians 6 armor of God (Wis 5:17–20), Hebrews 1:3 apaugasma ('radiance of glory', Wis 7:26), and Matthew 27:43 ('he trusted in God', Wis 2:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "But the souls of the righteous are in the hand of God, and there shall no torment touch them.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "In the sight of the unwise they seemed to die: and their departure is taken for misery,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "and their going from us to be utter destruction: but they are in peace.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For though they be punished in the sight of men, yet is their hope full of immortality.",
+      "highlights": [
+        {
+          "phrase": "full of immortality",
+          "type": "typology_clock",
+          "preview": "Second Temple resurrection & incorruption vocabulary mirroring 1 Cor 15 and Hebrews 11:35.",
+          "hebrew": "תְּחִיַּת הַמֵּתִים / חַיֵּי עוֹלָם (techiyat ha-metim / chayyei olam — “resurrection of the dead / eternal life”)",
+          "lxx_greek": "ἀνάστασις / ἀφθαρσία / ἀθανασία (anastasis / aphtharsia / athanasia — “resurrection / incorruption / immortality”)",
+          "nt_key": "Hebrews 11:35; 1 Corinthians 15:42–54; John 5:28–29; Daniel 12:2",
+          "note": "Between Daniel 12:2 and the New Testament, Jewish resurrection hope sharpened around Greek ἀνάστασις (anastasis) and ἀφθαρσία (incorruption)—laying the exact vocabulary Paul deploys in 1 Corinthians 15:42–54 and Hebrews 11:35’s “better resurrection.”",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And having been a little chastised, they shall be greatly rewarded: for God proved them, and found them worthy for himself.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "As gold in the furnace hath he tried them, and received them as a burnt offering.",
+      "highlights": [
+        {
+          "phrase": "as a burnt offering",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And in the time of their visitation they shall shine, and run to and fro like sparks among the stubble.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "They shall judge the nations, and have dominion over the people, and their Lord shall reign for ever.",
+      "highlights": [
+        {
+          "phrase": "judge the nations, and have dominion",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "They that put their trust in him shall understand the truth: and such as be faithful in love shall abide with him: for grace and mercy is to his saints, and he hath care for his elect.",
+      "highlights": [
+        {
+          "phrase": "understand the truth: and such as",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "But the ungodly shall be punished according to their own imaginations, which have neglected the righteous, and forsaken the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For whoso despiseth wisdom and nurture, he is miserable, and their hope is vain, their labours unfruitful, and their works unprofitable:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "their wives are foolish, and their children wicked:",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Their offspring is cursed. Wherefore blessed is the barren that is undefiled, which hath not known the sinful bed: she shall have fruit in the visitation of souls.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And [blessed is] the eunuch, which with his hands hath wrought no iniquity, nor imagined wicked things against God: for unto him shall be given the special gift of faith, and an inheritance in the temple of the Lord more acceptable to his mind.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For glorious is the fruit of good labours: and the root of wisdom shall never fall away.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "As for the children of adulterers, they shall not come to their perfection, and the seed of an unrighteous bed shall be rooted out.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For though they live long, yet shall they be nothing regarded: and their last age shall be without honour.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Or, if they die quickly, they have no hope, neither comfort in the day of trial.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "For horrible is the end of the unrighteous generation.",
+      "highlights": []
+    }
+  ]
+}

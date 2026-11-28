@@ -1,0 +1,80 @@
+{
+  "book": "1 Enoch",
+  "chapter": 85,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 85",
+  "chapter_summary": "1 Enoch 85 (9 verses) traces cosmic order, creation patterns, and appointed times; intertestamental narrative and covenant witness. Opening with “And after this I saw another…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And after this I saw another dream, and I will show the whole dream to thee, my son.",
+      "highlights": [
+        {
+          "phrase": "And after this I saw another",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And Enoch lifted up (his voice) and spake to his son Methuselah: 'To thee, my son, will I speak: hear my words--incline thine ear to the dream-vision of thy father.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Before I took thy mother Edna, I saw in a vision on my bed, and behold a bull came forth from the earth, and that bull was white; and after it came forth a heifer, and along with this (latter) came forth two bulls, one of them black and the other red.",
+      "highlights": [
+        {
+          "phrase": "from the earth, and that bull",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And that black bull gored the red one and pursued him over the earth, and thereupon I could no longer see that red bull.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "But that black bull grew and that heifer went with him, and I saw that many oxen proceeded from him which resembled and followed him.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And that cow, that first one, went from the presence of that first bull in order to seek that red one, but found him not, and lamented with a great lamentation over him and sought him.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And I looked till that first bull came to her and quieted her, and from that time onward she cried no more.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And after that she bore another white bull, and after him she bore many bulls and black cows.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And I saw in my sleep that white bull likewise grow and become a great white bull, and from Him proceeded many white bulls, and they resembled him. And they began to beget many white bulls, which resembled them, one following the other, (even) many.",
+      "highlights": []
+    }
+  ]
+}

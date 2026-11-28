@@ -1,0 +1,790 @@
+{
+  "book": "2 Esdras",
+  "chapter": 7,
+  "testament": "ST",
+  "st_category": "APOCRYPHA · 4 EZRA",
+  "translation": "World English Bible (Public Domain · 4 Ezra)",
+  "manifest_badge": "4 Ezra 7",
+  "chapter_summary": "The centerpiece of 4 Ezra (including the rediscovered **Missing Fragment, vv. 36–105**!): reveals the temporary **400-year Messianic reign** followed by universal resurrection (**vv. 28–32**) and laments the inherited **“evil heart” (*yetzer ha-ra*)** from Adam (**v. 48 → Romans 5:12–19**).",
+  "lxx_structural_note": "Note on v. 28: While the Latin Vulgate reads 'my son Jesus' (an early Christian scribe's gloss for 'my servant/son the Messiah' preserved in the Syriac/Ethiopic manuscripts), the chapter is an extraordinary contemporary parallel to Paul's Romans 5 & 1 Corinthians 15:24–28!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "When I had finished speaking these words, the angel which had been sent to me the nights before was sent to me.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "He said to me, “Rise, Esdras, and hear the words that I have come to tell you.”",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "I said, “Speak on, my Lord.” Then he said to me, “There is a sea set in a wide place, that it might be broad and vast,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "but its entrance is set in a narrow place so as to be like a river.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Whoever desires to go into the sea to look at it, or to rule it, if he didn’t go through the narrow entrance, how could he come into the broad part?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Another thing also: There is a city built and set in a plain country, and full of all good things,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "but its entrance is narrow, and is set in a dangerous place to fall, having fire on the right hand, and deep water on the left.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "There is only one path between them both, even between the fire and the water, so that only one person can go there at once.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "If this city is now given to a man for an inheritance, if the heir doesn’t pass the danger before him, how will he receive his inheritance?”",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "I said, “That is so, Lord.” Then said he to me, “Even so also is Israel’s portion.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "I made the world for their sakes. What is now done was decreed when Adam transgressed my statutes.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Then the entrances of this world were made narrow, sorrowful, and toilsome. They are but few and evil, full of perils, and involved in great toils.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For the entrances of the greater world are wide and safe, and produce fruit of immortality.",
+      "highlights": [
+        {
+          "phrase": "fruit of immortality",
+          "type": "typology_clock",
+          "preview": "Second Temple resurrection & incorruption vocabulary mirroring 1 Cor 15 and Hebrews 11:35.",
+          "hebrew": "תְּחִיַּת הַמֵּתִים / חַיֵּי עוֹלָם (techiyat ha-metim / chayyei olam — “resurrection of the dead / eternal life”)",
+          "lxx_greek": "ἀνάστασις / ἀφθαρσία / ἀθανασία (anastasis / aphtharsia / athanasia — “resurrection / incorruption / immortality”)",
+          "nt_key": "Hebrews 11:35; 1 Corinthians 15:42–54; John 5:28–29; Daniel 12:2",
+          "note": "Between Daniel 12:2 and the New Testament, Jewish resurrection hope sharpened around Greek ἀνάστασις (anastasis) and ἀφθαρσία (incorruption)—laying the exact vocabulary Paul deploys in 1 Corinthians 15:42–54 and Hebrews 11:35’s “better resurrection.”",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "So if those who live don’t enter these difficult and vain things, they can never receive those that are reserved for them.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Now therefore why are you disturbed, seeing you are but a corruptible man? Why are you moved, since you are mortal?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Why haven’t you considered in your mind that which is to come, rather than that which is present?”",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Then I answered and said, “O sovereign Lord, behold, you have ordained in your law that the righteous will inherit these things, but that the ungodly will perish.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "The righteous therefore will suffer difficult things, and hope for easier things, but those who have done wickedly have suffered the difficult things, and yet will not see the easier things.”",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "He said to me, “You are not a judge above God, neither do you have more understanding than the Most High.",
+      "highlights": [
+        {
+          "phrase": "have more understanding than the Most",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Yes, let many perish who now live, rather than that the law of God which is set before them be despised.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For God strictly commanded those who came, even as they came, what they should do to live, and what they should observe to avoid punishment.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Nevertheless, they weren’t obedient to him, but spoke against him and imagined for themselves vain things.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "They made cunning plans of wickedness, and said moreover of the Most High that he doesn’t exist, and they didn’t know his ways.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "They despised his law and denied his covenants. They haven’t been faithful to his statutes, and haven’t performed his works.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Therefore, Esdras, for the empty are empty things, and for the full are the full things.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "For behold, the time will come, and it will be, when these signs of which I told you before will come to pass, that the bride will appear, even the city coming forth, and she will be seen who now is withdrawn from the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Whoever is delivered from the foretold evils will see my wonders.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "For my son Jesus will be revealed with those who are with him, and those who remain will rejoice four hundred years.",
+      "highlights": [
+        {
+          "phrase": "rejoice four hundred years",
+          "type": "typology_clock",
+          "preview": "Early Jewish apocalyptic expectation of a finite intermediate Messianic Kingdom prior to the New Creation (cf. Rev 20:4–6)!",
+          "hebrew": "יְמוֹת הַמָּשִׁיחַ (yemot ha-Mashiach — “the Days of the Messiah”)",
+          "lxx_greek": "βασιλεία τοῦ χριστοῦ (basileia tou christou — “intermediate Messianic reign”)",
+          "nt_key": "Revelation 20:4–6; 1 Corinthians 15:24–28; Genesis 15:13; Psalm 90:15",
+          "note": "Proves that a two-stage eschatology—an earthly Messianic Kingdom followed by final resurrection and New Creation—was ALREADY a vibrant First-Century Jewish framework alongside Revelation 20's 1,000-year reign (400 yrs here derives from matching Israel's 400-year Egyptian affliction in Gen 15:13 per Ps 90:15!).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "After these years my son Christ will die, along with all of those who have the breath of life.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Then the world will be turned into the old silence seven days, like as in the first beginning, so that no human will remain.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "After seven days the world that is not yet awake will be raised up, and what is corruptible will die.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "The earth will restore those who are asleep in it, and the dust those who dwell in it in silence, and the secret places will deliver those souls that were committed to them.",
+      "highlights": [
+        {
+          "phrase": "earth will restore those who are asleep in it, and the dust those who dwell in it in silence",
+          "type": "typology_clock",
+          "preview": "Earth & secret chambers surrendering the dead → Direct parallel to Revelation 20:13 & Daniel 12:2!",
+          "hebrew": "יְשֵׁנֵי אַדְמַת־עָפָר (yeshenei admat-afar — “those who sleep in the dust of the earth”, Dan 12:2)",
+          "lxx_greek": "ἀποδώσει ἡ γῆ τοὺς κοιμωμένους (apodōsei hē gē tous koimōmenous — “the earth shall give back those asleep”)",
+          "nt_key": "Revelation 20:13; Daniel 12:2; Isaiah 26:19; 1 Thessalonians 4:14",
+          "note": "Mirrors Revelation 20:13 ('And the sea gave up the dead which were in it; and death and hell delivered up the dead which were in them') as well as Isaiah 26:19.",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 33,
+      "text": "The Most High will be revealed on the judgment seat, and compassion will pass away, and patience will be withdrawn.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Only judgment will remain. Truth will stand. Faith will grow strong.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Recompense will follow. The reward will be shown. Good deeds will awake, and wicked deeds won’t sleep.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "The pit of torment will appear, and near it will be the place of rest. The furnace of hell will be shown, and near it the paradise of delight.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Then the Most High will say to the nations that are raised from the dead, ‘Look and understand whom you have denied, whom you haven’t served, whose commandments you have despised.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Look on this side and on that. Here is delight and rest, and there fire and torments.’ Thus he will speak to them in the day of judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "This is a day that has neither sun, nor moon, nor stars,",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "neither cloud, nor thunder, nor lightning, neither wind, nor water, nor air, neither darkness, nor evening, nor morning,",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "neither summer, nor spring, nor heat, nor winter, neither frost, nor cold, nor hail, nor rain, nor dew,",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "neither noon, nor night, nor dawn, neither shining, nor brightness, nor light, except only the splendor of the glory of the Most High, by which all will see the things that are set before them.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "It will endure as though it were a week of years.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "This is my judgment and its prescribed order; but I have only shown these things to you.”",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "I answered, “I said then, O Lord, and I say now: Blessed are those who are now alive and keep your commandments!",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "But what about those for whom I prayed? For who is there of those who are alive who has not sinned, and who of the children of men hasn’t transgressed your covenant?",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "Now I see that the world to come will bring delight to few, but torments to many.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "For an evil heart has grown up in us, which has led us astray from these commandments and has brought us into corruption and into the ways of death. It has shown us the paths of perdition and removed us far from life—and that, not a few only, but nearly all who have been created.”",
+      "highlights": [
+        {
+          "phrase": "an evil heart has grown up in us, which has led us astray",
+          "type": "legal_covenant",
+          "preview": "Cor malignum (Hebrew yetzer ha-ra) inherited from Adam → Illuminates Paul's anguish in Romans 5:12 & 7:18–24!",
+          "hebrew": "יֵצֶר הָרַע (yetzer ha-ra — “the evil inclination/heart”)",
+          "lxx_greek": "καρδία πονηρά (kardia ponēra — “evil heart inherited from Adam”)",
+          "nt_key": "Romans 5:12–19; Romans 7:18–24; Genesis 6:5",
+          "note": "Ezra cries out in 7:118 ('O Adam, what have you done? For though it was you who sinned, the fall was not yours alone, but ours also!'), showing the exact Jewish theology of Adamic solidarity that Paul answers with the Second Adam, Christ, in Romans 5:12–21!",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 49,
+      "text": "He answered me, “Listen to me, and I will instruct you. I will admonish you yet again.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "For this reason, the Most High has not made one world, but two.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "For because you have said that the just are not many, but few, and the ungodly abound, hear the explanation.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "If you have just a few precious stones, will you add them to lead and clay?”",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "I said, “Lord, how could that be?”",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "He said to me, “Not only that, but ask the earth, and she will tell you. Defer to her, and she will declare it to you.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "Say to her, ‘You produce gold, silver, and brass, and also iron, lead, and clay;",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "but silver is more abundant than gold, and brass than silver, and iron than brass, and lead than iron, and clay than lead.’",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "Judge therefore which things are precious and to be desired, what is abundant or what is rare?”",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "I said, “O sovereign Lord, that which is plentiful is of less worth, for that which is more rare is more precious.”",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "He answered me, “Weigh within yourself the things that you have thought, for he who has what is hard to get rejoices over him who has what is plentiful.",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "So also is the judgment which I have promised; for I will rejoice over the few that will be saved, because these are those who have made my glory to prevail now, and through them, my name is now honored.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "I won’t grieve over the multitude of those who perish; for these are those who are now like mist, and have become like flame and smoke; they are set on fire and burn hotly, and are extinguished.”",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "I answered, “O earth, why have you produced, if the mind is made out of dust, like all other created things?",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "For it would have been better that the dust itself had been unborn, so that the mind might not have been made from it.",
+      "highlights": []
+    },
+    {
+      "verse": 64,
+      "text": "But now the mind grows with us, and because of this we are tormented, because we perish and we know it.",
+      "highlights": []
+    },
+    {
+      "verse": 65,
+      "text": "Let the race of men lament and the animals of the field be glad. Let all who are born lament, but let the four-footed animals and the livestock rejoice.",
+      "highlights": []
+    },
+    {
+      "verse": 66,
+      "text": "For it is far better with them than with us; for they don’t look forward to judgment, neither do they know of torments or of salvation promised to them after death.",
+      "highlights": []
+    },
+    {
+      "verse": 67,
+      "text": "For what does it profit us, that we will be preserved alive, but yet be afflicted with torment?",
+      "highlights": []
+    },
+    {
+      "verse": 68,
+      "text": "For all who are born are defiled with iniquities, and are full of sins and laden with transgressions.",
+      "highlights": []
+    },
+    {
+      "verse": 69,
+      "text": "If after death we were not to come into judgment, perhaps it would have been better for us.”",
+      "highlights": []
+    },
+    {
+      "verse": 70,
+      "text": "He answered me, “When the Most High made the world and Adam and all those who came from him, he first prepared the judgment and the things that pertain to the judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 71,
+      "text": "Now understand from your own words, for you have said that the mind grows with us.",
+      "highlights": []
+    },
+    {
+      "verse": 72,
+      "text": "They therefore who dwell on the earth will be tormented for this reason, that having understanding they have committed iniquity, and receiving commandments have not kept them, and having obtained a law they dealt unfaithfully with that which they received.",
+      "highlights": []
+    },
+    {
+      "verse": 73,
+      "text": "What then will they have to say in the judgment, or how will they answer in the last times?",
+      "highlights": []
+    },
+    {
+      "verse": 74,
+      "text": "For how long a time has the Most High been patient with those who inhabit the world, and not for their sakes, but because of the times which he has foreordained!”",
+      "highlights": []
+    },
+    {
+      "verse": 75,
+      "text": "I answered, “If I have found grace in your sight, O Lord, show this also to your servant, whether after death, even now when every one of us gives up his soul, we will be kept in rest until those times come, in which you renew the creation, or whether we will be tormented immediately.”",
+      "highlights": []
+    },
+    {
+      "verse": 76,
+      "text": "He answered me, “I will show you this also; but don’t join yourself with those who are scorners, nor count yourself with those who are tormented.",
+      "highlights": []
+    },
+    {
+      "verse": 77,
+      "text": "For you have a treasure of works laid up with the Most High, but it won’t be shown you until the last times.",
+      "highlights": []
+    },
+    {
+      "verse": 78,
+      "text": "For concerning death the teaching is: When the decisive sentence has gone out from the Most High that a man shall die, as the spirit leaves the body to return again to him who gave it, it adores the glory of the Most High first of all.",
+      "highlights": []
+    },
+    {
+      "verse": 79,
+      "text": "And if it is one of those who have been scorners and have not kept the way of the Most High, and that have despised his law, and who hate those who fear God,",
+      "highlights": []
+    },
+    {
+      "verse": 80,
+      "text": "these spirits won’t enter into habitations, but will wander and be in torments immediately, ever grieving and sad, in seven ways.",
+      "highlights": []
+    },
+    {
+      "verse": 81,
+      "text": "The first way, because they have despised the law of the Most High.",
+      "highlights": []
+    },
+    {
+      "verse": 82,
+      "text": "The second way, because they can’t now make a good repentance that they may live.",
+      "highlights": []
+    },
+    {
+      "verse": 83,
+      "text": "The third way, they will see the reward laid up for those who have believed the covenants of the Most High.",
+      "highlights": []
+    },
+    {
+      "verse": 84,
+      "text": "The fourth way, they will consider the torment laid up for themselves in the last days.",
+      "highlights": []
+    },
+    {
+      "verse": 85,
+      "text": "The fifth way, they will see the dwelling places of the others guarded by angels, with great quietness.",
+      "highlights": [
+        {
+          "phrase": "guarded by angels, with great quietness",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 86,
+      "text": "The sixth way, they will see how immediately some of them will pass into torment.",
+      "highlights": []
+    },
+    {
+      "verse": 87,
+      "text": "The seventh way, which is more grievous than all the aforesaid ways, because they will pine away in confusion and be consumed with shame, and will be withered up by fears, seeing the glory of the Most High before whom they have sinned while living, and before whom they will be judged in the last times.",
+      "highlights": []
+    },
+    {
+      "verse": 88,
+      "text": "“Now this is the order of those who have kept the ways of the Most High, when they will be separated from their mortal body.",
+      "highlights": []
+    },
+    {
+      "verse": 89,
+      "text": "In the time that they lived in it, they painfully served the Most High, and were in jeopardy every hour, that they might keep the law of the lawgiver perfectly.",
+      "highlights": []
+    },
+    {
+      "verse": 90,
+      "text": "Therefore this is the teaching concerning them:",
+      "highlights": []
+    },
+    {
+      "verse": 91,
+      "text": "First of all they will see with great joy the glory of him who takes them up, for they will have rest in seven orders.",
+      "highlights": []
+    },
+    {
+      "verse": 92,
+      "text": "The first order, because they have labored with great effort to overcome the evil thought which was fashioned together with them, that it might not lead them astray from life into death.",
+      "highlights": []
+    },
+    {
+      "verse": 93,
+      "text": "The second order, because they see the perplexity in which the souls of the ungodly wander, and the punishment that awaits them.",
+      "highlights": []
+    },
+    {
+      "verse": 94,
+      "text": "The third order, they see the testimony which he who fashioned them gives concerning them, that while they lived they kept the law which was given them in trust.",
+      "highlights": []
+    },
+    {
+      "verse": 95,
+      "text": "The fourth order, they understand the rest which, being gathered in their chambers, they now enjoy with great quietness, guarded by angels, and the glory that awaits them in the last days.",
+      "highlights": []
+    },
+    {
+      "verse": 96,
+      "text": "The fifth order, they rejoice that they have now escaped from that which is corruptible, and that they will inherit that which is to come, while they see in addition the difficulty and the pain from which they have been delivered, and the spacious liberty which they will receive with joy and immortality.",
+      "highlights": []
+    },
+    {
+      "verse": 97,
+      "text": "The sixth order, when it is shown to them how their face will shine like the sun, and how they will be made like the light of the stars, being incorruptible from then on.",
+      "highlights": []
+    },
+    {
+      "verse": 98,
+      "text": "The seventh order, which is greater than all the previously mentioned orders, because they will rejoice with confidence, and because they will be bold without confusion, and will be glad without fear, for they hurry to see the face of him whom in their lifetime they served, and from whom they will receive their reward in glory.",
+      "highlights": []
+    },
+    {
+      "verse": 99,
+      "text": "This is the order of the souls of the just, as from henceforth is announced to them. Previously mentioned are the ways of torture which those who would not give heed will suffer from after this.”",
+      "highlights": []
+    },
+    {
+      "verse": 100,
+      "text": "I answered, “Will time therefore be given to the souls after they are separated from the bodies, that they may see what you have described to me?”",
+      "highlights": []
+    },
+    {
+      "verse": 101,
+      "text": "He said, “Their freedom will be for seven days, that for seven days they may see the things you have been told, and afterwards they will be gathered together in their habitations.”",
+      "highlights": []
+    },
+    {
+      "verse": 102,
+      "text": "I answered, “If I have found favor in your sight, show further to me your servant whether in the day of judgment the just will be able to intercede for the ungodly or to entreat the Most High for them,",
+      "highlights": []
+    },
+    {
+      "verse": 103,
+      "text": "whether fathers for children, or children for parents, or kindred for kindred, or kinsfolk for their next of kin, or friends for those who are most dear.”",
+      "highlights": []
+    },
+    {
+      "verse": 104,
+      "text": "He answered me, “Since you have found favor in my sight, I will show you this also. The day of judgment is a day of decision, and displays to all the seal of truth. Even as now a father doesn’t send his son, or a son his father, or a master his slave, or a friend him that is most dear, that in his place he may understand, or sleep, or eat, or be healed,",
+      "highlights": []
+    },
+    {
+      "verse": 105,
+      "text": "so no one will ever pray for another in that day, neither will one lay a burden on another, for then everyone will each bear his own righteousness or unrighteousness.”",
+      "highlights": []
+    },
+    {
+      "verse": 106,
+      "text": "I answered, “How do we now find that first Abraham prayed for the people of Sodom, and Moses for the ancestors who sinned in the wilderness,",
+      "highlights": []
+    },
+    {
+      "verse": 107,
+      "text": "and Joshua after him for Israel in the days of Achan,",
+      "highlights": []
+    },
+    {
+      "verse": 108,
+      "text": "and Samuel in the days of Saul, and David for the plague, and Solomon for those who would worship in the sanctuary,",
+      "highlights": [
+        {
+          "phrase": "in the sanctuary",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 109,
+      "text": "and Elijah for those that received rain, and for the dead, that he might live,",
+      "highlights": []
+    },
+    {
+      "verse": 110,
+      "text": "and Hezekiah for the people in the days of Sennacherib, and many others prayed for many?",
+      "highlights": []
+    },
+    {
+      "verse": 111,
+      "text": "If therefore now, when corruption has grown and unrighteousness increased, the righteous have prayed for the ungodly, why will it not be so then also?”",
+      "highlights": []
+    },
+    {
+      "verse": 112,
+      "text": "He answered me, “This present world is not the end. The full glory doesn’t remain in it. Therefore those who were able prayed for the weak.",
+      "highlights": []
+    },
+    {
+      "verse": 113,
+      "text": "But the day of judgment will be the end of this age, and the beginning of the immortality to come, in which corruption has passed away,",
+      "highlights": []
+    },
+    {
+      "verse": 114,
+      "text": "intemperance is at an end, infidelity is cut off, but righteousness has grown, and truth has sprung up.",
+      "highlights": []
+    },
+    {
+      "verse": 115,
+      "text": "Then no one will be able to have mercy on him who is condemned in judgment, nor to harm someone who is victorious.”",
+      "highlights": []
+    },
+    {
+      "verse": 116,
+      "text": "I answered then, “This is my first and last saying, that it would have been better if the earth had not produced Adam, or else, when it had produced him, to have restrained him from sinning.",
+      "highlights": []
+    },
+    {
+      "verse": 117,
+      "text": "For what profit is it for all who are in this present time to live in heaviness, and after death to look for punishment?",
+      "highlights": []
+    },
+    {
+      "verse": 118,
+      "text": "O Adam, what have you done? For though it was you who sinned, the evil hasn’t fallen on you alone, but on all of us who come from you.",
+      "highlights": []
+    },
+    {
+      "verse": 119,
+      "text": "For what profit is it to us, if an immortal time is promised to us, but we have done deeds that bring death?",
+      "highlights": []
+    },
+    {
+      "verse": 120,
+      "text": "And that there is promised us an everlasting hope, but we have most miserably failed?",
+      "highlights": []
+    },
+    {
+      "verse": 121,
+      "text": "And that there are reserved habitations of health and safety, but we have lived wickedly?",
+      "highlights": []
+    },
+    {
+      "verse": 122,
+      "text": "And that the glory of the Most High will defend those who have led a pure life, but we have walked in the most wicked ways of all?",
+      "highlights": []
+    },
+    {
+      "verse": 123,
+      "text": "And that a paradise will be revealed, whose fruit endures without decay, in which is abundance and healing, but we won’t enter into it,",
+      "highlights": []
+    },
+    {
+      "verse": 124,
+      "text": "for we have lived in perverse ways?",
+      "highlights": []
+    },
+    {
+      "verse": 125,
+      "text": "And that the faces of those who have practiced self-control will shine more than the stars, but our faces will be blacker than darkness?",
+      "highlights": []
+    },
+    {
+      "verse": 126,
+      "text": "For while we lived and committed iniquity, we didn’t consider what we would have to suffer after death.”",
+      "highlights": []
+    },
+    {
+      "verse": 127,
+      "text": "Then he answered, “This is the significance of the battle which humans born on the earth will fight:",
+      "highlights": []
+    },
+    {
+      "verse": 128,
+      "text": "if they are overcome, they will suffer as you have said, but if they get the victory, they will receive the thing that I say.",
+      "highlights": []
+    },
+    {
+      "verse": 129,
+      "text": "For this is the way that Moses spoke to the people while he lived, saying, ‘Choose life, that you may live!’",
+      "highlights": []
+    },
+    {
+      "verse": 130,
+      "text": "Nevertheless they didn’t believe him or the prophets after him, not even me, who have spoken to them.",
+      "highlights": []
+    },
+    {
+      "verse": 131,
+      "text": "Therefore there won’t be such heaviness in their destruction, as there will be joy over those who are assured of salvation.”",
+      "highlights": []
+    },
+    {
+      "verse": 132,
+      "text": "Then I answered, “I know, Lord, that the Most High is now called merciful, in that he has mercy upon those who have not yet come into the world;",
+      "highlights": []
+    },
+    {
+      "verse": 133,
+      "text": "and compassionate, in that he has compassion upon those who turn to his law;",
+      "highlights": []
+    },
+    {
+      "verse": 134,
+      "text": "and patient, in that he is patient with those who have sinned, since they are his creatures;",
+      "highlights": []
+    },
+    {
+      "verse": 135,
+      "text": "and bountiful, in that he is ready to give rather than to take away;",
+      "highlights": []
+    },
+    {
+      "verse": 136,
+      "text": "and very merciful, in that he multiplies more and more mercies to those who are present, and who are past, and also to those who are to come—",
+      "highlights": []
+    },
+    {
+      "verse": 137,
+      "text": "for if he wasn’t merciful, the world wouldn’t continue with those who dwell in it—",
+      "highlights": []
+    },
+    {
+      "verse": 138,
+      "text": "and one who forgives, for if he didn’t forgive out of his goodness, that those who have committed iniquities might be relieved of them, not even one ten thousandth part of mankind would remain living;",
+      "highlights": []
+    },
+    {
+      "verse": 139,
+      "text": "and a judge, for if he didn’t pardon those who were created by his word, and blot out the multitude of sins,",
+      "highlights": []
+    },
+    {
+      "verse": 140,
+      "text": "there would perhaps be very few left of an innumerable multitude.”",
+      "highlights": []
+    }
+  ]
+}

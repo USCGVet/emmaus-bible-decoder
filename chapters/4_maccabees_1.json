@@ -1,0 +1,221 @@
+{
+  "book": "4 Maccabees",
+  "chapter": 1,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · WISDOM",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 1",
+  "chapter_summary": "4 Maccabees 1 (35 verses) traces personified Wisdom, divine Word, and revelation; final courtroom judgment, Kingdom vindication, and the nations; cosmic order, creation patterns, and appointed times. Opening with “As I am going to demonstrate…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 3:25; Hebrews 11:35; Hebrews 12:1–4; 1 Corinthians 9:24–27.",
+  "lxx_structural_note": "Hellenistic Jewish philosophical discourse on devout reason mastering the passions, climaxing in the martyrdom of Eleazar and the seven brothers. Uses the rare Greek propitiation term hilastērion for voluntary atoning blood (4 Macc 17:22 → Rom 3:25).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "As I am going to demonstrate a most philosophical proposition, namely, that religious reasoning is absolute master of the passions, I would willingly advise you to give the utmost heed to philosophy.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For reason is necessary to every one as a step to science: and more especially does it embrace the praise of prudence, the highest virtue.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "If, then, reasoning appears to hold the mastery over the passions which stand in the way of temperance, such as gluttony and lust,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "it surely also and manifestly has the rule over the affections which are contrary to justice, such as malice; and of those which are hindrances to manliness, as wrath, and pain, and fear.",
+      "highlights": [
+        {
+          "phrase": "manliness, as wrath, and pain, and",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "How, then, is it, perhaps some may say, that reasoning, if it rule the affections, is not also master of forgetfulness and ignorance? They attempt a ridiculous argument.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For reasoning does not rule over its own affections, but over such as are contrary to justice, and manliness, and temperance, and prudence; and yet over these, so as to withstand, without destroying them.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "I might prove to you, from many other considerations, that religious reasoning is sole master of the passions;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "but I shall prove it with the greatest force from the fortitude of Eleazar, and seven brethren, and their mother, who suffered death in defence of virtue.",
+      "highlights": [
+        {
+          "phrase": "Eleazar, and seven brethren, and their",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "For all these, contemning pains even unto death, by this contempt, demonstrated that reasoning has command over the passions.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For their virtues, then, it is right that I should commend those men who died with their mother at this time in behalf of rectitude; and for their honours, I may count them happy.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For they, winning admiration not only from men in general, but even from their persecutors, for their manliness and endurance, became the means of the destruction of the tyranny against their nation, having conquered the tyrant by their endurance, so that by them their country was purified.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "But we may now at once enter upon the question, having commenced, as is our wont, with laying down the doctrine, and so proceed to the account of these persons, giving glory to the all wise God.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The question, therefore, is, whether reasoning be absolute master of the passions.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Let us determine, then, What is reasoning? and what passion? and how many forms of the passions? and whether reasoning bears sway over all of these?",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Reasoning is, then, intellect accompanied by a life of rectitude, putting foremost the consideration of wisdom.",
+      "highlights": [
+        {
+          "phrase": "consideration of wisdom",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "And wisdom is a knowledge of divine and human things, and of their causes.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And this is contained in the education of the law; by means of which we learn divine things reverently, and human things profitably.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the forms of wisdom are prudence, and justice, and manliness, and temperance.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "The leading one of these is prudence; by whose means, indeed, it is that reasoning bears rule over the passions.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Of the passions, pleasure and pain are the two most comprehensive; and they also by nature refer to the soul.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And there are many attendant affections surrounding pleasure and pain.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Before pleasure is lust; and after pleasure, joy.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And before pain is fear; and after pain, sorrow.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Wrath is an affection, common to pleasure and to pain, if any one will pay attention when it comes upon him.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And there exists in pleasure a malicious disposition, which is the most multiform of all the affections.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "In the soul it is arrogance, and love of money, and vaingloriousness, and contention, and faithlessness, and the evil eye.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "In the body it is greediness and gormandizing, and solitary gluttony.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "As pleasure and pain are, therefore, two growths of the body and the soul, so there are many offshoots of these passions.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And reasoning, the universal husbandman, purging, and pruning these severally, and binding round, and watering, and transplanting, in every way improves the materials of the morals and affections.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "For reasoning is the leader of the virtues, but it is the sole ruler of the passions. Observe then first, through the very things which stand in the way of temperance, that reasoning is absolute ruler of the passions.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Now temperance consists of a command over the lusts.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "But of the lusts, some belong to the soul, others to the body: and over each of these classes the reasoning appears to bear sway.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "For whence is it, otherwise, that when urged on to forbidden meats, we reject the gratification which would ensue from them? Is it not because reasoning is able to command the appetites? I believe so.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Hence it is, then, that when lusting after water-animals and birds, and fourfooted beasts, and all kinds of food which are forbidden us by the law, we withhold ourselves through the mastery of reasoning.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "For the affections of our appetites are resisted by the temperate understanding, and bent back again, and all the impulses of the body are reined in by reasoning.",
+      "highlights": []
+    }
+  ]
+}

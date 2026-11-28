@@ -1,0 +1,125 @@
+{
+  "book": "Sirach",
+  "chapter": 12,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 12",
+  "chapter_summary": "Sirach 12 (18 verses) traces final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “When thou wilt do good, know…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "When thou wilt do good, know to whom thou doest it; so shalt thou be thanked for thy benefits.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Do good to the godly man, and thou shalt find a recompence; and if not from him, yet from the most High.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "There can no good come to him that is always occupied in evil, nor to him that giveth no alms.",
+      "highlights": [
+        {
+          "phrase": "giveth no alms",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Give to the godly man, and help not a sinner.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Do well unto him that is lowly, but give not to the ungodly: hold back thy bread, and give it not unto him, lest he overmaster thee thereby: for [else] thou shalt receive twice as much evil for all the good thou shalt have done unto him.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For the most High hateth sinners, and will repay vengeance unto the ungodly, and keepeth them against the mighty day of their punishment.",
+      "highlights": [
+        {
+          "phrase": "will repay vengeance unto the ungodly",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Give unto the good, and help not the sinner.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "A friend cannot be known in prosperity: and an enemy cannot be hidden in adversity.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "In the prosperity of a man enemies will be grieved: but in his adversity even a friend will depart.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Never trust thine enemy: for like as iron rusteth, so is his wickedness.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Though he humble himself, and go crouching, yet take good heed and beware of him, and thou shalt be unto him as if thou hadst wiped a looking-glass, and thou shalt know that his rust hath not been altogether wiped away.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Set him not by thee, lest, when he hath overthrown thee, he stand up in thy place; neither let him sit at thy right hand, lest he seek to take thy seat, and thou at the last remember my words, and be pricked therewith.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Who will pity a charmer that is bitten with a serpent, or any such as come nigh wild beasts?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "So one that goeth to a sinner, and is defiled with him in his sins, who will pity?",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For a while he will abide with thee, but if thou begin to fall, he will not tarry.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "An enemy speaketh sweetly with his lips, but in his heart he imagineth how to throw thee into a pit: he will weep with his eyes, but if he find opportunity, he will not be satisfied with blood.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "If adversity come upon thee, thou shalt find him there first; and though he pretend to help thee, yet shall he undermine thee.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "He will shake his head, and clap his hands, and whisper much, and change his countenance.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "book": "Tobit",
+  "chapter": 9,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 9",
+  "chapter_summary": "Tobit 9 (6 verses) traces Watchers, cosmic rebellion, and angelic mediation; intertestamental narrative and covenant witness. Opening with “Then Tobias called Raphael, and said…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Matthew 7:12; Revelation 8:2; Revelation 21:18–21.",
+  "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then Tobias called Raphael, and said unto him,",
+      "highlights": [
+        {
+          "phrase": "Tobias called Raphael, and said unto",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Brother Azarias, take with thee a servant, and two camels, and go to Rages of Media to Gabael, and bring me the money, and bring him to the wedding.",
+      "highlights": [
+        {
+          "phrase": "Brother Azarias, take with thee a",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For Raguel hath sworn that I shall not depart.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But my father counteth the days; and if I tarry long, he will be very sorry.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "So Raphael went out, and lodged with Gabael, and gave him the handwriting: who brought forth bags which were sealed up, and gave them to him.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And early in the morning they went forth both together, and came to the wedding: and Tobias blessed his wife.",
+      "highlights": []
+    }
+  ]
+}

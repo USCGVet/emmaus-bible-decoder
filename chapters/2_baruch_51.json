@@ -1,0 +1,148 @@
+{
+  "book": "2 Baruch",
+  "chapter": 51,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 51",
+  "chapter_summary": "Stage 2 of the resurrection answer: after judgment, **“the glory of those who are justified… shall be glorified in changes”**, shining **“like unto the angels, and equal to the stars”** to inherit **“the world which does not die”** (**vv. 1, 3, 10 → 1 Cor 15:41, 51–53; Luke 20:36; Dan 12:3**)!",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "\"And it will come to pass, when that appointed day has gone by, that then shall the aspect of those who are condemned be afterwards changed, and the glory of those who are justified.",
+      "highlights": [
+        {
+          "phrase": "when that appointed day has gone",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "For the aspect of those who now act wickedly shall become worse than is that of such as suffer torment.",
+      "highlights": [
+        {
+          "phrase": "as suffer torment",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Also (as for) the glory of those who have now been justified in My law, who have had understanding in their life, and who have planted in their heart the root of wisdom, then their splendour shall be glorified in changes, and the form of their face will be turned into the light of their beauty, that they may be able to acquire and receive the world which does not die, which is then promised to them.",
+      "highlights": [
+        {
+          "phrase": "splendour shall be glorified in changes",
+          "type": "typology_clock",
+          "preview": "Glorified transformation to inherit an undying world → 1 Corinthians 15:51–53 & Philippians 3:21!",
+          "hebrew": "יַזְהִירוּ כְּזֹהַר הָרָקִיעַ (yazhiru ke-zohar ha-raqia — “shine like the brightness of the firmament”, Dan 12:3)",
+          "lxx_greek": "πάντες δὲ ἀλλαγησόμεθα (pantes de allagēsometha — “we shall all be changed”, 1 Cor 15:51)",
+          "nt_key": "1 Corinthians 15:51–54; Philippians 3:21; 2 Corinthians 3:18; Daniel 12:3",
+          "note": "Directly parallels Paul's 'we shall all be changed… this mortal must put on immortality' (1 Cor 15:51–53) and 'fashion it like unto his glorious body' (Phil 3:21).",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "For over this above all will those who come then lament, that they rejected My law, and stopped their ears that they might not hear wisdom or receive understanding.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "When therefore they see those, over whom they are now exalted, (but) who shall then be exalted and glorified more than they, they shall respectively be transformed, the latter into the splendour of angels, and the former will mainly waste away in wonder at the visions and in the beholding of the forms.",
+      "highlights": [
+        {
+          "phrase": "splendour of angels, and the former",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "For they will first behold and afterwards depart to be tormented.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "But those who have been saved by their works, and to whom the law has been now a hope, and understanding an expectation, and wisdom a confidence, will wonders appear in their time.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For they will behold the world which is now invisible to them, and they will behold the time which is now hidden from them:",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And again time will not age them.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For in the heights of that world shall they dwell, and they shall be made like unto the angels, and be made equal to the stars, and they shall be changed into every form they desire, from beauty into loveliness, and from light into the splendour of glory.",
+      "highlights": [
+        {
+          "phrase": "made like unto the angels, and be made equal to the stars",
+          "type": "lxx_bridge",
+          "preview": "ἰσάγγελοι ('equal to the angels') → Exact parallel to Jesus' answer to the Sadducees in Luke 20:36 & Paul's star-glory in 1 Cor 15:41!",
+          "hebrew": "כַּכּוֹכָבִים לְעוֹלָם וָעֶד (ka-kokhavim le-olam va-ed — “like the stars forever and ever”, Dan 12:3)",
+          "lxx_greek": "ἰσάγγελοι γάρ εἰσιν (isangeloi gar eisin — “for they are equal unto the angels”, Luke 20:36)",
+          "nt_key": "Luke 20:36; 1 Corinthians 15:41; Matthew 13:43; Daniel 12:3",
+          "note": "Unites Daniel 12:3 ('shine as the stars'), Jesus' reply to the Sadducees (Luke 20:36, 'equal unto the angels'), and Matthew 13:43 ('shine forth as the sun in the kingdom of their Father')!",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "For there shall be spread before them the extents of Paradise, and there shall be shown to them the beauty of the majesty of the living creatures which are beneath the throne, and all the armies of the angels, who [are now held fast by My word, lest they should appear, and] are held fast by a command, that they may stand in their places till their advent comes.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Moreover, there shall then be excellency in the righteous surpassing that in the angels.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For the first will receive the last, those whom they were expecting, and the last those of whom they used to hear that they had passed away.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For they have been delivered from this world of tribulation, and laid down the burthen of anguish.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For what then have men lost their life, and for what have those who were on the earth exchanged their soul?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For then they chose (not) for themselves that time, which, beyond the reach of anguish, could not pass away, and they chose for themselves that time, whose issues are full of lamentations and evils, and they denied the world which ages not those who come to it, and they rejected the time of the glory, so that they shall not come to the honour of which I told thee before.\"",
+      "highlights": []
+    }
+  ]
+}

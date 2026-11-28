@@ -1,0 +1,55 @@
+{
+  "book": "2 Baruch",
+  "chapter": 81,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 81",
+  "chapter_summary": "2 Baruch 81 (4 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; resisting idolatry and faithful endurance under trial. Opening with “But regarding consolation, hear ye the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "But regarding consolation, hear ye the word.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For I was mourning regarding Zion, and I prayed for mercy from the Most High, and I said:",
+      "highlights": [
+        {
+          "phrase": "mourning regarding Zion, and I prayed",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "\"How long will these things endure for us? And will these evils come upon us always?\"",
+      "highlights": [
+        {
+          "phrase": "these things endure for us? And",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the Mighty One did according to the multitude of His mercies, and the Most High according to the greatness of His compassion, and He revealed unto me the word, that I might receive consolation, and He showed me visions that I should not again endure anguish, and He made known to me the mystery of the times, and the advent of the hours He showed me.",
+      "highlights": []
+    }
+  ]
+}

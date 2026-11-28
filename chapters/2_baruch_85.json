@@ -1,0 +1,132 @@
+{
+  "book": "2 Baruch",
+  "chapter": 85,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 85",
+  "chapter_summary": "2 Baruch 85 (15 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “Know ye, moreover, that in former…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Know ye, moreover, that in former times and in the generations of old our fathers had helpers, Righteous men and holy prophets.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Nay more, we were in our own land and they helped us when we sinned, And they prayed for us with Him who made us, because they trusted in their works, and the Mighty One heard their prayer and was gracious us.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "But now the righteous have been gathered and the prophets have fallen asleep, and we also have gone forth from the land, and Zion has been taken from us, and we have nothing now save the Mighty One and His law.",
+      "highlights": [
+        {
+          "phrase": "land, and Zion has been taken",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "If therefore we direct and dispose our hearts, we shall receive everything that we lost, and much better things than we lost (yea, better) by many times.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For what we have lost was subject to corruption, and what we shall receive shall not be corruptible. [",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Moreover, also, I have written thus to our brethren to Babylon, that to them also I may attest these very things.]",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And let all those things aforesaid be always before your eyes, because we are still in the spirit and the power of our liberty.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Again, moreover, the Most High also is long-suffering towards us here, and He hath shown to us that which is to be, and hath not concealed from us what will befall in the end.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Before therefore judgement exact its own, and truth that which is its due, let us prepare our soul that we may enter into possessin of, and not be taken possession of, and that we may hope and not be put to shame, and that we may rest with our fathers, and not be tormented with our enemies.",
+      "highlights": [
+        {
+          "phrase": "own, and truth that which is",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "For the youth of the world is past, and the strength of the creation already exhausted, and the advent of the times is very short, yea, they have passed by; and the pitcher is near to the cistern, and the ship to the port, and the course of the journey to the city, and life to consummation.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And again prepare your souls, so that when ye sail and ascend from the ship ye may have rest and not be condemned when ye depart.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For lo! when the Most High will bring to pass all these things, there will not there be again an opportunity for returning, nor a limit to the times, or adjurmement to the hours, nor a change of ways, nor place for prayer, nor sending of petitions, nor receiving of knowledge, nor giving of love, nor place of repentance, nor supplication for offences, nor intercession of the fathers, nor prayer of the prophets, nor help of the righteous.",
+      "highlights": [
+        {
+          "phrase": "place of repentance, nor supplication for",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "There there is the sentence of corruption, the way of fire, and the path which bringeth to Gehenna.",
+      "highlights": [
+        {
+          "phrase": "way of fire, and the path",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "On this account there is one law by one, one age and an end for all who are in it.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Then He will preserve those whom He finds he may be gracious, and at the same time destroy those who are polluted with sins.]",
+      "highlights": []
+    }
+  ]
+}

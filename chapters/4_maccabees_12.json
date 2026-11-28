@@ -1,0 +1,146 @@
+{
+  "book": "4 Maccabees",
+  "chapter": 12,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · WISDOM",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 12",
+  "chapter_summary": "4 Maccabees 12 (20 verses) traces Watchers, cosmic rebellion, and angelic mediation; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “When he, too, had undergone blessed…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 3:25; Hebrews 11:35; Hebrews 12:1–4; 1 Corinthians 9:24–27.",
+  "lxx_structural_note": "Hellenistic Jewish philosophical discourse on devout reason mastering the passions, climaxing in the martyrdom of Eleazar and the seven brothers. Uses the rare Greek propitiation term hilastērion for voluntary atoning blood (4 Macc 17:22 → Rom 3:25).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "When he, too, had undergone blessed martyrdom, and died in the caldron into which he had been thrown, the seventh, the youngest of all, came forward:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "whom the tyrant pitying, though he had been dreadfully reproached by his brethren,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "seeing him already encompassed with chains, had him brought nearer, and endeavoured to counsel him, saying,",
+      "highlights": [
+        {
+          "phrase": "encompassed with chains, had him brought",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Thou seest the end of the madness of thy brethren: for they have died in torture through disobedience; and you, if disobedient, having been miserably tormented, will yourself perish prematurely.",
+      "highlights": [
+        {
+          "phrase": "died in torture through disobedience; and",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "But if you obey, you shall be my friend, and have a charge over the affairs of the kingdom.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And having thus exhorted him, he sent for the mother of the boy; that, by condoling with her for the loss of so many sons, he might incline her, through the hope of safety, to render the survivor obedient.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he, after his mother had urged him on in the Hebrew tongue, (as we shall soon relate) says,",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Release me, that I may speak to the king and all his friends.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And they, rejoicing exceedingly at the promise of the youth, quickly let him go.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And he, running up to the pans, said,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Impious tyrant, and most blasphemous man, wert thou not ashamed, having received prosperity and a kingdom from God, to slay His servants, and to rack the doers of godliness?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Wherefore the divine vengeance is reserving thee for eternal fire and torments, which shall cling to thee for all time.",
+      "highlights": [
+        {
+          "phrase": "the divine vengeance is reserving thee",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Wert thou not ashamed, man as thou art, yet most savage, to cut out the tongues of men of like feeling and origin, and having thus abused to torture them?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But they, bravely dying, fulfilled their religion towards God.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "But thou shalt groan according to thy deserts for having slain without cause the champions of virtue.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Wherefore, he continued, I myself, being about to die,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "will not forsake the testimony of my brethren.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And I call upon the God of my fathers to be merciful to my race.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "But thee, both living and dead, he will punish.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Thus having prayed, he hurled himself into the pans; and so expired.",
+      "highlights": []
+    }
+  ]
+}

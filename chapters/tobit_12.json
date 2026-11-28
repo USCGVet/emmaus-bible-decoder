@@ -1,0 +1,156 @@
+{
+  "book": "Tobit",
+  "chapter": 12,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 12",
+  "chapter_summary": "The angel Raphael reveals his identity as **“one of the seven holy angels, which present the prayers of the saints, and which go in and out before the glory of the Holy One”**—the exact pre-Christian parallel to **Revelation 8:2–4**!",
+  "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then Tobit called his son Tobias, and said unto him, My son, see that the man have his wages, which went with thee, and thou must give him more.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Tobias said unto him, O father, it is no harm to me to give him half of those things which I have brought:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "for he hath brought me again to thee in safety, and made whole my wife, and brought me the money, and likewise healed thee.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Then the old man said, It is due unto him.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "So he called the angel, and he said unto him, Take half of all that ye have brought, and go away in safety.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Then he took them both apart, and said unto them, Bless God, praise him, and magnify him, and praise him for the things which he hath done unto you in the sight of all that live. It is good to praise God, and exalt his name, and honourably to shew forth the works of God; therefore be not slack to praise him.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "It is good to keep close the secret of a king, but it is honourable to reveal the works of God. Do that which is good, and no evil shall touch you.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Prayer is good with fasting and alms and righteousness. A little with righteousness is better than much with unrighteousness. It is better to give alms than to lay up gold:",
+      "highlights": [
+        {
+          "phrase": "alms and righteousness. A little with",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "for alms doth deliver from death, and shall purge away all sin. Those that exercise alms and righteousness shall be filled with life:",
+      "highlights": [
+        {
+          "phrase": "for alms doth deliver from",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "but they that sin are enemies to their own life.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Surely I will keep close nothing from you. For I said, It was good to keep close the secret of a king, but that it was honourable to reveal the works of God.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Now therefore, when thou didst pray, and Sara thy daughter in law, I did bring the remembrance of your prayers before the Holy One: and when thou didst bury the dead, I was with thee likewise.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And when thou didst not delay to rise up, and leave thy dinner, to go and cover the dead, thy good deed was not hid from me: but I was with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And now God hath sent me to heal thee and Sara thy daughter in law.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "I am Raphael, one of the seven holy angels, which present the prayers of the saints, and which go in and out before the glory of the Holy One.",
+      "highlights": [
+        {
+          "phrase": "one of the seven holy angels, which present the prayers of the saints",
+          "type": "second_temple",
+          "preview": "εἷς ἐκ τῶν ἑπτὰ ἁγίων ἀγγέλων → Direct Second Temple background to Revelation 8:2–4 & Luke 1:19!",
+          "hebrew": "שִׁבְעַת מַלְאֲכֵי הַפָּנִים (shivat mal’akhei ha-panim — “seven angels of the Presence”)",
+          "lxx_greek": "εἷς ἐκ τῶν ἑπτὰ ἁγίων ἀγγέλων, οἳ προσαναφέρουσιν τὰς προσευχὰς τῶν ἁγίων (heis ek tōn hepta hagiōn angelōn — “one of the seven holy angels who present the prayers of the saints”)",
+          "nt_key": "Revelation 8:2–4; Revelation 5:8; Luke 1:19; Acts 10:4",
+          "note": "Notice the exact combination of motifs echoed verbatim in Revelation 8:2–4: (1) 'the seven angels which stood before God' (Rev 8:2), and (2) an angel presenting 'the prayers of the saints' (αἱ προσευχαὶ τῶν ἁγίων, Rev 8:3–4)! Compare also Gabriel introducing himself in Luke 1:19 ('I am Gabriel, that stand in the presence of God').",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "Then they were both troubled, and fell upon their faces: for they feared.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But he said unto them, Fear not, for it shall go well with you; praise God therefore.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For not of any favour of mine, but by the will of our God I came; wherefore praise him for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "All these days I did appear unto you; but I did neither eat nor drink, but ye did see a vision.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Now therefore give God thanks: for I go up to him that sent me; but write all things which are done in a book.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And when they arose, they saw him no more.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Then they confessed the great and wonderful works of God, and how the angel of the Lord had appeared unto them.",
+      "highlights": []
+    }
+  ]
+}

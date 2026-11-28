@@ -1,0 +1,66 @@
+{
+  "book": "Assumption of Moses",
+  "chapter": 5,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · MOSAIC",
+  "translation": "R. H. Charles (1897/1913 · Public Domain)",
+  "manifest_badge": "As Mos 5",
+  "chapter_summary": "Assumption of Moses 5 (4 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations. Opening with “And when the times of chastisement…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:9; Mark 13:24–25; Revelation 6:12–14; Romans 16:20.",
+  "lxx_structural_note": "Also titled the Testament of Moses (1st c. AD), preserving Moses' farewell prophecy to Joshua. Early Church fathers (Clement of Alexandria, Origen) explicitly identify the lost ending of this work as the source behind Jude 9 (Archangel Michael disputing with the devil over the body of Moses).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when the times of chastisement draw nigh and vengeance arises through the kings who share in their guilt and punish them, they themselves also shall be divided as to the truth. Wherefore it hath been said: 'They shall turn aside from righteousness and approach iniquity, and they shall defile with pollutions the house of their worship,' and [because] 'they shall prostitute themselves with strange gods.'",
+      "highlights": [
+        {
+          "phrase": "to the truth. Wherefore it hath",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "For they shall not follow the truth of God, but some shall pollute the altar with the (very) gifts which they offer to the Lord, who are not priests but slaves, sons of slaves.",
+      "highlights": [
+        {
+          "phrase": "pollute the altar with the (very",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And many in those times shall have respect unto desirable persons and receive gifts, and pervert judgment [on receiving presents].",
+      "highlights": [
+        {
+          "phrase": "and pervert judgment [on receiving presents",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And on this account the colony and the borders of their habitation shall be filled with lawless deeds and iniquities: those who wickedly depart from the Lord shall be judges: they shall be ready to judge for money as each may wish.",
+      "highlights": []
+    }
+  ]
+}

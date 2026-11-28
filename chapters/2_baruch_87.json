@@ -1,0 +1,29 @@
+{
+  "book": "2 Baruch",
+  "chapter": 87,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 87",
+  "chapter_summary": "2 Baruch 87 (1 verses) traces intertestamental narrative and covenant witness. Opening with “And it came to pass when…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass when I had ended all the words of this epistle, and had written it sedulously to its close, that I folded it, and sealed it carefully, and bound it to the neck of the eagle, and dismissed and sent it.",
+      "highlights": [
+        {
+          "phrase": "And it came to pass when",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "book": "Judith",
+  "chapter": 16,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 16",
+  "chapter_summary": "Judith 16 (25 verses) traces Watchers, cosmic rebellion, and angelic mediation; Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Then Judith began to sing this…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 1:42; 1 Corinthians 1:27; Revelation 19:1–6.",
+  "lxx_structural_note": "Second Temple narrative celebrating covenant faithfulness, prayer, and deliverance of Jerusalem through a devout widow—echoing Deborah/Jael (Judges 4–5) and furnishing Greek praise vocabulary echoed in Luke 1:42 (Jdt 13:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then Judith began to sing this thanksgiving in all Israel, and all the people sang after her this song of praise.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Judith said, Begin unto my God with timbrels, sing unto my Lord with cymbals: tune unto him a new psalm: exalt him, and call upon his name.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For God breaketh the battles: for among the camps in the midst of the people he hath delivered me out of the hands of them that persecuted me.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Assur came out of the mountains from the north, he came with ten thousands of his army, the multitude whereof stopped the torrents, and their horsemen have covered the hills.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "He bragged that he would burn up my borders, and kill my young men with the sword, and dash the sucking children against the ground, and make mine infants as a prey, and my virgins as a spoil.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But the Almighty Lord hath disappointed them by the hand of a woman.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For the mighty one did not fall by the young men, neither did the sons of the Titans smite him, nor high giants set upon him: but Judith the daughter of Merari weakened him with the beauty of her countenance.",
+      "highlights": [
+        {
+          "phrase": "nor high giants set upon him",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "For she put off the garment of her widowhood for the exaltation of those that were oppressed in Israel, and anointed her face with ointment, and bound her hair in a tire, and took a linen garment to deceive him.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Her sandals ravished his eyes, her beauty took his mind prisoner, and the fauchion passed through his neck.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "The Persians quaked at her boldness, and the Medes were daunted at her hardiness.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Then my afflicted shouted for joy, and my weak ones cried aloud; but they were astonished: these lifted up their voices, but they were overthrown.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "The sons of the damsels have pierced them through, and wounded them as fugitives' children: they perished by the battle of my Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "I will sing unto my God a new song: O Lord, thou art great and glorious, wonderful in strength, and invincible.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Let all creatures serve thee: for thou spakest, and they were made: thou didst send forth thy spirit, and it created them, and there is none that can resist thy voice.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For the mountains shall be moved from their foundations with the waters, the rocks shall melt as wax at thy presence: yet thou art merciful to them that fear thee.",
+      "highlights": [
+        {
+          "phrase": "with the waters, the rocks shall",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "For all sacrifice is too little for a sweet savour unto thee, and all the fat is not sufficient for thy burnt offering: but he that feareth the Lord is great at all times.",
+      "highlights": [
+        {
+          "phrase": "For all sacrifice is too little",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "Woe to the nations that rise up against my kindred! the Lord Almighty will take vengeance of them in the day of judgment, in putting fire and worms in their flesh; and they shall feel them, and weep for ever.",
+      "highlights": [
+        {
+          "phrase": "to the nations that rise up",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "Now as soon as they entered into Jerusalem, they worshipped the Lord; and as soon as the people were purified, they offered their burnt offerings, and their free offerings, and their gifts.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Judith also dedicated all the stuff of Holofernes, which the people had given her, and gave the canopy which she had taken out of his bedchamber, for a gift unto God.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "So the people continued feasting in Jerusalem before the sanctuary for the space of three months, and Judith remained with them.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "After this time every one returned to his own inheritance, and Judith went to Bethulia, and remained in her own possession, and was in her time honourable in all the country.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And many desired her, but none knew her all the days of her life, after that Manasses her husband was dead, and was gathered to his people.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "But she increased more and more in honour, and waxed old in her husband's house, being an hundred and five years old, and made her maid free; so she died in Bethulia: and they buried her in the cave of her husband Manasses.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the house of Israel lamented her seven days: and before she died, she did distribute her goods to all them that were nearest of kindred to Manasses her husband, and to them that were the nearest of her kindred.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And there was none that made the children of Israel any more afraid in the days of Judith, nor a long time after her death.",
+      "highlights": []
+    }
+  ]
+}

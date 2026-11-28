@@ -1,0 +1,237 @@
+{
+  "book": "Sirach",
+  "chapter": 51,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 51",
+  "chapter_summary": "Ben Sira’s closing invitation—**“Put your neck under the yoke… I have had but little labour, and have gotten unto me much rest”**—forms the exact Jewish Wisdom background behind Jesus’ beloved call in **Matthew 11:28–30** (*“Take my yoke upon you… and ye shall find rest unto your souls”*).",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "I will thank thee, O Lord and King, and praise thee, O God my Saviour: I do give praise unto thy name:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "for thou art my defender and helper, and hast preserved my body from destruction, and from the snare of the slanderous tongue, and from the lips that forge lies, and hast been mine helper against mine adversaries:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "and hast delivered me, according to the multitude of thy mercies and greatness of thy name, from the teeth of them that were ready to devour me, and out of the hands of such as sought after my life, and from the manifold afflictions which I had;",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "from the choking of fire on every side, and from the midst of the fire which I kindled not;",
+      "highlights": [
+        {
+          "phrase": "choking of fire on every side",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "from the depth of the belly of hell, from an unclean tongue, and from lying words.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "By an accusation to the king from an unrighteous tongue my soul drew near even unto death, my life was near to the hell beneath.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "They compassed me on every side, and there was no man to help me: I looked for the succour of men, but there was none.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Then thought I upon thy mercy, O Lord, and upon thy acts of old, how thou deliverest such as wait for thee, and savest them out of the hands of the enemies.",
+      "highlights": [
+        {
+          "phrase": "upon thy mercy, O Lord, and",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Then lifted I up my supplication from the earth, and prayed for deliverance from death.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "I called upon the Lord, the Father of my Lord, that he would not leave me in the days of my trouble, and in the time of the proud, when there was no help.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "I will praise thy name continually, and will sing praise with thanksgiving; and so my prayer was heard:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "for thou savedst me from destruction, and deliveredst me from the evil time: therefore will I give thanks, and praise thee, and bless thy name, O Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "When I was yet young, or ever I went abroad, I desired wisdom openly in my prayer.",
+      "highlights": [
+        {
+          "phrase": "I desired wisdom openly in my",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "I prayed for her before the temple, and will seek her out even to the end.",
+      "highlights": [
+        {
+          "phrase": "before the temple, and will seek",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Even from the flower till the grape was ripe hath my heart delighted in her: my foot went the right way, from my youth up sought I after her.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "I bowed down mine ear a little, and received her, and gat much learning.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "I profited therein, [therefore] will I ascribe the glory unto him that giveth me wisdom.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For I purposed to do after her, and earnestly I followed that which is good; so shall I not be confounded.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "My soul hath wrestled with her, and in my doings I was exact: I stretched forth my hands to the heaven above, and bewailed my ignorances of her.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "I directed my soul unto her, and I found her in pureness: I have had my heart joined with her from the beginning, therefore shall I not be forsaken.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "My heart was troubled in seeking her: therefore have I gotten a good possession.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "The Lord hath given me a tongue for my reward, and I will praise him therewith.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Draw near unto me, ye unlearned, and dwell in the house of learning.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Wherefore are ye slow, and what say ye of these things, seeing your souls are very thirsty?",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "I opened my mouth, and said, Buy her for yourselves without money.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Put your neck under the yoke, and let your soul receive instruction: she is hard at hand to find.",
+      "highlights": [
+        {
+          "phrase": "Put your neck under the yoke, and let your soul receive instruction",
+          "type": "lxx_bridge",
+          "preview": "τὸν τράχηλον ὑμῶν ὑπόθετε ὑπὸ ζυγόν → Exact Wisdom-yoke idiom Jesus claims for Himself in Matthew 11:29!",
+          "hebrew": "צַוָּארְכֶם הָבִיאוּ בְעֻלָּהּ (tzavarekhem havi’u be-ullah — “bring your neck under her yoke”)",
+          "lxx_greek": "τὸν τράχηλον ὑμῶν ὑπόθετε ὑπὸ ζυγόν (ton trachēlon hymōn hypothete hypo zygon — “place your neck under the yoke”)",
+          "nt_key": "Matthew 11:28–30; Jeremiah 28:13; Acts 15:10",
+          "note": "In Second Temple Judaism, accepting Wisdom/Torah meant taking on a 'yoke' (ζυγός). In Matthew 11:28–30, Jesus echoes Sirach 51:23–27 point-for-point—inviting the weary to take HIS yoke and find 'rest' (ἀνάπαυσις, v. 27) in His own person rather than burdensome legalism.",
+          "confidence": "locked"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "yoke",
+          "greek": "ζυγόν (zygon)",
+          "tag": "Matt 11:29 Key",
+          "tip": "Same Greek word ζυγός ('yoke') as Matthew 11:29–30 ('Take my yoke upon you… my yoke is easy')."
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "Behold with your eyes, how that I have had but little labour, and have gotten unto me much rest.",
+      "highlights": [
+        {
+          "phrase": "little labour, and have gotten unto me much rest",
+          "type": "second_temple",
+          "preview": "ὀλίγον ἐκοπίασα καὶ εὗρον ἐμαυτῷ πολλὴν ἀνάπαυσιν → Exact Greek pair (κοπιάω + ἀνάπαυσις) echoed in Matt 11:28–29!",
+          "hebrew": "מְעַט עָמַלְתִּי וָאֶמְצָא מְנוּחָה (me’at amalti va-emtza menuchah — “little I labored and found much rest”)",
+          "lxx_greek": "ὀλίγον ἐκοπίασα καὶ εὗρον ἐμαυτῷ πολλὴν ἀνάπαυσιν (oligon ekopiasa kai heuron emautō pollēn anapausin — “I labored little and found for myself much rest”)",
+          "nt_key": "Matthew 11:28–29; Jeremiah 6:16; Hebrews 4:9–11",
+          "note": "Notice the identical Greek vocabulary shared with Matthew 11:28–29: κοπιάω ('labor/weary'), ζυγός ('yoke'), ψυχή ('soul'), and εὑρίσκω ἀνάπαυσιν ('find rest')!",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "text": "Get learning with a great sum of money, and get much gold by her.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Let your soul rejoice in his mercy, and be not ashamed of his praise.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Work your work betimes, and in his time he will give you your reward.",
+      "highlights": []
+    }
+  ]
+}

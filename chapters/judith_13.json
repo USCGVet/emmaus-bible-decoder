@@ -1,0 +1,157 @@
+{
+  "book": "Judith",
+  "chapter": 13,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 13",
+  "chapter_summary": "Judith 13 (20 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Now when the evening was come…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 1:42; 1 Corinthians 1:27; Revelation 19:1–6.",
+  "lxx_structural_note": "Second Temple narrative celebrating covenant faithfulness, prayer, and deliverance of Jerusalem through a devout widow—echoing Deborah/Jael (Judges 4–5) and furnishing Greek praise vocabulary echoed in Luke 1:42 (Jdt 13:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now when the evening was come, his servants made haste to depart, and Bagoas shut his tent without, and dismissed the waiters from the presence of his lord; and they went to their beds: for they were all weary, because the feast had been long.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Judith was left alone in the tent, and Holofernes lying along on his bed: for he was filled with wine.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Now Judith had commanded her maid to stand without her bedchamber, and to wait for her coming forth, as she did daily: for she said she would go forth to her prayers, and she spake to Bagoas according to the same purpose.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "So all went forth, and none was left in the bedchamber, neither little nor great. Then Judith, standing by his bed, said in her heart, O Lord God of all power, look at this present upon the work of mine hands for the exaltation of Jerusalem.",
+      "highlights": [
+        {
+          "phrase": "exaltation of Jerusalem",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "For now is the time to help thine inheritance, and to execute my enterprise to the destruction of the enemies which are risen against us.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Then she came to the pillar of the bed, which was at Holofernes' head, and took down his fauchion from thence,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "and approached to his bed, and took hold of the hair of his head, and said, Strengthen me, O Lord God of Israel, this day.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And she smote twice upon his neck with all her might, and she took away his head from him,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and tumbled his body down from the bed, and pulled down the canopy from the pillars; and anon after she went forth, and gave Holofernes his head to her maid;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "and she put it in her bag of meat: so they twain went together according to their custom [unto prayer]: and when they passed the camp, they compassed the valley, and went up the mountain of Bethulia, and came to the gates thereof.",
+      "highlights": [
+        {
+          "phrase": "custom [unto prayer]: and when they",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Then said Judith afar off to the watchmen at the gate, Open, open now the gate: God, [even] our God, is with us, to shew [his] power yet in Israel, and his strength against the enemy, as he hath even done this day.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Now when the men of her city heard her voice, they made haste to go down to the gate of their city, and they called the elders of the city.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And then they ran all together, both small and great, for it was strange unto them that she was come: so they opened the gate, and received them, and made a fire for a light, and stood round about them.",
+      "highlights": [
+        {
+          "phrase": "made a fire for a light",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Then she said to them with a loud voice, Praise, praise God, praise God, I say, for he hath not taken away his mercy from the house of Israel, but hath destroyed our enemies by mine hands this night.",
+      "highlights": [
+        {
+          "phrase": "away his mercy from the house",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "So she took the head out of the bag, and shewed it, and said unto them, Behold the head of Holofernes, the chief captain of the army of Assur, and behold the canopy, wherein he did lie in his drunkenness; and the Lord hath smitten him by the hand of a woman.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "As the Lord liveth, who hath kept me in my way that I went, my countenance hath deceived him to his destruction, and [yet] hath he not committed sin with me, to defile and shame me.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Then all the people were wonderfully astonished, and bowed themselves, and worshipped God, and said with one accord, Blessed be thou, O our God, which hast this day brought to nought the enemies of thy people.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Then said Ozias unto her, O daughter, blessed art thou of the most high God above all the women upon the earth; and blessed be the Lord God, which hath created the heavens and the earth, which hath directed thee to the cutting off of the head of the chief of our enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "For this thy confidence shall not depart from the heart of men, which remember the power of God for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And God turn these things to thee for a perpetual praise, to visit thee in good things, because thou hast not spared thy life for the affliction of our nation, but hast revenged our ruin, walking a straight way before our God. And all the people said, So be it, so be it.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "book": "1 Enoch",
+  "chapter": 46,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 46",
+  "chapter_summary": "Opens the famous **Parables (Similitudes) of the Son of Man**: Enoch beholds the **Head of Days** accompanied by **“that Son of Man”** who holds all hidden treasures of righteousness and will topple the proud kings of the earth—bridging **Daniel 7:9–14** straight into the Gospels!",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And there I saw One who had a head of days, And His head was white like wool, And with Him was another being whose countenance had the appearance of a man, And his face was full of graciousness, like one of the holy angels.",
+      "highlights": [
+        {
+          "phrase": "One who had a head of days, And His head was white like wool, And with Him was another being whose countenance had the appearance of a man",
+          "type": "second_temple",
+          "preview": "Direct Second Temple reading of Daniel 7:9–13 uniting the Ancient of Days with a personal, heavenly 'Son of Man'!",
+          "hebrew": "עַתִּיק יוֹמִין / כְּבַר אֱנָשׁ (Attiq Yomin / ke-var enash — “Ancient of Days / one like a son of man”, Dan 7:9, 13)",
+          "lxx_greek": "παλαιὸς ἡμερῶν / ὡς υἱὸς ἀνθρώπου (palaios hēmerōn / hōs huios anthrōpou — “Ancient of Days / as a Son of Man”)",
+          "nt_key": "Daniel 7:9–14; Revelation 1:13–14; Matthew 26:64; John 5:27",
+          "note": "In Revelation 1:13–14, John takes an even bolder step than 1 Enoch 46: he merges BOTH figures onto the risen Jesus—calling Him 'one like unto the Son of man' whose 'head and his hairs were white like wool'!",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And I asked the angel who went with me and showed me all the hidden things, concerning that Son of Man, who he was, and whence he was, (and) why he went with the Head of Days?",
+      "highlights": [
+        {
+          "phrase": "concerning that Son of Man, who",
+          "type": "second_temple",
+          "preview": "Second Temple Messianic title bridging Daniel 7:13’s heavenly Son of Man straight to the Gospels.",
+          "hebrew": "בַּר אֱנָשׁ / מָשִׁיחַ (bar enash / Mashiach — “Son of Man / Anointed One”)",
+          "lxx_greek": "υἱὸς ἀνθρώπου / ἐκλεκτός / χριστός (huios anthrōpou / eklektos / christos — “Son of Man / Elect / Christ”)",
+          "nt_key": "Matthew 19:28; Matthew 25:31; John 5:27; Revelation 1:13",
+          "note": "This Second Temple messianic title bridges Daniel 7:13–14 and Isaiah 42:1 directly into First-Century expectation—explaining why Jesus’ self-designation as the enthroned “Son of Man” judging the nations (Matt 25:31; John 5:27) carried unmistakable divine courtroom weight.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And he answered and said unto me: This is the son of Man who hath righteousness, With whom dwelleth righteousness, And who revealeth all the treasures of that which is hidden, Because the Lord of Spirits hath chosen him, And whose lot hath the pre-eminence before the Lord of Spirits in uprightness for ever.",
+      "highlights": [
+        {
+          "phrase": "This is the son of Man who hath righteousness, With whom dwelleth righteousness, And who revealeth all the treasures of that which is hidden",
+          "type": "lxx_bridge",
+          "preview": "Son of Man revealing all hidden treasures of wisdom → Colossians 2:3 ('in whom are hid all the treasures of wisdom and knowledge')!",
+          "hebrew": "בַּר אֱנָשׁ הַצַּדִּיק (bar enash ha-tzaddiq — “the righteous Son of Man”)",
+          "lxx_greek": "υἱὸς ἀνθρώπου… θησαυροὺς τῶν ἀποκρύφων (huios anthrōpou… thēsaurous tōn apokryphōn — “Son of Man revealing hidden treasures”)",
+          "nt_key": "Colossians 2:3; 1 Corinthians 1:30; Acts 3:14; John 5:27",
+          "note": "Compare Colossians 2:3 ('in whom are hid all the treasures of wisdom and knowledge') and 1 Corinthians 1:30 (Christ made unto us righteousness)!",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And he shall put down the kings from their thrones and kingdoms Because they do not extol and praise Him, Nor humbly acknowledge whence the kingdom was bestowed upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And he shall put down the countenance of the strong, And shall fill them with shame. And darkness shall be their dwelling, And worms shall be their bed, And they shall have no hope of rising from their beds, Because they do not extol the name of the Lord of Spirits.",
+      "highlights": [
+        {
+          "phrase": "shame. And darkness shall be their",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And these are they who judge the stars of heaven, And raise their hands against the Most High, And tread upon the earth and dwell upon it. And all their deeds manifest unrighteousness, And their power rests upon their riches, And their faith is in the gods which they have made with their hands, And they deny the name of the Lord of Spirits,",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they persecute the houses of His congregations, And the faithful who hang upon the name of the Lord of Spirits.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "1en_son_of_man_bridge",
+      "kind": "table",
+      "title": "1 Enoch 46–62 (Parables) ⇄ Jesus the “Son of Man”",
+      "subtitle": "How the Similitudes of Enoch sharpen Daniel 7’s Son of Man right before the Gospels",
+      "columns": [
+        "1 Enoch Parables (chs. 46, 48, 62)",
+        "New Testament Echo",
+        "Key Connection"
+      ],
+      "rows": [
+        [
+          "Named before the sun & stars were created (48:3, 6)",
+          "John 17:5 (“glory I had with thee before the world was”)",
+          "Pre-existent heavenly Son of Man"
+        ],
+        [
+          "“Light of the Gentiles” & staff to the righteous (48:4)",
+          "Luke 2:32 (“A light to lighten the Gentiles”, Isa 49:6)",
+          "Merges Dan 7 Son of Man + Isa 49 Servant"
+        ],
+        [
+          "“Son of Man sitting on the throne of His glory” (62:5)",
+          "Matt 19:28; 25:31 (“Son of Man shall sit in the throne of his glory”)",
+          "Exact unique phrase in Matthew’s Gospel!"
+        ],
+        [
+          "“Denied the Lord of Spirits and His Anointed” (48:10)",
+          "1 John 2:22; Jude 1:4 (“denying… our Lord Jesus Christ”)",
+          "Son of Man = Messiah/Anointed One"
+        ]
+      ]
+    }
+  ]
+}

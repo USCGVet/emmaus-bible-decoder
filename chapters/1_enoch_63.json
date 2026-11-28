@@ -1,0 +1,117 @@
+{
+  "book": "1 Enoch",
+  "chapter": 63,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 63",
+  "chapter_summary": "1 Enoch 63 (12 verses) traces messianic Son of Man & Elect One expectation; personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy. Opening with “In those days shall the mighty…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In those days shall the mighty and the kings who possess the earth implore (Him) to grant them a little respite from His angels of punishment to whom they were delivered, that they might fall down and worship before the Lord of Spirits, and confess their sins before Him.",
+      "highlights": [
+        {
+          "phrase": "before the Lord of Spirits, and",
+          "type": "second_temple",
+          "preview": "Second Temple Messianic title bridging Daniel 7:13’s heavenly Son of Man straight to the Gospels.",
+          "hebrew": "בַּר אֱנָשׁ / מָשִׁיחַ (bar enash / Mashiach — “Son of Man / Anointed One”)",
+          "lxx_greek": "υἱὸς ἀνθρώπου / ἐκλεκτός / χριστός (huios anthrōpou / eklektos / christos — “Son of Man / Elect / Christ”)",
+          "nt_key": "Matthew 19:28; Matthew 25:31; John 5:27; Revelation 1:13",
+          "note": "This Second Temple messianic title bridges Daniel 7:13–14 and Isaiah 42:1 directly into First-Century expectation—explaining why Jesus’ self-designation as the enthroned “Son of Man” judging the nations (Matt 25:31; John 5:27) carried unmistakable divine courtroom weight.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And they shall bless and glorify the Lord of Spirits, and say: 'Blessed is the Lord of Spirits and the Lord of kings, And the Lord of the mighty and the Lord of the rich, And the Lord of glory and the Lord of wisdom,",
+      "highlights": [
+        {
+          "phrase": "Lord of wisdom",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And splendid in every secret thing is Thy power from generation to generation, And Thy glory for ever and ever: Deep are all Thy secrets and innumerable, And Thy righteousness is beyond reckoning.",
+      "highlights": [
+        {
+          "phrase": "And Thy righteousness is beyond reckoning",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "We have now learnt that we should glorify And bless the Lord of kings and Him who is king over all kings.'",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And they shall say: 'Would that we had rest to glorify and give thanks And confess our faith before His glory!",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And now we long for a little rest but find it not: We follow hard upon and obtain (it) not: And light has vanished from before us, And darkness is our dwelling-place for ever and ever:",
+      "highlights": [
+        {
+          "phrase": "us, And darkness is our dwelling-place",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "For we have not believed before Him Nor glorified the name of the Lord of Spirits, nor glorified our Lord But our hope was in the sceptre of our kingdom, And in our glory.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And in the day of our suffering and tribulation He saves us not, And we find no respite for confession That our Lord is true in all His works, and in His judgements and His justice, And His judgements have no respect of persons.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And we pass away from before His face on account of our works, And all our sins are reckoned up in righteousness.'",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now they shall say unto themselves: 'Our souls are full of unrighteous gain, but it does not prevent us from descending from the midst thereof into the burden of Sheol.'",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And after that their faces shall be filled with darkness And shame before that Son of Man, And they shall be driven from his presence, And the sword shall abide before his face in their midst.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Thus spake the Lord of Spirits: 'This is the ordinance and judgement with respect to the mighty and the kings and the exalted and those who possess the earth before the Lord of Spirits.'",
+      "highlights": []
+    }
+  ]
+}

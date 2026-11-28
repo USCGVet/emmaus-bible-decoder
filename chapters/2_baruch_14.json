@@ -1,0 +1,152 @@
+{
+  "book": "2 Baruch",
+  "chapter": 14,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 14",
+  "chapter_summary": "2 Baruch 14 (19 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations. Opening with “And I answered and said: 'Lo…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And I answered and said: 'Lo! Thou hast shown me the method of the times, and that which shall be alter these things and Thou hast said unto me, that the retribution, which has been spoken of by Thee, will be of advantage to the nations.",
+      "highlights": [
+        {
+          "phrase": "to the nations",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And now I know that those who have sinned are many, and they have lived in prosperity, and departed from the world, but that few nations will be left in those times, to whom those words shall be said which Thou didst say.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For what advantage is there in this, or what (evil), worse than what we have seen befall us, are we to expect to see?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But again I will speak in Thy presence:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "What have they profited who had knowledge before Thee, and have not walked in vanity as the rest of the nations, and have not said to the dead: \"Give us life,\" but always feared Thee, and have not left Thy ways?",
+      "highlights": [
+        {
+          "phrase": "who had knowledge before Thee, and",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And lo! they have been carried off, nor on their account hast Thou had mercy on Zion.",
+      "highlights": [
+        {
+          "phrase": "mercy on Zion",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And if others did evil, it was due to Zion, that on account of the works of those who wrought good works she should be forgiven, and should not be overwhelmed on account of the works of those who wrought unrighteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But who, O Lord, my Lord, will comprehend Thy judgement, Or who will search out the profoundness of Thy way? or who will think out the gravity of Thy way?",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Or who will be able to think out Thy incomprehensible counsel? or who of those that are born has ever found The beginning or end of Thy wisdom?",
+      "highlights": [
+        {
+          "phrase": "found The beginning or end of",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "For we have all been made like a breath.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For as the breath ascends from the heart, and returning not is extinguished, so it is with the nature of men, who depart not according to their own will, and know not what will befall them in the end.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For the righteous justly hope for the end, and without fear depart from this habitation, because they have with Thee a store of works preserved in treasuries.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "On this account also these without fear leave this world, and trusting with joy they hope to receive the world which Thou hast promised them.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But unto us there is woe, who also are now shamefully entreated, and at that time look forward (only) to evils.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "But Thou knowest accurately what Thou hast made on behalf of Thy servants; for we are not able to understand by means of any good thing that Thou art our Creator.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "But again I will speak in Thy presence, O LORD, my Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "When of old there was no world with its inhabitants, Thou didst devise and speak with a word, and forthwith the works of creation stood before Thee.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Thou didst say that Thou wouldst make for Thy world man as the administrator of Thy works, that it might be known that he was by no means made on account of the world, but the world on account of him.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And now I see that as for the world which was made on account of us, lo! it abides, but we, on account of whom it was made, depart.'",
+      "highlights": []
+    }
+  ]
+}

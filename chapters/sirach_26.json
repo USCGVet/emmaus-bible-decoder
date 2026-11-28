@@ -1,0 +1,146 @@
+{
+  "book": "Sirach",
+  "chapter": 26,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 26",
+  "chapter_summary": "Sirach 26 (20 verses) traces personified Wisdom, divine Word, and revelation; resisting idolatry and faithful endurance under trial; cosmic order, creation patterns, and appointed times. Opening with “Blessed is the man that hath…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Blessed is the man that hath a virtuous wife, for the number of his days shall be double.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "A virtuous woman rejoiceth her husband, and he shall fulfil the years of his life in peace.",
+      "highlights": [
+        {
+          "phrase": "fulfil the years of his life",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "A good wife is a good portion, which shall be given in the portion of them that fear the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Whether a man be rich or poor, if he have a good heart toward the Lord, he shall at all times rejoice with a cheerful countenance.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "There be three things that mine heart feareth; and for the fourth I was sore afraid: the slander of a city, the gathering together of an unruly multitude, and a false accusation: all these are worse than death.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But a grief of heart and sorrow is a woman that is jealous over another woman, and a scourge of the tongue which communicateth with all.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "An evil wife is a yoke shaken to and fro: he that hath hold of her is as though he held a scorpion.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "A drunken woman and a gadder abroad causeth great anger, and she will not cover her own shame.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "The whoredom of a woman may be known in her haughty looks and eyelids.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "If thy daughter be shameless, keep her in straitly, lest she abuse herself through overmuch liberty.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Watch over an impudent eye: and marvel not if she trespass against thee.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "She will open her mouth, as a thirsty traveller when he hath found a fountain, and drink of every water near her: by every hedge will she sit down, and open her quiver against every arrow.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The grace of a wife delighteth her husband, and her discretion will fatten his bones.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "A silent and loving woman is a gift of the Lord; and there is nothing so much worth as a mind well instructed.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "A shamefaced and faithful woman is a double grace, and her continent mind cannot be valued.",
+      "highlights": [
+        {
+          "phrase": "shamefaced and faithful woman is a",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "As the sun when it ariseth in the high heaven; so is the beauty of a good wife in the ordering of her house.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "As the clear light is upon the holy candlestick: so is the beauty of the face in ripe age.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "As the golden pillars are upon the sockets of silver; so are the fair feet with a constant heart.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "There be two things that grieve my heart; and the third maketh me angry: a man of war that suffereth poverty; and men of understanding that are not set by: and one that returneth from righteousness to sin; the Lord prepareth such an one for the sword.",
+      "highlights": [
+        {
+          "phrase": "men of understanding that are not",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "A merchant shall hardly keep himself from doing wrong; and an huckster shall not be freed from sin.",
+      "highlights": []
+    }
+  ]
+}

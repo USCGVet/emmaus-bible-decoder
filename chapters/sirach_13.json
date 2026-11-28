@@ -1,0 +1,160 @@
+{
+  "book": "Sirach",
+  "chapter": 13,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 13",
+  "chapter_summary": "Sirach 13 (25 verses) traces cosmic order, creation patterns, and appointed times; intertestamental narrative and covenant witness. Opening with “He that toucheth pitch shall be…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "He that toucheth pitch shall be defiled therewith; and he that hath fellowship with a proud man shall be like unto him.",
+      "highlights": [
+        {
+          "phrase": "He that toucheth pitch shall be",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Burden not thyself above thy power while thou livest; and have no fellowship with one that is mightier and richer than thyself: for how agree the kettle and the earthen pot together? for if the one be smitten against the other, it shall be broken.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "The rich man hath done wrong, and yet he threateneth withal: the poor is wronged, and he must intreat also.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "If thou be for his profit, he will use thee; but if thou have nothing, he will forsake thee.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "If thou have any thing, he will live with thee: yea, he will make thee bare, and will not be sorry for it.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "If he have need of thee, he will deceive thee, and smile upon thee, and put thee in hope; he will speak thee fair, and say, What wantest thou?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he will shame thee by his meats, until he have drawn thee dry twice or thrice, and at the last he will laugh thee to scorn: afterward, when he seeth thee, he will forsake thee, and shake his head at thee.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Beware that thou be not deceived, and brought down in thy jollity.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "If thou be invited of a mighty man, withdraw thyself, and so much the more will he invite thee.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Press thou not upon him, lest thou be put back; stand not far off, lest thou be forgotten.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Affect not to be made equal unto him in talk, and believe not his many words: for with much communication will he tempt thee, and smiling upon thee will get out thy secrets:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "but cruelly he will lay up thy words, and will not spare to do thee hurt, and to put thee in prison.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Observe, and take good heed, for thou walkest in peril of thy overthrowing: when thou hearest these things, awake in thy sleep.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Every beast loveth his like, and every man loveth his neighbour.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "All flesh consorteth according to kind, and a man will cleave to his like.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "What fellowship hath the wolf with the lamb? so the sinner with the godly.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "What agreement is there between the hyena and a dog? and what peace between the rich and the poor?",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "As the wild ass is the lion's prey in the wilderness: so the rich eat up the poor.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "As the proud hate humility: so doth the rich abhor the poor.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "A rich man beginning to fall is held up of his friends: but a poor man being down is thrust also away by his friends.",
+      "highlights": [
+        {
+          "phrase": "rich man beginning to fall is",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "When a rich man is fallen, he hath many helpers: he speaketh things not to be spoken, and yet men justify him: the poor man slipped, and yet they rebuked him too; he spake wisely, and could have no place.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "When a rich man speaketh, every man holdeth his tongue, and, look, what he saith, they extol it to the clouds: but if the poor man speak, they say, What fellow is this? and if he stumble, they will help to overthrow him.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Riches are good unto him that hath no sin, and poverty is evil in the mouth of the ungodly.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "The heart of a man changeth his countenance, whether it be for good or evil.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "A cheerful countenance is a token of a heart that is in prosperity; and the finding out of parables is a wearisome labour of the mind.",
+      "highlights": []
+    }
+  ]
+}

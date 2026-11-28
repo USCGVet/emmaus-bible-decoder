@@ -1,0 +1,110 @@
+{
+  "book": "Judith",
+  "chapter": 4,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 4",
+  "chapter_summary": "Judith 4 (15 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Now the children of Israel, that…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 1:42; 1 Corinthians 1:27; Revelation 19:1–6.",
+  "lxx_structural_note": "Second Temple narrative celebrating covenant faithfulness, prayer, and deliverance of Jerusalem through a devout widow—echoing Deborah/Jael (Judges 4–5) and furnishing Greek praise vocabulary echoed in Luke 1:42 (Jdt 13:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now the children of Israel, that dwelt in Judea, heard all that Holofernes the chief captain of Nabuchodonosor king of the Assyrians had done to the nations, and after what manner he had spoiled all their temples, and brought them to nought.",
+      "highlights": [
+        {
+          "phrase": "to the nations, and after what",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Therefore they were exceedingly afraid of him, and were troubled for Jerusalem, and for the temple of the Lord their God:",
+      "highlights": [
+        {
+          "phrase": "troubled for Jerusalem, and for the",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "for they were newly returned from the captivity, and all the people of Judea were lately gathered together: and the vessels, and the altar, and the house, were sanctified after the profanation.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Therefore they sent into all the coasts of Samaria, and the villages, and to Bethoron, and Belmen, and Jericho, and to Choba, and Esora, and to the valley of Salem:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "and possessed themselves beforehand of all the tops of the high mountains, and fortified the villages that were in them, and laid up victuals for the provision of war: for their fields were of late reaped.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Also Joacim the high priest, which was in those days in Jerusalem, wrote to them that dwelt in Bethulia, and Betomestham, which is over against Esdraelon toward the open country, near to Dothaim,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "charging them to keep the passages of the hill country: for by them there was an entrance into Judea, and it was easy to stop them that would come up, because the passage was strait, for two men at the most.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the children of Israel did as Joacim the high priest had commanded them, with the ancients of all the people of Israel, which dwelt at Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Then every man of Israel cried to God with great fervency, and with great vehemency did they humble their souls:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "both they, and their wives, and their children, and their cattle, and every stranger and hireling, and their servants bought with money, put sackcloth upon their loins.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Thus every man and woman, and the little children, and the inhabitants of Jerusalem, fell before the temple, and cast ashes upon their heads, and spread out their sackcloth before the face of the Lord: also they put sackcloth about the altar,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and cried to the God of Israel all with one consent earnestly, that he would not give their children for a prey, and their wives for a spoil, and the cities of their inheritance to destruction, and the sanctuary to profanation and reproach, and for the nations to rejoice at.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "So God heard their prayers, and looked upon their afflictions: for the people fasted many days in all Judea and Jerusalem before the sanctuary of the Lord Almighty.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Joacim the high priest, and all the priests that stood before the Lord, and they which ministered unto the Lord, had their loins girt with sackcloth, and offered the daily burnt offerings, with the vows and free gifts of the people,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and had ashes on their mitres, and cried unto the Lord with all their power, that he would look upon all the house of Israel graciously.",
+      "highlights": []
+    }
+  ]
+}

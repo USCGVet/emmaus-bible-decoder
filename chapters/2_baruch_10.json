@@ -1,0 +1,152 @@
+{
+  "book": "2 Baruch",
+  "chapter": 10,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 10",
+  "chapter_summary": "2 Baruch 10 (19 verses) traces bodily resurrection and immortality of the righteous; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with “And it came to pass after…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass after seven days, that the word of the Lord was upon me, and said unto me:",
+      "highlights": [
+        {
+          "phrase": "that the word of the Lord",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "\"Tell Jeremiah to go and confirm the captivity of the people unto Babylon.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "But do thou remain here amid the desolation of Zion, and I will show to thee after these days what will befall at the end of days.'",
+      "highlights": [
+        {
+          "phrase": "desolation of Zion, and I will",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And I said to Jeremiah as the Lord commanded me.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And he, indeed, departed with the people, but I, Baruch, returned and sat before the gates of the temple, and I lamented with that lamentation over Zion and said:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "'Blessed is he who was not born, or being born, has died.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "But as for us who live, woe unto us, because we see the afflictions of Zion, and what has befallen Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "I will call the Sirens from the sea, and ye Lilin, come ye from the desert, and ye Shedim and dragons from the forests: awake and bind your loins unto mourning, and take up with me lamentation, and mourn with me.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Ye husbandmen, sow not again; and thou, earth, wherefore givest thou the fruits of thy produce? keep within thee the sweets of thy sustenance.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And thou, vine, why further dost thou give thy wine? for an offering will not again be made therefrom in Zion, nor will the first-fruits again be offered.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And do ye, O heavens, withhold your dew, and open not the treasuries of rain:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And do thou, O sun, withhold the light of thy rays; and do thou, O moon, extinguish the multitude of thy light; for why should light rise again where the light of Zion is darkened?",
+      "highlights": [
+        {
+          "phrase": "should light rise again where the",
+          "type": "typology_clock",
+          "preview": "Second Temple resurrection & incorruption vocabulary mirroring 1 Cor 15 and Hebrews 11:35.",
+          "hebrew": "תְּחִיַּת הַמֵּתִים / חַיֵּי עוֹלָם (techiyat ha-metim / chayyei olam — “resurrection of the dead / eternal life”)",
+          "lxx_greek": "ἀνάστασις / ἀφθαρσία / ἀθανασία (anastasis / aphtharsia / athanasia — “resurrection / incorruption / immortality”)",
+          "nt_key": "Hebrews 11:35; 1 Corinthians 15:42–54; John 5:28–29; Daniel 12:2",
+          "note": "Between Daniel 12:2 and the New Testament, Jewish resurrection hope sharpened around Greek ἀνάστασις (anastasis) and ἀφθαρσία (incorruption)—laying the exact vocabulary Paul deploys in 1 Corinthians 15:42–54 and Hebrews 11:35’s “better resurrection.”",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And you, ye bridegrooms, enter not in, and let not the brides adorn themselves with garlands; and, ye women, pray not that ye may bear.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "For the barren shall rejoice more, and those who have no sons shall be glad, and those who have sons shall have anguish.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For why should they bear in pain and bury in grief?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Or wherefore, again, should mankind have sons; or wherefore should the seed of their nature again be named, where that mother is desolate, and her sons are led into captivity?",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "From this time forward speak not of beauty and discourse not of gracefulness.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Moreover, ye priests, take ye the keys of the sanctuary and cast them into the height of heaven, and give them to the Lord and say: 'Guard Thy house Thyself, for lo! we are found false stewards.'",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And you, ye virgins; who spin fine linen and silk with gold of Ophir, hasten and take all things and cast (them) into the fire, that it may bear them to Him who made them, and the flame send them to Him who created them, lest the enemy get possession of them.'",
+      "highlights": [
+        {
+          "phrase": "into the fire, that it may",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

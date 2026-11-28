@@ -1,0 +1,207 @@
+{
+  "book": "1 Esdras",
+  "chapter": 2,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 2",
+  "chapter_summary": "1 Esdras 2 (30 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; resisting idolatry and faithful endurance under trial. Opening with “In the first year of Cyrus…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to John 14:6; John 18:37–38; 2 Corinthians 13:8; Acts 7:47.",
+  "lxx_structural_note": "Greek parallel history spanning 2 Chronicles 35–36, Ezra 1–10, and Nehemiah 8, famed for the Debate of the Three Guardsmen before King Darius (ch. 3–4): 'Great is Truth, and mighty above all things!' (1 Esd 4:41).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In the first year of Cyrus king of the Persians, that the word of the Lord might be accomplished, that he had promised by the mouth of Jeremy;",
+      "highlights": [
+        {
+          "phrase": "that the word of the Lord",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "the Lord raised up the spirit of Cyrus the king of the Persians, and he made proclamation through all his kingdom, and also by writing,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "saying, Thus saith Cyrus king of the Persians; The Lord of Israel, the most high Lord, hath made me king of the whole world,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "and commanded me to build him an house at Jerusalem in Jewry.",
+      "highlights": [
+        {
+          "phrase": "house at Jerusalem in Jewry",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "If therefore there be any of you that are of his people, let his Lord be with him, and let him go up to Jerusalem that is in Judea, and build the house of the Lord of Israel: for he is the Lord that dwelleth in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Whosoever then dwell in the places about, let them help him, those, I say, that are his neighbours, with gold, and with silver,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "with gifts, with horses, and with cattle, and other things, which have been set forth by vow, for the temple of the Lord at Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Then the chief of the families of Judea and of the tribe of Benjamin stood up; the priests also, and the Levites, and all they whose mind the Lord had moved to go up, and to build an house for the Lord at Jerusalem,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and they that dwelt round about them, and helped them in all things with silver and gold, with horses and cattle, and with very many free gifts of a great number whose minds were stirred up thereto.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "King Cyrus also brought forth the holy vessels which Nabuchodonosor had carried away from Jerusalem, and had set up in his temple of idols.",
+      "highlights": [
+        {
+          "phrase": "temple of idols",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Now when Cyrus king of the Persians had brought them forth, he delivered them to Mithridates his treasurer:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and by him they were delivered to Sanabassar the governor of Judea.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And this was the number of them; A thousand golden cups, and a thousand of silver, censers of silver twenty-nine, vials of gold thirty, and of silver two thousand four hundred and ten, and a thousand other vessels.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "So all the vessels of gold and of silver, which were carried away, were five thousand four hundred threescore and nine.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "These were brought back by Sanabassar, together with them of the captivity, from Babylon to Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "But in the time of Artaxerxes king of the Persians Belemus, and Mithridates, and Tabellius, and Rathumus, and Beeltethmus, and Samellius the secretary, with the rest that were in commission with them, dwelling in Samaria and other places, wrote unto him against them that dwelt in Judea and Jerusalem this letter following;",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "To king Artaxerxes our lord, Thy servants, Rathumus the storywriter, and Samellius the scribe, and the rest of their council, and the judges that are in Celosyria and Phenice.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Be it now known to the lord the king, that the Jews that are come up from you to us, being come into Jerusalem, that rebellious and wicked city, do build the marketplaces, and repair the walls of it, and do lay the foundation of the temple.",
+      "highlights": [
+        {
+          "phrase": "lay the foundation of the temple",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Now if this city and the walls thereof be made up again, they will not only refuse to give tribute, but also rebel against kings.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And forasmuch as the things pertaining to the temple are now in hand, we think it meet not to neglect such a matter,",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "but to speak unto our lord the king, to the intent that, if it be thy pleasure, it may be sought out in the books of thy fathers:",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and thou shalt find in the chronicles what is written concerning these things, and shalt understand that that city was rebellious, troubling both kings and cities:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "and that the Jews were rebellious, and raised always wars therein; for the which cause even this city was made desolate.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Wherefore now we do declare unto thee, O lord the king, that if this city be built again, and the walls thereof set up anew, thou shalt from henceforth have no passage into Celosyria and Phenice.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Then the king wrote back again to Rathumus the storywriter, to Beeltethmus, to Semellius the scribe, and to the rest that were in commission, and dwellers in Samaria and Syria and Phenice, after this manner;",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "I have read the epistle which ye have sent unto me: therefore I commanded to make diligent search, and it hath been found that that city was from the beginning practising against kings;",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "and the men therein were given to rebellion and war: and that mighty kings and fierce were in Jerusalem, who reigned and exacted tributes in Celosyria and Phenice.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Now therefore I have commanded to hinder those men from building the city, and heed to be taken that there be no more done in it;",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "and that those wicked workers proceed no further to the annoyance of kings.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Then king Artaxerxes his letters being read, Rathumus, and Semellius the scribe, and the rest that were in commission with them, removing in haste toward Jerusalem with a troop of horsemen and a multitude of people in battle array, began to hinder the builders; and the building of the temple in Jerusalem ceased until the second year of the reign of Darius king of the Persians.",
+      "highlights": []
+    }
+  ]
+}

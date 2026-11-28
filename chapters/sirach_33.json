@@ -1,0 +1,95 @@
+{
+  "book": "Sirach",
+  "chapter": 33,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 33",
+  "chapter_summary": "Sirach 33 (12 verses) traces covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Have mercy upon us, O Lord…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Have mercy upon us, O Lord God of all, and behold us:",
+      "highlights": [
+        {
+          "phrase": "Have mercy upon us, O",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "and send thy fear upon all the nations that seek not after thee.",
+      "highlights": [
+        {
+          "phrase": "all the nations that seek not",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Lift up thy hand against the strange nations, and let them see thy power.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "As thou wast sanctified in us before them: so be thou magnified among them before us.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And let them know thee, as we have known thee, that there is no God but only thou, O God.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Shew new signs, and make other strange wonders: glorify thy hand and thy right arm, that they may set forth thy wondrous works.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Raise up indignation, and pour out wrath: take away the adversary, and destroy the enemy.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Make the time short, remember the covenant, and let them declare thy wonderful works.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Let him that escapeth be consumed by the rage of the fire; and let them perish that oppress the people.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Smite in sunder the heads of the rulers of the heathen, that say, There is none other but we.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Gather all the tribes of Jacob together.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "A cheerful and good heart will have a care of his meat and diet.",
+      "highlights": []
+    }
+  ]
+}

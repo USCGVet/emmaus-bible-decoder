@@ -1,0 +1,537 @@
+{
+  "book": "1 Esdras",
+  "chapter": 8,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 8",
+  "chapter_summary": "1 Esdras 8 (96 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with “And after these things, when Artaxerxes…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to John 14:6; John 18:37–38; 2 Corinthians 13:8; Acts 7:47.",
+  "lxx_structural_note": "Greek parallel history spanning 2 Chronicles 35–36, Ezra 1–10, and Nehemiah 8, famed for the Debate of the Three Guardsmen before King Darius (ch. 3–4): 'Great is Truth, and mighty above all things!' (1 Esd 4:41).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And after these things, when Artaxerxes the king of the Persians reigned, came Esdras [the son] of Azaraias, the son of Zechrias, the son of Helchias, the son of Salum,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "the son of Sadduc, the son of Achitob, the son of Amarias, the son of Ozias, the son of Boccas, the son of Abisai, the son of Phinees, the son of Eleazar, the son of Aaron the chief priest.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "This Esdras went up from Babylon, as a scribe, being very ready in the law of Moses, that was given by the God of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the king did him honour: for he found grace in his sight in all his requests.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "There went up with him also certain of the children of Israel, of the priests, of the Levites, of the holy singers, porters, and ministers of the temple, unto Jerusalem,",
+      "highlights": [
+        {
+          "phrase": "of the temple, unto Jerusalem",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "in the seventh year of the reign of Artaxerxes, in the fifth month, this was the king's seventh year; for they went from Babylon in the first day of the first month, and came to Jerusalem, according to the prosperous journey which the Lord gave to him.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For Esdras had very great skill, so that he omitted nothing of the law and commandments of the Lord, but taught all Israel the ordinances and judgments.",
+      "highlights": [
+        {
+          "phrase": "law and commandments of the Lord",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Now the copy of the commission, which was written from Artaxerxes the king, and came to Esdras the priest and reader of the law of the Lord, is this that followeth;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "King Artaxerxes unto Esdras the priest and reader of the law of the Lord sendeth greeting:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Having determined to deal graciously, I have given order, that such of the nation of the Jews, and of the priests and Levites, being within our realm, as are willing and desirous, should go with thee unto Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "As many therefore as have a mind thereunto, let them depart with thee, as it hath seemed good both to me and my seven friends the counsellors;",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "that they may look unto the affairs of Judea and Jerusalem, agreeably to that which is in the law of the Lord;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and carry the gifts unto the Lord of Israel to Jerusalem, which I and my friends have vowed, and all the gold and silver that in the country of Babylon can be found, to the Lord in Jerusalem,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "with that also which is given of the people for the temple of the Lord their God at Jerusalem: and that silver and gold may be collected for bullocks, rams, and lambs, and things thereunto appertaining;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "to the end that they may offer sacrifices unto the Lord upon the altar of the Lord their God, which is in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And whatsoever thou and thy brethren will do with the silver and gold, that do, according to the will of thy God.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the holy vessels of the Lord, which are given thee for the use of the temple of thy God, which is in Jerusalem, thou shalt set before thy God in Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And whatsoever thing else thou shalt remember for the use of the temple of thy God, thou shalt give it out of the king's treasury.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And I king Artaxerxes have also commanded the keepers of the treasures in Syria and Phenice, that whatsoever Esdras the priest and the reader of the law of the most high God shall send for, they should give it him with speed,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "to the sum of an hundred talents of silver, likewise also of wheat even to an hundred cors, and an hundred pieces of wine, and other things in abundance.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Let all things be performed after the law of God diligently unto the most high God, that wrath come not upon the kingdom of the king and his sons.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "I command you also, that ye require no tax, nor any other imposition, of any of the priests, or Levites, or holy singers, or porters, or ministers of the temple, or of any that have doings in this temple, and that no man have authority to impose any thing upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And thou, Esdras, according to the wisdom of God ordain judges and justices, that they may judge in all Syria and Phenice all those that know the law of thy God; and those that know it not thou shalt teach.",
+      "highlights": [
+        {
+          "phrase": "to the wisdom of God ordain",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "And whosoever shall transgress the law of thy God, and of the king, shall be punished diligently, whether it be by death, or other punishment, by penalty of money, or by imprisonment.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Then said Esdras the scribe, Blessed be the only Lord God of my fathers, who hath put these things into the heart of the king, to glorify his house that is in Jerusalem:",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "and hath honoured me in the sight of the king, and his counsellors, and all his friends and nobles.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Therefore was I encouraged by the help of the Lord my God, and gathered together men of Israel to go up with me.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And these are the chief according to their families and several dignities, that went up with me from Babylon in the reign of king Artaxerxes:",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "of the sons of Phinees, Gerson: of the sons of Ithamar, Gamaliel: of the sons of David, Lettus the [son] of Sechenias:",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "of the sons of Pharez, Zacharias; and with him were counted an hundred and fifty men:",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "of the sons of Pahath Moab, Eliaonias, [the son] of Zaraias, and with him two hundred men:",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "of the sons of Zathoe, Sechenias the son of Jezelus, and with him three hundred men: of the sons of Adin, Obeth the son of Jonathan, and with him two hundred and fifty men:",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "of the sons of Elam, Josias [son] of Gotholias, and with him seventy men:",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "of the sons of Saphatias, Zaraias son of Michael, and with him threescore and ten men:",
+      "highlights": [
+        {
+          "phrase": "son of Michael, and with him",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 35,
+      "text": "of the sons of Joab, Abadias son of Jezelus, and with him two hundred and twelve men:",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "of the sons of Bania, Salimoth son of Josaphias, and with him an hundred and threescore men:",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "of the sons of Babi, Zacharias son of Bebai, and with him twenty and eight men:",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "of the sons of Astath, Johannes [son of] Acatan, and with him an hundred and ten men:",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "of the sons of Adonikam the last, and these are the names of them, Eliphalet, [son] of Geuel, and Samaias, and with them seventy men:",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "of the sons of Bago, Uthi the son of Istalcurus, and with him seventy men.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And these I gathered together to the river called Theras, where we pitched our tents three days: and then I surveyed them.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "But when I had found there none of the priests and Levites,",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "then sent I unto Eleazar, and Iduel, and Mæa, and Masman,",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "and Alnathan, and Samaias, and Joribas, and Nathan, Ennatan, Zacharias, and Mosollamus, principal men and learned.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "And I bade them that they should go unto Loddeus the captain, who was in the place of the treasury:",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "and commanded them that they should speak unto Loddeus, and to his brethren, and to the treasurers in that place, to send us such men as might execute the priests' office in the house of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "And by the mighty hand of our Lord they brought unto us skilful men of the sons of Mooli the son of Levi, the son of Israel, Asebebia, and his sons, and his brethren, who were eighteen.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "And Asebia, and Annuus, and Osaias his brother, of the sons of Chanuneus, and their sons, were twenty men.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "And of the servants of the temple whom David had ordained, and the principal men for the service of the Levites to wit, the servants of the temple, two hundred and twenty, the catalogue of whose names were shewed.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "And there I vowed a fast unto the young men before our Lord, to desire of him a prosperous journey both for us and them that were with us, for our children, and for the cattle:",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "for I was ashamed to ask the king footmen, and horsemen, and conduct for safeguard against our adversaries.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "For we had said unto the king, that the power of the Lord our God should be with them that seek him, to support them in all ways.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "And again we besought our Lord as touching these things, and found him favourable unto us.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "Then I separated twelve of the chief of the priests, Esebrias, and Samias, and ten men of their brethren with them:",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "and I weighed them the gold, and the silver, and the holy vessels of the house of our Lord, which the king, and his council, and the princes, and all Israel, had given.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "And when I had weighed it, I delivered unto them six hundred and sixty talents of silver, and silver vessels of an hundred talents, and an hundred talents of gold,",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "and twenty golden vessels, and twelve vessels of brass, [even] of fine brass, glittering like gold.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "And I said unto them, Both ye are holy unto the Lord, and the vessels are holy, and the gold and the silver is a vow unto the Lord, the Lord of our fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "Watch ye, and keep them till ye deliver them to the chief of the priests and Levites, and to the principal men of the families of Israel, in Jerusalem, into the chambers of the house of our God.",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "So the priests and the Levites, who had received the silver and the gold and the vessels that were in Jerusalem, brought them into the temple of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "And from the river Theras we departed the twelfth day of the first month, and came to Jerusalem by the mighty hand of our Lord, which was with us: and from the beginning of our journey the Lord delivered us from every enemy, and [so] we came to Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "And when we had been there three days, the gold and silver that was weighed was delivered in the house of our Lord on the fourth day unto Marmothi the priest the son of Uria.",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "And with him was Eleazar the son of Phinees, and with them were Josabad the son of Jesu and Moeth the son of Sabban, Levites: all [was delivered them] by number and weight.",
+      "highlights": []
+    },
+    {
+      "verse": 64,
+      "text": "And all the weight of them was written up the same hour.",
+      "highlights": []
+    },
+    {
+      "verse": 65,
+      "text": "Moreover they that were come out of the captivity offered sacrifice unto the Lord God of Israel, [even] twelve bullocks for all Israel, fourscore and sixteen rams,",
+      "highlights": []
+    },
+    {
+      "verse": 66,
+      "text": "threescore and twelve lambs, goats for a peace-offering, twelve; all of them a sacrifice to the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 67,
+      "text": "And they delivered the king's commandments unto the king's stewards, and to the governors of Celosyria and Phenice; and they honoured the people and the temple of God.",
+      "highlights": []
+    },
+    {
+      "verse": 68,
+      "text": "Now when these things were done, the rulers came unto me, and said,",
+      "highlights": []
+    },
+    {
+      "verse": 69,
+      "text": "The nation of Israel, the princes, the priests and the Levites, have not put away from them the strange people of the land, nor their pollutions from the Gentiles, [to wit], the Canaanites, Hittites, Pheresites, Jebusites, and the Moabites, Egyptians, and Edomites.",
+      "highlights": []
+    },
+    {
+      "verse": 70,
+      "text": "For both they and their sons have married with their daughters, and the holy seed is mixed with the strange people of the land; and from the beginning of this matter the rulers and the great men have been partakers of this iniquity.",
+      "highlights": []
+    },
+    {
+      "verse": 71,
+      "text": "And as soon as I had heard these things, I rent my clothes, and the holy garment, and pulled off the hair from off my head and beard, and sat me down sad and very heavy.",
+      "highlights": []
+    },
+    {
+      "verse": 72,
+      "text": "So all they that were then moved at the word of the Lord God of Israel assembled unto me, whilst I mourned for the iniquity: but I sat still full of heaviness until the evening sacrifice.",
+      "highlights": []
+    },
+    {
+      "verse": 73,
+      "text": "Then rising up from the fast with my clothes and the holy garment rent, and bowing my knees, and stretching forth my hands unto the Lord,",
+      "highlights": []
+    },
+    {
+      "verse": 74,
+      "text": "I said, O Lord, I am confounded and ashamed before thy face;",
+      "highlights": []
+    },
+    {
+      "verse": 75,
+      "text": "for our sins are multiplied above our heads, and our ignorances have reached up unto heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 76,
+      "text": "For ever since the time of our fathers we [have been] and are in great sin, even unto this day.",
+      "highlights": []
+    },
+    {
+      "verse": 77,
+      "text": "And for our sins and our fathers' we with our brethren and our kings and our priests were given up unto the kings of the earth, to the sword, and to captivity, and for a prey with shame, unto this day.",
+      "highlights": []
+    },
+    {
+      "verse": 78,
+      "text": "And now in some measure hath mercy been shewed unto us from thee, O Lord, that there should be left us a root and a name in the place of thy sanctuary;",
+      "highlights": []
+    },
+    {
+      "verse": 79,
+      "text": "and to discover unto us a light in the house of the Lord our God, and to give us food in the time of our servitude.",
+      "highlights": []
+    },
+    {
+      "verse": 80,
+      "text": "Yea, when we were in bondage, we were not forsaken of our Lord; but he made us favoured before the kings of Persia, so that they gave us food;",
+      "highlights": []
+    },
+    {
+      "verse": 81,
+      "text": "yea, and honoured the temple of our Lord, and raised up the desolate Sion, so that they have given us a sure abiding in Jewry and Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 82,
+      "text": "And now, O Lord, what shall we say, having these things? for we have transgressed thy commandments, which thou gavest by the hand of thy servants the prophets, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 83,
+      "text": "That the land, which ye enter into to possess as an heritage, is a land polluted with the pollutions of the strangers of the land, and they have filled it with their uncleanness.",
+      "highlights": []
+    },
+    {
+      "verse": 84,
+      "text": "Therefore now shall ye not join your daughters unto their sons, neither shall ye take their daughters unto your sons.",
+      "highlights": []
+    },
+    {
+      "verse": 85,
+      "text": "Moreover ye shall never seek to have peace with them, that ye may be strong, and eat the good things of the land, and that ye may leave the inheritance of the land unto your children for evermore.",
+      "highlights": []
+    },
+    {
+      "verse": 86,
+      "text": "And all that is befallen is done unto us for our wicked works and great sins: for thou, O Lord, didst make our sins light,",
+      "highlights": []
+    },
+    {
+      "verse": 87,
+      "text": "and didst give unto us such a root: but we have turned back again to transgress thy law, and to mingle ourselves with the uncleanness of the nations of the land.",
+      "highlights": []
+    },
+    {
+      "verse": 88,
+      "text": "Mightest not thou be angry with us to destroy us, till thou hadst left us neither root, seed, nor name?",
+      "highlights": []
+    },
+    {
+      "verse": 89,
+      "text": "O Lord of Israel, thou art true: for we are left a root this day.",
+      "highlights": []
+    },
+    {
+      "verse": 90,
+      "text": "Behold, now are we before thee in our iniquities, for we cannot stand any longer by reason of these things before thee.",
+      "highlights": []
+    },
+    {
+      "verse": 91,
+      "text": "And as Esdras in his prayer made his confession, weeping, and lying flat upon the ground before the temple, there gathered unto him from Jerusalem a very great multitude of men and women and children: for there was great weeping among the multitude.",
+      "highlights": []
+    },
+    {
+      "verse": 92,
+      "text": "Then Jechonias the son of Jeelus, one of the children of Israel, called out and said, O Esdras, we have sinned against the Lord; we have married strange women of the nations of the land, and now is all Israel aloft.",
+      "highlights": []
+    },
+    {
+      "verse": 93,
+      "text": "Let us make an oath to the Lord, that we will put away all our wives, which we have taken of the heathen, with their children,",
+      "highlights": []
+    },
+    {
+      "verse": 94,
+      "text": "like as thou hast decreed, and as many as do obey the law of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 95,
+      "text": "Arise, and put into execution: for to thee doth this matter appertain, and we will be with thee: do valiantly.",
+      "highlights": []
+    },
+    {
+      "verse": 96,
+      "text": "So Esdras arose, and took an oath of the chief of the priests and Levites of all Israel to do after these things; and [so] they sware.",
+      "highlights": []
+    }
+  ]
+}

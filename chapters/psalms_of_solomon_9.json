@@ -1,0 +1,147 @@
+{
+  "book": "Psalms of Solomon",
+  "chapter": 9,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · MESSIANIC",
+  "translation": "G. B. Gray / R. H. Charles (1913 · Public Domain)",
+  "manifest_badge": "Ps Sol 9",
+  "chapter_summary": "Psalms of Solomon 9 (18 verses) traces personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “[Of Solomon. For rebuke.] When Israel…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 2:11; Revelation 2:27; Revelation 19:15; Matthew 1:1.",
+  "lxx_structural_note": "Eighteen Pharisaic-era hymns composed ~63–40 BC after Pompey's desecration of Jerusalem. Crucial witness to pre-Christian Jewish messianic expectation: Psalms of Solomon 17–18 depicts the sinless Son of David shattering nations with an iron rod (Ps 2:9) and is the earliest extant text calling him 'Christ the Lord' (Christos Kyrios, 17:32 → Luke 2:11).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[Of Solomon. For rebuke.] When Israel was led away captive into a strange land, When they fell away from the Lord who redeemed them,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "They were cast away from the inheritance, which Lord had given them.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "That Thou mightest be justified, O God, in Thy righteousness by reason of our transgressions:",
+      "highlights": [
+        {
+          "phrase": "in Thy righteousness by reason of",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "For Thou art a just judge over all the peoples of the earth.",
+      "highlights": [
+        {
+          "phrase": "of the earth",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "For from Thy knowledge none that doeth unjustly is hidden,",
+      "highlights": [
+        {
+          "phrase": "from Thy knowledge none that doeth",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And the righteous deeds of Thy pious ones (are) before Thee, O Lord, Where, then, can a man hide himself from Thy knowledge, O God",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Our works are subject to our own choice and power To do right or wrong in the works of our hands",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And in Thy righteousness Thou visitest the sons of men.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He that doeth righteousness layeth up life for himself with the Lord; And he that doeth wrongly forfeits his life to destruction;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For the judgments of the Lord are (given) in righteousness to (every) man and (his) house.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "He cleanseth from sins a soul when it maketh confession, when it maketh acknowledgement;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For shame is upon us and upon our faces on account of all these things.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And to whom doth He forgive sins, except to them that have sinned",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Thou blessest the righteous, and dost not reprove them for the sins that they have committed; And Thy goodness is upon them that sin, when they repent.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And, now, Thou art our God, and we the people whom Thou hast loved: Behold and show pity, O God of Israel, for we are Thine; And remove not Thy mercy from us, lest they assail us.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For Thou didst choose the seed of Abraham before all the nations, And didst set Thy name upon us, O Lord,",
+      "highlights": [
+        {
+          "phrase": "all the nations, And didst set",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And Thou wilt not reject (us) for ever. Thou madest a covenant with our fathers concerning us;",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And we hope in Thee, when our soul turneth (unto Thee). The mercy of the Lord be upon the house of Israel for ever and ever.",
+      "highlights": []
+    }
+  ]
+}

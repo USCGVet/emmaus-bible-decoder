@@ -1,0 +1,90 @@
+{
+  "book": "Psalms of Solomon",
+  "chapter": 13,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · MESSIANIC",
+  "translation": "G. B. Gray / R. H. Charles (1913 · Public Domain)",
+  "manifest_badge": "Ps Sol 13",
+  "chapter_summary": "Psalms of Solomon 13 (11 verses) traces covenant fidelity, Torah ordinances, and divine mercy; intertestamental narrative and covenant witness. Opening with “[Of Solomon. A Psalm. Comfort for…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 2:11; Revelation 2:27; Revelation 19:15; Matthew 1:1.",
+  "lxx_structural_note": "Eighteen Pharisaic-era hymns composed ~63–40 BC after Pompey's desecration of Jerusalem. Crucial witness to pre-Christian Jewish messianic expectation: Psalms of Solomon 17–18 depicts the sinless Son of David shattering nations with an iron rod (Ps 2:9) and is the earliest extant text calling him 'Christ the Lord' (Christos Kyrios, 17:32 → Luke 2:11).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[Of Solomon. A Psalm. Comfort for the righteous.] The right hand of the Lord hath covered me; The right hand of the Lord hath spared us.",
+      "highlights": [
+        {
+          "phrase": "[Of Solomon. A Psalm. Comfort for",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "The arm of the Lord hath saved us from the sword that passed through, From famine and the death of sinners.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Noisome beasts ran upon them: With their teeth they tore their flesh, And with their molars crushed their bones.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "The righteous was troubled on account of his errors, Lest he should be taken away along with the sinners;",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For terrible is the overthrow of the sinner; But not one of all these things toucheth the righteous.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For not alike are the chastening of the righteous (for sins done) in ignorance, And the overthrow of the sinners.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Secretly is the righteous chastened, Lest the sinner rejoice over the righteous.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For He correcteth the righteous as a beloved son, And his chastisement is as that of a firstborn.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For the Lord spareth His pious ones, And blotteth out their errors by His chastening.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "But sinners shall be taken away into destruction, And their memorial shall be found no more.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But upon the pious is the mercy of the Lord, And upon them that fear Him His mercy.",
+      "highlights": [
+        {
+          "phrase": "is the mercy of the Lord",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

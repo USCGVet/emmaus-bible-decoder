@@ -1,0 +1,75 @@
+{
+  "book": "1 Enoch",
+  "chapter": 20,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 20",
+  "chapter_summary": "1 Enoch 20 (8 verses) traces Watchers, cosmic rebellion, and angelic mediation; final courtroom judgment, Kingdom vindication, and the nations. Opening with “And these are the names of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And these are the names of the holy angels who watch.",
+      "highlights": [
+        {
+          "phrase": "the holy angels who watch",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Uriel, one of the holy angels, who is over the world and over Tartarus.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Raphael, one of the holy angels, who is over the spirits of men.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Raguel, one of the holy angels who takes vengeance on the world of the luminaries.",
+      "highlights": [
+        {
+          "phrase": "who takes vengeance on the world",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Michael, one of the holy angels, to wit, he that is set over the best part of mankind and over chaos.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Saraqâêl, one of the holy angels, who is set over the spirits, who sin in the spirit.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Gabriel, one of the holy angels, who is over Paradise and the serpents and the Cherubim.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Remiel, one of the holy angels, whom God set over those who rise.",
+      "highlights": []
+    }
+  ]
+}

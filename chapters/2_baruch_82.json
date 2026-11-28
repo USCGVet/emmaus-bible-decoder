@@ -1,0 +1,80 @@
+{
+  "book": "2 Baruch",
+  "chapter": 82,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 82",
+  "chapter_summary": "2 Baruch 82 (9 verses) traces covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Therefore, my brethren, I have written…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Therefore, my brethren, I have written to you, that ye may comfort yourselves regarding the multitude of your tribulations.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For know ye that our Maker will assuredly avenge us on all our enemies, according to all that they have done to us, also that the consummation which the Most High will make is very nigh, and His mercy that is coming, and the consummation of His judgement is by no means far off.",
+      "highlights": [
+        {
+          "phrase": "and His mercy that is coming",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For lo! we see now the multitude of the prosperity of the Gentiles, though they act impiously, but they will be like a vapour:",
+      "highlights": [
+        {
+          "phrase": "of the Gentiles, though they act",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And we behold the multitude of their power, though they do wickedly, but they will be made like unto a drop:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And we see the firmness of their might, though they resist the Mighty One every hour, but they will be accounted as spittle.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And we consider the glory of their greatness, though they do not keep the statutes of the Most High, but as smoke will they pass away.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And we meditate on the beauty of theirs gracefulness, though they have to do with pollutions, but as grass that withers will they fade away.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And we consider the strength of their cruelty, though they remember not the end (thereof), but as a wave that passes will they be broken.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And we remark the boastfulness of their might, though they deny the beneficence of God, who gave (it) to them, but they will pass away as a passing cloud. [",
+      "highlights": []
+    }
+  ]
+}

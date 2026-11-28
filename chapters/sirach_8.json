@@ -1,0 +1,130 @@
+{
+  "book": "Sirach",
+  "chapter": 8,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 8",
+  "chapter_summary": "Sirach 8 (19 verses) traces personified Wisdom, divine Word, and revelation; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Strive not with a mighty man…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Strive not with a mighty man, lest thou fall into his hands.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Be not at variance with a rich man, lest he overweigh thee: for gold hath destroyed many, and perverted the hearts of kings.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Strive not with a man that is full of tongue, and heap not wood upon his fire.",
+      "highlights": [
+        {
+          "phrase": "upon his fire",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Jest not with a rude man, lest thy ancestors be disgraced.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Reproach not a man that turneth from sin, but remember that we are all worthy of punishment.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Dishonour not a man in his old age: for even some of us wax old.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Rejoice not over thy greatest enemy being dead, but remember that we die all.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Despise not the discourse of the wise, but acquaint thyself with their proverbs: for of them thou shalt learn instruction, and how to serve great men with ease.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Miss not the discourse of the elders: for they also learned of their fathers, and of them thou shalt learn understanding, and to give answer as need requireth.",
+      "highlights": [
+        {
+          "phrase": "shalt learn understanding, and to give",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Kindle not the coals of a sinner, lest thou be burnt with the flame of his fire.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Rise not up [in anger] at the presence of an injurious person, lest he lie in wait to entrap thee in thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Lend not unto him that is mightier than thyself; for if thou lendest him, count it but lost.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Be not surety above thy power: for if thou be surety, take care to pay it.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Go not to law with a judge; for they will judge for him according to his honour.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Travel not by the way with a bold fellow, lest he become grievous unto thee: for he will do according to his own will, and thou shalt perish with him through his folly.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Strive not with an angry man, and go not with him into a solitary place: for blood is as nothing in his sight; and where there is no help, he will overthrow thee.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Consult not with a fool; for he cannot keep counsel.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Do no secret thing before a stranger: for thou knowest not what he will bring forth.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Open not thine heart to every man, lest he requite thee with a shrewd turn.",
+      "highlights": []
+    }
+  ]
+}

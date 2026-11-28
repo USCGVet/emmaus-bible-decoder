@@ -1,0 +1,157 @@
+{
+  "book": "Sirach",
+  "chapter": 15,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 15",
+  "chapter_summary": "Sirach 15 (20 verses) traces personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “He that feareth the Lord will…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "He that feareth the Lord will do good; and he that hath the knowledge of the law shall obtain her;",
+      "highlights": [
+        {
+          "phrase": "hath the knowledge of the law",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "and as a mother shall she meet him, and receive him as a wife married of a virgin.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "With the bread of understanding shall she feed him, and give him the water of wisdom to drink.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "He shall be stayed upon her, and shall not be moved; and shall rely upon her, and shall not be confounded.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "She shall exalt him above his neighbours, and in the midst of the congregation shall she open his mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "He shall find joy and a crown of gladness, and she shall cause him to inherit an everlasting name.",
+      "highlights": [
+        {
+          "phrase": "and a crown of gladness, and",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "But foolish men shall not attain unto her, and sinners shall not see her.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For she is far from pride, and men that are liars cannot remember her.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Praise is not seemly in the mouth of a sinner, for it was not sent him of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For praise shall be uttered in wisdom, and the Lord will prosper it.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Say not thou, It is through the Lord that I fell away: for thou oughtest not to do the things that he hateth.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Say not thou, He hath caused me to err: for he hath no need of the sinful man.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "The Lord hateth all abomination; and they that fear God love it not.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "He himself made man from the beginning, and left him in the hand of his counsel;",
+      "highlights": [
+        {
+          "phrase": "from the beginning, and left him",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "if thou wilt, to keep the commandments, and to perform acceptable faithfulness.",
+      "highlights": [
+        {
+          "phrase": "keep the commandments, and to perform",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "He hath set fire and water before thee: stretch forth thy hand unto whether thou wilt.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Before man is life and death; and whether he liketh shall be given him.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For the wisdom of the Lord is great, and he is mighty in power, and beholdeth all things:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "and his eyes are upon them that fear him, and he knoweth every work of man.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "He hath commanded no man to do wickedly, neither hath he given any man licence to sin.",
+      "highlights": []
+    }
+  ]
+}

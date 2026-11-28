@@ -1,0 +1,85 @@
+{
+  "book": "Tobit",
+  "chapter": 4,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 4",
+  "chapter_summary": "Tobit’s fatherly testament to Tobias on honoring parents, giving alms, and walking in truth. *(Note: Codex Sinaiticus—followed by Brenton 1851—has a physical lacuna skipping vv. 7b–19a, where Codex Vaticanus preserves the famous pre-Christian Golden Rule at Tobit 4:15: “Do that to no man which thou hatest” → Matt 7:12.)*",
+  "lxx_structural_note": "Manuscript Honesty Note: Brenton’s 1851 translation follows Codex Sinaiticus (S), which physically lacks Tobit 4:7b–19a. Codex Vaticanus (B) and Alexandrinus (A) preserve those verses—including Tobit 4:15, the oldest Jewish negative form of the Golden Rule ('And what thou hatest, do to no man' → Matt 7:12; Luke 6:31).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In that day Tobit remembered the money which he had committed to Gabael in Rages of Media,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and said with himself, I have wished for death; wherefore do I not call for my son Tobias, that I may signify to him [of the money] before I die?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And when he had called him, he said, My son, when I am dead, bury me; and despise not thy mother, but honour her all the days of thy life, and do that which shall please her, and grieve her not.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Remember, my son, that she saw many dangers for thee, [when thou wast] in her womb; and when she is dead, bury her by me in one grave.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "My son, be mindful of the Lord our God all thy days, and let not thy will be set to sin, or to transgress his commandments: do uprightly all thy life long, and follow not the ways of unrighteousness.",
+      "highlights": [
+        {
+          "phrase": "transgress his commandments: do uprightly all",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "For if thou deal truly, thy doings shall prosperously succeed to thee, and to all them that live justly.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Give alms of thy substance; and when thou givest alms, let not thine eye be envious, neither turn thy face from any poor, and the face of God shall not be turned away from thee.",
+      "highlights": [
+        {
+          "phrase": "Give alms of thy substance; and when thou givest alms, let not thine eye be envious",
+          "type": "second_temple",
+          "preview": "Almsgiving (ἐλεημοσύνη) in Second Temple piety (Matt 6:1–4; Acts 10:4) + note on Codex Sinaiticus v. 15 lacuna.",
+          "hebrew": "צְדָקָה (tzedaqah — “righteousness / almsgiving”)",
+          "lxx_greek": "ἐκ τῶν ὑπαρχόντων σοι ποίει ἐλεημοσύνην (ek tōn hyparchontōn soi poiei eleēmosynēn — “out of your possessions practice almsgiving/mercy”)",
+          "nt_key": "Matthew 6:1–4; Matthew 7:12; Luke 11:41; Acts 10:4",
+          "note": "In Second Temple Jewish usage, Hebrew tzedaqah ('righteousness') came to mean charitable almsgiving (Greek ἐλεημοσύνη)—explaining why Matthew 6:1–2 links 'righteousness' directly to 'alms,' and why Cornelius's prayers and alms ascend as a memorial in Acts 10:4 (cf. Tob 12:12–15). In Vaticanus's longer form of this speech, Tobit 4:15 states the negative Golden Rule ('what thou hatest, do to no man'), which Jesus elevates into positive active love in Matthew 7:12.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Bless the Lord thy God alway, and desire of him that thy ways may be directed, and that all thy paths and counsels may prosper: for every nation hath not counsel; but the Lord himself giveth all good things, and he humbleth whom he will, as he will; now therefore, my son, remember my commandments, neither let them be put out of thy mind.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And now I signify this to thee, that I committed ten talents to Gabael the [son] of Gabrias at Rages in Media.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And fear not, my son, that we are made poor: for thou hast much wealth, if thou fear God, and depart from all sin, and do that which is pleasing in his sight.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "book": "Psalms of Solomon",
+  "chapter": 2,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · MESSIANIC",
+  "translation": "G. B. Gray / R. H. Charles (1913 · Public Domain)",
+  "manifest_badge": "Ps Sol 2",
+  "chapter_summary": "Psalms of Solomon 2 (37 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “[A Psalm Of Solomon. Concerning Jerusalem…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 2:11; Revelation 2:27; Revelation 19:15; Matthew 1:1.",
+  "lxx_structural_note": "Eighteen Pharisaic-era hymns composed ~63–40 BC after Pompey's desecration of Jerusalem. Crucial witness to pre-Christian Jewish messianic expectation: Psalms of Solomon 17–18 depicts the sinless Son of David shattering nations with an iron rod (Ps 2:9) and is the earliest extant text calling him 'Christ the Lord' (Christos Kyrios, 17:32 → Luke 2:11).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[A Psalm Of Solomon. Concerning Jerusalem.] When the sinner waxed proud, with a battering-ram he cast down fortified walls, And Thou didst not restrain (him).",
+      "highlights": [
+        {
+          "phrase": "Solomon. Concerning Jerusalem.] When the sinner",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Alien nations ascended Thine altar, They trampled (it) proudly with their sandals;",
+      "highlights": [
+        {
+          "phrase": "Alien nations ascended Thine altar",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Because the sons of Jerusalem had defiled the holy things of the Lord, Had profaned with iniquities the offerings of God.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Therefore He said: Cast them far from Me;",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "It was set at naught before God, It was utterly dishonoured;",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "The sons and the daughters were in grievous captivity, Sealed (was) their neck, branded (was it) among the nations.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "According to their sins hath He done unto them, For He hath left them in the hands of them that prevailed.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "He hath turned away His face from pitying them, Young and old and their children together;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For they had done evil one and all, in not hearkening.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the heavens were angry, And the earth abhorred them;",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For no man upon it had done what they did,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the earth recognized all Thy righteous judgments, O God.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "They set the sons of Jerusalem to be mocked at in return for (the) harlots in her; Every wayfarer entered in in the full light of day.",
+      "highlights": [
+        {
+          "phrase": "the full light of day",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "They made mock with their transgressions, as they themselves were wont to do; In the full light of day they revealed their iniquities.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Because they had defiled themselves with unnatural intercourse.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "(And yet) I will justify Thee, O God, in uprightness of heart, For in Thy judgments is Thy righteousness (displayed), O God.",
+      "highlights": [
+        {
+          "phrase": "is Thy righteousness (displayed), O God",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "For Thou hast rendered to the sinners according to their deeds, Yea according to their sins, which were very wicked.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Thou hast uncovered their sins, that Thy judgment might be manifest; Thou hast wiped out their memorial from the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "For the nations reproached Jerusalem, trampling it down; Her beauty was dragged down from the throne of glory.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "She girded on sackcloth instead of comely raiment, A rope (was) about her head instead of a crown.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "She put off the glorious diadem which God had set upon her, In dishonor was her beauty cast upon the ground.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And I saw and entreated the Lord and said, Long enough, O Lord, has Thine hand been heavy on Israel, in bringing the nations upon (them).",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For they have made sport unsparingly in wrath and fierce anger; And they will make an utter end, unless Thou, O Lord, rebuke them in Thy wrath.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "For they have done it not in zeal, but in lust of soul, Pouring out their wrath upon us with a view to rapine.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Delay not, O God, to recompense them on (their) heads, To turn the pride of the dragon into dishonour.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And I had not long to wait before God showed me the insolent one Slain on the mountains of Egypt, Esteemed of less account than the least on land and sea;",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "His body, ( too,) borne hither and thither on the billows with much insolence, With none to bury (him), because He had rejected him with dishonour.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "He reflected not that he was man. And reflected not on the latter end;",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "He said: I will be lord of land and sea; And he recognized not that it is God who is great, Mighty in His great strength.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "He is king over the heavens, And judgeth kings and kingdoms.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "(It is He) who setteth me up in glory, And bringeth down the proud to eternal destruction in dishonour, Because they knew Him not.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And now behold, ye princes of the earth, the judgment of the Lord, For a great king and righteous (is He), judging (all) that is under heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Bless God, ye that fear the Lord with wisdom, For the mercy of the Lord will be upon them that fear Him, in the Judgment;",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "So that He will distinguish between the righteous and the sinner, (And) recompense the sinners for ever according to their deeds;",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And have mercy on the righteous, (delivering him) from the affliction of the sinner, And recompensing the sinner for what he hath done to the righteous.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "For the Lord is good to them that call upon Him in patience, Doing according to His mercy to His pious ones, Establishing (them) at all times before Him in strength.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Blessed be the Lord for ever before His servants.",
+      "highlights": []
+    }
+  ]
+}

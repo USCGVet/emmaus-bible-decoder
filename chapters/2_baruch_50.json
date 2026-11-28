@@ -1,0 +1,90 @@
+{
+  "book": "2 Baruch",
+  "chapter": 50,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 50",
+  "chapter_summary": "God answers Baruch’s question from ch. 49: **the earth will first restore the dead unchanged in form** so the living recognize them and confirm bodily resurrection (**vv. 2–4**) — setting up the dazzling **glorified transformation** of ch. 51!",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And He answered and said unto me: \"Hear, Baruch, this word, and write in the remembrance of thy heart all that thou shalt learn.",
+      "highlights": [
+        {
+          "phrase": "And He answered and said unto",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "For the earth shall then assuredly restore the dead, which it now receives, in order to preserve them, making no change in their form, but as it has received, so shall it restore them, and as I delivered them unto it, so also shall it raise them.",
+      "highlights": [
+        {
+          "phrase": "earth shall then assuredly restore the dead, which it now receives, in order to preserve them, making no change in their form",
+          "type": "typology_clock",
+          "preview": "Stage 1: Real recognizable bodily resurrection—just as the disciples recognized the risen Jesus' scarred hands & side (Luke 24:39; John 20:27)!",
+          "hebrew": "תְּחִיַּת הַמֵּתִים (techiyat ha-metim — “bodily resurrection of the dead”)",
+          "lxx_greek": "ἀνάστασις νεκρῶν (anastasis nekrōn — “resurrection of the dead”)",
+          "nt_key": "1 Corinthians 15:35–44; Luke 24:39; John 20:27; Revelation 20:13",
+          "note": "2 Baruch 50–51 solves the 'same body vs. changed body' tension in two steps: first genuine recognizable bodily resurrection (50:2–4), then radiant angelic transformation for the justified (51:1–10)—remarkably paralleling Paul's 'we shall all be changed' (1 Cor 15:51–53)!",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For then it will be necessary to show to the living that the dead have come to life again, and that those who had departed have returned (again).",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And it shall come to pass, when they have severally recognized those whom they now know, then judgement will grow strong, and those things which before were spoken of will come.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "2bar49_1cor15_resurrection",
+      "kind": "table",
+      "title": "2 Baruch 49–51 ⇄ 1 Corinthians 15:35–53 (The Resurrection Body)",
+      "subtitle": "How late-1st-century Jewish apocalyptic and the Apostle Paul answer the exact same question",
+      "columns": [
+        "Question / Theme",
+        "2 Baruch 49–51 (~AD 95)",
+        "Paul in 1 Corinthians 15 (~AD 55)"
+      ],
+      "rows": [
+        [
+          "The Question",
+          "“In what shape will they live… or wilt Thou change them?” (49:2–3)",
+          "“How are the dead raised up? With what body do they come?” (15:35)"
+        ],
+        [
+          "Bodily Continuity",
+          "Earth restores the dead recognizably (50:2–4)",
+          "Sown seed rises in real bodily continuity (15:37–44)"
+        ],
+        [
+          "Glorious Change",
+          "“Their splendour shall be glorified in changes… equal to the stars” (51:3, 10)",
+          "“Star differeth from star in glory… we shall all be changed” (15:41, 51–52)"
+        ],
+        [
+          "Undying World",
+          "“acquire and receive the world which does not die” (51:3)",
+          "“this mortal must put on immortality” (15:53–54)"
+        ]
+      ]
+    }
+  ]
+}

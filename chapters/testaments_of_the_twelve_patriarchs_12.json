@@ -1,0 +1,373 @@
+{
+  "book": "Testaments of the Twelve Patriarchs",
+  "chapter": 12,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · PATRIARCHAL",
+  "translation": "Ante-Nicene Fathers Vol. 8 (1885 · Public Domain)",
+  "manifest_badge": "T. Benjamin",
+  "chapter_summary": "Testament of Benjamin · A Pure Mind: Testaments of the Twelve Patriarchs 12 (63 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with “The record of the words of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Matthew 3:16; Luke 17:3–4; Matthew 25:35–36; Hebrews 7:14–17.",
+  "lxx_structural_note": "Twelve deathbed addresses modeled on Genesis 49 (with Aramaic Levi & Hebrew Naphtali roots found at Qumran, later transmitted and glossed by early Christians). Rich witness to Second Temple ethics of heart-forgiveness (T. Gad 6 → Luke 17:3–4), Joseph-Christ typology, and Levi/Judah priest-king messianism (T. Levi 18 → Matt 3:16; Heb 7).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The record of the words of Benjamin, which he set forth to his sons, after he had lived a hundred and twenty years.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he kissed them, and said: As Isaac was born to Abraham in his hundredth year, so also was I to Jacob.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Now since Rachel died in giving me birth, I had no milk; therefore I was suckled by Bilhah her handmaid.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For Rachel remained barren for twelve years after that she had borne Joseph: and she prayed the Lord with fasting twelve days, and she conceived and bare me.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For our father loved Rachel dearly, and prayed that he might see two sons born from her: therefore was I called the son of days, which is Benjamin.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "When therefore I went into Egypt, and Joseph my brother recognised me, he said unto me, What did they tell my father in that they sold me? And I said unto him, They dabbled thy coat with blood and sent it, and said, Look if this is the coat of thy son.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he said to me, Even so, brother; for when the Ishmaelites took me, one of them stripped off my coat, and gave me a girdle, and scourged me, and bade me run.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And as he went away to hide my garment, a lion met him, and slew him; and so his fellows were afraid, and sold me to their companions.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Do ye also therefore, my children, love the Lord God of heaven, and keep His commandments, and be followers of the good and holy man Joseph; and let your mind be unto good, even as ye know me.",
+      "highlights": [
+        {
+          "phrase": "keep His commandments, and be followers",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "He that hath his mind good seeth all things rightly.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Fear ye the Lord, and love your neighbour; and even though the spirits of Beliar allure you into all troublous wickedness, yet shall no troublous wickedness have dominion over you, even as it had not over Joseph my brother.",
+      "highlights": [
+        {
+          "phrase": "spirits of Beliar allure you into",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "How many men wished to slay him, and God shielded him! For he that feareth God and loveth his neighbour cannot be smitten by Beliar's spirit of the air, being shielded by the fear of God; nor can he be ruled over by the device of men or of beasts, for he is aided by the love of the Lord which he hath towards his neighbour.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For he even besought our father Jacob that he would pray for our brethren, that the Lord would not impute to them the evil that they devised concerning Joseph.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And thus Jacob cried out, My child Joseph, thou hast prevailed over the bowels of thy father Jacob.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And he embraced him, and kissed him for two hours, saying, In thee shall be fulfilled the prophecy of heaven concerning the Lamb of God, even the Saviour of the world, that spotless shall He be delivered up for transgressors, and sinless shall He be put to death for ungodly men in the blood of the covenant, for the salvation of the Gentiles and of Israel, and shall destroy Beliar, and them that serve him.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Know ye, my children, the end of the good man? Be followers of his compassion in a good mind, that ye also may wear crowns of glory.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The good man hath not a dark eye; for he showeth mercy to all men, even though they be sinners, even though they devise evil concerning him.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "So he that doeth good overcometh the evil, being shielded by Him that is good; and he loveth the righteous as his own soul.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "If any one is glorified, he envieth him not; if any one is enriched, he is not jealous; if any one is valiant, he praiseth him; he trusteth and laudeth him that is sober-minded; he showeth mercy to the poor; he is kindly disposed toward the weak; he singeth the praises of God; as for him who hath the fear of God, he protecteth him as with a shield; him that loveth God he aideth; him that rejecteth the Most High he admonisheth and turneth back; and him that hath the grace of a good spirit, he loveth even as his own soul.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "If ye have a good mind, my children, then will both wicked men be at peace with you, and the profligate will reverence you and turn unto good; and the covetous shall not only cease from their inordinate desire, but shall even give the fruits of their covetousness to them that are afflicted.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "If ye do well, even the unclean spirits shall flee from you; yea, the very beasts shall flee from you in dread.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "For where the reverence for good works is present unto the mind, darkness fleeth away from him.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For if any one is injurious to a holy man, he repenteth; for the holy man showeth pity on his reviler, and holdeth his peace.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And if any one betray a righteous soul, and the righteous man, though praying, be humbled for a little while, yet not long after he appeareth far more glorious, even as was Joseph my brother.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "The mind of the good man is not in the power of the deceit of the spirit of Beliar, for the angel of peace guideth his soul.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "He gazeth not passionately on corruptible things, nor gathereth together riches unto desire of pleasure; he delighteth not in pleasure, he hurteth not his neighbour, he pampereth not himself with food, he erreth not in the pride of his eyes, for the Lord is his portion.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "The good mind admitteth not the glory and dishonour of men, neither knoweth it any guile or lie, fighting or reviling; for the Lord dwelleth in him and lighteth up his soul, and he rejoiceth towards all men at every time.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "The good mind hath not two tongues, of blessing and of cursing, of insult and of honour, of sorrow and of joy, of quietness and of trouble, of hypocrisy and of truth, of poverty and of wealth; but it hath one disposition, pure and uncorrupt, concerning all men.",
+      "highlights": [
+        {
+          "phrase": "and of truth, of poverty and",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "It hath no double sight, nor double hearing; for in everything which he doeth, or speaketh, or seeth, he knoweth that the Lord watcheth his soul, and he cleanseth his mind that he be not condemned by God and men.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "But of Beliar every work is twofold, and hath no singleness.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Flee ye therefore, my children, the evil-doing of Beliar; for it giveth a sword to them that obeyeth, and the sword is the mother of seven evils.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "First the mind conceiveth through Beliar, and first there is envy; secondly, desperation; thirdly, tribulation; fourthly, captivity; fifthly, neediness; sixthly, trouble; seventhly, desolation.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Therefore also Cain is delivered over to seven vengeances by God, for in every hundred years the Lord brought one plague upon him.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Two hundred years he suffered, and in the nine hundredth year he was brought to desolation at the flood, for Abel his righteous brother's sake.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "In seven hundred years was Cain judged, and Lamech in seventy times seven; because for ever those who are likened unto Cain in envy unto hatred of brethren shall be judged with the same punishment.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Do ye also therefore, my children, flee ill-doing, envy, and hatred of brethren, and cleave to goodness and love.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "He that hath a pure mind in love, looketh not after a woman unto fornication; for he hath no defilement in his heart, because the Spirit of God resteth in him.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "For as the sun is not defiled by shining over dung and mire, but rather drieth up both and driveth away the ill smell: so also the pure mind, constrained among the defilements of the earth, rather edifieth, and itself suffereth no defilement.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "Now I suppose, from the words of the righteous Enoch, that there will be also evil-doings among you: for ye will commit fornication with the fornication of Sodom, and shall perish all save a few, and will multiply inordinate lusts with women; and the kingdom of the Lord shall not be among you, for forthwith He will take it away.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "Nevertheless the temple of God shall be built in your portion, and shall be glorious among you.",
+      "highlights": [
+        {
+          "phrase": "Nevertheless the temple of God shall",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 41,
+      "text": "For He shall take it, and the twelve tribes shall be gathered together there, and all the Gentiles, until the Most High shall send forth His salvation in the visitation of His only-begotten one.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And He shall enter into the front of the temple, and there shall the Lord be treated with outrage, and He shall be lifted up upon a tree.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And the veil of the temple shall be rent, and the Spirit of God shall descend upon the Gentiles as fire poured forth.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And He shall arise from the grave, and shall ascend from earth into heaven: and I know how lowly He shall be upon the earth, and how glorious in the heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "Now when Joseph was in Egypt, I longed to see his visage and the form of his countenance; and through the prayers of Jacob my father I saw him, while awake in the daytime, in his full and perfect shape.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "Know ye therefore, my children, that I am dying.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "Work therefore truth and righteousness each one with his neighbour, and judgment unto faithful doing, and keep the law of the Lord and His commandments; for these things do I teach you instead of all inheritance.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "Do ye also therefore give them to your children for an everlasting possession; for so did both Abraham, and Isaac, and Jacob.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "All these things they gave us for an inheritance, saying, Keep the commandments of God until the Lord shall reveal His salvation to all nations.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "Then shall ye see Enoch, Noah, and Shem, and Abraham, and Isaac, and Jacob, arising on the right hand in gladness.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "Then shall we also arise, each one over our tribe, worshipping the King of heaven, who appeared upon the earth in the form of a man of humility.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "And as many as believed on Him on the earth shall rejoice with Him; and then shall all men arise, some unto glory and some unto shame.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "And the Lord shall judge Israel first, even for the wrong they did unto Him; for when He appeared as a deliverer, God in the flesh, they believed Him not.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "And then shall He judge all the Gentiles, as many as believed Him not when He appeared upon earth.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "And He shall reprove Israel among the chosen ones of the Gentiles, even as He reproved Esau among the Midianites, who deceived their brethren, so that they fell into fornication and idolatry; and they were alienated from God, and became as they that were no children in the portion of them that fear the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "But if ye walk in holiness in the presence of the Lord, ye shall dwell in hope again in me, and all Israel shall be gathered unto the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "And I shall no longer be called a ravening wolf on account of your ravages, but a worker of the Lord, distributing food to them that work what is good.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "And one shall rise up from my seed in the latter times, beloved of the Lord, hearing upon the earth His voice, enlightening with new knowledge all the Gentiles, bursting in upon Israel for salvation with the light of knowledge, and tearing it away from it like a wolf, and giving it to the synagogue of the Gentiles.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "And until the consummation of the ages shall he be in the synagogues of the Gentiles, and among their rulers, as a strain of music in the mouth of all; and he shall be inscribed in the holy books, both his work and his word, and he shall be a chosen one of God for ever; and because of him my father Jacob instructed me, saying, He shall fill up that which lacketh of thy tribe.",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "And when he finished his words, he said: I charge you, my children, carry up my bones out of Egypt, and bury me at Hebron, near my fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "So Benjamin died a hundred and twenty-five years old, in a good old age, and they placed him in a coffin.",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "And in the ninety-first year of the departure of the children of Israel from Egypt, they and their brethren brought up the bones of their fathers secretly in a place which is called Canaan; and they buried them in Hebron, by the feet of their fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "And they returned from the land of Canaan, and dwelt in Egypt until the day of their departing from the land of Egypt.",
+      "highlights": []
+    }
+  ],
+  "chapter_subtitle": "Testament of Benjamin · A Pure Mind"
+}

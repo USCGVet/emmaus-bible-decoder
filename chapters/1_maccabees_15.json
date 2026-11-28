@@ -1,0 +1,240 @@
+{
+  "book": "1 Maccabees",
+  "chapter": 15,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 15",
+  "chapter_summary": "1 Maccabees 15 (41 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Moreover Antiochus son of Demetrius the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to John 10:22; Matthew 24:15–16; Hebrews 11:34–38; 2 Thessalonians 2:4.",
+  "lxx_structural_note": "Primary historical chronicle of the Maccabean Revolt against Antiochus IV Epiphanes (175–134 BC). Records the historical 'Abomination of Desolation' (1 Macc 1:54 → Dan 11:31 / Matt 24:15) and the institution of Hanukkah / Feast of Dedication (1 Macc 4:52–59 → John 10:22).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Moreover Antiochus son of Demetrius the king sent letters from the isles of the sea unto Simon the priest and prince of the Jews, and to all the people;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "the contents whereof were these: King Antiochus to Simon the high priest and prince of his nation, and to the people of the Jews, greeting:",
+      "highlights": [
+        {
+          "phrase": "Simon the high priest and prince",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Forasmuch as certain pestilent men have usurped the kingdom of our fathers, and my purpose is to challenge it again, that I may restore it to the old estate, and to that end have gathered a multitude of foreign soldiers together, and prepared ships of war;",
+      "highlights": [
+        {
+          "phrase": "usurped the kingdom of our fathers",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "my meaning also being to go through the country, that I may be avenged of them that have destroyed it, and made many cities in the kingdom desolate:",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "now therefore I confirm unto thee all the oblations which the kings before me granted thee, and whatsoever gifts besides they granted.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "I give thee leave also to coin money for thy country with thine own stamp.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And as concerning Jerusalem and the sanctuary, let them be free; and all the armour that thou hast made, and fortresses that thou hast built, and keepest in thine hands, let them remain unto thee.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And if any thing be, or shall be, owing to the king, let it be forgiven thee from this time forth for evermore.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Furthermore, when we have obtained our kingdom, we will honour thee, and thy nation, and thy temple, with great honour, so that your honour shall be known throughout the world.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "In the hundred threescore and fourteenth year went Antiochus into the land of his fathers: at which time all the forces came together unto him, so that few were left with Tryphon.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Wherefore being pursued by king Antiochus, he fled unto Dora, which lieth by the sea side:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "for he saw that troubles came upon him all at once, and that his forces had forsaken him.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Then camped Antiochus against Dora, having with him an hundred and twenty thousand men of war, and eight thousand horsemen.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And when he had compassed the city round about, and joined ships close to the town on the sea side, he vexed the city by land and by sea, neither suffered he any to go out or in.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "In the mean season came Numenius and his company from Rome, having letters to the kings and countries; wherein were written these things:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Lucius, consul of the Romans unto king Ptolemee, greeting:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The Jews' ambassadors, our friends and confederates, came unto us to renew the old friendship and league, being sent from Simon the high priest, and from the people of the Jews:",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and they brought a shield of gold of a thousand pound.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "We thought it good therefore to write unto the kings and countries, that they should do them no harm, nor fight against them, their cities, or countries, nor yet aid their enemies against them.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "It seemed also good to us to receive the shield of them.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "If therefore there be any pestilent fellows, that have fled from their country unto you, deliver them unto Simon the high priest, that he may punish them according to their own law.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "The same things wrote he likewise unto Demetrius the king, and Attalus, to Ariarathes, and Arsaces,",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "and to all the countries, and to Sampsames, and the Lacedemonians, and to Delus, and Myndus, and Sicyon, and Caria, and Samos, and Pamphylia, and Lycia, and Halicarnassus, and Rhodus, and Phaselis, and Cos, and Side, and Aradus, and Gortyna, and Cnidus, and Cyprus, and Cyrene.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the copy hereof they wrote to Simon the high priest.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "So Antiochus the king camped against Dora the second [day], assaulting it continually, and making engines, by which means he shut up Tryphon, that he could neither go out nor in.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "At that time Simon sent him two thousand chosen men to aid him; silver also, and gold, and much armour.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Nevertheless he would not receive them, but brake all the covenants which he had made with him afore, and became strange unto him.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Furthermore he sent unto him Athenobius, one of his friends, to commune with him, and say, Ye withhold Joppe and Gazara, with the tower that is in Jerusalem, which are cities of my realm.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "The borders thereof ye have wasted, and done great hurt in the land, and got the dominion of many places within my kingdom.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Now therefore deliver the cities which ye have taken, and the tributes of the places, whereof ye have gotten dominion without the borders of Judea:",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "or else give me for them five hundred talents of silver; and for the harm that ye have done, and the tributes of the cities, other five hundred talents: if not, we will come and fight against you.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "So Athenobius the king's friend came to Jerusalem: and when he saw the glory of Simon, and the cupboard of gold and silver plate, and his great attendance, he was astonished, and told him the king's message.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Then answered Simon, and said unto him, We have neither taken other men's land, nor holden that which appertaineth to others, but the inheritance of our fathers, which our enemies had wrongfully in possession a certain time.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Wherefore we, having opportunity, hold the inheritance of our fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And whereas thou demandest Joppe and Gazara, albeit they did great harm unto the people in our country, yet will we give an hundred talents for them. Hereunto Athenobius answered him not a word;",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "but returned in a rage to the king, and made report unto him of these speeches, and of the glory of Simon, and of all that he had seen: whereupon the king was exceeding wroth.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "In the mean time fled Tryphon by ship unto Orthosias.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Then the king made Cendebeus captain of the sea coast, and gave him an host of footmen and horsemen,",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "and commanded him to remove his host toward Judea: also he commanded him to build up Cedron, and to fortify the gates, and to war against the people; but as for the king [himself], he pursued Tryphon.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "So Cendebeus came to Jamnia, and began to provoke the people, and to invade Judea, and to take the people prisoners, and slay them.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And when he had built up Cedron, he set horsemen there, and an host [of footmen], to the end that issuing out they might make outroads upon the ways of Judea, as the king had commanded him.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "book": "Psalms of Solomon",
+  "chapter": 10,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · MESSIANIC",
+  "translation": "G. B. Gray / R. H. Charles (1913 · Public Domain)",
+  "manifest_badge": "Ps Sol 10",
+  "chapter_summary": "Psalms of Solomon 10 (8 verses) traces personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy; resisting idolatry and faithful endurance under trial. Opening with “[A Hymn Of Solomon.] Happy is…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 2:11; Revelation 2:27; Revelation 19:15; Matthew 1:1.",
+  "lxx_structural_note": "Eighteen Pharisaic-era hymns composed ~63–40 BC after Pompey's desecration of Jerusalem. Crucial witness to pre-Christian Jewish messianic expectation: Psalms of Solomon 17–18 depicts the sinless Son of David shattering nations with an iron rod (Ps 2:9) and is the earliest extant text calling him 'Christ the Lord' (Christos Kyrios, 17:32 → Luke 2:11).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[A Hymn Of Solomon.] Happy is the man whom the Lord remembereth with reproving, And whom He restraineth from the way of evil with strokes, That he may be cleansed from sin, that it may not be multiplied.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "He that maketh ready his back for strokes shall be cleansed, For the Lord is good to them that endure chastening.",
+      "highlights": [
+        {
+          "phrase": "them that endure chastening",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For He maketh straight the ways of the righteous, And doth not pervert (them) by His chastening.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the mercy of the Lord (is) upon them that love Him in truth,",
+      "highlights": [
+        {
+          "phrase": "Him in truth",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "For the testimony (is) in the law of the eternal covenant, The testimony of the Lord (is) on the ways of men in (His) visitation.",
+      "highlights": [
+        {
+          "phrase": "the eternal covenant, The testimony of",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Just and kind is our Lord in His judgments for ever, And Israel shall praise the name of the Lord in gladness.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the pious shall give thanks in the assembly of the people; And on the poor shall God have mercy in the gladness of Israel;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For good and merciful is God for ever, And the assemblies of Israel shall glorify the name of the Lord. The salvation of the Lord be upon the house of Israel unto everlasting gladness!",
+      "highlights": []
+    }
+  ]
+}

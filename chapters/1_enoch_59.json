@@ -1,0 +1,50 @@
+{
+  "book": "1 Enoch",
+  "chapter": 59,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 59",
+  "chapter_summary": "1 Enoch 59 (3 verses) traces messianic Son of Man & Elect One expectation; personified Wisdom, divine Word, and revelation. Opening with “In those days mine eyes saw…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In those days mine eyes saw the secrets of the lightnings, and of the lights, and the judgements they execute (lit. 'their judgement'): and they lighten for a blessing or a curse as the Lord of Spirits willeth.",
+      "highlights": [
+        {
+          "phrase": "as the Lord of Spirits willeth",
+          "type": "second_temple",
+          "preview": "Second Temple Messianic title bridging Daniel 7:13’s heavenly Son of Man straight to the Gospels.",
+          "hebrew": "בַּר אֱנָשׁ / מָשִׁיחַ (bar enash / Mashiach — “Son of Man / Anointed One”)",
+          "lxx_greek": "υἱὸς ἀνθρώπου / ἐκλεκτός / χριστός (huios anthrōpou / eklektos / christos — “Son of Man / Elect / Christ”)",
+          "nt_key": "Matthew 19:28; Matthew 25:31; John 5:27; Revelation 1:13",
+          "note": "This Second Temple messianic title bridges Daniel 7:13–14 and Isaiah 42:1 directly into First-Century expectation—explaining why Jesus’ self-designation as the enthroned “Son of Man” judging the nations (Matt 25:31; John 5:27) carried unmistakable divine courtroom weight.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And there I saw the secrets of the thunder, and how when it resounds above in the heaven, the sound thereof is heard, and he caused me to see the judgements executed on the earth, whether they be for well-being and blessing, or for a curse according to the word of the Lord of Spirits.",
+      "highlights": [
+        {
+          "phrase": "to the word of the Lord",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And after that all the secrets of the lights and lightnings were shown to me, and they lighten for blessing and for satisfying.",
+      "highlights": []
+    }
+  ]
+}

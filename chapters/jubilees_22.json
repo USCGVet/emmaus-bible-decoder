@@ -1,0 +1,207 @@
+{
+  "book": "Jubilees",
+  "chapter": 22,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 22",
+  "chapter_summary": "Jubilees 22 (30 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with “And it came to pass in…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass in the first week in the forty-fourth jubilee, in the second year, that is, the year in which Abraham died, that Isaac and Ishmael came from the Well of the Oath to celebrate the feast of weeks -that is, the feast of the first fruits of the harvest-to Abraham, their father, and Abraham rejoiced because his two sons had come.",
+      "highlights": [
+        {
+          "phrase": "the forty-fourth jubilee, in the second",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "For Isaac had many possessions in Beersheba, and Isaac was wont to go and see his possessions and to return to his father.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And in those days Ishmael came to see his father, and they both came together, and Isaac offered a sacrifice for a burnt offering, and presented it on the altar of his father which he had made in Hebron.",
+      "highlights": [
+        {
+          "phrase": "offered a sacrifice for a burnt",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And he offered a thank offering and made a feast of joy before Ishmael, his brother: and Rebecca made new cakes from the new grain, and gave them to Jacob, her son, to take them to Abraham, his father, from the first fruits of the land, that he might eat and bless the Creator of all things before he died.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And Isaac, too, sent by the hand of Jacob to Abraham a best thank offering, that he might eat and drink.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And he eat and drank, and blessed the Most High God, Who hath created heaven and earth, Who hath made all the fat things of the earth, And given them to the children of men That they might eat and drink and bless their Creator.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "'And now I give thanks unto Thee, my God, because thou hast caused me to see this day: behold, I am one hundred three score and fifteen years, an old man and full of days, and all my days have been unto me peace.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The sword of the adversary has not overcome me in all that Thou hast given me and my children all the days of my life until this day.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "My God, may Thy mercy and Thy peace be upon Thy servant, and upon the seed of his sons, that they may be to Thee a chosen nation and an inheritance from amongst all the nations of the earth from henceforth unto all the days of the generations of the earth, unto all the ages.'",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And he called Jacob and said: 'My son Jacob, may the God of all bless thee and strengthen thee to do righteousness, and His will before Him, and may He choose thee and thy seed that ye may become a people for His inheritance according to His will alway.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And do thou, my son, Jacob, draw near and kiss me.' And he drew near and kissed him, and he said: 'Blessed be my son Jacob And all the sons of God Most High, unto all the ages: May God give unto thee a seed of righteousness; And some of thy sons may He sanctify in the midst of the whole earth; May nations serve thee, And all the nations bow themselves before thy seed.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Be strong in the presence of men, And exercise authority over all the seed of Seth. Then thy ways and the ways of thy sons will be justified, So that they shall become a holy nation.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "May the Most High God give thee all the blessings Wherewith He has blessed me And wherewith He blessed Noah and Adam; May they rest on the sacred head of thy seed from generation to generation for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And may He cleanse thee from all unrighteousness and impurity, That thou mayest be forgiven all the transgressions; which thou hast committed ignorantly. And may He strengthen thee, And bless thee. And mayest thou inherit the whole earth,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And may He renew His covenant with thee. That thou mayest be to Him a nation for His inheritance for all the ages, And that He may be to thee and to thy seed a God in truth and righteousness throughout all the days of the earth.",
+      "highlights": [
+        {
+          "phrase": "God in truth and righteousness throughout",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "And do thou, my son Jacob, remember my words, And observe the commandments of Abraham, thy father: Separate thyself from the nations, And eat not with them: And do not according to their works, And become not their associate; For their works are unclean, And all their ways are a Pollution and an abomination and uncleanness.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "They offer their sacrifices to the dead And they worship evil spirits, And they eat over the graves, And all their works are vanity and nothingness.",
+      "highlights": [
+        {
+          "phrase": "they worship evil spirits, And they",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "They have no heart to understand And their eyes do not see what their works are, And how they err in saying to a piece of wood: 'Thou art my God,' And to a stone: 'Thou art my Lord and thou art my deliverer.' [And they have no heart.]",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And as for thee, my son Jacob, May the Most High God help thee And the God of heaven bless thee And remove thee from their uncleanness and from all their error.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Be thou ware, my son Jacob, of taking a wife from any seed of the daughters of Canaan; For all his seed is to be rooted out of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For, owing to the transgression of Ham, Canaan erred, And all his seed shall be destroyed from off the earth and all the residue thereof, And none springing from him shall be saved on the day of judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And as for all the worshippers of idols and the profane (b) There shall be no hope for them in the land of the living; (c) And there shall be no remembrance of them on the earth; (c) For they shall descend into Sheol, (d) And into the place of condemnation shall they go, As the children of Sodom were taken away from the earth So will all those who worship idols be taken away.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Fear not, my son Jacob, And be not dismayed, O son of Abraham: May the Most High God preserve thee from destruction, And from all the paths of error may he deliver thee.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "This house have I built for myself that I might put my name upon it in the earth: [it is given to thee and to thy seed for ever], and it will be named the house of Abraham; it is given to thee and to thy seed for ever; for thou wilt build my house and establish my name before God for ever: thy seed and thy name will stand throughout all generations of the earth.'",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And he ceased commanding him and blessing him.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And the two lay together on one bed, and Jacob slept in the bosom of Abraham, his father's father and he kissed him seven times, and his affection and his heart rejoiced over him.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And he blessed him with all his heart and said: 'The Most High God, the God of all, and Creator of all, who brought me forth from Ur of the Chaldees that he might give me this land to inherit it for ever, and that I might establish a holy seed-blessed be the Most High for ever.'",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And he blessed Jacob and said: 'My son, over whom with all my heart and my affection I rejoice, may Thy grace and Thy mercy be lift up upon him and upon his seed alway.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And do not forsake him, nor set him at nought from henceforth unto the days of eternity, and may Thine eyes be opened upon him and upon his seed, that Thou mayst preserve him, and bless him, and mayest sanctify him as a nation for Thine inheritance;",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And bless him with all Thy blessings from henceforth unto all the days of eternity, and renew Thy covenant and Thy grace with him and with his seed according to all Thy good pleasure unto all the generations of the earth.'",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "book": "Baruch",
+  "chapter": 3,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 3",
+  "chapter_summary": "Echoes **Deuteronomy 30:12–13** (*“Who hath gone up into heaven… Who hath gone over the sea?”*) and crowns it with the breathtaking climax: **“Afterward did He shew Himself upon earth, and conversed with men”** (**v. 37**)—bridging Moses straight into **Romans 10:6–8** and **John 1:14**!",
+  "lxx_structural_note": "Attributed to Jeremiah's scribe Baruch during the Babylonian exile; weaves Daniel 9's penitential prayer, Deuteronomy 30's heavenly Wisdom ('who has gone up to heaven?', Bar 3:29 → Rom 10:6), and Isaiah's comfort of Zion into Second Temple liturgy.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "O Lord Almighty, God of Israel, the soul in anguish, the troubled spirit, crieth unto thee.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Hear, O Lord, and have mercy; for thou art merciful: and have pity upon us, because we have sinned before thee.",
+      "highlights": [
+        {
+          "phrase": "and have mercy; for thou art",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For thou endurest for ever, and we perish utterly.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "O Lord Almighty, thou God of Israel, hear now the prayers of the dead Israelites, and of their children, which have sinned before thee, and not hearkened unto the voice of thee their God: for the which cause these plagues cleave unto us.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Remember not the iniquities of our forefathers: but think upon thy power and thy name now at this time.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For thou art the Lord our God, and thee, O Lord, will we praise.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And for this cause thou hast put thy fear in our hearts, to the intent that we should call upon thy name, and praise thee in our captivity: for we have called to mind all the iniquity of our forefathers, that sinned before thee.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Behold, we are yet this day in our captivity, where thou hast scattered us, for a reproach and a curse, and to be subject to payments, according to all the iniquities of our fathers, which departed from the Lord our God.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Hear, Israel, the commandments of life: give ear to understand wisdom.",
+      "highlights": [
+        {
+          "phrase": "to understand wisdom",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "How happeneth it, Israel, that thou art in thine enemies' land, that thou art waxen old in a strange country, that thou art defiled with the dead,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "that thou art counted with them that go down into the grave?",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Thou hast forsaken the fountain of wisdom.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For if thou hadst walked in the way of God, thou shouldest have dwelled in peace for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Learn where is wisdom, where is strength, where is understanding; that thou mayest know also where is length of days, and life, where is the light of the eyes, and peace.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Who hath found out her place? or who hath come into her treasures?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Where are the princes of the heathen, and such as ruled the beasts upon the earth;",
+      "highlights": [
+        {
+          "phrase": "of the heathen, and such as",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "they that had their pastime with the fowls of the air, and they that hoarded up silver and gold, wherein men trust, and made no end of their getting?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For they that wrought in silver, and were so careful, and whose works are unsearchable,",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "they are vanished and gone down to the grave, and others are come up in their stead.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Young men have seen light, and dwelt upon the earth; but the way of knowledge have they not known,",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "nor understood the paths thereof, nor laid hold of it: their children were far off from that way.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "It hath not been heard of in Chanaan, neither hath it been seen in Theman.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "The Agarenes that seek wisdom upon earth, the merchants of Meran and of Theman, the authors of fables, and searchers out of understanding; none of these have known the way of wisdom, or remembered her paths.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "O Israel, how great is the house of God! and how large is the place of his possession!",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Great, and hath none end; high, and unmeasurable.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "There were the giants famous from the beginning, that were of so great stature, and so expert in war.",
+      "highlights": [
+        {
+          "phrase": "were the giants famous from the",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "text": "Those did not the Lord choose, neither gave he the way of knowledge unto them:",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "but they were destroyed, because they had no wisdom, and perished through their own foolishness.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Who hath gone up into heaven, and taken her, and brought her down from the clouds?",
+      "highlights": [
+        {
+          "phrase": "Who hath gone up into heaven, and taken her, and brought her down from the clouds",
+          "type": "lxx_bridge",
+          "preview": "τίς ἀνέβη εἰς τὸν οὐρανόν → Second Temple bridge from Deut 30:12 straight to Paul's Romans 10:6 ('bring Christ down')!",
+          "hebrew": "מִי יַעֲלֶה־לָּנוּ הַשָּׁמַיְמָה (mi ya’aleh-lanu ha-shamaymah — “Who shall go up to heaven for us?”, Deut 30:12)",
+          "lxx_greek": "τίς ἀνέβη εἰς τὸν οὐρανὸν καὶ ἔλαβεν αὐτὴν (tis anebē eis ton ouranon kai elaben autēn — “who has gone up into heaven and taken her?”)",
+          "nt_key": "Romans 10:6–8; John 3:13; Deuteronomy 30:12–14",
+          "note": "Deuteronomy 30:12 asked who would ascend to heaven to bring down the commandment; Baruch 3:29–30 applies it to heavenly Wisdom; Paul in Romans 10:6–8 applies it directly to Christ descending in the Incarnation!",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "text": "Who hath gone over the sea, and found her, and will bring her for pure gold?",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "No man knoweth her way, nor thinketh of her path.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "But he that knoweth all things knoweth her, and hath found her out with his understanding: he that prepared the earth for evermore hath filled it with fourfooted beasts:",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "he that sendeth forth light, and it goeth, calleth it [again], and it obeyeth him with fear.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "The stars shined in their watches, and rejoiced: when he calleth them, they say, Here we be; and so with cheerfulness they shewed light unto him that made them.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "This is our God, and there shall none other be accounted of in comparison of him.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "He hath found out all the way of knowledge, and hath given it unto Jacob his servant, and to Israel his beloved.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Afterward did he shew himself upon earth, and conversed with men.",
+      "highlights": [
+        {
+          "phrase": "Afterward did he shew himself upon earth, and conversed with men",
+          "type": "second_temple",
+          "preview": "ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη → Cited by early Christians alongside John 1:14!",
+          "hebrew": "נִרְאָה בָאָרֶץ וְהִתְהַלֵּךְ בִּבְנֵי אָדָם (nir’ah va-aretz — “appeared on earth and walked among mortals”)",
+          "lxx_greek": "μετὰ τοῦτο ἐπὶ τῆς γῆς ὤφθη καὶ ἐν τοῖς ἀνθρώποις συνανεστράφη (epi tēs gēs ōphthē kai en tois anthrōpois synanestraphē — “appeared upon earth and lived/conversed among men”)",
+          "nt_key": "John 1:14; 1 Timothy 3:16; Philippians 2:7",
+          "note": "In Baruch's immediate context, the subject is Wisdom/Torah given to Jacob—yet early Christian apologists (Irenaeus, Lactantius, Athanasius) marveled at how its exact Greek wording ('appeared on earth and dwelt among men') anticipated the Incarnation of Christ (John 1:14; 1 Tim 3:16).",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

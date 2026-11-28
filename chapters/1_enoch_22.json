@@ -1,0 +1,133 @@
+{
+  "book": "1 Enoch",
+  "chapter": 22,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 22",
+  "chapter_summary": "Enoch visits the **divided chambers of Sheol/Hades** in the west—showing a luminous **bright spring of water** reserved for the righteous separated from the dark holding places of sinners (**vv. 3, 9, 13**) — the exact Second Temple map behind Jesus’ parable of **Lazarus & the Rich Man (Luke 16:19–31)**!",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And thence I went to another place, and he showed me in the west another great and high mountain and of hard rock.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And there was in it four hollow places, deep and wide and very smooth. How smooth are the hollow places and deep and dark to look at.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Then Raphael answered, one of the holy angels who was with me, and said unto me: 'These hollow places have been created for this very purpose, that the spirits of the souls of the dead should assemble therein, yea that all the souls of the children of men should assemble here. And these places have been made to receive them till the day of their judgement and till their appointed period ⌈till the period appointed⌉, till the great judgement (comes) upon them.'",
+      "highlights": [
+        {
+          "phrase": "Then Raphael answered, one of",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "I saw the spirits of the children of men who were dead, and their voice went forth to heaven and made suit.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Then I asked Raphael the angel who was with me, and I said unto him: 'This spirit--whose is it whose voice goeth forth and maketh suit?'",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he answered me saying: 'This is the spirit which went forth from Abel, whom his brother Cain slew, and he makes his suit against him till his seed is destroyed from the face of the earth, and his seed is annihilated from amongst the seed of men.'",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Then I asked regarding it, and regarding all the hollow places: 'Why is one separated from the other?'",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And he answered me and said unto me: 'These three have been made that the spirits of the dead might be separated. And such a division has been made for the spirits of the righteous, in which there is the bright spring of water.",
+      "highlights": [
+        {
+          "phrase": "spirits of the dead might be separated. And such a division has been made for the spirits of the righteous, in which there is the bright spring of water",
+          "type": "second_temple",
+          "preview": "Divided Hades compartments + bright spring of water for the righteous → Direct background to Luke 16:22–26!",
+          "hebrew": "שְׁאוֹל / מְעוֹן צַדִּיקִים (Sheol — “divided chambers of Sheol”)",
+          "lxx_greek": "χωρισθῶσιν τὰ πνεύματα τῶν νεκρῶν… πηγὴ τοῦ ὕδατος φῶς (chōristhōsin ta pneumata… pēgē tou hydatos — “that the spirits of the dead be separated… a bright spring of water”)",
+          "nt_key": "Luke 16:19–31; 1 Peter 3:19; 2 Peter 2:9; Revelation 6:9–11",
+          "note": "In Luke 16:19–31, Jesus steps directly into this exact Second Temple topography of Hades: a great gulf separating the comforted righteous from the tormented wicked, with the rich man begging for a single drop of water to cool his tongue!",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And such has been made for sinners when they die and are buried in the earth and judgement has not been executed on them in their lifetime.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Here their spirits shall be set apart in this great pain till the great day of judgement and punishment and torment of those who curse for ever, and retribution for their spirits. There He shall bind them for ever.",
+      "highlights": [
+        {
+          "phrase": "judgement and punishment and torment of",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And such a division has been made for the spirits of those who make their suit, who make disclosures concerning their destruction, when they were slain in the days of the sinners.",
+      "highlights": [
+        {
+          "phrase": "they were slain in the days",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Such has been made for the spirits of men who were not righteous but sinners, who were complete in transgression, and of the transgressors. they shall be companions: but their spirits shall not be slain in the day of judgement nor shall they be raised from thence.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Then I blessed the Lord of glory and said: 'Blessed be my Lord, the Lord of righteousness, who ruleth for ever.'",
+      "highlights": [
+        {
+          "phrase": "Lord of righteousness, who ruleth for",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

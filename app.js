@@ -485,7 +485,35 @@
     '2 pet': '2 Peter', '2 peter': '2 Peter',
     jude: 'Jude',
     rev: 'Revelation', revelation: 'Revelation',
-    '2 macc': '2 Maccabees', '2 maccabees': '2 Maccabees'
+    // Second Temple / Apocrypha historical witnesses
+    tob: 'Tobit', tobit: 'Tobit',
+    jdt: 'Judith', judith: 'Judith',
+    wis: 'Wisdom of Solomon', wisdom: 'Wisdom of Solomon', 'wisdom of solomon': 'Wisdom of Solomon',
+    sir: 'Sirach', sirach: 'Sirach', ecclus: 'Sirach', ecclesiasticus: 'Sirach', 'ben sira': 'Sirach',
+    bar: 'Baruch', baruch: 'Baruch', '1 baruch': 'Baruch',
+    'ep jer': 'Letter of Jeremiah', 'let jer': 'Letter of Jeremiah', 'letter of jeremiah': 'Letter of Jeremiah', 'epistle of jeremiah': 'Letter of Jeremiah',
+    'pr azar': 'Prayer of Azariah', azar: 'Prayer of Azariah', 'prayer of azariah': 'Prayer of Azariah', 'song of the three': 'Prayer of Azariah',
+    sus: 'Susanna', susanna: 'Susanna',
+    bel: 'Bel and the Dragon', 'bel and the dragon': 'Bel and the Dragon',
+    '1 macc': '1 Maccabees', '1 mac': '1 Maccabees', '1 maccabees': '1 Maccabees',
+    '2 macc': '2 Maccabees', '2 mac': '2 Maccabees', '2 maccabees': '2 Maccabees',
+    '3 macc': '3 Maccabees', '3 mac': '3 Maccabees', '3 maccabees': '3 Maccabees',
+    '4 macc': '4 Maccabees', '4 mac': '4 Maccabees', '4 maccabees': '4 Maccabees',
+    '1 esd': '1 Esdras', '1 esdras': '1 Esdras',
+    '2 esd': '2 Esdras', '2 esdras': '2 Esdras', '4 ezra': '2 Esdras', '4 esdras': '2 Esdras',
+    'pr man': 'Prayer of Manasseh', 'prayer of manasseh': 'Prayer of Manasseh', manasseh: 'Prayer of Manasseh',
+    'ps 151': 'Psalm 151', 'psalm 151': 'Psalm 151',
+    '1 en': '1 Enoch', '1 enoch': '1 Enoch', enoch: '1 Enoch',
+    jub: 'Jubilees', jubilees: 'Jubilees', 'book of jubilees': 'Jubilees',
+    'ps sol': 'Psalms of Solomon', 'pss sol': 'Psalms of Solomon', 'psalms of solomon': 'Psalms of Solomon',
+    'testaments of the twelve patriarchs': 'Testaments of the Twelve Patriarchs', 'twelve patriarchs': 'Testaments of the Twelve Patriarchs', testaments: 'Testaments of the Twelve Patriarchs',
+    'assump mos': 'Assumption of Moses', 'as mos': 'Assumption of Moses', 'assumption of moses': 'Assumption of Moses', 'testament of moses': 'Assumption of Moses', 't moses': 'Assumption of Moses',
+    '2 bar': '2 Baruch', '2 baruch': '2 Baruch', 'syriac baruch': '2 Baruch'
+  };
+
+  const PATRIARCH_CHAPTER_MAP = {
+    reuben: 1, simeon: 2, levi: 3, judah: 4, issachar: 5, zebulun: 6,
+    dan: 7, naphtali: 8, gad: 9, asher: 10, joseph: 11, benjamin: 12
   };
 
   const KEY_VERSES = {
@@ -939,6 +967,38 @@
     { book: 'Revelation', chapters: 22, section: 'NT · Revelation', testament: 'NT' }
   ];
 
+  const SECOND_TEMPLE_23 = [
+    // LXX Apocrypha · Narrative & Wisdom (Brenton 1851 Public Domain)
+    { book: 'Tobit', chapters: 14, section: 'LXX Apocrypha · Narrative & Wisdom', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: 'Judith', chapters: 16, section: 'LXX Apocrypha · Narrative & Wisdom', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: 'Wisdom of Solomon', chapters: 19, section: 'LXX Apocrypha · Narrative & Wisdom', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: 'Sirach', chapters: 51, section: 'LXX Apocrypha · Narrative & Wisdom', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: 'Baruch', chapters: 5, section: 'LXX Apocrypha · Narrative & Wisdom', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: 'Letter of Jeremiah', chapters: 1, section: 'LXX Apocrypha · Narrative & Wisdom', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: 'Psalm 151', chapters: 1, section: 'LXX Apocrypha · Narrative & Wisdom', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    // LXX Apocrypha · Additions & Histories (Brenton 1851 + WEB Public Domain)
+    { book: 'Prayer of Azariah', chapters: 1, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: 'LXX Dan 3 · Brenton' },
+    { book: 'Susanna', chapters: 1, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: 'Bel and the Dragon', chapters: 1, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: '1 Esdras', chapters: 9, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: 'Prayer of Manasseh', chapters: 1, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: '1 Maccabees', chapters: 16, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: '2 Maccabees', chapters: 15, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: '3 Maccabees', chapters: 7, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: '4 Maccabees', chapters: 18, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: 'LXX · Brenton 1851' },
+    { book: '2 Esdras', chapters: 16, section: 'LXX Apocrypha · Additions & Histories', testament: 'ST', sourceTag: '4 Ezra · WEB PD' },
+    // Enochic & Calendar Witnesses (R. H. Charles Public Domain)
+    { book: '1 Enoch', chapters: 108, section: 'Enochic & Calendar Witnesses', testament: 'ST', sourceTag: 'R. H. Charles 1912' },
+    { book: 'Jubilees', chapters: 50, section: 'Enochic & Calendar Witnesses', testament: 'ST', sourceTag: 'R. H. Charles 1917' },
+    // Additional Second Temple Witnesses (Public Domain)
+    { book: 'Psalms of Solomon', chapters: 18, section: 'Additional Second Temple Witnesses', testament: 'ST', sourceTag: 'G. B. Gray 1913' },
+    { book: 'Testaments of the Twelve Patriarchs', chapters: 12, section: 'Additional Second Temple Witnesses', testament: 'ST', sourceTag: 'ANF 1885 PD' },
+    { book: 'Assumption of Moses', chapters: 12, section: 'Additional Second Temple Witnesses', testament: 'ST', sourceTag: 'R. H. Charles 1897' },
+    { book: '2 Baruch', chapters: 87, section: 'Additional Second Temple Witnesses', testament: 'ST', sourceTag: 'R. H. Charles 1896' }
+  ];
+
+  const ALL_BOOKS = [...CANON_66, ...SECOND_TEMPLE_23];
+
   const state = {
     manifest: [],
     cache: {},
@@ -1132,7 +1192,39 @@
 
   function parseVerseReference(raw = '') {
     const clean = String(raw).replace(/\([^)]*\)/g, '').trim();
-    const m = clean.match(/^((?:[1-3]\s+)?[A-Za-z]+(?:\s+[A-Za-z]+)?)\s+(\d+)(?::(\d+))?/);
+
+    // Special case: Psalm 151:v -> psalm_151_1
+    const ps151 = clean.match(/^(?:ps(?:a|alm|alms)?\.?\s*151)(?::(\d+))?/i);
+    if (ps151) {
+      const verse = ps151[1] ? parseInt(ps151[1], 10) : 1;
+      return {
+        canonicalBook: 'Psalm 151',
+        slug: 'psalm_151',
+        chapter: 1,
+        verse,
+        chapterId: 'psalm_151_1',
+        lookupKey: `Psalm 151:1:${verse}`,
+        raw: String(raw).trim()
+      };
+    }
+
+    // Special case: T. Levi 18:2 / Testament of Judah 24:1 -> testaments_of_the_twelve_patriarchs_<1..12>
+    const tPat = clean.match(/^(?:t\.|test\.?|testament\s+of)\s+(reuben|simeon|levi|judah|issachar|zebulun|dan|naphtali|gad|asher|joseph|benjamin)\s+(\d+)(?::(\d+))?/i);
+    if (tPat) {
+      const chIdx = PATRIARCH_CHAPTER_MAP[tPat[1].toLowerCase()] || 1;
+      const verse = tPat[3] ? parseInt(tPat[3], 10) : parseInt(tPat[2], 10) || 1;
+      return {
+        canonicalBook: 'Testaments of the Twelve Patriarchs',
+        slug: 'testaments_of_the_twelve_patriarchs',
+        chapter: chIdx,
+        verse,
+        chapterId: `testaments_of_the_twelve_patriarchs_${chIdx}`,
+        lookupKey: `Testaments of the Twelve Patriarchs ${chIdx}:${verse}`,
+        raw: String(raw).trim()
+      };
+    }
+
+    const m = clean.match(/^((?:[1-4]\s+)?[A-Za-z]+\.?(?:\s+[A-Za-z]+\.?){0,3})\s+(\d+)(?::(\d+))?/);
     if (!m) return null;
     const rawBook = m[1].trim().toLowerCase().replace(/\./g, '');
     const canonicalBook = BOOK_ALIASES[rawBook] || m[1].trim();
@@ -1655,7 +1747,12 @@
     { name: 'Minor Prophets', testament: 'OT', books: ['Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi'] },
     { name: 'Gospels & Acts', testament: 'NT', books: ['Matthew', 'Mark', 'Luke', 'John', 'Acts'] },
     { name: 'Epistles', testament: 'NT', books: ['Romans', '1 Corinthians', '2 Corinthians', 'Galatians', 'Ephesians', 'Philippians', 'Colossians', '1 Thessalonians', '2 Thessalonians', '1 Timothy', '2 Timothy', 'Titus', 'Philemon', 'Hebrews', 'James', '1 Peter', '2 Peter', '1 John', '2 John', '3 John', 'Jude'] },
-    { name: 'Revelation', testament: 'NT', books: ['Revelation'] }
+    { name: 'Revelation', testament: 'NT', books: ['Revelation'] },
+    // Non-Canonical Second Temple & Apocrypha Historical Witnesses
+    { name: 'LXX Apocrypha · Narrative & Wisdom', testament: 'ST', books: ['Tobit', 'Judith', 'Wisdom of Solomon', 'Sirach', 'Baruch', 'Letter of Jeremiah', 'Psalm 151'] },
+    { name: 'LXX Apocrypha · Additions & Histories', testament: 'ST', books: ['Prayer of Azariah', 'Susanna', 'Bel and the Dragon', '1 Esdras', 'Prayer of Manasseh', '1 Maccabees', '2 Maccabees', '3 Maccabees', '4 Maccabees', '2 Esdras'] },
+    { name: 'Enochic & Calendar Witnesses', testament: 'ST', books: ['1 Enoch', 'Jubilees'] },
+    { name: 'Additional Second Temple Witnesses', testament: 'ST', books: ['Psalms of Solomon', 'Testaments of the Twelve Patriarchs', 'Assumption of Moses', '2 Baruch'] }
   ];
 
   function getManifestById(id) {
@@ -1670,7 +1767,8 @@
 
   function updateCanonBadge() {
     if (dom.canonBadgeText) {
-      dom.canonBadgeText.textContent = '66 Books';
+      const hasST = state.manifest.some((m) => m.testament === 'ST');
+      dom.canonBadgeText.textContent = hasST ? '66 + 23 ST' : '66 Books';
     }
   }
 
@@ -1687,7 +1785,10 @@
     if (dom.pickerTriggerLxx) {
       let lxxText = '';
       let isShifted = false;
-      if (entry && entry.lxxLabel) {
+      const isST = (entry?.testament || state.chapterData?.testament) === 'ST';
+      if (isST) {
+        lxxText = entry?.lxxLabel || '2T Witness';
+      } else if (entry && entry.lxxLabel) {
         isShifted = Boolean(entry.lxxDiff);
         lxxText = isShifted ? `⇄ ${entry.lxxLabel}` : entry.lxxLabel;
       } else if (state.chapterData) {
@@ -1701,7 +1802,8 @@
       }
       dom.pickerTriggerLxx.hidden = !lxxText;
       dom.pickerTriggerLxx.textContent = lxxText;
-      dom.pickerTriggerLxx.classList.toggle('is-shifted', isShifted);
+      dom.pickerTriggerLxx.classList.toggle('is-shifted', !isST && isShifted);
+      dom.pickerTriggerLxx.classList.toggle('is-st', isST);
     }
   }
 
@@ -1727,12 +1829,17 @@
   function parsePickerQuickJump(rawQuery) {
     const q = String(rawQuery || '').trim();
     if (!q) return null;
-    const m = q.match(/^([1-3]?\s*[a-zA-Z]+(?:\s+[a-zA-Z]+)?)\s+(\d+)(?::(\d+))?$/);
+    const parsedRef = parseVerseReference(q);
+    if (parsedRef) {
+      const direct = getManifestById(parsedRef.chapterId);
+      if (direct) return { entry: direct, verseNum: q.includes(':') ? parsedRef.verse : null };
+    }
+    const m = q.match(/^([1-4]?\s*[a-zA-Z]+(?:\s+[a-zA-Z]+){0,3})\s+(\d+)(?::(\d+))?$/);
     if (!m) return null;
     const bkPart = m[1].trim().toLowerCase().replace(/\./g, '');
     const chNum = parseInt(m[2], 10);
     const vNum = m[3] ? parseInt(m[3], 10) : null;
-    const matchBook = CANON_66.find(
+    const matchBook = ALL_BOOKS.find(
       (b) =>
         b.book.toLowerCase() === bkPart ||
         b.book.toLowerCase().startsWith(bkPart) ||
@@ -1755,19 +1862,25 @@
     if (dom.pickerFilterBar) dom.pickerFilterBar.hidden = isChaptersView;
 
     if (isChaptersView) {
-      const bookMeta = CANON_66.find((b) => b.book === state.pickerBook);
+      const bookMeta = ALL_BOOKS.find((b) => b.book === state.pickerBook);
       const chList = getManifestByBook(state.pickerBook);
       const shiftedCount = chList.filter((c) => c.lxxDiff).length;
       const lxxAltBook = chList.find((c) => c.lxxBook)?.lxxBook || '';
-      const isOT = (bookMeta?.testament || chList[0]?.testament) === 'OT';
+      const bkTest = bookMeta?.testament || chList[0]?.testament || 'OT';
+      const isOT = bkTest === 'OT';
+      const isST = bkTest === 'ST';
 
       if (dom.pickerKicker) {
-        dom.pickerKicker.textContent = isOT
+        dom.pickerKicker.textContent = isST
+          ? `✦ Second Temple / Apocrypha Witness (Non-Canonical) · ${bookMeta?.sourceTag || 'Public Domain'}`
+          : isOT
           ? `Old Testament · Brenton LXX${lxxAltBook ? ` (${lxxAltBook})` : ''}`
           : 'New Testament · KJV / GNT';
       }
       $('#canonModalTitle').textContent = state.pickerBook;
-      dom.canonProgressLine.innerHTML = isOT
+      dom.canonProgressLine.innerHTML = isST
+        ? `<strong>${chList.length}</strong> chapters · Historical Second Temple / Apocrypha witness (${escapeHtml(bookMeta?.sourceTag || 'Public Domain')}) — separate from the 66-book Canon`
+        : isOT
         ? `<strong>${chList.length}</strong> chapters · ${
             shiftedCount
               ? `<strong>${shiftedCount}</strong> chapters shift in LXX numbering (highlighted in gold)`
@@ -1813,12 +1926,14 @@
         .map((c) => {
           const isCur = state.currentId === c.id;
           const hasNote = noteChSet.has(c.id);
-          const lxxSub = c.testament === 'OT'
+          const lxxSub = c.testament === 'ST'
+            ? c.lxxLabel || '2T Witness'
+            : c.testament === 'OT'
             ? c.lxxDiff
               ? `⇄ ${c.lxxLabel}`
               : c.lxxLabel || `LXX ${c.chapter}`
             : 'GNT';
-          const cls = ['picker-ch-tile', c.lxxDiff ? 'is-shifted' : '', isCur ? 'is-current' : '']
+          const cls = ['picker-ch-tile', c.lxxDiff ? 'is-shifted' : '', c.testament === 'ST' ? 'is-st' : '', isCur ? 'is-current' : '']
             .filter(Boolean)
             .join(' ');
           const tip = `${c.label} (${c.lxxLabel || ''})${hasNote ? ' · Has personal notes' : ''}`;
@@ -1832,11 +1947,16 @@
         })
         .join('');
 
+      const stChBanner = isST
+        ? `<div class="st-witness-banner"><strong>✦ Non-Canonical Second Temple Witness:</strong> Included for historical background, Septuagint Greek vocabulary, and Apostolic echoes — distinct from the 66-book inspired Canon.</div>`
+        : '';
+
       dom.canonBody.innerHTML = `
         ${quickHtml}
+        ${stChBanner}
         <div class="picker-chapters-bar">
           <div class="picker-chapters-note">
-            Tap any chapter to open · <span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent-emerald);vertical-align:middle;margin:0 3px;"></span> = your study notes
+            Tap any chapter to open${!isST ? ' · <span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent-emerald);vertical-align:middle;margin:0 3px;"></span> = your study notes' : ''}
           </div>
           ${shiftToggleHtml}
         </div>
@@ -1846,12 +1966,20 @@
     }
 
     // STAGE 1: 2D BOOK SELECTOR GRID
-    if (dom.pickerKicker) dom.pickerKicker.textContent = '2D Book → Chapter Navigator · 66 Books';
-    $('#canonModalTitle').textContent = 'Select a Book';
-    dom.canonProgressLine.innerHTML = `<strong>${state.manifest.length.toLocaleString()}</strong> chapters decoded · Tap a book to expand its aligned MT ⇄ LXX chapter grid`;
+    const canonChCount = state.manifest.filter((m) => m.testament !== 'ST').length;
+    const stChCount = state.manifest.filter((m) => m.testament === 'ST').length;
+    if (dom.pickerKicker) {
+      dom.pickerKicker.textContent = stChCount
+        ? '2D Book → Chapter Navigator · 66 Canon + 23 Second Temple Witnesses'
+        : '2D Book → Chapter Navigator · 66 Books';
+    }
+    $('#canonModalTitle').textContent = state.canonFilter === 'ST' ? 'Second Temple & Apocrypha' : 'Select a Book';
+    dom.canonProgressLine.innerHTML = stChCount
+      ? `<strong>${canonChCount.toLocaleString()}</strong> canonical chapters + <strong>${stChCount.toLocaleString()}</strong> non-canonical Second Temple witness chapters decoded`
+      : `<strong>${state.manifest.length.toLocaleString()}</strong> chapters decoded · Tap a book to expand its aligned MT ⇄ LXX chapter grid`;
 
     if (dom.pickerSearchInput) {
-      dom.pickerSearchInput.placeholder = 'Filter book or jump (e.g. Ps 23, Jer 28, Rev 11)…';
+      dom.pickerSearchInput.placeholder = 'Filter book or jump (e.g. Ps 23, Wis 2, 1 Enoch 1, Rev 11)…';
     }
 
     document.querySelectorAll('[data-canon-filter]').forEach((btn) => {
@@ -1881,31 +2009,35 @@
         )} ↵</span></button>`
       : '';
 
+    let stBannerEmitted = false;
     const sectionsHtml = PICKER_SECTIONS.filter((sec) => {
       if (state.canonFilter === 'OT') return sec.testament === 'OT';
       if (state.canonFilter === 'NT') return sec.testament === 'NT';
+      if (state.canonFilter === 'ST') return sec.testament === 'ST';
       return true;
     })
       .map((sec) => {
+        const isSTSec = sec.testament === 'ST';
         const tiles = sec.books
           .filter((bName) => !ql || bName.toLowerCase().includes(ql) || (BOOK_ALIASES[ql] === bName))
           .map((bName) => {
             const chs = getManifestByBook(bName);
-            const meta = CANON_66.find((b) => b.book === bName);
+            if (isSTSec && !chs.length) return '';
+            const meta = ALL_BOOKS.find((b) => b.book === bName);
             const chCount = chs.length || meta?.chapters || 0;
             const shifted = chs.filter((c) => c.lxxDiff).length;
             const lxxAlt = chs.find((c) => c.lxxBook)?.lxxBook || '';
             const isCur = curBook === bName;
             const hasNotes = noteBookSet.has(bName);
             return `
-              <button type="button" class="picker-book-tile ${isCur ? 'is-current' : ''}" data-pick-book="${escapeHtml(bName)}" title="Open ${escapeHtml(bName)} chapters (${chCount})">
+              <button type="button" class="picker-book-tile ${isSTSec ? 'is-st' : ''} ${isCur ? 'is-current' : ''}" data-pick-book="${escapeHtml(bName)}" title="Open ${escapeHtml(bName)} chapters (${chCount})">
                 <div>
                   <div class="picker-book-name">${escapeHtml(bName)}</div>
-                  ${lxxAlt ? `<div class="picker-book-lxx-alt">LXX: ${escapeHtml(lxxAlt)}</div>` : ''}
+                  ${lxxAlt ? `<div class="picker-book-lxx-alt">LXX: ${escapeHtml(lxxAlt)}</div>` : isSTSec && meta?.sourceTag ? `<div class="picker-book-lxx-alt" style="color:var(--accent-purple);">${escapeHtml(meta.sourceTag)}</div>` : ''}
                 </div>
                 <div class="picker-book-meta">
                   <span>${chCount} ch</span>
-                  <span>${shifted ? '<span class="picker-shift-tag" title="Has shifted LXX chapter numbering">⇄ LXX</span>' : ''}${
+                  <span>${shifted ? '<span class="picker-shift-tag" title="Has shifted LXX chapter numbering">⇄ LXX</span>' : isSTSec ? '<span style="color:var(--accent-purple);font-size:10px;">✦ 2T</span>' : ''}${
                     hasNotes ? ' <span style="color:var(--accent-emerald);" title="Contains personal notes">●</span>' : ''
                   }</span>
                 </div>
@@ -1914,9 +2046,15 @@
           })
           .join('');
         if (!tiles) return '';
+        let bannerHtml = '';
+        if (isSTSec && !stBannerEmitted) {
+          stBannerEmitted = true;
+          bannerHtml = `<div class="st-witness-banner"><strong>✦ Second Temple &amp; Apocrypha (Non-Canonical Historical Witnesses · 100% Public Domain):</strong> Preserved alongside the 66-book inspired Canon to illuminate Septuagint Greek idioms, Jewish intertestamental history, and direct Apostolic echoes (Brenton 1851 LXX · WEB 2 Esdras · R. H. Charles · ANF 1885).</div>`;
+        }
         return `
+          ${bannerHtml}
           <section>
-            <h3 class="canon-section-title">${escapeHtml(sec.name)}</h3>
+            <h3 class="canon-section-title" ${isSTSec ? 'style="color:var(--accent-purple);"' : ''}>${escapeHtml(sec.name)}</h3>
             <div class="picker-books-grid">${tiles}</div>
           </section>
         `;
@@ -2099,29 +2237,42 @@
   function renderChapterMasthead() {
     const d = state.chapterData;
     const isNT = d.testament === 'NT';
+    const isST = d.testament === 'ST';
     const totalVerses = (d.verses || []).length;
     const totalSignals = state.flatSignals.length;
     const lxxCh = d.lxx_chapter ?? d.chapter;
     const entry = getManifestById(state.currentId);
     const lxxBookPrefix = entry?.lxxBook ? `${entry.lxxBook} · ` : '';
 
-    dom.metaTranslation.textContent = d.translation || (isNT ? 'NT' : 'OT');
-    dom.metaMapping.textContent = isNT
+    dom.metaTranslation.textContent = d.translation || (isST ? 'Second Temple Witness (PD)' : isNT ? 'NT' : 'OT');
+    dom.metaMapping.classList.toggle('is-st', isST);
+    dom.metaMapping.textContent = isST
+      ? `✦ ${d.st_category || 'SECOND TEMPLE WITNESS'} · NON-CANONICAL`
+      : isNT
       ? `NT DECODER KEY · GNT`
       : String(lxxCh) !== String(d.chapter)
       ? `${lxxBookPrefix}MT ${d.chapter} ⇄ LXX ${lxxCh}`
       : `${lxxBookPrefix}MT ${d.chapter} = LXX ${lxxCh}`;
     updatePickerTrigger();
 
-    dom.chapterTitle.textContent = `${d.book} ${d.chapter}`;
+    const titleSuffix = d.chapter_subtitle ? ` — ${d.chapter_subtitle}` : '';
+    dom.chapterTitle.textContent = `${d.book} ${d.chapter}${titleSuffix}`;
     document.title = `${d.book} ${d.chapter} — EMMAUS`;
     dom.densityBadge.innerHTML = `<strong>${totalSignals}</strong> High-Signal Decodes · ${totalVerses} Verses`;
     dom.chapterSummary.innerHTML = formatInlineMarkdown(d.chapter_summary || '');
 
-    if (d.lxx_structural_note) {
+    dom.lxxNoteBar.classList.toggle('is-st', isST);
+    if (d.lxx_structural_note || isST) {
       dom.lxxNoteBar.hidden = false;
-      const prefix = isNT ? 'Apostolic Key:' : 'MT ⇄ LXX Alignment:';
-      dom.lxxNoteBar.innerHTML = `<strong>${prefix}</strong> ${formatInlineMarkdown(d.lxx_structural_note)}`;
+      const prefix = isST
+        ? '✦ Non-Canonical Second Temple Witness:'
+        : isNT
+        ? 'Apostolic Key:'
+        : 'MT ⇄ LXX Alignment:';
+      const noteText =
+        d.lxx_structural_note ||
+        'Preserved as a Public Domain intertestamental witness for Septuagint vocabulary and Apostolic background — distinct from the 66-book inspired Canon.';
+      dom.lxxNoteBar.innerHTML = `<strong>${prefix}</strong> ${formatInlineMarkdown(noteText)}`;
     } else {
       dom.lxxNoteBar.hidden = true;
     }
@@ -2134,6 +2285,7 @@
 
   function getEntryMeta(item) {
     if (!item) return '';
+    if (item.testament === 'ST') return `✦ 2T · ${item.lxxLabel || 'Non-Canonical'}`;
     if (item.testament === 'NT') return 'NT · KJV';
     if (item.lxxLabel) {
       if (item.chapter && item.lxxLabel !== `LXX ${item.chapter}`) {
@@ -2772,15 +2924,44 @@
       state.activePeekRef && ntRefs.includes(state.activePeekRef) ? state.activePeekRef : null;
 
     const isNT = d.testament === 'NT';
-    const refMetaRight = isNT ? 'GNT Decoder Key' : `LXX ${lxxCh}:${sig.lxxVerse}`;
-    const stage1Title = isNT ? '01 · New Testament Greek (GNT)' : '01 · Hebrew (MT)';
-    const stage1Sub = isNT ? 'Apostolic Text' : 'Primary Text';
+    const isST = d.testament === 'ST';
+    const refMetaRight = isST
+      ? (d.st_category || 'Second Temple Witness')
+      : isNT
+      ? 'GNT Decoder Key'
+      : `LXX ${lxxCh}:${sig.lxxVerse}`;
+    const stage1Title = isST
+      ? '01 · Canonical OT / Hebrew Root'
+      : isNT
+      ? '01 · New Testament Greek (GNT)'
+      : '01 · Hebrew (MT)';
+    const stage1Sub = isST ? 'Scriptural Background' : isNT ? 'Apostolic Text' : 'Primary Text';
     const stage1Class = isNT ? 'pipe-greek-text' : 'pipe-hebrew-text';
-    const conn1Text = isNT ? 'Old Testament / Septuagint Source' : 'Septuagint Translation (~200 BC)';
-    const stage2Title = isNT ? '02 · OT / Septuagint Source' : '02 · Septuagint (LXX)';
-    const stage2Sub = isNT ? 'OT Blueprint' : `LXX ${lxxCh}:${sig.lxxVerse}`;
-    const conn2Text = isNT ? 'Linked Codex Chapters & Cross-Refs' : 'Apostolic Unlock (NT Key)';
-    const stage3Title = isNT ? '03 · Linked OT & NT Anchors' : '03 · New Testament & Cross-Ref Keys';
+    const conn1Text = isST
+      ? 'Second Temple / LXX Formulation'
+      : isNT
+      ? 'Old Testament / Septuagint Source'
+      : 'Septuagint Translation (~200 BC)';
+    const stage2Title = isST
+      ? '02 · Second Temple / LXX Witness'
+      : isNT
+      ? '02 · OT / Septuagint Source'
+      : '02 · Septuagint (LXX)';
+    const stage2Sub = isST
+      ? `${d.book} ${d.chapter}:${sig.verseNum}`
+      : isNT
+      ? 'OT Blueprint'
+      : `LXX ${lxxCh}:${sig.lxxVerse}`;
+    const conn2Text = isST
+      ? 'New Testament & Apostolic Echoes'
+      : isNT
+      ? 'Linked Codex Chapters & Cross-Refs'
+      : 'Apostolic Unlock (NT Key)';
+    const stage3Title = isST
+      ? '03 · Apostolic NT Echoes & Canonical Links'
+      : isNT
+      ? '03 · Linked OT & NT Anchors'
+      : '03 · New Testament & Cross-Ref Keys';
 
     dom.inspectorBody.innerHTML = `
       ${subbarHtml}

@@ -1,0 +1,192 @@
+{
+  "book": "Wisdom of Solomon",
+  "chapter": 12,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 12",
+  "chapter_summary": "Wisdom of Solomon 12 (27 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “For thine incorruptible Spirit is in…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 1:19–32; Hebrews 1:3; Ephesians 6:13–17; Matthew 27:43.",
+  "lxx_structural_note": "Composed in Alexandrian Jewish Greek (~1st c. BC). One of the richest linguistic mirrors of the New Testament: Paul's Romans 1 idolatry indictment (Wis 13–14), Ephesians 6 armor of God (Wis 5:17–20), Hebrews 1:3 apaugasma ('radiance of glory', Wis 7:26), and Matthew 27:43 ('he trusted in God', Wis 2:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "For thine incorruptible Spirit is in all things.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Therefore chastenest thou them by little and little that offend, and warnest them by putting them in remembrance wherein they have offended, that leaving their wickedness they may believe on thee, O Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For it was thy will to destroy by the hands of our fathers both those old inhabitants of thy holy land,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "whom thou hatedst for doing most odious works of witchcrafts, and wicked sacrifices;",
+      "highlights": [
+        {
+          "phrase": "and wicked sacrifices",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "and also those merciless murderers of children, and devourers of man's flesh, and the feasts of blood,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "with their priests out of the midst of their idolatrous crew, and the parents, that killed with their own hands souls destitute of help:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "that the land, which thou esteemedst above all other, might receive a worthy colony of God's children.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Nevertheless even those thou sparedst as men, and didst send wasps, forerunners of thine host, to destroy them by little and little.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Not that thou wast unable to bring the ungodly under the hand of the righteous in battle, or to destroy them at once with cruel beasts, or with one rough word:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "but executing thy judgments upon them by little and little, thou gavest them place of repentance, not being ignorant that they were a naughty generation, and that their malice was bred in them, and that their cogitation would never be changed.",
+      "highlights": [
+        {
+          "phrase": "place of repentance, not being ignorant",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "For it was a cursed seed from the beginning; neither didst thou for fear of any man give them pardon for those things wherein they sinned.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For who shall say, What hast thou done? or who shall withstand thy judgment? or who shall accuse thee for the nations that perish, whom thou hast made? or who shall come to stand against thee, to be revenged for the unrighteous men?",
+      "highlights": [
+        {
+          "phrase": "withstand thy judgment? or who shall",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "For neither is there any God but thou that careth for all, to whom thou mightest shew that thy judgment is not unright.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Neither shall king or tyrant be able to set his face against thee for any whom thou hast punished.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Forsomuch then as thou art righteous thyself, thou orderest all things righteously: thinking it not agreeable with thy power to condemn him that hath not deserved to be punished.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For thy power is the beginning of righteousness, and because thou art the Lord of all, it maketh thee to be gracious unto all.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For when men will not believe that thou art of a full power, thou shewest thy strength, and among them that know it thou makest their boldness manifest.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "But thou, mastering thy power, judgest with equity, and orderest us with great favour: for thou mayest use power when thou wilt.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "But by such works hast thou taught thy people that the just man should be merciful, and hast made thy children to be of a good hope that thou givest repentance for sins.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For if thou didst punish the enemies of thy children, and the condemned to death, with such deliberation, giving them time and place whereby they might be delivered from their malice:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "with how great circumspection didst thou judge thine own sons, unto whose fathers thou hast sworn, and made covenants of good promises?",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Therefore, whereas thou dost chasten us, thou scourgest our enemies a thousand times more, to the intent that, when we judge, we should carefully think of thy goodness, and when we ourselves are judged, we should look for mercy.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Wherefore, whereas men have lived dissolutely and unrighteously, thou hast tormented them with their own abominations.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "For they went astray very far in the ways of error, and held them for gods, which even among the beasts of their enemies were despised, being deceived, as children of no understanding.",
+      "highlights": [
+        {
+          "phrase": "of no understanding",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "Therefore unto them, as to children without the use of reason, thou didst send a judgment to mock them.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "But they that would not be reformed by that correction, wherein he dallied with them, shall feel a judgment worthy of God.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For, look, for what things they grudged, when they were punished, that is, for them whom they thought to be gods; [now] being punished in them, when they saw it, they acknowledged him to be the true God, whom before they denied to know; and therefore came extreme damnation upon them.",
+      "highlights": []
+    }
+  ]
+}

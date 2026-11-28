@@ -19,7 +19,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="styles.css?v=15" />
 </head>
 <body>
   <!-- TOP COMMAND BAR -->
@@ -54,7 +54,7 @@
         </button>
       </div>
 
-      <button id="openCanonBtn" class="btn-ghost desktop-only-btn" title="Browse all 66 books in 2D grid (Shortcut: C)">
+      <button id="openCanonBtn" class="btn-ghost desktop-only-btn" title="Browse 66 Canonical Books + 23 Second Temple / Apocrypha Witnesses (Shortcut: C)">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
           <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
@@ -290,14 +290,14 @@
     </div>
   </div>
 
-  <!-- 2D BOOK -> CHAPTER NAVIGATOR MODAL (66 Books · 1,190 Chapters · Aligned LXX Mapping) -->
+  <!-- 2D BOOK -> CHAPTER NAVIGATOR MODAL (66 Canonical Books + 23 Second Temple / Apocrypha Witnesses) -->
   <div id="canonModal" class="modal-backdrop" aria-hidden="true">
     <div class="modal-card canon-card picker-card" role="dialog" aria-modal="true" aria-labelledby="canonModalTitle">
       <div class="modal-head lightbox-head picker-head">
         <div class="picker-head-left">
-          <button id="pickerBackBtn" class="btn-ghost picker-back-btn" type="button" hidden>← All 66 Books</button>
+          <button id="pickerBackBtn" class="btn-ghost picker-back-btn" type="button" hidden>← All Books</button>
           <div>
-            <div id="pickerKicker" class="section-kicker" style="margin-bottom:3px;">2D Book &amp; Chapter Selector · 66 Books</div>
+            <div id="pickerKicker" class="section-kicker" style="margin-bottom:3px;">2D Book &amp; Chapter Selector · 66 Canon + 23 Second Temple</div>
             <h2 id="canonModalTitle" class="modal-title">Select a Book</h2>
             <div id="canonProgressLine" class="canon-progress-line"></div>
           </div>
@@ -307,13 +307,14 @@
       <div id="pickerToolbar" class="picker-toolbar">
         <div class="picker-search-wrap">
           <span class="picker-search-icon" aria-hidden="true">⌕</span>
-          <input id="pickerSearchInput" class="picker-search-input" type="search" placeholder="Filter book or jump (e.g. Ps 23, Jer 28, Rev 11)…" autocomplete="off" spellcheck="false" />
+          <input id="pickerSearchInput" class="picker-search-input" type="search" placeholder="Filter book or jump (e.g. Ps 23, Wis 2, 1 Enoch 1, Rev 11)…" autocomplete="off" spellcheck="false" />
         </div>
         <div id="pickerFilterBar" class="picker-filter-bar">
-          <div class="lens-switch" role="group" aria-label="Testament filter">
-            <button class="lens-btn active" data-canon-filter="all">All (66)</button>
+          <div class="lens-switch" role="group" aria-label="Testament and collection filter">
+            <button class="lens-btn active" data-canon-filter="all">All</button>
             <button class="lens-btn" data-canon-filter="OT">OT (39)</button>
             <button class="lens-btn" data-canon-filter="NT">NT (27)</button>
+            <button class="lens-btn is-st-tab" data-canon-filter="ST">✦ Apocrypha / 2T (23)</button>
           </div>
           <button id="pickerCurrentBookBtn" class="btn-ghost picker-cur-btn" type="button" hidden></button>
         </div>
@@ -411,8 +412,9 @@
         <div class="about-grid">
           <div class="about-block">
             <div class="section-kicker">Translations Used</div>
-            <p><strong>Old Testament:</strong> Sir Lancelot Brenton’s English Septuagint (<code>LXX</code>), the Greek Old Testament widely quoted by Jesus and the Apostles. Hover or click any numbered green badge (<sup>1</sup>) for concise Greek-vs.-Hebrew nuances.</p>
+            <p><strong>Old Testament:</strong> Sir Lancelot Brenton’s English Septuagint (<code>LXX</code>, 1851 Public Domain), the Greek Old Testament widely quoted by Jesus and the Apostles. Hover or click any numbered green badge (<sup>1</sup>) for concise Greek-vs.-Hebrew nuances.</p>
             <p><strong>New Testament:</strong> King James Version (<code>KJV</code>), paired with New Testament Greek (<code>GNT</code>) and its underlying OT / LXX sources.</p>
+            <p><strong>Second Temple / Apocrypha (Non-Canonical Historical Witnesses):</strong> 100% Public Domain texts — Brenton’s 1851 LXX for the Greek Apocrypha &amp; Psalm 151, the Public Domain World English Bible (<code>WEB</code>) for <em>2 Esdras</em>, R. H. Charles (1896–1917) for <em>1 Enoch</em>, <em>Jubilees</em>, <em>Psalms of Solomon</em>, <em>Assumption of Moses</em>, and <em>2 Baruch</em>, and Ante-Nicene Fathers (1885) for <em>Testaments of the Twelve Patriarchs</em>.</p>
           </div>
           <div class="about-block">
             <div class="section-kicker">Four Highlight Signals</div>
@@ -462,6 +464,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=14"></script>
+  <script src="app.js?v=15"></script>
 </body>
 </html>

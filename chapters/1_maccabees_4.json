@@ -1,0 +1,417 @@
+{
+  "book": "1 Maccabees",
+  "chapter": 4,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 4",
+  "chapter_summary": "Judas Maccabeus cleanses the desecrated sanctuary and rededicates the altar on **25 Kislev (164 BC)** for **eight days**—instituting **Hanukkah (“the Feast of the Dedication”)**, the exact winter festival Jesus attends in **John 10:22** to declare His divine Sonship!",
+  "lxx_structural_note": "1 Maccabees 4:52–59 is the ONLY historical record explaining the origin of τὰ ἐγκαίνια ('the Feast of the Dedication' / Hanukkah) in John 10:22—where Jesus contrasts Himself, the Father's true 'sanctified/consecrated' One (John 10:36), with the rededicated stone altar!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then took Gorgias five thousand footmen, and a thousand of the best horsemen, and removed out of the camp by night;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "to the end he might rush in upon the camp of the Jews, and smite them suddenly. And the men of the fortress were his guides.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Now when Judas heard thereof, he himself removed, and the valiant men with him, that he might smite the king's army which was at Emmaus,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "while as yet the forces were dispersed from the camp.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "In the mean season came Gorgias by night into the camp of Judas: and when he found no man there, he sought them in the mountains: for he said, These [fellows] flee from us.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But as soon as it was day, Judas shewed himself in the plain with three thousand men, who nevertheless had neither armour nor swords to their minds.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And they saw the camp of the heathen, that it was strong and well harnessed, and compassed round about with horsemen; and these were expert of war.",
+      "highlights": [
+        {
+          "phrase": "of the heathen, that it was",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Then said Judas to the men that were with him, Fear ye not their multitude, neither be ye afraid of their assault.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Remember how our fathers were delivered in the Red sea, when Pharaoh pursued them with an army.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now therefore let us cry unto heaven, if peradventure the Lord will have mercy upon us, and remember the covenant of our fathers, and destroy this host before our face this day:",
+      "highlights": [
+        {
+          "phrase": "will have mercy upon us, and",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "that so all the heathen may know that there is one who delivereth and saveth Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Then the strangers lifted up their eyes, and saw them coming over against them.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Wherefore they went out of the camp to battle; but they that were with Judas sounded their trumpets.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "So they joined battle, and the heathen being discomfited, fled into the plain.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Howbeit all the hindmost of them were slain with the sword: for they pursued them unto Gazera, and unto the plains of Idumea, and Azotus, and Jamnia, so that there were slain of them as many as three thousand men.",
+      "highlights": [
+        {
+          "phrase": "them were slain with the sword",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "This done, Judas returned again with his host from pursuing them,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "and said to the people, Be not greedy of the spoils, inasmuch as there is a battle before us,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and Gorgias and his host are here by us in the mountain: but stand ye now against our enemies, and overcome them, and after this ye may boldly take the spoils.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "As Judas was yet speaking these words, there appeared a part of them looking out of the mountain:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "who when they perceived that the Jews had put their host to flight, and were burning the tents; for the smoke that was seen declared what was done:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "when therefore they perceived these things, they were sore afraid, and seeing also the host of Judas in the plain ready to fight,",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "they fled every one into the land of strangers.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Then Judas returned to spoil the tents, where they got much gold, and silver, and blue silk, and purple of the sea, and great riches.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "After this they went home, and sung a song of thanksgiving, and praised the Lord in heaven: because it is good, because his mercy [endureth] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Thus Israel had a great deliverance that day.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Now all the strangers that had escaped came and told Lysias what had happened:",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "who, when he heard thereof, was confounded and discouraged, because neither such things as he would were done unto Israel, nor such things as the king commanded him were come to pass.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "In the following year therefore, Lysias gathered together threescore thousand choice men [of foot], and five thousand horsemen, that he might subdue them.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "So they came into Idumea, and pitched their tents at Bethsura, and Judas met them with ten thousand men.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And when he saw that mighty army, he prayed and said, Blessed art thou, O Saviour of Israel, who didst quell the violence of the mighty man by the hand of thy servant David, and gavest the host of strangers into the hands of Jonathan the son of Saul, and his armour-bearer;",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "shut up this army in the hand of thy people Israel, and let them be confounded in their power and horsemen:",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "make them to be of no courage, and cause the boldness of their strength to fall away, and let them quake at their destruction:",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "cast them down with the sword of them that love thee, and let all those that know thy name praise thee with thanksgiving.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "So they joined battle; and there were slain of the host of Lysias about five thousand men, even before them were they slain.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Now when Lysias saw his army put to flight, and the manliness of Judas' soldiers, and how they were ready either to live or die valiantly, he went into Antiochia, and gathered together a company of strangers, and having made his army greater than it was, he purposed to come again into Judea.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Then said Judas and his brethren, Behold, our enemies are discomfited: let us go up to cleanse and dedicate the sanctuary.",
+      "highlights": [
+        {
+          "phrase": "dedicate the sanctuary",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 37,
+      "text": "Upon this all the host assembled themselves together, and went up into mount Sion.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And when they saw the sanctuary desolate, and the altar profaned, and the gates burned up, and shrubs growing in the courts as in a forest, or in one of the mountains, yea, and the priests' chambers pulled down;",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "they rent their clothes, and made great lamentation, and cast ashes upon their heads,",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "and fell down flat to the ground upon their faces, and blew an alarm with the trumpets, and cried toward heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "Then Judas appointed certain men to fight against those that were in the fortress, until he had cleansed the sanctuary.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "So he chose priests of blameless conversation, such as had pleasure in the law:",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "who cleansed the sanctuary, and bare out the defiled stones into an unclean place.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And when as they consulted what to do with the altar of burnt offerings, which was profaned;",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "they thought it best to pull it down, lest it should be a reproach to them, because the heathen had defiled it: wherefore they pulled it down,",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "and laid up the stones in the mountain of the temple in a convenient place, until there should come a prophet to shew what should be done with them.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "Then they took whole stones according to the law, and built a new altar according to the former;",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "and made up the sanctuary, and the things that were within the temple, and hallowed the courts.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "They made also new holy vessels, and into the temple they brought the candlestick, and the altar of incense, and the table.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "And upon the altar they burned incense, and the lamps that were upon the candlestick they lighted, that they might give light in the temple.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "Furthermore they set the loaves upon the table, and spread out the veils, and finished all the works which they had begun to make.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "Now on the five and twentieth day of the ninth month, which [is called] the month Casleu, in the hundred forty and eighth year, they rose up betimes in the morning,",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "and offered sacrifice according to the law upon the new altar of burnt offerings, which they had made.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "At what time and day the heathen had profaned it, even in that was it dedicated with songs, and citherns, and harps, and cymbals.",
+      "highlights": [
+        {
+          "phrase": "At what time and day the heathen had profaned it, even in that was it dedicated",
+          "type": "typology_clock",
+          "preview": "ἐνεκαινίσθη (enekainisthē) → Rededicated on the exact 3-year anniversary (25 Kislev 164 BC) — origin of John 10:22's Feast of Dedication!",
+          "hebrew": "חֲנֻכַּת הַמִּזְבֵּחַ (chanukkat ha-mizbeach — “Hanukkah / dedication of the altar”)",
+          "lxx_greek": "ἐνεκαινίσθη μετ᾽ ᾠδῶν (enekainisthē met’ ōdōn — “it was dedicated [Hanukkah] with songs”)",
+          "nt_key": "John 10:22–36; Daniel 8:14; Hebrews 10:20",
+          "note": "On 25 Kislev 164 BC—exactly three years to the day after Antiochus's pagan sacrifice (1 Macc 1:59)—Judas rededicated the altar (verb ἐγκαινίζω → noun τὰ ἐγκαίνια in John 10:22!). Notice the staggering irony in John 10:22–36: during the festival celebrating the cleansing of the Temple from a pagan king who called himself 'God Manifest' (Epiphanes), the true Son of God walks in Solomon's Porch and says, 'I and my Father are one'!",
+          "confidence": "locked"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "dedicated",
+          "greek": "ἐνεκαινίσθη (enekainisthē)",
+          "tag": "John 10:22 Key",
+          "tip": "Same Greek root as τὰ ἐγκαίνια ('the Feast of the Dedication' / Hanukkah) in John 10:22 and Hebrews 10:20 ('a new and living way which he hath consecrated/dedicated')."
+        }
+      ]
+    },
+    {
+      "verse": 55,
+      "text": "Then all the people fell upon their faces, worshipping and praising [the God of] heaven, who had given them good success.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "And so they kept the dedication of the altar eight days, and offered burnt offerings with gladness, and sacrificed the sacrifice of deliverance and praise.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "They decked also the forefront of the temple with crowns of gold and with shields; and the gates and the chambers they renewed, and hanged doors upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "Thus was there very great gladness among the people, for that the reproach of the heathen was put away.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "Moreover Judas and his brethren with the whole congregation of Israel ordained, that the days of the dedication of the altar should be kept in their season from year to year by the space of eight days, from the five and twentieth day of the month Casleu, with mirth and gladness.",
+      "highlights": [
+        {
+          "phrase": "days of the dedication of the altar should be kept in their season from year to year by the space of eight days",
+          "type": "legal_covenant",
+          "preview": "ἡμέρας τοῦ ἐγκαινισμοῦ → Official national charter of Hanukkah (8 days starting 25 Kislev), honored by Jesus in John 10:22.",
+          "hebrew": "יְמֵי הַחֲנֻכָּה שְׁמוֹנַת יָמִים (yemei ha-chanukkah — “eight days of Dedication”)",
+          "lxx_greek": "ἡμέρας τοῦ ἐγκαινισμοῦ τοῦ θυσιαστηρίου (hēmeras tou enkainismou — “days of the dedication of the altar”)",
+          "nt_key": "John 10:22; 2 Maccabees 10:5–8; 1 Kings 8:65",
+          "note": "Modeled on Solomon's 8-day Temple dedication and Tabernacles (2 Macc 10:6), this non-Torah national memorial was still kept in Jerusalem two centuries later when Jesus visited the Temple in winter (John 10:22).",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 60,
+      "text": "At that time also they builded up the mount Sion with high walls and strong towers round about, lest the Gentiles should come and tread it down, as they had done before.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "And they set there a garrison to keep it, and fortified Bethsura to preserve it; that the people might have a defence against Idumea.",
+      "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "macc4_john10_hanukkah",
+      "kind": "timeline",
+      "title": "From Desecration (167 BC) to Hanukkah & John 10:22",
+      "subtitle": "How 1 Maccabees 1 & 4 unlocks Jesus’ dramatic Temple confrontation in John 10",
+      "steps": [
+        {
+          "phase": "15–25 Kislev 167 BC",
+          "title": "Abomination of Desolation",
+          "detail": "Antiochus IV Epiphanes ('God Manifest') erects a pagan altar atop YHWH's altar (1 Macc 1:54, 59; Dan 11:31)."
+        },
+        {
+          "phase": "25 Kislev 164 BC",
+          "title": "Hanukkah / Feast of Dedication",
+          "detail": "Judas Maccabeus cleanses and rededicates the altar for 8 days (1 Macc 4:52–59, ἐγκαινισμός)."
+        },
+        {
+          "phase": "Winter ~AD 29",
+          "title": "Jesus in Solomon’s Porch",
+          "detail": "At τὰ ἐγκαίνια (John 10:22), Jesus—the true One 'sanctified' by the Father (v. 36)—declares 'I and my Father are one' (v. 30)."
+        }
+      ]
+    }
+  ]
+}

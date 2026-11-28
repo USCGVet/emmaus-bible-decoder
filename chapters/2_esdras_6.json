@@ -1,0 +1,352 @@
+{
+  "book": "2 Esdras",
+  "chapter": 6,
+  "testament": "ST",
+  "st_category": "APOCRYPHA · 4 EZRA",
+  "translation": "World English Bible (Public Domain · 4 Ezra)",
+  "manifest_badge": "4 Ezra 6",
+  "chapter_summary": "2 Esdras 6 (59 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with “He said to me, “In the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Revelation 6:10–11; Romans 5:12–19; Romans 8:19–22; Revelation 19:11–16.",
+  "lxx_structural_note": "Also known as 4 Ezra (core chs. 3–14 written ~AD 90–100 after Jerusalem's destruction, framed by chs. 1–2 and 15–16). Parallel contemporary to Revelation & Paul: souls crying 'How long?' (4:35 → Rev 6:10), creation groaning (6:55 → Rom 8:22), and the Man rising on clouds with fire from His mouth (13:3–10 → Rev 19:15).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "He said to me, “In the beginning, when the earth was made, before the portals of the world were fixed and before the gatherings of the winds blew,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "before the voices of the thunder sounded and before the flashes of the lightning shone, before the foundations of paradise were laid,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "before the fair flowers were seen, before the powers of the earthquake were established, before the innumerable army of angels were gathered together,",
+      "highlights": [
+        {
+          "phrase": "army of angels were gathered together",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "before the heights of the air were lifted up, before the measures of the firmament were named, before the footstool of Zion was established,",
+      "highlights": [
+        {
+          "phrase": "footstool of Zion was established",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "before the present years were reckoned, before the imaginations of those who now sin were estranged, and before they were sealed who have gathered faith for a treasure—",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "then I considered these things, and they all were made through me alone, and not through another; just as by me also they will be ended, and not by another.”",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Then I answered, “What will be the dividing of the times? Or when will be the end of the first and the beginning of the age that follows?”",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "He said to me, “From Abraham to Isaac, because Jacob and Esau were born to him, for Jacob’s hand held Esau’s heel from the beginning.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For Esau is the end of this age, and Jacob is the beginning of the one that follows.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "The beginning of a man is his hand, and the end of a man is his heel. Seek nothing else between the heel and the hand, Esdras!”",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Then I answered, “O sovereign Lord, if I have found favor in your sight,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "I beg you, show your servant the end of your signs which you showed me part on a previous night.”",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "So he answered, “Stand up upon your feet, and you will hear a mighty sounding voice.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "If the place you stand on is greatly moved",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "when it speaks don’t be afraid, for the word is of the end, and the foundations of the earth will understand",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "that the speech is about them. They will tremble and be moved, for they know that their end must be changed.”",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "It happened that when I had heard it, I stood up on my feet, and listened, and, behold, there was a voice that spoke, and its sound was like the sound of many waters.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "It said, “Behold, the days come when I draw near to visit those who dwell upon the earth,",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "and when I investigate those who have caused harm unjustly with their unrighteousness, and when the affliction of Zion is complete,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "and when the seal will be set on the age that is to pass away, then I will show these signs: the books will be opened before the firmament, and all will see together.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "The children a year old will speak with their voices. The women with child will deliver premature children at three or four months, and they will live and dance.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Suddenly the sown places will appear unsown. The full storehouses will suddenly be found empty.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "The trumpet will give a sound which when every man hears, they will suddenly be afraid.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "At that time friends will make war against one another like enemies. The earth will stand in fear with those who dwell in it. The springs of the fountains will stand still, so that for three hours they won’t flow.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "“It will be that whoever remains after all these things that I have told you of, he will be saved and will see my salvation, and the end of my world.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "They will see the men who have been taken up, who have not tasted death from their birth. The heart of the inhabitants will be changed and turned into a different spirit.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For evil will be blotted out and deceit will be quenched.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Faith will flourish. Corruption will be overcome, and the truth, which has been so long without fruit, will be declared.”",
+      "highlights": [
+        {
+          "phrase": "and the truth, which has been",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "text": "When he talked with me, behold, little by little, the place I stood on rocked back and forth.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "He said to me, “I came to show you these things tonight.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "If therefore you will pray yet again, and fast seven more days, I will again tell you greater things than these.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "For your voice has surely been heard before the Most High. For the Mighty has seen your righteousness. He has also seen your purity, which you have maintained ever since your youth.",
+      "highlights": [
+        {
+          "phrase": "seen your righteousness. He has also",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 33,
+      "text": "Therefore he has sent me to show you all these things, and to say to you, ‘Believe, and don’t be afraid!",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Don’t be hasty to think vain things about the former times, that you may not hasten in the latter times.’”",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "It came to pass after this, that I wept again, and fasted seven days in like manner, that I might fulfill the three weeks which he told me.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "On the eighth night, my heart was troubled within me again, and I began to speak in the presence of the Most High.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "For my spirit was greatly aroused, and my soul was in distress.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "I said, “O Lord, truly you spoke at the beginning of the creation, on the first day, and said this: ‘Let heaven and earth be made,’ and your word perfected the work.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "Then the spirit was hovering, and darkness and silence were on every side. The sound of man’s voice was not yet there.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "Then you commanded a ray of light to be brought out of your treasuries, that your works might then appear.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "“On the second day, again you made the spirit of the firmament and commanded it to divide and to separate the waters, that the one part might go up, and the other remain beneath.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "“On the third day, you commanded that the waters should be gathered together in the seventh part of the earth. You dried up six parts and kept them, to the intent that of these some being both planted and tilled might serve before you.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "For as soon as your word went out, the work was done.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "Immediately, great and innumerable fruit grew, with many pleasant tastes, and flowers of inimitable color, and fragrances of most exquisite smell. This was done the third day.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "“On the fourth day, you commanded that the sun should shine, the moon give its light, and the stars should be in their order;",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "and gave them a command to serve mankind, who was to be made.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "“On the fifth day, you said to the seventh part, where the water was gathered together, that it should produce living creatures, fowls and fishes; and so it came to pass",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "that the mute and lifeless water produced living things as it was told, that the nations might therefore praise your wondrous works.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "“Then you preserved two living creatures. The one you called Behemoth, and the other you called Leviathan.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "You separated the one from the other; for the seventh part, namely, where the water was gathered together, might not hold them both.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "To Behemoth, you gave one part, which was dried up on the third day, that he should dwell in it, in which are a thousand hills;",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "but to Leviathan you gave the seventh part, namely, the watery part. You have kept them to be devoured by whom you wish, when you wish.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "“But on the sixth day, you commanded the earth to produce before you cattle, animals, and creeping things.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "Over these, you ordained Adam as ruler over all the works that you have made. Of him came all of us, the people whom you have chosen.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "“All this have I spoken before you, O Lord, because you have said that for our sakes you made this world.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "As for the other nations, which also come from Adam, you have said that they are nothing, and are like spittle. You have likened the abundance of them to a drop that falls from a bucket.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "Now, O Lord, behold these nations, which are reputed as nothing, being rulers over us and devouring us.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "But we your people, whom you have called your firstborn, your only children, and your fervent lover, are given into their hands.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "Now if the world is made for our sakes, why don’t we possess our world for an inheritance? How long will this endure?”",
+      "highlights": []
+    }
+  ]
+}

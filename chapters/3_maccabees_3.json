@@ -1,0 +1,207 @@
+{
+  "book": "3 Maccabees",
+  "chapter": 3,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 3",
+  "chapter_summary": "3 Maccabees 3 (30 verses) traces Watchers, cosmic rebellion, and angelic mediation; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “On discovering this, so incensed was…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Acts 12:5–11; 2 Peter 2:9; Revelation 15:3.",
+  "lxx_structural_note": "Alexandrian Jewish narrative set under Ptolemy IV Philopator (~217 BC), chronicling God's miraculous deliverance of Egyptian Jews from persecution in the hippodrome—rich in Exodus-typology and liturgical prayer.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "On discovering this, so incensed was the wicked king, that he no longer confined his rage to the [Jews] in Alexandria. Laying his hand more heavily upon those who lived in the country, he gave orders that they should be quickly collected into one place, and most cruelly deprived of their lives.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "While this was going on, an invidious rumour was uttered abroad by men who had banded together to injure the Jewish race. The purport of their charge was, that the Jews kept them away from the ordinances of the law.",
+      "highlights": [
+        {
+          "phrase": "from the ordinances of the law",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Now, while the Jews always maintained a feeling of unswerving loyalty towards the kings,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "yet, as they worshipped God, and observed his law, they made certain distinctions, and avoided certain things. Hence some persons held them in odium;",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "although, as they adorned their conversation with works of righteousness, they had established themselves in the good opinion of the world.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "What all the rest of mankind said, was, however, made of no account by the foreigners;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "who said much of the exclusiveness of the Jews with regard to their worship and meats; they alleged that they were men unsociable, hostile to the king's interests, refusing to associate with him or his troops. By this way of speaking, they brought much odium upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Nor was this unexpected uproar and sudden conflux of people unobserved by the Greeks who lived in the city, concerning men who had never harmed them: yet to aid them was not in their power, since all was oppression around; but they encouraged the Jews by sympathizing with them in their troubles, and expected a favourable turn of affairs:",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He who knoweth all things, will not, [said they], disregard so great a people.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Some of the neighbours, friends, and fellow dealers of the Jews, even called them secretly to an interview, pledged them their assistance, and promised to do their very utmost for them.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Now the king, elated with his prosperous fortune, and not regarding the superior power of God, but thinking to persevere in his present purpose, wrote the following letter to the prejudice of the Jews.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "King Ptolemy Philopater, to the commanders and soldiers in Egypt, and in all places, health and happiness!",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "I am right well; and so, too, are my affairs.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Since our Asiatic campaign, the particulars of which ye know, and which by the aid of the gods, not lightly given, and by our own vigour, has been brought to a successful issue according to our expectation,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "we resolved, not with strength of spear, but with gentleness and much humanity, as it were to nurse the inhabitants of Cœle-Syria and Phœnicia, and to be their willing benefactors.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "So, having bestowed considerable sums of money upon the temples of the several cities, we proceeded even as far as Jerusalem; and went up to honour the temple of these wretched beings who never cease from their folly.",
+      "highlights": [
+        {
+          "phrase": "far as Jerusalem; and went up",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "To outward appearance they received us willingly; but belied that appearance by their deeds. When we were eager to enter their temple, and to honour it with the most beautiful and exquisite gifts,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "they were so carried away by their old arrogance, as to forbid us the entrance; while we, out of our forbearance toward all men, refrained from exercising our power upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And thus, exhibiting their enmity against us, they alone among the nations lift up their heads against kings and benefactors, as men unwilling to submit to any thing reasonable.",
+      "highlights": [
+        {
+          "phrase": "among the nations lift up their",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "We then, having endeavoured to make allowance for the madness of these persons, and on our victorious return treating all people in Egypt courteously, acted in a manner which was befitting.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Accordingly, bearing no ill-will against their kinsmen [at Jerusalem], but rather remembering our connection with them, and the numerous matters with sincere heart from a remote period entrusted to them, we wished to venture a total alteration of their state, by bestowing upon them the rights of citizens of Alexandria, and to admit them to the everlasting rites of our solemnities.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "All this, however, they have taken in a very different spirit. With their innate malignity, they have spurned the fair offer; and constantly inclining to evil,",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "have rejected the inestimable rights. Not only so, but by using speech, and by refraining from speech, they abhor the few among them who are heartily disposed towards us; ever deeming that their ignoble course of procedure will force us to do away with our reform.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Having then, received certain proofs that these [Jews] bear us every sort of ill-will, we must look forward to the possibility of some sudden tumult among ourselves, when these impious men may turn traitors and barbarous enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "As soon, therefore, as the contents of this letter become known to you, in that same hour we order those [Jews] who dwell among you, with wives and children, to be sent to us, vilified and abused, in chains of iron, to undergo a death, cruel and ignominious, suitable to men disaffected.",
+      "highlights": [
+        {
+          "phrase": "abused, in chains of iron, to",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "text": "For by the punishment of them in one body we perceive that we have found the only means of establishing our affairs for the future on a firm and satisfactory basis.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Whoever shall shield a Jew, whether it be old man, child, or suckling, shall with his whole house be tortured to death.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Whoever shall inform against the [Jews], besides receiving the property of the person charged, shall be presented with two thousand drachmæ from the royal treasury, shall be made free, and shall be crowned.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Whatever place shall shelter a Jew, shall, when he is hunted forth, be put under the ban of fire, and be for ever rendered useless to every living being for all time to come.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Such was the purport of the king's letter.",
+      "highlights": []
+    }
+  ]
+}

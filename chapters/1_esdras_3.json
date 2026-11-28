@@ -1,0 +1,166 @@
+{
+  "book": "1 Esdras",
+  "chapter": 3,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 3",
+  "chapter_summary": "1 Esdras 3 (24 verses) traces personified Wisdom, divine Word, and revelation; final courtroom judgment, Kingdom vindication, and the nations; cosmic order, creation patterns, and appointed times. Opening with “Now when Darius reigned, he made…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to John 14:6; John 18:37–38; 2 Corinthians 13:8; Acts 7:47.",
+  "lxx_structural_note": "Greek parallel history spanning 2 Chronicles 35–36, Ezra 1–10, and Nehemiah 8, famed for the Debate of the Three Guardsmen before King Darius (ch. 3–4): 'Great is Truth, and mighty above all things!' (1 Esd 4:41).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now when Darius reigned, he made a great feast unto all his subjects, and unto all his household, and unto all the princes of Media and Persia,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and to all the governors and captains and lieutenants that were under him, from India unto Ethiopia, in the hundred twenty and seven provinces.",
+      "highlights": [
+        {
+          "phrase": "twenty and seven provinces",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And when they had eaten and drunken, and being satisfied were gone home, then Darius the king went into his bedchamber, and slept, and soon after awaked.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Then three young men, that were of the guard that kept the king's body, spake one to another;",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Let every one of us speak a sentence: he that shall overcome, and whose sentence shall seem wiser than the others, unto him shall the king Darius give great gifts, and great things in token of victory:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "as to be clothed in purple, to drink in gold, and to sleep upon gold, and a chariot with bridles of gold, and an headtire of fine linen, and a chain about his neck:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "and he shall sit next to Darius because of his wisdom, and shall be called Darius's cousin.",
+      "highlights": [
+        {
+          "phrase": "of his wisdom, and shall be",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And then every one wrote his sentence, sealed it, and laid it under the pillow of king Darius;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and said that, when the king is risen, [some] will give him the writing; and of whose side the king and the three princes of Persia shall judge that his sentence is the wisest, to him shall the victory be given, as was appointed.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "The first wrote, Wine is the strongest.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "The second wrote, The king is strongest.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "The third wrote, Women are strongest: but above all things Truth beareth away the victory.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Now when the king was risen up, they took their writings, and delivered [them] unto him, and [so] he read [them]:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "and sending forth he called all the princes of Persia and Media, and the governors, and the captains, and the lieutenants, and the chief officers;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and sat him down in the royal seat of judgment; and the writing was read before them.",
+      "highlights": [
+        {
+          "phrase": "seat of judgment; and the writing",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "And he said, Call the young men, and they shall declare their own sentences. So they were called, and came in.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he said unto them, Declare unto us your mind concerning the writings. Then began the first, who had spoken of the strength of wine;",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and he said thus, O ye men, how exceeding strong is wine! it causeth all men to err that drink it:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "it maketh the mind of the king and of the fatherless child to be all one; of the bondman and of the freeman, of the poor man and of the rich:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "it turneth also every thought into jollity and mirth, so that a man remembereth neither sorrow nor debt:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "and it maketh every heart rich, so that a man remembereth neither king nor governor; and it maketh to speak all things by talents:",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and when they are in their cups, they forget their love both to friends and brethren, and a little after draw out swords:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "but when they are from the wine, they remember not what they have done.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "O ye men, is not wine the strongest, that enforceth to do thus? And when he had so spoken, he held his peace.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "book": "2 Baruch",
+  "chapter": 59,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 59",
+  "chapter_summary": "2 Baruch 59 (12 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with “\"And the bright fourth waters which…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "\"And the bright fourth waters which thou hast seen are the advent of Moses and Aaron and Miriam and Joshua the son of Nun and Caleb and of all those like them.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For at that time the lamp of the eternal law shone on all those who sat in darkness, which announced to them that believe the promise of their reward, and to them that deny, the torment of fire which is reserved for them.",
+      "highlights": [
+        {
+          "phrase": "sat in darkness, which announced to",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "But also the heavens at that time were shaken from their place, and those who were under the throne of the Mighty One were perturbed, when He was taking Moses unto Himself.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For He showed him many admonitions together with the principles of the law and the consummation of time, as also to thee, and likewise the pattern of Zion and its measures, which was made to be in the pattern of the sanctuary of the present time.",
+      "highlights": [
+        {
+          "phrase": "pattern of Zion and its measures",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "But then also He showed to him the measures of the fire, also the depths of the abyss, and the weight of the winds, and the number of the drops of rain.",
+      "highlights": [
+        {
+          "phrase": "of the abyss, and the weight",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And the suppression of anger, and the multitude of long-suffering, and the truth of judgement.",
+      "highlights": [
+        {
+          "phrase": "and the truth of judgement",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And the root of wisdom, and the riches of understanding, and the fount of knowledge.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the height of the air, and the greatness of Paradise, and the consummation of the ages, and the beginning of the day of judgement.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the number of the offerings, and the earths which have not yet come.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And the mouth of Gehenna, and the station of vengeance, and the place of faith, and the region of hope.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the likeness of future torment, and the multitude of innumerable angels, and the powers of the flames, and the splendour of the lightnings, and the voice of the thunders, and the orders of the chiefs of the angels, and the treasuries of light, and the changes of the times, and the investigations of the law.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "These are the bright fourth waters which thou hast seen.",
+      "highlights": []
+    }
+  ]
+}

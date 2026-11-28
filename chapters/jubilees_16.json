@@ -1,0 +1,212 @@
+{
+  "book": "Jubilees",
+  "chapter": 16,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 16",
+  "chapter_summary": "Jubilees 16 (31 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “And on the new moon of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And on the new moon of the fourth month we appeared unto Abraham, at the oak of Mamre, and we talked with him, and we announced to him that a son would be given to him by Sarah his wife.",
+      "highlights": [
+        {
+          "phrase": "the new moon of the fourth",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And Sarah laughed, for she heard that we had spoken these words with Abraham, and we admonished her, and she became afraid, and denied that she had laughed on account of the words.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And we told her the name of her son, as his name is ordained and written in the heavenly tablets (i.e.) Isaac,",
+      "highlights": [
+        {
+          "phrase": "the heavenly tablets (i.e.) Isaac",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And (that) when we returned to her at a set time, she would have conceived a son.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And in this month the Lord executed his judgments on Sodom, and Gomorrah, and Zeboim, and all the region of the Jordan, and He burned them with fire and brimstone, and destroyed them until this day, even as [lo] I have declared unto thee all their works, that they are wicked and sinners exceedingly, and that they defile themselves and commit fornication in their flesh, and work uncleanness on the earth.",
+      "highlights": [
+        {
+          "phrase": "them with fire and brimstone, and",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And, in like manner, God will execute judgment on the places where they have done according to the uncleanness of the Sodomites, like unto the judgment of Sodom.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "But Lot we saved; for God remembered Abraham, and sent him out from the midst of the overthrow.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And he and his daughters committed sin upon the earth, such as had not been on the earth since the days of Adam till his time; for the man lay with his daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And, behold, it was commanded and engraven concerning all his seed, on the heavenly tablets, to remove them and root them out, and to execute judgment upon them like the judgment of Sodom, and to leave no seed of the man on earth on the day of condemnation.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And in this month Abraham moved from Hebron, and departed and dwelt between Kadesh and Shur in the mountains of Gerar.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And in the middle of the fifth month he moved from thence, and dwelt at the Well of the Oath.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And in the middle of the sixth month the Lord visited Sarah and did unto her as He had spoken and she conceived.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And she bare a son in the third month, and in the middle of the month, at the time of which the Lord had spoken to Abraham, on the festival of the first fruits of the harvest, Isaac was born.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Abraham circumcised his son on the eighth day: he was the first that was circumcised according to the covenant which is ordained for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And in the sixth year of the fourth week we came to Abraham, to the Well of the Oath, and we appeared unto him [as we had told Sarah that we should return to her, and she would have conceived a son.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And we returned in the seventh month, and found Sarah with child before us] and we blessed him, and we announced to him all the things which had been decreed concerning him, that he should not die till he should beget six sons more, and should see (them) before he died; but (that) in Isaac should his name and seed be called:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And (that) all the seed of his sons should be Gentiles, and be reckoned with the Gentiles; but from the sons of Isaac one should become a holy seed, and should not be reckoned among the Gentiles.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For he should become the portion of the Most High, and all his seed had fallen into the possession of God, that it should be unto the Lord a people for (His) possession above all nations and that it should become a kingdom and priests and a holy nation.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And we went our way, and we announced to Sarah all that we had told him, and they both rejoiced with exceeding great joy.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And he built there an altar to the Lord who had delivered him, and who was making him rejoice in the land of his sojourning, and he celebrated a festival of joy in this month seven days, near the altar which he had built at the Well of the Oath.",
+      "highlights": [
+        {
+          "phrase": "there an altar to the Lord",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And he built booths for himself and for his servants on this festival, and he was the first to celebrate the feast of tabernacles on the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And during these seven days he brought each day to the altar a burnt offering to the Lord, two oxen, two rams, seven sheep, one he-goat, for a sin offering, that he might atone thereby for himself and for his seed.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And, as a thank-offering, seven rams, seven kids, seven sheep, and seven he-goats, and their fruit offerings and their drink offerings; and he burnt all the fat thereof on the altar, a chosen offering unto the Lord for a sweet smelling savour.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And morning and evening he burnt fragrant substances, frankincense and galbanum, and stackte, and nard, and myrrh, and spice, and costum; all these seven he offered, crushed, mixed together in equal parts (and) pure.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And he celebrated this feast during seven days, rejoicing with all his heart and with all his soul, he and all those who were in his house, and there was no stranger with him, nor any that was uncircumcised.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And he blessed his Creator who had created him in his generation, for He had created him according to His good pleasure; for He knew and perceived that from him would arise the plant of righteousness for the eternal generations, and from him a holy seed, so that it should become like Him who had made all things.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And he blessed and rejoiced, and he called the name of this festival the festival of the Lord, a joy acceptable to the Most High God.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And we blessed him for ever, and all his seed after him throughout all the generations of the earth, because he celebrated this festival in its season, according to the testimony of the heavenly tablets.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "For this reason it is ordained on the heavenly tablets concerning Israel, that they shall celebrate the feast of tabernacles seven days with joy, in the seventh month, acceptable before the Lord -a statute for ever throughout their generations every year.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And to this there is no limit of days; for it is ordained for ever regarding Israel that they should celebrate it and dwell in booths, and set wreaths upon their heads, and take leafy boughs, and willows from the brook.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And Abraham took branches of palm trees, and the fruit of goodly trees, and every day going round the altar with the branches seven times [a day] in the morning, he praised and gave thanks to his God for all things in joy.",
+      "highlights": []
+    }
+  ]
+}

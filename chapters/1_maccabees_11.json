@@ -1,0 +1,427 @@
+{
+  "book": "1 Maccabees",
+  "chapter": 11,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 11",
+  "chapter_summary": "1 Maccabees 11 (74 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “And the king of Egypt gathered…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to John 10:22; Matthew 24:15–16; Hebrews 11:34–38; 2 Thessalonians 2:4.",
+  "lxx_structural_note": "Primary historical chronicle of the Maccabean Revolt against Antiochus IV Epiphanes (175–134 BC). Records the historical 'Abomination of Desolation' (1 Macc 1:54 → Dan 11:31 / Matt 24:15) and the institution of Hanukkah / Feast of Dedication (1 Macc 4:52–59 → John 10:22).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And the king of Egypt gathered together a great host, like the sand that lieth upon the sea shore, and many ships, and went about through deceit to get Alexander's kingdom, and join it to his own.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Whereupon he took his journey into Syria in peaceable manner, so as they of the cities opened unto him, and met him: for king Alexander had commanded them so to do, because he was his father in law.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Now as Ptolemee entered into the cities, he set in every one of them a garrison of soldiers to keep it.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And when he came near to Azotus, they shewed him the temple of Dagon that was burnt, and Azotus and the suburbs thereof that were destroyed, and the bodies that were cast abroad, and them that he had burnt in the battle: for they had made heaps of them by the way where he should pass.",
+      "highlights": [
+        {
+          "phrase": "him the temple of Dagon that",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Also they told the king whatsoever Jonathan had done, to the intent he might blame him: but the king held his peace.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Then Jonathan met the king with great pomp at Joppe, where they saluted one another, and lodged.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Afterward Jonathan, when he had gone with the king to the river called Eleutherus, returned again to Jerusalem.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "King Ptolemee therefore, having gotten the dominion of the cities by the sea unto Seleucia upon the sea coast, imagined wicked counsels against Alexander.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Whereupon he sent ambassadors unto king Demetrius, saying, Come, let us make a league betwixt us, and I will give thee my daughter whom Alexander hath, and thou shalt reign in thy father's kingdom:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "for I repent that I gave my daughter unto him, for he sought to slay me.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Thus did he slander him, because he was desirous of his kingdom.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Wherefore he took his daughter from him, and gave her to Demetrius, and forsook Alexander, so that their hatred was openly known.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Then Ptolemee entered into Antioch, where he set two crowns upon his head, the crown of Asia, and of Egypt.",
+      "highlights": [
+        {
+          "phrase": "head, the crown of Asia, and",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "In the mean season was king Alexander in Cilicia, because those that dwelt in those parts had revolted from him.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "But when Alexander heard of this, he came to war against him: whereupon [king] Ptolemee brought forth his host, and met him with a mighty power, and put him to flight.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "So Alexander fled into Arabia, there to be defended; but king Ptolemee was exalted:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "for Zabdiel the Arabian took off Alexander's head, and sent it unto Ptolemee.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "King Ptolemee also died the third day after, and they that were in the strong holds were slain one of another.",
+      "highlights": [
+        {
+          "phrase": "holds were slain one of another",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "By this means Demetrius reigned in the hundred threescore and seventh year.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "At the same time Jonathan gathered together them that were in Judea, to take the tower that was in Jerusalem: and he made many engines of war against it.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Then certain ungodly persons, who hated their own people, went unto the king, and told him that Jonathan besieged the tower.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Whereof when he heard, he was angry, and immediately removing, he came to Ptolemais, and wrote unto Jonathan, that he should not lay siege to the tower, but come and speak with him at Ptolemais in great haste.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Nevertheless Jonathan, when he heard this, commanded to besiege it [still]: and he chose certain of the elders of Israel and the priests, and put himself in peril;",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "and took silver and gold, and raiment, and divers presents besides, and went to Ptolemais unto the king, where he found favour in his sight.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And though certain ungodly men of the people had made complaints against him,",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "yet the king entreated him as his predecessors had done before, and promoted him in the sight of all his friends,",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "and confirmed him in the high priesthood, and in all the honours that he had before, and gave him pre-eminence among his chief friends.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Then Jonathan desired the king, that he would make Judea free from tribute, as also the three governments, with the country of Samaria; and he promised him three hundred talents.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "So the king consented, and wrote letters unto Jonathan of all these things after this manner:",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "King Demetrius unto his brother Jonathan, and unto the nation of the Jews, sendeth greeting:",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "We send you here a copy of the letter which we did write unto our cousin Lasthenes concerning you, that ye might see it.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "King Demetrius unto his father Lasthenes sendeth greeting:",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "We are determined to do good to the people of the Jews, who are our friends, and keep covenants with us, because of their good will toward us.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Wherefore we have ratified unto them the borders of Judea, with the three governments of Apherema and Lydda and Ramathem, that are added unto Judea from the country of Samaria, and all things appertaining unto them, for all such as do sacrifice in Jerusalem, instead of the payments which the king received of them yearly aforetime out of the fruits of the earth and of trees.",
+      "highlights": [
+        {
+          "phrase": "of the earth and of trees",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 35,
+      "text": "And as for other things that belong unto us, of the tithes and customs pertaining unto us, as also the saltpits, and the crown taxes, which are due unto us, we discharge them of them all for their relief.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And nothing hereof shall be revoked from this time forth for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Now therefore see that thou make a copy of these things, and let it be delivered unto Jonathan, and set upon the holy mount in a conspicuous place.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "After this, when king Demetrius saw that the land was quiet before him, and that no resistance was made against him, he sent away all his forces, every one to his own place, except certain bands of strangers, whom he had gathered from the isles of the heathen: wherefore all the forces of his fathers hated him.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "Moreover there was one Tryphon, that had been of Alexander's part afore, who, seeing that all the host murmured against Demetrius, went to Simalcue the Arabian, that brought up Antiochus the young son of Alexander,",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "and lay sore upon him to deliver him [this young Antiochus], that he might reign in his father's stead: he told him therefore all that Demetrius had done, and how his men of war were at enmity with him, and there he remained a long season.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "In the mean time Jonathan sent unto king Demetrius, that he would cast those of the tower out of Jerusalem, and those also in the fortresses: for they fought against Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "So Demetrius sent unto Jonathan, saying, I will not only do this for thee and thy people, but I will greatly honour thee and thy nation, if opportunity serve.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "Now therefore thou shalt do well, if thou send me men to help me; for all my forces are gone from me.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "Upon this Jonathan sent him three thousand strong men unto Antioch: and when they came to the king, the king was very glad of their coming.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "Howbeit they that were of the city gathered themselves together into the midst of the city, to the number of an hundred and twenty thousand men, and would have slain the king.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "Wherefore the king fled into the court, but they of the city kept the passages of the city, and began to fight.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "Then the king called to the Jews for help, who came unto him all at once, and dispersing themselves through the city slew that day in the city to the number of an hundred thousand.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "Also they set fire on the city, and gat many spoils that day, and delivered the king.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "So when they of the city saw that the Jews had got the city as they would, their courage was abated: wherefore they made supplication to the king, and cried, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "Grant us peace, and let the Jews cease from assaulting us and the city.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "With that they cast away their weapons, and made peace; and the Jews were honoured in the sight of the king, and in the sight of all that were in his realm; and they returned to Jerusalem, having great spoils.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "So king Demetrius sat on the throne of his kingdom, and the land was quiet before him.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "Nevertheless he dissembled in all that ever he spake, and estranged himself from Jonathan, neither rewarded he him according to the benefits which he had received of him, but troubled him very sore.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "After this returned Tryphon, and with him the young child Antiochus, who reigned, and was crowned.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "Then there gathered unto him all the men of war, whom Demetrius had put away, and they fought against Demetrius, who turned his back and fled.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "Moreover Tryphon took the elephants, and won Antioch.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "At that time young Antiochus wrote unto Jonathan, saying, I confirm thee in the high priesthood, and appoint thee ruler over the four governments, and to be one of the king's friends.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "Upon this he sent him golden vessels to be served in, and gave him leave to drink in gold, and to be clothed in purple, and to wear a golden buckle.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "His brother Simon also he made captain from the place called The ladder of Tyrus unto the borders of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "Then Jonathan went forth, and passed through the cities beyond the water, and all the forces of Syria gathered themselves unto him for to help him: and when he came to Ascalon, they of the city met him honourably.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "From whence he went to Gaza, but they of Gaza shut him out; wherefore he laid siege unto it, and burned the suburbs thereof with fire, and spoiled them.",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "Afterward, when they of Gaza made supplication unto Jonathan, he made peace with them, and took the sons of their chief men for hostages, and sent them to Jerusalem, and passed through the country unto Damascus.",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "Now when Jonathan heard that Demetrius' princes were come to Cades, which is in Galilee, with a great power, purposing to remove him out of the country,",
+      "highlights": []
+    },
+    {
+      "verse": 64,
+      "text": "he went to meet them, and left Simon his brother in the country.",
+      "highlights": []
+    },
+    {
+      "verse": 65,
+      "text": "Then Simon encamped against Bethsura, and fought against it a long season, and shut it up:",
+      "highlights": []
+    },
+    {
+      "verse": 66,
+      "text": "but they desired to have peace with him, which he granted them, and then put them out from thence, and took the city, and set a garrison in it.",
+      "highlights": []
+    },
+    {
+      "verse": 67,
+      "text": "As for Jonathan and his host, they pitched at the water of Gennesar, from whence betimes in the morning they gat them to the plain of Nasor.",
+      "highlights": []
+    },
+    {
+      "verse": 68,
+      "text": "And, behold, the host of strangers met them in the plain, who, having laid men in ambush for him in the mountains, came themselves over against him.",
+      "highlights": []
+    },
+    {
+      "verse": 69,
+      "text": "So when they that lay in ambush rose out of their places, and joined battle, all that were of Jonathan's side fled;",
+      "highlights": []
+    },
+    {
+      "verse": 70,
+      "text": "insomuch as there was not one of them left, except Mattathias the [son] of Absalom, and Judas the [son] of Calphi, the captains of the host.",
+      "highlights": []
+    },
+    {
+      "verse": 71,
+      "text": "Then Jonathan rent his clothes, and cast earth upon his head, and prayed.",
+      "highlights": []
+    },
+    {
+      "verse": 72,
+      "text": "Afterwards turning again to battle, he put them to flight, and so they ran away.",
+      "highlights": []
+    },
+    {
+      "verse": 73,
+      "text": "Now when his own men that were fled saw this, they turned again unto him, and with him pursued them to Cades, even unto their own tents, and there they camped.",
+      "highlights": []
+    },
+    {
+      "verse": 74,
+      "text": "So there were slain of the heathen that day about three thousand men: but Jonathan returned to Jerusalem.",
+      "highlights": []
+    }
+  ]
+}

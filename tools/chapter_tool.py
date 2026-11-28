@@ -83,6 +83,30 @@ CANON_ORDER = [
     ("3 John", "NT · Epistles", "NT"),
     ("Jude", "NT · Epistles", "NT"),
     ("Revelation", "NT · Revelation", "NT"),
+    # Second Temple / Apocrypha Historical Witnesses (Non-Canonical · 100% Public Domain)
+    ("Tobit", "LXX Apocrypha · Narrative & Wisdom", "ST"),
+    ("Judith", "LXX Apocrypha · Narrative & Wisdom", "ST"),
+    ("Wisdom of Solomon", "LXX Apocrypha · Narrative & Wisdom", "ST"),
+    ("Sirach", "LXX Apocrypha · Narrative & Wisdom", "ST"),
+    ("Baruch", "LXX Apocrypha · Narrative & Wisdom", "ST"),
+    ("Letter of Jeremiah", "LXX Apocrypha · Narrative & Wisdom", "ST"),
+    ("Psalm 151", "LXX Apocrypha · Narrative & Wisdom", "ST"),
+    ("Prayer of Azariah", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("Susanna", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("Bel and the Dragon", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("1 Esdras", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("Prayer of Manasseh", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("1 Maccabees", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("2 Maccabees", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("3 Maccabees", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("4 Maccabees", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("2 Esdras", "LXX Apocrypha · Additions & Histories", "ST"),
+    ("1 Enoch", "Enochic & Calendar Witnesses", "ST"),
+    ("Jubilees", "Enochic & Calendar Witnesses", "ST"),
+    ("Psalms of Solomon", "Additional Second Temple Witnesses", "ST"),
+    ("Testaments of the Twelve Patriarchs", "Additional Second Temple Witnesses", "ST"),
+    ("Assumption of Moses", "Additional Second Temple Witnesses", "ST"),
+    ("2 Baruch", "Additional Second Temple Witnesses", "ST"),
 ]
 
 BOOK_INDEX = {b: (i, sec, test) for i, (b, sec, test) in enumerate(CANON_ORDER)}
@@ -97,6 +121,11 @@ BRENTON_BOOK_CODE = {
     "Hosea": "HOS", "Joel": "JOE", "Amos": "AMO", "Obadiah": "OBA", "Jonah": "JON",
     "Micah": "MIC", "Nahum": "NAH", "Habakkuk": "HAB", "Zephaniah": "ZEP",
     "Haggai": "HAG", "Zechariah": "ZEC", "Malachi": "MAL",
+    # LXX Apocrypha (Brenton 1851 Public Domain)
+    "Tobit": "TOB", "Judith": "JDT", "Wisdom of Solomon": "WIS", "Sirach": "SIR",
+    "Baruch": "BAR", "Letter of Jeremiah": "EPJ", "Susanna": "SUS",
+    "Bel and the Dragon": "BEL", "1 Esdras": "1ES", "Prayer of Manasseh": "PRM",
+    "1 Maccabees": "1MA", "2 Maccabees": "2MA", "3 Maccabees": "3MA", "4 Maccabees": "4MA",
 }
 
 SINGLE_CHAPTER_NT = {"Philemon": 25, "2 John": 13, "3 John": 14, "Jude": 25}
@@ -234,6 +263,11 @@ def rebuild_manifest() -> None:
             eff_lxx = lxx_ch if lxx_ch is not None else ch
             lxx_label = f"LXX {eff_lxx}"
             lxx_diff = str(eff_lxx) != str(ch)
+        elif testament == "ST":
+            lxx_label = data.get("manifest_badge") or (
+                f"LXX {ch}" if "Brenton" in (data.get("translation") or "") else "2T Witness"
+            )
+            lxx_diff = False
         else:
             lxx_label = "GNT"
             lxx_diff = False

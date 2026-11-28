@@ -1,0 +1,135 @@
+{
+  "book": "Tobit",
+  "chapter": 14,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 14",
+  "chapter_summary": "Tobit’s deathbed prophecy distinguishes the modest post-exilic Second Temple from the final glorious age when **Israel returns from every captivity** and **“all nations shall turn, and fear the Lord God truly, and shall bury their idols”**—deeply resonating with **Romans 11 & 15** and the **Joseph Christian** expectation.",
+  "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
+  "anchors": [
+    "joseph_charter",
+    "israel_church_graft"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "So Tobit made an end of praising God.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he was eight and fifty years old when he lost his sight, which was restored to him after eight years: and he gave alms, and he increased in the fear of the Lord God, and praised him.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And when he was very aged, he called his son, and the sons of his son, and said to him, My son, take thy children; for, behold, I am aged, and am ready to depart out of this life.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Go into Media, my son, for I surely believe those things which Jonas the prophet spake of Nineve, that it shall be overthrown; and that for a time peace shall rather be in Media; and that our brethren shall lie scattered in the earth from that good land: and Jerusalem shall be desolate, and the house of God in it shall be burned, and shall be desolate for a time;",
+      "highlights": [
+        {
+          "phrase": "land: and Jerusalem shall be desolate",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "and that again God will have mercy on them, and bring them again into the land, where they shall build a temple, but not like to the first, until the time of that age be fulfilled; and afterward they shall return from [all] places of their captivity, and build up Jerusalem gloriously, and the house of God shall be built in it with a glorious building, as the prophets have spoken thereof.",
+      "highlights": [
+        {
+          "phrase": "build a temple, but not like to the first, until the time of that age be fulfilled",
+          "type": "typology_clock",
+          "preview": "Second Temple Jews KNEW Zerubbabel's Temple was provisional—awaiting the fulfilled age & glorious restoration!",
+          "hebrew": "עַד עֵת מוֹעֵד (ad et mo’ed — “until the appointed time of that age is fulfilled”)",
+          "lxx_greek": "ἕως πληρωθῶσιν καιροὶ τοῦ αἰῶνος (heōs plērōthōsin kairoi tou aiōnos — “until the appointed seasons of the age be fulfilled”)",
+          "nt_key": "Luke 21:24; Romans 11:25–26; Haggai 2:3–9; Ezekiel 37:26–28",
+          "note": "Look at that exact Greek phrasing—ἕως πληρωθῶσιν καιροὶ ('until the appointed times be fulfilled')—directly anticipating Jesus' phrase in Luke 21:24 ('until the times of the Gentiles be fulfilled', ἄχρι οὗ πληρωθῶσιν καιροὶ ἐθνῶν)! Second Temple believers knew the post-exilic return was only a partial prelude to the ultimate ingathering.",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And all nations shall turn, and fear the Lord God truly, and shall bury their idols.",
+      "highlights": [
+        {
+          "phrase": "all nations shall turn, and fear the Lord God truly, and shall bury their idols",
+          "type": "legal_covenant",
+          "preview": "Gentile nations turning to Israel's God alongside—never replacing—restored Israel (Rom 11; 15:10; Zech 8:23)!",
+          "hebrew": "כָּל־הַגּוֹיִם יָשׁוּבוּ (kol ha-goyim yashuvu — “all the nations shall turn”)",
+          "lxx_greek": "καὶ πάντα τὰ ἔθνη ἐπιστρέψουσιν ἀληθινῶς φοβεῖσθαι κύριον τὸν θεόν (kai panta ta ethnē epistrepsousin — “and all the nations shall turn truly to fear the Lord God”)",
+          "nt_key": "Romans 15:9–12; Romans 11:25–26; Zechariah 8:22–23; Acts 15:16–17",
+          "note": "Notice the non-supersessionist harmony in vv. 6–7: the Gentile nations bury their idols and praise YHWH TOGETHER WITH Israel as God exalts His covenanted people—the exact Romans 15:10 ('Rejoice, ye Gentiles, with his people') and Joseph Christian vision.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "So shall all nations praise the Lord, and his people shall confess God, and the Lord shall exalt his people; and all those which love the Lord God in truth and justice shall rejoice, shewing mercy to our brethren.",
+      "highlights": [
+        {
+          "phrase": "God in truth and justice shall",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And now, my son, depart out of Nineve, because that those things which the prophet Jonas spake shall surely come to pass.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "But keep thou the law and the commandments, and shew thyself merciful and just, that it may go well with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And bury me decently, and thy mother with me; but tarry no longer at Nineve. Remember, my son, how Aman handled Achiacharus that brought him up, how out of light he brought him into darkness, and how he rewarded him again: yet Achiacharus was saved, but the other had his reward: for he went down into darkness. Manasses gave alms, and escaped the snares of death which they had set for him: but Aman fell into the snare, and perished.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Wherefore now, my son, consider what alms doeth, and how righteousness doth deliver. When he had said these things, he gave up the ghost in the bed, being an hundred and eight and fifty years old; and he buried him honourably.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And when Anna his mother was dead, he buried her with his father. But Tobias departed with his wife and children to Ecbatane to Raguel his father in law,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "where he became old with honour; and he buried his father and mother in law honourably, and he inherited their substance, and his father Tobit's.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And he died at Ecbatane in Media, being an hundred and seven and twenty years old.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "But before he died he heard of the destruction of Nineve, which was taken by Nabuchodonosor and Assuerus: and before his death he rejoiced over Nineve.",
+      "highlights": []
+    }
+  ]
+}

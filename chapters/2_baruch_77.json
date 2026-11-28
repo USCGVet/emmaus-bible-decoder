@@ -1,0 +1,182 @@
+{
+  "book": "2 Baruch",
+  "chapter": 77,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 77",
+  "chapter_summary": "2 Baruch 77 (25 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “And I, Baruch, went thence and…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And I, Baruch, went thence and came to the people, and assembled them together from the greatest to the least, and said unto them:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "\"Hear, ye children of Israel, behold how many ye are who remain of the twelve tribes of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For to you and to your fathers the Lord gave a law beyond peoples.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And because your brethren transgressed the commandments of the Most High, He brought vengeance upon you and upon them, and He spared not the former, and the latter also He gave into captivity, and left not a residue of them,",
+      "highlights": [
+        {
+          "phrase": "transgressed the commandments of the Most",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "But behold! ye are here with me.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "If, therefore, ye direct your ways aright, ye also shall not depart as your brethren departed, but they will come to you.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For He is merciful whom ye worship, and He is gracious in whom ye hope, and He is true, so that He shall do (you) good and not evil.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Lo! have ye not seen here what has befallen Zion?",
+      "highlights": [
+        {
+          "phrase": "has befallen Zion",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Or do ye perchance think that the place had sinned, and that on this account it was overthrown, or that the land had wrought foolishness, and that therefore it was delivered up?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And know ye not that on account of you who did sin, that which sinned not was overthrown, and, on account of those who wrought wickedly, that which wrought not foolishness was delivered up to (its) enemies.\"",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the whole people answered and said unto me: \"So far as we can recall the good things which the Mighty One has done unto us, we do recall them; and those things which we do not remember He in His mercy knows.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Nevertheless, do this for us thy people: write also to our brethren in Babylon an epistle of doctrine and a scroll of good tidings, that thou mayest confirm them also before thou dost depart from us.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For the shepherds of Israel have perished, and the lamps which gave light are extinguished, and the fountains have withheld their stream whence we used to drink.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And we are left in the darkness, and amid the trees of the forest, and the thirst of the wilderness.\"",
+      "highlights": [
+        {
+          "phrase": "in the darkness, and amid the",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And I answered and said unto them: \"Shepherds and lamps and fountains came (to us) from the law: and though we depart, yet the law abideth.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "If therefore ye have respect to the law, and are intent upon wisdom, a lamp will not be wanting, and a shepherd will not fail, and a fountain will not dry up.",
+      "highlights": [
+        {
+          "phrase": "intent upon wisdom, a lamp will",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "Nevertheless, as ye said unto me, I will write also unto your brethren in Babylon, and I will send by means of men, and I will write in like manner to the nine tribes and a half, and send by means of a bird.\"",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And it came to pass on the one and twentieth day in the eighth month that I, Baruch, came and sat down under the oak under the shadow of the branches, and no man was with me, but I was alone.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And I wrote these two epistles: one I sent by an eagle to the nine and a half tribes; and the other I sent to those that were at Babylon by means of three men.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And I called the eagle and spake these words unto it:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "\"The Most High hath made thee that thou shouldst be higher than all birds.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And now go and tarry not in (any) place, nor enter a nest, nor settle upon any tree, till thou hast passed over the breadth of the many waters of the river Euphrates, and hast gone to the people that dwell there, and cast down to them this epistle.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Remember, moreover, that, at the time of the deluge, Noah received from a dove the fruit of the olive, when he sent it forth from the ark.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Yea, also the ravens ministered to Elijah, bearing him food, as they had been commanded. Solomon also, in the time of his kingdom, whithersoever he wished to send or seek for anything, commanded a bird (to go thither), and it obeyed him as he commanded it.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And now let it not weary thee, and turn not to the right hand nor the left, but fly and go by a direct way, that thou mayst preserve the command of the Mighty One, according as I said unto thee.\"",
+      "highlights": []
+    }
+  ]
+}

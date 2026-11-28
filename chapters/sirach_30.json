@@ -1,0 +1,235 @@
+{
+  "book": "Sirach",
+  "chapter": 30,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 30",
+  "chapter_summary": "Sirach 30 (40 verses) traces final courtroom judgment, Kingdom vindication, and the nations; intertestamental narrative and covenant witness. Opening with “He that loveth his son causeth…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "He that loveth his son causeth him oft to feel the rod, that he may have joy of him in the end.",
+      "highlights": [
+        {
+          "phrase": "He that loveth his son causeth",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "He that chastiseth his son shall have joy in him, and shall rejoice of him among his acquaintance.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "He that teacheth his son grieveth the enemy: and before his friends he shall rejoice of him.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Though his father die, yet he is as though he were not dead: for he hath left one behind him that is like himself.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "While he lived, he saw and rejoiced in him: and when he died, he was not sorrowful.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "He left behind him an avenger against his enemies, and one that shall requite kindness to his friends.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "He that maketh too much of his son shall bind up his wounds; and his bowels will be troubled at every cry.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "An horse not broken becometh headstrong: and a child left to himself will be wilful.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Cocker thy child, and he shall make thee afraid: play with him, and he will bring thee to heaviness.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Laugh not with him, lest thou have sorrow with him, and lest thou gnash thy teeth in the end.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Give him not liberty in youth.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Beat his sides while he is still young, lest becoming stubborn, he disobey thee.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Train up thy son, and exercise him with work, lest by thy looseness thou stumble.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Better is the poor, being sound and strong of constitution, than a rich man that is afflicted in his body.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Health and good estate of body are above all gold, and a strong body above infinite wealth.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "There is no riches above a sound body, and no joy above the joy of the heart.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Death is better than a bitter life or continual sickness.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Delicacies poured upon a mouth shut up are as messes of meat set upon a grave.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "What good doeth the offering unto an idol? for neither can it eat nor smell: so is he that is persecuted of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "He seeth with his eyes and groaneth, as an eunuch that embraceth a virgin and sigheth.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Give not over thy mind to heaviness, and afflict not thyself in thine own counsel.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "The gladness of the heart is the life of man, and the joyfulness of a man prolongeth his days.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Love thine own soul, and comfort thy heart, remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Envy and wrath shorten the life, and carefulness bringeth age before the time.",
+      "highlights": [
+        {
+          "phrase": "Envy and wrath shorten the life",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "I awaked up last of all, as one that gathereth after the grape-gatherers: by the blessing of the Lord I profited,",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "and filled my winepress like a gatherer of grapes. Consider that I laboured not for myself only, but for all them that seek learning.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Hear me, O ye great men of the people, and hearken with your ears, ye rulers of the congregation.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Give not thy son and wife, thy brother and friend, power over thee while thou livest, and give not thy goods to another, lest it repent thee, and thou intreat for the same again.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "As long as thou livest and hast breath in thee, give not thyself over to any.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "For better it is that thy children should seek to thee, than that thou shouldest stand to their courtesy.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "In all thy works keep to thyself the preeminence; leave not a stain in thine honour.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "At the time when thou shalt end thy days, and finish thy life, distribute thine inheritance.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Fodder, a stick, and burdens, [are] for the ass; and bread, correction, and work, for a servant.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "If thou set thy servant to labour, thou shalt find rest: but if thou let him go idle, he will seek liberty.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "A yoke and a collar do bow the neck: so are tortures and torments for an evil servant.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Send him to labour, that he be not idle; for idleness teacheth much evil.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Set him to work, as is fit for him: if he be not obedient, put on more heavy fetters.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "But be not excessive toward any; and without discretion do nothing.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "If thou have a servant, let him be unto thee as thyself, because thou hast bought him with a price.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "If thou have a servant, entreat him as a brother: for thou hast need of him, as of thine own soul: if thou entreat him evil, and he run from thee, which way wilt thou go to seek him?",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "book": "Psalms of Solomon",
+  "chapter": 18,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · MESSIANIC",
+  "translation": "G. B. Gray / R. H. Charles (1913 · Public Domain)",
+  "manifest_badge": "Ps Sol 18",
+  "chapter_summary": "Psalms of Solomon 18 (14 verses) traces personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy; resisting idolatry and faithful endurance under trial. Opening with “[A Psalm. Of Solomon. Again of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 2:11; Revelation 2:27; Revelation 19:15; Matthew 1:1.",
+  "lxx_structural_note": "Eighteen Pharisaic-era hymns composed ~63–40 BC after Pompey's desecration of Jerusalem. Crucial witness to pre-Christian Jewish messianic expectation: Psalms of Solomon 17–18 depicts the sinless Son of David shattering nations with an iron rod (Ps 2:9) and is the earliest extant text calling him 'Christ the Lord' (Christos Kyrios, 17:32 → Luke 2:11).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "[A Psalm. Of Solomon. Again of the Anointed of the Lord.] Lord, Thy mercy is over the works of Thy hands for ever; Thy goodness is over Israel with a rich gift.",
+      "highlights": [
+        {
+          "phrase": "Lord, Thy mercy is over the",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Thine eyes look upon them, so that none of them suffers want; Thine ears listen to the hopeful prayer of the poor.",
+      "highlights": [
+        {
+          "phrase": "the hopeful prayer of the poor",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Thy judgments (are executed) upon the whole earth in mercy;",
+      "highlights": [
+        {
+          "phrase": "the whole earth in mercy",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And Thy love (is) toward the seed of Abraham, the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Thy chastisement is upon us as (upon) a first-born, only-begotten son, To turn back the obedient soul from folly (that is wrought) in ignorance.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "May God cleanse Israel against the day of mercy and blessing, Against the day of choice when He bringeth back His anointed.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Blessed shall they be that shall be in those days, In that they shall see the goodness of the Lord which He shall perform for the generation that is to come,",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Under the rod of chastening of the Lord's anointed in the fear of his God, In the spirit of wisdom and righteousness and strength;",
+      "highlights": [
+        {
+          "phrase": "spirit of wisdom and righteousness and",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "That he may direct (every) man in the works of righteousness by the fear of God, That he may establish them all before the Lord,",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "A good generation (living) in the fear of God in the days of mercy. Selah.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Great is our God and glorious, dwelling in the highest.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "(It is He) who hath established in (their) courses the lights (of heaven) for determining seasons from year to year, And they have not turned aside from the way which He appointed them.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "In the fear of God (they pursue) their path every day, From the day God created them and for evermore.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And they have erred not since the day He created them. Since the generations of old they have not withdrawn from their path, Unless God commanded them (so to do) by the command of His servants.",
+      "highlights": []
+    }
+  ]
+}

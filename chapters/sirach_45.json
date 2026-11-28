@@ -1,0 +1,187 @@
+{
+  "book": "Sirach",
+  "chapter": 45,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 45",
+  "chapter_summary": "Sirach 45 (26 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “And he brought out of him…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And he brought out of him a merciful man, which found favour in the sight of all flesh; even Moses, beloved of God and men, whose memorial is blessed.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "He made him like to the glorious saints, and magnified him, so that his enemies stood in fear of him.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "By his words he caused the wonders to cease, and he made him glorious in the sight of kings, and gave him a commandment for his people, and shewed him part of his glory.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "He sanctified him [in] his faithfulness and meekness, and chose him out of all men.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "He made him to hear his voice, and brought him into the dark cloud, and gave him commandments before his face, even the law of life and knowledge, that he might teach Jacob his covenants, and Israel his judgments.",
+      "highlights": [
+        {
+          "phrase": "life and knowledge, that he might",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "He exalted Aaron, an holy man like unto him, even his brother, of the tribe of Levi.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "An everlasting covenant he made with him, and gave him the priesthood among the people; he beautified him with comely ornaments, and clothed him with a robe of glory.",
+      "highlights": [
+        {
+          "phrase": "him the priesthood among the people",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "He put upon him perfect glory; and strengthened him with rich garments, with breeches, with a long robe, and the ephod.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And he compassed him with pomegranates and with many golden bells round about, that as he went there might be a sound, and a noise made that might be heard in the temple for a memorial to the children of his people;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "with a holy garment, with gold, and blue silk, and purple, the work of the embroiderer, with a breastplate of judgment, with the revealers of truth;",
+      "highlights": [
+        {
+          "phrase": "breastplate of judgment, with the revealers",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "with twisted scarlet, the work of the cunning workman, with precious stones graven like seals, and set in gold, the work of the jeweller, with a writing engraved for a memorial, after the number of the tribes of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "He set a crown of gold upon the mitre, wherein was engraven Holiness, an ornament of honour, a costly work, the desires of the eyes, goodly and beautiful.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Before him there were none such, neither did ever any stranger put them on, but only his children and his children's children perpetually.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Their sacrifices shall be wholly consumed every day twice continually.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Moses consecrated him, and anointed him with holy oil; this was appointed unto him by an everlasting covenant, and to his seed, so long as the heavens should remain, that they should minister unto him, and execute the office of the priesthood, and bless the people in his name.",
+      "highlights": [
+        {
+          "phrase": "an everlasting covenant, and to his",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "He chose him out of all men living to offer sacrifices to the Lord, incense, and a sweet savour, for a memorial, to make reconciliation for his people.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "He gave unto him his commandments, and authority in the statutes of judgments, that he should teach Jacob the testimonies, and inform Israel in his laws.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Strangers conspired together against him, and maligned him in the wilderness, even the men that were of Dathan's and Abiron's side, and the congregation of Core, with fury and wrath.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "This the Lord saw, and it displeased him, and in his wrathful indignation were they consumed: he did wonders upon them, to consume them with the fiery flame.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "But he made Aaron more honourable, and gave him an heritage, and divided unto him the firstfruits of the increase; especially he prepared bread in abundance:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "for they eat of the sacrifices of the Lord, which he gave unto him and his seed.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Howbeit in the land of the people he had no inheritance, neither had he any portion among the people: for the Lord himself is his portion and inheritance.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "The third in glory is Phinees the son of Eleazar, because he had zeal in the fear of the Lord, and stood up with good courage of heart when the people were turned back, and made reconciliation for Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Therefore was there a covenant of peace made with him, that he should be the chief of the sanctuary and of his people, and that he and his posterity should have the dignity of the priesthood for ever:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "according to the covenant made with David son of Jesse, of the tribe of Juda, that the inheritance of the king should be to his posterity alone: so the inheritance of Aaron should also be unto his seed.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "God give you wisdom in your heart to judge his people in righteousness, that their good things be not abolished, and that their glory may endure for ever.",
+      "highlights": []
+    }
+  ]
+}

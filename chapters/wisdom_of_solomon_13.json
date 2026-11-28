@@ -1,0 +1,163 @@
+{
+  "book": "Wisdom of Solomon",
+  "chapter": 13,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 13",
+  "chapter_summary": "The classic Jewish natural-theology indictment: humanity should perceive the **Maker** from the **greatness and beauty of created things** and is **“not to be pardoned” (without excuse)**—the exact rhetorical backbone Paul echoes in **Romans 1:19–21**.",
+  "lxx_structural_note": "Compare Wisdom 13:1–9 + 14:22–27 side-by-side with Romans 1:19–32: both follow the identical sequence (1) creation reveals God's power, (2) mortals are without excuse, (3) trading God for idols triggers a cascading moral vice list.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Surely vain are all men by nature, who are ignorant of God, and could not out of the good things that are seen know him that is: neither by considering the works did they acknowledge the workmaster;",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "but deemed either fire, or wind, or the swift air, or the circle of the stars, or the violent water, or the lights of heaven, to be the gods which govern the world.",
+      "highlights": [
+        {
+          "phrase": "deemed either fire, or wind, or",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "With whose beauty if they being delighted took them to be gods; let them know how much better the Lord of them is: for the first author of beauty hath created them.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But if they were astonished at their power and virtue, let them understand by them, how much mightier he is that made them.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For by the greatness and beauty of the creatures proportionably the maker of them is seen.",
+      "highlights": [
+        {
+          "phrase": "by the greatness and beauty of the creatures proportionably the maker of them is seen",
+          "type": "second_temple",
+          "preview": "Exact structural mirror of Paul's Romans 1:20 ('clearly seen, being understood by the things that are made')!",
+          "hebrew": "מַעֲשֵׂי יָדָיו מַגִּיד הָרָקִיעַ (ma’asei yadav — “His handiwork declares Him”, Ps 19:1)",
+          "lxx_greek": "ἐκ γὰρ μεγέθους καὶ καλλονῆς κτισμάτων ἀναλόγως ὁ γενεσιουργὸς αὐτῶν θεωρεῖται (ek gar megethous kai kallonēs ktismatōn analogōs ho genesiourgos autōn theōreitai — “from the greatness and beauty of creatures their Maker is contemplated”)",
+          "nt_key": "Romans 1:19–20; Acts 14:17; Acts 17:24–27; Psalm 19:1",
+          "note": "Paul grew up immersed in Hellenistic Jewish apologetics like Wisdom 13–14. Look how closely Romans 1:20 ('the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made') tracks Wisdom 13:5!",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "But yet for this they are the less to be blamed: for they peradventure err, seeking God, and desirous to find him.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For being conversant in his works they search [him] diligently, and believe their sight: because the things are beautiful that are seen.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Howbeit neither are they to be pardoned.",
+      "highlights": [
+        {
+          "phrase": "neither are they to be pardoned",
+          "type": "lxx_bridge",
+          "preview": "οὐδ᾽ αὐτοὶ συγγνωστοί → Exact counterpart to Paul's ἀναπολόγητοι ('without excuse', Rom 1:20)!",
+          "hebrew": "אֵין לָהֶם מַעֲנֶה (ein lahem ma’aneh — “they have no defense”)",
+          "lxx_greek": "πάλιν δ᾽ οὐδ᾽ αὐτοὶ συγγνωστοί (palin d’ oud’ autoi syngnōstoi — “yet again neither are they excusable/pardonable”)",
+          "nt_key": "Romans 1:20; Romans 2:1; Luke 12:47–48",
+          "note": "In both Wisdom 13:8–9 and Romans 1:20, the verdict is identical: intellect capable of investigating the cosmos leaves humanity completely without excuse for ignoring its Creator.",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "For if they were able to know so much, that they could aim at the world; how did they not sooner find out the Lord thereof?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "But miserable are they, and in dead things is their hope, who called them gods, which are the works of men's hands, gold and silver, to shew art in, and resemblances of beasts, or a stone good for nothing, the work of an ancient hand.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Now a carpenter that felleth timber, after he hath sawn down a tree meet for the purpose, and taken off all the bark skilfully round about, and hath wrought it handsomely, and made a vessel thereof fit for the service of man's life;",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and after spending the refuse of his work to dress his meat, hath filled himself;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and taking the very refuse among those which served to no use, being a crooked piece of wood, and full of knots, hath carved it diligently when he had nothing else to do, and formed it by the skill of his understanding, and fashioned it to the image of a man;",
+      "highlights": [
+        {
+          "phrase": "of his understanding, and fashioned it",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "or made it like some vile beast, laying it over with vermilion, and with paint colouring it red, and colouring every spot therein;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and when he had made a convenient room for it, set it in a wall, and made it fast with iron:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "for he provided for it that it might not fall, knowing that it was unable to help itself; for it is an image, and hath need of help.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Then maketh he prayer for his goods, for his wife and children, and is not ashamed to speak to that which hath no life.",
+      "highlights": [
+        {
+          "phrase": "maketh he prayer for his goods",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "For health he calleth upon that which is weak: for life prayeth to that which is dead: for aid humbly beseecheth that which hath least means to help: and for a good journey he asketh of that which cannot set a foot forward:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "and for gaining and getting, and for good success of his hands, asketh ability to do of him, that is most unable to do any thing.",
+      "highlights": []
+    }
+  ]
+}

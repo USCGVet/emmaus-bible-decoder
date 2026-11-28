@@ -1,0 +1,151 @@
+{
+  "book": "Tobit",
+  "chapter": 8,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 8",
+  "chapter_summary": "Tobit 8 (21 verses) traces Watchers, cosmic rebellion, and angelic mediation; covenant fidelity, Torah ordinances, and divine mercy; cosmic order, creation patterns, and appointed times. Opening with “And when they had supped, they…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Matthew 7:12; Revelation 8:2; Revelation 21:18–21.",
+  "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when they had supped, they brought Tobias in unto her.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And as he went, he remembered the words of Raphael, and took the ashes of the perfumes, and put the heart and the liver of the fish thereupon, and made a smoke [therewith].",
+      "highlights": [
+        {
+          "phrase": "words of Raphael, and took the",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "The which smell when the evil spirit had smelled, he fled into the utmost parts of Egypt, and the angel bound him.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And after that they were both shut in together, Tobias rose out of the bed, and said, Sister, arise, and let us pray that God would have pity on us.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Then began Tobias to say, Blessed art thou, O God of our fathers, and blessed [is] thy holy and glorious name for ever; let the heavens bless thee, and all thy creatures.",
+      "highlights": [
+        {
+          "phrase": "let the heavens bless thee, and",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Thou madest Adam, and gavest him Eve his wife for an helper and stay: of them came mankind: thou hast said, It is not good that man should be alone; let us make unto him an aid like unto himself.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And now, O Lord, I take not this my sister for lust, but uprightly: [therefore] mercifully ordain that we may become aged together.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And she said with him, Amen.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "So they slept both that night. And Raguel arose, and went and made a grave,",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "saying, [I fear] lest he also be dead.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But when Raguel was come into his house,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "he said unto his wife Edna, Send one of the maids, and let her see whether he be alive: if [he be] not, that we may bury him, and no man know it.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "So the maid opened the door, and went in, and found them both asleep,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "and came forth, and told them that he was alive.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Then Raguel praised God, and said, O God, thou art worthy to be praised with all pure and holy praise: therefore let thy saints praise thee with all thy creatures: and let all thine angels and thine elect praise thee for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Thou art to be praised, for thou hast made me joyful; and that is not come to me which I suspected; but thou hast dealt with us according to thy great mercy.",
+      "highlights": [
+        {
+          "phrase": "thy great mercy",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "Thou art to be praised, because thou hast had mercy of two that were the only begotten children of their fathers: grant them mercy, O Lord, and finish their life in health with joy and mercy.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Then Raguel bade his servants to fill the grave.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And he kept the wedding feast fourteen days.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For before the days of the marriage were finished, Raguel had said unto him by an oath, that he should not depart till the fourteen days of the marriage were expired;",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "and then he should take the half of his goods, and go in safety to his father; and should have the rest when I and my wife be dead.",
+      "highlights": []
+    }
+  ]
+}

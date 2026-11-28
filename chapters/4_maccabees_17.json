@@ -1,0 +1,174 @@
+{
+  "book": "4 Maccabees",
+  "chapter": 17,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · WISDOM",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 17",
+  "chapter_summary": "Celebrates the seven brothers and their mother as champions whose voluntary martyrdom purified their land—employing the exact rare Greek atonement word **ἱλαστήριον (*hilastērion*, “propitiatory death”)** (**v. 22**) that Paul uses in **Romans 3:25** for the Cross of Christ!",
+  "lxx_structural_note": "4 Maccabees 17:22 is one of the most important lexical parallels to Romans 3:25 in all of ancient literature: outside the Leviticus Mercy Seat (LXX Exod 25:17), this is the ONLY pre-Pauline/contemporary Jewish text joining 'blood' (αἷμα) and 'propitiatory death' (ἱλαστήριον)!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And some of the spearbearers said, that when she herself was about to be seized for the purpose of being put to death, she threw herself upon the pile, rather than that they should touch her person.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "O thou mother, who together with seven children didst destroy the violence of the tyrant, and render void his wicked intentions, and exhibit the nobleness of faith!",
+      "highlights": [
+        {
+          "phrase": "together with seven children didst destroy",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For thou, as a house bravely built upon the pillar of thy children, didst bear without swaying, the shock of tortures.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Be of good cheer, therefore, O holy-minded mother! holding the firm [substance of the] hope of your steadfastness with God.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Not so gracious does the moon appear with the stars in heaven, as thou art established honourable before God, and fixed in the firmament with thy sons whom thou didst illuminate with religion to the stars.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For thy bearing of children was after the fashion of a child of Abraham.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And, were it lawful for us to paint as on a tablet the religion of thy story, the spectators would not shudder at beholding the mother of seven children enduring for the sake of religion various tortures even unto death.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And it had been a worthy thing to have inscribed upon the tomb itself these words as a memorial to those of the nation,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Here an aged priest, and an aged woman, and seven sons, are buried through the violence of a tyrant, who wished to destroy the polity of the Hebrews.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "These also avenged their nation, looking unto God, and enduring torments unto death.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For it was a truly divine contest which was carried through by them.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For at that time virtue presided over the contest, approving the victory through endurance, namely, immortality, eternal life.",
+      "highlights": [
+        {
+          "phrase": "endurance, namely, immortality, eternal life",
+          "type": "typology_clock",
+          "preview": "Second Temple resurrection & incorruption vocabulary mirroring 1 Cor 15 and Hebrews 11:35.",
+          "hebrew": "תְּחִיַּת הַמֵּתִים / חַיֵּי עוֹלָם (techiyat ha-metim / chayyei olam — “resurrection of the dead / eternal life”)",
+          "lxx_greek": "ἀνάστασις / ἀφθαρσία / ἀθανασία (anastasis / aphtharsia / athanasia — “resurrection / incorruption / immortality”)",
+          "nt_key": "Hebrews 11:35; 1 Corinthians 15:42–54; John 5:28–29; Daniel 12:2",
+          "note": "Between Daniel 12:2 and the New Testament, Jewish resurrection hope sharpened around Greek ἀνάστασις (anastasis) and ἀφθαρσία (incorruption)—laying the exact vocabulary Paul deploys in 1 Corinthians 15:42–54 and Hebrews 11:35’s “better resurrection.”",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Eleazar was the first to contend: and the mother of the seven children entered the contest; and the brethren contended.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "The tyrant was the opposite; and the world and living men were the spectators.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And reverence for God conquered, and crowned her own athletes.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Who did not admire those champions of true legislation? who were not astonied?",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The tyrant himself, and all their council, admired their endurance;",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "through which, also, they now stand beside the divine throne, and live a blessed life.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "For Moses saith, And all the saints are under thy hands.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "These, therefore, having been sanctified through God, have been honoured not only with this honour, but that also by their means the enemy did not overcome our nation;",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "and that the tyrant was punished, and their country purified.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "For they became the antipoise to the sin of the nation; and the Divine Providence saved Israel, aforetime afflicted, by the blood of those pious ones, and their propitiatory death.",
+      "highlights": [
+        {
+          "phrase": "by the blood of those pious ones, and their propitiatory death",
+          "type": "lxx_bridge",
+          "preview": "διὰ τοῦ αἵματος τῶν εὐσεβῶν ἐκείνων καὶ τοῦ ἱλαστηρίου θανάτου → Exact rare Greek hilastērion + blood pair Paul applies to Christ in Romans 3:25!",
+          "hebrew": "כַּפֹּרֶת / כֹּפֶר (kapporet / kofer — “mercy seat / atoning ransom”)",
+          "lxx_greek": "διὰ τοῦ αἵματος τῶν εὐσεβῶν ἐκείνων καὶ τοῦ ἱλαστηρίου θανάτου αὐτῶν (dia tou haimatos… kai tou hilastēriou thanatou — “through their blood and propitiatory death”)",
+          "nt_key": "Romans 3:25; 1 John 2:2; Hebrews 9:5; Leviticus 16:15",
+          "note": "In Exodus 25 & Leviticus 16, ἱλαστήριον names the gold Mercy Seat sprinkled with blood on Yom Kippur. 4 Maccabees 17:22 shows that Greek-speaking Jews ALREADY understood ἱλαστήριον + 'blood' as substitutionary atoning death—illuminating why Paul's Roman audience immediately grasped Romans 3:25 ('whom God hath set forth to be a propitiation [ἱλαστήριον] through faith in his blood')!",
+          "confidence": "locked"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "propitiatory death",
+          "greek": "ἱλαστηρίου θανάτου (hilastēriou)",
+          "tag": "Rom 3:25 Key",
+          "tip": "Same Greek word ἱλαστήριον ('propitiation / mercy seat') Paul pairs with 'blood' in Romans 3:25!"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "For the tyrant Antiochus, looking to their manly virtue, and to their endurance in torture, proclaimed that endurance as an example to his soldiers.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And they proved to be to him noble and brave for land battles and sieges; and he conquered and stormed the towns of all his enemies.",
+      "highlights": []
+    }
+  ]
+}

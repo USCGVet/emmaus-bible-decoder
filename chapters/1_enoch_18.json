@@ -1,0 +1,121 @@
+{
+  "book": "1 Enoch",
+  "chapter": 18,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 18",
+  "chapter_summary": "1 Enoch 18 (15 verses) traces Watchers, cosmic rebellion, and angelic mediation; final courtroom judgment, Kingdom vindication, and the nations; cosmic order, creation patterns, and appointed times. Opening with “I saw the treasuries of all…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "I saw the treasuries of all the winds: I saw how He had furnished with them the whole creation and the firm foundations of the earth.",
+      "highlights": [
+        {
+          "phrase": "the whole creation and the firm",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And I saw the corner-stone of the earth: I saw the four winds which bear the earth and the firmament of the heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And I saw how the winds stretch out the vaults of heaven, and have their station between heaven and earth: these are the pillars of the heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "I saw the winds of heaven which turn and bring the circumference of the sun and all the stars to their setting.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "I saw the winds on the earth carrying the clouds: I saw the paths of the angels. I saw at the end of the earth the firmament of the heaven above. And I proceeded and saw a place which burns day and night, where there are seven mountains of magnificent stones, three towards the east, and three towards the south.",
+      "highlights": [
+        {
+          "phrase": "of the angels. I saw at",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And as for those towards the east, one was of coloured stone, and one of pearl, and one of jacinth, and those towards the south of red stone.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But the middle one reached to heaven like the throne of God, of alabaster, and the summit of the throne was of sapphire.",
+      "highlights": [
+        {
+          "phrase": "like the throne of God, of",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And I saw a flaming fire. And beyond these mountains",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "is a region the end of the great earth: there the heavens were completed.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And I saw a deep abyss, with columns of heavenly fire, and among them I saw columns of fire fall, which were beyond measure alike towards the height and towards the depth.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And beyond that abyss I saw a place which had no firmament of the heaven above, and no firmly founded earth beneath it: there was no water upon it, and no birds, but it was a waste and horrible place.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "I saw there seven stars like great burning mountains, and to me, when I inquired regarding them,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "The angel said: 'This place is the end of heaven and earth: this has become a prison for the stars and the host of heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the stars which roll over the fire are they which have transgressed the commandment of the Lord in the beginning of their rising, because they did not come forth at their appointed times.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And He was wroth with them, and bound them till the time when their guilt should be consummated (even) for ten thousand years.'",
+      "highlights": []
+    }
+  ]
+}

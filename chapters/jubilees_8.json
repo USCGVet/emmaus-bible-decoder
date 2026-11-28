@@ -1,0 +1,207 @@
+{
+  "book": "Jubilees",
+  "chapter": 8,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 8",
+  "chapter_summary": "Jubilees 8 (30 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration. Opening with “In the twenty-ninth jubilee, in the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In the twenty-ninth jubilee, in the first week, [1373 A.M.] in the beginning thereof Arpachshad took to himself a wife and her name was Rasu'eja, the daughter of Susan, the daughter of Elam, and she bare him a son in the third year in this week, [1375 A.M.] and he called his name Kainam.",
+      "highlights": [
+        {
+          "phrase": "the twenty-ninth jubilee, in the first",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And the son grew, and his father taught him writing, and he went to seek for himself a place where he might seize for himself a city.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he found a writing which former (generations) had carved on the rock, and he read what was thereon, and he transcribed it and sinned owing to it; for it contained the teaching of the Watchers in accordance with which they used to observe the omens of the sun and moon and stars in all the signs of heaven.",
+      "highlights": [
+        {
+          "phrase": "of the Watchers in accordance with",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And he wrote it down and said nothing regarding it; for he was afraid to speak to Noah about it lest he should be angry with him on account of it.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And in the thirtieth jubilee, [1429 A.M.] in the second week, in the first year thereof, he took to himself a wife, and her name was Melka, the daughter of Madai, the son of Japheth, and in the fourth year [1432 A.M.] he begat a son, and called his name Shelah; for he said: 'Truly I have been sent.'",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "[And in the fourth year he was born], and Shelah grew up and took to himself a wife, and her name was Mu'ak, the daughter of Kesed, his father's brother, in the one and thirtieth jubilee, in the fifth week, in the first year [1499 A.M.] thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And she bare him a son in the fifth year [1503 A.M.] thereof, and he called his name Eber: and he took unto himself a wife, and her name was 'Azûrâd, the daughter of Nebrod, in the thirty-second jubilee, in the seventh week, in the third year thereof. [1564 A.M.]",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And in the sixth year [1567 A.M.] thereof, she bare him son, and he called his name Peleg; for in the days when he was born the children of Noah began to divide the earth amongst themselves: for this reason he called his name Peleg.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And they divided (it) secretly amongst themselves, and told it to Noah.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And it came to pass in the beginning of the thirty-third jubilee [1569 A.M.] that they divided the earth into three parts, for Shem and Ham and Japheth, according to the inheritance of each, in the first year in the first week, when one of us who had been sent, was with them.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And he called his sons, and they drew nigh to him, they and their children, and he divided the earth into the lots, which his three sons were to take in possession, and they reached forth their hands, and took the writing out of the bosom of Noah, their father.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And there came forth on the writing as Shem's lot the middle of the earth which he should take as an inheritance for himself and for his sons for the generations of eternity, from the middle of the mountain range of Rafa, from the mouth of the water from the river Tina, and his portion goes towards the west through the midst of this river, and it extends till it reaches the water of the abysses, out of which this river goes forth and pours its waters into the sea Me'at, and this river flows into the great sea. And all that is towards the north is Japheth's, and all that is towards the south belongs to Shem.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And it extends till it reaches Karaso: this is in the bosom of the tongue which looks towards the south.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And his portion extends along the great sea, and it extends in a straight line till it reaches the west of the tongue which looks towards the south: for this sea is named the tongue of the Egyptian Sea.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And it turns from here towards the south towards the mouth of the great sea on the shore of (its) waters, and it extends to the west to 'Afra, and it extends till it reaches the waters of the river Gihon, and to the south of the waters of Gihon, to the banks of this river.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And it extends towards the east, till it reaches the Garden of Eden, to the south thereof, [to the south] and from the east of the whole land of Eden and of the whole east, it turns to the east and proceeds till it reaches the east of the mountain named Rafa, and it descends to the bank of the mouth of the river Tina.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "This portion came forth by lot for Shem and his sons, that they should possess it for ever unto his generations for evermore.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Noah rejoiced that this portion came forth for Shem and for his sons, and he remembered all that he had spoken with his mouth in prophecy; for he had said: 'Blessed be the Lord God of Shem And may the Lord dwell in the dwelling of Shem.'",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And he knew that the Garden of Eden is the holy of holies, and the dwelling of the Lord, and Mount Sinai the centre of the desert, and Mount Zion -the centre of the navel of the earth: these three were created as holy places facing each other.",
+      "highlights": [
+        {
+          "phrase": "and Mount Zion -the centre of",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "And he blessed the God of gods, who had put the word of the Lord into his mouth, and the Lord for evermore.",
+      "highlights": [
+        {
+          "phrase": "put the word of the Lord",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And he knew that a blessed portion and a blessing had come to Shem and his sons unto the generations for ever -the whole land of Eden and the whole land of the Red Sea, and the whole land of the east and India, and on the Red Sea and the mountains thereof, and all the land of Bashan, and all the land of Lebanon and the islands of Kaftur, and all the mountains of Sanir and 'Amana, and the mountains of Asshur in the north, and all the land of Elam, Asshur, and Babel, and Susan and Ma'edai, and all the mountains of Ararat, and all the region beyond the sea, which is beyond the mountains of Asshur towards the north, a blessed and spacious land, and all that is in it is very good.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And for Ham came forth the second portion, beyond the Gihon towards the south to the right of the Garden, and it extends towards the south and it extends to all the mountains of fire, and it extends towards the west to the sea of 'Atel and it extends towards the west till it reaches the sea of Ma'uk -that (sea) into which everything which is not destroyed descends.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And it goes forth towards the north to the limits of Gadir, and it goes forth to the coast of the waters of the sea to the waters of the great sea till it draws near to the river Gihon, and goes along the river Gihon till it reaches the right of the Garden of Eden.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And this is the land which came forth for Ham as the portion which he was to occupy for ever for himself and his sons unto their generations for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And for Japheth came forth the third portion beyond the river Tina to the north of the outflow of its waters, and it extends north- easterly to the whole region of Gog, and to all the country east thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And it extends northerly to the north, and it extends to the mountains of Qelt towards the north, and towards the sea of Ma'uk, and it goes forth to the east of Gadir as far as the region of the waters of the sea.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And it extends until it approaches the west of Fara and it returns towards 'Aferag, and it extends easterly to the waters of the sea of Me'at.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And it extends to the region of the river Tina in a north-easterly direction until it approaches the boundary of its waters towards the mountain Rafa, and it turns round towards the north.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "This is the land which came forth for Japheth and his sons as the portion of his inheritance which he should possess for himself and his sons, for their generations for ever; five great islands, and a great land in the north.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "But it is cold, and the land of Ham is hot, and the land of Shem is neither hot nor cold, but it is of blended cold and heat.",
+      "highlights": []
+    }
+  ]
+}

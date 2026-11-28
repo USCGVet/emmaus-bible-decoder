@@ -1,0 +1,293 @@
+{
+  "book": "Testaments of the Twelve Patriarchs",
+  "chapter": 2,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · PATRIARCHAL",
+  "translation": "Ante-Nicene Fathers Vol. 8 (1885 · Public Domain)",
+  "manifest_badge": "T. Simeon",
+  "chapter_summary": "Testament of Simeon · Concerning Envy: Testaments of the Twelve Patriarchs 2 (47 verses) traces Watchers, cosmic rebellion, and angelic mediation; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “The copy of the words of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Matthew 3:16; Luke 17:3–4; Matthew 25:35–36; Hebrews 7:14–17.",
+  "lxx_structural_note": "Twelve deathbed addresses modeled on Genesis 49 (with Aramaic Levi & Hebrew Naphtali roots found at Qumran, later transmitted and glossed by early Christians). Rich witness to Second Temple ethics of heart-forgiveness (T. Gad 6 → Luke 17:3–4), Joseph-Christ typology, and Levi/Judah priest-king messianism (T. Levi 18 → Matt 3:16; Heb 7).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The copy of the words of Simeon, what things he spake to his sons before he died, in the hundred and twentieth year of his life, in the year in which Joseph died.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For they came to visit him when he was sick, and he strengthened himself and sat up and kissed them, and said to them:—.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Hear, O my children, hear Simeon your father, what things I have in my heart.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "I was born of Jacob my father, his second son; and my mother Leah called me Simeon, because the Lord heard her prayer.",
+      "highlights": [
+        {
+          "phrase": "heard her prayer",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "I became strong exceedingly; I shrank from no deed, nor was I afraid of anything.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For my heart was hard, and my mind was unmoveable, and my bowels unfeeling: because valour also has been given from the Most High to men in soul and in body.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And at that time I was jealous of Joseph because our father loved him; and I set my mind against him to destroy him, because the prince of deceit sent forth the spirit of jealousy and blinded my mind, that I regarded him not as a brother, and spared not Jacob my father.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But his God and the God of his fathers sent forth His angel, and delivered him out of my hands.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For when I went into Shechem to bring ointment for the flocks, and Reuben to Dotham, where were our necessaries and all our stores, Judah our brother sold him to the Ishmaelites.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And when Reuben came he was grieved, for he wished to have restored him safe to his father.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But I was wroth against Judah in that he let him go away alive, and for five months I continued wrathful against him; but God restrained me, and withheld from me all working of my hands, for my right hand was half withered for seven days.",
+      "highlights": [
+        {
+          "phrase": "for five months I continued wrathful",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And I knew, my children, that because of Joseph this happened to me, and I repented and wept; and I besought the Lord that He would restore my hand unto me, and that I might be kept from all pollution and envy, and from all folly.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For I knew that I had devised an evil deed before the Lord and Jacob my father, on account of Joseph my brother, in that I envied him.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And now, children, take heed of the spirit of deceit and of envy.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For envy ruleth over the whole mind of a man, and suffereth him neither to eat, nor to drink, nor to do any good thing: it ever suggesteth to him to destroy him that he envieth; and he that is envied ever flourisheth, but he that envieth fades away.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Two years of days I afflicted my soul with fasting in the fear of the Lord, and I learnt that deliverance from envy cometh by the fear of God.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "If a man flee to the Lord, the evil spirit runneth away from him, and his mind becometh easy.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And henceforward he sympathizeth with him whom he envied, and condemneth not those who love him, and so ceaseth from his envy.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And my father asked concerning me, because he saw that I was sad; and I said, I am pained in my liver.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For I mourned more than they all, because I was guilty of the selling of Joseph.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And when we went down into Egypt, and he bound me as a spy, I knew that I was suffering justly, and I grieved not.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Now Joseph was a good man, and had the Spirit of God within him: compassionate and pitiful, he bore not malice against me; nay, he loved me even as the rest of his brothers.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Take heed, therefore, my children, of all jealousy and envy, and walk in singleness of soul and with good heart, keeping in mind the brother of your father, that God may give to you also grace and glory, and blessing upon your heads, even as ye saw in him.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "All his days he reproached us not concerning this thing, but loved us as his own soul, and beyond his own sons; and he glorified us, and gave riches, and cattle, and fruits freely to us all.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Do ye then also, my beloved children, love each one his brother with a good heart, and remove from you the spirit of envy, for this maketh savage the soul and destroyeth the body; it turneth his purposes into anger and war, and stirreth up unto blood, and leadeth the mind into frenzy, and suffereth not prudence to act in men: moreover, it taketh away sleep, and causeth tumult to the soul and trembling to the body.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "For even in sleep some malicious jealousy, deluding him, gnaweth at his soul, and with wicked spirits disturbeth it, and causeth the body to be troubled, and the mind to awake from sleep in confusion; and as though having a wicked and poisonous spirit, so appeareth it to men.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Therefore was Joseph fair in appearance, and goodly to look upon, because there dwelt not in him any wickedness; for in trouble of the spirit the face declareth it.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And now, my children, make your hearts good before the Lord, and your ways straight before men, and ye shall find grace before God and men.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And take heed not to commit fornication, for fornication is mother of all evils, separating from God, and bringing near to Beliar.",
+      "highlights": [
+        {
+          "phrase": "near to Beliar",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "text": "For I have seen it inscribed in the writing of Enoch that your sons shall with you be corrupted in fornication, and shall do wrong against Levi with the sword.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "But they shall not prevail against Levi, for he shall wage the war of the Lord, and shall conquer all your hosts; and there shall be a few divided in Levi and Judah, and there shall be none of you for sovereignty, even as also my father Jacob prophesied in his blessings.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "Behold, I have foretold you all things, that I may be clear from the sin of your souls.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Now, if ye remove from you your envy, and all your stiffneckedness, as a rose shall my bones flourish in Israel, and as a lily my flesh in Jacob, and my odour shall be as the odour of Libanus; and as cedars shall holy ones be multiplied from me for ever, and their branches shall stretch afar off.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Then shall perish the seed of Canaan, and a remnant shall not be to Amalek, and all the Cappadocians shall perish, and all the Hittites shall be utterly destroyed.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Then shall fail the land of Ham, and every people shall perish.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Then shall all the earth rest from trouble, and all the world under heaven from war.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Then shall Shem be glorified, because the Lord God, the Mighty One of Israel, shall appear upon earth as man, and saved by Him Adam.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Then shall all the spirits of deceit be given to be trampled under foot, and men shall rule over the wicked spirits.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "Then will I arise in joy, and will bless the Most High because of His marvellous works, because God hath taken a body and eaten with men and saved men.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "And now, my children, obey Levi, and in Judah shall ye be redeemed: and be not lifted up against these two tribes, for from them shall arise to you the salvation of God.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "For the Lord shall raise up from Levi as it were a Priest, and from Judah as it were a King, God and man.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "So shall He save all the Gentiles and the race of Israel.",
+      "highlights": [
+        {
+          "phrase": "all the Gentiles and the race",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 43,
+      "text": "Therefore I command you all things, in order that ye also may command your children, that they may observe them throughout their generations.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And Simeon made an end of commanding his sons, and slept with his fathers, being an hundred and twenty years old.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "And they laid him in a coffin of incorruptible wood, to take up his bones to Hebron.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And they carried them up in a war of the Egyptians secretly: for the bones of Joseph the Egyptians guarded in the treasure-house of the palace; for the sorcerers told them that at the departure of the bones of Joseph there should be throughout the whole of Egypt darkness and gloom, and an exceeding great plague to the Egyptians, so that even with a lamp a man should not recognise his brother.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "And the sons of Simeon bewailed their father according to the law of mourning, and they were in Egypt until the day of their departure from Egypt by the hand of Moses.",
+      "highlights": []
+    }
+  ],
+  "chapter_subtitle": "Testament of Simeon · Concerning Envy"
+}

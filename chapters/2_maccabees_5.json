@@ -1,0 +1,192 @@
+{
+  "book": "2 Maccabees",
+  "chapter": 5,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 5",
+  "chapter_summary": "2 Maccabees 5 (27 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “About the same time Antiochus prepared…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Hebrews 11:3; Hebrews 11:35; 2 Thessalonians 2:1; Revelation 11:19.",
+  "lxx_structural_note": "Theological abridgment of Jason of Cyrene's history. Directly illuminates Hebrews 11:35 ('tortured, not accepting deliverance, that they might obtain a better resurrection' — 2 Macc 7), creation ex nihilo (2 Macc 7:28 → Heb 11:3), and Jeremiah hiding the Ark/vessels until God's episynagōgē gathering (2 Macc 2:4–8 → 2 Thess 2:1).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "About the same time Antiochus prepared his second voyage into Egypt:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and then it happened, that through all the city, for the space almost of forty days, there were seen horsemen running in the air, in cloth of gold, and armed with lances, like a band of soldiers,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "and troops of horsemen in array, encountering and running one against another, with shaking of shields, and multitude of pikes, and drawing of swords, and casting of darts, and glittering of golden ornaments, and harness of all sorts.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Wherefore every man prayed that that apparition might turn to good.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Now when there was gone forth a false rumour, as though Antiochus had been dead, Jason took at the least a thousand men, and suddenly made an assault upon the city; and they that were upon the walls being put back, and the city at length taken, Menelaus fled into the castle:",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "but Jason slew his own citizens without mercy, not considering that to get the day of them of his own nation would be a most unhappy day for him; but thinking they had been [his] enemies, and not [his] countrymen, whom he conquered.",
+      "highlights": [
+        {
+          "phrase": "citizens without mercy, not considering that",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Howbeit for all this he obtained not the principality, but at the last received shame for the reward of his treason, and fled again into the country of the Ammonites.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "In the end therefore he had an unhappy return, being accused before Aretas the king of the Arabians, fleeing from city to city, pursued of all men, hated as a forsaker of the laws, and being had in abomination as an open enemy of his country and countrymen, he was cast out into Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Thus he that had driven many out of their country perished in a strange land, retiring to the Lacedemonians, and thinking [there] to find succour by reason of his kindred:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "and he that had cast out many unburied had none to mourn for him, nor any solemn funerals at all, nor sepulchre with his fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Now when this that was done came to the king's ear, he thought that Judea had revolted: whereupon removing out of Egypt in a furious mind, he took the city by force of arms,",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and commanded his men of war not to spare such as they met, and to slay such as went up upon the houses.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Thus there was killing of young and old, making away of men, women, and children, slaying of virgins and infants.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And there were destroyed within the space of three whole days fourscore thousand, whereof forty thousand were slain in the conflict; and no fewer sold than slain.",
+      "highlights": [
+        {
+          "phrase": "thousand were slain in the conflict",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "Yet was he not content with this, but presumed to go into the most holy temple of all the world; Menelaus, that traitor to the laws, and to his own country, being his guide:",
+      "highlights": [
+        {
+          "phrase": "most holy temple of all the",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "and taking the holy vessels with polluted hands, and with profane hands pulling down the things that were dedicated by other kings to the augmentation and glory and honour of the place, he gave them away.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And so haughty was Antiochus in mind, that he considered not that the Lord was angry for a while for the sins of them that dwelt in the city, and therefore his eye was not upon the place.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For had they not been formerly wrapped in many sins, this man, as soon as he had come, had forthwith been scourged, and put back from his presumption, as Heliodorus was, whom Seleucus the king sent to view the treasury.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Nevertheless God did not choose the people for the place's sake, but the place for the people's sake.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And therefore the place itself, that was partaker with them of the adversity that happened to the nation, did afterward communicate in the benefits sent from the Lord: and as it was forsaken in the wrath of the Almighty, so again, the great Lord being reconciled, it was set up with all glory.",
+      "highlights": [
+        {
+          "phrase": "in the wrath of the Almighty",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "So when Antiochus had carried out of the temple a thousand and eight hundred talents, he departed in all haste unto Antiochia, weening in his pride to make the land navigable, and the sea passable by foot: such was the haughtiness of his mind.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And he left governors to vex the nation: at Jerusalem, Philip, for his country a Phrygian, and for manners more barbarous than he that set him there;",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "and at Garizim, Andronicus; and besides, Menelaus, who worse than all the rest bare an heavy hand over the citizens, having a malicious mind against his countrymen the Jews.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "He sent also that detestable ringleader Apollonius with an army of two and twenty thousand, commanding him to slay all those that were in their best age, and to sell the women and the younger sort:",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "who coming to Jerusalem, and pretending peace, did forbear till the holy day of the sabbath, when taking the Jews keeping holy day, he commanded his men to arm themselves.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And so he slew all them that were gone to the celebrating of the sabbath, and running through the city with weapons slew great multitudes.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "But Judas Maccabeus with nine others, or thereabout, withdrew himself into the wilderness, and lived in the mountains after the manner of beasts, with his company, who fed on herbs continually, lest they should be partakers of the pollution.",
+      "highlights": []
+    }
+  ]
+}

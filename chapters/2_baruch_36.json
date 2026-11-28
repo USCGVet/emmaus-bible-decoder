@@ -1,0 +1,90 @@
+{
+  "book": "2 Baruch",
+  "chapter": 36,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 36",
+  "chapter_summary": "2 Baruch 36 (11 verses) traces resisting idolatry and faithful endurance under trial; cosmic order, creation patterns, and appointed times. Opening with “And when I had said these…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when I had said these things I fell asleep there, and I saw a vision in the night.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And lo! a forest of trees planted on the plain, and lofty mountains surrounded it and precipitous rocks, and that forest occupied much space.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And lo! over against it arose a vine, and from under it there went forth a fountain peacefully.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Now that fountain came to the forest and was (stirred) into great waves, and those waves submerged that forest, and suddenly they rooted out the multitude of (the trees) of that forest, and overthrew all the mountains which were round about it.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the height of the forest began to be made low, and the top of the mountains was made low, and that fountain prevailed greatly, so that it left nothing of that great forest save one cedar only.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Also when it had cast it down and had destroyed and rooted out the multitude of (the trees of) that forest, so that nothing was left of it, nor could its place be recognised, then that vine began to come with the fountain in peace and great tranquillity, and it came to a place which was not far from the cedar, and they brought the cedar which had been cast down to it.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And I beheld and lo! that vine opened its mouth and spake and said to that cedar: \"Art thou not that cedar which was left of the forest of wickedness, and by whose means wickedness persisted, and was wrought all those years, and goodness never.",
+      "highlights": [
+        {
+          "phrase": "all those years, and goodness never",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And thou didst keep conquering that which was not thine, and to that which was thine thou didst never show compassion, and thou didst keep extending thy power over those who were far from thee, and those who drew nigh thee thou didst hold fast in the toils of thy wickedness, and thou didst uplift thyself always as one that could not be rooted out!",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "But now thy time has sped and thy hour is come.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Do thou also therefore depart O cedar, after the forest. which departed before thee, and become dust with it, and let your ashes be mingled together,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And now recline in anguish and rest in torment till thy last time come, in which thou wilt come again, and be tormented still more.\"",
+      "highlights": [
+        {
+          "phrase": "rest in torment till thy last",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

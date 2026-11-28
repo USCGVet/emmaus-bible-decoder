@@ -1,0 +1,151 @@
+{
+  "book": "1 Enoch",
+  "chapter": 1,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 1",
+  "chapter_summary": "Enoch’s opening oracle of the **Holy Great One** descending upon Mount Sinai—containing **1 Enoch 1:9**, **quoted virtually verbatim by the Apostle Jude in Jude 14–15** (*“Behold, the Lord cometh with ten thousands of his saints, to execute judgment upon all…”*)!",
+  "lxx_structural_note": "1 Enoch 1:9 is preserved in Aramaic at Qumran (4Q204), in Greek (Codex Panopolitanus), and in Ethiopic—and is quoted directly by Jesus' half-brother Jude in Jude 1:14–15! Notice that quoting a true statement from a non-canonical book (just as Paul quotes Greek poets in Acts 17:28 & Titus 1:12) validates that historical witness without canonizing the entire anthology.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The words of the blessing of Enoch, wherewith he blessed the elect and righteous, who will be living in the day of tribulation, when all the wicked and godless are to be removed.",
+      "highlights": [
+        {
+          "phrase": "blessed the elect and righteous, who will be living in the day of tribulation",
+          "type": "second_temple",
+          "preview": "Opens with the exact eschatological vocabulary ('the elect' in 'the day of tribulation') echoed in Matthew 24:21–22!",
+          "hebrew": "בְּחִירִים בְּיוֹם צָרָה (bechirim be-yom tzarah — “the elect in the day of tribulation”)",
+          "lxx_greek": "τοὺς ἐκλεκτοὺς καὶ δικαίους οἵτινες ἔσονται εἰς ἡμέραν ἀνάγκης (tous eklektous… eis hēmeran anankēs — “the elect and righteous for the day of distress/tribulation”)",
+          "nt_key": "Matthew 24:21–22; Mark 13:20; Revelation 7:14; Jude 1:14",
+          "note": "Enoch explicitly addresses a far-distant end-time generation ('not for this generation, but for a remote one which is for to come', v. 2), establishing the 'elect in tribulation' idiom later spoken by Jesus in the Olivet Discourse.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And he took up his parable and said--Enoch a righteous man, whose eyes were opened by God, saw the vision of the Holy One in the heavens, which the angels showed me, and from them I heard everything, and from them I understood as I saw, but not for this generation, but for a remote one which is for to come.",
+      "highlights": [
+        {
+          "phrase": "which the angels showed me, and",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Concerning the elect I said, and took up my parable concerning them: The Holy Great One will come forth from His dwelling,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the eternal God will tread upon the earth, (even) on Mount Sinai, And appear from His camp And appear in the strength of His might from the heaven of heavens.",
+      "highlights": [
+        {
+          "phrase": "upon the earth, (even) on Mount",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And all shall be smitten with fear And the Watchers shall quake, And great fear and trembling shall seize them unto the ends of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the high mountains shall be shaken, And the high hills shall be made low, And shall melt like wax before the flame",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the earth shall be wholly rent in sunder, And all that is upon the earth shall perish, And there shall be a judgement upon all (men).",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But with the righteous He will make peace. And will protect the elect, And mercy shall be upon them. And they shall all belong to God, And they shall be prospered, And they shall all be blessed. And He will help them all, And light shall appear unto them, And He will make peace with them.",
+      "highlights": [
+        {
+          "phrase": "elect, And mercy shall be upon",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And behold! He cometh with ten thousands of His holy ones To execute judgement upon all, And to destroy all the ungodly: And to convict all flesh Of all the works of their ungodliness which they have ungodly committed, And of all the hard things which ungodly sinners have spoken against Him.",
+      "highlights": [
+        {
+          "phrase": "He cometh with ten thousands of His holy ones To execute judgement upon all",
+          "type": "lxx_bridge",
+          "preview": "VERBATIM QUOTED IN JUDE 1:14–15! One of the clearest direct Second Temple citations in the entire New Testament!",
+          "hebrew": "וַאֲתָא עִם רִבְוָת קַדִּישׁוֹהִי (Aramaic 4Q204: va-ata im rivvat qaddishohi — “He comes with myriads of His holy ones”)",
+          "lxx_greek": "ὅτι ἔρχεται σὺν ταῖς μυριάσιν αὐτοῦ καὶ τοῖς ἁγίοις αὐτοῦ ποιῆσαι κρίσιν κατὰ πάντων (hoti erchetai syn tais myriasin autou… poiēsai krisin kata pantōn — “He comes with His myriads of holy ones to execute judgment against all”)",
+          "nt_key": "Jude 1:14–15; Deuteronomy 33:2; Zechariah 14:5; 1 Thessalonians 3:13; Revelation 19:14",
+          "note": "Compare Greek 1 Enoch 1:9 word-for-word with Jude 1:14–15: 'Behold, the Lord cometh with ten thousands of his saints, to execute judgment upon all, and to convince all that are ungodly among them of all their ungodly deeds which they have ungodly committed, and of all their hard speeches which ungodly sinners have spoken against him.' Crucially, Jude replaces 'God' with 'the Lord' (Κύριος = Jesus Christ!), transferring this Sinai-theophany (Deut 33:2) directly to Christ's Second Coming!",
+          "confidence": "locked"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "ten thousands of His holy ones",
+          "greek": "μυριάσιν ἁγίων αὐτοῦ",
+          "tag": "Jude 14 Quote",
+          "tip": "Quoted virtually verbatim by Jude 1:14–15 (drawing from Aramaic 4Q204 / Greek 1 Enoch 1:9, rooted in Deut 33:2)!"
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "1en1_jude14_verbatim",
+      "kind": "table",
+      "title": "1 Enoch 1:9 ⇄ Jude 1:14–15 (Verbatim Greek Match)",
+      "subtitle": "Side-by-side comparison of Codex Panopolitanus (1 Enoch) and the Epistle of Jude",
+      "columns": [
+        "1 Enoch 1:9 (Greek / Charles)",
+        "Jude 1:14–15 (KJV / GNT)",
+        "Apostolic Shift"
+      ],
+      "rows": [
+        [
+          "“Behold, He cometh with ten thousands of His holy ones”",
+          "“Behold, the Lord cometh with ten thousands of his saints”",
+          "Applies YHWH's Sinai coming directly to Lord Jesus"
+        ],
+        [
+          "“To execute judgement upon all”",
+          "“To execute judgment upon all”",
+          "Verbatim Greek: ποιῆσαι κρίσιν κατὰ πάντων"
+        ],
+        [
+          "“convict all flesh of all works of ungodliness… and hard things”",
+          "“convince all ungodly of all ungodly deeds… and hard speeches”",
+          "4x Greek ἀσεβ- ('ungodly') cadence preserved verbatim"
+        ]
+      ]
+    }
+  ]
+}

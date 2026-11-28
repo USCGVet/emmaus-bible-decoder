@@ -1,0 +1,167 @@
+{
+  "book": "2 Baruch",
+  "chapter": 54,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 54",
+  "chapter_summary": "2 Baruch 54 (22 verses) traces personified Wisdom, divine Word, and revelation; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “And I besought the Mighty One…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And I besought the Mighty One, and said: \"Thou alone, O Lord, knowest of aforetime the deep things of the world, and the things which befall in their times Thou bringest about by Thy word, And against the works of the inhabitants of the earth Thou dost hasten the beginnings of the times, and the end of the seasons Thou alone knowest.",
+      "highlights": [
+        {
+          "phrase": "of the earth Thou dost hasten",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "For whom nothing is too hard, but Thou doest everything easily by a nod:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "To whom the depths come as the heights are accessible, and the beginnings of the ages minister to Thy word.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Who revealeth to those who fear Thee what is prepared for them, that He may thereby console them.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Thou showest great acts to those who know not; Thou breakest up the enclosure of those who are ignorant, and lightest up what is dark, and revealest what is hidden to the pure, who in faith have submitted themselves to Thee and Thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Thou hast shown to Thy servant this vision; reveal to me also its interpretation.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For I know that as regards those things wherein I besought Thee, I have received a response, and as regards what I besought, Thou didst reveal to me, and didst show me with what voice I should praise Thee, or from what members I should cause praises and hallelujahs to ascend to Thee.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "For if my members were mouths, and the hairs of my head voices, even so I could not give Thee the meed of praise, nor laud thee as is befitting, nor could I recount Thy praise, nor tell the glory of Thy beauty.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For what am I amongst men, or why am I reckoned amongst those who are more excellent than I, that I have heard all those marvellous things from the Most High, and good tidings numberless from Him who created me?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Blessed be my mother among those that bear, and praised among women be she that bare me.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For I will not be silent in praising the Mighty One, and with the voice of praise I will recount His marvellous deeds.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For who doeth like unto Thy marvellous deeds, O God, or who comprehendeth Thy deep thought of life?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For with Thy counsel Thou dost govern all the creatures which Thy right hand has created, and Thou hast established every fountain of light beside Thee, and the treasures of wisdom beneath Thy throne hast Thou prepared.",
+      "highlights": [
+        {
+          "phrase": "treasures of wisdom beneath Thy throne",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And justly do they perish who have not loved Thy law, and the torment of judgement shall await those who have not submitted themselves to Thy power.",
+      "highlights": [
+        {
+          "phrase": "and the torment of judgement shall",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "For though Adam first sinned and brought untimely death upon all, yet of those who were born from him each one of them has prepared for his own soul torment to come, and again each one of them has chosen for himself glories to come. [",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For assuredly he who believeth will receive reward.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But now, as for you, ye wicked that now are, turn ye to destruction, because ye will speedily be visited, in that formerly ye rejected the understanding of the Most High.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For His works have not taught you, Nor has the skill of His creation which is at all times persuaded you.]",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Adam is therefore not the cause, save only of his own soul, but each of us has been the Adam of his own soul.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "But do Thou, O Lord, expound to me regarding those things which Thou hast revealed to me, and inform me regarding that which I besought Thee.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For at the consummation of the world there will be vengeance taken upon those who have done wickedness according to their wickedness, and Thou wilt glorify the faithful according to their faithfulness.",
+      "highlights": [
+        {
+          "phrase": "will be vengeance taken upon those",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "For those who are amongst Thine own Thou rulest, And those who sin Thou blottest out from amongst Thine own.\"",
+      "highlights": []
+    }
+  ]
+}

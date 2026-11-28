@@ -1,0 +1,60 @@
+{
+  "book": "2 Baruch",
+  "chapter": 30,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 30",
+  "chapter_summary": "2 Baruch 30 (5 verses) traces messianic Son of Man & Elect One expectation; resisting idolatry and faithful endurance under trial. Opening with “And it will come to pass…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it will come to pass after these things, when the time of the advent of the Messiah is fulfilled, that He will return in glory, then all who have fallen asleep in hope of Him shall rise again.",
+      "highlights": [
+        {
+          "phrase": "of the Messiah is fulfilled, that",
+          "type": "second_temple",
+          "preview": "Second Temple Messianic title bridging Daniel 7:13’s heavenly Son of Man straight to the Gospels.",
+          "hebrew": "בַּר אֱנָשׁ / מָשִׁיחַ (bar enash / Mashiach — “Son of Man / Anointed One”)",
+          "lxx_greek": "υἱὸς ἀνθρώπου / ἐκλεκτός / χριστός (huios anthrōpou / eklektos / christos — “Son of Man / Elect / Christ”)",
+          "nt_key": "Matthew 19:28; Matthew 25:31; John 5:27; Revelation 1:13",
+          "note": "This Second Temple messianic title bridges Daniel 7:13–14 and Isaiah 42:1 directly into First-Century expectation—explaining why Jesus’ self-designation as the enthroned “Son of Man” judging the nations (Matt 25:31; John 5:27) carried unmistakable divine courtroom weight.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And it will come to pass at that time that the treasuries will be opened in which is preserved the number of the souls of the righteous, and they will come forth, and a multitude of souls will be seen together in one assemblage of one thought, and the first shall rejoice and the last will not be grieved.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For he knows that the time has come of which it is said, that it is the consummation of the times.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "But the souls of the wicked, when they behold all these things, shall then waste away the more.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For they will know that their torment has come and their perdition has arrived.\"",
+      "highlights": [
+        {
+          "phrase": "that their torment has come and",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "book": "Jubilees",
+  "chapter": 24,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 24",
+  "chapter_summary": "Jubilees 24 (33 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “And it came to pass after…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass after the death of Abraham, that the Lord blessed Isaac his son, and he arose from Hebron and went and dwelt at the Well of the Vision in the first year of the third week [2073 A.M.] of this jubilee, seven years.",
+      "highlights": [
+        {
+          "phrase": "of this jubilee, seven years",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And in the first year of the fourth week a famine began in the land, [2080 A.M.] besides the first famine, which had been in the days of Abraham.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Jacob sod lentil pottage, and Esau came from the field hungry. And he said to Jacob his brother: 'Give me of this red pottage.' And Jacob said to him: 'Sell to me thy [primogeniture, this] birthright and I will give thee bread, and also some of this lentil pottage.'",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Esau said in his heart: 'I shall die; of what profit to me is this birthright?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "'And he said to Jacob: 'I give it to thee.' And Jacob said: 'Swear to me, this day,' and he sware unto him.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And Jacob gave his brother Esau bread and pottage, and he eat till he was satisfied, and Esau despised his birthright; for this reason was Esau's name called Edom, on account of the red pottage which Jacob gave him for his birthright.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And Jacob became the elder, and Esau was brought down from his dignity.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the famine was over the land, and Isaac departed to go down into Egypt in the second year of this week, and went to the king of the Philistines to Gerar, unto Abimelech.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the Lord appeared unto him and said unto him: 'Go not down into Egypt; dwell in the land that I shall tell thee of, and sojourn in this land, and I will be with thee and bless thee.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For to thee and to thy seed will I give all this land, and I will establish My oath which I sware unto Abraham thy father, and I will multiply thy seed as the stars of heaven, and will give unto thy seed all this land.",
+      "highlights": [
+        {
+          "phrase": "as the stars of heaven, and",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And in thy seed shall all the nations of the earth be blessed, because thy father obeyed My voice, and kept My charge and My commandments, and My laws, and My ordinances, and My covenant; and now obey My voice and dwell in this land.'",
+      "highlights": [
+        {
+          "phrase": "all the nations of the earth",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And he dwelt in Gelar three weeks of years.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Abimelech charged concerning him, [2080-2101 A.M.] and concerning all that was his, saying: 'Any man that shall touch him or aught that is his shall surely die.'",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Isaac waxed strong among the Philistines, and he got many possessions, oxen and sheep and camels and asses and a great household.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And he sowed in the land of the Philistines and brought in a hundred-fold, and Isaac became exceedingly great, and the Philistines envied him.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Now all the wells which the servants of Abraham had dug during the life of Abraham, the Philistines had stopped them after the death of Abraham, and filled them with earth.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Abimelech said unto Isaac: 'Go from us, for thou art much mightier than we', and Isaac departed thence in the first year of the seventh week, and sojourned in the valleys of Gerar.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And they digged again the wells of water which the servants of Abraham, his father, had digged, and which the Philistines had closed after the death of Abraham his father, and he called their names as Abraham his father had named them.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the servants of Isaac dug a well in the valley, and found living water, and the shepherds of Gerar strove with the shepherds of Isaac, saying: 'The water is ours'; and Isaac called the name of the well 'Perversity', because they had been perverse with us.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And they dug a second well, and they strove for that also, and he called its name 'Enmity'. And he arose from thence and they digged another well, and for that they strove not, and he called the name of it 'Room', and Isaac said: 'Now the Lord hath made room for us, and we have increased in the land.'",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And he went up from thence to the Well of the Oath in the first year of the first week in the [2108 A.M.] forty-fourth jubilee.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And the Lord appeared to him that night, on the new moon of the first month, and said unto him: 'I am the God of Abraham thy father; fear not, for I am with thee, and shall bless thee and shall surely multiply thy seed as the sand of the earth, for the sake of Abraham my servant.'",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And he built an altar there, which Abraham his father had first built, and he called upon the name of the Lord, and he offered sacrifice to the God of Abraham his father.",
+      "highlights": [
+        {
+          "phrase": "built an altar there, which Abraham",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "And they digged a well and they found living water.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And the servants of Isaac digged another well and did not find water, and they went and told Isaac that they had not found water, and Isaac said: 'I have sworn this day to the Philistines and this thing has been announced to us.'",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And he called the name of that place the Well of the Oath; for there he had sworn to Abimelech and Ahuzzath his friend and Phicol the prefect Or his host.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And Isaac knew that day that under constraint he had sworn to them to make peace with them.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And Isaac on that day cursed the Philistines and said: 'Cursed be the Philistines unto the day of wrath and indignation from the midst of all nations; may God make them a derision and a curse and an object of wrath and indignation in the hands of the sinners the Gentiles and in the hands of the Kittim.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And whoever escapes the sword of the enemy and the Kittim, may the righteous nation root out in judgment from under heaven; for they shall be the enemies and foes of my children throughout their generations upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And no remnant shall be left to them, Nor one that shall be saved on the day of the wrath of judgment; For destruction and rooting out and expulsion from the earth is the whole seed of the Philistines (reserved), And there shall no longer be left for these Caphtorim a name or a seed on the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "For though he ascend unto heaven, Thence shall he be brought down, And though he make himself strong on earth, Thence shall he be dragged forth, And though he hide himself amongst the nations, Even from thence shall he be rooted out; And though he descend into Sheol, There also shall his condemnation be great, And there also he shall have no peace.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And if he go into captivity, By the hands of those that seek his life shall they slay him on the way, And neither name nor seed shall be left to him on all the earth; For into eternal malediction shall he depart.'",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And thus is it written and engraved concerning him on the heavenly tablets, to do unto him on the day of judgment, so that he may be rooted out of the earth.",
+      "highlights": []
+    }
+  ]
+}

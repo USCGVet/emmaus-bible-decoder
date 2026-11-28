@@ -1,0 +1,253 @@
+{
+  "book": "Baruch",
+  "chapter": 4,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 4",
+  "chapter_summary": "Indicts Judah’s exile idolatry with the exact LXX **Deuteronomy 32:17** indictment—**“sacrificing unto devils (δαιμονίοις) and not to God”** (**v. 7**)—before comforting widowed Jerusalem that her scattered children will return in joy.",
+  "lxx_structural_note": "Attributed to Jeremiah's scribe Baruch during the Babylonian exile; weaves Daniel 9's penitential prayer, Deuteronomy 30's heavenly Wisdom ('who has gone up to heaven?', Bar 3:29 → Rom 10:6), and Isaiah's comfort of Zion into Second Temple liturgy.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "This is the book of the commandments of God, and the law that endureth for ever: all they that keep it [shall come] to life; but such as leave it shall die.",
+      "highlights": [
+        {
+          "phrase": "of the commandments of God, and",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Turn thee, O Jacob, and take hold of it: walk in the presence of the light thereof, that thou mayest be illuminated.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Give not thine honour to another, nor the things that are profitable unto thee to a strange nation.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "O Israel, happy are we: for things that are pleasing to God are made known unto us.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Be of good cheer, my people, the memorial of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Ye were sold to the nations, not for [your] destruction: but because ye moved God to wrath, ye were delivered unto the enemies.",
+      "highlights": [
+        {
+          "phrase": "to the nations, not for [your",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "For ye provoked him that made you by sacrificing unto devils and not to God.",
+      "highlights": [
+        {
+          "phrase": "sacrificing unto devils and not to God",
+          "type": "lxx_bridge",
+          "preview": "θύσαντες δαιμονίοις καὶ οὐ θεῷ → Verbatim Deut 32:17 LXX phrase Paul quotes in 1 Corinthians 10:20!",
+          "hebrew": "יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַּ (yizbechu la-shedim lo Eloah — “they sacrificed to demons, not God”, Deut 32:17)",
+          "lxx_greek": "θύσαντες δαιμονίοις καὶ οὐ θεῷ (thysantes daimoniois kai ou theō — “sacrificing to demons and not to God”)",
+          "nt_key": "1 Corinthians 10:20; Deuteronomy 32:17; Revelation 9:20",
+          "note": "Proves that throughout the Second Temple era, Jewish Scripture readers took Deuteronomy 32:17 literally: behind pagan idols stand real spiritual beings (δαιμόνια)—the exact courtroom premise Paul invokes in 1 Corinthians 10:20!",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Ye have forgotten the everlasting God, that brought you up; and ye have grieved Jerusalem, that nursed you.",
+      "highlights": [
+        {
+          "phrase": "have grieved Jerusalem, that nursed you",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "For when she saw the wrath of God coming upon you, she said, Hearken, O ye that dwell about Sion: God hath brought upon me great mourning;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "for I saw the captivity of my sons and daughters, which the Everlasting brought upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "With joy did I nourish them; but sent them away with weeping and mourning.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Let no man rejoice over me, a widow, and forsaken of many, who for the sins of my children am left desolate; because they departed from the law of God.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "They knew not his statutes, nor walked in the ways of his commandments, nor trod in the paths of discipline in his righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Let them that dwell about Sion come, and remember ye the captivity of my sons and daughters, which the Everlasting hath brought upon them.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For he hath brought a nation upon them from far, a shameless nation, and of a strange language, who neither reverenced old man, nor pitied child,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and they have carried away the dear beloved children of the widow, and left her that was alone desolate without daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But what can I help you?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For he that brought these plagues upon you will deliver you from the hands of your enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Go your way, O my children, go your way: for I am left desolate.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "I have put off the clothing of peace, and put upon me the sackcloth of my prayer: I will cry unto the Everlasting in my days.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Be of good cheer, O my children, cry unto the Lord, and he shall deliver you from the power and hand of the enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "For my hope is in the Everlasting, that he will save you: and joy is come unto me from the Holy One, because of the mercy which shall soon come unto you from the Everlasting your Saviour.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For I sent you out with mourning and weeping: but God will give you to me again with joy and gladness for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Like as now the neighbours of Sion have seen your captivity: so shall they see shortly your salvation from your God, which shall come upon you with great glory, and brightness of the Everlasting.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "My children, suffer patiently the wrath that is come upon you from God: for thine enemy hath persecuted thee; but shortly thou shalt see his destruction, and shalt tread upon his neck.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "My delicate ones have gone rough ways, and were taken away as a flock caught of the enemies.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Be of good comfort, O my children, and cry unto God: for ye shall be remembered of him that brought these things upon you.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "For as it was your mind to go astray from God: so, being returned, seek him ten times more.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "For he that hath brought these plagues upon you shall bring you everlasting joy again with your salvation.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Take a good heart, O Jerusalem: for he that gave thee that name will comfort thee.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Miserable are they that afflicted thee, and rejoiced at thy fall.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "Miserable are the cities which thy children served: miserable is she that received thy sons.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "For as she rejoiced at thy ruin, and was glad of thy fall: so shall she be grieved for her own desolation.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "For I will take away the rejoicing of her great multitude, and her pride shall be turned into mourning.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "For fire shall come upon her from the Everlasting, long to endure; and she shall be inhabited of devils for a great time.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "O Jerusalem, look about thee toward the east, and behold the joy that cometh unto thee from God.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Lo, thy sons come, whom thou sentest away, they come gathered together from the east to the west by the word of the Holy One, rejoicing in the glory of God.",
+      "highlights": [
+        {
+          "phrase": "in the glory of God",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

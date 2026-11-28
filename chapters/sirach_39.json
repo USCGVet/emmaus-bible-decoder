@@ -1,0 +1,232 @@
+{
+  "book": "Sirach",
+  "chapter": 39,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 39",
+  "chapter_summary": "Sirach 39 (35 verses) traces personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “will seek out the wisdom of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "will seek out the wisdom of all the ancients, and be occupied in prophecies.",
+      "highlights": [
+        {
+          "phrase": "out the wisdom of all the",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "He will keep the sayings of the renowned men: and where subtil parables are, he will be there also.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "He will seek out the secrets of grave sentences, and be conversant in dark parables.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "He shall serve among great men, and appear before princes: he will travel through strange countries; for he hath tried the good and the evil among men.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "He will give his heart to resort early to the Lord that made him, and will pray before the most High, and will open his mouth in prayer, and make supplication for his sins.",
+      "highlights": [
+        {
+          "phrase": "mouth in prayer, and make supplication",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "When the great Lord will, he shall be filled with the spirit of understanding: he shall pour out wise sentences, and give thanks unto the Lord in his prayer.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "He shall direct his counsel and knowledge, and on his secrets shall he meditate.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "He shall shew forth that which he hath learned, and shall glory in the law of the covenant of the Lord.",
+      "highlights": [
+        {
+          "phrase": "of the covenant of the Lord",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Many shall commend his understanding; and so long as the world endureth, it shall not be blotted out; his memorial shall not depart away, and his name shall live from generation to generation.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Nations shall shew forth his wisdom, and the congregation shall declare his praise.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "If he die, he shall leave a greater name than a thousand: and if he live, he shall increase it.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Yet have I more to say, which I have thought upon; for I am filled as the moon at the full.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Hearken unto me, ye holy children, and bud forth as a rose growing by the brook of the field:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "and give ye a sweet savour as frankincense, and flourish as a lily, send forth a smell, and sing a song of praise, bless the Lord in all his works.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Magnify his name, and shew forth his praise with the songs of your lips, and with harps, and in praising him ye shall say after this manner:",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "All the works of the Lord are exceeding good, and whatsoever he commandeth shall be [accomplished] in due season.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For at time convenient they shall all be sought out: at his commandment the waters stood as an heap, and at the words of his mouth, the receptacles of waters.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "At his commandment is done whatsoever pleaseth him; and none can hinder, when he will save.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "The works of all flesh are before him, and nothing can be hid from his eyes.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "He seeth from everlasting to everlasting; and there is nothing wonderful before him.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "A man need not to say, What is this? wherefore is that? for he hath made all things for their uses.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "His blessing covered the dry land as a river, and watered it as a flood.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "As he hath turned the waters into saltness: so shall the heathen inherit his wrath.",
+      "highlights": [
+        {
+          "phrase": "shall the heathen inherit his wrath",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "As his ways are plain unto the holy; so are they stumbling-blocks unto the wicked.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "For the good are good things created from the beginning: so evil things for sinners.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "The principal things for the whole use of man's life are water, fire, iron, and salt, flour of wheat, honey, milk, and the blood of the grape, and oil, and clothing.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "All these things are for good to the godly: so to the sinners they are turned into evil.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "There be spirits that are created for vengeance, which in their fury lay on sore strokes; in the time of destruction they pour out their force, and appease the wrath of him that made them.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Fire, and hail, and famine, and death, all these were created for vengeance;",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "teeth of wild beasts, and scorpions, serpents, and the sword, punishing the wicked to destruction,",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "shall rejoice in his commandment, and they shall be ready upon earth, when need is; and when their time is come, they shall not go beyond his word.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "Therefore from the beginning I was resolved, and thought upon these things, and have left them in writing.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "All the works of the Lord are good: and he will give every needful thing in due season.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "So that a man cannot say, This is worse than that: for in time they shall all be well approved.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And therefore praise ye the Lord with the whole heart and mouth, and bless the name of the Lord.",
+      "highlights": []
+    }
+  ]
+}

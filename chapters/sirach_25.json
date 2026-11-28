@@ -1,0 +1,182 @@
+{
+  "book": "Sirach",
+  "chapter": 25,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 25",
+  "chapter_summary": "Sirach 25 (25 verses) traces personified Wisdom, divine Word, and revelation; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “In three things I was beautified…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Three sorts of men my soul hateth, and I am greatly offended at their life: a poor man that is proud, a rich man that is a liar, and an old adulterer that doateth.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "If thou hast gathered nothing in thy youth, how canst thou find any thing in thine age?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "O how comely a thing is judgment for grey hairs, and for ancient men to know counsel!",
+      "highlights": [
+        {
+          "phrase": "thing is judgment for grey hairs",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "O how comely is the wisdom of old men, and understanding and counsel to men of honour!",
+      "highlights": [
+        {
+          "phrase": "is the wisdom of old men",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Much experience is the crown of old men, and the fear of God is their glory.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "There be nine things which I have judged in mine heart to be happy, and the tenth I will utter with my tongue: A man that hath joy of his children; and he that liveth to see the fall of his enemy.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Well is he that dwelleth with a wife of understanding, and that hath not slipped with his tongue, and that hath not served a man more unworthy than himself.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Well is he that hath found prudence, and he that speaketh in the ears of them that will hear:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "O how great is he that findeth wisdom! yet there is none above him that feareth the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But the love of the Lord passeth all things for illumination: he that holdeth it, whereto shall he be likened?",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "[Give me] any plague, but the plague of the heart: and any wickedness, but the wickedness of a woman:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "and any affliction, but the affliction from them that hate me: and any revenge, but the revenge of enemies.",
+      "highlights": [
+        {
+          "phrase": "and any affliction, but the affliction",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "There is no head above the head of a serpent; and there is no wrath above the wrath of an enemy.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "I had rather dwell with a lion and a dragon, than to keep house with a wicked woman.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The wickedness of a woman changeth her face, and darkeneth her countenance like sackcloth.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Her husband shall sit among his neighbours; and when he heareth it shall sigh bitterly.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "All wickedness is but little to the wickedness of a woman; let the portion of a sinner fall upon her.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "As the climbing up a sandy way is to the feet of the aged, so is a wife full of words to a quiet man.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Stumble not at the beauty of a woman, and desire her not for pleasure.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "A woman, if she maintain her husband, is full of anger, impudence, and much reproach.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "A wicked woman abateth the courage, maketh an heavy countenance and a wounded heart: a woman that will not comfort her husband in distress maketh weak hands and feeble knees.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Of the woman came the beginning of sin, and through her we all die.",
+      "highlights": [
+        {
+          "phrase": "came the beginning of sin, and",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "Give the water no passage; neither a wicked woman liberty to gad abroad.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "If she go not as thou wouldest have her, cut her off from thy flesh, and give her a bill of divorce, and let her go.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "book": "Tobit",
+  "chapter": 11,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 11",
+  "chapter_summary": "Tobit 11 (19 verses) traces Watchers, cosmic rebellion, and angelic mediation; covenant fidelity, Torah ordinances, and divine mercy; cosmic order, creation patterns, and appointed times. Opening with “After these things Tobias went his…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Matthew 7:12; Revelation 8:2; Revelation 21:18–21.",
+  "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "After these things Tobias went his way, praising God that he had given him a prosperous journey, and blessed Raguel and Edna his wife, and went on his way till they drew near unto Nineve.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Then Raphael said to Tobias, Dost thou not know, brother, how thou didst leave thy father?",
+      "highlights": [
+        {
+          "phrase": "Then Raphael said to Tobias",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "let us haste before thy wife, and prepare the house;",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "and take in thine hand the gall of the fish. So they went their way, and the dog went after them.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Now Anna sat looking about toward the way for her son.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And when she espied him coming, she said to his father, Behold, thy son cometh, and the man that went with him.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Then said Raphael, I know, Tobias, that thy father will open his eyes.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Therefore anoint thou his eyes with the gall, and being pricked therewith, he shall rub, and the whiteness shall fall away, and he shall see thee.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Then Anna ran forth, and fell upon the neck of her son, and said unto him, Seeing I have seen thee, my son, from henceforth I am content to die. And they wept both.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Tobit also went forth toward the door, and stumbled: but his son ran unto him,",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "and took hold of his father: and he strake of the gall on his father's eyes, saying, Be of good hope, my father.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And when his eyes began to smart, he rubbed them;",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and the whiteness pilled away from the corners of his eyes: and when he saw his son, he fell upon his neck.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And he wept, and said, Blessed art thou, O God, and blessed is thy name for ever; and blessed are all thine holy angels:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "for thou hast scourged, and hast taken pity [on me]: for, behold, I see my son Tobias. And his son went in rejoicing, and told his father the great things that had happened to him in Media.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Then Tobit went out to meet his daughter in law at the gate of Nineve, rejoicing, and praising God: and they which saw him go marvelled, because he had received his sight.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "But Tobit gave thanks before them, because God had mercy on him. And when he came near to Sara his daughter in law, he blessed her, saying, Thou art welcome, daughter: God be blessed, which hath brought thee unto us, and [blessed be] thy father and thy mother. And there was joy among all his brethren which were at Nineve.",
+      "highlights": [
+        {
+          "phrase": "God had mercy on him. And",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "And Achiacharus, and Nasbas his brother's son, came:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "and Tobias' wedding was kept seven days with great joy.",
+      "highlights": [
+        {
+          "phrase": "was kept seven days with great",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

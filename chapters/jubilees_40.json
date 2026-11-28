@@ -1,0 +1,111 @@
+{
+  "book": "Jubilees",
+  "chapter": 40,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 40",
+  "chapter_summary": "Jubilees 40 (13 verses) traces personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy; cosmic order, creation patterns, and appointed times. Opening with “And in those days Pharaoh dreamed…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in those days Pharaoh dreamed two dreams in one night concerning a famine which was to be in all the land, and he awoke from his sleep and called all the interpreters of dreams that were in Egypt, and magicians, and told them his two dreams, and they were not able to declare (them).",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And then the chief butler remembered Joseph and spake of him to the king, and he brought him forth from the prison, and he to]d his two dreams before him.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he said before Pharaoh that his two dreams were one, and he said unto him: 'Seven years shall come (in which there shall be) plenty over all the land of Egypt, and after that seven years of famine, such a famine as has not been in all the land.",
+      "highlights": [
+        {
+          "phrase": "him: 'Seven years shall come (in",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And now let Pharaoh appoint overseers in all the land of Egypt, and let them store up food in every city throughout the days of the years of plenty, and there will be food for the seven years of famine, and the land will not perish through the famine, for it will be very severe.'",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the Lord gave Joseph favour and mercy in the eyes of Pharaoh, and Pharaoh said unto his servants: 'We shall not find such a wise and discreet man as this man, for the spirit of the Lord is with him.'",
+      "highlights": [
+        {
+          "phrase": "for the spirit of the Lord",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And he appointed him the second in all his kingdom and gave him authority over all Egypt, and caused him to ride in the second chariot of Pharaoh.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he clothed him with byssus garments, and he put a gold chain upon his neck, and (a herald) proclaimed before him ' 'El 'El wa 'Abirer,' and placed a ring on his hand and made him ruler over all his house, and magnified him, and said unto him. 'Only on the throne shall I be greater than thou.'",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And Joseph ruled over all the land of Egypt, and all the princes of Pharaoh, and all his servants, and all who did the king's business loved him, for he walked in uprightness, for he was without pride and arrogance, and he had no respect of persons, and did not accept gifts, but he judged in uprightness all the people of the land.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And the land of Egypt was at peace before Pharaoh because of Joseph, for the Lord was with him, and gave him favour and mercy for all his generations before all those who knew him and those who heard concerning him, and Pharaoh's kingdom was well ordered, and there was no Satan and no evil person (therein).",
+      "highlights": [
+        {
+          "phrase": "favour and mercy for all his",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And the king called Joseph's name Sephantiphans, and gave Joseph to wife the daughter of Potiphar, the daughter of the priest of Heliopolis, the chief cook.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And on the day that Joseph stood before Pharaoh he was thirty years old [when he stood before Pharaoh].",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And in that year Isaac died. And it came to pass as Joseph had said in the interpretation of his two dreams, according as he had said it, there were seven years of plenty over all the land of Egypt, and the land of Egypt abundantly produced, one measure (producing) eighteen hundred measures.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Joseph gathered food into every city until they were full of corn until they could no longer count and measure it for its multitude.",
+      "highlights": []
+    }
+  ]
+}

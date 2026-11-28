@@ -1,0 +1,142 @@
+{
+  "book": "Tobit",
+  "chapter": 3,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 3",
+  "chapter_summary": "Tobit 3 (17 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy. Opening with “Then I being grieved did weep…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Matthew 7:12; Revelation 8:2; Revelation 21:18–21.",
+  "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then I being grieved did weep, and in my sorrow prayed, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "O Lord, thou art just, and all thy works and all thy ways are mercy and truth, and thou judgest truly and justly for ever.",
+      "highlights": [
+        {
+          "phrase": "mercy and truth, and thou judgest",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Remember me, and look on me; punish me not for my sins and ignorances, and [the sins of] my fathers, who have sinned before thee:",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "for they obeyed not thy commandments: wherefore thou hast delivered us for a spoil, and unto captivity, and unto death, and for a proverb of reproach to all the nations among whom we are dispersed.",
+      "highlights": [
+        {
+          "phrase": "not thy commandments: wherefore thou hast",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And now thy judgments are many and true: deal with me according to my sins and my fathers'; because we have not kept thy commandments, neither have walked in truth before thee.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Now therefore deal with me as seemeth best unto thee, and command my spirit to be taken from me, that I may be dissolved, and become earth: for it is profitable for me to die rather than to live, because I have heard false reproaches, and have much sorrow: command therefore that I may now be delivered out of this distress, and go into the everlasting place: turn not thy face away from me.",
+      "highlights": [
+        {
+          "phrase": "and become earth: for it is",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "It came to pass the same day, that in Ecbatane a city of Media, Sara the daughter of Raguel was also reproached by her father's maids;",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "because that she had been married to seven husbands, whom Asmodeus the evil spirit had killed, before they had lain with her. Dost thou not know, said they, that thou hast strangled thine husbands? thou hast had already seven husbands, neither wast thou named after any of them.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Wherefore dost thou beat us for them? if they be dead, go thy ways after them, let us never see of thee either son or daughter.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "When she heard these things she was very sorrowful, so that she thought to have strangled herself; and she said, I am the only daughter of my father, and if I do this, it shall be a reproach unto him, and I shall bring his old age with sorrow unto the grave.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Then she prayed toward the window, and said, Blessed art thou, O Lord my God, and thine holy and glorious name is blessed and honourable for ever: let all thy works praise thee for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And now, O Lord, I set mine eyes and my face toward thee,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and say, Take me out of the earth, that I may hear no more the reproach.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Thou knowest, Lord, that I am pure from all sin with man,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and that I never polluted my name, nor the name of my father, in the land of my captivity: I am the only daughter of my father, neither hath he any child to be his heir, neither any near kinsman, nor any son of his alive, to whom I may keep myself for a wife: my seven husbands are already dead; and why should I live? but if it please not thee that I should die, command some regard to be had of me, and pity taken of me, that I hear no more reproach.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "So the prayers of them both were heard before the majesty of the great God.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And Raphael was sent to heal them both, that is, to scale away the whiteness of Tobit's eyes, and to give Sara the [daughter] of Raguel [for] a wife to Tobias the son of Tobit: and to bind Asmodeus the evil spirit; because she belonged to Tobias by right of inheritance. The self-same time came Tobit home, and entered into his house, and Sara the daughter of Raguel came down from her upper chamber.",
+      "highlights": [
+        {
+          "phrase": "And Raphael was sent to",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

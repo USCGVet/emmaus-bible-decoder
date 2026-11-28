@@ -1,0 +1,137 @@
+{
+  "book": "1 Enoch",
+  "chapter": 99,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 99",
+  "chapter_summary": "1 Enoch 99 (16 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy. Opening with “Woe to you who work godlessness…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Woe to you who work godlessness, And glory in lying and extol them: Ye shall perish, and no happy life shall be yours.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Woe to them who pervert the words of uprightness, And transgress the eternal law, And transform themselves into what they were not into sinners: They shall be trodden under foot upon the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "In those days make ready, ye righteous, to raise your prayers as a memorial, And place them as a testimony before the angels, That they may place the sin of the sinners for a memorial before the Most High.",
+      "highlights": [
+        {
+          "phrase": "before the angels, That they may",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "In those days the nations shall be stirred up, And the families of the nations shall arise on the day of destruction.",
+      "highlights": [
+        {
+          "phrase": "days the nations shall be stirred",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And in those days the destitute shall go forth and carry off their children, And they shall abandon them, so that their children shall perish through them: Yea, they shall abandon their children (that are still) sucklings, and not return to them, And shall have no pity on their beloved ones.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And again I swear to you, ye sinners, that sin is prepared for a day of unceasing bloodshed.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And they who worship stones, and grave images of gold and silver and wood and stone and clay, and those who worship impure spirits and demons, and all kinds of idols not according to knowledge, shall get no manner of help from them.",
+      "highlights": [
+        {
+          "phrase": "according to knowledge, shall get no",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And they shall become godless by reason of the folly of their hearts, And their eyes shall be blinded through the fear of their hearts And through visions in their dreams.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Through these they shall become godless and fearful; For they shall have wrought all their work in a lie, And shall have worshiped a stone: Therefore in an instant shall they perish.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "But in those days blessed are all they who accept the words of wisdom, and understand them, And observe the paths of the Most High, and walk in the path of His righteousness, And become not godless with the godless; For they shall be saved.",
+      "highlights": [
+        {
+          "phrase": "of His righteousness, And become not",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Woe to you who spread evil to your neighbours; For you shall be slain in Sheol.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Woe to you who make deceitful and false measures, And (to them) who cause bitterness on the earth; For they shall thereby be utterly consumed.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Woe to you who build your houses through the grievous toil of others, And all their building materials are the bricks and stones of sin; I tell you ye shall have no peace.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Woe to them who reject the measure and eternal heritage of their fathers And whose souls follow after idols; For they shall have no rest.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Woe to them who work unrighteousness and help oppression, And slay their neighbours until the day of the great judgement.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For He shall cast down your glory, And bring affliction on your hearts, And shall arouse His fierce indignation, And destroy you all with the sword; And all the holy and righteous shall remember your sins.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "book": "Judith",
+  "chapter": 2,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 2",
+  "chapter_summary": "Judith 2 (28 verses) traces covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “And in the eighteenth year, the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 1:42; 1 Corinthians 1:27; Revelation 19:1–6.",
+  "lxx_structural_note": "Second Temple narrative celebrating covenant faithfulness, prayer, and deliverance of Jerusalem through a devout widow—echoing Deborah/Jael (Judges 4–5) and furnishing Greek praise vocabulary echoed in Luke 1:42 (Jdt 13:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in the eighteenth year, the two and twentieth [day] of the first month, there was talk in the house of Nabuchodonosor king of the Assyrians, that he should, as he said, avenge himself on all the earth.",
+      "highlights": [
+        {
+          "phrase": "all the earth",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "So he called unto him all his officers, and all his nobles, and communicated with them his secret counsel, and concluded the afflicting of the whole earth out of his own mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Then they decreed to destroy all flesh, that did not obey the commandment of his mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And when he had ended his counsel, Nabuchodonosor king of the Assyrians called Holofernes the chief captain of his army, which was next unto him, and said unto him,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Thus saith the great king, the lord of the whole earth, Behold, thou shalt go forth from my presence, and take with thee men that trust in their own strength, of footmen an hundred and twenty thousand; and the number of horses with their riders twelve thousand.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And thou shalt go against all the west country, because they disobeyed my commandment:",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "and thou shalt declare unto them, that they prepare for me earth and water: for I will go forth in my wrath against them, and will cover the whole face of the earth with the feet of mine army, and I will give them for a spoil unto them:",
+      "highlights": [
+        {
+          "phrase": "in my wrath against them, and",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "so that their slain shall fill their valleys and brooks, and the river shall be filled with their dead, till it overflow:",
+      "highlights": [
+        {
+          "phrase": "that their slain shall fill their",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "and I will lead them captives to the utmost parts of all the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Thou therefore shalt go forth, and take beforehand for me all their coasts: and if they will yield themselves unto thee, thou shalt reserve them for me till the day of their punishment.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But concerning them that rebel, let not thine eye spare them; but put them to the slaughter, and spoil them wheresoever thou goest.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For as I live, and by the power of my kingdom, whatsoever I have spoken, that will I do by mine hand.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And take thou heed that thou transgress none of the commandments of thy lord, but accomplish them fully, as I have commanded thee, and defer not to do them.",
+      "highlights": [
+        {
+          "phrase": "of the commandments of thy lord",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "Then Holofernes went forth from the presence of his lord, and called all the governors and captains, and the officers of the army of Assur;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and he mustered the chosen men for the battle, as his lord had commanded him, unto an hundred and twenty thousand, and twelve thousand archers on horseback;",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "and he ranged them, as a great army is ordered for the war.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he took camels and asses for their carriages, a very great number; and sheep and oxen and goats without number for their provision:",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and plenty of victual for every man of the army, and very much gold and silver out of the king's house.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Then he went forth and all his power to go before king Nabuchodonosor in the voyage, and to cover all the face of the earth westward with their chariots, and horsemen and their chosen footmen.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "A great number also of sundry countries came with them like locusts, and like the sand of the earth: for the multitude was without number.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And they went forth of Nineve three days' journey toward the plain of Bectileth, and pitched from Bectileth near the mountain which is at the left hand of the upper Cilicia.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Then he took all his army, his footmen, and horsemen, and chariots, and went from thence into the hill country;",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "and destroyed Phud and Lud, and spoiled all the children of Rasses, and the children of Ismael, which were toward the wilderness at the south of the [land of the] Chellians.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Then he went over Euphrates, and went through Mesopotamia, and destroyed all the high cities that were upon the river Arbonai, till ye come to the sea.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And he took the borders of Cilicia, and killed all that resisted him, and came to the borders of Japheth, which were toward the south, over against Arabia.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "He compassed also all the children of Madian, and burned up their tabernacles, and spoiled their sheepcotes.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Then he went down into the plain of Damascus in the time of wheat harvest, and burnt up all their fields, and destroyed their flocks and herds, also he spoiled their cities, and utterly wasted their countries, and smote all their young men with the edge of the sword.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Therefore the fear and dread of him fell upon all the inhabitants of the sea coasts, which were in Sidon and Tyrus, and them that dwelt in Sur and Ocina, and all that dwelt in Jemnaan; and they that dwelt in Azotus and Ascalon feared him greatly.",
+      "highlights": []
+    }
+  ]
+}

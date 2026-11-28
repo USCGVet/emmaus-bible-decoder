@@ -1,0 +1,137 @@
+{
+  "book": "2 Baruch",
+  "chapter": 56,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 56",
+  "chapter_summary": "2 Baruch 56 (16 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Nevertheless, because thou hast besought the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Nevertheless, because thou hast besought the Most High to reveal to thee the interpretation of the vision which thou hast seen, I have been sent to tell thee.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the Mighty One hath assuredly made known to thee the methods of the times that have passed, and of those that are destined to pass in His world from the beginning of its creations even unto its consummation, of those things which (are) deceit and of those which (are) in truth.",
+      "highlights": [
+        {
+          "phrase": "are) in truth",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "For as thou didst see a great cloud which ascended from the sea, and went and covered the earth, this is the duration of the world which the Mighty One made when he took counsel to make the world.",
+      "highlights": [
+        {
+          "phrase": "covered the earth, this is the",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And it came to pass when the word had gone forth from His presence, that the duration of the world had come into being in a small degree, and was established according to the multitude of the intelligence of Him who sent it.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And as thou didst previously see on the summit of the cloud black waters which descended previously on the earth, this is the transgression wherewith Adam the first man transgressed.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For owing to his transgression untimely death came into being, and grief was named and anguish was prepared, and pain was created, and trouble perfected, And boasting began to be established, And Sheol to demand that it should be renewed in blood, and the begetting of children was brought about, and the passion of parents produced, and the greatness of humanity was humiliated, and goodness languished.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "What therefore can be blacker or darker than these things?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "This is the beginning of the black waters which thou hast seen.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And from these black (waters) again were black derived, and the darkness of darkness was produced.",
+      "highlights": [
+        {
+          "phrase": "and the darkness of darkness was",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "For he was a danger to his own soul: even to the angels was he a danger.",
+      "highlights": [
+        {
+          "phrase": "to the angels was he a",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "For, moreover, at that time when he was created, they enjoyed liberty.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And some of them descended, and mingled with the women.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And then those who did so were tormented in chains.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But the rest of the multitude of the angels, of which there is no number, restrained themselves.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And those who dwelt on the earth perished together (with them) through the waters of the deluge.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "These are the black first waters.",
+      "highlights": []
+    }
+  ]
+}

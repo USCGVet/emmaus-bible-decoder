@@ -1,0 +1,86 @@
+{
+  "book": "1 Enoch",
+  "chapter": 6,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 6",
+  "chapter_summary": "Expands **Genesis 6:1–4** with the famous Watcher rebellion: **200 angels (“children of heaven”)** swear a binding oath on **Mount Hermon** and descend to take human wives—supplying the exact backdrop behind **Jude 6**, **2 Peter 2:4**, and **Jesus’ Caesarea Philippi / Transfiguration confrontation at Mount Hermon (Matt 16–17)**!",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass when the children of men had multiplied that in those days were born unto them beautiful and comely daughters.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And the angels, the children of the heaven, saw and lusted after them, and said to one another: 'Come, let us choose us wives from among the children of men and beget us children.'",
+      "highlights": [
+        {
+          "phrase": "angels, the children of the heaven, saw and lusted after them",
+          "type": "second_temple",
+          "preview": "Standard Second Temple Jewish reading of Gen 6:2 ('sons of God' = rebellious heavenly Watchers) assumed in Jude 6 & 2 Pet 2:4!",
+          "hebrew": "בְּנֵי הָאֱלֹהִים (benei ha-Elohim — “sons of God / heavenly beings”, Gen 6:2)",
+          "lxx_greek": "οἱ ἄγγελοι υἱοὶ οὐρανοῦ (hoi angeloi huioi ouranou — “the angels, sons of heaven”)",
+          "nt_key": "Jude 1:6–7; 2 Peter 2:4; Genesis 6:1–4; 1 Peter 3:19–20",
+          "note": "Jude 6–7 ('the angels which kept not their first estate, but left their own habitation… going after strange flesh') and 2 Peter 2:4 ('the angels that sinned') directly presuppose this universal Second Temple understanding of Genesis 6:1–4.",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And Semjâzâ, who was their leader, said unto them: 'I fear ye will not indeed agree to do this deed, and I alone shall have to pay the penalty of a great sin.'",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And they all answered him and said: 'Let us all swear an oath, and all bind ourselves by mutual imprecations not to abandon this plan but to do this thing.'",
+      "highlights": [
+        {
+          "phrase": "swear an oath, and all bind",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Then sware they all together and bound themselves by mutual imprecations upon it.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And they were in all two hundred; who descended in the days of Jared on the summit of Mount Hermon, and they called it Mount Hermon, because they had sworn and bound themselves by mutual imprecations upon it.",
+      "highlights": [
+        {
+          "phrase": "descended in the days of Jared on the summit of Mount Hermon",
+          "type": "typology_clock",
+          "preview": "Mount Hermon = ground zero of cosmic rebellion → the EXACT mountain where Jesus claimed 'gates of Hades shall not prevail' & was Transfigured (Matt 16–17)!",
+          "hebrew": "הַר חֶרְמוֹן / חֵרֶם (Har Chermon / cherem — “Mount Hermon / oath-curse”)",
+          "lxx_greek": "εἰς τὴν κορυφὴν τοῦ ὄρους Ερμωνιειμ (eis tēn koryphēn tou orous Hermōnieim — “on the summit of Mount Hermon”)",
+          "nt_key": "Matthew 16:13–18; Matthew 17:1–5; Psalm 68:15–16; Genesis 6:4",
+          "note": "Mind-blowing biblical geography: Caesarea Philippi sits at the southwestern foot of Mount Hermon! When Jesus marches His disciples up to Hermon, asks 'Who do men say that I am?', declares 'the gates of Hades shall not prevail against my assembly' (Matt 16:18), and six days later unveils His blazing glory on the high mountain above (Matt 17:1–2), He is planting His royal banner straight on the ancient headquarters of the Genesis 6 Watchers!",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And these are the names of their leaders: Sêmîazâz, their leader, Arâkîba, Râmêêl, Kôkabîêl, Tâmîêl, Râmîêl, Dânêl, Êzêqêêl, Barâqîjâl, Asâêl, Armârôs, Batârêl, Anânêl, Zaqîêl, Samsâpêêl, Satarêl, Tûrêl, Jômjâêl, Sariêl.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "These are their chiefs of tens.",
+      "highlights": []
+    }
+  ]
+}

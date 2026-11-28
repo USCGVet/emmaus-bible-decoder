@@ -1,0 +1,110 @@
+{
+  "book": "1 Enoch",
+  "chapter": 103,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 103",
+  "chapter_summary": "1 Enoch 103 (15 verses) traces Watchers, cosmic rebellion, and angelic mediation; covenant fidelity, Torah ordinances, and divine mercy. Opening with “Now, therefore, I swear to you…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now, therefore, I swear to you, the righteous, by the glory of the Great and Honoured and Mighty One in dominion, and by His greatness I swear to you:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "I know a mystery And have read the heavenly tablets, And have seen the holy books, And have found written therein and inscribed regarding them:",
+      "highlights": [
+        {
+          "phrase": "the heavenly tablets, And have seen",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "That all goodness and joy and glory are prepared for them, And written down for the spirits of those who have died in righteousness, And that manifold good shall be given to you in recompense for your labours, And that your lot is abundantly beyond the lot of the living.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the spirits of you who have died in righteousness shall live and rejoice, And their spirits shall not perish, nor their memorial from before the face of the Great One Unto all the generations of the world: wherefore no longer fear their contumely.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Woe to you, ye sinners, when ye have died, If ye die in the wealth of your sins, And those who are like you say regarding you: 'Blessed are the sinners: they have seen all their days.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And how they have died in prosperity and in wealth, And have not seen tribulation or murder in their life; And they have died in honour, And judgement has not been executed on them during their life.\"",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Know ye, that their souls will be made to descend into Sheol And they shall be wretched in their great tribulation.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And into darkness and chains and a burning flame where there is grievous judgement shall your spirits enter; And the great judgement shall be for all the generations of the world. Woe to you, for ye shall have no peace.",
+      "highlights": [
+        {
+          "phrase": "darkness and chains and a burning",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "Say not in regard to the righteous and good who are in life: \"In our troubled days we have toiled laboriously and experienced every trouble, And met with much evil and been consumed, And have become few and our spirit small.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And we have been destroyed and have not found any to help us even with a word: We have been tortured ⌈and destroyed⌉, and not hoped to see life from day to day.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "We hoped to be the head and have become the tail: We have toiled laboriously and had no satisfaction in our toil; And we have become the food of the sinners and the unrighteous, And they have laid their yoke heavily upon us.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "They have had dominion over us that hated us and smote us; And to those that hated us we have bowed our necks But they pitied us not.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "We desired to get away from them that we might escape and be at rest, But found no place whereunto we should flee and be safe from them.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And are complained to the rulers in our tribulation, And cried out against those who devoured us, But they did not attend to our cries And would not hearken to our voice.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And they helped those who robbed us and devoured us and those who made us few; and they concealed their oppression, and they did not remove from us the yoke of those that devoured us and dispersed us and murdered us, and they concealed their murder, and remembered not that they had lifted up their hands against us.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "book": "Jubilees",
+  "chapter": 37,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 37",
+  "chapter_summary": "Jubilees 37 (25 verses) traces covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations; cosmic order, creation patterns, and appointed times. Opening with “And on the day that Isaac…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And on the day that Isaac the father of Jacob and Esau died, [2162 A.M.] the sons of Esau heard that Isaac had given the portion of the elder to his younger son Jacob and they were very angry.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And they strove with their father, saying 'Why has thy father given Jacob the portion of the elder and passed over thee, although thou art the elder and Jacob the younger?'",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he said unto them 'Because I sold my birthright to Jacob for a small mess of lentils, and on the day my father sent me to hunt and catch and bring him something that he should eat and bless me, he came with guile and brought my father food and drink, and my father blessed him and put me under his hand.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And now our father has caused us to swear, me and him, that we shall not mutually devise evil, either against his brother, and that we shall continue in love and in peace each with his brother and not make our ways corrupt.'",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And they said unto him, 'We shall not hearken unto thee to make peace with him; for our strength is greater than his strength, and we are more powerful than he; we shall go against him and slay him, and destroy him and his sons. And if thou wilt not go with us, we shall do hurt to thee also.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And now hearken unto us: Let us send to Aram and Philistia and Moab and Ammon, and let us choose for ourselves chosen men who are ardent for battle, and let us go against him and do battle with him, and let us exterminate him from the earth before he grows strong.'",
+      "highlights": [
+        {
+          "phrase": "from the earth before he grows",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And their father said unto them, 'Do not go and do not make war with him lest ye fall before him.'",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they said unto him, 'This too, is exactly thy mode of action from thy youth until this day, and thou art putting thy neck under his yoke.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "We shall not hearken to these words.' And they sent to Aram, and to 'Aduram to the friend of their father, and they hired along with them one thousand fighting men, chosen men of war.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And there came to them from Moab and from the children of Ammon, those who were hired, one thousand chosen men, and from Philistia, one thousand chosen men of war, and from Edom and from the Horites one thousand chosen fighting men, and from the Kittim mighty men of war.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And they said unto their father: Go forth with them and lead them, else we shall slay thee.'",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And he was filled with wrath and indignation on seeing that his sons were forcing him to go before (them) to lead them against Jacob his brother.",
+      "highlights": [
+        {
+          "phrase": "filled with wrath and indignation on",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "But afterward he remembered all the evil which lay hidden in his heart against Jacob his brother; and he remembered not the oath which he had sworn to his father and to his mother that he would devise no evil all his days against Jacob his brother.",
+      "highlights": [
+        {
+          "phrase": "not the oath which he had",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And notwithstanding all this, Jacob knew not that they were coming against him to battle, and he was mourning for Leah, his wife, until they approached very near to the tower with four thousand warriors and chosen men of war.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the men of Hebron sent to him saying, 'Behold thy brother has come against thee, to fight thee, with four thousand girt with the sword, and they carry shields and weapons'; for they loved Jacob more than Esau. So they told him; for Jacob was a more liberal and merciful man than Esau.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "But Jacob would not believe until they came very near to the tower.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he closed the gates of the tower; and he stood on the battlements and spake to his brother Esau and said, 'Noble is the comfort wherewith thou hast come to comfort me for my wife who has died. Is this the oath that thou didst swear to thy father and again to thy mother before they died? Thou hast broken the oath, and on the moment that thou didst swear to thy father wast thou condemned.'",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And then Esau answered and said unto him, 'Neither the children of men nor the beasts of the earth have any oath of righteousness which in swearing they have sworn (an oath valid) for ever; but every day they devise evil one against another, and how each may slay his adversary and foe.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And thou dost hate me and my children for ever. And there is no observing the tie of brotherhood with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Hear these words which I declare unto thee, If the boar can change its skin and make its bristles as soft as wool, Or if it can cause horns to sprout forth on its head like the horns of a stag or of a sheep, Then will I observe the tie of brotherhood with thee And if the breasts separated themselves from their mother, for thou hast not been a brother to me.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And if the wolves make peace with the lambs so as not to devour or do them violence, And if their hearts are towards them for good, Then there shall be peace in my heart towards thee",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And if the lion becomes the friend of the ox and makes peace with him And if he is bound under one yoke with him and ploughs with him, Then will I make peace with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And when the raven becomes white as the raza, Then know that I have loved thee And shall make peace with thee Thou shalt be rooted out, And thy sons shall be rooted out, And there shall be no peace for thee'",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And when Jacob saw that he was (so) evilly disposed towards him with his heart, and with all his soul as to slay him, and that he had come springing like the wild boar which comes upon the spear that pierces and kills it, and recoils not from it;",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "then he spake to his own and to his servants that they should attack him and all his companions.",
+      "highlights": []
+    }
+  ]
+}

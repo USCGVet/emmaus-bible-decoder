@@ -1,0 +1,410 @@
+{
+  "book": "1 Maccabees",
+  "chapter": 1,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 1",
+  "chapter_summary": "Antiochus IV Epiphanes plunders Jerusalem’s Temple, outlaws Torah scrolls and circumcision, and on **15 Kislev (167 BC)** erects **“the abomination of desolation upon the altar”** (**v. 54**)—the exact historical realization of **Daniel 11:31** that Jesus warns will have a future end-time counterpart in **Matthew 24:15**!",
+  "lxx_structural_note": "1 Maccabees 1:54 uses the exact Greek phrase βδέλυγμα ἐρημώσεως ('abomination of desolation') from LXX Daniel 11:31 & 12:11—proving how First-Century Jews understood the term when Jesus spoke it in Matthew 24:15!",
+  "anchors": [
+    "nested_clocks"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it happened, after that Alexander [son] of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and made many wars, and won many strong holds, and slew the kings of the earth,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "and went through to the ends of the earth, and took spoils of many nations, insomuch that the earth was quiet before him; whereupon he was exalted, and his heart was lifted up.",
+      "highlights": [
+        {
+          "phrase": "of many nations, insomuch that the",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And he gathered a mighty strong host, and ruled over countries, and nations, and kings, who became tributaries unto him.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And after these things he fell sick, and perceived that he should die.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Wherefore he called his servants, such as were honourable, and had been brought up with him from his youth, and parted his kingdom among them, while he was yet alive.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "So Alexander reigned twelve years, and [then] died.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And his servants bare rule every one in his place.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And after his death they all put crowns [upon themselves]; so did their sons after them many years: and evils were multiplied in the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And there came out of them a wicked root, Antiochus [surnamed] Epiphanes, son of Antiochus the king, who had been an hostage at Rome, and he reigned in the hundred and thirty and seventh year of the kingdom of the Greeks.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "In those days went there out of Israel wicked men, who persuaded many, saying, Let us go and make a covenant with the heathen that are round about us: for since we departed from them we have had much sorrow.",
+      "highlights": [
+        {
+          "phrase": "make a covenant with the heathen",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "So this device pleased them well.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Then certain of the people were so forward herein, that they went to the king, who gave them licence to do after the ordinances of the heathen:",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "whereupon they built a place of exercise at Jerusalem according to the customs of the heathen:",
+      "highlights": [
+        {
+          "phrase": "exercise at Jerusalem according to the",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "and made themselves uncircumcised, and forsook the holy covenant, and joined themselves to the heathen, and were sold to do mischief.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Now when the kingdom was established before Antiochus, he thought to reign over Egypt, that he might have the dominion of two realms.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Wherefore he entered into Egypt with a great multitude, with chariots, and elephants, and horsemen, and a great navy,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and made war against Ptolemee king of Egypt: but Ptolemee was afraid of him, and fled; and many were wounded to death.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Thus they got the strong cities in the land of Egypt, and he took the spoils thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And after that Antiochus had smitten Egypt, he returned again in the hundred forty and third year, and went up against Israel and Jerusalem with a great multitude,",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "and entered proudly into the sanctuary, and took away the golden altar, and the candlestick of light, and all the vessels thereof,",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and the table of the shewbread, and the pouring vessels, and the vials, and the censers of gold, and the veil, and the crowns, and the golden ornaments that were before the temple, all which he pulled off.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "He took also the silver and the gold, and the precious vessels: also he took the hidden treasures which he found.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And when he had taken all away, he went into his own land, having made a great massacre, and spoken very proudly.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Therefore there was great mourning in Israel, in every place where they were;",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "so that the princes and elders mourned, the virgins and young men were made feeble, and the beauty of women was changed.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Every bridegroom took up lamentation, and she that sat in the marriage chamber was in heaviness.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "The land also was moved for the inhabitants thereof, and all the house of Jacob was covered with confusion.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And after two years fully expired, the king sent his chief collector of tribute unto the cities of Juda, who came unto Jerusalem with a great multitude,",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "and spake peaceable words unto them, [but all] was deceit: for when they had given him credence, he fell suddenly upon the city, and smote it very sore, and destroyed much people of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And when he had taken the spoils of the city, he set it on fire, and pulled down the houses and walls thereof on every side.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "But the women and children took they captive, and possessed the cattle.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Then builded they the city of David with a great and strong wall, [and] with mighty towers, and made it a stronghold for them.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And they put therein a sinful nation, wicked men, and fortified [themselves] therein.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "They stored it also with armour and victuals, and when they had gathered together the spoils of Jerusalem, they laid them up there, and so they became a sore snare:",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "for it was a place to lie in wait against the sanctuary, and an evil adversary to Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Thus they shed innocent blood on every side of the sanctuary, and defiled it:",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "insomuch that the inhabitants of Jerusalem fled because of them: whereupon [the city] was made an habitation of strangers, and became strange to those that were born in her; and her own children left her.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "Her sanctuary was laid waste like a wilderness, her feasts were turned into mourning, her sabbaths into reproach, her honour into contempt.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "As had been her glory, so was her dishonour increased, and her excellency was turned into mourning.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "Moreover king Antiochus wrote to his whole kingdom, that all should be one people,",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "and every one should leave his laws: so all the heathen agreed according to the commandment of the king.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "Yea, many also of the Israelites consented to his religion, and sacrificed unto idols, and profaned the sabbath.",
+      "highlights": [
+        {
+          "phrase": "sacrificed unto idols, and profaned the",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 44,
+      "text": "For the king had sent letters by messengers unto Jerusalem and the cities of Juda, that they should follow the strange laws of the land,",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "and forbid burnt offerings, and sacrifice, and drink offerings, in the temple; and that they should profane the sabbaths and festival days:",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "and pollute the sanctuary and holy people:",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "set up altars, and groves, and chapels of idols, and sacrifice swine's flesh, and unclean beasts:",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "that they should also leave their children uncircumcised, and make their souls abominable with all manner of uncleanness and profanation:",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "to the end they might forget the law, and change all the ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "And whosoever would not do according to the commandment of the king, [he said], he should die.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "In the selfsame manner wrote he to his whole kingdom, and appointed overseers over all the people, commanding the cities of Juda to sacrifice, city by city.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "Then many of the people were gathered unto them, to wit, every one that forsook the law; and so they committed evils in the land;",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "and drove the Israelites into secret places, even wheresoever they could flee for succour.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "Now the fifteenth day of [the month] Casleu, in the hundred forty and fifth year, they set up the abomination of desolation upon the altar, and builded idol altars throughout the cities of Juda on every side;",
+      "highlights": [
+        {
+          "phrase": "they set up the abomination of desolation upon the altar",
+          "type": "typology_clock",
+          "preview": "βδέλυγμα ἐρημώσεως → Exact historical fulfillment of Daniel 11:31 (167 BC) that Jesus projects forward in Matthew 24:15!",
+          "hebrew": "שִׁקּוּץ מְשֹׁמֵם (shiqqutz meshomem — “abomination causing desolation”, Dan 11:31)",
+          "lxx_greek": "ᾠκοδόμησεν βδέλυγμα ἐρημώσεως ἐπὶ τὸ θυσιαστήριον (ōkodomēsen bdelygma erēmōseōs epi to thysiastērion — “built an abomination of desolation upon the altar”)",
+          "nt_key": "Matthew 24:15; Mark 13:14; Daniel 11:31; 2 Thessalonians 2:4",
+          "note": "Antiochus IV Epiphanes ('God Manifest') erected a pagan altar to Zeus Olympios atop YHWH's altar on 15 Kislev 167 BC and sacrificed swine ten days later (v. 59). Because Jesus speaks of Daniel's 'abomination of desolation' as STILL FUTURE in AD 30 (Matt 24:15), 1 Maccabees 1 proves Antiochus IV was the historical type—not the final exhaustion—of Daniel's prophecy!",
+          "confidence": "locked",
+          "clock": "core_3_5"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "abomination of desolation",
+          "greek": "βδέλυγμα ἐρημώσεως",
+          "tag": "Matt 24:15 Key",
+          "tip": "Exact Greek phrase from LXX Daniel 11:31 & 12:11, cited directly by Jesus in Matthew 24:15 for a future desecration."
+        }
+      ]
+    },
+    {
+      "verse": 55,
+      "text": "and burnt incense at the doors of their houses, and in the streets.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "And when they had rent in pieces the books of the law which they found, they burnt them with fire.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "And wheresoever was found with any the book of the testament, or if any consented to the law, the king's commandment was, that they should put him to death.",
+      "highlights": [
+        {
+          "phrase": "wheresoever was found with any the book of the testament",
+          "type": "legal_covenant",
+          "preview": "βιβλίον διαθήκης → Torah called 'Book of the Covenant/Testament' (diathēkē); possessing Scripture carried the death penalty.",
+          "hebrew": "סֵפֶר הַבְּרִית (sefer ha-berit — “Book of the Covenant”)",
+          "lxx_greek": "βιβλίον διαθήκης (biblion diathēkēs — “scroll of the covenant/testament”)",
+          "nt_key": "Hebrews 9:19–20; 2 Corinthians 3:14; Exodus 24:7",
+          "note": "Highlights the fierce Seleucid effort to erase Israel's Scripture and identity—showing why Maccabean loyalty to the Law shaped the entire religious world Jesus stepped into.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 58,
+      "text": "Thus did they by their authority unto the Israelites every month, to as many as were found in the cities.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "Now the five and twentieth day of the month they did sacrifice upon the idol altar, which was upon the altar of God.",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "At which time according to the commandment they put to death certain women, that had caused their children to be circumcised.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "And they hanged the infants about their necks, and rifled their houses, and slew them that had circumcised them.",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "Howbeit many in Israel were fully resolved and confirmed in themselves not to eat any unclean thing.",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "Wherefore they chose rather to die, that they might not be defiled with meats, and that they might not profane the holy covenant: so then they died.",
+      "highlights": []
+    },
+    {
+      "verse": 64,
+      "text": "And there was very great wrath upon Israel.",
+      "highlights": []
+    }
+  ]
+}

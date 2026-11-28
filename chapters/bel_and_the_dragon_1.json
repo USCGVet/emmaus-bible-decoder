@@ -1,0 +1,267 @@
+{
+  "book": "Bel and the Dragon",
+  "chapter": 1,
+  "testament": "ST",
+  "st_category": "LXX ADDITION TO DANIEL",
+  "translation": "LXX Addition to Daniel (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX Bel",
+  "chapter_summary": "Bel and the Dragon 1 (42 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “And king Astyages was gathered to…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Acts 14:15; 1 Corinthians 8:4; Revelation 12:9; Revelation 14:7.",
+  "lxx_structural_note": "Final Greek addition to Daniel satirizing Babylonian temple fraud (Bel) and serpent-worship (the Dragon), affirming that only the Living God who created heaven and earth commands worship.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And king Astyages was gathered to his fathers, and Cyrus of Persia received his kingdom.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Daniel conversed with the king, and was honoured above all his friends.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Now the Babylonians had an idol, called Bel, and there were spent upon him every day twelve great measures of fine flour, and forty sheep, and six vessels of wine.",
+      "highlights": [
+        {
+          "phrase": "and six vessels of wine",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And the king worshipped it, and went daily to adore it: but Daniel worshipped his own God. And the king said unto him, Why dost not thou worship Bel?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Who answered and said, Because I may not worship idols made with hands, but the living God, who hath created the heaven and the earth, and hath sovereignty over all flesh.",
+      "highlights": [
+        {
+          "phrase": "not worship idols made with hands",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Then said the king unto him, Thinkest thou not that Bel is a living god? seest thou not how much he eateth and drinketh every day?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Then Daniel smiled, and said, O king, be not deceived: for this is but clay within, and brass without, and did never eat or drink any thing.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "So the king was wroth, and called for his priests, and said unto them, If ye tell me not who this is that devoureth these expences, ye shall die.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "But if ye can certify me that Bel devoureth them, then Daniel shall die: for he hath spoken blasphemy against Bel. And Daniel said unto the king, Let it be according to thy word.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Now the priests of Bel were threescore and ten, beside their wives and children. And the king went with Daniel into the temple of Bel.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "So Bel's priests said, Lo, we go out: but thou, O king, set on the meat, and make ready the wine, and shut the door fast, and seal it with thine own signet;",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and to-morrow when thou comest in, if thou findest not that Bel hath eaten up all, we will suffer death: or else Daniel, that speaketh falsely against us.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And they little regarded it: for under the table they had made a privy entrance, whereby they entered in continually, and consumed those things.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "So when they were gone forth, the king set meats before Bel. Now Daniel had commanded his servants to bring ashes, and those they strewed throughout all the temple in the presence of the king alone: then went they out, and shut the door, and sealed it with the king's signet, and so departed.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Now in the night came the priests with their wives and children, as they were wont to do, and did eat and drink up all.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "In the morning betime the king arose, and Daniel with him.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the king said, Daniel, are the seals whole? And he said, Yea, O king, they be whole.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And as soon as he had opened the door, the king looked upon the table, and cried with a loud voice, Great art thou, O Bel, and with thee is no deceit at all.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Then laughed Daniel, and held the king that he should not go in, and said, Behold now the pavement, and mark well whose footsteps are these.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And the king said, I see the footsteps of men, women, and children. And then the king was angry,",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "and took the priests with their wives and children, who shewed him the private doors, where they came in, and consumed such things as were upon the table.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Therefore the king slew them, and delivered Bel into Daniel's power, who destroyed him and his temple.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And in that same place there was a great dragon, which they of Babylon worshipped.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And the king said unto Daniel, Wilt thou also say that this is of brass? lo, he liveth, he eateth and drinketh; thou canst not say that he is no living god: therefore worship him.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Then said Daniel unto the king, I will worship the Lord my God: for he is the living God.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "But give me leave, O king, and I shall slay this dragon without sword or staff. The king said, I give thee leave.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Then Daniel took pitch, and fat, and hair, and did seethe them together, and made lumps thereof: this he put in the dragon's mouth, and so the dragon burst in sunder: and Daniel said, Lo, these are the gods ye worship.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "When they of Babylon heard that, they took great indignation, and conspired against the king, saying, The king is become a Jew, and he hath destroyed Bel, he hath slain the dragon, and put the priests to death.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "So they came to the king, and said, Deliver us Daniel, or else we will destroy thee and thine house.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Now when the king saw that they pressed him sore, being constrained, he delivered Daniel unto them;",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "who cast him into the lions' den: where he was six days.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And in the den there were seven lions, and they had given them every day two carcases, and two sheep: which then were not given to them, to the intent they might devour Daniel.",
+      "highlights": [
+        {
+          "phrase": "there were seven lions, and they",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 33,
+      "text": "Now there was in Jewry a prophet, called Habbacuc, who had made pottage, and had broken bread in a bowl, and was going into the field, for to bring it to the reapers.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "But the angel of the Lord said unto Habbacuc, Go, carry the dinner that thou hast into Babylon unto Daniel, who is in the lions' den.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And Habbacuc said, Lord, I never saw Babylon; neither do I know where the den is.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Then the angel of the Lord took him by the crown, and bare him by the hair of his head, and through the vehemency of his spirit set him in Babylon over the den.",
+      "highlights": [
+        {
+          "phrase": "by the crown, and bare him",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 37,
+      "text": "And Habbacuc cried, saying, O Daniel, Daniel, take the dinner which God hath sent thee.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And Daniel said, Thou hast remembered me, O God: neither hast thou forsaken them that seek thee and love thee.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "So Daniel arose, and did eat: and the angel of the Lord set Habbacuc in his own place again immediately.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "Upon the seventh day the king went to bewail Daniel: and when he came to the den, he looked in, and, behold, Daniel was sitting.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "Then cried the king with a loud voice, saying, Great art thou, O Lord God of Daniel, and there is none other beside thee.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And he drew him out, and cast those that were the cause of his destruction into the den: and they were devoured in a moment before his face.",
+      "highlights": []
+    }
+  ]
+}

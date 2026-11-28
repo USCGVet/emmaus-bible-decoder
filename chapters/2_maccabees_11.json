@@ -1,0 +1,247 @@
+{
+  "book": "2 Maccabees",
+  "chapter": 11,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 11",
+  "chapter_summary": "2 Maccabees 11 (38 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Not long after this, Lysias the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Hebrews 11:3; Hebrews 11:35; 2 Thessalonians 2:1; Revelation 11:19.",
+  "lxx_structural_note": "Theological abridgment of Jason of Cyrene's history. Directly illuminates Hebrews 11:35 ('tortured, not accepting deliverance, that they might obtain a better resurrection' — 2 Macc 7), creation ex nihilo (2 Macc 7:28 → Heb 11:3), and Jeremiah hiding the Ark/vessels until God's episynagōgē gathering (2 Macc 2:4–8 → 2 Thess 2:1).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Not long after this, Lysias the king's protector and cousin, who also managed the affairs, took sore displeasure for the things that were done.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And when he had gathered about fourscore thousand with all the horsemen, he came against the Jews, thinking to make the city an habitation of the Gentiles,",
+      "highlights": [
+        {
+          "phrase": "of the Gentiles",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "and to make a gain of the temple, as of the other chapels of the heathen, and to set the high priesthood to sale every year:",
+      "highlights": [
+        {
+          "phrase": "of the temple, as of the",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "not at all considering the power of God, but puffed up with his ten thousands of footmen, and his thousands of horsemen, and his fourscore elephants.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "So he came to Judea, and drew near to Bethsura, which was a strong town, but distant from Jerusalem about five furlongs, and he laid sore siege unto it.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Now when they that were with Maccabeus heard that he besieged the holds, they and all the people with lamentation and tears besought the Lord that he would send a good angel to deliver Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Then Maccabeus himself first of all took weapons, exhorting the other that they would jeopard themselves together with him to help their brethren: so they went forth together with a willing mind.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And as they were at Jerusalem, there appeared before them on horseback one in white clothing, shaking his armour of gold.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Then they praised the merciful God all together, and took heart, insomuch that they were ready not only to fight with men, but with most cruel beasts, and to pierce through walls of iron.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Thus they marched forward in their armour, having an helper from heaven: for the Lord was merciful unto them.",
+      "highlights": [
+        {
+          "phrase": "helper from heaven: for the Lord",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "And giving a charge upon their enemies like lions, they slew eleven thousand [footmen], and sixteen hundred horsemen, and put all the other to flight.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Many of them also being wounded escaped naked; and Lysias himself fled away shamefully, and so escaped.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Who, as he was a man of understanding, casting with himself what loss he had had, and considering that the Hebrews could not be overcome, because the Almighty God helped them, he sent unto them,",
+      "highlights": [
+        {
+          "phrase": "man of understanding, casting with himself",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "and persuaded them to agree to all reasonable [conditions], and [promised] that he would persuade the king that he must needs be a friend unto them.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Then Maccabeus consented to all that Lysias desired, being careful of the common good; and whatsoever Maccabeus wrote unto Lysias concerning the Jews, the king granted it.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "For there were letters written unto the Jews from Lysias to this effect: Lysias unto the people of the Jews [sendeth] greeting:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "John and Absalon, who were sent from you, delivered me the petition subscribed, and made request for the performance of the contents thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Therefore what things soever were meet to be reported to the king, I have declared them, and he hath granted as much as might be.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "If then ye will keep yourselves loyal to the state, hereafter also will I endeavour to be a means of your good.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "But of the particulars I have given order both to these, and the other that came from me, to commune with you.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Fare ye well. The hundred and eight and fortieth year, the four and twentieth day of [the month] Dioscorinthius.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Now the king's letter contained these words: King Antiochus unto his brother Lysias [sendeth] greeting:",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "since our father is translated unto the gods, our will is, that they that are in our realm live quietly, that every one may attend upon his own affairs.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "We understand also that the Jews would not consent to our father, for to be brought unto the customs of the Gentiles, but had rather keep their own manner of living: for the which cause they require of us, that we should suffer them to live after their own laws.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Wherefore our mind is, that this nation shall be in rest, and we have determined to restore them their temple, that they may live according to the customs of their forefathers.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Thou shalt do well therefore to send unto them, and grant them peace, that when they are certified of our mind, they may be of good comfort, and ever go cheerfully about their own affairs.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And the letter of the king unto the nation of the Jews was after this manner: King Antiochus [sendeth] greeting unto the council, and the rest of the Jews;",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "If ye fare well, we have our desire; we are also in good health.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Menelaus declared unto us, that your desire was to return home, and to follow your own business:",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "wherefore they that will depart shall have safe conduct till the thirtieth day of Xanthicus with security.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And the Jews shall use their own kind of meats and laws, as before: and none of them any manner of ways shall be molested for things ignorantly done.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "I have sent also Menelaus, that he may comfort you.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Fare ye well. In the hundred forty and eighth year, [and] the fifteenth [day] of [the month] Xanthicus.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "The Romans also sent unto them a letter containing these words: Quintus Memmius and Titus Manlius, ambassadors of the Romans, [send] greeting unto the people of the Jews.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Whatsoever Lysias the king's cousin hath granted, therewith we also are well pleased.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "But touching such things as he judged to be referred to the king, after ye have advised thereof, send one forthwith, that we may declare as it is convenient for you: for we are now going to Antioch.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Therefore send some with speed, that we may know what is your mind.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Farewell. This hundred and eight and fortieth year, the fifteenth day of [the month] Xanthicus.",
+      "highlights": []
+    }
+  ]
+}

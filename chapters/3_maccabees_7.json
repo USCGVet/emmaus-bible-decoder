@@ -1,0 +1,172 @@
+{
+  "book": "3 Maccabees",
+  "chapter": 7,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 7",
+  "chapter_summary": "3 Maccabees 7 (23 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy. Opening with “King Ptolemy Philopator to the commanders…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Acts 12:5–11; 2 Peter 2:9; Revelation 15:3.",
+  "lxx_structural_note": "Alexandrian Jewish narrative set under Ptolemy IV Philopator (~217 BC), chronicling God's miraculous deliverance of Egyptian Jews from persecution in the hippodrome—rich in Exodus-typology and liturgical prayer.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "King Ptolemy Philopator to the commanders throughout Egypt, and to all who are set over affairs, joy and strength.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "We, too, and our children are well; and God has directed our affairs as we wish.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Certain of our friends did of malice vehemently urge us to punish the Jews of our realm in a body, with the infliction of a monstrous punishment.",
+      "highlights": [
+        {
+          "phrase": "a monstrous punishment",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "They pretended that our affairs would never be in a good state till this took place. Such, they said, was the hatred borne by the Jews to all other people.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "They brought them fettered in grievous chains as slaves, nay, as traitors. Without enquiry or examination they endeavoured to annihilate them. They buckled themselves with a savage cruelty, worse than Scythian custom.",
+      "highlights": [
+        {
+          "phrase": "in grievous chains as slaves, nay",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "For this cause we severely threatened them; yet, with the clemency which we are wont to extend to all men, we at length permitted them to live. Finding that the God of heaven cast a shield of protection over the Jews so as to preserve them, and that he fought for them as a father always fights for his sons;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "and taking into consideration their constancy and fidelity towards us and towards our ancestors, we have, as we ought, acquitted them of every sort of charge.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And we have dismissed them to their several homes; bidding all men everywhere to do them no wrong, or unrighteously revile them about the past.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For know ye, that should we conceive any evil design against, or in any manner aggrieve them, we shall ever have as our opposite, not man, but the highest God, the ruler of all might. From Him there will be no escape, as the avenger of such deeds. Fare ye well.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "When they had received this letter, they were not forward to depart immediately. They petitioned the king to be allowed to inflict fitting punishment upon those of their race who had willingly transgressed the holy God, and the law of God.",
+      "highlights": [
+        {
+          "phrase": "and the law of God",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "They alleged that men who had for their bellies' sake transgressed the ordinances of God, would never be faithful to the interests of the king.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "The king admitted the truth of this reasoning, and commended them. Full power was given them, without warrant or special commission, to destroy those who had transgressed the law of God boldly in every part of the king's dominions.",
+      "highlights": [
+        {
+          "phrase": "admitted the truth of this reasoning",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Their priests, then, as it was meet, saluted him with good wishes, and all the people echoed with the Hallelujah. They then joyfully departed.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Then they punished and destroyed with ignominy every polluted Jew that fell in their way;",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "slaying thus, in that day, above three hundred men, and esteeming this destruction of the wicked a season of joy.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "They themselves having held fast their God unto death, and having enjoyed a full deliverance, departed from the city garlanded with sweet-flowered wreaths of every kind. Uttering exclamations of joy, with songs of praise, and melodious hymns they thanked the God of their fathers, the eternal Saviour of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Having arrived at Ptolemais, called from the specialty of that district Rose-bearing, where the fleet, in accordance with the general wish, waited for them seven days,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "they partook of a banquet of deliverance, for the king generously granted them severally the means of securing a return home.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "They were accordingly brought back in peace, while they gave utterance to becoming thanks; and they determined to keep these days during their sojourn as days of joyfulness.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "These they registered as sacred upon a pillar, when they had dedicated the place of their festivity to be one of prayer. They departed unharmed, free, abundant in joy, preserved by the king's command, by land, by sea, and by river, each to his own home.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "They had more weight than before among their enemies; and were honoured and feared, and no one in any way robbed them of their goods.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Every man received back his own, according to inventory; those who had obtained their goods, giving them up with the greatest terror. For the greatest God wrought with perfectness wonders for their salvation.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Blessed be the Redeemer of Israel unto everlasting. Amen.",
+      "highlights": []
+    }
+  ]
+}

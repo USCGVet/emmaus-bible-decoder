@@ -1,0 +1,80 @@
+{
+  "book": "2 Baruch",
+  "chapter": 32,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 32",
+  "chapter_summary": "2 Baruch 32 (9 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; cosmic order, creation patterns, and appointed times. Opening with “'But ye, if ye prepare your…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "'But ye, if ye prepare your hearts, so as to sow in them the fruits of the law, it will protect you in that time in which the Mighty One is to shake the whole creation.",
+      "highlights": [
+        {
+          "phrase": "the whole creation",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "[Because after a little time the building of Zion will be shaken in order that it may again be built.",
+      "highlights": [
+        {
+          "phrase": "building of Zion will be shaken",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "But that building will not remain, but will again after a time be rooted out, and will remain desolate until the time.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And afterwards it must be renewed in glory, and perfected for evermore.]",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Therefore we should not be distressed so much over the evil which has now come as over that which is still to be.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For there will be a greater trial than these two tribulations when the Mighty One will renew His creation.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And now do not draw near to me for a few days, nor seek me till I come to you.\"",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And it came to pass when I had spoken to them all these words, that I, Baruch, went my way, and when the people saw me setting out, they lifted up their voice and lamented and said:",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "\"Whither departest thou from us, Baruch, and forsakest us as a father who forsakes his orphan children, and departs from them?",
+      "highlights": []
+    }
+  ]
+}

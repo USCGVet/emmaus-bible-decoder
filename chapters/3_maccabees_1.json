@@ -1,0 +1,180 @@
+{
+  "book": "3 Maccabees",
+  "chapter": 1,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 1",
+  "chapter_summary": "3 Maccabees 1 (29 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; resisting idolatry and faithful endurance under trial. Opening with “Now Philopater, on learning from those…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Acts 12:5–11; 2 Peter 2:9; Revelation 15:3.",
+  "lxx_structural_note": "Alexandrian Jewish narrative set under Ptolemy IV Philopator (~217 BC), chronicling God's miraculous deliverance of Egyptian Jews from persecution in the hippodrome—rich in Exodus-typology and liturgical prayer.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now Philopater, on learning from those who came back that Antiochus had made himself master of the places which belonged to himself, sent orders to all his footmen and horsemen, took with him his sister Arsinoe, and marched out as far as the parts of Raphia, where Antiochus and his forces encamped.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And one Theodotus, intending to carry out his design, took with him the bravest of the armed men who had been before committed to his trust by Ptolemy, and got through at night to the tent of Ptolemy, to kill him on his own responsibility, and so to end the war.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "But Dositheus, called the son of Drimulus, by birth a Jew, afterward a renegade from the laws and observances of his country, conveyed Ptolemy away, and made an obscure person lie down in his stead in the tent. It befel this man to receive the fate which was meant for the other.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "A fierce battle then took place; and the men of Antiochus prevailing, Arsinoe continually went up and down the ranks, and with dishevelled hair, with tears and entreaties, begged the soldiers to fight manfully for themselves, their children, and wives; and promised that if they proved conquerors, she would give them two minæ of gold apiece.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "It thus fell out that their enemies were defeated in hand-to-hand encounter, and that many of them were taken prisoners.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Having vanquished this attempt, the king then decided to proceed to the neighbouring cities, and encourage them.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "By doing this, and by making donations to their temples, he inspired his subjects with confidence.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The Jews also sent some of their council and of their elders to him. The greetings, guest-gifts, and congratulations on the past, bestowed by them, filled him with the greater eagerness to visit their city.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Having arrived at Jerusalem, sacrificed, and offered thank-offerings to the Greatest God, and done whatever else was suitable to the sanctity of the place, and entered the inner court,",
+      "highlights": [
+        {
+          "phrase": "arrived at Jerusalem, sacrificed, and offered",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "he was so struck with the exact magnificence of the place, and so wondered at the orderly arrangements of the temple, that he conceived the purpose of entering the sanctuary itself.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And when they told him that this was not permissible, none of the nation, no, nor even the priests in general, but only the supreme high priest of all, and he only once in a year, being allowed to go in, he would by no means give way.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Then they read the law to him; but he persisted in obtruding himself, exclaiming, that he ought to be allowed: and saying, Be it that they were deprived of this honour, I ought not to be.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And he put the question, Why, when he entered all temples, none of the priests who were present forbad him?",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "He was thoughtlessly answered by some one, That he did wrong to boast of this.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Well; since I have done this, said he, be the cause what it may, shall I not enter with or without your consent?",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And when the priests fell down in their sacred vestments imploring the Greatest God to come and help in time of need, and to avert the violence of the fierce aggressor, and when they filled the temple with lamentations and tears,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "then those who had been left behind in the city were scared, and rushed forth, uncertain of the event.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Virgins, who had been shut up within their chambers, came out with their mothers, scattering dust and ashes on their heads, and filling the streets with outcries.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Women, but recently separated off, left their bridal chambers, left the reserve that befitted them, and ran about the city in a disorderly manner.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Newborn babes were deserted by the mothers or nurses who waited upon them; some here, some there, in houses, or in fields; these now, with an ardour which could not be checked, swarmed into the Most High temple.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Various were the prayers offered up by those who assembled in this place, on account of the unholy attempt of the king.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Along with these there were some of the citizens who took courage, and would not submit to his obstinacy, and his intention of carrying out his purpose.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Calling out to arms, and to die bravely in defence of the law of their fathers, they created a great uproar in the place, and were with difficulty brought back by the aged and the elders to the station of prayer which they had occupied before.",
+      "highlights": [
+        {
+          "phrase": "station of prayer which they had",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "During this time the multitude kept on praying.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "The elders who surrounded the king strove in many ways to divert his haughty mind from the design which he had formed.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "He, in his hardened mood, insensible to all persuasion, was going onwards, with the view of carrying out this design.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Yet even his own officers, when they saw this, joined the Jews in an appeal to Him who has all power, to aid in the present crisis, and not wink at such overweening lawlessness.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Such was the frequency and the vehemence of the cry of the assembled crowd, that an indescribable noise ensued.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Not the men only, the very walls and floor seemed to sound forth; all things preferring dissolution rather than to see the place defiled.",
+      "highlights": []
+    }
+  ]
+}

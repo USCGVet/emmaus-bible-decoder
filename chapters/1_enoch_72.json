@@ -1,0 +1,231 @@
+{
+  "book": "1 Enoch",
+  "chapter": 72,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 72",
+  "chapter_summary": "1 Enoch 72 (37 verses) traces Watchers, cosmic rebellion, and angelic mediation; final courtroom judgment, Kingdom vindication, and the nations; cosmic order, creation patterns, and appointed times. Opening with “The book of the courses of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The book of the courses of the luminaries of the heaven, the relations of each, according to their classes, their dominion and their seasons, according to their names and places of origin, and according to their months, which Uriel, the holy angel, who was with me, who is their guide, showed me; and he showed me all their laws exactly as they are, and how it is with regard to all the years of the world and unto eternity, till the new creation is accomplished which dureth till eternity.",
+      "highlights": [
+        {
+          "phrase": "months, which Uriel, the holy angel",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And this is the first law of the luminaries: the luminary the Sun has its rising in the eastern portals of the heaven, and its setting in the western portals of the heaven.",
+      "highlights": [
+        {
+          "phrase": "of the heaven, and its setting",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And I saw six portals in which the sun rises, and six portals in which the sun sets: and the moon rises and sets in these portals, and the leaders of the stars and those whom they lead: six in the east and six in the west, and all following each other in accurately corresponding order: also many windows to the right and left of these portals.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And first there goes forth the great luminary, named the Sun, and his circumference is like the circumference of the heaven, and he is quite filled with illuminating and heating fire.",
+      "highlights": [
+        {
+          "phrase": "and heating fire",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "The chariot on which he ascends, the wind drives, and the sun goes down from the heaven and returns through the north in order to reach the east, and is so guided that he comes to the appropriate (lit. 'that') portal and shines in the face of the heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "In this way he rises in the first month in the great portal, which is the fourth those six portals in the east.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And in that fourth portal from which the sun rises in the first month are twelve window-openings, from which proceed a flame when they are opened in their season.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "When the sun rises in the heaven, he comes forth through that fourth portal thirty mornings in succession, and sets accurately in the fourth portal in the west of the heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And during this period the day becomes daily longer and the night nightly shorter to the thirtieth morning.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "On that day the day is longer than the night by a ninth part, and the day amounts exactly to ten parts and the night to eight parts.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the sun rises from that fourth portal, and sets in the fourth and returns to the fifth portal of the east thirty mornings, and rises from it and sets in the fifth portal.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And then the day becomes longer by two parts and amounts to eleven parts, and the night becomes shorter and amounts to seven parts.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And it returns to the east and enters into the sixth portal, and rises and sets in the sixth portal one and thirty mornings on account of its sign.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "On that day the day becomes longer than the night, and the day becomes double the night, and the day becomes twelve parts, and the night is shortened and becomes six parts.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And the sun mounts up to make the day shorter and the night longer, and the sun returns to the east and enters into the sixth portal, and rises from it and sets thirty mornings.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And when thirty mornings are accomplished, the day decreases by exactly one part, and becomes eleven parts, and the night seven.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the sun goes forth from that sixth portal in the west, and goes to the east and rises in the fifth portal for thirty mornings, and sets in the west again in the fifth western portal.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "On that day the day decreases by two parts, and amounts to ten parts and the night to eight parts.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And the sun goes forth from that fifth portal and sets in the fifth portal of the west, and rises in the fourth portal for one and thirty mornings on account of its sign, and sets in the west.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "On that day the day is equalized with the night, and becomes of equal length, and the night amounts to nine parts and the day to nine parts.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And the sun rises from that portal and sets in the west, and returns to the east and rises thirty mornings in the third portal and sets in the west in the third portal.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And on that day the night becomes longer than the day, and night becomes longer than night, and day shorter than day till the thirtieth morning, and the night amounts exactly to ten parts and the day to eight parts.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And the sun rises from that third portal and sets in the third portal in the west and returns to the east, and for thirty mornings rises in the second portal in the east, and in like manner sets in the second portal in the west of the heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And on that day the night amounts to eleven parts and the day to seven parts.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And the sun rises on that day from that second portal and sets in the west in the second portal, and returns to the east into the first portal for one and thirty mornings, and sets in the first portal in the west of the heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And on that day the night becomes longer and amounts to the double of the day: and the night amounts exactly to twelve parts and the day to six.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "And the sun has (therewith) traversed the divisions of his orbit and turns again on those divisions of his orbit, and enters that portal thirty mornings and sets also in the west opposite to it.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And on that night has the night decreased in length by a ninth part, and the night has become eleven parts and the day seven parts.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And the sun has returned and entered into the second portal in the east, and returns on those his divisions of his orbit for thirty mornings, rising and setting.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "And on that day the night decreases in length, and the night amounts to ten parts and the day to eight.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And on that day the sun rises from that portal, and sets in the west, and returns to the east, and rises in the third portal for one and thirty mornings, and sets in the west of the heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "On that day the night decreases and amounts to nine parts, and the day to nine parts, and the night is equal to the day and the year is exactly as to its days three hundred and sixty-four.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And the length of the day and of the night, and the shortness of the day and of the night arise--through the course of the sun these distinctions are made (lit. 'they are separated').",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "So it comes that its course becomes daily longer, and its course nightly shorter.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And this is the law and the course of the sun, and his return as often as he returns sixty times and rises, i.e. the great luminary which is named the Sun, for ever and ever.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "And that which (thus) rises is the great luminary, and is so named according to its appearance, according as the Lord commanded.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "As he rises, so he sets and decreases not, and rests not, but runs day and night, and his light is sevenfold brighter than that of the moon; but as regards size they are both equal.",
+      "highlights": []
+    }
+  ]
+}

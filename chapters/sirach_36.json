@@ -1,0 +1,212 @@
+{
+  "book": "Sirach",
+  "chapter": 36,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 36",
+  "chapter_summary": "Sirach 36 (31 verses) traces personified Wisdom, divine Word, and revelation; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “There shall no evil happen unto…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "There shall no evil happen unto him that feareth the Lord; but in temptation even again he will deliver him.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "A wise man hateth not the law; but he that is an hypocrite therein is as a ship in a storm.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "A man of understanding trusteth in the law; and the law is faithful unto him, as an oracle.",
+      "highlights": [
+        {
+          "phrase": "man of understanding trusteth in the",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Prepare what to say, and so thou shalt be heard: and bind up instruction, and then make answer.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "The heart of the foolish is like a cartwheel; and his thoughts are like a rolling axle-tree.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "A stallion horse is as a mocking friend, he neigheth under every one that sitteth upon him.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Why doth one day excel another, when as all the light of every day in the year is of the sun?",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "By the knowledge of the Lord they were distinguished: and he altered seasons and feasts.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Some of them hath he made high days, and hallowed [them], and some of them hath he made ordinary days.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And all men are from the ground, and Adam was created of earth.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "In much knowledge the Lord hath divided them, and made their ways diverse.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Some of them hath he blessed and exalted, and some of them hath he sanctified, and set near himself: but some of them hath he cursed and brought low, and turned out of their places.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "As the clay is in the potter's hand, to fashion it at his pleasure: so man is in the hand of him that made him, to render to them as liketh him best.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Good is set against evil, and life against death: so is the godly against the sinner, and the sinner against the godly.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "So look upon all the works of the most High; and there are two and two, one against another.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Though I was the last to wake up, yet I received their inheritance as from the beginning.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "O Lord have mercy upon the people that is called by thy name, and upon Israel, whom thou hast named thy firstborn.",
+      "highlights": [
+        {
+          "phrase": "Lord have mercy upon the people",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "O be merciful unto Jerusalem, thy holy city, the place of thy rest.",
+      "highlights": [
+        {
+          "phrase": "merciful unto Jerusalem, thy holy city",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Fill Sion with thine unspeakable oracles, and thy people with thy glory.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Give testimony unto those that thou hast possessed from the beginning, and raise up prophets that have been in thy name.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Reward them that wait for thee, and let thy prophets be found faithful.",
+      "highlights": [
+        {
+          "phrase": "be found faithful",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "text": "O Lord, hear the prayer of thy servants, according to the blessing of Aaron over thy people, that all they which dwell upon the earth may know that thou art the Lord, the eternal God.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "The belly devoureth all meats, yet is one meat better than another.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "As the palate tasteth divers kinds of venison: so doth an heart of understanding false speeches.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "A froward heart causeth heaviness: but a man of experience will recompense him.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "A woman will receive every man, yet is one daughter better than another.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "The beauty of a woman cheereth the countenance, and a man loveth nothing better.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "If there be kindness, meekness, and comfort, in her tongue, then is not her husband like other men.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "He that getteth a wife beginneth a possession, a help like unto himself, and a pillar of rest.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Where no hedge is, there the possession is spoiled: and he that hath no wife will wander up and down mourning.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Who will trust a thief well appointed, that skippeth from city to city? so [who will believe] a man that hath no house, and lodgeth wheresoever the night taketh him?",
+      "highlights": []
+    }
+  ]
+}

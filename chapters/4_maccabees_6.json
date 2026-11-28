@@ -1,0 +1,232 @@
+{
+  "book": "4 Maccabees",
+  "chapter": 6,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · WISDOM",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 6",
+  "chapter_summary": "4 Maccabees 6 (35 verses) traces personified Wisdom, divine Word, and revelation; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “When Eleazar had in this manner…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 3:25; Hebrews 11:35; Hebrews 12:1–4; 1 Corinthians 9:24–27.",
+  "lxx_structural_note": "Hellenistic Jewish philosophical discourse on devout reason mastering the passions, climaxing in the martyrdom of Eleazar and the seven brothers. Uses the rare Greek propitiation term hilastērion for voluntary atoning blood (4 Macc 17:22 → Rom 3:25).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "When Eleazar had in this manner answered the exhortations of the tyrant, the spearbearers came up, and rudely haled Eleazar to the instruments of torture.",
+      "highlights": [
+        {
+          "phrase": "instruments of torture",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And first, they stripped the old man, adorned as he was with the comeliness of piety.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Then tying back his arms and hands, they disdainfully used him with stripes;",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "a herald opposite crying out, Obey the commands of the king.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "But Eleazar, the high-minded and truly noble, as one tortured in a dream, regarded it not at all.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But raising his eyes on high to heaven, the old man's flesh was stripped off by the scourges, and his blood streamed down, and his sides were pierced through.",
+      "highlights": [
+        {
+          "phrase": "high to heaven, the old man's",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And falling upon the ground, from his body having no power to support the pains, he yet kept his reasoning upright and unbending.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Then one of the harsh spearbearers leaped upon his belly as he was falling, to force him upright.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "But he endured the pains, and despised the cruelty, and persevered through the indignities;",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "and like a noble athlete, the old man, when struck, vanquished his torturers.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "His countenance sweating, and he panting for breath, he was admired by the very torturers for his courage.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Wherefore, partly in pity for his old age,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "partly from the sympathy of acquaintance, and partly in admiration of his endurance, some of the attendants of the king said,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Why do you unreasonably destroy yourself, O Eleazar, with these miseries?",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "We will bring you some meat cooked by yourself, and do you save yourself by pretending that you have eaten swine's flesh.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Eleazar, as though the advice more painfully tortured him, cried out,",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Let not us who are children of Abraham be so evil advised as by giving way to make use of an unbecoming pretence;",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "for it were irrational, if having lived up to old age in all truth, and having scrupulously guarded our character for it, we should now turn back,",
+      "highlights": [
+        {
+          "phrase": "in all truth, and having scrupulously",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "and ourselves should become a pattern of impiety to the young, as being an example of pollution eating.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "It would be disgraceful if we should live on some short time, and that scorned by all men for cowardice,",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "and be condemned by the tyrant for unmanliness, by not contending to the death for our divine law.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Wherefore do you, O children of Abraham, die nobly for your religion.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Ye spearbearers of the tyrant, why do ye linger?",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Beholding him so high-minded against misery, and not changing at their pity, they led him to the fire:",
+      "highlights": [
+        {
+          "phrase": "to the fire",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "then with their wickedly-contrived instruments they burnt him on the fire, and poured stinking fluids down into his nostrils.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And he being at length burnt down to the bones, and about to expire, raised his eyes God-ward, and said,",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Thou knowest, O God, that when I might have been saved, I am slain for the sake of the law by tortures of fire.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Be merciful to thy people, and be satisfied with the punishment of me on their account.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Let my blood be a purification for them, and take my life in recompense for theirs.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Thus speaking, the holy man departed, noble in his torments, and even to the agonies of death resisted in his reasoning for the sake of the law.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Confessedly, therefore, religious reasoning is master of the passions.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "For had the passions been superior to reasoning, I would have given them the witness of this mastery.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "But now, since reasoning conquered the passions, we befittingly award it the authority of first place.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And it is but fair that we should allow, that the power belongs to reasoning, since it masters external miseries.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Ridiculous would it be were it not so; and I prove that reasoning has not only mastered pains, but that it is also superior to the pleasures, and withstands them.",
+      "highlights": []
+    }
+  ]
+}

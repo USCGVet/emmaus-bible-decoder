@@ -1,0 +1,152 @@
+{
+  "book": "Wisdom of Solomon",
+  "chapter": 15,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 15",
+  "chapter_summary": "Wisdom of Solomon 15 (19 verses) traces bodily resurrection and immortality of the righteous; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “But thou, our God, art gracious…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 1:19–32; Hebrews 1:3; Ephesians 6:13–17; Matthew 27:43.",
+  "lxx_structural_note": "Composed in Alexandrian Jewish Greek (~1st c. BC). One of the richest linguistic mirrors of the New Testament: Paul's Romans 1 idolatry indictment (Wis 13–14), Ephesians 6 armor of God (Wis 5:17–20), Hebrews 1:3 apaugasma ('radiance of glory', Wis 7:26), and Matthew 27:43 ('he trusted in God', Wis 2:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "But thou, our God, art gracious and true, long-suffering, and in mercy ordering all things.",
+      "highlights": [
+        {
+          "phrase": "and in mercy ordering all things",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "For if we sin, we are thine, knowing thy power: but we will not sin, knowing that we are counted thine.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For to know thee is perfect righteousness: yea, to know thy power is the root of immortality.",
+      "highlights": [
+        {
+          "phrase": "root of immortality",
+          "type": "typology_clock",
+          "preview": "Second Temple resurrection & incorruption vocabulary mirroring 1 Cor 15 and Hebrews 11:35.",
+          "hebrew": "תְּחִיַּת הַמֵּתִים / חַיֵּי עוֹלָם (techiyat ha-metim / chayyei olam — “resurrection of the dead / eternal life”)",
+          "lxx_greek": "ἀνάστασις / ἀφθαρσία / ἀθανασία (anastasis / aphtharsia / athanasia — “resurrection / incorruption / immortality”)",
+          "nt_key": "Hebrews 11:35; 1 Corinthians 15:42–54; John 5:28–29; Daniel 12:2",
+          "note": "Between Daniel 12:2 and the New Testament, Jewish resurrection hope sharpened around Greek ἀνάστασις (anastasis) and ἀφθαρσία (incorruption)—laying the exact vocabulary Paul deploys in 1 Corinthians 15:42–54 and Hebrews 11:35’s “better resurrection.”",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "For neither did the mischievous invention of men deceive us, nor an image spotted with divers colours, the painter's fruitless labour;",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "the sight whereof enticeth fools to lust after it, and so they desire the form of a dead image, that hath no breath.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Both they that make them, they that desire them, and they that worship them, are lovers of evil things, and are worthy to have such things to trust upon.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "For the potter, tempering soft earth, fashioneth every vessel with much labour for our service: yea, of the same clay he maketh both the vessels that serve for clean uses, and likewise also all such as serve to the contrary: but what is the use of either sort, the potter himself is the judge.",
+      "highlights": [
+        {
+          "phrase": "both the vessels that serve for",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And employing his labours lewdly, he maketh a vain god of the same clay, even he which a little before was made of earth himself, and within a little while after returneth to the same, out of the which he was taken, when his life which was lent him shall be demanded.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Notwithstanding his care is, not that he shall have much labour, nor that his life is short: but striveth to excel goldsmiths and silversmiths, and endeavoureth to do like the workers in brass, and counteth it his glory to make counterfeit things.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "His heart is ashes, his hope is more vile than earth, and his life of less value than clay:",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "forasmuch as he knew not his Maker, and him that inspired into him an active soul, and breathed in a living spirit.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "But they counted our life a pastime, and our time here a market for gain: for, say they, we must be getting every way, though it be by evil means.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "For this man, that of earthly matter maketh brittle vessels and graven images, knoweth himself to offend above all others.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And all the enemies of thy people, that hold them in subjection, are most foolish, and are more miserable than very babes.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For they counted all the idols of the heathen to be gods: which neither have the use of eyes to see, nor noses to draw breath, nor ears to hear, nor fingers of hands to handle; and as for their feet, they are slow to go.",
+      "highlights": [
+        {
+          "phrase": "of the heathen to be gods",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "For man made them, and he that borrowed his own spirit fashioned them: but no man can make a god like unto himself.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For being mortal, he worketh a dead thing with wicked hands: for he himself is better than the things which he worshippeth: whereas [he] lived once, but they never.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Yea, they worshipped those beasts also that are most hateful: for being compared together, some are worse than others.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Neither are they beautiful, so much as to be desired in respect of beasts: but they went without the praise of God and his blessing.",
+      "highlights": []
+    }
+  ]
+}

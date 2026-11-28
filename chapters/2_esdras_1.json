@@ -1,0 +1,257 @@
+{
+  "book": "2 Esdras",
+  "chapter": 1,
+  "testament": "ST",
+  "st_category": "APOCRYPHA · 4 EZRA",
+  "translation": "World English Bible (Public Domain · 4 Ezra)",
+  "manifest_badge": "4 Ezra 1",
+  "chapter_summary": "2 Esdras 1 (40 verses) traces Watchers, cosmic rebellion, and angelic mediation; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “The second book of the prophet…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Revelation 6:10–11; Romans 5:12–19; Romans 8:19–22; Revelation 19:11–16.",
+  "lxx_structural_note": "Also known as 4 Ezra (core chs. 3–14 written ~AD 90–100 after Jerusalem's destruction, framed by chs. 1–2 and 15–16). Parallel contemporary to Revelation & Paul: souls crying 'How long?' (4:35 → Rev 6:10), creation groaning (6:55 → Rom 8:22), and the Man rising on clouds with fire from His mouth (13:3–10 → Rev 19:15).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The second book of the prophet Esdras, the son of Saraias, the son of Azaraias, the son of Helkias, the son of Salemas, the son of Sadoc, the son of Ahitob,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "the son of Achias, the son of Phinees, the son of Heli, the son of Amarias, the son of Aziei, the son of Marimoth, the son of Arna, the son of Ozias, the son of Borith, the son of Abissei, the son of Phinees, the son of Eleazar,",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "the son of Aaron, of the tribe of Levi, who was captive in the land of the Medes, in the reign of Artaxerxes king of the Persians.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "The Lord’s word came to me, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "“Go your way and show my people their sinful deeds, and their children their wickedness which they have done against me, that they may tell their children’s children,",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "because the sins of their fathers have increased in them, for they have forgotten me, and have offered sacrifices to foreign gods.",
+      "highlights": [
+        {
+          "phrase": "have offered sacrifices to foreign gods",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Didn’t I bring them out of the land of Egypt, out of the house of bondage? But they have provoked me to wrath and have despised my counsels.",
+      "highlights": [
+        {
+          "phrase": "me to wrath and have despised",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "So pull out the hair of your head and cast all evils upon them, for they have not been obedient to my law, but they are a rebellious people.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "How long shall I endure them, to whom I have done so much good?",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "I have overthrown many kings for their sakes. I have struck down Pharaoh with his servants and all his army.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "I have destroyed all the nations before them. In the east, I have scattered the people of two provinces, even of Tyre and Sidon, and have slain all their adversaries.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Speak therefore to them, saying:",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "“The Lord says, truly I brought you through the sea, and where there was no path I made highways for you. I gave you Moses for a leader and Aaron for a priest.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "I gave you light in a pillar of fire. I have done great wonders among you, yet you have forgotten me, says the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "“The Lord Almighty says: The quails were for a token to you. I gave you a camp for your protection, but you complained there.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "You didn’t celebrate in my name for the destruction of your enemies, but even to this day you still complain.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Where are the benefits that I have given you? When you were hungry and thirsty in the wilderness, didn’t you cry to me,",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "saying, ‘Why have you brought us into this wilderness to kill us? It would have been better for us to have served the Egyptians than to die in this wilderness.’",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "I had pity on your mourning and gave you manna for food. You ate angels’ bread.",
+      "highlights": [
+        {
+          "phrase": "You ate angels’ bread",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "When you were thirsty, didn’t I split the rock, and water flowed out in abundance? Because of the heat, I covered you with the leaves of the trees.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "I divided fruitful lands among you. I drove out the Canaanites, the Pherezites, and the Philistines before you. What more shall I do for you?” says the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "The Lord Almighty says, “When you were in the wilderness, at the bitter stream, being thirsty and blaspheming my name,",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "I gave you not fire for your blasphemies, but threw a tree in the water, and made the river sweet.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "What shall I do to you, O Jacob? You, Judah, would not obey me. I will turn myself to other nations, and I will give my name to them, that they may keep my statutes.",
+      "highlights": [
+        {
+          "phrase": "keep my statutes",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "text": "Since you have forsaken me, I also will forsake you. When you ask me to be merciful to you, I will have no mercy upon you.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Whenever you call upon me, I will not hear you, for you have defiled your hands with blood, and your feet are swift to commit murder.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "It is not as though you have forsaken me, but your own selves,” says the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "The Lord Almighty says, “Haven’t I asked you as a father his sons, as a mother her daughters, and a nurse her young babies,",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "that you would be my people, and I would be your God, that you would be my children, and I would be your father?",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "I gathered you together, as a hen gathers her chicks under her wings. But now, what should I do to you? I will cast you out from my presence.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "When you offer burnt sacrifices to me, I will turn my face from you, for I have rejected your solemn feast days, your new moons, and your circumcisions of the flesh.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "I sent to you my servants the prophets, whom you have taken and slain, and torn their bodies in pieces, whose blood I will require from you,” says the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "The Lord Almighty says, “Your house is desolate. I will cast you out as the wind blows stubble.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Your children won’t be fruitful, for they have neglected my commandment to you, and done that which is evil before me.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "I will give your houses to a people that will come, which not having heard of me yet believe me. Those to whom I have shown no signs will do what I have commanded.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "They have seen no prophets, yet they will remember their former condition.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "I call to witness the gratitude of the people who will come, whose little ones rejoice with gladness. Although they see me not with bodily eyes, yet in spirit they will believe what I say.”",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And now, father, behold with glory, and see the people that come from the east:",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "to whom I will give for leaders, Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas,",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "Nahum, and Abacuc, Sophonias, Aggaeus, Zachary, and Malachy, who is also called the Lord’s messenger.",
+      "highlights": []
+    }
+  ]
+}

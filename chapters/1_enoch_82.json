@@ -1,0 +1,157 @@
+{
+  "book": "1 Enoch",
+  "chapter": 82,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · ENOCHIC",
+  "translation": "R. H. Charles (1912/1917 · Public Domain)",
+  "manifest_badge": "1 En 82",
+  "chapter_summary": "1 Enoch 82 (20 verses) traces Watchers, cosmic rebellion, and angelic mediation; personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy. Opening with “And now, my son Methuselah, all…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:14–15; Jude 1:6; 2 Peter 2:4; 1 Peter 3:19–20; Matthew 25:31.",
+  "lxx_structural_note": "Composite Second Temple work (Watchers 1–36, Parables 37–71, Luminaries 72–82, Dream Visions 83–90, Epistle & Weeks 91–108), attested in 11 Aramaic scrolls at Qumran (4Q201–212). Quoted directly in Jude 14–15 (1 En 1:9) and echoed in 2 Peter 2:4, 1 Peter 3:19–20, Matthew 19:28 / 25:31, and Revelation.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And now, my son Methuselah, all these things I am recounting to thee and writing down for thee, and I have revealed to thee everything, and given thee books concerning all these: so preserve, my son Methuselah, the books from thy father's hand, and (see) that thou deliver them to the generations of the world.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "I have given Wisdom to thee and to thy children, And thy children that shall be to thee, That they may give it to their children for generations, This wisdom (namely) that passeth their thought.",
+      "highlights": [
+        {
+          "phrase": "have given Wisdom to thee and",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And those who understand it shall not sleep, But shall listen with the ear that they may learn this wisdom, And it shall please those that eat thereof better than good food.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Blessed are all the righteous, blessed are all those who walk in the way of righteousness and sin not as the sinners, in the reckoning of all their days in which the sun traverses the heaven, entering into and departing from the portals for thirty days with the heads of thousands of the order of the stars, together with the four which are intercalated which divide the four portions of the year, which lead them and enter with them four days.",
+      "highlights": [
+        {
+          "phrase": "way of righteousness and sin not",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Owing to them men shall be at fault and not reckon them in the whole reckoning of the year: yea, men shall be at fault, and not recognize them accurately.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "For they belong to the reckoning of the year and are truly recorded (thereon) for ever, one in the first portal and one in the third, and one in the fourth and one in the sixth, and the year is completed in three hundred and sixty-four days.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And the account thereof is accurate and the recorded reckoning thereof exact; for the luminaries, and months and festivals, and years and days, has Uriel shown and revealed to me, to whom the Lord of the whole creation of the world hath subjected the host of heaven.",
+      "highlights": [
+        {
+          "phrase": "days, has Uriel shown and revealed",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And he has power over night and day in the heaven to cause the light to give light to men--sun, moon, and stars, and all the powers of the heaven which revolve in their circular chariots.",
+      "highlights": [
+        {
+          "phrase": "in the heaven to cause the",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "And these are the orders of the stars, which set in their places, and in their seasons and festivals and months.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And these are the names of those who lead them, who watch that they enter at their times, in their orders, in their seasons, in their months, in their periods of dominion, and in their positions.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Their four leaders who divide the four parts of the year enter first; and after them the twelve leaders of the orders who divide the months; and for the three hundred and sixty (days) there are heads over thousands who divide the days; and for the four intercalary days there are the leaders which sunder the four parts of the year.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And these heads over thousands are intercalated between leader and leader, each behind a station, but their leaders make the division.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And these are the names of the leaders who divide the four parts of the year which are ordained: Mîlkî'êl, Hel'emmêlêk, and Mêl'êjal, and Nârêl.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the names of those who lead them: Adnâr'êl, and Îjâsûsa'êl, and 'Elômê'êl--these three follow the leaders of the orders, and there is one that follows the three leaders of the orders which follow those leaders of stations that divide the four parts of the year.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "In the beginning of the year Melkejâl rises first and rules, who is named Tam'âinî and sun, and all the days of his dominion whilst he bears rule are ninety-one days.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And these are the signs of the days which are to be seen on earth in the days of his dominion: sweat, and heat, and calms; and all the trees bear fruit, and leaves are produced on all the trees, and the harvest of wheat, and the rose-flowers, and all the flowers which come forth in the field, but the trees of the winter season become withered.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And these are the names of the leaders which are under them: Berka'êl, Zêlebs'êl, and another who is added a head of a thousand, called Hîlûjâsĕph: and the days of the dominion of this (leader) are at an end.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "The next leader after him is Hêl'emmêlêk, whom one names the shining sun, and all the days of his light are ninety-one days.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And these are the signs of (his) days on the earth: glowing heat and dryness, and the trees ripen their fruits and produce all their fruits ripe and ready, and the sheep pair and become pregnant, and all the fruits of the earth are gathered in, and everything that is in the fields, and the winepress: these things take place in the days of his dominion.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "These are the names, and the orders, and the leaders of those heads of thousands: Gîdâ'îjal, Kê'êl, and Hê'êl, and the name of the head of a thousand which is added to them, Asfâ'êl': and the days of his dominion are at an end.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "book": "Wisdom of Solomon",
+  "chapter": 2,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 2",
+  "chapter_summary": "The wicked plot to torture and execute the Righteous One who calls God 'Father' and claims to be 'the Son of God'—supplying the exact courtroom mockery echoed at Calvary in **Matthew 27:43**, alongside the classic Second Temple link between the devil's envy and death entering the world (**v. 24 → Rom 5:12**).",
+  "lxx_structural_note": "Wisdom 2:12–20 is one of the most startling pre-Christian Second Temple mirrors of the Passion narrative. Written in Alexandrian Greek (~1st c. BC), its exact wording ('if the just man be the son of God, he will help him, and deliver him') reappears verbatim in the chief priests' mockery beneath the Cross (Matt 27:43).",
+  "anchors": [
+    "hebrews_9_trigger"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "For [the ungodly] said, reasoning with themselves, [but] not aright, Our life is short and tedious, and in the death of a man there is no remedy: neither was there any man known to have returned from the grave.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "For we are born at all adventure: and we shall be hereafter as though we had never been: for the breath in our nostrils is as smoke, and a little spark in the moving of our heart:",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "which being extinguished, our body shall be turned to ashes, and our spirit shall vanish as the soft air,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "and our name shall be forgotten in time, and no man shall have our works in remembrance, and our life shall pass away as the trace of a cloud, and shall be dispersed as a mist, that is driven away with the beams of the sun, and overcome with the heat thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "For our time is a very shadow that passeth away; and after our end there is no returning: for it is fast sealed, so that no man cometh again.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Come on therefore, let us enjoy the good things that are present: and let us speedily use the creatures like as in youth.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Let us fill ourselves with costly wine and ointments: and let no flower of the spring pass by us.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Let us crown ourselves with rosebuds, before they be withered:",
+      "highlights": [
+        {
+          "phrase": "Let us crown ourselves with rosebuds",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "let none of us go without his part of our voluptuousness: let us leave tokens of our joyfulness in every place: for this is our portion, and our lot is this.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Let us oppress the poor righteous man, let us not spare the widow, nor reverence the ancient grey hairs of the aged.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Let our strength be the law of justice: for that which is feeble is found to be nothing worth.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Therefore let us lie in wait for the righteous; because he is not for our turn, and he is clean contrary to our doings: he upbraideth us with our offending the law, and objecteth to our infamy the transgressings of our education.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "He professeth to have the knowledge of God: and he calleth himself the child of the Lord.",
+      "highlights": [
+        {
+          "phrase": "calleth himself the child of the Lord",
+          "type": "lxx_bridge",
+          "preview": "παῖδα κυρίου → 'Servant/Child of the Lord' linking Isaiah 53's Servant directly to Jesus' filial claim.",
+          "hebrew": "עֶבֶד יְהוָה (eved YHWH — “Servant of the LORD”)",
+          "lxx_greek": "παῖδα κυρίου (paida kyriou — “child / servant of the Lord”)",
+          "nt_key": "Acts 3:13; Acts 4:27; Matthew 27:43; John 5:18",
+          "note": "Greek παῖς (pais) carries the double resonance of 'child' and 'servant'—the exact LXX word used for Isaiah's Suffering Servant (Isa 52:13) and lifted by Peter in Acts 3:13 ('His servant/child Jesus').",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "He was made to reprove our thoughts.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "He is grievous unto us even to behold: for his life is not like other men's, his ways are of another fashion.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "We are esteemed of him as counterfeits: he abstaineth from our ways as from filthiness: he pronounceth the end of the just to be blessed, and maketh his boast that God is his father.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Let us see if his words be true: and let us prove what shall happen in the end of him.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For if the just man be the son of God, he will help him, and deliver him from the hand of his enemies.",
+      "highlights": [
+        {
+          "phrase": "if the just man be the son of God, he will help him, and deliver him",
+          "type": "second_temple",
+          "preview": "Direct Greek parallel to the chief priests' mockery at the Cross in Matthew 27:43!",
+          "hebrew": "צַדִּיק בֶּן־אֱלֹהִים (tzaddiq ben-Elohim — “righteous one, son of God”)",
+          "lxx_greek": "εἰ γάρ ἐστιν ὁ δίκαιος υἱὸς θεοῦ, ἀντιλήμψεται αὐτοῦ καὶ ῥύσεται αὐτόν (ei gar estin ho dikaios huios theou, antilēmpsetai autou kai rhysetai auton — “for if the righteous man is God’s son, He will help him and deliver him”)",
+          "nt_key": "Matthew 27:43; Psalm 22:8; Luke 23:35; Acts 3:14",
+          "note": "Combined with Psalm 22:8, Wisdom 2:18 supplies the exact theological taunt thrown at Jesus on Golgotha ('He trusted in God; let him deliver him now, if he will have him: for he said, I am the Son of God,' Matt 27:43). Notice also the title ὁ δίκαιος ('the Righteous/Just One', Acts 3:14; 7:52).",
+          "confidence": "locked"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "just man",
+          "greek": "ὁ δίκαιος (ho dikaios)",
+          "tag": "Title",
+          "tip": "Literally 'the Righteous One'—the exact Messianic title Peter and Stephen apply to Jesus in Acts 3:14 and 7:52."
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Let us examine him with despitefulness and torture, that we may know his meekness, and prove his patience.",
+      "highlights": [
+        {
+          "phrase": "despitefulness and torture, that we may",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "text": "Let us condemn him with a shameful death: for by his own saying he shall be respected.",
+      "highlights": [
+        {
+          "phrase": "condemn him with a shameful death",
+          "type": "second_temple",
+          "preview": "θανάτῳ ἀσχήμονι → Pre-Christian expectation that the Righteous Son would be tested by torturous execution.",
+          "hebrew": "מִשְׁפַּט מָוֶת (mishpat mavet — “sentence of shameful death”)",
+          "lxx_greek": "θανάτῳ ἀσχήμονι καταδικάσωμεν αὐτόν (thanatō aschēmoni katadikasōmen auton — “let us condemn him to a shameful death”)",
+          "nt_key": "Philippians 2:8; Hebrews 12:2; Matthew 20:18–19; Isaiah 53:8",
+          "note": "Here the wicked plot to put the Righteous One's meekness (ἐπιείκεια) and forbearance (ἀνεξικακία) on trial via 'shameful death'—mirroring Isaiah 53 and foreshadowing Hebrews 12:2 ('endured the cross, despising the shame').",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "Such things they did imagine, and were deceived: for their own wickedness hath blinded them.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "As for the mysteries of God, they knew them not: neither hoped they for the wages of righteousness, nor discerned a reward for blameless souls.",
+      "highlights": [
+        {
+          "phrase": "wages of righteousness, nor discerned a",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "For God created man to be immortal, and made him to be an image of his own eternity.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Nevertheless through envy of the devil came death into the world: and they that are of his side do find it.",
+      "highlights": [
+        {
+          "phrase": "through envy of the devil came death into the world",
+          "type": "second_temple",
+          "preview": "φθόνῳ δὲ διαβόλου θάνατος εἰσῆλθεν εἰς τὸν κόσμον → Exact Greek phrasing echoed by Paul in Romans 5:12!",
+          "hebrew": "שָׂטָן / מָוֶת (Satan / mavet — “Adversary / death entering creation”)",
+          "lxx_greek": "φθόνῳ δὲ διαβόλου θάνατος εἰσῆλθεν εἰς τὸν κόσμον (phthonō de diabolou thanatos eisēlthen eis ton kosmon — “by the devil’s envy death entered into the world”)",
+          "nt_key": "Romans 5:12; John 8:44; Hebrews 2:14; Revelation 12:9",
+          "note": "Wisdom 2:24 is the earliest extant Jewish text explicitly identifying the Genesis 3 serpent as 'the devil' (διάβολος) and phrasing the Fall as 'death entered into the world' (θάνατος εἰσῆλθεν εἰς τὸν κόσμον)—the exact Greek clause Paul adapts in Romans 5:12 and Jesus echoes in John 8:44 ('a murderer from the beginning').",
+          "confidence": "locked"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "envy of the devil",
+          "greek": "φθόνῳ διαβόλου",
+          "tag": "First Link",
+          "tip": "Earliest surviving Greek Jewish text tying the Eden serpent explicitly to διάβολος ('the devil') as the agent who brought death into the world (cf. John 8:44; Rev 12:9)."
+        }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "wis2_calvary_matrix",
+      "kind": "table",
+      "title": "Wisdom 2:12–24 ⇄ Calvary & Paul’s Romans 5",
+      "subtitle": "Pre-Christian Alexandrian Greek vocabulary echoed directly in Matthew 27 and Romans 5",
+      "columns": [
+        "Wisdom 2 (LXX ~1st c. BC)",
+        "Greek Marker",
+        "New Testament Echo"
+      ],
+      "rows": [
+        [
+          "“calleth himself the child of the Lord” (v. 13)",
+          "παῖδα κυρίου",
+          "Acts 3:13; 4:27 (“His servant/child Jesus”)"
+        ],
+        [
+          "“maketh his boast that God is his father” (v. 16)",
+          "πατέρα θεόν",
+          "John 5:18 (“calling God his own Father”)"
+        ],
+        [
+          "“if the just man be the son of God, He will deliver him” (v. 18)",
+          "υἱὸς θεοῦ … ῥύσεται αὐτόν",
+          "Matt 27:43 (“let Him deliver him… he said, I am the Son of God”)"
+        ],
+        [
+          "“condemn him with a shameful death” (v. 20)",
+          "θανάτῳ ἀσχήμονι",
+          "Heb 12:2 (“endured the cross, despising the shame”)"
+        ],
+        [
+          "“by envy of the devil death entered the world” (v. 24)",
+          "θάνατος εἰσῆλθεν εἰς τὸν κόσμον",
+          "Rom 5:12 (“death entered into the world”); John 8:44"
+        ]
+      ]
+    }
+  ]
+}

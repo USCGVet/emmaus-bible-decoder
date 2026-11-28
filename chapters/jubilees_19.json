@@ -1,0 +1,201 @@
+{
+  "book": "Jubilees",
+  "chapter": 19,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 19",
+  "chapter_summary": "Jubilees 19 (31 verses) traces covenant fidelity, Torah ordinances, and divine mercy; resisting idolatry and faithful endurance under trial; cosmic order, creation patterns, and appointed times. Opening with “And in the first year of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in the first year of the first week in the forty-second jubilee, Abraham returned and dwelt opposite Hebron, that is Kirjath Arba, two weeks of years.",
+      "highlights": [
+        {
+          "phrase": "the forty-second jubilee, Abraham returned and",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And in the first year of the third week of this jubilee the days of the life of Sarah were accomplished, and she died in Hebron.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And Abraham went to mourn over her and bury her, and we tried him [to see] if his spirit were patient and he were not indignant in the words of his mouth; and he was found patient in this, and was not disturbed.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "For in patience of spirit he conversed with the children of Heth, to the intent that they should give him a place in which to bury his dead.",
+      "highlights": [
+        {
+          "phrase": "For in patience of spirit he",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And the Lord gave him grace before all who saw him, and he besought in gentleness the sons of Heth, and they gave him the land of the double cave over against Mamre, that is Hebron, for four hundred pieces of silver.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And they besought him saying, We shall give it to thee for nothing; but he would not take it from their hands for nothing, for he gave the price of the place, the money in full, and he bowed down before them twice, and after this he buried his dead in the double cave.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And all the days of the life of Sarah were one hundred and twenty-seven years, that is, two jubilees and four weeks and one year: these are the days of the years of the life of Sarah.",
+      "highlights": [
+        {
+          "phrase": "hundred and twenty-seven years, that is",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "This is the tenth trial wherewith Abraham was tried, and he was found faithful, patient in spirit.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And he said not a single word regarding the rumour in the land how that God had said that He would give it to him and to his seed after him, and he begged a place there to bury his dead; for he was found faithful, and was recorded on the heavenly tablets as the friend of God.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And in the fourth year thereof he took a wife for his son Isaac and her name was Rebecca [2020 A.M.] [the daughter of Bethuel, the son of Nahor, the brother of Abraham] the sister of Laban and daughter of Bethuel; and Bethuel was the son of Melca, who was the wife of Nahor, the brother of Abraham.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And Abraham took to himself a third wife, and her name was Keturah, from among the daughters of his household servants, for Hagar had died before Sarah. And she bare him six sons, Zimram, and Jokshan, and Medan, and Midian, and Ishbak, and Shuah, in the two weeks of years.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And in the sixth week, in the second year thereof, Rebecca bare to Isaac two sons, Jacob and Esau,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and [2046 A.M.] Jacob was a smooth and upright man, and Esau was fierce, a man of the field, and hairy, and Jacob dwelt in tents.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the youths grew, and Jacob learned to write; but Esau did not learn, for he was a man of the field and a hunter, and he learnt war, and all his deeds were fierce.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Abraham loved Jacob, but Isaac loved Esau.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Abraham saw the deeds of Esau, and he knew that in Jacob should his name and seed be called; and he called Rebecca and gave commandment regarding Jacob, for he knew that she (too) loved Jacob much more than Esau.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he said unto her: My daughter, watch over my son Jacob, For he shall be in my stead on the earth, And for a blessing in the midst of the children of men, And for the glory of the whole seed of Shem.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For I know that the Lord will choose him to be a people for possession unto Himself, above all peoples that are upon the face of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And behold, Isaac my son loves Esau more than Jacob, but I see that thou truly lovest Jacob.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Add still further to thy kindness to him, And let thine eyes be upon him in love; For he shall be a blessing unto us on the earth from henceforth unto all generations of the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Let thy hands be strong And let thy heart rejoice in thy son Jacob; For I have loved him far beyond all my sons. He shall be blessed for ever, And his seed shall fill the whole earth.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "If a man can number the sand of the earth, His seed also shall be numbered.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And all the blessings wherewith the Lord hath blessed me and my seed shall belong to Jacob and his seed alway.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And in his seed shall my name be blessed, and the name of my fathers, Shem, and Noab, and Enoch, and Mahalalel, and Enos, and Seth, and Adam.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And these shall serve To lay the foundations of the heaven, And to strengthen the earth, And to renew all the luminaries which are in the firmament.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And he called Jacob before the eyes of Rebecca his mother, and kissed him, and blessed him, and said:",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "'Jacob, my beloved son, whom my soul loveth, may God bless thee from above the firmament, and may He give thee all the blessings wherewith He blessed Adam, and Enoch, and Noah, and Shem; and all the things of which He told me, and all the things which He promised to give me, may he cause to cleave to thee and to thy seed for ever, according to the days of heaven above the earth.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And the Spirits of Mastêmâ shall not rule over thee or over thy seed to turn thee from the Lord, who is thy God from henceforth for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And may the Lord God be a father to thee and thou the first-born son, and to the people alway.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Go in peace, my son.' And they both went forth together from Abraham.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And Rebecca loved Jacob, with all her heart and with all her soul, very much more than Esau; but Isaac loved Esau much more than Jacob.",
+      "highlights": []
+    }
+  ]
+}

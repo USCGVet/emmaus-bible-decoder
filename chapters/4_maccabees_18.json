@@ -1,0 +1,166 @@
+{
+  "book": "4 Maccabees",
+  "chapter": 18,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · WISDOM",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 18",
+  "chapter_summary": "4 Maccabees 18 (24 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; final courtroom judgment, Kingdom vindication, and the nations; cosmic order, creation patterns, and appointed times. Opening with “O Israelitish children, descendants of the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 3:25; Hebrews 11:35; Hebrews 12:1–4; 1 Corinthians 9:24–27.",
+  "lxx_structural_note": "Hellenistic Jewish philosophical discourse on devout reason mastering the passions, climaxing in the martyrdom of Eleazar and the seven brothers. Uses the rare Greek propitiation term hilastērion for voluntary atoning blood (4 Macc 17:22 → Rom 3:25).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "O Israelitish children, descendants of the seed of Abraham, obey this law, and in every way be religious.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Knowing that religious reasoning is lord of the passions, and those not only inward but outward.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Whence those persons giving up their bodies to pains for the sake of religion, were not only admired by men, but were deemed worthy of a divine portion.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And the nation through them obtained peace, and having renewed the observance of the law in their country, drove the enemy out of the land.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And the tyrant Antiochus was both punished upon earth, and is punished now he is dead; for when he was quite unable to compel the Israelites to adopt foreign customs, and to desert the manner of life of their fathers,",
+      "highlights": [
+        {
+          "phrase": "punished upon earth, and is punished",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "then, departing from Jerusalem, he made war against the Persians.",
+      "highlights": [
+        {
+          "phrase": "departing from Jerusalem, he made war",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "And the righteous mother of the seven children spake also as follows to her offspring: I was a pure virgin, and went not beyond my father's house; but I took care of the built-up rib.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "No destroyer of the desert, [or] ravisher of the plain, injured me; nor did the destructive, deceitful, snake, make spoil of my chaste virginity; and I remained with my husband during the period of my prime.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And these my children, having arrived at maturity, their father died: blessed was he! for having sought out a life of fertility in children, he was not grieved with a period of loss of children.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And he used to teach you, when yet with you, the law and the prophets.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "He used to read to you the slaying of Abel by Cain, and the offering up of Isaac, and the imprisonment of Joseph.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And he used to tell you of the zealous Phinehas; and informed you of Ananias and Azarias, and Misael in the fire.",
+      "highlights": [
+        {
+          "phrase": "in the fire",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And he used to glorify Daniel, who was in the den of lions, and pronounce him blessed.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And he used to put you in mind of the scripture of Esaias, which saith, Even if thou pass through the fire, it shall not burn thee.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "He chanted to you David, the hymn-writer, who saith, Many are the afflictions of the just.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "He declared the proverbs of Solomon, who saith, He is a tree of life to all those who do His will.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "He used to verify Ezekiel, who said, Shall these dry bones live?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For he did not forget the song which Moses taught, proclaiming, I will kill, and I will make to live.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "This is our life, and the length of our days.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "O that bitter, and yet not bitter, day when the bitter tyrant of the Greeks, quenching fire with fire in his cruel caldrons, brought with boiling rage the seven sons of the daughter of Abraham to the catapelt, and to all his torments!",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "He pierced the balls of their eyes, and cut out their tongues, and put them to death with varied tortures.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Wherefore divine retribution pursued and will pursue the pestilent wretch.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "But the children of Abraham, with their victorious mother, are assembled together to the choir of their fathers; having received pure and immortal souls from God.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "To whom be glory for ever and ever. Amen.",
+      "highlights": []
+    }
+  ]
+}

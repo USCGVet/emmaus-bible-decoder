@@ -1,0 +1,187 @@
+{
+  "book": "Jubilees",
+  "chapter": 30,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 30",
+  "chapter_summary": "Jubilees 30 (26 verses) traces bodily resurrection and immortality of the righteous; Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy. Opening with “And in the first year of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in the first year of the sixth week [2143 A.M.] he went up to Salem, to the east of Shechem, in peace, in the fourth month.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And there they carried off Dinah, the daughter of Jacob, into the house of Shechem, the son of Hamor, the Hivite, the prince of the land, and he lay with her and defiled her, and she was a little girl, a child of twelve years.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he besought his father and her brothers that she might be given to him to wife. And Jacob and his sons were wroth because of the men of Shechem; for they had defiled Dinah, their sister, and they spake to them with evil intent and dealt deceitfully with them and beguiled them.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Simeon and Levi came unexpectedly to Shechem and executed judgment on all the men of Shechem, and slew all the men whom they found in it, and left not a single one remaining in it: they slew all in torments because they had dishonoured their sister Dinah.",
+      "highlights": [
+        {
+          "phrase": "and executed judgment on all the",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And thus let it not again be done from henceforth that a daughter of Israel be defiled; for judgment is ordained in heaven against them that they should destroy with the sword all the men of the Shechemites because they had wrought shame in Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the Lord delivered them into the hands of the sons of Jacob that they might exterminate them with the sword and execute judgment upon them, and that it might not thus again be done in Israel that a virgin of Israel should be defiled.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And if there is any man who wishes in Israel to give his daughter or his sister to any man who is of the seed of the Gentiles he shall surely die, and they shall stone him with stones; for he hath wrought shame in Israel; and they shall burn the woman with fire, because she has dishonoured the name of the house of her father, and she shall be rooted out of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And let not an adulteress and no uncleanness be found in Israel throughout all the days of the generations of the earth; for Israel is holy unto the Lord, and every man who has defiled (it) shall surely die: they shall stone him with stones.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "For thus has it been ordained and written in the heavenly tablets regarding all the seed of Israel: he who defileth (it) shall surely die, and he shall be stoned with stones.",
+      "highlights": [
+        {
+          "phrase": "the heavenly tablets regarding all the",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And to this law there is no limit of days, and no remission, nor any atonement: but the man who has defiled his daughter shall be rooted out in the midst of all Israel, because he has given of his seed to Moloch, and wrought impiously so as to defile it.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And do thou, Moses, command the children of Israel and exhort them not to give their daughters to the Gentiles, and not to take for their sons any of the daughters of the Gentiles, for this is abominable before the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "For this reason I have written for thee in the words of the Law all the deeds of the Shechemites, which they wrought against Dinah, and how the sons of Jacob spake, saying: 'We will not give our daughter to a man who is uncircumcised; for that were a reproach unto us.'",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And it is a reproach to Israel, to those who live, and to those that take the daughters of the Gentiles; for this is unclean and abominable to Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Israel will not be free from this uncleanness if it has a wife of the daughters of the Gentiles, or has given any of its daughters to a man who is of any of the Gentiles.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "For there will be plague upon plague, and curse upon curse, and every judgment and plague and curse will come upon him: if he do this thing, or hide his eyes from those who commit uncleanness, or those who defile the sanctuary of the Lord, or those who profane His holy name, (then) will the whole nation together be judged for all the uncleanness and profanation of this man.",
+      "highlights": [
+        {
+          "phrase": "defile the sanctuary of the Lord",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "And there will be no respect of persons [and no consideration of persons] and no receiving at his hands of fruits and offerings and burnt-offerings and fat, nor the fragrance of sweet savour, so as to accept it: and so fare every man or woman in Israel who defiles the sanctuary.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For this reason I have commanded thee, saying: 'Testify this testimony to Israel: see how the Shechemites fared and their sons: how they were delivered into the hands of two sons of Jacob, and they slew them under tortures, and it was (reckoned) unto them for righteousness, and it is written down to them for righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And the seed of Levi was chosen for the priesthood, and to be Levites, that they might minister before the Lord, as we, continually, and that Levi and his sons may be blessed for ever; for he was zealous to execute righteousness and judgment and vengeance on all those who arose against Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And so they inscribe as a testimony in his favour on the heavenly tablets blessing and righteousness before the God of all:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And we remember the righteousness which the man fulfilled during his life, at all periods of the year; until a thousand generations they will record it, and it will come to him and to his descendants after him, and he has been recorded on the heavenly tablets as a friend and a righteous man.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "All this account I have written for thee, and have commanded thee to say to the children of Israel, that they should not commit sin nor transgress the ordinances nor break the covenant which has been ordained for them, (but) that they should fulfil it and be recorded as friends.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "But if they transgress and work uncleanness in every way, they will be recorded on the heavenly tablets as adversaries, and they will be destroyed out of the book of life, and they will be recorded in the book of those who will be destroyed and with those who will be rooted out of the earth.",
+      "highlights": [
+        {
+          "phrase": "of the book of life, and",
+          "type": "typology_clock",
+          "preview": "Second Temple resurrection & incorruption vocabulary mirroring 1 Cor 15 and Hebrews 11:35.",
+          "hebrew": "תְּחִיַּת הַמֵּתִים / חַיֵּי עוֹלָם (techiyat ha-metim / chayyei olam — “resurrection of the dead / eternal life”)",
+          "lxx_greek": "ἀνάστασις / ἀφθαρσία / ἀθανασία (anastasis / aphtharsia / athanasia — “resurrection / incorruption / immortality”)",
+          "nt_key": "Hebrews 11:35; 1 Corinthians 15:42–54; John 5:28–29; Daniel 12:2",
+          "note": "Between Daniel 12:2 and the New Testament, Jewish resurrection hope sharpened around Greek ἀνάστασις (anastasis) and ἀφθαρσία (incorruption)—laying the exact vocabulary Paul deploys in 1 Corinthians 15:42–54 and Hebrews 11:35’s “better resurrection.”",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "text": "And on the day when the sons of Jacob slew Shechem a writing was recorded in their favour in heaven that they had executed righteousness and uprightness and vengeance on the sinners, and it was written for a blessing.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And they brought Dinah, their sister, out of the house of Shechem, and they took captive everything that was in Shechem, their sheep and their oxen and their asses, and all their wealth, and all their flocks, and brought them all to Jacob their father.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "And he reproached them because they had put the city to the sword for he feared those who dwelt in the land, the Canaanites and the Perizzites.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And the dread of the Lord was upon all the cities which are around about Shechem, and they did not rise to pursue after the sons of Jacob; for terror had fallen upon them.",
+      "highlights": []
+    }
+  ]
+}

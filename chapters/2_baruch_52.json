@@ -1,0 +1,70 @@
+{
+  "book": "2 Baruch",
+  "chapter": 52,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 52",
+  "chapter_summary": "2 Baruch 52 (7 verses) traces resisting idolatry and faithful endurance under trial; intertestamental narrative and covenant witness. Opening with “And I answered and said: \"How…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And I answered and said: \"How do those who forget those for whom woe is then reserved?",
+      "highlights": [
+        {
+          "phrase": "And I answered and said: \"How",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And why therefore do we again mourn for those who die? or why do we weep for those who depart to Sheol?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Let lamentations be reserved for the beginning of that coming torment, and let tears be laid up for the advent of the destruction of that time.",
+      "highlights": [
+        {
+          "phrase": "that coming torment, and let tears",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "But even in the face of these things I will speak.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "[And as for the righteous, what will they do now?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Rejoice ye in the suffering which ye now suffer: for why do ye look for the decline of your enemies?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Make ready your soul for that which is reserved for you, and prepare your souls for the reward which is laid up for you.\"]",
+      "highlights": []
+    }
+  ]
+}

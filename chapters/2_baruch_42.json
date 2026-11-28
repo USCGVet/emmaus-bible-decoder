@@ -1,0 +1,75 @@
+{
+  "book": "2 Baruch",
+  "chapter": 42,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 42",
+  "chapter_summary": "2 Baruch 42 (8 verses) traces cosmic order, creation patterns, and appointed times; intertestamental narrative and covenant witness. Opening with “And He answered and said unto…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And He answered and said unto me:",
+      "highlights": [
+        {
+          "phrase": "And He answered and said unto",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "\"These things also will I show unto thee. As for what thou didst say -- 'To whom will these things be, and how many (will they be)?'- to those who have believed there will be the good which was spoken of aforetime, and to those who despise there shall be the contrary of these things.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And as for what thou didst say regarding those who have drawn near and those who have withdrawn, this is the word.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "As for those who were before subject, and afterwards withdrew and mingled themselves with the seed of mingled peoples, the time of these is the former, and I am meditating deep things.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And as for those who before knew not but afterwards knew life, and mingled (only) with the seed of the people which had separated itself the time of these (is) the former, I am meditating deep things.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And time shall succeed to time and season to season, and one shall receive from another, and then with a view to the consummation shall everything be compared according to the measure of the times and the hours of the seasons.",
+      "highlights": [
+        {
+          "phrase": "of the seasons",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "For corruption will take those that belong to it, and life those that belong to it.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And the dust will be called, and there will be said to it: \"Give back that which is not thine, and raise up all that thou hast kept until its time.\"",
+      "highlights": []
+    }
+  ]
+}

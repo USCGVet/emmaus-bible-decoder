@@ -1,0 +1,217 @@
+{
+  "book": "Judith",
+  "chapter": 7,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 7",
+  "chapter_summary": "Judith 7 (32 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; resisting idolatry and faithful endurance under trial. Opening with “The next day Holofernes commanded all…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 1:42; 1 Corinthians 1:27; Revelation 19:1–6.",
+  "lxx_structural_note": "Second Temple narrative celebrating covenant faithfulness, prayer, and deliverance of Jerusalem through a devout widow—echoing Deborah/Jael (Judges 4–5) and furnishing Greek praise vocabulary echoed in Luke 1:42 (Jdt 13:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "The next day Holofernes commanded all his army, and all his people which were come to take his part, that they should remove their camp against Bethulia, to take aforehand the ascents of the hill country, and to make war against the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Then their strong men removed their camps in that day, and the army of the men of war was an hundred and seventy thousand footmen, and twelve thousand horsemen, beside the baggage, and other men that were afoot among them, a very great multitude.",
+      "highlights": [
+        {
+          "phrase": "hundred and seventy thousand footmen, and",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And they camped in the valley near unto Bethulia, by the fountain, and they spread themselves in breadth over Dothaim even to Belthem, and in length from Bethulia unto Cyamon, which is over against Esdraelom.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Now the children of Israel, when they saw the multitude of them, were greatly troubled, and said every one to his neighbour, Now will these men lick up the face of the earth; for neither the high mountains, nor the valleys, nor the hills, are able to bear their weight.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Then every man took up his weapons of war, and when they had kindled fires upon their towers, they remained and watched all that night.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "But in the second day Holofernes brought forth all his horsemen in the sight of the children of Israel which were in Bethulia,",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "and viewed the passages up to the city, and came to the fountains of their waters, and took them, and set garrisons of men of war over them, and he himself removed toward his people.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Then came unto him all the chief of the children of Esau, and all the governors of the people of Moab, and the captains of the sea coast, and said,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Let our lord now hear a word, that there be not an overthrow in thine army.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For this people of the children of Israel do not trust in their spears, but in the height of the mountains wherein they dwell, because it is not easy to come up to the tops of their mountains.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Now therefore, my lord, fight not against them in battle array, and there shall not so much as one man of thy people perish.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Remain in thy camp, and keep all the men of thine army, and let thy servants get into their hands the fountain of water, which issueth forth of the foot of the mountain:",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "for all the inhabitants of Bethulia have their water thence; so shall thirst kill them, and they shall give up their city, and we and our people shall go up to the tops of the mountains that are near, and will camp upon them, to watch that none go out of the city.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "So they and their wives and their children shall be consumed with famine, and before the sword come against them, they shall be overthrown in the streets where they dwell.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Thus shalt thou render them an evil reward; because they rebelled, and met not thy person peaceably.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And these words pleased Holofernes and all his servants, and he appointed to do as they had spoken.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "So the camp of the children of Ammon departed, and with them five thousand of the Assyrians, and they pitched in the valley, and took the waters, and the fountains of the waters of the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Then the children of Esau went up with the children of Ammon, and camped in the hill country over against Dothaim: and they sent some of them toward the south, and toward the east, over against Ekrebel, which is near unto Chusi, that is upon the brook Mochmur; and the rest of the army of the Assyrians camped in the plain, and covered the face of the whole land; and their tents and carriages were pitched to a very great multitude.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Then the children of Israel cried unto the Lord their God, because their heart failed, for all their enemies had compassed them round about, and there was no way to escape out from among them.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Thus all the company of Assur remained about them, both their footmen, chariots, and horsemen, four and thirty days, so that all their vessels of water failed all the inhabitants of Bethulia.",
+      "highlights": [
+        {
+          "phrase": "all their vessels of water failed",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "text": "And the cisterns were emptied, and they had not water to drink their fill for one day; for they gave them drink by measure.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Therefore their young children were out of heart, and their women and young men fainted for thirst, and fell down in the streets of the city, and by the passages of the gates, and there was no longer any strength in them.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Then all the people assembled to Ozias, and to the chief of the city, both young men, and women, and children, and cried with a loud voice, and said before all the elders,",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "God be judge between us and you: for ye have done us great injury, in that ye have not required peace of the children of Assur.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "For now we have no helper: but God hath sold us into their hands, that we should be thrown down before them with thirst and great destruction.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Now therefore call them unto you, and deliver the whole city for a spoil to the people of Holofernes, and to all his army.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "For it is better for us to be made a spoil unto them, than to die for thirst: for we will be his servants, that our souls may live, and not see the death of our infants before our eyes, nor our wives nor our children to die.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "We take to witness against you the heaven and the earth, and our God and Lord of our fathers, which punisheth us according to our sins and the sins of our fathers, that he do not according as we have said this day.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Then there was great weeping with one consent in the midst of the assembly; and they cried unto the Lord God with a loud voice.",
+      "highlights": [
+        {
+          "phrase": "was great weeping with one consent",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "text": "Then said Ozias to them, Brethren, be of good courage, let us yet endure five days, in the which space the Lord our God may turn his mercy toward us; for he will not forsake us utterly.",
+      "highlights": [
+        {
+          "phrase": "turn his mercy toward us; for",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "text": "And if these days pass, and there come no help unto us, I will do according to your word.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And he dispersed the people, every one to their own charge; and they went unto the walls and towers of their city, and sent the women and children into their houses; and they were brought very low in the city.",
+      "highlights": []
+    }
+  ]
+}

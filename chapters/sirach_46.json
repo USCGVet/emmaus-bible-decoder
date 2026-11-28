@@ -1,0 +1,157 @@
+{
+  "book": "Sirach",
+  "chapter": 46,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 46",
+  "chapter_summary": "Sirach 46 (20 verses) traces covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial. Opening with “Jesus the son of Nave was…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Jesus the son of Nave was valiant in the wars, and was the successor of Moses in prophecies, who according to his name was made great for the saving of the elect of God, and taking vengeance of the enemies that rose up against them, that he might set Israel in their inheritance.",
+      "highlights": [
+        {
+          "phrase": "and taking vengeance of the enemies",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "How great glory gat he, when he did lift up his hands, and stretched out his sword against the cities!",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Who before him has so stood? for the Lord himself brought his enemies over to him.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Did not the sun go back by his means? and was not one day as long as two?",
+      "highlights": [
+        {
+          "phrase": "not the sun go back by",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "He called upon the most high Lord, when the enemies pressed upon him on every side; and the great Lord heard him.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And with hailstones of mighty power he made the battle to fall violently upon the nations, and by their falling he destroyed them that resisted, that the nations might know all their strength, because he fought in the sight of the Lord, and he followed the Mighty One.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "In the time of Moses also he did a work of mercy, he and Caleb the son of Jephunne, in that they withstood the enemy, and withheld the people from sin, and appeased the wicked murmuring.",
+      "highlights": [
+        {
+          "phrase": "work of mercy, he and Caleb",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "And of six hundred thousand people on foot, they two alone were preserved to bring them into the heritage, even unto the land that floweth with milk and honey.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "The Lord gave strength also unto Caleb, which remained with him unto his old age: so that he entered upon the high places of the land, and his seed obtained it for an heritage:",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "that all the children of Israel might see that it is good to follow the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And concerning the judges, every one by name, whose heart went not a whoring, nor departed from the Lord, let their memory be blessed.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Let their bones flourish out of their place, and let the name of them that were honoured be continued upon their children.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Samuel, the prophet of the Lord, beloved of his Lord, established a kingdom, and anointed princes over his people.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "By the law of the Lord he judged the congregation, and the Lord had respect unto Jacob.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "By his faithfulness he was found a true prophet, and by his word he was known to be faithful in vision.",
+      "highlights": [
+        {
+          "phrase": "to be faithful in vision",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "text": "He called upon the mighty Lord, when his enemies pressed upon him on every side, when he offered the sucking lamb.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And the Lord thundered from heaven, and with a great noise made his voice to be heard.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And he destroyed the rulers of the Tyrians, and all the princes of the Philistines.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And before his long sleep he made protestation in the sight of the Lord and his anointed, I have not taken any man's goods, so much as a shoe: and no man did accuse him.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And after his death he prophesied, and shewed the king his end, and lifted up his voice from the earth in prophecy, to blot out the wickedness of the people.",
+      "highlights": []
+    }
+  ]
+}

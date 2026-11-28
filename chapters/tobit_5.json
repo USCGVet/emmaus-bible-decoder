@@ -1,0 +1,167 @@
+{
+  "book": "Tobit",
+  "chapter": 5,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 5",
+  "chapter_summary": "Tobit 5 (22 verses) traces Watchers, cosmic rebellion, and angelic mediation; Temple sanctity, priestly liturgy, and Zion’s restoration; resisting idolatry and faithful endurance under trial. Opening with “Tobias then answered and said, Father…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Matthew 7:12; Revelation 8:2; Revelation 21:18–21.",
+  "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Tobias then answered and said, Father, I will do all things which thou hast commanded me:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "but how can I receive the money, seeing I know him not?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Then he gave him the handwriting, and said unto him, Seek thee a man which may go with thee, and I will give him wages whiles I yet live: and go and receive the money.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Therefore when he went to seek a man, he found Raphael that was an angel.",
+      "highlights": [
+        {
+          "phrase": "he found Raphael that was an",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "But he knew not; and he said unto him, Canst thou go with me to Rages? and knowest thou those places well?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "To whom the angel said, I will go with thee, and I know the way well: for I have lodged with our brother Gabael.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Then Tobias said unto him, Tarry for me, till I tell my father.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Then he said unto him, Go, and tarry not. So he went in and said to his father, Behold, I have found one which will go with me. Then he said, Call him unto me, that I may know of what tribe he is, and whether he be a trusty man to go with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "So he called him, and he came in, and they saluted one another.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Then Tobit said unto him, Brother, shew me of what tribe and family thou art.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "To whom he said, Dost thou seek for a tribe or family, or an hired man to go with thy son? Then Tobit said unto him, I would know, brother, thy kindred and name.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Then he said, I am Azarias, [the son] of Ananias the great, and of thy brethren.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Then Tobit said, Thou art welcome, brother; be not now angry with me, because I have enquired to know thy tribe and thy family; for thou art my brother, of an honest and good stock: for I know Ananias and Jonathas, sons of that great Samaias, as we went together to Jerusalem to worship, and offered the firstborn, and the tenths of the fruits; and they were not seduced with the error of our brethren: my brother, thou art of a good stock.",
+      "highlights": [
+        {
+          "phrase": "together to Jerusalem to worship, and",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "But tell me, what wages shall I give thee? [wilt thou] a drachm a day, and things necessary, as to mine own son?",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Yea, moreover, if ye return safe, I will add something to thy wages.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "So they were well pleased. Then said he to Tobias, Prepare thyself for the journey, and God send you a good journey. And when his son had prepared all things for the journey, his father said, Go thou with this man, and God, which dwelleth in heaven, prosper your journey, and the angel of God keep you company. So they went forth both, and the young man's dog with them.",
+      "highlights": [
+        {
+          "phrase": "dwelleth in heaven, prosper your journey",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "But Anna his mother wept, and said to Tobit, Why hast thou sent away our son? is he not the staff of our hand, in going in and out before us?",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Be not greedy to add money to money: but let it be as refuse in respect of our child.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "For that which the Lord hath given us to live with doth suffice us.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Then said Tobit to her, Take no care, my sister; he shall return in safety, and thine eyes shall see him.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "For the good angel will keep him company, and his journey shall be prosperous, and he shall return safe.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Then she made an end of weeping.",
+      "highlights": [
+        {
+          "phrase": "end of weeping",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

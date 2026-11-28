@@ -1,0 +1,50 @@
+{
+  "book": "Assumption of Moses",
+  "chapter": 7,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · MOSAIC",
+  "translation": "R. H. Charles (1897/1913 · Public Domain)",
+  "manifest_badge": "As Mos 7",
+  "chapter_summary": "Assumption of Moses 7 (3 verses) traces intertestamental narrative and covenant witness. Opening with “And when this is done the…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Jude 1:9; Mark 13:24–25; Revelation 6:12–14; Romans 16:20.",
+  "lxx_structural_note": "Also titled the Testament of Moses (1st c. AD), preserving Moses' farewell prophecy to Joshua. Early Church fathers (Clement of Alexandria, Origen) explicitly identify the lost ending of this work as the source behind Jude 9 (Archangel Michael disputing with the devil over the body of Moses).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when this is done the times shall be ended, in a moment the (second) course shall be (ended), the four hours shall come. They shall be forced....",
+      "highlights": [
+        {
+          "phrase": "And when this is done the",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And, in the time of these, destructive and impious men shall rule, saying that they are just. And these shall stir up the poison of their minds, being treacherous men, self-pleasers, dissemblers in all their own affairs and lovers of banquets at every hour of the day. gluttons, gourmands.... Devourers of the goods of the (poor) saying that they do so on the ground of their justice, but in reality to destroy them, complainers, deceitful, concealing themselves lest they should be recognized, impious, filled with lawlessness and iniquity from sunrise to sunset: saying: 'We shall have feastings and luxury, eating and drinking, and we shall esteem ourselves as princes.'",
+      "highlights": [
+        {
+          "phrase": "And, in the time of these",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "And though their hands and their minds touch unclean things, yet their mouth shall speak great things, and they shall say furthermore: 'Do not touch me lest you should pollute me in the place (where I stand')...",
+      "highlights": []
+    }
+  ]
+}

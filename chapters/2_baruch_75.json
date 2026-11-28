@@ -1,0 +1,75 @@
+{
+  "book": "2 Baruch",
+  "chapter": 75,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · APOCALYPTIC",
+  "translation": "R. H. Charles (1896/1913 · Public Domain)",
+  "manifest_badge": "2 Bar 75",
+  "chapter_summary": "2 Baruch 75 (8 verses) traces intertestamental narrative and covenant witness. Opening with “And I answered and said: \"Who…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to 1 Corinthians 15:35–53; Galatians 4:26; Romans 5:12; Revelation 21:2.",
+  "lxx_structural_note": "Syriac Apocalypse of Baruch (~AD 90–110, written in response to the AD 70 destruction of the Second Temple alongside 4 Ezra). Preserves remarkable parallels to Paul's resurrection-body dialogue (2 Bar 49–51 → 1 Cor 15:35–53), the heavenly Jerusalem engraved on God's palms (2 Bar 4:2–6 → Gal 4:26; Rev 21:2), and Adam's fall (2 Bar 54:15–19 → Rom 5:12).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And I answered and said: \"Who can understand, O Lord, Thy goodness? For it is incomprehensible.",
+      "highlights": [
+        {
+          "phrase": "And I answered and said: \"Who",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Or who can search into thy compassions, which are infinite?",
+      "highlights": [
+        {
+          "phrase": "Or who can search into thy",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Or who can comprehend Thy intelligence?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Or who is able to recount the thoughts of Thy mind?",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Or who of those who are born can hope to come to those things, unless he is one to whom Thou art merciful and gracious?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Because, if assuredly Thou didst not have compassion on man, those who are under Thy right hand, they could not come to those things, but those who are in the numbers named can be called.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "But if, indeed, we who exist know wherefore we have come, and submit ourselves to Him who brought us out of Egypt, we shall come again and remember those things which have passed, and shall rejoice regarding that which has been.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "But if now we know not wherefore we have come, and recognise not the principate of Him who brought us up out of Egypt, we shall come again and seek after those things which were now, and be grieved with pain because of those things which have befallen.\"",
+      "highlights": []
+    }
+  ]
+}

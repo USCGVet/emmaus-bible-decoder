@@ -1,0 +1,176 @@
+{
+  "book": "Sirach",
+  "chapter": 28,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 28",
+  "chapter_summary": "Ben Sira teaches that harboring vengeance forfeits divine pardon—**“Forgive thy neighbour the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest”**—supplying the exact Jewish prayer-ethic underlying **Matthew 6:12, 14–15** and **Matthew 18:23–35**.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "He that revengeth shall find vengeance from the Lord, and he will surely keep his sins [in remembrance].",
+      "highlights": [
+        {
+          "phrase": "shall find vengeance from the Lord",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Forgive thy neighbour the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest.",
+      "highlights": [
+        {
+          "phrase": "Forgive thy neighbour the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest",
+          "type": "lxx_bridge",
+          "preview": "ἄφες ἀδίκημα τῷ πλησίον σου, καὶ τότε δεηθέντος σου αἱ ἁμαρτίαι σου λυθήσονται → Exact mirror of Matthew 6:14–15!",
+          "hebrew": "סְלַח עָוֺן לְרֵעֲךָ (selach avon le-re’akha — “forgive the wrong to your neighbor”)",
+          "lxx_greek": "ἄφες ἀδίκημα τῷ πλησίον σου, καὶ τότε δεηθέντος σου αἱ ἁμαρτίαι σου λυθήσονται (aphes adikēma tō plēsion sou — “forgive wrong to your neighbor, then when you pray your sins will be loosed”)",
+          "nt_key": "Matthew 6:12; Matthew 6:14–15; Mark 11:25; Matthew 18:32–35",
+          "note": "Notice the exact Greek verb ἀφίημι ('forgive/release') linked directly to prayer ('when thou prayest')—showing that Jesus' Lord's Prayer clause ('forgive us our debts, as we forgive our debtors') spoke straight into the deepest stream of Second Temple Jewish piety.",
+          "confidence": "locked"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "One man beareth hatred against another, and doth he seek pardon from the Lord?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "He sheweth no mercy to a man, which is like himself: and doth he ask forgiveness of his own sins?",
+      "highlights": [
+        {
+          "phrase": "sheweth no mercy to a man, which is like himself",
+          "type": "second_temple",
+          "preview": "Directly mirrors the Unforgiving Servant parable (Matt 18:33) and James 2:13 ('judgment without mercy').",
+          "hebrew": "לֹא יְרַחֵם עַל אִישׁ כָּמֹהוּ (lo yerachem al ish kamohu — “shows no mercy to a fellow man”)",
+          "lxx_greek": "ἐπ᾽ ἄνθρωπον ὅμοιον αὐτῷ οὐκ ἔχει ἔλεος (ep’ anthrōpon homoion autō ouk echei eleos — “has no mercy on a man like himself”)",
+          "nt_key": "Matthew 18:33; James 2:13; Matthew 5:7",
+          "note": "Both Jesus' parable of the Unforgiving Servant (Matt 18:33) and James 2:13 ('he shall have judgment without mercy, that hath shewed no mercy') echo Sirach 28:3–4's moral courtroom logic.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "If he that is but flesh nourish hatred, who will intreat for pardon of his sins?",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Remember thy end, and let thy enmity cease; [remember] corruption and death, and abide in the commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Remember the commandments, and bear no malice to thy neighbour: [remember] the covenant of the Highest, and wink at ignorance.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Abstain from strife, and thou shalt diminish thy sins: for a furious man will kindle strife.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "A sinful man disquieteth friends, and maketh debate among them that be at peace.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "As the matter of the fire is, so it burneth: and as a man's strength is, so is his wrath; and according to his riches his anger riseth; and the stronger they are which contend, the more they will be inflamed.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "An hasty contention kindleth a fire: and an hasty fighting sheddeth blood.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "If thou blow the spark, it shall burn: if thou spit upon it, it shall be quenched: and both these come out of thy mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Curse the whisperer and double-tongued: for such have destroyed many that were at peace.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "A backbiting tongue hath disquieted many, and driven them from nation to nation: strong cities hath it pulled down, and overthrown the houses of great men.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "A backbiting tongue hath cast out virtuous women, and deprived them of their labours.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Whoso hearkeneth unto it shall never find rest, and never dwell quietly.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "The stroke of the whip maketh marks in the flesh: but the stroke of the tongue breaketh the bones.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Many have fallen by the edge of the sword: but not so many as have fallen by the tongue.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Well is he that is defended from it, and hath not passed through the venom thereof, who hath not drawn the yoke thereof, nor hath been bound in her bands.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "For the yoke thereof is a yoke of iron, and the bands thereof are bands of brass.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "The death thereof is an evil death, the grave were better than it.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "It shall not have rule over them that fear God, neither shall they be burned with the flame thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Such as forsake the Lord shall fall into it; and it shall burn in them, and not be quenched; it shall be sent upon them as a lion, and devour them as a leopard.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Look that thou hedge thy possession about with thorns, and bind up thy silver and gold,",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "and weigh thy words in a balance, and make a door and bar for thy mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Beware thou slide not by it, lest thou fall before him that lieth in wait.",
+      "highlights": []
+    }
+  ]
+}

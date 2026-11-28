@@ -1,0 +1,152 @@
+{
+  "book": "Jubilees",
+  "chapter": 18,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 18",
+  "chapter_summary": "Jubilees 18 (19 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “And God said to him, 'Abraham…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And God said to him, 'Abraham, Abraham'; and he said, 'Behold, (here) am I.'",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And he said, 'Take thy beloved son whom thou lovest, (even) Isaac, and go unto the high country, and offer him on one of the mountains which I will point out unto thee.'",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And he rose early in the morning and saddled his ass, and took his two young men with him, and Isaac his son, and clave the wood of the burnt offering, and he went to the place on the third day, and he saw the place afar off.",
+      "highlights": [
+        {
+          "phrase": "of the burnt offering, and he",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And he came to a well of water, and he said to his young men, 'Abide ye here with the ass, and I and the lad shall go (yonder), and when we have worshipped we shall come again to you.'",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And he took the wood of the burnt-offering and laid it on Isaac his son, and he took in his hand the fire and the knife, and they went both of them together to that place.",
+      "highlights": [
+        {
+          "phrase": "hand the fire and the knife",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And Isaac said to his father, 'Father;' and he said, 'Here am I, my son.' And he said unto him, 'Behold the fire, and the knife, and the wood; but where is the sheep for the burnt-offering, father?'",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he said, 'God will provide for himself a sheep for a burnt-offering, my son.' And he drew near to the place of the mount of God.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And he built an altar, and he placed the wood on the altar, and bound Isaac his son, and placed him on the wood which was upon the altar, and stretched forth his hand to take the knife to slay Isaac his son.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And I stood before him, and before the prince Mastêmâ, and the Lord said, 'Bid him not to lay his hand on the lad, nor to do anything to him, for I have shown that he fears the Lord.'",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "And I called to him from heaven, and said unto him: 'Abraham, Abraham;' and he was terrified and said: 'Behold, (here) am I.'",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And I said unto him: 'Lay not thy hand upon the lad, neither do thou anything to him; for now I have shown that thou fearest the Lord, and hast not withheld thy son, thy first-born son, from me.'",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the prince Mastêmâ was put to shame; and Abraham lifted up his eyes and looked, and, behold a ram caught... by his horns, and Abraham went and took the ram and offered it for a burnt-offering in the stead of his son.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And Abraham called that place 'The Lord hath seen', so that it is said in the mount the Lord hath seen: that is Mount Sion.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And the Lord called Abraham by his name a second time from heaven, as he caused us to appear to speak to him in the name of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And he said: 'By Myself have I sworn, saith the Lord, Because thou hast done this thing, And hast not withheld thy son, thy beloved son, from Me, That in blessing I will bless thee, And in multiplying I will multiply thy seed As the stars of heaven, And as the sand which is on the seashore. And thy seed shall inherit the cities of its enemies,",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And in thy seed shall all nations of the earth be blessed; Because thou hast obeyed My voice, And I have shown to all that thou art faithful unto Me in all that I have said unto thee: Go in peace.'",
+      "highlights": [
+        {
+          "phrase": "thou art faithful unto Me in",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "text": "And Abraham went to his young men, and they arose and went together to Beersheba, and Abraham [2010 A.M.] dwelt by the Well of the Oath.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And he celebrated this festival every year, seven days with joy, and he called it the festival of the Lord according to the seven days during which he went and returned in peace.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And accordingly has it been ordained and written on the heavenly tablets regarding Israel and its seed that they should observe this festival seven days with the joy of festival.",
+      "highlights": [
+        {
+          "phrase": "the heavenly tablets regarding Israel and",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    }
+  ]
+}

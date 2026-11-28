@@ -1,0 +1,190 @@
+{
+  "book": "Sirach",
+  "chapter": 34,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 34",
+  "chapter_summary": "Sirach 34 (31 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; resisting idolatry and faithful endurance under trial. Opening with “Watching for riches consumeth the flesh…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to James 1:19; Matthew 6:14–15; Matthew 11:28–30; Luke 12:19; John 1:14.",
+  "lxx_structural_note": "Written in Hebrew by Jeshua ben Sira (~180 BC, partial Hebrew recovered at Qumran, Masada & Cairo Geniza) and translated into Greek by his grandson (~132 BC). Deeply parallels James, Luke 12's Rich Fool (Sir 11:19), Matthew 6 forgiveness (Sir 28:2), John 1:14 Wisdom tabernacling (Sir 24:8), and Matthew 11:28–30 ('Take my yoke', Sir 51:26).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Watching for riches consumeth the flesh, and the care thereof driveth away sleep.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Watching care will not let a man slumber, as a sore disease breaketh sleep.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "The rich hath great labour in gathering riches together; and when he resteth, he is filled with his delicacies.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "The poor laboureth in his poor estate; and when he leaveth off, he is still needy.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "He that loveth gold shall not be justified, and he that followeth corruption shall have enough thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Gold hath been the ruin of many, and their destruction was present.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "It is a stumblingblock unto them that sacrifice unto it, and every fool shall be taken therewith.",
+      "highlights": [
+        {
+          "phrase": "them that sacrifice unto it, and",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "Blessed is the rich that is found without blemish, and hath not gone after gold.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Who is he? and we will call him blessed: for wonderful things hath he done among his people.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Who hath been tried thereby, and found perfect? then let him glory. Who might offend, and hath not offended? or done evil, and hath not done it?",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "His goods shall be established, and the congregation shall declare his alms.",
+      "highlights": [
+        {
+          "phrase": "declare his alms",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "If thou sit at a bountiful table, be not greedy upon it, and say not, There is much meat on it.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Remember that a wicked eye is an evil thing: and what is created more wicked than an eye? therefore it weepeth upon every occasion.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Stretch not thine hand whithersoever it looketh, and thrust it not with him into the dish.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Judge of thy neighbour by thyself: and be discreet in every point.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Eat, as it becometh a man, those things which are set before thee; and devour not, lest thou be hated.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Leave off first for manners' sake; and be not unsatiable, lest thou offend.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "When thou sittest among many, reach not thine hand out first of all.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "A very little is sufficient for a man well nurtured, and he fetcheth not his wind short upon his bed.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Sound sleep cometh of moderate eating: he riseth early, and his wits are with him: but the pain of watching, and choler, and pangs of the belly, are with an unsatiable man.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And if thou hast been forced to eat, arise, go forth, vomit, and thou shalt have rest.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "My son, hear me, and despise me not, and at the last thou shalt find as I told thee: in all thy works be quick, so shall there no sickness come unto thee.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "Whoso is liberal of his meat, men shall speak well of him; and the report of his good housekeeping will be believed.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "But against him that is a niggard of his meat the whole city shall murmur; and the testimonies of his niggardness shall not be doubted of.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Shew not thy valiantness in wine; for wine hath destroyed many.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "The furnace proveth the edge by dipping: so doth wine the hearts of the proud by drunkenness.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Wine is as good as life to a man, if it be drunk moderately: what life is then to a man that is without wine? for it was made to make men glad.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Wine measurably drunk and in season bringeth gladness of the heart, and cheerfulness of the mind:",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "but wine drunken with excess maketh bitterness of the mind, with brawling and quarrelling.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Drunkenness increaseth the rage of a fool till he offend: it diminisheth strength, and maketh wounds.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Rebuke not thy neighbour at the wine, and despise him not in his mirth: give him no despiteful words, and press not upon him with urging him [to drink].",
+      "highlights": []
+    }
+  ]
+}

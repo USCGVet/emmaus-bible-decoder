@@ -1,0 +1,100 @@
+{
+  "book": "Tobit",
+  "chapter": 10,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 10",
+  "chapter_summary": "Tobit 10 (13 verses) traces personified Wisdom, divine Word, and revelation; cosmic order, creation patterns, and appointed times. Opening with “Now Tobit his father counted every…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Matthew 7:12; Revelation 8:2; Revelation 21:18–21.",
+  "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now Tobit his father counted every day: and when the days of the journey were expired, and they came not,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "then Tobit said, Are they detained? or is Gabael dead, and there is no man to give him the money?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Therefore he was very sorry.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Then his wife said unto him, My son is dead, seeing he stayeth long; and she began to bewail him, and said,",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Now I care for nothing, my son, since I have let thee go, the light of mine eyes.",
+      "highlights": [
+        {
+          "phrase": "go, the light of mine eyes",
+          "type": "lxx_bridge",
+          "preview": "Personified Wisdom & Word (Sophia / Logos) vocabulary shaping John 1, Hebrews 1, and Colossians 1.",
+          "hebrew": "חָכְמָה / דְּבַר־יְהוָה (chokmah / devar-YHWH — “Wisdom / Word of the LORD”)",
+          "lxx_greek": "σοφία / λόγος / δόξα (sophia / logos / doxa — “Wisdom / Word / glory”)",
+          "nt_key": "John 1:1–14; Hebrews 1:3; Colossians 1:15–17; 1 Corinthians 1:24",
+          "note": "Building on Proverbs 8, Second Temple texts treat Wisdom (σοφία) and God’s Word (λόγος) as divine agents of creation, radiance, and revelation—furnishing the exact conceptual lexicon John 1:1–14, Colossians 1:15–17, and Hebrews 1:3 apply uniquely to Jesus Christ.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "To whom Tobit said, Hold thy peace, take no care, for he is safe.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "But she said, Hold thy peace, and deceive me not; my son is dead. And she went out every day into the way which they went, and did eat no meat in the daytime, and ceased not whole nights to bewail her son Tobias, until the fourteen days of the wedding were expired, which Raguel had sworn that he should spend there. Then Tobias said to Raguel,",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Let me go, for my father and my mother look no more to see me.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "But his father in law said unto him, Tarry with me, and I will send to thy father, and they shall declare unto him how things go with thee.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "But Tobias said, No; but let me go to my father.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Then Raguel arose, and gave him Sara his wife, and half his goods, servants, and cattle, and money:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "and he blessed them, and sent them away, saying, The God of heaven give you a prosperous journey, my children.",
+      "highlights": [
+        {
+          "phrase": "God of heaven give you a",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "And he said to his daughter, Honour thy father and thy mother in law, which are now thy parents, that I may hear good report of thee. And he kissed her. Edna also said to Tobias, The Lord of heaven restore thee, my dear brother, and grant that I may see thy children of my daughter Sara before I die, that I may rejoice before the Lord: behold, I commit my daughter unto thee, of special trust; wherefore do not entreat her evil.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "book": "1 Maccabees",
+  "chapter": 13,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA · HISTORY",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 13",
+  "chapter_summary": "1 Maccabees 13 (53 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Now when Simon heard that Tryphon…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to John 10:22; Matthew 24:15–16; Hebrews 11:34–38; 2 Thessalonians 2:4.",
+  "lxx_structural_note": "Primary historical chronicle of the Maccabean Revolt against Antiochus IV Epiphanes (175–134 BC). Records the historical 'Abomination of Desolation' (1 Macc 1:54 → Dan 11:31 / Matt 24:15) and the institution of Hanukkah / Feast of Dedication (1 Macc 4:52–59 → John 10:22).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Now when Simon heard that Tryphon had gathered together a great host to invade the land of Judea, and destroy it,",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "and saw that the people was in great trembling and fear, he went up to Jerusalem, and gathered the people together,",
+      "highlights": [
+        {
+          "phrase": "up to Jerusalem, and gathered the",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "and gave them exhortation, saying, Ye yourselves know what great things I, and my brethren, and my father's house, have done for the laws and the sanctuary, the battles also and troubles which we have seen,",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "by reason whereof all my brethren are slain for Israel's sake, and I am left alone.",
+      "highlights": [
+        {
+          "phrase": "brethren are slain for Israel's sake",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Now therefore be it far from me, that I should spare mine own life in any time of trouble: for I am no better than my brethren.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Doubtless I will avenge my nation, and the sanctuary, and our wives, and our children: for all the heathen are gathered to destroy us of very malice.",
+      "highlights": [
+        {
+          "phrase": "all the heathen are gathered to",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Now as soon as the people heard these words, their spirit revived.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And they answered with a loud voice, saying, Thou shalt be our leader instead of Judas and Jonathan thy brother.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Fight thou our battles, and whatsoever thou commandest us, that will we do.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "So then he gathered together all the men of war, and made haste to finish the walls of Jerusalem, and he fortified it round about.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "Also he sent Jonathan the [son] of Absalom, and with him a great power, to Joppe: who casting out them that were therein remained there in it.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "So Tryphon removed from Ptolemais with a great power to invade the land of Judea, and Jonathan was with him in ward.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "But Simon pitched his tents at Adida, over against the plain.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "Now when Tryphon knew that Simon was risen up instead of his brother Jonathan, and meant to join battle with him, he sent messengers unto him, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Whereas we have Jonathan thy brother in hold, it is for money that he is owing unto the king's treasure, concerning the business that was committed unto him.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Wherefore now send an hundred talents of silver, and two of his sons for hostages, that when he is at liberty he may not revolt from us, and we will let him go.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Hereupon Simon, albeit he perceived that they spake deceitfully unto him, yet sent he the money and the children, lest peradventure he should procure to himself great hatred of the people:",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "who might have said, Because I sent him not the money and the children, therefore is [Jonathan] dead.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "So he sent them the children and the hundred talents: howbeit [Tryphon] dissembled, neither would he let Jonathan go.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And after this came Tryphon to invade the land, and destroy it, going round about by the way that leadeth unto Adora: but Simon and his host marched against him in every place, wheresoever he went.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Now they that were in the tower sent messengers unto Tryphon, to the end that he should hasten his coming unto them by the wilderness, and send them victuals.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Wherefore Tryphon made ready all his horsemen to come that night: but there fell a very great snow, by reason whereof he came not. So he departed, and came into the country of Galaad.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And when he came near to Bascama, he slew Jonathan, who was buried there.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Afterward Tryphon returned and went into his own land.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Then sent Simon, and took the bones of Jonathan his brother, and buried them in Modin, the city of his fathers.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "And all Israel made great lamentation for him, and bewailed him many days.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Simon also built a monument upon the sepulchre of his father and his brethren, and raised it aloft to the sight, with hewn stone behind and before.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "Moreover he set up seven pyramids, one against another, for his father, and his mother, and his four brethren.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "And in these he made cunning devices, about the which he set great pillars, and upon the pillars he made all their armour for a perpetual memory, and by the armour ships carved, that they might be seen of all that sail on the sea.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "This is the sepulchre which he made at Modin, and it standeth yet unto this day.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "Now Tryphon dealt deceitfully with the young king Antiochus, and slew him.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And he reigned in his stead, and crowned himself king of Asia, and brought a great calamity upon the land.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Then Simon built up the strong holds in Judea, and fenced them about with high towers, and great walls, and gates, and bars, and laid up victuals therein.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Moreover Simon chose men, and sent to king Demetrius, to the end he should give the land an immunity, because all that Tryphon did was to spoil.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Unto whom king Demetrius answered and wrote after this manner:",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "King Demetrius unto Simon the high priest, and friend of kings, as also unto the elders and nation of the Jews, sendeth greeting:",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "The golden crown, and the scarlet robe, which ye sent unto us, we have received: and we are ready to make a stedfast peace with you, yea, and to write unto our officers, to confirm the immunities which we have granted.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And whatsoever covenants we have made with you shall stand; and the strong holds, which ye have builded, shall be your own.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "As for any oversight or fault committed unto this day, we forgive it, and the crown tax also, which ye owe us: and if there were any other tribute paid in Jerusalem, it shall no more be paid.",
+      "highlights": [
+        {
+          "phrase": "day, we forgive it, and the",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 40,
+      "text": "And look who are meet among you to be in our court, let them be enrolled, and let there be peace betwixt us.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "Thus the yoke of the heathen was taken away from Israel in the hundred and seventieth year.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "Then the people of Israel began to write in their instruments and contracts, In the first year of Simon the high priest, the governor and leader of the Jews.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "In those days Simon camped against Gaza, and besieged it round about; he made also an engine of war, and set it by the city, and battered a certain tower, and took it.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "And they that were in the engine leaped into the city; whereupon there was a great uproar in the city:",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "insomuch as the people of the city rent their clothes, and climbed upon the walls with their wives and children, and cried with a loud voice, beseeching Simon to grant them peace.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And they said, Deal not with us according to our wickedness, but according to thy mercy.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "So Simon was appeased toward them, and fought no more against them, but put them out of the city, and cleansed the houses wherein the idols were, and so entered into it with songs and thanksgiving.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "Yea, he put all uncleanness out of it, and placed such men there as would keep the law, and made it stronger than it was before, and built therein a dwelling place for himself.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "They also of the tower in Jerusalem were kept so strait, that they could neither come forth, nor go into the country, nor buy, nor sell: wherefore they were in great distress for want of victuals, and a great number of them perished through famine.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "Then cried they to Simon, beseeching him to be at one with them: which thing he granted them; and when he had put them out from thence, he cleansed the tower from pollutions;",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "and entered into it the three and twentieth day of the second month, in the hundred seventy and first year, with thanksgiving, and branches of palm trees, and with harps, and cymbals, and with viols, and hymns, and songs: because there was destroyed a great enemy out of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "He ordained also that that day should be kept every year with gladness. Moreover the hill of the temple that was by the tower he made stronger than it was, and there he dwelt himself with his company.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "And when Simon saw that John his son was a valiant man, he made him captain of all the hosts; and he dwelt in Gazara.",
+      "highlights": []
+    }
+  ]
+}

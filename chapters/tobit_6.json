@@ -1,0 +1,120 @@
+{
+  "book": "Tobit",
+  "chapter": 6,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 6",
+  "chapter_summary": "Tobit 6 (17 verses) traces cosmic order, creation patterns, and appointed times; intertestamental narrative and covenant witness. Opening with “And as they went on their…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Matthew 7:12; Revelation 8:2; Revelation 21:18–21.",
+  "lxx_structural_note": "Preserved in Greek Septuagint codices and verified in Aramaic/Hebrew fragments at Qumran (4Q196–4Q200). Illuminates Second Temple Jewish diaspora piety, the Golden Rule (Tob 4:15), seven throne angels (Tob 12:15), and jeweled New Jerusalem hopes (Tob 13:16–18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And as they went on their journey, they came in the evening to the river Tigris, and they lodged there.",
+      "highlights": [
+        {
+          "phrase": "And as they went on their",
+          "type": "second_temple",
+          "preview": "Intertestamental historical and lexical witness illuminating the world between Malachi and Matthew.",
+          "hebrew": "מָסֹרֶת בַּיִת שֵׁנִי (masoret Bayit Sheni — “Second Temple Jewish witness”)",
+          "lxx_greek": "μαρτυρία Ἰουδαϊκή (martyria Ioudaikē — “intertestamental historical witness”)",
+          "nt_key": "Luke 24:44; Romans 15:4; Hebrews 11:35–40",
+          "note": "Preserved as a non-canonical Second Temple witness, this passage documents the historical struggles, worship vocabulary, and scriptural habits of Jewish readers bridging the Old Testament prophets and the New Testament Apostles.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And when the young man went down to wash himself, a fish leaped out of the river, and would have devoured him.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Then the angel said unto him, Take the fish. And the young man laid hold of the fish, and drew it to land.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "To whom the angel said, Open the fish, and take the heart and the liver and the gall, and put them up safely.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "So the young man did as the angel commanded him; and when they had roasted the fish, they did eat it: then they both went on their way, till they drew near to Ecbatane.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Then the young man said to the angel, Brother Azarias, to what use is the heart and the liver and the gall of the fish?",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And he said unto him, Touching the heart and the liver, if a devil or an evil spirit trouble any, we must make a smoke thereof before the man or the woman, and the party shall be no more vexed.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "As for the gall, [it is good] to anoint a man that hath whiteness in his eyes, and he shall be healed.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And when they were come near to Rages,",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "the angel said to the young man, Brother, to day we shall lodge with Raguel, who is thy cousin; he also hath one only daughter, named Sara; I will speak for her, that she may be given thee for a wife.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "For to thee doth the right of her appertain, seeing thou only art of her kindred.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And the maid is fair and wise: now therefore hear me, and I will speak to her father; and when we return from Rages we will celebrate the marriage: for I know that Raguel cannot marry her to another according to the law of Moses, but he shall be guilty of death, because the right of inheritance doth rather appertain to thee than to any other.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Then the young man answered the angel, I have heard, brother Azarias, that this maid hath been given to seven men, who all died in the marriage chamber.",
+      "highlights": [
+        {
+          "phrase": "given to seven men, who all",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "And now I am the only son of my father, and I am afraid, lest, if I go in unto her, I die, as the others before: for a wicked spirit loveth her, which hurteth no one except those which come unto her: wherefore I also fear lest I die, and bring my father's and my mother's life because of me to the grave with sorrow: for they have no other son to bury them.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "Then the angel said to him, Dost thou not remember the precepts that thy father gave thee, that thou shouldest marry a wife of thine own kindred? wherefore hear me, O my brother; for she shall be given thee to wife; and make thou no reckoning of the evil spirit; for this same night shall she be given thee in marriage.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And when thou shalt come into the marriage chamber, thou shalt take the ashes of perfume, and shalt lay upon them some of the heart and liver of the fish, and shalt make a smoke with it:",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "and the devil shall smell it, and flee away, and never come again any more: but when thou shalt come to her, rise up both of you, and pray to God which is merciful, who will have pity on you, and save you: fear not, for she is appointed unto thee from the beginning; and thou shalt preserve her, and she shall go with thee. Moreover I suppose that she shall bear thee children. Now when Tobias had heard these things, he loved her, and his heart was effectually joined to her. And he came to Ecbatane.",
+      "highlights": []
+    }
+  ]
+}

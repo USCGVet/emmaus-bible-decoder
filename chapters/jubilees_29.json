@@ -1,0 +1,146 @@
+{
+  "book": "Jubilees",
+  "chapter": 29,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 29",
+  "chapter_summary": "Jubilees 29 (20 verses) traces Watchers, cosmic rebellion, and angelic mediation; covenant fidelity, Torah ordinances, and divine mercy; cosmic order, creation patterns, and appointed times. Opening with “And it came to pass when…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And it came to pass when Rachel had borne Joseph, that Laban went to shear his sheep; for they were distant from him a three days' journey.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "And Jacob saw that Laban was going to shear his sheep, and Jacob called Leah and Rachel, and spake kindly unto them that they should come with him to the land of Canaan.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For he told them how he had seen everything in a dream, even all that He had spoken unto him that he should return to his father's house, and they said: 'To every place whither thou goest we will go with thee.'",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "And Jacob blessed the God of Isaac his father, and the God of Abraham his father's father, and he arose and mounted his wives and his children, and took all his possessions and crossed the river, and came to the land of Gilead, and Jacob hid his intention from Laban and told him not.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And in the seventh year of the fourth week Jacob turned (his face) toward Gilead in the first month, on the twenty-first thereof. [2135 A.M.] And Laban pursued after him and overtook Jacob in the mountain of Gilead in the third month, on the thirteenth thereof.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And the Lord did not suffer him to injure Jacob; for he appeared to him in a dream by night. And Laban spake to Jacob.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And on the fifteenth of those days Jacob made a feast for Laban, and for all who came with him, and Jacob sware to Laban that day, and Laban also to Jacob, that neither should cross the mountain of Gilead to the other with evil purpose.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And he made there a heap for a witness; wherefore the name of that place is called: 'The Heap of Witness,' after this heap.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "But before they used to call the land of Gilead the land of the Rephaim; for it was the land of the Rephaim, and the Rephaim were born (there), giants whose height was ten, nine, eight down to seven cubits.",
+      "highlights": [
+        {
+          "phrase": "born (there), giants whose height was",
+          "type": "second_temple",
+          "preview": "Cosmic Watcher & angelic courtroom framework behind 2 Peter 2:4, Jude 6, and Revelation’s abyss.",
+          "hebrew": "בְּנֵי הָאֱלֹהִים / עִירִין (bene ha-Elohim / irin — “sons of God / Watchers”)",
+          "lxx_greek": "ἄγγελοι / δαιμόνια / ἄβυσσος (angeloi / daimonia / abyssos — “angels / demons / abyss”)",
+          "nt_key": "2 Peter 2:4; Jude 1:6; 1 Peter 3:19–20; Revelation 9:1–2; Matthew 8:29",
+          "note": "Second Temple angelology expanded Genesis 6:1–4 and Deuteronomy 32:8 into a vivid cosmic-rebellion framework—explaining the exact backdrop assumed by Jude 6 (angels kept in eternal chains), 2 Peter 2:4 (Tartarus), and Matthew 8:29 (demons fearing torment “before the time”).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "And their habitation was from the land of the children of Ammon to Mount Hermon, and the seats of their kingdom were Karnaim and Ashtaroth, and Edrei, and Misur, and Beon.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And the Lord destroyed them because of the evil of their deeds; for they were very malignant, and the Amorites dwelt in their stead, wicked and sinful, and there is no people to-day which has wrought to the full all their sins, and they have no longer length of life on the earth.",
+      "highlights": [
+        {
+          "phrase": "on the earth",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And Jacob sent away Laban, and he departed into Mesopotamia, the land of the East, and Jacob returned to the land of Gilead.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And he passed over the Jabbok in the ninth month, on the eleventh thereof. And on that day Esau, his brother, came to him, and he was reconciled to him, and departed from him unto the land of Seir, but Jacob dwelt in tents.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And in the first year of the fifth week in this jubilee [2136 A.M.] he crossed the Jordan, and dwelt beyond the Jordan, and he pastured his sheep from the sea of the heap unto Bethshan, and unto Dothan and unto the forest of Akrabbim.",
+      "highlights": [
+        {
+          "phrase": "in this jubilee [2136 A.M.] he",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "text": "And he sent to his father Isaac of all his substance, clothing, and food, and meat, and drink, and milk, and butter, and cheese, and some dates of the valley.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And to his mother Rebecca also four times a year, between the times of the months, between ploughing and reaping, and between autumn and the rain (season) and between winter and spring, to the tower of Abraham.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "For Isaac had returned from the Well of the Oath and gone up to the tower of his father Abraham, and he dwelt there apart from his son Esau.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "For in the days when Jacob went to Mesopotamia, Esau took to himself a wife Mahalath, the daughter of Ishmael, and he gathered together all the flocks of his father and his wives, and went Up and dwelt on Mount Seir, and left Isaac his father at the Well of the Oath alone.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Isaac went up from the Well of the Oath and dwelt in the tower of Abraham his father on the mountains of Hebron,",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And thither Jacob sent all that he did send to his father and his mother from time to time, all they needed, and they blessed Jacob with all their heart and with all their soul.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "book": "Judith",
+  "chapter": 6,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 6",
+  "chapter_summary": "Judith 6 (21 verses) traces final courtroom judgment, Kingdom vindication, and the nations; resisting idolatry and faithful endurance under trial; cosmic order, creation patterns, and appointed times. Opening with “And when the tumult of men…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Luke 1:42; 1 Corinthians 1:27; Revelation 19:1–6.",
+  "lxx_structural_note": "Second Temple narrative celebrating covenant faithfulness, prayer, and deliverance of Jerusalem through a devout widow—echoing Deborah/Jael (Judges 4–5) and furnishing Greek praise vocabulary echoed in Luke 1:42 (Jdt 13:18).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And when the tumult of men that were about the council was ceased, Holofernes the chief captain of the army of Assur said unto Achior and all the Moabites before all the company of other nations,",
+      "highlights": [
+        {
+          "phrase": "of other nations",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "And who art thou, Achior, and the hirelings of Ephraim, that thou hast prophesied among us as to day, and hast said, that we should not make war with the people of Israel, because their God will defend them? and who is God but Nabuchodonosor?",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "He will send his power, and will destroy them from the face of the earth, and their God shall not deliver them: but we his servants will destroy them as one man; for they are not able to sustain the power of our horses.",
+      "highlights": [
+        {
+          "phrase": "of the earth, and their God",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "For with them we will tread them under foot, and their mountains shall be drunken with their blood, and their fields shall be filled with their dead bodies, and their footsteps shall not be able to stand before us, for they shall utterly perish, saith king Nabuchodonosor, lord of all the earth: for he said, None of my words shall be in vain.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And thou, Achior, an hireling of Ammon, which hast spoken these words in the day of thine iniquity, shalt see my face no more from this day, until I take vengeance of this nation that came out of Egypt.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And then shall the sword of mine army, and the multitude of them that serve me, pass through thy sides, and thou shalt fall among their slain, when I return.",
+      "highlights": [
+        {
+          "phrase": "among their slain, when I return",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "Now therefore my servants shall bring thee back into the hill country, and shall set thee in one of the cities of the passages:",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "and thou shalt not perish, till thou be destroyed with them.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And if thou persuade thyself in thy mind that they shall not be taken, let not thy countenance fall: I have spoken it, and none of my words shall be in vain.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "Then Holofernes commanded his servants, that waited in his tent, to take Achior, and bring him to Bethulia, and deliver him into the hands of the children of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "So his servants took him, and brought him out of the camp into the plain, and they went from the midst of the plain into the hill country, and came unto the fountains that were under Bethulia.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "And when the men of the city saw them, they took up their weapons, and went out of the city to the top of the hill: and every man that used a sling kept them from coming up by casting of stones against them.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "Nevertheless having gotten privily under the hill, they bound Achior, and cast him down, and left him at the foot of the hill, and returned to their lord.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "But the Israelites descended from their city, and came unto him, and loosed him, and brought him into Bethulia, and presented him to the governors of the city:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "which were in those days Ozias the [son] of Micha, of the tribe of Simeon, and Chabris the son of Gothoniel, and Charmis the son of Melchiel.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And they called together all the ancients of the city, and all their youth ran together, and their women, to the assembly, and they set Achior in the midst of all their people. Then Ozias asked him of that which was done.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he answered and declared unto them the words of the council of Holofernes, and all the words that he had spoken in the midst of the princes of Assur, and whatsoever Holofernes had spoken proudly against the house of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Then the people fell down and worshipped God, and cried unto God, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "O Lord God of heaven, behold their pride, and pity the low estate of our nation, and look upon the face of those that are sanctified unto thee this day.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And they comforted Achior, and praised him greatly.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Ozias took him out of the assembly unto his house, and made a feast to the elders; and they called on the God of Israel all that night for help.",
+      "highlights": []
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "book": "Jubilees",
+  "chapter": 36,
+  "testament": "ST",
+  "st_category": "SECOND TEMPLE · CALENDAR",
+  "translation": "R. H. Charles (1902/1917 · Public Domain)",
+  "manifest_badge": "Jub 36",
+  "chapter_summary": "Jubilees 36 (24 verses) traces bodily resurrection and immortality of the righteous; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “And in the sixth year of…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Galatians 3:19; Acts 7:53; 2 Peter 3:8; Matthew 8:29; Hebrews 2:2.",
+  "lxx_structural_note": "Composed in Hebrew (~160–150 BC; 14+ manuscripts recovered at Qumran). Retells Genesis 1–Exodus 12 across a 49-year Jubilee & 364-day solar feast calendar, highlighting the Angel of the Presence mediating the Law (Jub 1:27 → Gal 3:19; Acts 7:53), Adam's 1,000-year 'day' (Jub 4:30 → 2 Pet 3:8), and Mastema's spirits (Jub 10 → Matt 8:29).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "And in the sixth year of this week [2162 A.M.] Isaac called his two sons Esau and Jacob, and they came to him, and he said unto them: 'My sons, I am going the way of my fathers, to the eternal house where my fathers are.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Wherefore bury me near Abraham my father, in the double cave in the field of Ephron the Hittite, where Abraham purchased a sepulchre to bury in; in the sepulchre which I digged for myself, there bury me.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And this I command you, my sons, that ye practise righteousness and uprightness on the earth, so that the Lord may bring upon you all that the Lord said that he would do to Abraham and to his seed.",
+      "highlights": [
+        {
+          "phrase": "ye practise righteousness and uprightness on",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "And love one another, my sons, your brothers as a man who loves his own soul, and let each seek in what he may benefit his brother, and act together on the earth; and let them love each other as their own souls.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "And concerning the question of idols, I command and admonish you to reject them and hate them, and love them not, for they are full of deception for those that worship them and for those that bow down to them.",
+      "highlights": [
+        {
+          "phrase": "question of idols, I command and",
+          "type": "second_temple",
+          "preview": "Anti-idolatry polemic and steadfast endurance (hypomonē) under pagan coercion.",
+          "hebrew": "אֱלִילִים / דַּם עֲבָדָיו (elilim / dam avadav — “worthless idols / blood of His servants”)",
+          "lxx_greek": "εἴδωλα / θλῖψις / ὑπομονή (eidōla / thlipsis / hypomonē — “idols / tribulation / steadfast endurance”)",
+          "nt_key": "Romans 1:23–25; 1 Corinthians 10:14–21; Hebrews 11:35–38; Revelation 6:9–11",
+          "note": "Forged under Hellenistic and imperial pressure, this witness exposes lifeless idolatry while modeling faithful endurance (ὑπομονή)—directly anticipating the apostolic call to resist compromise in Romans 1, 1 Corinthians 10, Hebrews 11, and Revelation.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Remember ye, my sons, the Lord God of Abraham your father, and how I too worshipped Him and served Him in righteousness and in joy, that He might multiply you and increase your seed as the stars of heaven in multitude, and establish you on the earth as the plant of righteousness which will not be rooted out unto all the generations for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "And now I shall make you swear a great oath -for there is no oath which is greater than it by the name glorious and honoured and great and splendid and wonderful and mighty, which created the heavens and the earth and all things together- that ye will fear Him and worship Him.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And that each will love his brother with affection and righteousness, and that neither will desire evil against his brother from henceforth for ever all the days of your life so that ye may prosper in all your deeds and not be destroyed.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "And if either of you devises evil against his brother, know that from henceforth everyone that devises evil against his brother shall fall into his hand, and shall be rooted out of the land of the living, and his seed shall be destroyed from under heaven.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "But on the day of turbulence and execration and indignation and anger, with flaming devouring fire as He burnt Sodom, so likewise will He burn his land and his city and all that is his, and he shall be blotted out of the book of the discipline of the children of men, and not be recorded in the book of life, but in that which is appointed to destruction, and he shall depart into eternal execration; so that their condemnation may be always renewed in hate and in execration and in wrath and in torment and in indignation and in plagues and in disease for ever.",
+      "highlights": [
+        {
+          "phrase": "in the book of life, but",
+          "type": "typology_clock",
+          "preview": "Second Temple resurrection & incorruption vocabulary mirroring 1 Cor 15 and Hebrews 11:35.",
+          "hebrew": "תְּחִיַּת הַמֵּתִים / חַיֵּי עוֹלָם (techiyat ha-metim / chayyei olam — “resurrection of the dead / eternal life”)",
+          "lxx_greek": "ἀνάστασις / ἀφθαρσία / ἀθανασία (anastasis / aphtharsia / athanasia — “resurrection / incorruption / immortality”)",
+          "nt_key": "Hebrews 11:35; 1 Corinthians 15:42–54; John 5:28–29; Daniel 12:2",
+          "note": "Between Daniel 12:2 and the New Testament, Jewish resurrection hope sharpened around Greek ἀνάστασις (anastasis) and ἀφθαρσία (incorruption)—laying the exact vocabulary Paul deploys in 1 Corinthians 15:42–54 and Hebrews 11:35’s “better resurrection.”",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "I say and testify to you, my sons, according to the judgment which shall come upon the man who wishes to injure his brother.",
+      "highlights": [
+        {
+          "phrase": "to the judgment which shall come",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "And he divided all his possessions between the two on that day and he gave the larger portion to him that was the first-born, and the tower and all that was about it, and all that Abraham possessed at the Well of the Oath.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "And he said: 'This larger portion I will give to the firstborn.'",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "And Esau said, 'I have sold to Jacob and given my birthright to Jacob; to him let it be given, and I have not a single word to say regarding it, for it is his.'",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And Isaac said, 'May a blessing rest upon you, my sons, and upon your seed this day, for ye have given me rest, and my heart is not pained concerning the birthright, lest thou shouldest work wickedness on account of it.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "May the Most High God bless the man that worketh righteousness, him and his seed for ever.'",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "And he ended commanding them and blessing them, and they eat and drank together before him, and he rejoiced because there was one mind between them, and they went forth from him and rested that day and slept.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And Isaac slept on his bed that day rejoicing; and he slept the eternal sleep, and died one hundred and eighty years old. He completed twenty-five weeks and five years; and his two sons Esau and Jacob buried him.",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "And Esau went to the land of Edom, to the mountains of Seir, and dwelt there.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And Jacob dwelt in the mountains of Hebron, in the tower of the land of the sojournings of his father Abraham, and he worshipped the Lord with all his heart and according to the visible commands according as He had divided the days of his generations.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And Leah his wife died in the fourth year of the second week of the forty-fifth jubilee, [2167 A.M.] and he buried her in the double cave near Rebecca his mother to the left of the grave of Sarah, his father's mother",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "and all her sons and his sons came to mourn over Leah his wife with him and to comfort him regarding her, for he was lamenting her for he loved her exceedingly after Rachel her sister died;",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "for she was perfect and upright in all her ways and honoured Jacob,and all the days that she lived with him he did not hear from her mouth a harsh word, for she was gentle and peaceable and upright and honourable.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "And he remembered all her deeds which she had done during her life and he lamented her exceedingly; for he loved her with all his heart and with all his soul.",
+      "highlights": []
+    }
+  ]
+}

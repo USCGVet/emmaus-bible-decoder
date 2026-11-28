@@ -1,0 +1,332 @@
+{
+  "book": "1 Esdras",
+  "chapter": 9,
+  "testament": "ST",
+  "st_category": "LXX APOCRYPHA",
+  "translation": "LXX (Brenton 1851 · Public Domain)",
+  "manifest_badge": "LXX 9",
+  "chapter_summary": "1 Esdras 9 (55 verses) traces Temple sanctity, priestly liturgy, and Zion’s restoration; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Then Esdras rising from the court…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to John 14:6; John 18:37–38; 2 Corinthians 13:8; Acts 7:47.",
+  "lxx_structural_note": "Greek parallel history spanning 2 Chronicles 35–36, Ezra 1–10, and Nehemiah 8, famed for the Debate of the Three Guardsmen before King Darius (ch. 3–4): 'Great is Truth, and mighty above all things!' (1 Esd 4:41).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Then Esdras rising from the court of the temple went to the chamber of Joanan the son of Eliasib,",
+      "highlights": [
+        {
+          "phrase": "of the temple went to the",
+          "type": "typology_clock",
+          "preview": "Temple, altar, and heavenly Zion imagery illuminating Hebrews 9, John 10, and Revelation.",
+          "hebrew": "מִקְדָּשׁ / הֵיכָל / כֵּלִים (miqdash / heikhal / kelim — “sanctuary / temple / sacred vessels”)",
+          "lxx_greek": "ναός / ἁγίασμα / θυσιαστήριον / σκεύη (naos / hagiasma / thysiastērion / skeuē — “temple / sanctuary / altar / vessels”)",
+          "nt_key": "Hebrews 9:11–24; John 10:22; Revelation 11:19; Revelation 21:2",
+          "note": "Second Temple reverence for Zion, the sanctuary, and its consecrated vessels sharpened the contrast between earthly desecration and God’s unshakable heavenly Temple—directly illuminating Hebrews 8–9, John 2:19–21, and Revelation 11:19.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "and remained there, and did eat no meat nor drink water, mourning for the great iniquities of the multitude.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "And there was a proclamation in all Jewry and Jerusalem to all them that were of the captivity, that they should be gathered together at Jerusalem:",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "and that whosoever met not there within two or three days, according as the elders that bare rule appointed, their cattle should be seized to the use of the temple, and himself cast out from them that were of the captivity.",
+      "highlights": [
+        {
+          "phrase": "bare rule appointed, their cattle should",
+          "type": "typology_clock",
+          "preview": "Creation order, cosmic signs, and appointed prophetic seasons (mo’adim / kairoi).",
+          "hebrew": "מוֹעֲדִים / שָׁמַיִם / שְׁבֻעִים (mo’adim / shamayim / shevu’im — “appointed seasons / heavens / weeks”)",
+          "lxx_greek": "καιροί / οὐρανοί / κτίσις (kairoi / ouranoi / ktisis — “appointed times / heavens / creation”)",
+          "nt_key": "Luke 21:24–27; 2 Peter 3:5–13; Revelation 6:12–14; Galatians 4:4",
+          "note": "Second Temple cosmology binds creation’s luminaries directly to God’s appointed calendar (מוֹעֲדִים / καιροί) and prophetic epochs—the exact covenant-clock grammar underlying Daniel’s seventy weeks, Luke 21’s heavenly signs, and 2 Peter 3.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "And in three days were all they of the tribe of Juda and Benjamin gathered together at Jerusalem the twentieth day of the ninth month.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "And all the multitude sat in the broad court of the temple, trembling because of the present foul weather.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "So Esdras arose up, and said unto them, Ye have transgressed the law in marrying strange wives, thereby to increase the sins of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "And now by confessing give glory unto the Lord God of our fathers,",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "and do his will, and separate yourselves from the heathen of the land, and from the strange women.",
+      "highlights": [
+        {
+          "phrase": "from the heathen of the land",
+          "type": "typology_clock",
+          "preview": "Throne judgment, Kingdom vindication, and reckoning of the nations echoing Matthew 25 & Revelation.",
+          "hebrew": "יוֹם יְהוָה / כִּסֵּא / גּוֹיִם (Yom YHWH / kisse / goyim — “Day of the LORD / throne / nations”)",
+          "lxx_greek": "ἡμέρα κρίσεως / θρόνος / βασιλεία / ἔθνη (hēmera kriseōs / thronos / basileia / ethnē — “day of judgment / throne / kingdom / nations”)",
+          "nt_key": "Matthew 25:31–46; Revelation 19:15; Revelation 20:11–15; Romans 2:5–11",
+          "note": "Second Temple eschatology intensifies the prophetic Day of the LORD into a universal courtroom before God’s throne—framing both the vindication of the persecuted remnant and the ultimate gathering or judgment of the nations (ἔθνη).",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Then cried the whole multitude, and said with a loud voice, Like as thou hast spoken, so will we do.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "But forasmuch as the people are many, and it is foul weather, so that we cannot stand without, and this is not a work of a day or two, seeing our sin in these things is spread far:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "therefore let the rulers of the multitude stay, and let all them of our habitations that have strange wives come at the time appointed,",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "and with them the rulers and judges of every place, till we turn away the wrath of the Lord from us for this matter.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "[Then] Jonathan [the son] of Azael and Ezechias [the son] of Theocanus accordingly took this matter upon them: and Mosollam and Levis and Sabbatheus helped them.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "And they that were of the captivity did according to all these things.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "And Esdras the priest chose unto him the principal men of their families, all by name: and in the first day of the tenth month they sat together to examine the matter.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "So their cause that held strange wives was brought to an end in the first day of the first month.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "And of the priests that were come together, and had strange wives, there were found;",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "of the sons of Jesus the [son] of Josedec, and his brethren; Matthelas, and Eleazar, and Joribus, and Joadanus.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "And they gave their hands to put away their wives, and to offer rams to make reconcilement for their errors.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "And of the sons of Emmer: Ananias, and Zabdeus, and Manes, and Samæus, and Hiereel, and Azarias.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "And of the sons of Phaisur; Elionais, Massias, Ismael, and Nathanael, and Ocodelus, and Saloas.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "And of the Levites; Jozabad, and Semis, and Coïus, who was called Calitas, and Patheus, and Judas, and Jonas.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "Of the holy singers: Eleasabus, Bacchurus.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Of the porters; Salumus, and Tolbanes.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Of them of Israel, of the sons of Phoros; Hiermas, and Jezias, and Melchias, and Maelus, and Eleazar, and Asebias, and Banæas.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Of the sons of Ela; Matthanias, Zacharias, and Jezrielus, and Joabdius, and Hieremoth, and Aïdias.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "And of the sons of Zamoth; Eliadas, Eliasimus, Othonias, Jarimoth, and Sabatus, and Zeralias.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Of the sons of Bebai; Joannes, and Ananias, and Josabad, and Amatheis.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "Of the sons of Mani; Olamus, Mamuchus, Jedeus, Jasubus, Jasael, and Hieremoth.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "And of the sons of Addi; Naathus, and Moosias, Lacunus, and Naidus, Matthanias, and Sesthel, Balnuus, and Manasseas.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "And of the sons of Annas; Elionas, and Asaias, and Melchias, and Sabbeus, and Simon Chosameus.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "And of the sons of Asom; Altaneus, and Mattathias, and Sabanneus, Eliphalat, and Manasses, and Semei.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "And of the sons of Baani: Jeremias, Momdis, Ismaerus, Juel, Mabdai, and Pedias, and Anos, Rabasion, and Enasibus, and Mamnitanaimus, Eliasis, Bannus, Eliali, Samis, Selemias, Nathanias: and of the sons of Ezora; Sesis, Esril, Azaelus, Samatus, Zambri, Josephus.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "And of the sons of Ethma; Mazitias, Zabadaias, Edaïs, Juel, Banaias.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "All these had taken strange wives, and they put them away with their children.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "And the priests and Levites, and they that were of Israel, dwelt in Jerusalem, and in the country, in the first day of the seventh month: so the children of Israel were in their habitations.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "And the whole multitude came together with one accord into the broad place of the holy porch toward the east:",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "and they spake unto Esdras the priest and reader, that he would bring the law of Moses, that was given of the Lord God of Israel.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "So Esdras the chief priest brought the law to the whole multitude from man to woman, and to all the priests, to hear the law in the first day of the seventh month.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And he read in the broad court before the holy porch from morning unto midday, before both men and women; and all the multitude gave heed unto the law.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And Esdras the priest and reader of the law stood up upon a pulpit of wood which was made [for that purpose].",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And there stood up by him Mattathias, Sammus, Ananias, Azarias, Urias, Ezecias, Baalsamus, upon the right hand:",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "and upon his left hand Phaldaius, and Misael, Melchias, Lothasubus, Nabarias, Zacharias.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "Then took Esdras the book of the law before the multitude: for he sat honourably in the first place in the sight of them all.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And when he opened the law, they stood all straight up. So Esdras blessed the Lord God most High, the God of hosts, Almighty.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "And all the people answered, Amen; and lifting up their hands they fell to the ground, and worshipped the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "Also Jesus, Anniuth, Sarabias, Adinus, Jacubus, Sabateas, Auteas, Maiannas, and Calitas, Azarias, and Joazabdus, and Ananias, Phalias, the Levites, taught the law of the Lord, and read the law of the Lord to the multitude, making them withal to understand it.",
+      "highlights": [
+        {
+          "phrase": "taught the law of the Lord",
+          "type": "legal_covenant",
+          "preview": "Covenant (diathēkē), Torah loyalty, and mercy mechanics framing Paul’s epistles and the Sermon on the Mount.",
+          "hebrew": "בְּרִית / תּוֹרָה / חֶסֶד (berit / Torah / chesed — “covenant / law / steadfast mercy”)",
+          "lxx_greek": "διαθήκη / νόμος / ἔλεος / δικαιοσύνη (diathēkē / nomos / eleos / dikaiosynē — “covenant / law / mercy / righteousness”)",
+          "nt_key": "Romans 3:21–31; Galatians 3:17–24; Hebrews 8:6–13; Matthew 5:17–20",
+          "note": "Here Second Temple Judaism articulates covenant fidelity (διαθήκη), Torah obedience, and covenant mercy (ἔλεος)—the exact legal backdrop against which Jesus deepens the law in Matthew 5–7 and Paul expounds justification and Israel’s irrevocable promises in Romans 9–11.",
+          "confidence": "strong_echo"
+        }
+      ]
+    },
+    {
+      "verse": 49,
+      "text": "Then spake Attharates unto Esdras the chief priest and reader, and to the Levites that taught the multitude, even to all, saying,",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "This day is holy unto the Lord; (for they all wept when they heard the law:)",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "go then, and eat the fat, and drink the sweet, and send part to them that have nothing:",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "for this day is holy unto the Lord: and be not sorrowful; for the Lord will bring you to honour.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "So the Levites published all things to the people, saying, This day is holy to the Lord; be not sorrowful.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "Then went they their way, every one to eat and drink and make merry, and to give part to them that had nothing, and to make great cheer;",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "because they understood the words wherein they were instructed, and for the which they had been assembled.",
+      "highlights": []
+    }
+  ]
+}
