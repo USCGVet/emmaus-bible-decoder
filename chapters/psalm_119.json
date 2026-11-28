@@ -1,0 +1,1005 @@
+{
+  "book": "Psalm",
+  "chapter": 119,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The longest chapter in the entire Bible (`176` verses = `22` eight-verse stanzas matching all `22` letters of the Hebrew alphabet from `Aleph` to `Tav`), celebrating God’s written Word under eight covenant synonyms (`Torah`, testimonies, precepts, statutes, commandments, judgments, word, oracle) in nearly every single verse! Highlights Emmaus’s own charter prayer (`v. 18` — *Unveil mine eyes!* ↔ `Luke 24:31, 45`), God’s eternal Word settled in heaven (`v. 89`), **`v. 103` (Personal Note — *God’s Words Sweeter Than Honey*, pairing `Psalm 119:103` directly with Samson’s Lion-and-Honey Riddle in `Judges 14:18`!)**, the lamp to our feet (`v. 105`), great peace without stumbling (`v. 165`), and the astonishing humble final verse (`v. 176`): after 175 verses extolling the Torah, the psalmist still cries out as a lost sheep needing the Good Shepherd to come seek him (`Luke 15:4–7`)!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Alleluia. Blessed are the blameless in the way, who walk in the law of the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Blessed are they that search out his testimonies: they will diligently seek him with the whole heart.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "For they that work iniquity have not walked in his ways.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Thou hast commanded [us] diligently to keep thy precepts.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "O that my ways were directed to keep thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Then shall I not be ashamed, when I have respect to all thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "I will give thee thanks with uprightness of heart, when I have learnt the judgments of thy righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "I will keep thine ordinances: O forsake me not greatly.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "Wherewith shall a young man direct his way? by keeping thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "With my whole heart have I diligently sought thee: cast me not away from thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "I have hidden thine oracles in my heart, that I might not sin against thee.",
+      "highlights": [
+        {
+          "phrase": "I have hidden thine oracles in my heart, that I might not sin against thee.",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "Treasuring God’s Oracles Inside the Heart — The Living Armor Against Sin",
+          "hebrew": "בְּלִבִּי צָפַנְתִּי אִמְרָתֶךָ לְמַעַן לֹא אֶחֱטָא־לָךְ (“In my heart I have treasured up Your word/oracle [imratekha], that I might not sin against You.”)",
+          "lxx_greek": "ἐν τῇ καρδίᾳ μου ἔκρυψα τὰ λόγιά σου, ὅπως ἂν μὴ ἁμάρτω σοι (“In my heart I hid Your oracles [logia], so that I might not sin against You.”)",
+          "emmaus_note": "Hebrew `tzafanti` means to *store up like hidden treasure* (`Prov 2:1`), and LXX `τὰ λόγια` (“the living oracles,” `Acts 7:38; Rom 3:2`) echoes `Deuteronomy 6:6` and foreshadows Jeremiah’s New Covenant promise (`Jer 31:33`, “I will put My law in their inward parts, and write it in their hearts”). Jesus modeled `v. 11` directly in the wilderness (`Matt 4:1–11`), answering every temptation with Scripture stored in His heart.",
+          "cross_refs": [
+            "Deuteronomy 6:6",
+            "Jeremiah 31:33",
+            "Matthew 4:4-10",
+            "Colossians 3:16"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "Blessed art thou, O Lord: teach me thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "With my lips have I declared all the judgments of thy mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "I have delighted in the way of thy testimonies, [as much] as in all riches.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "I will meditate on thy commandments, and consider thy ways.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "I will meditate on thine ordinances: I will not forget thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "Render a recompence to thy servant: [so] shall I live, and keep thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "Unveil thou mine eyes, and I shall perceive wondrous things out of thy law.",
+      "highlights": [
+        {
+          "phrase": "Unveil thou mine eyes, and I shall perceive wondrous things out of thy law.",
+          "category": "typology",
+          "confidence": "Locked Text",
+          "headline": "The Road to Emmaus Prayer — Unveiling Eyes to See Christ in the Law",
+          "hebrew": "גַּל־עֵינַי וְאַבִּיטָה נִפְלָאוֹת מִתּוֹרָתֶךָ (“Uncover/unveil my eyes, that I may behold wondrous things [nifla’ot] out of Your Torah.”)",
+          "lxx_greek": "ἀποκάλυψον τοὺς ὀφθαλμούς μου, καὶ κατανοήσω τὰ θαυμάσια ἐκ τοῦ νόμου σου (“Uncover/apocalypse my eyes, and I shall perceive the wondrous things out of Your Law.”)",
+          "emmaus_note": "Look at the exact LXX verb: **`ἀποκάλυψον`** (*apokalypson* — “unveil / lift the veil,” same root as `Apocalypse / Revelation`!). Without the Spirit lifting the veil (`2 Cor 3:14–16`), a reader can memorize the Law and still miss its heart; when Jesus opened the Scriptures on the Road to Emmaus (`Luke 24:27, 31, 45`), their eyes were opened and they beheld the wondrous things (`nifla’ot`, `Isa 9:6`) concerning Himself in Moses and the Prophets!",
+          "cross_refs": [
+            "Luke 24:27-32",
+            "Luke 24:45",
+            "2 Corinthians 3:14-16",
+            "Ephesians 1:18"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "I am a stranger in the earth: hide not thy commandments from me.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "My soul has longed exceedingly for thy judgments at all times.",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "Thou hast rebuked the proud: cursed are they that turn aside from thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "Remove from me reproach and contempt; for I have sought out thy testimonies.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For princes sat and spoke against me: but thy servant was meditating on thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 24,
+      "text": "For thy testimonies are my meditation, and thine ordinances are my counsellors.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "My soul has cleaved to the ground; quicken thou me according to thy word.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "I declared my ways, and thou didst hear me; teach me thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 27,
+      "text": "Instruct me in the way of thine ordinances; and I will meditate on thy wondrous works.",
+      "highlights": []
+    },
+    {
+      "verse": 28,
+      "text": "My soul has slumbered for sorrow; strengthen thou me with thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 29,
+      "text": "Remove from me the way of iniquity; and be merciful to me by thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 30,
+      "text": "I have chosen the way of truth; and have not forgotten thy judgments.",
+      "highlights": []
+    },
+    {
+      "verse": 31,
+      "text": "I have cleaved to thy testimonies, O Lord; put me not to shame.",
+      "highlights": []
+    },
+    {
+      "verse": 32,
+      "text": "I ran the way of thy commandments, when thou didst enlarge my heart.",
+      "highlights": []
+    },
+    {
+      "verse": 33,
+      "text": "Teach me, O Lord, the way of thine ordinances, and I will seek it out continually.",
+      "highlights": []
+    },
+    {
+      "verse": 34,
+      "text": "Instruct me, and I will search out thy law, and will keep it with my whole heart.",
+      "highlights": []
+    },
+    {
+      "verse": 35,
+      "text": "Guide me in the path of thy commandments; for I have delighted in it.",
+      "highlights": []
+    },
+    {
+      "verse": 36,
+      "text": "Incline mine heart to thy testimonies, and not to covetousness.",
+      "highlights": []
+    },
+    {
+      "verse": 37,
+      "text": "Turn away mine eyes that I may not behold vanity: quicken thou me in thy way.",
+      "highlights": []
+    },
+    {
+      "verse": 38,
+      "text": "Confirm thine oracle to thy servant, that he may fear thee.",
+      "highlights": []
+    },
+    {
+      "verse": 39,
+      "text": "Take away my reproach which I have feared: for thy judgments are good.",
+      "highlights": []
+    },
+    {
+      "verse": 40,
+      "text": "Behold, I have desired thy commandments: quicken me in thy righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 41,
+      "text": "And let thy mercy come upon me, O Lord; [even] thy salvation, according to thy word.",
+      "highlights": []
+    },
+    {
+      "verse": 42,
+      "text": "And [so] I shall render an answer to them that reproach me: for I have trusted in thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 43,
+      "text": "And take not the word of truth utterly out of my mouth; for I have hoped in thy judgments.",
+      "highlights": []
+    },
+    {
+      "verse": 44,
+      "text": "So shall I keep thy law continually, for ever and ever.",
+      "highlights": []
+    },
+    {
+      "verse": 45,
+      "text": "I walked also at large: for I sought out thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 46,
+      "text": "And I spoke of thy testimonies before kings, and was not ashamed.",
+      "highlights": []
+    },
+    {
+      "verse": 47,
+      "text": "And I meditated on thy commandments, which I loved exceedingly.",
+      "highlights": []
+    },
+    {
+      "verse": 48,
+      "text": "And I lifted up my hands to thy commandments which I loved; and I meditated in thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 49,
+      "text": "Remember thy words to thy servant, wherein thou hast made me hope.",
+      "highlights": []
+    },
+    {
+      "verse": 50,
+      "text": "This has comforted me in mine affliction: for thine oracle has quickened me.",
+      "highlights": []
+    },
+    {
+      "verse": 51,
+      "text": "The proud have transgressed exceedingly; but I swerved not from thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 52,
+      "text": "I remembered thy judgments of old, O Lord; and was comforted.",
+      "highlights": []
+    },
+    {
+      "verse": 53,
+      "text": "Despair took hold upon me, because of the sinners who forsake thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 54,
+      "text": "Thine ordinances were my songs in the place of my sojourning.",
+      "highlights": []
+    },
+    {
+      "verse": 55,
+      "text": "I remembered thy name, O Lord, in the night, and kept thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 56,
+      "text": "This I had, because I diligently sought thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 57,
+      "text": "Thou art my portion, O Lord: I said that I would keep thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 58,
+      "text": "I besought thy favour with my whole heart: have mercy upon me according to thy word.",
+      "highlights": []
+    },
+    {
+      "verse": 59,
+      "text": "I thought on thy ways, and turned my feet to thy testimonies.",
+      "highlights": []
+    },
+    {
+      "verse": 60,
+      "text": "I prepared myself, (and was not terrified,) to keep thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 61,
+      "text": "The snares of sinners entangled me: but I forgot not thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 62,
+      "text": "At midnight I arose, to give thanks to thee for the judgments of thy righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 63,
+      "text": "I am a companion of all them that fear thee, and of them that keep thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 64,
+      "text": "O Lord, the earth is full of thy mercy: teach me thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 65,
+      "text": "Thou hast wrought kindly with thy servant, O Lord, according to thy word.",
+      "highlights": []
+    },
+    {
+      "verse": 66,
+      "text": "Teach me kindness, and instruction, and knowledge: for I have believed thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 67,
+      "text": "Before I was afflicted, I transgressed; therefore have I kept thy word.",
+      "highlights": []
+    },
+    {
+      "verse": 68,
+      "text": "Good art thou, O Lord; therefore in thy goodness teach me thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 69,
+      "text": "The injustice of the proud has been multiplied against me: but I will search out thy commandments with all my heart.",
+      "highlights": []
+    },
+    {
+      "verse": 70,
+      "text": "Their heart has been curdled like milk; but I have meditated on thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 71,
+      "text": "[It is] good for me that thou hast afflicted me; that I might learn thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 72,
+      "text": "The law of thy mouth is better to me than thousands of gold and silver.",
+      "highlights": []
+    },
+    {
+      "verse": 73,
+      "text": "Thy hands have made me, and fashioned me: instruct me, that I may learn thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 74,
+      "text": "They that fear thee will see me and rejoice: for I have hoped in thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 75,
+      "text": "I know, O Lord, that thy judgments are righteousness, and [that] thou in truthfulness hast afflicted me.",
+      "highlights": []
+    },
+    {
+      "verse": 76,
+      "text": "Let, I pray thee, thy mercy be to comfort me, according to thy word to thy servant.",
+      "highlights": []
+    },
+    {
+      "verse": 77,
+      "text": "Let thy compassions come to me, that I may live: for thy law is my meditation.",
+      "highlights": []
+    },
+    {
+      "verse": 78,
+      "text": "Let the proud be ashamed; for they transgressed against me unjustly: but I will meditate in thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 79,
+      "text": "Let those that fear thee, and those that know thy testimonies, turn to me.",
+      "highlights": []
+    },
+    {
+      "verse": 80,
+      "text": "Let mine heart be blameless in thine ordinances, that I may not be ashamed.",
+      "highlights": []
+    },
+    {
+      "verse": 81,
+      "text": "My soul faints for thy salvation: I have hoped in thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 82,
+      "text": "Mine eyes failed [in waiting] for thy word, saying, When wilt thou comfort me?",
+      "highlights": []
+    },
+    {
+      "verse": 83,
+      "text": "For I am become as a bottle in the frost: [yet] I have not forgotten thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 84,
+      "text": "How many are the days of thy servant? when wilt thou execute judgment for me on them that persecute me?",
+      "highlights": []
+    },
+    {
+      "verse": 85,
+      "text": "Transgressors told me [idle tales]; but not according to thy law, O Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 86,
+      "text": "All thy commandments are truth; they persecuted me unjustly; help thou me.",
+      "highlights": []
+    },
+    {
+      "verse": 87,
+      "text": "They nearly made an end of me in the earth; but I forsook not thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 88,
+      "text": "Quicken me according to thy mercy; so shall I keep the testimonies of thy mouth.",
+      "highlights": []
+    },
+    {
+      "verse": 89,
+      "text": "Thy word, O Lord, abides in heaven for ever.",
+      "highlights": [
+        {
+          "phrase": "Thy word, O Lord, abides in heaven for ever.",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "Settled Forever in Heaven — The Eternal Word (`Logos`) Sustaining Creation",
+          "hebrew": "לְעוֹלָם יְהוָה דְּבָרְךָ נִצָּב בַּשָּׁמָיִם (“Forever, O YHWH, Your word [davarkha] stands firmly fixed in the heavens.”)",
+          "lxx_greek": "Εἰς τὸν αἰῶνα, κύριε, ὁ λόγος σου διαμένει ἐν τῷ οὐρανῷ (“Unto the age, O Lord, Your Word [ho Logos sou] abides in heaven.”)",
+          "emmaus_note": "The `Lamed` stanza (`vv. 89–96`) lifts God’s Word (`ὁ λόγος σου`) above time and space: the cosmos itself continues standing by His ordinance (`vv. 90–91`), echoing Jesus’s oath in `Matthew 24:35` (“Heaven and earth shall pass away, but My words shall not pass away”) and Peter’s quotation of `Isa 40:8` in `1 Peter 1:25` (“the word of the Lord endureth for ever”).",
+          "cross_refs": [
+            "Matthew 24:35",
+            "1 Peter 1:25",
+            "Isaiah 40:8",
+            "John 1:1-3"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 90,
+      "text": "Thy truth [endures] to all generations; thou hast founded the earth, and it abides.",
+      "highlights": []
+    },
+    {
+      "verse": 91,
+      "text": "The day continues by thy arrangement; for all things are thy servants.",
+      "highlights": []
+    },
+    {
+      "verse": 92,
+      "text": "Were it not that thy law is my meditation, then I should have perished in mine affliction.",
+      "highlights": []
+    },
+    {
+      "verse": 93,
+      "text": "I will never forget thine ordinances; for with them thou hast quickened me.",
+      "highlights": []
+    },
+    {
+      "verse": 94,
+      "text": "I am thine, save me; for I have sought out thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 95,
+      "text": "Sinners laid wait for me to destroy me; [but] I understood thy testimonies.",
+      "highlights": []
+    },
+    {
+      "verse": 96,
+      "text": "I have seen an end of all perfection; [but] thy commandment is very broad.",
+      "highlights": []
+    },
+    {
+      "verse": 97,
+      "text": "How I have loved thy law, O Lord! it is my meditation all the day.",
+      "highlights": []
+    },
+    {
+      "verse": 98,
+      "text": "Thou hast made me wiser than mine enemies [in] thy commandment; for it is mine for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 99,
+      "text": "I have more understanding than all my teachers; for thy testimonies are my meditation.",
+      "highlights": []
+    },
+    {
+      "verse": 100,
+      "text": "I understand more than the aged; because I have sought out thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 101,
+      "text": "I have kept back my feet from every evil way, that I might keep thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 102,
+      "text": "I have not declined from thy judgments; for thou hast instructed me.",
+      "highlights": []
+    },
+    {
+      "verse": 103,
+      "text": "How sweet are thine oracles to my throat! more so than honey to my mouth!",
+      "highlights": [
+        {
+          "phrase": "How sweet are thine oracles to my throat! more so than honey to my mouth!",
+          "category": "typology",
+          "confidence": "Locked Text",
+          "headline": "Sweeter Than Honey — Psalm 119:103 & Samson’s Lion-and-Honey Riddle (`Judges 14:18`)",
+          "hebrew": "מַה־נִּמְלְצוּ לְחִכִּי אִמְרָתֶךָ מִדְּבַשׁ לְפִי (“How smooth/sweet are Your words to my palate — sweeter than honey to my mouth!”)",
+          "lxx_greek": "ὡς γλυκέα τῷ λάρυγγί μου τὰ λόγιά σου, ὑπὲρ μέλι τῷ στόματί μου (“How sweet to my throat are Your oracles — beyond honey to my mouth!”)",
+          "emmaus_note": "Your study note **“God’s Words are sweeter than Honey”** unlocks a dazzling typological link by pairing **`Psalm 119:103`** directly with **`Judges 14:18`**: *“What is sweeter than honey? And what is stronger than a lion?”* In `Judges 14`, Samson tears apart the young lion bare-handed and later scoops sweet honey straight out of the slain lion’s carcass (`Judg 14:8–14`, *“Out of the eater came forth meat, and out of the strong came forth sweetness”*). Read through the Emmaus lens, **Christ is the Lion of the Tribe of Judah** (`Rev 5:5`) who conquered the roaring lion of death and Satan (`1 Pet 5:8`) — and out of His victory flows the living Word that is **sweeter than honey** (`Ps 19:10; Ezek 3:3; Rev 10:9–10`) and anchors your entire Biblical Sweetness Chain (`Ps 16:11; 34:8; Prov 3:24; Song 2:3`)!",
+          "cross_refs": [
+            "Judges 14:14-18",
+            "Psalm 19:10",
+            "Ezekiel 3:3",
+            "Revelation 10:9-10"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 104,
+      "text": "I gain understanding by thy commandments: therefore I have hated every way of unrighteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 105,
+      "text": "Thy law is a lamp to my feet, and a light to my paths.",
+      "highlights": [
+        {
+          "phrase": "Thy law is a lamp to my feet, and a light to my paths.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "A Lamp to My Feet — Navigating a Dark World One Step at a Time",
+          "hebrew": "נֵר־לְרַגְלִי דְבָרֶךָ וְאוֹר לִנְתִיבָתִי (“A lamp [ner] to my feet is Your word, and a light [or] to my path.”)",
+          "lxx_greek": "λύχνος τοῖς ποσίν μου ὁ νόμος σου καὶ φῶς ταῖς τρίβοις μου (“A lamp to my feet is Your law, and a light to my paths.”)",
+          "emmaus_note": "An ancient clay oil-lamp (`ner / λύχνος`) didn’t floodlight the whole mountain a mile ahead — it cast clear, warm light right around your next step so you wouldn’t stumble in the dark! Peter echoes this exact image in `2 Peter 1:19` (“a more sure word of prophecy… as unto a light [`λύχνῳ`] that shineth in a dark place, until the day dawn”).",
+          "cross_refs": [
+            "2 Peter 1:19",
+            "Proverbs 6:23",
+            "John 8:12",
+            "Psalm 119:130"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 106,
+      "text": "I have sworn and determined to keep the judgments of thy righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 107,
+      "text": "I have been very greatly afflicted, O Lord: quicken me, according to thy word.",
+      "highlights": []
+    },
+    {
+      "verse": 108,
+      "text": "Accept, I pray thee, O Lord, the freewill-offerings of my mouth, and teach me thy judgments.",
+      "highlights": []
+    },
+    {
+      "verse": 109,
+      "text": "My soul is continually in thine hands; and I have not forgotten thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 110,
+      "text": "Sinners spread a snare for me; but I erred not from thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 111,
+      "text": "I have inherited thy testimonies for ever; for they are the joy of my heart.",
+      "highlights": []
+    },
+    {
+      "verse": 112,
+      "text": "I have inclined my heart to perform thine ordinances for ever, in return [for thy mercies].",
+      "highlights": []
+    },
+    {
+      "verse": 113,
+      "text": "I have hated transgressors; but I have loved thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 114,
+      "text": "Thou art my helper and my supporter; I have hoped in thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 115,
+      "text": "Depart from me, ye evil-doers; for I will search out the commandments of my God.",
+      "highlights": []
+    },
+    {
+      "verse": 116,
+      "text": "Uphold me according to thy word, and quicken me; and make me not ashamed of my expectation.",
+      "highlights": []
+    },
+    {
+      "verse": 117,
+      "text": "Help me, and I shall be saved; and I will meditate in thine ordinances continually.",
+      "highlights": []
+    },
+    {
+      "verse": 118,
+      "text": "Thou hast brought to nought all that depart from thine ordinances; for their inward thought is unrighteous.",
+      "highlights": []
+    },
+    {
+      "verse": 119,
+      "text": "I have reckoned all the sinners of the earth as transgressors; therefore have I loved thy testimonies.",
+      "highlights": []
+    },
+    {
+      "verse": 120,
+      "text": "Penetrate my flesh with thy fear; for I am afraid of thy judgments.",
+      "highlights": []
+    },
+    {
+      "verse": 121,
+      "text": "I have done judgment and justice; deliver me not up to them that injure me.",
+      "highlights": []
+    },
+    {
+      "verse": 122,
+      "text": "Receive thy servant for good: let not the proud accuse me falsely.",
+      "highlights": []
+    },
+    {
+      "verse": 123,
+      "text": "Mine eyes have failed for thy salvation, and for the word of thy righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 124,
+      "text": "Deal with thy servant according to thy mercy, and teach me thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 125,
+      "text": "I am thy servant; instruct me, and I shall know thy testimonies.",
+      "highlights": []
+    },
+    {
+      "verse": 126,
+      "text": "[It is] time for the Lord to work: they have utterly broken thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 127,
+      "text": "Therefore have I loved thy commandments more than gold, or the topaz.",
+      "highlights": []
+    },
+    {
+      "verse": 128,
+      "text": "Therefore I directed myself [according] to all thy commandments: I have hated every unjust way.",
+      "highlights": []
+    },
+    {
+      "verse": 129,
+      "text": "Thy testimonies are wonderful: therefore my soul has sought them out.",
+      "highlights": []
+    },
+    {
+      "verse": 130,
+      "text": "The manifestation of thy words will enlighten, and instruct the simple.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The manifestation of thy words will enlighten, and instruct the simple.",
+          "note": "MT literally reads `פֵּתַח דְּבָרֶיךָ` (“the opening/doorway of Your words gives light,” KJV *entrance*); LXX translates `ἡ δήλωσις` (“the clear manifestation/unfolding of Your words”) — the exact Greek term used for the High Priest’s luminous *Urim* in `Exod 28:30`!"
+        }
+      ]
+    },
+    {
+      "verse": 131,
+      "text": "I opened my mouth, and drew breath: for I earnestly longed after thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 132,
+      "text": "Look upon me and have mercy upon me, after the manner of them that love thy name.",
+      "highlights": []
+    },
+    {
+      "verse": 133,
+      "text": "Order my steps according to thy word: and let not any iniquity have dominion over me.",
+      "highlights": []
+    },
+    {
+      "verse": 134,
+      "text": "Deliver me from the false accusation of men: so will I keep thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 135,
+      "text": "Cause thy face to shine upon thy servant: and teach me thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 136,
+      "text": "Mine eyes have been bathed in streams of water, because I kept not thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 137,
+      "text": "Righteous art thou, O Lord, and upright are thy judgments.",
+      "highlights": []
+    },
+    {
+      "verse": 138,
+      "text": "Thou hast commanded righteousness and perfect truth, [as] thy testimonies.",
+      "highlights": []
+    },
+    {
+      "verse": 139,
+      "text": "Thy zeal has quite wasted me: because mine enemies have forgotten thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 140,
+      "text": "Thy word [has been] very fully tried; and thy servant loves it.",
+      "highlights": []
+    },
+    {
+      "verse": 141,
+      "text": "I am young and despised: [yet] I have not forgotten thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 142,
+      "text": "Thy righteousness is an everlasting righteousness, and thy law is truth.",
+      "highlights": []
+    },
+    {
+      "verse": 143,
+      "text": "Afflictions and distresses found me: [but] thy commandments [were] my meditation.",
+      "highlights": []
+    },
+    {
+      "verse": 144,
+      "text": "Thy testimonies [are] an everlasting righteousness: instruct me, and I shall live.",
+      "highlights": []
+    },
+    {
+      "verse": 145,
+      "text": "I cried with my whole heart; hear me, O Lord: I will search out thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 146,
+      "text": "I cried to thee; save me, and I will keep thy testimonies.",
+      "highlights": []
+    },
+    {
+      "verse": 147,
+      "text": "I arose before the dawn, and cried: I hoped in thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 148,
+      "text": "Mine eyes prevented the dawn, that I might meditate on thine oracles.",
+      "highlights": []
+    },
+    {
+      "verse": 149,
+      "text": "Hear my voice, O Lord, according to thy mercy; quicken me according to thy judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 150,
+      "text": "They have drawn nigh who persecuted me unlawfully; and they are far removed from thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 151,
+      "text": "Thou art near, O Lord; and all thy ways are truth.",
+      "highlights": []
+    },
+    {
+      "verse": 152,
+      "text": "I have known of old concerning thy testimonies, that thou hast founded them for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 153,
+      "text": "Look upon mine affliction, and rescue me; for I have not forgotten thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 154,
+      "text": "Plead my cause, and ransom me: quicken me because of thy word.",
+      "highlights": []
+    },
+    {
+      "verse": 155,
+      "text": "Salvation is far from sinners: for they have not searched out thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 156,
+      "text": "Thy mercies, O Lord, are many: quicken me according to thy judgment.",
+      "highlights": []
+    },
+    {
+      "verse": 157,
+      "text": "Many are they that persecute me and oppress me: [but] I have not declined from thy testimonies.",
+      "highlights": []
+    },
+    {
+      "verse": 158,
+      "text": "I beheld men acting foolishly, and I pined away; for they kept not thine oracles.",
+      "highlights": []
+    },
+    {
+      "verse": 159,
+      "text": "Behold, I have loved thy commandments, O Lord: quicken me in thy mercy.",
+      "highlights": []
+    },
+    {
+      "verse": 160,
+      "text": "The beginning of thy words is truth; and all the judgments of thy righteousness [endure] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 161,
+      "text": "Princes persecuted me without a cause, but my heart feared because of thy words.",
+      "highlights": []
+    },
+    {
+      "verse": 162,
+      "text": "I will exult because of thine oracles, as one that finds much spoil.",
+      "highlights": []
+    },
+    {
+      "verse": 163,
+      "text": "I hate and abhor unrighteousness; but I love thy law.",
+      "highlights": []
+    },
+    {
+      "verse": 164,
+      "text": "Seven times in a day have I praised thee because of the judgments of thy righteousness.",
+      "highlights": []
+    },
+    {
+      "verse": 165,
+      "text": "Great peace have they that love thy law: and there is no stumbling-block to them.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Great peace have they that love thy law: and there is no stumbling-block to them.",
+          "note": "Greek `οὐκ ἔστιν αὐτοῖς σκάνδαλον` (“there is no stumbling-block [`skandalon`] in them”) — echoed directly by John in `1 John 2:10` (“He that loveth his brother abideth in the light, and there is none occasion of stumbling [`σκάνδαλον`] in him”)."
+        }
+      ]
+    },
+    {
+      "verse": 166,
+      "text": "I waited for thy salvation, O Lord, and have loved thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 167,
+      "text": "My soul has kept thy testimonies, and loved them exceedingly.",
+      "highlights": []
+    },
+    {
+      "verse": 168,
+      "text": "I have kept thy commandments and thy testimonies; for all my ways are before thee, O Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 169,
+      "text": "Let my supplication come near before thee, O Lord; instruct me according to thine oracle.",
+      "highlights": []
+    },
+    {
+      "verse": 170,
+      "text": "Let my petition come in before thee, O Lord; deliver me according to thine oracle.",
+      "highlights": []
+    },
+    {
+      "verse": 171,
+      "text": "Let my lips utter a hymn, when thou shalt have taught me thine ordinances.",
+      "highlights": []
+    },
+    {
+      "verse": 172,
+      "text": "Let my tongue utter thine oracles; for all thy commandments are righteous.",
+      "highlights": []
+    },
+    {
+      "verse": 173,
+      "text": "Let thine hand be [prompt] to save me; for I have chosen thy commandments.",
+      "highlights": []
+    },
+    {
+      "verse": 174,
+      "text": "I have longed after thy salvation, O Lord; and thy law is my meditation.",
+      "highlights": []
+    },
+    {
+      "verse": 175,
+      "text": "My soul shall live, and shall praise thee; and thy judgments shall help me.",
+      "highlights": []
+    },
+    {
+      "verse": 176,
+      "text": "I have gone astray like a lost sheep; seek thy servant; for I have not forgotten thy commandments.",
+      "highlights": [
+        {
+          "phrase": "I have gone astray like a lost sheep; seek thy servant; for I have not forgotten thy commandments.",
+          "category": "messianic",
+          "confidence": "Locked Text",
+          "headline": "The Climactic Confession of Verse 176 — Even the Torah Lover Needs the Seeking Shepherd!",
+          "hebrew": "תָּעִיתִי כְּשֶׂה אֹבֵד בַּקֵּשׁ עַבְדֶּךָ כִּי מִצְוֺתֶיךָ לֹא שָׁכָחְתִּי (“I have wandered astray like a lost sheep; seek Your servant, for I have not forgotten Your commandments.”)",
+          "lxx_greek": "ἐπλανήθην ὡς πρόβατον ἀπολωλός· ζήτησον τὸν δοῦλόν σου, ὅτι τὰς ἐντολάς σου οὐκ ἐπελαθόμην (“I went astray like a lost sheep; seek Your servant, because I did not forget Your commandments.”)",
+          "emmaus_note": "What an unforgettable Gospel ending to the Bible’s grandest hymn to God’s Law! After `175` verses of loving, meditating on, and delighting in Torah, the psalmist does NOT conclude with self-righteous pride (“Look how flawlessly I kept it!”) — he concludes in raw humility: **“I have gone astray like a lost sheep (`Isa 53:6`) — SEEK Thy servant!”** That final plea of `Psalm 119:176` is answered directly when Jesus declares in **`Luke 19:10`** and **`Luke 15:4–7`**: “For the Son of Man is come **to seek and to save that which was lost**” (`τὸ ἀπολωλός`)!",
+          "cross_refs": [
+            "Luke 15:4-7",
+            "Luke 19:10",
+            "Isaiah 53:6",
+            "1 Peter 2:25"
+          ]
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 118,
+  "exhibits": [
+    {
+      "title": "Psalm 119’s 22-Letter Architecture, Samson’s Honey Riddle (`v. 103`), & the Seeking Shepherd (`v. 176`)",
+      "body": "`Psalm 119` is an eightfold alphabetical cathedral (`22` Hebrew letters × `8` verses each = `176` verses), systematically honoring God’s revelation from `Aleph` to `Tav`. Three Emmaus touchstones stand out: **(1) `v. 18`** prays `ἀποκάλυψον` (*unveil my eyes*) — answered on the Road to Emmaus (`Luke 24:31, 45`); **(2) `v. 103`** ties into your personal **`Judges 14:18`** note — showing that out of the conquered Lion comes living Word *sweeter than honey*; and **(3) `v. 176`** proves that loving God’s Law never makes us self-sufficient — it brings us to cry *“Seek Thy lost sheep!”*, preparing the heart for the Good Shepherd (`Luke 15:4; 19:10`)."
+    }
+  ]
+}

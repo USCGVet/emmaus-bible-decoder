@@ -1,0 +1,217 @@
+{
+  "book": "Psalm",
+  "chapter": 136,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "Known in Jewish liturgy since Second Temple times as **The Great Hallel (`Hallel Ha-Gadol`)** — `26` verses matching the exact numerical value (`gematria`) of the covenant Name **`YHWH` (`10+5+6+5 = 26`)**, with every single verse thundering the antiphonal chorus **“For His mercy (`chesed`) endures forever!”** (`26` times!). Exalting **“God of gods” (`v. 2`) and “Lord of lords” (`v. 3` → `Rev 17:14; 19:16`)**, it marches from Creation (`vv. 4–9`) through the Red Sea Exodus (`vv. 10–15`), Sihon and Og (`vv. 17–22`), down to humble personal rescue — **“remembered us in our low estate!” (`v. 23` → Mary’s Magnificat `Luke 1:48`)** — and daily bread for all flesh (`v. 25`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Alleluia. Give thanks to the Lord: for he is good: for his mercy [endures] for ever.",
+      "highlights": [
+        {
+          "phrase": "Give thanks to the Lord: for he is good: for his mercy [endures] for ever.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Twenty-Six Refrain Beats of “Chesed” — The Antiphonal Heartbeat of the Great Hallel",
+          "hebrew": "הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ (“Give thanks to YHWH, for He is good — for His steadfast covenant love [chesed] endures forever!”)",
+          "lxx_greek": "Ἐξομολογεῖσθε τῷ κυρίῳ, ὅτι ἀγαθός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ (“Give thanks/confess to the Lord, because He is good, because unto the age is His mercy.”)",
+          "emmaus_note": "Every single one of the `26` verses ends with **`ki le-olam chasdo`** (*for His steadfast covenant mercy endures forever* — sung responsively between choir and congregation at Solomon’s Temple dedication `2 Chr 7:3`, Jehoshaphat’s miraculous battle `2 Chr 20:21`, and the Second Temple foundation `Ezra 3:11`!). Notice the profound theological lesson of repeating it 26 times across Creation, Egypt’s plagues, the Red Sea, wilderness guidance, and daily food: **every single act of God — even terrifying judgments against oppressors (`vv. 10, 15, 17–20`) — flows from His unchanging covenant `chesed`!**",
+          "cross_refs": [
+            "2 Chronicles 7:3",
+            "2 Chronicles 20:21",
+            "Ezra 3:11",
+            "Psalm 107:1"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Give thanks to the God of gods: for his mercy [endures] for ever.",
+      "highlights": [
+        {
+          "phrase": "Give thanks to the God of gods: for his mercy [endures] for ever.",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "God of Gods & Lord of Lords — Deuteronomy 10:17 → Revelation 17:14 & 19:16",
+          "hebrew": "הוֹדוּ לֵאלֹהֵי הָאֱלֹהִים כִּי לְעוֹלָם חַסְדּוֹ הוֹדוּ לַאֲדֹנֵי הָאֲדֹנִים (“Give thanks to the God of gods [Elohei ha-elohim]… Give thanks to the Lord of lords [Adonei ha-adonim]!”)",
+          "lxx_greek": "ἐξομολογεῖσθε τῷ θεῷ τῶν θεῶν… ἐξομολογεῖσθε τῷ κυρίῳ τῶν κυρίων (“Give thanks to the God of gods… Give thanks to the Lord of lords!”)",
+          "emmaus_note": "Echoing **`Deuteronomy 10:17`** verbatim, `vv. 1–3` form a majestic triad (`YHWH` · `God of gods` · `Lord of lords`) asserting Israel’s Creator over every angelic prince (`elohim`) and earthly empire! In the New Testament, Paul (`1 Tim 6:15`) and John (`Revelation 17:14; 19:16`) transfer **`Κύριος κυρίων` (“LORD OF LORDS”)** directly onto the returning Lamb Jesus Christ — an unmistakable **Deity Lock**!",
+          "cross_refs": [
+            "Deuteronomy 10:17",
+            "Revelation 17:14",
+            "Revelation 19:16",
+            "1 Timothy 6:15"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Give thanks to the Lord of lords: for his mercy [endures] for ever.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Give thanks to the Lord of lords: for his mercy [endures] for ever.",
+          "note": "In the Mishnah (`Pesachim 10:7`), `Psalm 136` is honored as the **Great Hallel** sung at the climax of Passover — answering every crisis of history with 26 unyielding reminders that God’s `chesed` never breaks."
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "To him who alone has wrought great wonders: for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "To him who made the heavens by understanding; for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "To him who established the earth on the waters; for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "To him who alone made great lights; for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The sun to rule the day; for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "The moon and the stars to rule the night; for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "To him who smote Egypt with their first-born; for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 11,
+      "text": "And brought Israel out of the midst of them; for his mercy [endures] for ever:",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "with a strong hand, and a high arm: for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 13,
+      "text": "To him who divided the Red Sea into parts: for his mercy [endures] for ever:",
+      "highlights": [
+        {
+          "phrase": "To him who divided the Red Sea into parts: for his mercy [endures] for ever:",
+          "category": "typology",
+          "confidence": "Locked Text",
+          "headline": "Dividing the Sea Into Parts (`Gezarim`) — Echoing Abraham’s Covenant Pieces (Gen 15:17)!",
+          "hebrew": "לְגֹזֵר יַם־סוּף לִגְזָרִים כִּי לְעוֹלָם חַסְדּוֹ (“To Him who divided the Red Sea in pieces/parts [li-gezarim], for His steadfast love endures forever!”)",
+          "lxx_greek": "τῷ καταδιελόντι τὴν ἐρυθρὰν θάλασσαν εἰς διαιρέσεις, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ (“To Him who divided the Red Sea into divisions, because His mercy is unto the age.”)",
+          "emmaus_note": "WHAT A HIDDEN HEBREW GEM! The rare plural noun **`גְּזָרִים` (`gezarim` — “cut pieces / divisions”)** occurs in ONLY ONE other verse in the entire Old Testament: **`Genesis 15:17`**, where the smoking furnace and flaming torch of YHWH passed between the **cut covenant pieces (`ha-gezarim`)** swearing the Land of Canaan to Abraham’s seed! By choosing `gezarim` here, the psalmist reveals that the Red Sea literally split open like Abraham’s covenant sacrifice so Israel could walk dry-shod straight toward the Promised Land (`1 Cor 10:1–2`)!",
+          "cross_refs": [
+            "Genesis 15:17",
+            "Exodus 14:21-22",
+            "1 Corinthians 10:1-2",
+            "Psalm 136:21-22"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "text": "and brought Israel through the midst of it: for his mercy [endures] for ever:",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "and overthrew Pharao and his host in the Red Sea: for his mercy endures for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "To him who led his people through the wilderness: for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "To him who smote great kings: for his mercy [endures] for ever:",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "and slew mighty kings; for his mercy [endures] for ever:",
+      "highlights": []
+    },
+    {
+      "verse": 19,
+      "text": "Seon king of the Amorites: for his mercy [endures] for ever:",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "and Og king of Basan: for his mercy [endures] for ever:",
+      "highlights": []
+    },
+    {
+      "verse": 21,
+      "text": "and gave their land [for] an inheritance: for his mercy [endures] for ever:",
+      "highlights": []
+    },
+    {
+      "verse": 22,
+      "text": "even an inheritance to Israel his servant: for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 23,
+      "text": "For the Lord remembered us in our low estate; for his mercy [endures] for ever:",
+      "highlights": [
+        {
+          "phrase": "For the Lord remembered us in our low estate; for his mercy [endures] for ever:",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Remembered in Our Low Estate — Mary’s Magnificat (Luke 1:48) & Global Provision",
+          "hebrew": "שֶׁבְּשִׁפְלֵנוּ זָכַר לָנוּ כִּי לְעוֹלָם חַסְדּוֹ (“It is He who remembered us in our low estate [be-shiflenu], for His steadfast love endures forever!”)",
+          "lxx_greek": "ὅτι ἐν τῇ ταπεινώσει ἡμῶν ἐμνήσθη ἡμῶν ὁ κύριος, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ (“Because in our humiliation/low estate the Lord remembered us, because His mercy is unto the age.”)",
+          "emmaus_note": "Look at the exact LXX noun **`ταπείνωσις`** (*low estate / humiliation*): Mary echoes this very word in **`Luke 1:48`** (“For He hath regarded the **low estate [`ταπείνωσιν`]** of His handmaiden”)! And right after rescuing humble Israel (`vv. 23–24`), `v. 25` widens YHWH’s hand to feed *“all flesh”* (`Matt 6:26`) under the Persian-era royal title **“the God of heaven”** (`v. 26` ↔ `Ezra 1:2; Dan 2:18; Rev 11:13`).",
+          "cross_refs": [
+            "Luke 1:48",
+            "Matthew 6:26",
+            "Ezra 1:2",
+            "Revelation 11:13"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "text": "and redeemed us from our enemies; for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 25,
+      "text": "Who gives food to all flesh; for his mercy [endures] for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 26,
+      "text": "Give thanks to the God of heaven; for his mercy [endures] for ever.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 135,
+  "exhibits": [
+    {
+      "title": "Psalm 136 — 26 Verses for `YHWH` (`10+5+6+5`) & the Hidden `Genesis 15:17` Link (`v. 13`)",
+      "body": "Ancient Jewish commentators noticed that the Great Hallel contains exactly **26** verses — the Hebrew numerical value of the Sacred Name **`יהוה` (`Yod=10 + He=5 + Vav=6 + He=5 = 26`)** — pairing every mighty act from Day 1 of Creation (`vv. 5–9`) to feeding every living creature (`v. 25`) with *“for His `chesed` endures forever.”* And in `v. 13`, the rare word `gezarim` (“divided parts”) links the Red Sea straight back to the severed covenant pieces of `Genesis 15:17`, proving the Exodus was YHWH personally walking through His oath to Abraham."
+    }
+  ]
+}

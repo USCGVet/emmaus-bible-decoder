@@ -1,0 +1,223 @@
+{
+  "book": "Psalm",
+  "chapter": 116,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The fourth psalm of the **Passover Egyptian Hallel** (split in the Septuagint into TWO psalms: `LXX 114:1–9` [= `MT 1–9`] and `LXX 115:1–10` [= `MT 10–19`], omitting `v. 14` because it duplicates `v. 18`)! A deeply personal thanksgiving for rescue from the very pangs of death (`v. 3` → `Acts 2:24`), anchored by **TWO Personal Study Notes**: **`v. 10`** (Paul’s verbatim LXX quotation in **`2 Corinthians 4:13`**, *“I believed, and therefore have I spoken”*) and **`v. 16`** (*“I am thy servant, and the son of thine handmaid”* paired with Mary’s surrender in **`Luke 1:38`**!), plus `v. 11` (*Every man is a liar* → `Rom 3:4`), `v. 13` (*Cup of Salvation* — the Passover 3rd Cup of Blessing, `1 Cor 10:16`!), and `v. 15` (*Precious in the sight of the Lord is the death of His saints*)!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Alleluia. I am well pleased, because the Lord will hearken to the voice of my supplication.",
+      "highlights": [],
+      "lxx_verse": 1
+    },
+    {
+      "verse": 2,
+      "text": "Because he has inclined his ear to me, therefore will I call upon him while I live.",
+      "highlights": [],
+      "lxx_verse": 2
+    },
+    {
+      "verse": 3,
+      "text": "The pangs of death compassed me; the dangers of hell found me: I found affliction and sorrow.",
+      "highlights": [
+        {
+          "phrase": "The pangs of death compassed me; the dangers of hell found me:",
+          "category": "messianic",
+          "confidence": "Locked Text",
+          "headline": "The Pangs of Death Loosed — Peter’s Pentecost Sermon (Acts 2:24)",
+          "hebrew": "אֲפָפוּנִי חֶבְלֵי־מָוֶת וּמְצָרֵי שְׁאוֹל מְצָאוּנִי (“The cords/pangs of death encompassed me; the straits of Sheol laid hold on me.”)",
+          "lxx_greek": "περιέσχον με ὠδῖνες θανάτου, κίνδυνοι ᾅδου εὕροσάν με (“The birth-pangs of death surrounded me; the perils of Hades found me.”)",
+          "emmaus_note": "Exactly as in `Psalm 18:4`, the Septuagint renders Hebrew `chevlei` (*cords/birth-pangs*) with the vivid Greek noun **`ὠδῖνες θανάτου` (“the birth-pangs of death”)** — the exact phrase Peter borrows on Pentecost (`Acts 2:24`: “whom God hath raised up, having loosed **the pains [`ὠδῖνας`] of death**: because it was not possible that He should be holden of it”)! Sung by Jesus Himself at the Last Supper, `Psalm 116` previews both His Gethsemane sorrow (`v. 3`) and His Resurrection victory (`vv. 8–9, 16`)!",
+          "cross_refs": [
+            "Acts 2:24",
+            "Psalm 18:4-5",
+            "Psalm 116:8-9",
+            "Hebrews 5:7"
+          ]
+        }
+      ],
+      "lxx_verse": 3
+    },
+    {
+      "verse": 4,
+      "text": "Then I called on the name of the Lord: O Lord, deliver my soul.",
+      "highlights": [],
+      "lxx_verse": 4
+    },
+    {
+      "verse": 5,
+      "text": "The Lord is merciful and righteous; yea, our God has pity.",
+      "highlights": [],
+      "lxx_verse": 5
+    },
+    {
+      "verse": 6,
+      "text": "The Lord preserves the simple: I was brought low, and he delivered me.",
+      "highlights": [],
+      "lxx_verse": 6
+    },
+    {
+      "verse": 7,
+      "text": "Return to thy rest, O my soul; for the Lord has dealt bountifully with thee.",
+      "highlights": [],
+      "lxx_verse": 7
+    },
+    {
+      "verse": 8,
+      "text": "For he has delivered my soul from death, mine eyes from tears, and my feet from falling.",
+      "highlights": [],
+      "lxx_verse": 8
+    },
+    {
+      "verse": 9,
+      "text": "I shall be well-pleasing before the Lord in the land of the living.",
+      "highlights": [],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 10,
+      "text": "Alleluia. I believed, wherefore I have spoken: but I was greatly afflicted.",
+      "highlights": [
+        {
+          "phrase": "I believed, wherefore I have spoken: but I was greatly afflicted.",
+          "category": "apostolic",
+          "confidence": "Locked Text",
+          "headline": "Paul’s Verbatim LXX Quotation in 2 Corinthians 4:13 — The Spirit of Faith Under Fire",
+          "hebrew": "הֶאֱמַנְתִּי כִּי אֲדַבֵּר אֲנִי עָנִיתִי מְאֹד (“I believed, even when I spoke: ‘I am greatly afflicted!’ ”)",
+          "lxx_greek": "Ἐπίστευσα, διὸ ἐλάλησα· ἐγὼ δὲ ἐταπεινώθην σφόδρα (“I believed, therefore I spoke; but I was greatly humbled/afflicted.”)",
+          "emmaus_note": "Your study note flags **`2 Corinthians 4:13`**, where Paul quotes **`LXX Psalm 115:1` (`MT 116:10`)** word-for-word (`Ἐπίστευσα, διὸ ἐλάλησα` — “I believed, and therefore have I spoken”)! Notice WHY the Septuagint’s exact causal conjunction **`διό`** (*therefore*) is a smoking gun: in Hebrew, `ki` can be translated “even when,” whereas the LXX rendered it `διό` (“therefore”), and Paul adopts that exact LXX wording to explain why persecuted apostles keep preaching the Resurrection even while “always delivered unto death for Jesus’ sake” (`2 Cor 4:11–14`)!",
+          "cross_refs": [
+            "2 Corinthians 4:13-14",
+            "Romans 10:9-10",
+            "Psalm 116:11",
+            "Acts 4:20"
+          ]
+        }
+      ],
+      "lxx_verse": 1
+    },
+    {
+      "verse": 11,
+      "text": "And I said in mine amazement, Every man is a liar.",
+      "highlights": [],
+      "lxx_verse": 2,
+      "glosses": [
+        {
+          "phrase": "And I said in mine amazement, Every man is a liar.",
+          "note": "Exact verbatim LXX phrase (`πᾶς ἄνθρωπος ψεύστης`) quoted by Paul in **`Romans 3:4`** (“yea, let God be true, but **every man a liar**”) right alongside `LXX Psalm 50:4 [MT 51:4]`!"
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "What shall I render to the Lord for all the things wherein he has rewarded me?",
+      "highlights": [],
+      "lxx_verse": 3
+    },
+    {
+      "verse": 13,
+      "text": "I will take the cup of salvation, and call upon the name of the Lord.",
+      "highlights": [
+        {
+          "phrase": "I will take the cup of salvation, and call upon the name of the Lord.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "The Cup of Salvation (`Yeshuot`) — Passover Cup of Blessing & 1 Corinthians 10:16",
+          "hebrew": "כּוֹס־יְשׁוּעוֹת אֶשָּׂא וּבְשֵׁם יְהוָה אֶקְרָא (“I will lift up the cup of salvations [kos-yeshuot], and call upon the name of YHWH!”)",
+          "lxx_greek": "ποτήριον σωτηρίου λήμψομαι καὶ τὸ ὄνομα κυρίου ἐπικαλέσομαι (“I will take the cup of salvation, and I will call upon the name of the Lord.”)",
+          "emmaus_note": "In the Passover Seder liturgy, right as `Psalm 116` was chanted, the host lifted the **Third Cup** — the *Cup of Redemption / Cup of Blessing* (`1 Cor 10:16`, “the cup of blessing which we bless, is it not the communion of the blood of Christ?”) — which Jesus lifted on the night of His betrayal declaring, “This cup is the New Testament in My blood!” (`Luke 22:20`). Notice too that Hebrew uses plural **`Yeshuot`** (*full, overflowing salvations*, root of `Yeshua` = Jesus!), paired with calling on the Name of the Lord (`Joel 2:32; Rom 10:13`) and offering the `Todah` sacrifice of praise (`v. 17` → `Heb 13:15`)!",
+          "cross_refs": [
+            "Luke 22:20",
+            "1 Corinthians 10:16",
+            "Hebrews 13:15",
+            "Romans 10:13"
+          ]
+        }
+      ],
+      "lxx_verse": 4
+    },
+    {
+      "verse": 14,
+      "text": "[Omitted in the Septuagint]",
+      "highlights": [],
+      "lxx_verse": 5
+    },
+    {
+      "verse": 15,
+      "text": "Precious in the sight of the Lord is the death of his saints.",
+      "highlights": [
+        {
+          "phrase": "Precious in the sight of the Lord is the death of his saints.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "Costly & Precious to God — No Saint Dies Accidentally or Cheaply",
+          "hebrew": "יָקָר בְּעֵינֵי יְהוָה הַמָּוְתָה לַחֲסִידָיו (“Precious/costly [yaqar] in the eyes of YHWH is the death of His faithful ones [chasidav].”)",
+          "lxx_greek": "τίμιος ἐναντίον κυρίου ὁ θάνατος τῶν ὁσίων αὐτοῦ (“Precious/costly before the Lord is the death of His holy ones.”)",
+          "emmaus_note": "Hebrew `yaqar` (`יָקָר` / LXX `τίμιος`) carries a rich double weight: (1) **“costly / weighty”** — God never regards the martyrdom or passing of His faithful ones (`chasidim`) lightly (`Ps 72:14`, “precious shall their blood be in His sight”); and (2) **“treasured / precious”** — when a saint’s earthly race ends, it is not a tragic loss to darkness, but a homecoming into the Father’s presence (`2 Cor 5:8; Phil 1:21–23; Rev 14:13`).",
+          "cross_refs": [
+            "Psalm 72:14",
+            "Revelation 14:13",
+            "Philippians 1:21-23",
+            "2 Corinthians 5:8"
+          ]
+        }
+      ],
+      "lxx_verse": 6
+    },
+    {
+      "verse": 16,
+      "text": "O Lord, I am thy servant; I am thy servant, and the son of thine handmaid: thou hast burst my bonds asunder.",
+      "highlights": [
+        {
+          "phrase": "O Lord, I am thy servant; I am thy servant, and the son of thine handmaid: thou hast burst my bonds asunder.",
+          "category": "typology",
+          "confidence": "Locked Text",
+          "headline": "“Son of Thine Handmaid” — Linking Psalm 116:16 Directly to Mary in Luke 1:38!",
+          "hebrew": "אָנָּה יְהוָה כִּי־אֲנִי עַבְדֶּךָ אֲנִי־עַבְדְּךָ בֶּן־אֲמָתֶךָ פִּתַּחְתָּ לְמוֹסֵרָי (“O YHWH, I am Your servant; I am Your servant, the son of Your handmaid [ben-amatekha]; You have loosed my bonds!”)",
+          "lxx_greek": "ὦ κύριε, ἐγὼ δοῦλός σου, ἐγὼ δοῦλός σου καὶ υἱὸς τῆς παιδίσκης σου· διέρρηξας τοὺς δεσμούς μου (“O Lord, I am Your servant, I am Your servant and the son of Your handmaid; You have burst my bonds asunder.”)",
+          "emmaus_note": "What a jewel of a connection in your personal note! Pairing **`Psalm 116:16`** (*“I am thy servant, and the son of thine handmaid”*, echoed in `Ps 86:16`) directly with **`Luke 1:38`** (*“And Mary said, Behold **the handmaid of the Lord** [`ἡ δούλη κυρίου`]; be it unto me according to thy word”*) reveals a breathtaking Messianic touch: in ancient Israel, a “son of Your handmaid” was a servant *born inside the Master’s own household* (`Exod 21:4; Lev 22:11`) — belonging to God from the very womb! When Jesus sang `Psalm 116:16` at the Last Supper, He literally stood as the **Servant of YHWH** (`Isa 42:1; Phil 2:7`), the virgin-born **Son of the Lord’s Handmaid Mary**, confident that the Father would burst the bonds of death asunder (`Acts 2:24`)!",
+          "cross_refs": [
+            "Luke 1:38",
+            "Luke 1:48",
+            "Psalm 86:16",
+            "Philippians 2:7"
+          ]
+        }
+      ],
+      "lxx_verse": 7
+    },
+    {
+      "verse": 17,
+      "text": "I will offer to thee the sacrifice of praise, and will call upon the name of the Lord.",
+      "highlights": [],
+      "lxx_verse": 8,
+      "glosses": [
+        {
+          "phrase": "I will offer to thee the sacrifice of praise, and will call upon the name of the Lord.",
+          "note": "Hebrew `זֶבַח תּוֹדָה` (`zevach todah` / LXX `θυσίαν αἰνέσεως` — “sacrifice of praise”), quoted in `Hebrews 13:15`. Note also why `v. 14` displays `[Omitted in the Septuagint]`: in the LXX (`Ps 115`), `MT 116:14` is absent as a duplicate of `v. 18` (`LXX 115:9`)."
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "text": "I will pay my vows unto the Lord, in the presence of all his people,",
+      "highlights": [],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 19,
+      "text": "in the courts of the Lord's house, in the midst of thee, Jerusalem.",
+      "highlights": [],
+      "lxx_verse": 10
+    }
+  ],
+  "lxx_chapter": "114-115",
+  "exhibits": [
+    {
+      "title": "Psalm 116’s Three Apostolic Locks — `2 Cor 4:13` (`v. 10`), `Rom 3:4` (`v. 11`), & Mary the Handmaid (`v. 16` ↔ `Luke 1:38`)",
+      "body": "Sung by Jesus and the Twelve during the Last Supper Passover Hallel, `Psalm 116` packs an extraordinary cluster of New Testament hooks: **(1) `v. 10 → 2 Cor 4:13`** (your note: Paul’s verbatim LXX faith-cry under affliction); **(2) `v. 11 → Rom 3:4`** (Paul’s verbatim LXX “every man a liar”); **(3) `v. 13 → Luke 22:20 / 1 Cor 10:16`** (the Passover Cup of Salvation); and **(4) `v. 16 ↔ Luke 1:38`** (your note: Messiah literally singing *“I am Thy servant, the son of Thine handmaid”* — fulfilling Mary’s faithful fiat and looking straight past the cords of death (`v. 3`) to the bursting of the tomb!)."
+    }
+  ]
+}

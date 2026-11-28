@@ -1,0 +1,91 @@
+{
+  "book": "Psalm",
+  "chapter": 123,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The fourth Song of Ascents — a four-verse jewel of total, focused dependence on God under scorn (`vv. 1–4`). Turning its gaze higher than `Psalm 121`’s earthly hills straight up to “Thee who dwellest in heaven” (`v. 1`), Israel waits on YHWH with the attentive, unblinking eyes of a servant watching the slightest gesture of a master’s hand (`v. 2`), crying twice for mercy (“Have pity upon us, O Lord, have pity upon us!” `v. 3`) while saturated with the contempt of the proud and complacent (`vv. 3–4`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Song of Degrees. Unto thee who dwellest in heaven have I lifted up mine eyes.",
+      "highlights": [
+        {
+          "phrase": "Unto thee who dwellest in heaven have I lifted up mine eyes.",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "Higher Than the Hills — Eyes Lifted Straight to the Heavenly Throne",
+          "hebrew": "אֵלֶיךָ נָשָׂאתִי אֶת־עֵינַי הַיֹּשְׁבִי בַּשָּׁמָיִם (“To You I lift up my eyes, O You who sit enthroned in the heavens!”)",
+          "lxx_greek": "Πρὸς σὲ ἦρα τοὺς ὀφθαλμούς μου τὸν κατοικοῦντα ἐν τῷ οὐρανῷ (“Unto You I lifted up my eyes — You who dwell in heaven.”)",
+          "emmaus_note": "Notice the upward lift across the opening Songs of Ascents: `Psalm 121:1` lifted eyes to *the mountains*; `Psalm 123:1` lifts eyes above every earthly throne straight to **“Our Father which art in heaven”** (`Matt 6:9; Ps 2:4; 115:3`). When human courts despise God’s people (`vv. 3–4`), the believer’s first instinct is to look up (`Heb 12:2`, “looking unto Jesus”).",
+          "cross_refs": [
+            "Matthew 6:9",
+            "Hebrews 12:2",
+            "Psalm 121:1",
+            "Psalm 2:4"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Behold, as the eyes of servants [are directed] to the hands of their masters, [and] as the eyes of a maid-servant to the hands of her mistress; so our eyes [are directed] to the Lord our God, until he have mercy upon us.",
+      "highlights": [
+        {
+          "phrase": "Behold, as the eyes of servants [are directed] to the hands of their masters, [and] as the eyes of a maid-servant to the hands of her mistress; so our eyes [are directed] to the Lord our God, until he have mercy upon us.",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "Watching the Master’s Hand — Silent, Attentive Obedience & Waiting for Mercy",
+          "hebrew": "הִנֵּה כְעֵינֵי עֲבָדִים אֶל־יַד אֲדוֹנֵיהֶם כְּעֵינֵי שִׁפְחָה אֶל־יַד גְּבִרְתָּהּ כֵּן עֵינֵינוּ אֶל־יְהוָה אֱלֹהֵינוּ עַד שֶׁיְּחָנֵּנוּ (“Behold, as the eyes of servants look to the hand of their master, as the eyes of a maidservant to the hand of her mistress, so our eyes look to YHWH our God until He has mercy upon us.”)",
+          "lxx_greek": "ἰδοὺ ὡς ὀφθαλμοὶ δούλων εἰς χεῖρας τῶν κυρίων αὐτῶν, ὡς ὀφθαλμοὶ παιδίσκης εἰς χεῖρας τῆς κυρίας αὐτῆς, οὕτως οἱ ὀφθαλμοὶ ἡμῶν πρὸς κύριον τὸν θεὸν ἡμῶν, ἕως οὗ οἰκτιρήσαι ἡμᾶς (“Behold, as the eyes of bondservants to the hands of their masters, as the eyes of a maidservant to the hands of her mistress, so our eyes are unto the Lord our God until He have pity upon us.”)",
+          "emmaus_note": "In ancient Near Eastern households, skilled attendants didn’t wait for shouted commands — they watched their master’s or mistress’s **hand** both for every silent direction AND for daily provision and protection (`Ps 104:28; 145:16`). Notice too how `v. 2` honors BOTH male servants (`עֲבָדִים`) and female servants (`שִׁפְחָה`), uniting the entire household of faith in patient waiting (`Luke 1:38`, Mary calling herself “the handmaid of the Lord”!).",
+          "cross_refs": [
+            "Luke 1:38",
+            "Psalm 145:15-16",
+            "2 Chronicles 20:12",
+            "Acts 16:17"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Have pity upon us, O Lord, have pity upon us: for we are exceedingly filled with contempt.",
+      "highlights": [
+        {
+          "phrase": "Have pity upon us, O Lord, have pity upon us: for we are exceedingly filled with contempt.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "“Kyrie Eleison!” — The Prayer of the Despised Remnant",
+          "hebrew": "חָנֵּנוּ יְהוָה חָנֵּנוּ כִּי־רַב שָׂבַעְנוּ בוּז (“Be gracious to us, O YHWH, be gracious to us, for we have had more than enough of contempt!”)",
+          "lxx_greek": "ἐλέησον ἡμᾶς, κύριε, ἐλέησον ἡμᾶς, ὅτι ἐπὶ πολὺ ἐπλήσθημεν ἐξουδενώσεως (“Have mercy on us, Lord, have mercy on us, because we have been exceedingly filled with contempt.”)",
+          "emmaus_note": "Here is the exact Greek liturgical cry **`Ἐλέησον ἡμᾶς, κύριε` (*Lord, have mercy on us!*)** that blind Bartimaeus (`Mark 10:47`), the ten lepers (`Luke 17:13`), and the Canaanite mother (`Matt 15:22`) cried out to Jesus! Whether spoken by post-exilic Jews mocked by Sanballat and Tobiah while rebuilding Jerusalem’s wall (`Neh 2:19; 4:1–4`) or by believers bearing the reproach of Christ (`Heb 13:13; 1 Cor 4:13`), God answers those who cast their scorn upward rather than retaliating in pride (`v. 4`).",
+          "cross_refs": [
+            "Nehemiah 4:1-4",
+            "Mark 10:47",
+            "1 Corinthians 4:12-13",
+            "Hebrews 13:13"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "[Yea], our soul has been exceedingly filled [with it]: [let] the reproach [be] to them that are at ease, and contempt to the proud.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "[let] the reproach [be] to them that are at ease, and contempt to the proud.",
+          "note": "MT says literally “our soul is exceedingly filled with the scorn of those at ease, and with the contempt of the proud” — the LXX turns the last clause into a prayer of reversal (`Amos 6:1`, “Woe to them that are at ease in Zion”; `Jas 4:6`, “God resisteth the proud”)."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 122,
+  "exhibits": [
+    {
+      "title": "Psalm 123 — The Antidote to Worldly Scorn (`Nehemiah 4` & `Mark 10:47`)",
+      "body": "Known historically as the *Oculus Sperans* (“The Hoping Eye”), `Psalm 123` uses “eyes” four times in two verses (`vv. 1–2`) to cure the sting of human mockery (`vv. 3–4`). Instead of staring at arrogant oppressors (`v. 4`, echoing Sanballat’s sneering in `Nehemiah 4:1–4`), the pilgrim locks eyes on the pierced, generous Hand of the heavenly Master (`v. 2`) and prays `Kyrie Eleison` (*“Have mercy upon us, O Lord!”*, `v. 3`) until deliverance arrives in `Psalm 124`."
+    }
+  ]
+}

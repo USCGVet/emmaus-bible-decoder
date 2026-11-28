@@ -1,0 +1,117 @@
+{
+  "book": "Psalm",
+  "chapter": 129,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The tenth Song of Ascents — a defiant historical testimony of Israel’s survival under relentless persecution (“Many a time have they warred against me from my youth — yet they prevailed NOT!” `vv. 1–2` — a core pillar of the **Joseph Christian Charter**!), bearing plowed furrows across the back (`v. 3` — prophetically foreshadowing Messiah’s Roman scourging, `Isa 50:6; Matt 27:26`), declaring that the righteous Lord severs the oppressors’ yokes (`v. 4`), and warning that all who hate Zion will wither swiftly like rootless grass sprouting on a flat clay rooftop (`vv. 5–8`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Song of Degrees. Many a time have they warred against me from my youth, let Israel now say:",
+      "highlights": []
+    },
+    {
+      "verse": 2,
+      "text": "Many a time have they warred against me from my youth: and yet they prevailed not against me.",
+      "highlights": [
+        {
+          "phrase": "Many a time have they warred against me from my youth: and yet they prevailed not against me.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "“Yet They Prevailed NOT!” — Unbreakable Survival of Israel & the Church",
+          "hebrew": "רַבַּת צְרָרוּנִי מִנְּעוּרָי גַּם לֹא־יָכְלוּ לִי (“Greatly have they afflicted me from my youth — yet they have not prevailed against me!”)",
+          "lxx_greek": "πλεονάκις ἐπολέμησάν με ἐκ νεότητός μου, καὶ γὰρ οὐκ ἠδυνήθησάν μοι (“Many a time they warred against me from my youth, and yet they could not prevail over me.”)",
+          "emmaus_note": "From Egypt (“Israel’s youth,” `Hos 11:1; Ezek 16`) through Philistia, Assyria, Babylon, Haman, Antiochus, and Rome — empire after empire tried to erase Israel, and every single one crumbled into dust while Jacob still stands (`Jer 31:35–37; Mal 3:6`)! Jesus echoes that exact Greek verb (`οὐ κατισχύσουσιν`) over His Church in `Matthew 16:18` (“the gates of hell shall not prevail against it”).",
+          "cross_refs": [
+            "Hosea 11:1",
+            "Jeremiah 31:35-37",
+            "Matthew 16:18",
+            "Psalm 124:1-2"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "The sinners wrought upon my back: they prolonged their iniquity.",
+      "highlights": [
+        {
+          "phrase": "The sinners wrought upon my back: they prolonged their iniquity.",
+          "category": "messianic",
+          "confidence": "Working Echo",
+          "headline": "Plowing Long Furrows on My Back — Hebrew MT & Messiah’s Scourging (`Isa 50:6`)",
+          "hebrew": "עַל־גַּבִּי חָרְשׁוּ חֹרְשִׁים הֶאֱרִיכוּ לְמַעֲנוֹתָם (“Upon my back the plowers plowed; they made long their furrows!”)",
+          "lxx_greek": "ἐπὶ τοῦ νώτου μου ἐτέκταινον οἱ ἁμαρτωλοί, ἐμάκρυναν τὴν ἀνομίαν αὐτῶν (“Upon my back the sinners wrought/devised; they prolonged their lawlessness.”)",
+          "emmaus_note": "Look at the striking MT⇄LXX wordplay! Hebrew `charash` means BOTH *to plow* and *to forge/devise* (`LXX ἐτέκταινον`), and `ma‘anah` (*furrow*) sounded close to `avon` (*iniquity*, `LXX ἀνομίαν`). The Hebrew image — whips cutting long, bleeding furrows across Israel’s back like a plowshare slicing soil — found its literal Messianic culmination in **`Isaiah 50:6`** (“I gave My back to the smiters”) and Pilate’s Roman flagrum scourging Jesus’s back (`Matt 27:26; 1 Pet 2:24`, “by whose stripes ye were healed”)!",
+          "cross_refs": [
+            "Isaiah 50:6",
+            "Matthew 27:26",
+            "1 Peter 2:24",
+            "Isaiah 53:5"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "The righteous Lord has cut asunder the necks of sinners.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The righteous Lord has cut asunder the necks of sinners.",
+          "note": "MT reads `עֲבוֹת רְשָׁעִים` (“cut asunder the **cords/harness** of the wicked,” breaking the oppressors’ plow-traces from `v. 3`!); LXX translated `αὐχένας` (*necks*), emphasizing the shattering of Pharaoh-like tyranny."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Let all that hate Sion be put to shame and turned back.",
+      "highlights": [
+        {
+          "phrase": "Let all that hate Sion be put to shame and turned back.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Rooftop Grass Withering — The Doom of Every Power That Hates Zion",
+          "hebrew": "יֵבֹשׁוּ וְיִסֹּגוּ אָחוֹר כֹּל שֹׂנְאֵי צִיּוֹן (“May all who hate Zion be put to shame and turned backward!”)",
+          "lxx_greek": "αἰσχυνθήτωσαν καὶ ἀποστραφήτωσαν εἰς τὰ ὀπίσω πάντες οἱ μισοῦντες Σιων (“Let all who hate Sion be put to shame and turned back.”)",
+          "emmaus_note": "Every ancient Judean house had a flat roof packed with mud and lime; after winter rains, shallow blades of grass sprouted on top — only to scorch dead in a single hot east wind before anyone could ever gather a sheaf (`vv. 6–7` ↔ `Matt 13:5–6`, seed on rocky ground with no root!). A sober warning aligned directly with the **Joseph Christian Charter** (`Gen 12:3; Zech 2:8; 12:3`): hostility against Zion never yields a lasting harvest (`v. 8`).",
+          "cross_refs": [
+            "Genesis 12:3",
+            "Zechariah 2:8",
+            "Zechariah 12:2-3",
+            "Matthew 13:5-6"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Let them be as the grass of the house-tops, which withers before it is plucked up.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "Wherewith the reaper fills not his hand, nor he that makes up the sheaves, his bosom.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Neither do they that go by say, The blessing of the Lord be upon you: we have blessed you in the name of the Lord.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The blessing of the Lord be upon you: we have blessed you in the name of the Lord.",
+          "note": "Notice the exact traditional Bethlehem harvest greeting preserved word-for-word in **`Ruth 2:4`** (“The Lord be with you” / “The Lord bless thee”) — withheld here from the barren harvest of Zion’s haters!"
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 128,
+  "exhibits": [
+    {
+      "title": "Psalm 129:3 — The Plowed Back & the Harvest Greeting of Ruth 2:4 (`v. 8`)",
+      "body": "`Psalm 129` moves from agonizing scars to ironclad hope: in `v. 3`, cruel oppressors plowed long furrows across Israel’s back (fulfilled personally on Messiah’s scourged back in `Isa 50:6; Matt 27:26`); in `v. 4`, YHWH slashes the oppressor’s cords; and in `vv. 6–8`, every empire that hates Zion withers like rootless rooftop grass that never hears Boaz’s joyful harvest blessing (`Ruth 2:4`)."
+    }
+  ]
+}

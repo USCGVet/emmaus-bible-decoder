@@ -1,0 +1,107 @@
+{
+  "book": "Psalm",
+  "chapter": 150,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The thunderous orchestral **Grand Finale of the ENTIRE 150-Chapter Book of Psalms (`Psalms 1–150` Complete!)** — ringing out **thirteen** imperatives of **`Hallel` (*“Praise!”*)** across six explosive verses (`vv. 1–6`)! Moving from *where* to praise (earthly sanctuary and cosmic firmament, `v. 1`) and *why* to praise (His mighty redemptive acts and surpassing greatness, `v. 2`) to *how* to praise (the full Temple orchestra — shofar trumpet, psaltery, harp, timbrel, dance, strings, flute, and crashing cymbals, `vv. 3–5`), and culminating in the universal breath-symphony uniting `Genesis 2:7` with `Revelation 5:13`: **“Let every thing that has breath praise the Lord! Hallelujah!” (`v. 6`)** — plus a transparent canonical note on **LXX Extra `Psalm 151`**!",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Alleluia. Praise God in his holy places: praise him in the firmament of his power.",
+      "highlights": [
+        {
+          "phrase": "Alleluia. Praise God in his holy places: praise him in the firmament of his power.",
+          "category": "deity",
+          "confidence": "Locked Text",
+          "headline": "The Grand Doxology of Book V & the Entire 150-Psalm Psalter",
+          "hebrew": "הַלְלוּ־יָהּ הַלְלוּ־אֵל בְּקָדְשׁוֹ הַלְלוּהוּ בִּרְקִיעַ עֻזּוֹ (“Hallelujah! Praise God [El] in His sanctuary; praise Him in His mighty expanse/firmament [raqia‘ uzzo]!”)",
+          "lxx_greek": "Ἀλληλουια. Αἰνεῖτε τὸν θεὸν ἐν τοῖς ἁγίοις αὐτοῦ, αἰνεῖτε αὐτὸν ἐν στερεώματι δυνάμεως αὐτοῦ (“Alleluia! Praise God in His holy places [or among His saints]; praise Him in the firmament of His power.”)",
+          "emmaus_note": "Books I, II, III, and IV each ended with a short one- or two-verse doxology (`Ps 41:13; 72:18–19; 89:52; 106:48`); **Book V (`Ps 107–150`) — and the entire 150-chapter Psalter! — ends with an ENTIRE SIX-VERSE SYMPHONY OF PURE PRAISE!** Notice the double sanctuary in `v. 1`: Israel’s earthly Temple (`be-qodsho`) AND the vast starry vault of heaven (`raqia‘`, `Gen 1:6–8`!) fuse into ONE single temple of praise (`Isa 66:1; Rev 4–5`). And notice how LXX `ἐν τοῖς ἁγίοις αὐτοῦ` can be read BOTH as “in His holy places” AND “among His saints” (`1 Cor 3:16`)!",
+          "cross_refs": [
+            "Psalm 41:13",
+            "Psalm 72:19",
+            "Psalm 89:52",
+            "Psalm 106:48"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Praise him on [account of] his mighty acts: praise him according to his abundant greatness.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Praise him with the sound of a trumpet: praise him with psaltery and harp.",
+      "highlights": [
+        {
+          "phrase": "Praise him with the sound of a trumpet: praise him with psaltery and harp.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "The Complete Temple Orchestra — Priests, Levites & Congregation All Playing Together!",
+          "hebrew": "הַלְלוּהוּ בְּתֵקַע שׁוֹפָר הַלְלוּהוּ בְּנֵבֶל וְכִנּוֹר (“Praise Him with the blast of the shofar/ram’s horn; praise Him with lute/harp [nevel] and lyre [kinnor]!”)",
+          "lxx_greek": "αἰνεῖτε αὐτὸν ἐν ἤχῳ σάλπιγγος, αἰνεῖτε αὐτὸν ἐν ψαλτηρίῳ καὶ κιθάρᾳ (“Praise Him with the sound of a trumpet; praise Him with psaltery and harp/kithara.”)",
+          "emmaus_note": "Look at the breathtaking liturgical unity hidden in `vv. 3–5`! Every class of Israelite musician joins in: the **shofar trumpet** (`v. 3a`) was blown by the **Aaronic priests** (Jubilee and coronation!); the **psaltery, harp, and crashing cymbals** (`vv. 3b, 5`) belonged to the **Levitical Temple guilds** (`1 Chr 15:16; 25:1`); and the **timbrel, festive dance, strings, and pipe/flute** (`v. 4` ↔ Miriam in `Exod 15:20`) belonged to the **ordinary women and men of the congregation**! Every harp (`κιθάρᾳ`, `Rev 5:8; 15:2`) and trumpet (`σάλπιγξ`) rings together in full volume (`vv. 3–5`) before the throne of God!",
+          "cross_refs": [
+            "1 Chronicles 15:16",
+            "Exodus 15:20",
+            "Revelation 5:8",
+            "Revelation 15:2"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Praise him with timbrel and dance: praise him with stringed instruments and the organ.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Praise him with timbrel and dance: praise him with stringed instruments and the organ.",
+          "note": "Hebrew `עֻגָב` (`ugav`, translated “organ” in KJV/Brenton after Greek `ὀργάνῳ`) was actually an ancient reed-pipe / shepherd’s flute (`Gen 4:21`, Jubal’s instrument!) — proving that wind, string, and percussion instruments ALL belong in joyful praise."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Praise him with melodious cymbals: praise him with loud cymbals.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Praise him with melodious cymbals: praise him with loud cymbals.",
+          "note": "Literally `צִלְצְלֵי־שָׁמַע` (“clear-ringing cymbals”) and `צִלְצְלֵי תְרוּעָה` (“clashing/shouting cymbals of Jubilee triumph!”) — ending the instrumental crescendo at maximum fortissimo right before `v. 6`!"
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "Let every thing that has breath praise the Lord.",
+      "highlights": [
+        {
+          "phrase": "Let every thing that has breath praise the Lord.",
+          "category": "prophecy",
+          "confidence": "Locked Text",
+          "headline": "“Every Thing That Has Breath (`Neshamah`)” — Completing the Arc From Genesis 2:7 to Revelation 5:13!",
+          "hebrew": "כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּ־יָהּ (“Let everything that has breath [kol ha-neshamah] praise Yah! Hallelujah!”)",
+          "lxx_greek": "πᾶσα πνοὴ αἰνεσάτω τὸν κύριον. ἀλληλουια (“Let every breath praise the Lord! Alleluia!”)",
+          "emmaus_note": "WHAT A FINAL VERSE FOR THE ENTIRE BOOK OF PSALMS!! The Hebrew noun **`נְשָׁמָה` (`neshamah` / LXX `πνοή`)** is the EXACT word from **`Genesis 2:7`** when YHWH breathed into Adam’s nostrils the *“breath of life (`nishmat chayyim` / `πνοὴν ζωῆς`)”* — echoed again by Paul on Mars Hill (`Acts 17:25`, “He giveth to all life, and **breath [`πνοήν`]**”)! Every lungful of oxygen you inhale is a gift from God, meant to be exhaled back to Him as **`Hallelujah`**! And notice the whole journey of the Psalter from `Psalm 1` to `Psalm 150`: it began with ONE solitary blessed man meditating quietly on Torah (`Ps 1:1–2`), walked through tears, caves, exile, Calvary (`Ps 22`), resurrection (`Ps 16`), and Messiah’s throne (`Ps 110`), and ends with **every breathing creature in heaven and on earth** bursting into one endless **`HALLELUJAH`** (`Rev 5:13; 19:1–6`)!",
+          "cross_refs": [
+            "Genesis 2:7",
+            "Acts 17:25",
+            "Revelation 5:13",
+            "Revelation 19:1-6"
+          ]
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 150,
+  "exhibits": [
+    {
+      "title": "What About Septuagint Extra “Psalm 151”? (Codex Sinaiticus & Dead Sea Scroll `11QPs^a`)",
+      "body": "Readers exploring Brenton’s Septuagint will notice one extra short seven-verse hymn appended after `Psalm 150` — **`Psalm 151`** (*“I was small among my brethren… I went out to meet the Philistine [Goliath]…”*). Crucially, the Septuagint’s own Greek title explicitly labels it **`ἔξωθεν τοῦ ἀριθμοῦ` (“outside the number [of the 150 canonical Psalms]”)** — proving that even the ancient Greek Church recognized `Psalms 1–150` as the completed canonical Psalter! Remarkably, in 1956 the Hebrew original of `Psalm 151` (split into `151A` and `151B`) was discovered at Qumran in **`11QPs^a`**, confirming it was a genuine, ancient Second Temple Jewish Davidic poem treasured alongside Scripture while cleanly respecting the 150-psalm canonical seal of `Psalm 150:6`: ***Hallelujah!***"
+    }
+  ]
+}

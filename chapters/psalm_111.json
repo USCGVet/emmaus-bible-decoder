@@ -1,0 +1,127 @@
+{
+  "book": "Psalm",
+  "chapter": 111,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "A masterly 22-line Hebrew alphabetical acrostic (`Aleph` through `Tav` — paired as a mirror twin with `Psalm 112`!) magnifying YHWH’s covenant works in creation and redemption (`vv. 1–9`), His everlasting remembrance of His covenant (`vv. 5, 9`), and crowning the poem with the foundational creed of all biblical wisdom literature: “The fear of the Lord is the beginning of wisdom” (`v. 10` ↔ `Prov 1:7; 9:10; Job 28:28`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Alleluia. I will give thee thanks, O Lord, with my whole heart, in the council of the upright, and [in] the congregation.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Alleluia. I will give thee thanks, O Lord, with my whole heart",
+          "note": "`Psalms 111` and `112` are exact structural twins: each has 10 verses made of 22 short Hebrew clauses beginning with each consecutive letter of the Hebrew alphabet (`Aleph` to `Tav`)! `Ps 111` catalogs YHWH’s character; `Ps 112` shows that same character reflected in the person who fears Him."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "The works of the Lord are great, sought out according to all his will.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "His work is [worthy of] thanksgiving and honour: and his righteousness endures for ever and ever.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "He has caused his wonderful works to be remembered: the Lord is merciful and compassionate.",
+      "highlights": [
+        {
+          "phrase": "He has caused his wonderful works to be remembered: the Lord is merciful and compassionate.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Memorial of His Wonders — Passover, Manna & “Do This in Remembrance of Me”",
+          "hebrew": "זֵכֶר עָשָׂה לְנִפְלְאֹתָיו חַנּוּן וְרַחוּם יְהוָה (“He has made a memorial [zeker] for His wondrous works; gracious and compassionate is YHWH.”)",
+          "lxx_greek": "μνείαν ἐποιήσατο τῶν θαυμασίων αὐτοῦ, ἐλεήμων καὶ οἰκτίρμων ὁ κύριος (“He made a remembrance/memorial of His wonders; merciful and compassionate is the Lord.”)",
+          "emmaus_note": "Read `vv. 4–5` together: God appointed a covenant *memorial* (`zeker`, Passover `Exod 12:14`) and “gave food (`teref / τροφήν`) to them that fear Him” (Passover lamb and wilderness manna) so He would “remember His covenant forever.” Early Church Fathers (`Justin`, `Cyril`, `Chrysostom`) saw `vv. 4–5` fulfilled in the Lord’s Supper (`1 Cor 11:24–25`, “this do in remembrance of Me”) — the Living Bread (`John 6:35`) sealing the New Covenant forever.",
+          "cross_refs": [
+            "Exodus 12:14",
+            "1 Corinthians 11:24-25",
+            "John 6:35",
+            "Exodus 34:6"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "He has given food to them that fear him: he will remember his covenant for ever.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "He has declared to his people the power of his works, to give them the inheritance of the heathen.",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "The works of his hands are truth and judgment: all his commandments are sure:",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The works of his hands are truth and judgment:",
+          "note": "Directly echoed in the Song of Moses and the Lamb (`Revelation 15:3`: “Great and marvellous are Thy works, Lord God Almighty; just and true are Thy ways, Thou King of saints!”)."
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "text": "established for ever and ever, done in truth and uprightness.",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "He sent redemption to his people: he commanded his covenant for ever: holy and fearful is his name.",
+      "highlights": [
+        {
+          "phrase": "He sent redemption to his people: he commanded his covenant for ever: holy and fearful is his name.",
+          "category": "messianic",
+          "confidence": "Locked Text",
+          "headline": "Redemption Sent to His People — Zechariah’s Benedictus (Luke 1:68)",
+          "hebrew": "פְּדוּת שָׁלַח לְעַמּוֹ צִוָּה לְעוֹלָם בְּרִיתוֹ קָדוֹשׁ וְנוֹרָא שְׁמוֹ (“He sent redemption [pedut] to His people; He commanded His covenant forever; holy and awesome is His name.”)",
+          "lxx_greek": "λύτρωσιν ἀπέστειλεν τῷ λαῷ αὐτοῦ, ἐνετείλατο εἰς τὸν αἰῶνα διαθήκην αὐτοῦ· ἅγιον καὶ φοβερὸν τὸ ὄνομα αὐτοῦ (“Redemption He sent to His people; He commanded His covenant unto the age; holy and fearful is His name.”)",
+          "emmaus_note": "Zechariah opens his Spirit-filled prophecy at the birth of John the Baptist (`Luke 1:68`) by quoting this exact LXX vocabulary (`ἐποίησεν λύτρωσιν τῷ λαῷ αὐτοῦ` — “He hath visited and wrought redemption for His people”!), followed immediately in `Luke 1:72` by “to remember His holy covenant”! And note KJV’s archaic “reverend is His name” translates Hebrew `nora` (`נוֹרָא` / LXX `φοβερόν` — *awesome / dread-inspiring*), an adjective belonging exclusively to the holy God, never as a casual human title.",
+          "cross_refs": [
+            "Luke 1:68-72",
+            "Luke 1:49",
+            "Psalm 130:7-8",
+            "Hebrews 9:12"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "The fear of the Lord is the beginning of wisdom, and all that act accordingly have a good understanding; his praise endures for ever and ever.",
+      "highlights": [
+        {
+          "phrase": "The fear of the Lord is the beginning of wisdom, and all that act accordingly have a good understanding;",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "The Fear of YHWH — Bedrock of All True Wisdom & Obedience",
+          "hebrew": "רֵאשִׁית חָכְמָה יִרְאַת יְהוָה שֵׂכֶל טוֹב לְכָל־עֹשֵׂיהֶם (“The beginning/first principle [reshit] of wisdom is the fear of YHWH; good understanding belongs to all who practice them.”)",
+          "lxx_greek": "ἀρχὴ σοφίας φόβος κυρίου, σύνεσις δὲ ἀγαθὴ πᾶσι τοῖς ποιοῦσιν αὐτήν (“The beginning/principle of wisdom is the fear of the Lord, and good understanding belongs to all who practice it.”)",
+          "emmaus_note": "Mirroring `Job 28:28`, `Proverbs 1:7; 9:10`, and `Sirach 1:14`, Hebrew `reshit` (`רֵאשִׁית` — the exact opening word of `Genesis 1:1`!) means not merely the chronological starting line of wisdom, but its governing chief principle. Notice too that true understanding (`sekhel tov / σύνεσις ἀγαθή`) comes to *those who DO it* (`John 7:17`, “If any man will do His will, he shall know of the doctrine”).",
+          "cross_refs": [
+            "Proverbs 1:7",
+            "Proverbs 9:10",
+            "Job 28:28",
+            "John 7:17"
+          ]
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 110,
+  "exhibits": [
+    {
+      "title": "Twin Acrostics (`Psalms 111 & 112`) — God’s Character Reflected in His People",
+      "body": "`Psalm 111` and `Psalm 112` were composed as a matched `Aleph-to-Tav` pair: every divine attribute praised in `Psalm 111` is intentionally mirrored in the God-fearing believer in `Psalm 112`! Compare `111:3` (“His righteousness endures forever”) with `112:3, 9` (“his righteousness endures forever”); `111:4` (“gracious and compassionate is YHWH”) with `112:4` (“pitiful, merciful, and righteous” is the upright man); `111:10` (“the fear of YHWH”) with `112:1` (“Blessed is the man who fears YHWH”). Worship literally conforms the worshipper into the likeness of the God he beholds (`2 Cor 3:18`)."
+    }
+  ]
+}

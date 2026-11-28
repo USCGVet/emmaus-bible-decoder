@@ -1,0 +1,117 @@
+{
+  "book": "Psalm",
+  "chapter": 126,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The seventh Song of Ascents — Zion’s ecstatic homecoming song after the Babylonian exile (`vv. 1–3`) paired with an urgent prayer for the *full* restoration still to come (`vv. 4–6`). Spotlights the charming MT⇄LXX single-consonant variant in `v. 1` (MT “like *dreamers*” vs. LXX “like *comforted ones*”), the sudden flash-flood revival of “streams in the Negev/south” (`v. 4`), and the timeless Kingdom harvest promise: **“They that sow in tears shall reap in joy!”** (`vv. 5–6` ↔ `John 16:20; Gal 6:9`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Song of Degrees. When the Lord turned the captivity of Sion, we became as comforted ones.",
+      "highlights": [
+        {
+          "phrase": "When the Lord turned the captivity of Sion, we became as comforted ones.",
+          "category": "text_variant",
+          "confidence": "Locked Text",
+          "headline": "MT “Like Dreamers” vs. LXX “Like Comforted Ones” — Too Good to Be True!",
+          "hebrew": "בְּשׁוּב יְהוָה אֶת־שִׁיבַת צִיּוֹן הָיִינוּ כְּחֹלְמִים (“When YHWH restored the fortunes/captivity of Zion, we were like those who dream [ke-cholmim].”)",
+          "lxx_greek": "Ἐν τῷ ἐπιστρέψαι κύριον τὴν αἰχμαλωσίαν Σιων ἐγενήθημεν ὡς παρακεκλημένοι (“When the Lord turned back the captivity of Sion, we became as comforted ones [parakeklemenoi].”)",
+          "emmaus_note": "Look at this gem of textual comparison: MT reads `כְּחֹלְמִים` (*like dreamers* — pinching themselves in disbelief when Cyrus’s edict suddenly freed Israel after 70 years in Babylon, `Ezra 1:1–4`, like Peter escaping Herod’s prison in `Acts 12:9` thinking he saw a vision!). The Septuagint translates `ὡς παρακεκλημένοι` (**“as comforted ones”** — from the exact verb of `Isa 40:1`, *“Comfort ye, comfort ye My people!”* and `Matt 5:4`, *“Blessed are they that mourn: for they shall be comforted”*!), likely reading `כְּנֻחָמִים` or a cognate sense of healing/consolation. Both readings capture the sheer astonishment of redemption!",
+          "cross_refs": [
+            "Ezra 1:1-4",
+            "Isaiah 40:1-2",
+            "Acts 12:9",
+            "Matthew 5:4"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Then was our mouth filled with joy, and our tongue with exultation: then would they say among the Gentiles,",
+      "highlights": [
+        {
+          "phrase": "Then was our mouth filled with joy, and our tongue with exultation:",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Even the Nations Confess YHWH’s Great Works for Zion — Joel 2:21 & Luke 1:49",
+          "hebrew": "אָז יִמָּלֵא שְׂחוֹק פִּינוּ וּלְשׁוֹנֵנוּ רִנָּה אָז יֹאמְרוּ בַגּוֹיִם הִגְדִּיל יְהוָה לַעֲשׂוֹת עִם־אֵלֶּה (“Then our mouth was filled with laughter and our tongue with shouts of joy; then they said among the nations, ‘YHWH has done great things for them!’ ”)",
+          "lxx_greek": "τότε ἐπλήσθη χαρᾶς τὸ στόμα ἡμῶν καὶ ἡ γλῶσσα ἡμῶν ἀγαλλιάσεως. τότε ἐροῦσιν ἐν τοῖς ἔθνεσιν Ἐμεγάλυνεν κύριος τοῦ ποιῆσαι μετ’ αὐτῶν (“Then our mouth was filled with joy and our tongue with exultation; then they will say among the Gentiles, ‘The Lord has done great things with them!’ ”)",
+          "emmaus_note": "Notice `v. 3` echoing the Gentiles’ amazement right back in worship: “The Lord *has* done great things for us — we became joyful!” Mary echoes this exact LXX verb (`ἐποίησέν μοι μεγάλα`) in `Luke 1:49` (“He that is mighty hath done to me great things”), while Israel’s miraculous restoration becomes a public witness that makes the Gentiles marvel at Israel’s God (`Ezek 36:23, 36`; `Zech 8:23`)!",
+          "cross_refs": [
+            "Luke 1:49",
+            "Joel 2:21",
+            "Ezekiel 36:23",
+            "Zechariah 8:23"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "The Lord has done great things among them. The Lord has done great things for us, we became joyful.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Turn, O Lord, our captivity, as the streams in the south.",
+      "highlights": [
+        {
+          "phrase": "Turn, O Lord, our captivity, as the streams in the south.",
+          "category": "typology",
+          "confidence": "Locked Text",
+          "headline": "Streams in the Negev — Sudden Desert Flash-Floods of Revival",
+          "hebrew": "שׁוּבָה יְהוָה אֶת־שְׁבִיתֵנוּ כַּאֲפִיקִים בַּנֶּגֶב (“Restore, O YHWH, our fortunes/captives, like streams/wadis in the Negev [dry south]!”)",
+          "lxx_greek": "ἐπίστρεψον, κύριε, τὴν αἰχμαλωσίαν ἡμῶν ὡς χειμάρρους ἐν τῷ νότῳ (“Turn back, O Lord, our captivity like winter-torrents in the south.”)",
+          "emmaus_note": "In Israel’s arid southern desert (**the Negev**), dry rocky ravines (`afiqim` / `wadis`) lie baked and lifeless all summer — then one cloudburst in the Judean hills turns them in *minutes* into roaring rivers that make the desert bloom! Having tasted the *first* partial return (`vv. 1–3`), the remnant prays for the *full* outpouring (`vv. 4–6`) — exactly how the Church lives today between the First Coming (already redeemed!) and the Second Coming (praying *Maranatha*, “Come, Lord Jesus!”).",
+          "cross_refs": [
+            "Isaiah 35:1-7",
+            "Isaiah 43:19",
+            "Romans 8:23",
+            "Revelation 22:20"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "They that sow in tears shall reap in joy.",
+      "highlights": [
+        {
+          "phrase": "They that sow in tears shall reap in joy.",
+          "category": "messianic",
+          "confidence": "Locked Text",
+          "headline": "Sowing Precious Seed in Tears, Carrying Home Sheaves in Joy",
+          "hebrew": "הַזֹּרְעִים בְּדִמְעָה בְּרִנָּה יִקְצֹרוּ (“Those who sow in tears shall reap with shouts of joy!”)",
+          "lxx_greek": "οἱ σπείροντες ἐν δάκρυσιν ἐν ἀγαλλιάσει θεριοῦσιν (“Those who sow in tears shall reap in exultation.”)",
+          "emmaus_note": "Imagine a starving returning exile family holding their last precious bag of grain (`v. 6`, MT `meshekh ha-zara` — *the trail/bag of seed*): to scatter that seed into dry soil instead of baking bread takes tears and faith! Yet every tear-watered seed yields an overflowing harvest of sheaves (`v. 6`). Jesus lived this verse literally as the Grain of Wheat falling into the ground (`John 12:24`), promising His weeping disciples: “your sorrow shall be turned into joy” (`John 16:20`; `2 Cor 9:6; Gal 6:9; Rev 21:4`).",
+          "cross_refs": [
+            "John 12:24",
+            "John 16:20",
+            "Galatians 6:9",
+            "Revelation 21:4"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "They went on and wept as they cast their seeds; but they shall surely come with exultation, bringing their sheaves [with them].",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "bringing their sheaves [with them].",
+          "note": "Hebrew emphatic infinitive absolutes (`halokh yelekh... bo yavo` — “going, he goes weeping... coming, he shall *surely* come rejoicing!”) underline the certainty of the final harvest (`Matt 13:30`)."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 125,
+  "exhibits": [
+    {
+      "title": "Psalm 126’s “Already & Not Yet” Rhythm (`vv. 1–3` Past → `vv. 4–6` Future)",
+      "body": "`Psalm 126` splits neatly down the middle: **`vv. 1–3`** look *backward* in laughter at what YHWH already did when turning Zion’s captivity; **`vv. 4–6`** look *forward* in tearful faith, asking God to finish the work like desert wadis bursting into flood (`v. 4`) and promising that tearful sowing ends in armfuls of sheaves (`vv. 5–6`). That exact tension defines Christian faith between the Empty Tomb (`vv. 1–3`) and Messiah’s Return (`vv. 4–6`)."
+    }
+  ]
+}

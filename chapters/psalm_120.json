@@ -1,0 +1,112 @@
+{
+  "book": "Psalm",
+  "chapter": 120,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The opening song of the **15 Songs of Ascents / Degrees (`Psalms 120–134`)** — Israel’s pilgrim hymnal sung while climbing up from distant exile toward Jerusalem for the three annual feasts (`Exod 23:17`) and chanted by Levites on the 15 steps of the Second Temple (`Mishnah Sukkah 5:4`). Starting farthest away from Zion amid slanderous tongues (`v. 2`), arrows and desert broom-coals (`v. 4`), and hostile exile in “Kedar” (`v. 5` — noting the classic MT `Meshech` vs. LXX *prolonged* verb divergence!), the pilgrim longs for peace among warmongers (`v. 7`) and begins the upward journey home.",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Song of Degrees. In mine affliction I cried to the Lord, and he hearkened to me.",
+      "highlights": [
+        {
+          "phrase": "A Song of Degrees. In mine affliction I cried to the Lord, and he hearkened to me.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Opening the Fifteen Songs of Ascents (`Psalms 120–134`) — Climbing Up to Zion",
+          "hebrew": "שִׁיר הַמַּעֲלוֹת אֶל־יְהוָה בַּצָּרָתָה לִּי קָרָאתִי וַיַּעֲנֵנִי (“A Song of the Ascents/Steps [ha-Ma‘alot]: In my distress I cried to YHWH, and He answered me.”)",
+          "lxx_greek": "ᾨδὴ τῶν ἀναβαθμῶν. Πρὸς κύριον ἐν τῷ θλίβεσθαί με ἐκέκραξα, καὶ εἰσήκουσέν μου (“A Song of the Steps/Ascents: To the Lord in my affliction I cried out, and He heard me.”)",
+          "emmaus_note": "Notice the deliberate geographic and spiritual progression across the **15 Songs of Ascents (`Ps 120–134`)**: `Psalm 120` starts far away in Gentile hostility (`Kedar/Meshech`); `Psalm 121` lifts its eyes toward the Judean hills; `Psalm 122` stands joyfully inside Jerusalem’s gates; and `Psalm 134` finishes inside the Temple sanctuary at night lifting hands in blessing! Every believer’s pilgrimage begins with the distress-cry of `120:1`, echoed verbatim by Jonah from the whale (`Jonah 2:2`).",
+          "cross_refs": [
+            "Jonah 2:2",
+            "Psalm 121:1",
+            "Psalm 122:1-2",
+            "Psalm 134:1-3"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Deliver my soul, O Lord, from unjust lips, and from a deceitful tongue.",
+      "highlights": [
+        {
+          "phrase": "Deliver my soul, O Lord, from unjust lips, and from a deceitful tongue.",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "The Fire of a Deceitful Tongue — Sharpened Arrows & Juniper Coals (James 3)",
+          "hebrew": "יְהוָה הַצִּילָה נַפְשִׁי מִשְּׂפַת־שֶׁקֶר מִלָּשׁוֹן רְמִיָּה (“O YHWH, deliver my soul from lying lips, from a deceitful tongue!”)",
+          "lxx_greek": "κύριε, ῥῦσαι τὴν ψυχήν μου ἀπὸ χειλέων ἀδίκων καὶ ἀπὸ γλώσσης δολίας (“Lord, deliver my soul from unjust lips and from a deceitful tongue.”)",
+          "emmaus_note": "Look at poetic justice in `vv. 3–4`: what punishment fits a venomous, slanderous tongue? “Sharpened arrows of the mighty, with glowing coals of the broom-tree (`retamim` — white-hot desert charcoal that burns slowly for hours under ash!)” — directly inspiring **`James 3:5–6`** (“the tongue is a fire, a world of iniquity… set on fire of hell”). Notice the pilgrimage to God starts by rejecting a culture of lies (`Rev 22:15`).",
+          "cross_refs": [
+            "James 3:5-6",
+            "Proverbs 12:18",
+            "Psalm 52:2-4",
+            "Revelation 22:15"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "What should be given to thee, and what should be added to thee, for [thy] crafty tongue?",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Sharpened weapons of the mighty, with coals of the desert.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Sharpened weapons of the mighty, with coals of the desert.",
+          "note": "MT specifies `גַּחֲלֵי רְתָמִים` (“coals of the desert broom-tree [`rotem`]” — the exact desert shrub Elijah slept under in `1 Kgs 19:4`, prized by Bedouins because its roots burn hotter and longer than ordinary wood!)."
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "Woe is me, that my sojourning is prolonged; I have tabernacled among the tents of Kedar.",
+      "highlights": [
+        {
+          "phrase": "Woe is me, that my sojourning is prolonged; I have tabernacled among the tents of Kedar.",
+          "category": "text_variant",
+          "confidence": "Locked Text",
+          "headline": "MT “Meshech & Kedar” vs. LXX “My Sojourning Is Prolonged” — Exile at Both Extremes",
+          "hebrew": "אוֹיָה־לִי כִּי־גַרְתִּי מֶשֶׁךְ שָׁכַנְתִּי עִם־אָהֳלֵי קֵדָר (“Woe is me, that I sojourn in Meshech, that I dwell among the tents of Kedar!”)",
+          "lxx_greek": "οἴμμοι, ὅτι ἡ παροικία μου ἐμακρύνθη, κατεσκήνωσα μετὰ τῶν σκηνωμάτων Κηδαρ (“Woe is me, that my sojourning has been prolonged; I have tabernacled among the tents of Kedar.”)",
+          "emmaus_note": "A fascinating MT⇄LXX reading! Hebrew `מֶשֶׁךְ` (*Meshech*) can be read either as the northern Anatolian nation **Meshech** (`Ezek 38:2`, opposite southern Arabian **Kedar** — symbolically spanning the farthest hostile corners of the Gentile world!), OR as the verbal noun *drawing out / prolonging* (`mashakh`), which is how the Septuagint (`ἐμακρύνθη` — “has been prolonged”) read it! Both capture the homesick groan of the believer living as a resident alien (`παροικία` → `1 Pet 1:17; 2:11`) in a world hostile to peace (`v. 7`).",
+          "cross_refs": [
+            "1 Peter 1:17",
+            "1 Peter 2:11",
+            "Ezekiel 38:2",
+            "Hebrews 11:13"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "My soul has long been a sojourner;",
+      "highlights": []
+    },
+    {
+      "verse": 7,
+      "text": "I was peaceable among them that hated peace; when I spoke to them, they warred against me without a cause.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "I was peaceable among them that hated peace; when I spoke to them, they warred against me without a cause.",
+          "note": "MT is astonishingly compact — literally `אֲנִי־שָׁלוֹם` (**“I AM PEACE!”**): “I am peace; yet when I speak, they are for war!” — fulfilled perfectly in the Prince of Peace (`Isa 9:6; Eph 2:14`), hated and crucified without a cause (`John 15:25`)."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 119,
+  "exhibits": [
+    {
+      "title": "The Fifteen Songs of Ascents (`Psalms 120–134`) — From Hostile Exile to Zion’s Sanctuary",
+      "body": "Ancient Jewish tradition (`Mishnah Middot 2:5; Sukkah 5:4`) notes that exactly fifteen curved stone steps led from the Court of Women up to the Nicanor Gate of the Temple, matching these fifteen `Songs of Ascents` (`Psalms 120–134`). Together they trace a complete pilgrimage map: leaving the lying world (`120`), lifting eyes to the Creator-Keeper (`121`), stepping into Jerusalem’s gates (`122`), escaping the fowler’s snare (`124`), weeping sowers reaping in joy (`126`), crying out of the depths for plenteous redemption (`130`), and blessing YHWH in His sanctuary (`132–134`)."
+    }
+  ]
+}

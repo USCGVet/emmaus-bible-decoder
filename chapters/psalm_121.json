@@ -1,0 +1,133 @@
+{
+  "book": "Psalm",
+  "chapter": 121,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The beloved “Traveler’s Psalm” — the second Song of Ascents — structured around a sixfold repetition of the Hebrew verb **`shamar`** (`שָׁמַר` / LXX `φυλάσσω`, *keep/guard/watch over*, `vv. 3, 4, 5, 7, 7, 8`)! Lifting eyes past the dangerous mountain ridges (`v. 1`) directly to the **Maker of heaven and earth** (`v. 2`), the pilgrim receives an ironclad covenant pledge: **“He that keeps Israel shall neither slumber nor sleep”** (`v. 4` — a pillar of the Joseph Charter!), shielding His people from burning sun (`v. 6` → `Rev 7:16`) and guarding every going out and coming in forever (`v. 8`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Song of Degrees. I lifted up mine eyes to the mountains, whence my help shall come.",
+      "highlights": [
+        {
+          "phrase": "I lifted up mine eyes to the mountains, whence my help shall come.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "Question, Not Idol-Worship — Help Comes Above the Mountains From the Maker!",
+          "hebrew": "אֶשָּׂא עֵינַי אֶל־הֶהָרִים מֵאַיִן יָבֹא עֶזְרִי (“I lift up my eyes to the mountains — from where does my help come?”)",
+          "lxx_greek": "Ἦρα τοὺς ὀφθαλμούς μου εἰς τὰ ὄρη· πόθεν ἥξει ἡ βοήθειά μου; (“I lifted up my eyes to the mountains: from whence will my help come?”)",
+          "emmaus_note": "In Hebrew (`me-ayin`) and Greek (`πόθεν`), the second half of `v. 1` is a **question** — answered immediately in `v. 2`! On the rocky ascent to Jerusalem, the mountains held BOTH the danger of bandits (`Luke 10:30`) and the ancient pagan “high places” (`Jer 3:23`, “truly in vain is salvation hoped for from the hills”). So the pilgrim looks *past* the hills to their Architect: “My help comes from YHWH, who made heaven and earth!” (`v. 2`).",
+          "cross_refs": [
+            "Jeremiah 3:23",
+            "Psalm 124:8",
+            "Acts 4:24",
+            "Psalm 121:2"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "My help [shall come] from the Lord, who made the heaven and the earth.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "My help [shall come] from the Lord, who made the heaven and the earth.",
+          "note": "Recurring covenant formula across the Songs of Ascents (`Ps 121:2; 124:8; 134:3`) and the Early Church’s persecuted prayer in `Acts 4:24` — grounding personal protection in the Creator’s omnipotence."
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Let not thy foot be moved; and let not thy keeper slumber.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Behold, he that keeps Israel shall not slumber nor sleep.",
+      "highlights": [
+        {
+          "phrase": "Behold, he that keeps Israel shall not slumber nor sleep.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "The Sleepless Keeper of Israel — Elijah’s Irony & the Joseph Charter",
+          "hebrew": "הִנֵּה לֹא־יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל (“Behold, He neither slumbers nor sleeps — the Keeper [Shomer] of Israel!”)",
+          "lxx_greek": "ἰδοὺ οὐ νυστάξει οὐδὲ ὑπνώσει ὁ φυλάσσων τὸν Ισραηλ (“Behold, He will not nod off nor sleep — the One guarding Israel.”)",
+          "emmaus_note": "Contrast this directly with Elijah mocking Baal’s prophets on Mount Carmel (`1 Kgs 18:27`: “Cry aloud… peradventure he *sleepeth* and must be awaked!”) and with the disciples panicking in the storm (`Mark 4:38`). Notice the covenant name: **`Shomer Yisrael` (“the Keeper of Israel”)** — six times in six verses (`vv. 3–8`) God binds His watchful eye to Jacob’s preservation (`Jer 31:10`, “He that scattered Israel will gather him, and *keep* him as a shepherd doth his flock”) and to every believer kept by the power of God (`John 17:12; Jude 24`).",
+          "cross_refs": [
+            "1 Kings 18:27",
+            "Jeremiah 31:10",
+            "John 17:12",
+            "Jude 1:24"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "text": "The Lord shall keep thee: the Lord is thy shelter upon thy right hand.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the Lord is thy shelter upon thy right hand.",
+          "note": "MT `צִלְּךָ` (*your shade*, like Jonah’s sheltering gourd or the wilderness cloud); LXX `σκέπη` (*shelter/covering*). Standing at the “right hand” is the exact station of a defender and advocate (`Ps 16:8; 109:31`)."
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "The sun shall not burn thee by day, neither the moon by night.",
+      "highlights": [
+        {
+          "phrase": "The sun shall not burn thee by day, neither the moon by night.",
+          "category": "prophecy",
+          "confidence": "Locked Text",
+          "headline": "Sheltered From Sun & Night — Revelation 7:16’s Great Multitude Promise",
+          "hebrew": "יוֹמָם הַשֶּׁמֶשׁ לֹא־יַכֶּכָּה וְיָרֵחַ בַּלָּיְלָה (“By day the sun shall not strike you, nor the moon by night.”)",
+          "lxx_greek": "ἡμέρας ὁ ἥλιος οὐ συγκαύσει σε, οὐδὲ ἡ σελήνη τὴν νύκτα (“By day the sun shall not scorch you, nor the moon by night.”)",
+          "emmaus_note": "Echoing the Exodus pillar of cloud by day and pillar of fire by night (`Exod 13:21`) and `Isaiah 49:10`, this exact verse reappears in **`Revelation 7:16`** over the innumerable multitude washed in the blood of the Lamb: “neither shall the sun light on them, nor any heat” — because YHWH Himself is their protective shade (`v. 5`, `σκέπη` — *shelter/covering*) at their right hand!",
+          "cross_refs": [
+            "Revelation 7:16",
+            "Isaiah 49:10",
+            "Exodus 13:21",
+            "Psalm 91:1"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "May the Lord preserve thee from all evil: the Lord shall keep thy soul.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "The Lord shall keep thy coming in, and thy going out, from henceforth and even for ever.",
+      "highlights": [
+        {
+          "phrase": "The Lord shall keep thy coming in, and thy going out, from henceforth and even for ever.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Going Out & Coming In — Deuteronomic Blessing & the Door of the Sheep",
+          "hebrew": "יְהוָה יִשְׁמָר־צֵאתְךָ וּבוֹאֶךָ מֵעַתָּה וְעַד־עוֹלָם (“YHWH will keep your going out and your coming in from this time forth and forevermore.”)",
+          "lxx_greek": "κύριος φυλάξει τὴν εἴσοδόν σου καὶ τὴν ἔξοδόν σου ἀπὸ τοῦ νῦν καὶ ἕως τοῦ αἰῶνος (“The Lord will guard your coming in and your going out from now and unto the age.”)",
+          "emmaus_note": "In Hebrew idiom, “going out and coming in” (`Deut 28:6; Num 27:17`) summarizes the entirety of active daily life — leaving home in the morning, returning at night, and even birth and death! Notice Jesus echoing this exact pastoral blessing in **`John 10:9`**: “I am the door: by Me if any man enter in, he shall be saved, and **shall go in and out**, and find pasture.”",
+          "cross_refs": [
+            "Deuteronomy 28:6",
+            "Numbers 27:17",
+            "John 10:9",
+            "2 Thessalonians 3:3"
+          ]
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 120,
+  "exhibits": [
+    {
+      "title": "The Sixfold “Keep” (`Shamar / Φυλάσσω`) Shield of Psalm 121",
+      "body": "Six times in six verses (`vv. 3, 4, 5, 7a, 7b, 8`) the Holy Spirit hammers one Hebrew root (`shamar` = *to guard like a sentinel around a precious treasure*)! Notice the telescoping scope: He keeps your *foot* (`v. 3`), He keeps all *Israel* (`v. 4`), He keeps *you* personally as your shade (`v. 5`), He keeps you from *all evil* (`v. 7a`), He keeps your *soul* (`v. 7b`), and He keeps your *coming in and going out forever* (`v. 8`)."
+    }
+  ]
+}

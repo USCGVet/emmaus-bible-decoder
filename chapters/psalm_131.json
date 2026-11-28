@@ -1,0 +1,86 @@
+{
+  "book": "Psalm",
+  "chapter": 131,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The twelfth Song of Ascents — David’s three-verse masterpiece of quiet, surrendered humility (`vv. 1–3`)! Renouncing proud eyes and restless obsession with hidden mysteries too high for mortals (`v. 1` ↔ `Deut 29:29; Rom 12:16`), David describes the hard-won peace of his soul as **a weaned child resting contentedly against its mother** (`v. 2` — directly foreshadowing Jesus placing a little child in the disciples’ midst in **`Matthew 18:3–4`**!), and invites all Israel to anchor its hope in YHWH forever (`v. 3`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Song of Degrees. O Lord, my heart is not exalted, neither have mine eyes been [haughtily] raised: neither have I exercised myself in great [matters], nor in things too wonderful for me.",
+      "highlights": [
+        {
+          "phrase": "O Lord, my heart is not exalted, neither have mine eyes been [haughtily] raised:",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "Humility Before Hidden Mysteries — Deuteronomy 29:29 & Romans 12:16",
+          "hebrew": "יְהוָה לֹא־גָבַהּ לִבִּי וְלֹא־רָמוּ עֵינַי וְלֹא־הִלַּכְתִּי בִּגְדֹלוֹת וּבְנִפְלָאוֹת מִמֶּנִּי (“O YHWH, my heart is not lifted up; my eyes are not raised too high; I do not occupy myself with things too great and too marvelous for me.”)",
+          "lxx_greek": "Κύριε, οὐχ ὑψώθη ἡ καρδία μου, οὐδὲ ἐμετεωρίσθησαν οἱ ὀφθαλμοί μου, οὐδὲ ἐπορεύθην ἐν μεγάλοις οὐδὲ ἐν θαυμασίοις ὑπὲρ ἐμέ (“Lord, my heart was not exalted, nor were my eyes lifted up loftily, nor did I walk in great matters nor in wonders beyond me.”)",
+          "emmaus_note": "Notice David’s triple renunciation: not an arrogant heart, not lofty eyes, not restless meddling in secret decrees beyond human grasp (`Deut 29:29`; `Job 42:3`, “I uttered that I understood not; things too wonderful for me”; `Rom 12:16`, “Mind not high things, but condescend to men of low estate”). True biblical scholarship (`1 Cor 13:12`) knows where revelation ends and reverent humility begins!",
+          "cross_refs": [
+            "Deuteronomy 29:29",
+            "Job 42:3",
+            "Romans 12:16",
+            "1 Corinthians 13:12"
+          ]
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "neither have mine eyes been [haughtily] raised:",
+          "note": "Greek `ἐμετεωρίσθησαν` (“lifted up in mid-air / anxiously restless,” same root as `meteor`!) is the exact rare verb Jesus uses in **`Luke 12:29`**: “neither be ye of doubtful/anxious mind (`μὴ μετεωρίζεσθε`)!”"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "[I shall have sinned] if I have not been humble, but have exalted my soul: according to [the relation of] a weaned child to his mother, so wilt thou recompense my soul.",
+      "highlights": [
+        {
+          "phrase": "according to [the relation of] a weaned child to his mother, so wilt thou recompense my soul.",
+          "category": "typology",
+          "confidence": "Locked Text",
+          "headline": "Like a Weaned Child — Matthew 18:3–4 & Loving God for Himself, Not Just His Milk",
+          "hebrew": "אִם־לֹא שִׁוִּיתִי וְדוֹמַמְתִּי נַפְשִׁי כְּגָמֻל עֲלֵי אִמּוֹ כַּגָּמֻל עָלַי נַפְשִׁי (“Surely I have calmed and quieted my soul, like a weaned child [gamul] with its mother; like a weaned child is my soul within me.”)",
+          "lxx_greek": "εἰ μὴ ἐταπεινοφρόνουν, ἀλλὰ ὕψωσα τὴν ψυχήν μου, ὡς τὸ ἀπογεγαλακτισμένον ἐπὶ τὴν μητέρα αὐτοῦ, ὡς ἀνταποδώσεις ἐπὶ τὴν ψυχήν μου (“If I was not humble-minded, but exalted my soul — as a weaned child toward its mother, so You will recompense my soul.”)",
+          "emmaus_note": "Pause and savor this unforgettable metaphor! A *nursing* infant squirms and cries against its mother’s chest demanding milk; a **weaned child** (`gamul`, around age three in ancient Israel, `1 Sam 1:23–24`) has passed through the tears of weaning and now leans peacefully against its mother simply to **be near her**, wanting *her* rather than just what she gives! That exact childlike trust — won through discipline, not naivete — is what Jesus required in **`Matthew 18:3–4`** (“Except ye… become as little children, ye shall not enter into the kingdom of heaven”). Note too the Hebrew pun `gamul` (“weaned child” AND “recompense” — explaining why the LXX translated the first `gamul` as *weaned child* and the second as *recompense*!).",
+          "cross_refs": [
+            "Matthew 18:3-4",
+            "Mark 10:15",
+            "1 Samuel 1:23-24",
+            "Philippians 4:11-12"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Let Israel hope in the Lord, from henceforth and for ever.",
+      "highlights": [
+        {
+          "phrase": "Let Israel hope in the Lord, from henceforth and for ever.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Echoing Psalm 130:7 — From Deep Penitence to Quiet Hope",
+          "hebrew": "יַחֵל יִשְׂרָאֵל אֶל־יְהוָה מֵעַתָּה וְעַד־עוֹלָם (“O Israel, hope in YHWH from this time forth and forevermore!”)",
+          "lxx_greek": "ἐλπισάτω Ισραηλ ἐπὶ τὸν κύριον ἀπὸ τοῦ νῦν καὶ ἕως τοῦ αἰῶνος (“Let Israel hope in the Lord from now and unto the age.”)",
+          "emmaus_note": "Look at how `Psalm 131:3` picks up the exact closing refrain of `Psalm 130:7` (“Let Israel hope in the Lord!”): having cried out of the depths for propitiation (`Ps 130`), the forgiven soul now rests like a weaned child (`Ps 131`) — ready to enter Zion’s resting place with David and the Ark in `Psalm 132`!",
+          "cross_refs": [
+            "Psalm 130:7",
+            "Psalm 121:8",
+            "Romans 15:13",
+            "Isaiah 30:15"
+          ]
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 130,
+  "exhibits": [
+    {
+      "title": "Why a “Weaned” Child (`Ps 131:2`) — And the Hebrew Pun Behind the LXX",
+      "body": "David chose the exact word **`גָּמוּל` (`gamul` — a weaned toddler)** rather than an infant because a weaned child has learned to rest peacefully in its mother’s arms simply for love of her presence, no longer throwing tantrums for immediate gratification. Interestingly, the Hebrew root `g-m-l` means BOTH *“to wean”* and *“to recompense/deal bountifully”* (`Ps 116:7; 13:6`), which is why the Septuagint translated the first `gamul` as *weaned child* (`ἀπογεγαλακτισμένον`) and the second as *recompense* (`ἀνταποδώσεις`)!"
+    }
+  ]
+}

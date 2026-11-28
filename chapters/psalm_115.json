@@ -1,0 +1,201 @@
+{
+  "book": "Psalm",
+  "chapter": 115,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The third psalm of the **Passover Egyptian Hallel** (`LXX 113:9–26`) — launching with the iconic humility anthem **“Not unto us, O Lord, not unto us, but unto Thy name give glory!”** (`v. 1`), answering Gentile taunts (“Where is their God?” `v. 2`) with a biting satire of blind, mute, lifeless idols whose worshippers inevitably become just as dead as what they worship (`vv. 4–8` ↔ `Rev 9:20`), rallying Israel, Aaron, and all God-fearers in a threefold trust litany (`vv. 9–13`), and proclaiming humanity’s earthly stewardship (`v. 16`) and the eternal praise of the living (`vv. 17–18`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "Not to us, O Lord, not to us, but to thy name give glory, because of thy mercy and thy truth;",
+      "highlights": [
+        {
+          "phrase": "Not to us, O Lord, not to us, but to thy name give glory, because of thy mercy and thy truth;",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "“Non Nobis, Domine!” — All Glory Belongs Exclusively to YHWH’s Mercy & Truth",
+          "hebrew": "לֹא לָנוּ יְהוָה לֹא לָנוּ כִּי־לְשִׁמְךָ תֵּן כָּבוֹד עַל־חַסְדְּךָ עַל־אֲמִתֶּךָ (“Not to us, O YHWH, not to us, but to Your name give glory, for the sake of Your steadfast love [chesed] and Your faithfulness [emet]!”)",
+          "lxx_greek": "μὴ ἡμῖν, κύριε, μὴ ἡμῖν, ἀλλ’ ἢ τῷ ὀνόματί σου δὸς δόξαν ἐπὶ τῷ ἐλέει σου καὶ τῇ ἀληθείᾳ σου (“Not to us, Lord, not to us, but to Your name give glory, upon Your mercy and Your truth.”)",
+          "emmaus_note": "Known in history as *Non Nobis, Domine* (famously sung after Agincourt and echoing `Isa 48:11`, “My glory will I not give to another”), `v. 1` strips away every shred of human boasting (`1 Cor 1:31; Eph 2:8–9`). Notice WHY God defends Israel when pagan empires taunt “Where is their God?” (`v. 2` ↔ `Joel 2:17; Ezek 36:22`): for the honor of **His own Name, mercy, and truth**!",
+          "cross_refs": [
+            "Isaiah 48:11",
+            "Joel 2:17",
+            "1 Corinthians 1:31",
+            "Ezekiel 36:22-23"
+          ]
+        }
+      ],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 2,
+      "text": "lest at any time the nations should say, Where is their God?",
+      "highlights": [],
+      "lxx_verse": 10
+    },
+    {
+      "verse": 3,
+      "text": "But our God has done in heaven and on earth, whatsoever he has pleased.",
+      "highlights": [],
+      "lxx_verse": 11
+    },
+    {
+      "verse": 4,
+      "text": "The idols of the nations are silver and gold, the works of men's hands.",
+      "highlights": [
+        {
+          "phrase": "The idols of the nations are silver and gold, the works of men's hands.",
+          "category": "polemic",
+          "confidence": "Locked Text",
+          "headline": "You Become What You Worship — Dead Idols & Revelation 9:20",
+          "hebrew": "עֲצַבֵּיהֶם כֶּסֶף וְזָהָב מַעֲשֵׂה יְדֵי אָדָם (“Their idols are silver and gold, the work of human hands.”)",
+          "lxx_greek": "τὰ εἴδωλα τῶν ἐθνῶν ἀργύριον καὶ χρυσίον, ἔργα χειρῶν ἀνθρώπων (“The idols of the Gentiles are silver and gold, works of men’s hands.”)",
+          "emmaus_note": "Read `vv. 4–8` alongside `Revelation 9:20` (“idols of gold, and silver… which neither can see, nor hear, nor walk”) and `Wisdom 13–15`! Verse `8` delivers one of Scripture’s most haunting spiritual laws: **“Those who make them become like them — and all who trust in them!”** (`v. 8` ↔ `Isa 6:9–10; 44:18`). Worship the living, speaking, seeing Christ and you are transformed into His radiant image (`2 Cor 3:18`); worship dead idols of wealth, power, or pleasure and your own soul grows blind, deaf, numb, and spiritually paralyzed.",
+          "cross_refs": [
+            "Revelation 9:20",
+            "Psalm 135:15-18",
+            "Isaiah 44:9-20",
+            "2 Corinthians 3:18"
+          ]
+        }
+      ],
+      "lxx_verse": 12
+    },
+    {
+      "verse": 5,
+      "text": "They have a mouth, but they cannot speak; they have eyes, but they cannot see:",
+      "highlights": [],
+      "lxx_verse": 13
+    },
+    {
+      "verse": 6,
+      "text": "they have ears, but they cannot hear; they have noses, but they cannot smell;",
+      "highlights": [],
+      "lxx_verse": 14
+    },
+    {
+      "verse": 7,
+      "text": "they have hands, but they cannot handle; they have feet, but they cannot walk: they cannot speak through their throat.",
+      "highlights": [],
+      "lxx_verse": 15
+    },
+    {
+      "verse": 8,
+      "text": "Let those that make them become like to them, and all who trust in them.",
+      "highlights": [],
+      "lxx_verse": 16,
+      "glosses": [
+        {
+          "phrase": "Let those that make them become like to them, and all who trust in them.",
+          "note": "MT uses an indicative future (`יִהְיוּ` — “shall become like them”); LXX renders an optative/jussive (`ὅμοιοι αὐτοῖς γένοιντο`), emphasizing moral justice: idolatry shrinks the human soul down to the deadness of its own false god."
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "text": "The house of Israel trusts in the Lord: he is their helper and defender.",
+      "highlights": [],
+      "lxx_verse": 17
+    },
+    {
+      "verse": 10,
+      "text": "The house of Aaron trusts in the Lord: he is their helper and defender.",
+      "highlights": [],
+      "lxx_verse": 18
+    },
+    {
+      "verse": 11,
+      "text": "They that fear the Lord trust in the Lord: he is their helper and defender.",
+      "highlights": [],
+      "lxx_verse": 19,
+      "glosses": [
+        {
+          "phrase": "They that fear the Lord trust in the Lord: he is their helper and defender.",
+          "note": "Look at the three concentric rings of `vv. 9–11, 12–13`: (1) **House of Israel**, (2) **House of Aaron**, and (3) **“They that fear the Lord”** (`οἱ φοβούμενοι τὸν κύριον` — the exact New Testament title for Gentile *God-fearers* like Cornelius in `Acts 10:2; 13:16, 26`!)."
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "text": "The Lord has remembered us, and blessed us: he has blessed the house of Israel, he has blessed the house of Aaron.",
+      "highlights": [],
+      "lxx_verse": 20
+    },
+    {
+      "verse": 13,
+      "text": "He has blessed them that fear the Lord, both small and great.",
+      "highlights": [],
+      "lxx_verse": 21
+    },
+    {
+      "verse": 14,
+      "text": "The Lord add [blessings] to you and to your children.",
+      "highlights": [],
+      "lxx_verse": 22
+    },
+    {
+      "verse": 15,
+      "text": "Blessed are ye of the Lord, who made the heaven and the earth.",
+      "highlights": [],
+      "lxx_verse": 23
+    },
+    {
+      "verse": 16,
+      "text": "The heaven of heavens [belongs] to the Lord: but he has given the earth to the sons of men.",
+      "highlights": [
+        {
+          "phrase": "The heaven of heavens [belongs] to the Lord: but he has given the earth to the sons of men.",
+          "category": "cosmology",
+          "confidence": "Locked Text",
+          "headline": "Earth Entrusted to Humanity — Genesis 1:28 Dominion & Meek Inheriting Earth",
+          "hebrew": "הַשָּׁמַיִם שָׁמַיִם לַיהוָה וְהָאָרֶץ נָתַן לִבְנֵי־אָדָם (“The heavens are YHWH’s heavens, but the earth He has given to the children of man.”)",
+          "lxx_greek": "ὁ οὐρανὸς τοῦ οὐρανοῦ τῷ κυρίῳ, τὴν δὲ γῆν ἔδωκεν τοῖς υἱοῖς τῶν ἀνθρώπων (“The heaven of heaven belongs to the Lord, but the earth He gave to the sons of men.”)",
+          "emmaus_note": "Echoing `Genesis 1:26–28` and `Psalm 8:6`, `v. 16` reaffirms humanity’s God-given stewardship over this physical earth — NOT as an autonomous ownership excluding God (`Ps 24:1`), but as a royal trust restored under the Last Adam (`Heb 2:5–9`), fulfilled when “the meek shall inherit the earth” (`Matt 5:5; Rev 5:10; 21:1–3`)!",
+          "cross_refs": [
+            "Genesis 1:26-28",
+            "Psalm 8:6",
+            "Matthew 5:5",
+            "Revelation 5:10"
+          ]
+        }
+      ],
+      "lxx_verse": 24
+    },
+    {
+      "verse": 17,
+      "text": "The dead shall not praise thee, O Lord, nor any that go down to Hades.",
+      "highlights": [],
+      "lxx_verse": 25
+    },
+    {
+      "verse": 18,
+      "text": "But we, the living, will bless the Lord, from henceforth and for ever.",
+      "highlights": [
+        {
+          "phrase": "But we, the living, will bless the Lord, from henceforth and for ever.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "“We the Living Will Bless YHWH Forever!” — Overcoming Silence in Hades",
+          "hebrew": "וַאֲנַחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּ־יָהּ (“But we will bless Yah from this time forth and forevermore! Hallelujah!”)",
+          "lxx_greek": "ἀλλ’ ἡμεῖς οἱ ζῶντες εὐλογήσομεν τὸν κύριον ἀπὸ τοῦ νῦν καὶ ἕως τοῦ αἰῶνος (“But we, the living, will bless the Lord from now and unto the age.”)",
+          "emmaus_note": "Notice how the Septuagint explicitly clarifies the contrast with `v. 17` (“the dead go down to `Hades` [MT *silence*]”) by adding **`οἱ ζῶντες` (“WE THE LIVING”)** — linking directly to Jesus’s words in `Luke 20:38` (“He is not a God of the dead, **but of the living** [`ζώντων`]: for all live unto Him!”) and `Rev 1:18` (“I am He that liveth, and was dead; and, behold, I am alive for evermore”)!",
+          "cross_refs": [
+            "Luke 20:38",
+            "Revelation 1:18",
+            "Psalm 118:17",
+            "Isaiah 38:18-19"
+          ]
+        }
+      ],
+      "lxx_verse": 26
+    }
+  ],
+  "lxx_chapter": "113:9-26",
+  "exhibits": [
+    {
+      "title": "Psalm 115:9–13 — Israel, Aaron & “Those Who Fear the Lord” (`Acts 10:2`)",
+      "body": "Notice the three-group blessing repeated twice in `vv. 9–11` and `12–13`: **House of Israel**, **House of Aaron**, and **“all that fear the Lord”** (`οἱ φοβούμενοι τὸν κύριον`). In Second Temple synagogues and throughout the Book of Acts (`Acts 10:2, 22; 13:16, 26`), *“those who fear the Lord”* became the standard title for righteous Gentiles attached to Israel’s God — foreshadowing the Gospel grafting Gentiles into Israel’s blessing without erasing Israel or Aaron (`Rom 11:17`)."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "book": "Psalm",
+  "chapter": 128,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "The ninth Song of Ascents and domestic companion to `Psalm 127` — celebrating the quiet, everyday blessedness of the home anchored in the fear of YHWH (`vv. 1, 4`): enjoying the fruit of honest manual labor (`v. 2` ↔ `Ps 104:23; 1 Thess 4:11`), a faithful wife like a fruitful vine and children like vigorous olive shoots around the family table (`v. 3`), extending outward from the home to the prosperity of Jerusalem and multi-generational “Peace upon Israel” (`vv. 5–6`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "A Song of Degrees. Blessed are all they that fear the Lord; who walk in his ways.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Blessed are all they that fear the Lord; who walk in his ways.",
+          "note": "Notice `vv. 1` and `4` bracket the whole domestic scene in the **fear of YHWH** (`yir’at YHWH`) — not anxious terror, but reverent awe that turns an ordinary work-week and dinner table into sacred ground."
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "Thou shalt eat the labours of thy hands: blessed art thou, and it shall be well with thee.",
+      "highlights": [
+        {
+          "phrase": "Thou shalt eat the labours of thy hands: blessed art thou, and it shall be well with thee.",
+          "category": "moral",
+          "confidence": "Locked Text",
+          "headline": "Eating the Fruit of Your Own Hands — Creation Blessing Over Theft & Dependency",
+          "hebrew": "יְגִיעַ כַּפֶּיךָ כִּי תֹאכֵל אַשְׁרֶיךָ וְטוֹב לָךְ (“You shall eat the fruit of the labor of your hands; blessed shall you be, and it shall be well with you!”)",
+          "lxx_greek": "τοὺς πόνους τῶν καρπῶν σου φάγεσαι· μακάριος εἶ, καὶ καλῶς σοι ἔσται (“The labors of your fruits [or hands, Greek `καρπῶν` = both ‘fruits’ and ‘wrists/hands’!] you shall eat; blessed are you, and well shall it be with you.”)",
+          "emmaus_note": "Directly harmonizing with your `Psalm 104:23` “Work With Your Hands” chain (`Acts 20:34; 1 Cor 4:12; Eph 4:28; 1 Thess 4:11`), `Psalm 128:2` reverses the Deuteronomic curse where invaders steal a man’s harvest (`Deut 28:33`). Under YHWH’s blessing, honest toil yields security, dignity, and joyful provision for one’s own household (`2 Thess 3:10–12`). Notice also the delightful Greek pun in LXX `καρπῶν`, which can mean BOTH *wrists/hands* and *fruits*!",
+          "cross_refs": [
+            "Psalm 104:23",
+            "1 Thessalonians 4:11",
+            "Ephesians 4:28",
+            "Deuteronomy 28:33"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "text": "Thy wife shall be as a fruitful vine on the sides of thy house: thy children as young olive-plants round about thy table.",
+      "highlights": [
+        {
+          "phrase": "Thy wife shall be as a fruitful vine on the sides of thy house: thy children as young olive-plants round about thy table.",
+          "category": "typology",
+          "confidence": "Locked Text",
+          "headline": "Fruitful Vine & Olive Shoots Around the Table — Covenant Life & Romans 11",
+          "hebrew": "אֶשְׁתְּךָ כְּגֶפֶן פֹּרִיָּה בְּיַרְכְּתֵי בֵיתֶךָ בָּנֶיךָ כִּשְׁתִלֵי זֵיתִים סָבִיב לְשֻׁלְחָנֶךָ (“Your wife will be like a fruitful vine within your house; your children will be like olive shoots all around your table.”)",
+          "lxx_greek": "ἡ γυνή σου ὡς ἄμπελος εὐθηνοῦσα ἐν τοῖς κλίτεσι τῆς οἰκίας σου· οἱ υἱοί σου ὡς νεόφυτα ἐλαιῶν κύκλῳ τῆς τραπέζης σου (“Your wife like a thriving vine on the sides of your house; your sons like newly-planted olive shoots round about your table.”)",
+          "emmaus_note": "Two supreme biblical symbols of covenant life adorn the godly household: the **vine** (joy, fruitfulness, and intimate union — `John 15:1–5; Eph 5:25–32`) and **olive shoots** (`shetilei zeitim` — young green suckers springing up vigorously around an ancient olive trunk that can live over a thousand years, symbolizing multi-generational endurance and the covenant Olive Tree of **`Romans 11:17–24`**!). A godly marriage and table are living sanctuaries of the Kingdom.",
+          "cross_refs": [
+            "Ephesians 5:25-32",
+            "Romans 11:17-24",
+            "John 15:1-5",
+            "Psalm 52:8"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "text": "Behold, thus shall the man be blessed that fears the Lord.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "May the Lord bless thee out of Sion; and mayest thou see the prosperity of Jerusalem all the days of thy life.",
+      "highlights": [
+        {
+          "phrase": "May the Lord bless thee out of Sion; and mayest thou see the prosperity of Jerusalem all the days of thy life.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Home Blessing Linked to Zion’s Welfare — Aaronic Benediction & Shalom on Israel",
+          "hebrew": "יְבָרֶכְךָ יְהוָה מִצִּיּוֹן וּרְאֵה בְּטוּב יְרוּשָׁלִָם כֹּל יְמֵי חַיֶּיךָ (“YHWH bless you from Zion! May you see the prosperity/good of Jerusalem all the days of your life!”)",
+          "lxx_greek": "εὐλογήσαι σε κύριος ἐκ Σιων, καὶ ἴδοις τὰ ἀγαθὰ Ιερουσαλημ πάσας τὰς ἡμέρας τῆς ζωῆς σου (“May the Lord bless you out of Sion, and may you see the good things of Jerusalem all the days of your life.”)",
+          "emmaus_note": "Echoing the Aaronic Blessing (`Num 6:24`, *“YHWH bless thee”*), `vv. 5–6` refuse to isolate private domestic bliss from God’s larger covenant city: the blessing of the individual home radiates directly *out of Zion* (`v. 5`), binding personal faithfulness to the welfare of Jerusalem, grandchildren (`v. 6a` ↔ `Prov 17:6`), and the priestly closing seal **`Shalom al-Yisrael` (“Peace be upon Israel!” `v. 6b` ↔ `Ps 125:5; Gal 6:16`)**.",
+          "cross_refs": [
+            "Numbers 6:24-26",
+            "Psalm 125:5",
+            "Galatians 6:16",
+            "Proverbs 17:6"
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "text": "And mayest thou see thy children's children. Peace be upon Israel.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "And mayest thou see thy children's children. Peace be upon Israel.",
+          "note": "Paired with `Psalm 125:5`, this benediction closes the family triad with four generations of covenant peace (`Gen 50:23`, Joseph seeing Ephraim’s children to the third generation!)."
+        }
+      ]
+    }
+  ],
+  "lxx_chapter": 127,
+  "exhibits": [
+    {
+      "title": "Psalms 127 & 128 Together — The Biblical Blueprint of Civilization, Work & Family",
+      "body": "`Psalm 127` warns that without YHWH, human ambition builds and guards *in vain*; `Psalm 128` immediately shows what life looks like *when* YHWH builds the house: honest work of one’s own hands (`v. 2`), a loving and fruitful home (`v. 3`), grandchildren around the table (`v. 6`), and every blessing flowing from Zion (`v. 5`) into God’s everlasting peace upon Israel."
+    }
+  ]
+}

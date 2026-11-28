@@ -1,0 +1,171 @@
+{
+  "book": "Psalm",
+  "chapter": 108,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "A bold liturgical composite launching the Davidic trilogy of Book V (`Ps 108–110`) by stitching together the triumphant halves of two earlier Book II psalms — `Psalm 57:7–11` (`vv. 1–5`, steadfast heart praising YHWH among the Gentiles) and `Psalm 60:5–12` (`vv. 6–13`, YHWH’s sanctuary oracle reclaiming Shechem, Gilead, Manasseh, Ephraim, Judah, Moab, Edom, and Philistia). By omitting the weeping laments of both earlier psalms, the post-exilic Book V editor turns past distress into a forward-looking Messianic banner: “Through God we shall do valiantly!” (`v. 13`).",
+  "anchors": [],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "O God, my heart is ready, my heart is ready; I will sing and sing psalms with my glory.",
+      "highlights": [
+        {
+          "phrase": "O God, my heart is ready, my heart is ready; I will sing and sing psalms with my glory.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "Book V’s Composite Victory Anthem — Deleting Lament, Keeping Praise",
+          "hebrew": "נָכוֹן לִבִּי אֱלֹהִים אָשִׁירָה וַאֲזַמְּרָה אַף־כְּבוֹדִי (“Steadfast/ready is my heart, O God; I will sing and make melody, even with my glory/soul!”)",
+          "lxx_greek": "Ἑτοίμη ἡ καρδία μου, ὁ θεός, ἑτοίμη ἡ καρδία μου, ᾄσομαι καὶ ψαλῶ ἐν τῇ δόξῃ μου (“Ready is my heart, O God, ready is my heart; I will sing and sing psalms in my glory.”)",
+          "emmaus_note": "Notice the inspired editorial artistry of Book V: `Psalm 108` combines the praise climax of `Psalm 57` (`vv. 7–11` — leaving out the cave-hiding lament of `57:1–6`) with the divine-oracle half of `Psalm 60` (`vv. 5–12` — leaving out the earthquake-rejection lament of `60:1–4`), and swaps `Adonai` (`57:9`) for the covenant Name **`YHWH`** (`108:3`)! Placed right after `Psalm 107` (return from exile) and right before `Psalm 110` (Messiah’s enthronement), it proclaims that the returning remnant moves forward in praise and divine conquest.",
+          "cross_refs": [
+            "Psalm 57:7-11",
+            "Psalm 60:5-12",
+            "Psalm 107:1-3",
+            "Psalm 110:1-2"
+          ]
+        }
+      ],
+      "lxx_verse": 2
+    },
+    {
+      "verse": 2,
+      "text": "Awake, psaltery and harp; I will awake early.",
+      "highlights": [],
+      "lxx_verse": 3
+    },
+    {
+      "verse": 3,
+      "text": "I will give thanks to thee, O Lord, among the people; I will sing praise to thee among the Gentiles.",
+      "highlights": [
+        {
+          "phrase": "I will give thanks to thee, O Lord, among the people; I will sing praise to thee among the Gentiles.",
+          "category": "covenant",
+          "confidence": "Locked Text",
+          "headline": "Praising YHWH Among the Gentiles — Messiah’s Worldwide Mission",
+          "hebrew": "אוֹדְךָ בָעַמִּים יְהוָה וַאֲזַמֶּרְךָ בַּלְאֻמִּים (“I will give thanks to You among the peoples, O YHWH; I will sing praises to You among the nations.”)",
+          "lxx_greek": "ἐξομολογήσομαί σοι ἐν λαοῖς, κύριε, καὶ ψαλῶ σοι ἐν ἔθνεσιν (“I will confess/give thanks to You among peoples, O Lord, and I will sing psalms to You among the Gentiles.”)",
+          "emmaus_note": "Echoing `Psalm 18:49` (which Paul quotes verbatim in `Romans 15:9` to prove that Christ’s ministry confirms the promises to the Jewish fathers AND draws the Gentiles to glorify God for His mercy!), David’s steadfast heart is not insular — Israel’s covenant King leads the nations in praising YHWH whose mercy reaches above the heavens (`v. 4`).",
+          "cross_refs": [
+            "Romans 15:8-9",
+            "Psalm 18:49",
+            "Psalm 57:9",
+            "Psalm 117:1"
+          ]
+        }
+      ],
+      "lxx_verse": 4
+    },
+    {
+      "verse": 4,
+      "text": "For thy mercy is great above the heavens, and thy truth [reaches] to the clouds.",
+      "highlights": [],
+      "lxx_verse": 5
+    },
+    {
+      "verse": 5,
+      "text": "Be thou exalted, O God, above the heavens; and thy glory above all the earth.",
+      "highlights": [],
+      "lxx_verse": 6
+    },
+    {
+      "verse": 6,
+      "text": "That thy beloved [ones] may be delivered, save with thy right hand, and hear me. God has spoken in his sanctuary;",
+      "highlights": [],
+      "lxx_verse": 7
+    },
+    {
+      "verse": 7,
+      "text": "I will be exalted, and will divide Sicima, and will measure out the valley of tents.",
+      "highlights": [],
+      "lxx_verse": 8
+    },
+    {
+      "verse": 8,
+      "text": "Galaad is mine; and Manasses is mine; and Ephraim is the help of mine head; Judas is my king;",
+      "highlights": [
+        {
+          "phrase": "Galaad is mine; and Manasses is mine; and Ephraim is the help of mine head; Judas is my king;",
+          "category": "messianic",
+          "confidence": "Locked Text",
+          "headline": "LXX “Judas Is My King!” — Reunited Twelve Tribes & the Messianic Scepter",
+          "hebrew": "לִי גִלְעָד לִי מְנַשֶּׁה וְאֶפְרַיִם מָעוֹז רֹאשִׁי יְהוּדָה מְחֹקְקִי (“Gilead is Mine, Manasseh is Mine; Ephraim is the helmet/strength of My head; Judah is My scepter/lawgiver.”)",
+          "lxx_greek": "ἐμός ἐστιν Γαλααδ, καὶ ἐμός ἐστιν Μανασση, καὶ Εφραιμ ἀντίλημψις τῆς κεφαλῆς μου, Ιουδας βασιλεύς μου (“Gilead is Mine, and Manasseh is Mine, and Ephraim is the support of My head, Judah is My king.”)",
+          "emmaus_note": "Just as in `Psalm 60:7`, the Septuagint reads Hebrew `mechoqeqi` (“My ruler’s staff / scepter,” echoing Jacob’s Shiloh prophecy in `Gen 49:10`!) directly in messianic royal terms: **`Ιουδας βασιλεύς μου` (“Judah is My king!”)**. Notice that God claims BOTH northern tribes (Gilead, Manasseh, Ephraim) AND southern Judah as His single undivided possession (`Ezek 37:19–22`) before marching against Edom (`vv. 9–10`, echoing `Isa 63:1–6`).",
+          "cross_refs": [
+            "Genesis 49:10",
+            "Psalm 60:7",
+            "Ezekiel 37:19-22",
+            "Isaiah 63:1-6"
+          ]
+        }
+      ],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 9,
+      "text": "Moab is the caldron of my hope; over Idumea will I cast my sandal; the Philistines are made subject to me.",
+      "highlights": [],
+      "lxx_verse": 10,
+      "glosses": [
+        {
+          "phrase": "Moab is the caldron of my hope; over Idumea will I cast my sandal;",
+          "note": "MT reads `סִיר רַחְצִי` (“Moab is My washbasin”); LXX translates `λέβης τῆς ἐλπίδος μου` (“caldron of My hope,” connecting `רחץ` with Aramaic *rechatz*, “to trust/hope”). Casting a sandal over Edom (`Idumea`) was the ancient Near Eastern legal act of claiming possession of land (`Ruth 4:7–8`)."
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Who will bring me into the fortified city? or who will guide me to Idumea?",
+      "highlights": [],
+      "lxx_verse": 11
+    },
+    {
+      "verse": 11,
+      "text": "Wilt not thou, O God, who hast rejected us? and wilt not thou, O God, go forth with our hosts?",
+      "highlights": [],
+      "lxx_verse": 12
+    },
+    {
+      "verse": 12,
+      "text": "Give us help from tribulation: for vain is the help of man.",
+      "highlights": [],
+      "lxx_verse": 13,
+      "glosses": [
+        {
+          "phrase": "Give us help from tribulation: for vain is the help of man.",
+          "note": "Notice the Hebrew pun: `תְּשׁוּעַת אָדָם` (`teshu‘at adam` — “salvation of man”) vs. YHWH’s own `Yeshuah` — human coalitions and political saviors always fail in the hour of real tribulation (`θλῖψις`)."
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "Through God we shall do valiantly; and he will bring to nought our enemies.",
+      "highlights": [
+        {
+          "phrase": "Through God we shall do valiantly; and he will bring to nought our enemies.",
+          "category": "theology",
+          "confidence": "Locked Text",
+          "headline": "Vain Is the Help of Man — Valiant Victory Through God Alone",
+          "hebrew": "בֵּאלֹהִים נַעֲשֶׂה־חָיִל וְהוּא יָבוּס צָרֵינוּ (“With God we shall do valiantly; it is He who will tread down our adversaries.”)",
+          "lxx_greek": "ἐν τῷ θεῷ ποιήσομεν δύναμιν, καὶ αὐτὸς ἐξουδενώσει τοὺς ἐχθροὺς ἡμῶν (“In God we shall work power/valor, and He Himself will bring to nought our enemies.”)",
+          "emmaus_note": "Following `v. 12` (“vain is the help of man,” echoing `Ps 146:3; Jer 17:5`), this closing banner grounds spiritual warfare wholly in Christ’s strength (`Phil 4:13; Rom 16:20`, “the God of peace shall bruise Satan under your feet shortly”).",
+          "cross_refs": [
+            "Romans 16:20",
+            "Philippians 4:13",
+            "Psalm 60:12",
+            "Psalm 146:3"
+          ]
+        }
+      ],
+      "lxx_verse": 14
+    }
+  ],
+  "lxx_chapter": 107,
+  "exhibits": [
+    {
+      "title": "Why Psalm 108 Exists — The Book V Davidic Trilogy (`Psalms 108–110`)",
+      "body": "`Psalms 108–110` form a tight three-psalm Davidic sequence right after Book V’s Return-from-Exile opener (`Ps 107`): **(1) `Psalm 108`** takes up David’s royal promise to possess the whole Land and overcome Edom; **(2) `Psalm 109`** plunges into the bitter betrayal of the Messiah by “another” whose office is taken (`109:8` → Judas in `Acts 1:20`); and **(3) `Psalm 110`** bursts into the Resurrection and Ascension where YHWH seats David’s Lord at His right hand as eternal Priest-King after the order of Melchizedek! Together they tell the whole Gospel in three chapters."
+    }
+  ]
+}
