@@ -1,0 +1,178 @@
+{
+  "book": "Psalm",
+  "chapter": 46,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "A Mighty Fortress — The River of God’s City & “Be Still and Know That I Am God!” (`vv. 1–11` = `LXX 45:2–12`) — **Fearless Refuge Even When Mountains Fall Into the Sea (`vv. 1–3` ← `Heb 12:27–28; Rev 6:14`)**, **The River Making Glad the City of God (`vv. 4–5` ← `Ezek 47:1; Rev 22:1`)**, **Immanuel Refrain: “The Lord of Hosts Is With Us!” (`vv. 7, 11` ← `Isa 7:14; Matt 1:23`)**, and **Ending All Wars & “Be Still and Know That I Am God!” (`vv. 9–10` ← `Isa 2:4; Mark 4:39; Phil 2:10–11`)**!",
+  "anchors": [
+    "typology_clock",
+    "lxx_bridge"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "God is our refuge and strength, a help in the afflictions that have come heavily upon us.",
+      "highlights": [
+        {
+          "phrase": "God is our refuge and strength, a help in the afflictions that have come heavily upon us.",
+          "type": "typology_clock",
+          "preview": "UNSHAKEABLE REFUGE WHEN MOUNTAINS PLUNGE INTO THE SEA (`vv. 1–3` = `LXX 45:2–4` ← `HEBREWS 12:26–28; REVELATION 6:14; 16:20`)! → The inspiration behind Martin Luther’s *A Mighty Fortress Is Our God*! Even if creation itself unravels in cosmic upheaval — earth shaking and **mountains toppling straight into the heart of the sea (`v. 2`; `Rev 6:14; 16:20`)** — God’s people **`will NOT fear`** because God is NOT a distant fortress we have to sprint to; He is already **`a very present help`** (`נִמְצָא מְאֹד` — abundantly found right inside the storm!)!",
+          "hebrew": "אֱלֹהִים לָנוּ מַחֲסֶה וָעֹז עֶזְרָה בְצָרוֹת נִמְצָא מְאֹד [Ps 46:1] (“God is our refuge and strength, a very present help in trouble”)",
+          "lxx_greek": "ὁ θεὸς ἡμῶν καταφυγὴ καὶ δύναμις, βοηθὸς ἐν θλίψεσιν ταῖς εὑρούσαις ἡμᾶς σφόδρα [LXX 45:2] (“Our God is refuge and strength, a helper in the afflictions that have found us exceedingly”)",
+          "nt_key": "Romans 8:31; Hebrews 12:26–28; 13:6",
+          "note": "**Three-Stanza Cadence:** Notice three `Pause` (`Selah`) markers (`vv. 3, 7, 11`) divide Psalm 46 into three dramatic movements: **Shaking Earth (`1–3`) → Peaceful River City (`4–7`) → Disarmed Nations (`8–11`)**!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa46_river_immanuel_still"
+        }
+      ],
+      "lxx_verse": 2
+    },
+    {
+      "verse": 2,
+      "text": "Therefore will we not fear when the earth is troubled, and the mountains are removed into the depths of the seas.",
+      "highlights": [],
+      "lxx_verse": 3
+    },
+    {
+      "verse": 3,
+      "text": "Their waters have roared and been troubled, the mountains have been troubled by his might. Pause.",
+      "highlights": [],
+      "lxx_verse": 4
+    },
+    {
+      "verse": 4,
+      "text": "The flowings of the river gladden the city of God: the Most High has sanctified his tabernacle.",
+      "highlights": [
+        {
+          "phrase": "The flowings of the river gladden the city of God: the Most High has sanctified his tabernacle.",
+          "type": "typology_clock",
+          "preview": "THE RIVER MAKING GLAD THE CITY OF GOD — `EZEKIEL 47` & `REVELATION 22:1` (`vv. 4–5` = `LXX 45:5–6` ← `ISAIAH 33:21; EZEKIEL 47:1–12; JOHN 7:38; REVELATION 21:3; 22:1`)! → **GEOGRAPHIC MIRACLE CLUE:** Unlike Babylon on the Euphrates or Egypt on the Nile, **ancient Jerusalem sits on a dry mountain ridge with NO river** (only the tiny Gihon spring/Shiloah conduit, `Isa 8:6`)! So when the Sons of Korah sing of **`the river whose streams make glad the city of God`**, they gaze past earthly stone walls straight into **the River of Living Water flowing from God’s throne (`Ezek 47:1; Zech 14:8; Rev 22:1`)** — guaranteed by **`v. 5`**: **`“God is in the midst of her; she shall NOT be moved!”`**",
+          "hebrew": "נָהָר פְּלָגָיו יְשַׂמְּחוּ עִיר־אֱלֹהִים קְדֹשׁ מִשְׁכְּנֵי עֶלְיוֹן [Ps 46:4] (“There is a river whose streams make glad the city of God, the holy habitation of the Most High”)",
+          "lxx_greek": "τοῦ ποταμοῦ τὰ ὁρμήματα εὐφραίνουσιν τὴν πόλιν τοῦ θεοῦ· ἡγίασεν τὸ σκήνωμα αὐτοῦ ὁ ὕψιστος [LXX 45:5] (“The rushings of the river gladden the city of God; the Most High sanctified His tabernacle”)",
+          "nt_key": "John 7:38; Hebrews 12:22; Revelation 21:3; 22:1",
+          "note": "**LXX `Help Her With His Countenance` (`v. 5`):** Where MT says *“when morning dawns”* (`לִפְנוֹת בֹּקֶר`), LXX reads **`τῷ προσώπῳ` (*with His face/countenance*)** — echoing Moses’s Sinai prayer *“My Presence shall go with thee”* (`Exod 33:14`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa46_river_immanuel_still"
+        }
+      ],
+      "lxx_verse": 5
+    },
+    {
+      "verse": 5,
+      "text": "God is in the midst of her; she shall not be moved: God shall help her with his countenance.",
+      "highlights": [],
+      "lxx_verse": 6
+    },
+    {
+      "verse": 6,
+      "text": "The nations were troubled, the kingdoms tottered: he uttered his voice, the earth shook.",
+      "highlights": [],
+      "lxx_verse": 7
+    },
+    {
+      "verse": 7,
+      "text": "The Lord of hosts is with us; the God of Jacob is our helper. Pause.",
+      "highlights": [
+        {
+          "phrase": "The Lord of hosts is with us; the God of Jacob is our helper.",
+          "type": "typology_clock",
+          "preview": "THE IMMANUEL REFRAIN — `YHWH SABAOTH` IS WITH US! (`vv. 7, 11` = `LXX 45:8, 12` ← `ISAIAH 7:14; 8:10; MATTHEW 1:23; 28:20`)! → Twice (`vv. 7 & 11`) the entire congregation thunders **`יְהוָה צְבָאוֹת עִמָּנוּ` (*YHWH of Hosts is WITH US!* — literally Isaiah’s `Immanuel`!)**, paired with **`the God of Jacob is our fortress/high tower (`מִשְׂגָּב`)`**! Link this straight back to your **`Psalm 24:10` Personal Note**: **Jesus Christ IS `the Lord of Hosts` (`κύριος τῶν δυνάμεων`)**, and His very first Gospel title is **`Emmanuel — God with us!` (`Matt 1:23`)**!",
+          "hebrew": "יְהוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב־לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה [Ps 46:7] (“YHWH of Hosts is with us; the God of Jacob is our high fortress! Selah”)",
+          "lxx_greek": "κύριος τῶν δυνάμεων μεθ᾽ ἡμῶν, ἀντιλήμπτωρ ἡμῶν ὁ θεὸς Ιακωβ [LXX 45:8] (“The Lord of hosts is with us; our helper/protector is the God of Jacob”)",
+          "nt_key": "Matthew 1:23; 28:20; Romans 8:31",
+          "note": "**Double `Immanuel` Seal:** Repeated verbatim in **`v. 11`** (`LXX 45:12`) to close the psalm in invincible peace!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa46_river_immanuel_still"
+        }
+      ],
+      "lxx_verse": 8
+    },
+    {
+      "verse": 8,
+      "text": "Come, and behold the works of the Lord, what wonders he has achieved on the earth.",
+      "highlights": [],
+      "lxx_verse": 9
+    },
+    {
+      "verse": 9,
+      "text": "Putting an end to wars as for the ends of the earth; he will crush the bow, and break in pieces the weapon, and burn the bucklers with fire.",
+      "highlights": [],
+      "lxx_verse": 10,
+      "glosses": [
+        {
+          "phrase": "Putting an end to wars as for the ends of the earth; he will crush the bow, and break in pieces the weapon, and burn the bucklers with fire.",
+          "greek": "ἀνταναιρῶν πολέμους μέχρι τῶν περάτων τῆς γῆς τόξον συντρίψει καὶ συγκλάσει ὅπλον καὶ θυρεοὺς κατακαύσει ἐν πυρί",
+          "tag": "Millennial Disarmament (`Isa 2:4; Ezek 39:9`)",
+          "tip": "MT reads *chariots* (`עֲגָלוֹת`) where LXX reads *bucklers/shields* (`θυρεούς`, echoing `Ezek 39:9` burning Gog’s shields for seven years!) — total global disarmament under King Messiah!"
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "text": "Be still, and know that I am God: I will be exalted among the nations, I will be exalted in the earth.",
+      "highlights": [
+        {
+          "phrase": "Be still, and know that I am God: I will be exalted among the nations, I will be exalted in the earth.",
+          "type": "typology_clock",
+          "preview": "“DROP YOUR WEAPONS — KNOW THAT I AM GOD!” (`vv. 9–10` = `LXX 45:10–11` ← `ISAIAH 2:4; MARK 4:39; PHILIPPIANS 2:9–11; REVELATION 11:15`)! → Read **`v. 10`** in its thunderous context right after **`v. 9`** (*“He makes wars to cease to the ends of the earth; breaks the bow, shatters the spear, burns the shields/chariots in fire!”*)! Hebrew **`הַרְפּוּ` (`σχολάσατε` — literally *“Let go! Drop your weapons! Cease striving!”*)** is first a **sovereign battlefield ceasefire command** to raging nations AND simultaneously a tender command to anxious believers: **stop frantically fighting in your own strength — stand still and recognize the Almighty (`Exod 14:13`), who WILL be exalted over every nation on earth (`Phil 2:10–11`)**!",
+          "hebrew": "הַרְפּוּ וּדְעוּ כִּי־אָנֹכִי אֱלֹהִים אָרוּם בַּגּוֹיִם אָרוּם בָּאָרֶץ [Ps 46:10] (“Cease striving / Be still, and know that I am God; I will be exalted among the nations, I will be exalted in the earth!”)",
+          "lxx_greek": "σχολάσατε καὶ γνῶτε ὅτι ἐγώ εἰμι ὁ θεός· ὑψωθήσομαι ἐν τοῖς ἔθνεσιν, ὑψωθήσομαι ἐν τῇ γῇ [LXX 45:11] (“Be at leisure/still, and know that I am God; I will be exalted among the nations, I will be exalted in the earth”)",
+          "nt_key": "Mark 4:39; Philippians 2:9–11; Revelation 11:15",
+          "note": "**LXX `σχολάσατε`:** Literally *“take Sabbath rest / lay aside busy striving”* — echoed when Jesus commanded the hurricane `“Peace, be still!”` (`Mark 4:39`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa46_river_immanuel_still"
+        }
+      ],
+      "lxx_verse": 11
+    },
+    {
+      "verse": 11,
+      "text": "The Lord of hosts is with us; the God of Jacob is our helper.",
+      "highlights": [],
+      "lxx_verse": 12
+    }
+  ],
+  "lxx_chapter": 45,
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 46 (`LXX 45:2–12` = `MT 46:1–11`, offset `+1`)**, where `LXX 45:1` renders Hebrew **`עֲלָמוֹת` (*Alamoth* — soprano/high pitch)** as **`ὑπὲρ τῶν κρυφίων` (*“concerning secret/hidden things”*)** — reading the root `עָלַם` (*hidden*) and inviting readers to look beneath Jerusalem’s siege deliverance (`2 Kgs 19 / Sennacherib`) to the hidden eschatological City of God (`Rev 21–22`)!",
+  "exhibits": [
+    {
+      "id": "psa46_river_immanuel_still",
+      "type": "table",
+      "title": "Psalm 46 — Mighty Fortress, River of Zion, Immanuel & Global Ceasefire",
+      "subtitle": "Three Selah movements from cosmic shaking to Messiah’s worldwide peace.",
+      "verses": [
+        1,
+        4,
+        7,
+        9,
+        10
+      ],
+      "columns": [
+        "Stanza",
+        "Psalm 46 / LXX Detail",
+        "Canonical & NT Bridge"
+      ],
+      "rows": [
+        [
+          "1. Shaking Earth (`vv. 1–3`)",
+          "Refuge when mountains drop into the heart of the sea",
+          "`Heb 12:26–28`; `Rev 6:14; 16:20`"
+        ],
+        [
+          "2. River City (`vv. 4–7`)",
+          "River gladdening dry Jerusalem + **`Lord of Hosts is with us` (`Immanuel`)**",
+          "`Ezek 47:1`; **`Rev 22:1`**; `Matt 1:23`"
+        ],
+        [
+          "3. Disarmed Earth (`vv. 8–11`)",
+          "Wars ended, shields burned (`Ezek 39:9`), **`“Be still & know I am God!”`**",
+          "`Isa 2:4`; `Mark 4:39`; **`Phil 2:9–11`**"
+        ]
+      ]
+    }
+  ]
+}

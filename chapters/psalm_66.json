@@ -1,0 +1,217 @@
+{
+  "book": "Psalm",
+  "chapter": 66,
+  "testament": "OT",
+  "translation": "LXX (Brenton)",
+  "chapter_summary": "LXX’s “Psalm of Resurrection!” (`v. 1`), Through Fire & Water to Refreshment (`vv. 10–12`) & Clean-Heart Prayer (`v. 18`) — **LXX-EXCLUSIVE HEADING: “A Song of a Psalm OF RESURRECTION (`Ἀναστάσεως`)!” (`v. 1`)**, **Red Sea & Jordan Crossed on Dry Ground (`vv. 5–6` ← `1 Cor 10:1–2`)**, **Refined Like Silver Through Fire & Water Into “Refreshment” (`vv. 10–12` ← `1 Pet 1:7; Acts 3:19`)**, and **Personal Testimony & Unhindered Prayer (`vv. 16–20` ← `John 9:31; 1 John 3:21–22`)**!",
+  "anchors": [
+    "lxx_bridge",
+    "typology_clock"
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "text": "For the end, a Song of a Psalm of resurrection. Shout unto God, all the earth.",
+      "highlights": [
+        {
+          "phrase": "For the end, a Song of a Psalm of resurrection. Shout unto God, all the earth.",
+          "type": "lxx_bridge",
+          "preview": "LXX’S EXCLUSIVE “PSALM OF RESURRECTION” HEADING (`vv. 1–4` = `LXX 65:1–4` ← `ROMANS 15:11; PHILIPPIANS 2:10–11; REVELATION 15:3–4`)! → Look right at the opening line of Brenton’s Septuagint: **`ᾨδὴ ψαλμοῦ ἀναστάσεως` (*“a Song of a Psalm OF RESURRECTION!”*)** — a Second Temple / early Christian heading absent from MT Hebrew! Reading **`v. 9`** (*“who sets/quickens my soul in life”*) together with **`vv. 1–4`** (*“All the earth shall worship Thee and sing unto Thy Name!”*), early Christians sang Psalm 66 at Easter as the **universal summons of all Gentile nations (`v. 8`: *“Bless our God, ye Gentiles!”*) to worship the Risen Lord**!",
+          "hebrew": "לַמְנַצֵּחַ שִׁיר מִזְמוֹר הָרִיעוּ לֵאלֹהִים כָּל־הָאָרֶץ [Ps 66:1] (“To the choirmaster: a Song, a Psalm. Shout for joy to God, all the earth!”)",
+          "lxx_greek": "Εἰς τὸ τέλος· ᾠδὴ ψαλμοῦ ἀναστάσεως. Ἀλαλάξατε τῷ θεῷ, πᾶσα ἡ γῆ [LXX 65:1 — adds ‘of resurrection’!] (“For the end, a song of a psalm of resurrection. Shout joyfully to God, all the earth!”)",
+          "nt_key": "Romans 15:11; Philippians 2:10–11; Revelation 15:3–4",
+          "note": "**Easter Liturgy:** Because LXX added **`ἀναστάσεως` (*of Resurrection*)**, Orthodox and ancient churches still read Psalm 66 on Pascha/Easter Sunday!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "psa66_resurrection_fire_refreshment"
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "text": "O sing praises to his name; give glory to his praise.",
+      "highlights": []
+    },
+    {
+      "verse": 3,
+      "text": "Say unto God, How awful are thy works! through the greatness of thy power thine enemies shall lie to thee.",
+      "highlights": []
+    },
+    {
+      "verse": 4,
+      "text": "Let all the earth worship thee, and sing to thee; let them sing to thy name. Pause.",
+      "highlights": []
+    },
+    {
+      "verse": 5,
+      "text": "Come and behold the works of God; [he is] terrible in [his] counsels beyond the children of men.",
+      "highlights": []
+    },
+    {
+      "verse": 6,
+      "text": "Who turns the sea into dry land; they shall go through the river on foot; there shall we rejoice in him,",
+      "highlights": [
+        {
+          "phrase": "Who turns the sea into dry land; they shall go through the river on foot; there shall we rejoice in him,",
+          "type": "typology_clock",
+          "preview": "BOTH RED SEA & JORDAN RIVER CROSSED ON FOOT (`vv. 5–7` = `LXX 65:5–7` ← `EXODUS 14:21; JOSHUA 3:17; 1 CORINTHIANS 10:1–2`)! → In one sweeping stroke, the psalmist compresses Israel’s entire 40-year Exodus arc: **turning the Red Sea into dry ground (`Exod 14`)** AND **walking dry-shod across the flooded Jordan River (`Josh 3`)** — uniting BOTH under one exclamation: **`“THERE SHALL WE REJOICE IN HIM!”`** Notice the pronoun **`WE`**: every later generation of believers stands RIGHT THERE at the Red Sea and Empty Tomb (`1 Cor 10:1–2; Rom 6:4`), rejoicing in Him who **`by His power rules over the age (`τοῦ αἰῶνος`, `v. 7`)`**!",
+          "hebrew": "הָפַךְ יָם לְיַבָּשָׁה בַּנָּהָר יַעַבְרוּ בְרָגֶל שָׁם נִשְׂמְחָה־בּוֹ [Ps 66:6] (“He turned the sea into dry land; they passed through the river on foot. There did we rejoice in Him!”)",
+          "lxx_greek": "ὁ μεταστρέφων τὴν θάλασσαν εἰς ξηράν, ἐν ποταμῷ διελεύσονται ποδί· ἐκεῖ εὐφρανθησόμεθα ἐπ᾽ αὐτῷ [LXX 65:6] (“Who turns the sea into dry land; through the river they shall pass on foot; there we shall rejoice in Him”)",
+          "nt_key": "1 Corinthians 10:1–2; Romans 6:4; Hebrews 11:29",
+          "note": "**Living Memory (`There WE rejoiced`):** God’s historic acts of salvation aren’t museum artifacts — faith steps straight into them today!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa66_resurrection_fire_refreshment"
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "text": "who by his power is Lord over the age, his eyes look upon the nations; let not them that provoke [him] be exalted in themselves. Pause.",
+      "highlights": []
+    },
+    {
+      "verse": 8,
+      "text": "Bless our God, ye Gentiles, and make the voice of his praise to be heard;",
+      "highlights": []
+    },
+    {
+      "verse": 9,
+      "text": "who quickens my soul in life, and does not suffer my feet to be moved.",
+      "highlights": []
+    },
+    {
+      "verse": 10,
+      "text": "For thou, O God, hast proved us; thou hast tried us with fire as silver is tried.",
+      "highlights": [
+        {
+          "phrase": "For thou, O God, hast proved us; thou hast tried us with fire as silver is tried.",
+          "type": "lxx_bridge",
+          "preview": "REFINED AS SILVER THROUGH FIRE & WATER INTO “REFRESHMENT” (`vv. 10–12` = `LXX 65:10–12` ← `ISAIAH 43:2; ZECHARIAH 13:9; ACTS 3:19; 1 PETER 1:6–7`)! → God does NOT spare His people every furnace — He **tests them in the crucible like silver (`ἐπύρωσας ἡμᾶς ὡς πυροῦται τὸ ἀργύριον` → `1 Pet 1:7`)**, letting burdens lie on their backs and passing them **`through fire and water` (`v. 12`; `Isa 43:2`)** — NEVER to destroy them, ALWAYS to bring them out **`εἰς ἀναψυχήν` (*into a place of REFRESHMENT / BREATHING ROOM!*)**! Watch that exact Septuagint root **`ἀναψυχή`**: Peter uses the twin noun **`καιροὶ ἀναψύξεως` (*“TIMES OF REFRESHING from the presence of the Lord”*)** in **`Acts 3:19`** for Israel’s and creation’s Messianic renewal!",
+          "hebrew": "כִּי־בְחַנְתָּנוּ אֱלֹהִים צְרַפְתָּנוּ כִּצְרָף־כָּסֶף [Ps 66:10] (“For You, O God, have tested us; You have tried/refined us as silver is tried”)",
+          "lxx_greek": "ὅτι ἐδοκίμασας ἡμᾶς, ὁ θεός, ἐπύρωσας ἡμᾶς, ὡς πυροῦται τὸ ἀργύριον [LXX 65:10] (“For You proved us, O God; You fired/tried us as silver is tried”)",
+          "nt_key": "Acts 3:19; 1 Peter 1:6–7; James 1:2–4",
+          "note": "**Refiner’s Goal (`v. 12`):** Fire burns away dross; water cools and cleanses; and the Refiner Himself brings us out into **`refreshment` (`ἀναψυχήν`)**!",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "psa66_resurrection_fire_refreshment"
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "text": "Thou broughtest us into the snare; thou laidest afflictions on our back.",
+      "highlights": []
+    },
+    {
+      "verse": 12,
+      "text": "Thou didst mount men upon our heads; we went through fire and water; but thou broughtest us out into [a place of] refreshment.",
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "we went through fire and water; but thou broughtest us out into [a place of] refreshment.",
+          "greek": "διήλθομεν διὰ πυρὸς καὶ ὕδατος, καὶ ἐξήγαγες ἡμᾶς εἰς ἀναψυχήν",
+          "tag": "Echoed in `Acts 3:19` (`ἀναψυχή` = Refreshing!)",
+          "tip": "Notice LXX **`εἰς ἀναψυχήν`** (*into refreshment/breathing space*) — the exact root of Peter’s **`times of refreshing`** (`Acts 3:19`)!"
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "text": "I will go into thine house with whole-burnt-offerings; I will pay thee my vows,",
+      "highlights": []
+    },
+    {
+      "verse": 14,
+      "text": "which my lips framed, and my mouth uttered in my affliction.",
+      "highlights": []
+    },
+    {
+      "verse": 15,
+      "text": "I will offer to thee whole-burnt-sacrifices full of marrow, with incense and rams; I will sacrifice to thee oxen with goats. Pause.",
+      "highlights": []
+    },
+    {
+      "verse": 16,
+      "text": "Come, hear, and I will tell, all ye that fear God, how great things he has done for my soul.",
+      "highlights": []
+    },
+    {
+      "verse": 17,
+      "text": "I cried to him with my mouth, and exalted him with my tongue.",
+      "highlights": []
+    },
+    {
+      "verse": 18,
+      "text": "If I have regarded iniquity in my heart, let not the Lord hearken [to me].",
+      "highlights": [
+        {
+          "phrase": "If I have regarded iniquity in my heart, let not the Lord hearken [to me].",
+          "type": "typology_clock",
+          "preview": "CHERISHED SIN BLOCKS PRAYER — CLEAN HEARTS WALK IN ANSWERED MERCY (`vv. 16–20` = `LXX 65:16–20` ← `PROVERBS 28:9; JOHN 9:31; 1 JOHN 3:21–22; JAMES 4:3`)! → Inviting every God-fearer to hear **`“what He hath done for my soul”` (`v. 16`)**, the psalmist states one of Scripture’s most searching prayer principles: **if I secretly cherish/coddle sin (`ἀδικίαν ἐθεώρουν`) in my heart, the Lord will not hear (`John 9:31; 1 Pet 3:12`)!** Yet when the heart stays transparent and repentant before God, **`v. 20`** sings out in gratitude: **`“Blessed be God, who has NOT turned away my prayer, nor His mercy (`chesed`) from me!”`**",
+          "hebrew": "אָוֶן אִם־רָאִיתִי בְלִבִּי לֹא יִשְׁמַע אֲדֹנָי [Ps 66:18] (“If I had cherished/regarded iniquity in my heart, the Lord would not have listened”)",
+          "lxx_greek": "ἀδικίαν εἰ ἐθεώρουν ἐν καρδίᾳ μου, μὴ εἰσακουσάτω κύριος [LXX 65:18] (“If I regarded unrighteousness in my heart, let not the Lord listen”)",
+          "nt_key": "John 9:31; 1 John 3:21–22; 1 Peter 3:12",
+          "note": "**Testimony Imperative (`v. 16`):** Rescued believers never stay silent (`“Come and hear, all ye that fear God, and I will declare what He hath done for my soul!”`)!",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "psa66_resurrection_fire_refreshment"
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "text": "Therefore God has hearkened to me; he has attended to the voice of my prayer.",
+      "highlights": []
+    },
+    {
+      "verse": 20,
+      "text": "Blessed be God, who has not turned away my prayer, nor his mercy from me.",
+      "highlights": []
+    }
+  ],
+  "lxx_chapter": 65,
+  "lxx_structural_note": "Brenton LXX tracks **Psalm 66 (`LXX 65:1–20`, offset `0`)** with the superscription inline in `v. 1` — AND preserves a remarkable **LXX-exclusive liturgical title absent from MT**: **`ᾨδὴ ψαλμοῦ ἀναστάσεως` (*“A Song of a Psalm OF RESURRECTION!”*)**! Notice how **`vv. 1–12`** speak corporately (*“we / us”* — Israel passing through sea, river, fire, and water into refreshment!) before pivoting seamlessly in **`vv. 13–20`** to a single rescued sufferer (*“I / my”* — paying vows in God’s house after being brought back to life, `v. 9`: **`“who quickens my soul in life”`**)!",
+  "exhibits": [
+    {
+      "id": "psa66_resurrection_fire_refreshment",
+      "type": "table",
+      "title": "Psalm 66 — LXX’s Resurrection Song, Crucible Testing & Unhindered Prayer",
+      "subtitle": "From Red Sea deliverance through silver-refining fire into refreshment and testimony.",
+      "verses": [
+        1,
+        6,
+        10,
+        12,
+        18
+      ],
+      "columns": [
+        "Verse",
+        "Psalm 66 / LXX Witness",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "`v. 1, 8–9`",
+          "**LXX heading: *Song of a Psalm OF RESURRECTION (`ἀναστάσεως`)***; Gentiles bless God",
+          "`Rom 15:11`; `Rev 15:3–4`"
+        ],
+        [
+          "`v. 6`",
+          "Red Sea turned dry + Jordan crossed on foot (*There WE rejoiced!*)",
+          "`1 Cor 10:1–2`; `Heb 11:29`"
+        ],
+        [
+          "`vv. 10–12`",
+          "Refined as silver through fire & water → **`εἰς ἀναψυχήν` (*refreshment!*)**",
+          "**`Acts 3:19`**; **`1 Pet 1:6–7`**"
+        ],
+        [
+          "`vv. 16–20`",
+          "No cherished sin blocking prayer; God never withdrew His mercy",
+          "`John 9:31`; `1 John 3:21–22`"
+        ]
+      ]
+    }
+  ]
+}
