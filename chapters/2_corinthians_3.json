@@ -134,7 +134,15 @@
     {
       "verse": 16,
       "text": "Nevertheless when it shall turn to the Lord, the vail shall be taken away.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "when it shall turn to the Lord, the vail shall be taken away.",
+          "greek": "Ἡνίκα δ᾿ ἂν ἐπιστρέψῃ πρὸς Κύριον, περιαιρεῖται τὸ κάλυμμα",
+          "tag": "LXX Exod 34:34 / Anti-Replacement",
+          "tip": "Paul lifts the exact Greek cadence of Exodus 34:34 (`Ἡνίκα δʼ ἂν … περιῃρεῖτο τὸ κάλυμμα`, Moses removing the veil before YHWH) and transfers the subject to Israel’s heart (v. 15). Sitting three chapters before 2 Corinthians 6:16, this locks both truths together: Gentiles are grafted into the living temple now, yet ethnic Israel is only temporarily veiled until their heart turns to the Lord (Leviticus 26:42–44; Romans 11:25–29)."
+        }
+      ]
     },
     {
       "verse": 17,
