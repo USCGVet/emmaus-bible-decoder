@@ -66,18 +66,34 @@
           "preview": "God raises the Chaldeans (Babylon) as a borrowed rod — mirroring Isaiah 10:5’s _Assyrian_ & Ezekiel 7:24 → Your rich cross-reference note pairs Habakkuk 1:6 with Isaiah 10:5–7, Ezekiel 7:24 & 26:12, Micah 5:5–6, and Zephaniah 1:13: empires march across the breadth of earth seizing houses not their own _only_ as God’s temporary chisel—before chapter 2 smashes the chisel itself.",
           "hebrew": "כִּי־הִנְנִי מֵקִים אֶת־הַכַּשְׂדִּים הַגּוֹי הַמַּר וְהַנִּמְהָר הַהוֹלֵךְ לְמֶרְחֲבֵי־אֶרֶץ לָרֶשֶׁת מִשְׁכָּנוֹת לֹא־לוֹ (“For behold, I am raising up the Chaldeans, that bitter and impetuous nation, marching through the breadth of earth to seize dwellings not its own”)",
           "lxx_greek": "διότι ἰδοὺ ἐγὼ ἐξεγείρω ἐφ᾽ ὑμᾶς τοὺς Χαλδαίους, τὸ ἔθνος τὸ πικρὸν καὶ τὸ ταχινόν, τὸ πορευόμενον ἐπὶ τὰ πλάτη τῆς γῆς τοῦ κατακληρονομῆσαι σκηνώματα οὐκ αὐτοῦ (“Because behold I am stirring up against you the Chaldeans, the bitter and swift nation walking over the breadths of earth to inherit dwellings not its own”)",
-          "nt_key": "Isaiah 10:5–7; Ezekiel 7:24; 26:12; Zephaniah 1:13; Micah 5:5–6; Hebrews 10:34",
-          "note": "Read v. 8 alongside Revelation 9 & Jeremiah 4:13: swifter than leopards, fiercer than evening wolves, swooping like vultures/eagles. Historically, Neo-Babylon exploded out of obscurity after defeating Assyria at Carchemish (605 BC) to take Jerusalem—functioning as Scripture’s enduring type of every ferocious beast-empire (Rev 13) whose days are already numbered by God.",
+          "nt_key": "Isaiah 10:5–7; 13:3–5; Ezekiel 7:24; 26:12; Zephaniah 1:13; Micah 5:5–6; Joel 2:2–11; Hebrews 10:34; Revelation 9:14–18; 20:9",
+          "note": "Read v. 8 alongside Revelation 9 & Jeremiah 4:13: swifter than leopards, fiercer than evening wolves, swooping like vultures/eagles. Historically, Neo-Babylon exploded out of obscurity after defeating Assyria at Carchemish (605 BC) to take Jerusalem—functioning as Scripture’s enduring type of every ferocious beast-empire (Rev 13) whose days are already numbered by God. Notice also the exact global LXX phrasing “upon the breadth of the earth” (`ἐπὶ τὰ πλάτη τῆς γῆς`), echoed for Gog and Magog in Revelation 20:9 (`ἐπὶ τὸ πλάτος τῆς γῆς`), and how Revelation 9:14–18 later unleashes four bound angels from the Euphrates—ancient Chaldea’s own river—commanding an unstoppable fiery cavalry.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "hab1_chaldean_rod_and_net"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "upon the breadth of the earth,",
+          "greek": "ἐπὶ τὰ πλάτη τῆς γῆς",
+          "tag": "NT Link",
+          "tip": "Exact global Greek phrase echoed in Revelation 20:9 (`ἐπὶ τὸ πλάτος τῆς γῆς`, Gog and Magog marching across the breadth of the earth) — linking Habakkuk’s Euphrates/Chaldean archetype to the end-time global host (compare Revelation 9:14–18)."
         }
       ]
     },
     {
       "verse": 7,
       "text": "He is terrible and famous; his judgment shall proceed of himself, and his dignity shall come out of himself.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "terrible and famous;",
+          "greek": "Φοβερὸς καὶ ἐπιφανής",
+          "tag": "LXX Epiphany Link",
+          "tip": "LXX uses `ἐπιφανής` (“manifest / dreadfully appearing”) — the exact Day-of-the-Lord epiphany adjective used in Joel 2:11, Joel 2:31 (quoted by Peter in Acts 2:20), and Malachi 4:5."
+        }
+      ]
     },
     {
       "verse": 8,
@@ -100,7 +116,15 @@
     {
       "verse": 10,
       "text": "And he shall be at his ease with kings, and princes are his toys, and he shall mock at every strong-hold, and shall cast a mound, and take possession of it.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "princes are his toys, and he shall mock at every strong-hold,",
+          "greek": "τύραννοι παίγνια αὐτοῦ … εἰς πᾶν ὀχύρωμα ἐμπαίξεται",
+          "tag": "Day-of-the-Lord Host",
+          "tip": "Rulers reduced to children’s toys (`παίγνια`) and every fortress laughed at (`ἐμπαίξεται`). Because Paul still warns Pisidian Antioch in central Anatolia with Habakkuk 1:5 nearly 600 years after Babylon fell (Acts 13:40–41), careful students compare this ruler-mocking Chaldean/Euphrates archetype with Joel 2:7–8’s weapons-proof host, Isaiah 13:3–5’s LXX giants (`γίγαντες`), and Revelation 9:14–18’s four angels loosed at the Euphrates (1 Corinthians 13:12)."
+        }
+      ]
     },
     {
       "verse": 11,

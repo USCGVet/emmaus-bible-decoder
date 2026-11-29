@@ -82,7 +82,15 @@
     {
       "verse": 8,
       "text": "And prevailed not; neither was their place found any more in heaven.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "neither was their place found any more in heaven.",
+          "greek": "οὔτε τόπος εὑρέθη αὐτῶν ἔτι ἐν τῷ οὐρανῷ",
+          "tag": "LXX Dan 2:35 Echo",
+          "tip": "Direct Greek echo of Daniel 2:35 (`καὶ τόπος οὐχ εὑρέθη αὐτοῖς`, Nebuchadnezzar’s shattered statue blown away) and the exact twin of Revelation 20:11: first the Dragon and his angels lose their place in heaven here, then the old heaven and earth themselves vanish before the Great White Throne."
+        }
+      ]
     },
     {
       "verse": 9,

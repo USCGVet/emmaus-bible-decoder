@@ -225,7 +225,15 @@
     {
       "verse": 35,
       "text": "Then once for all the earthenware, the iron, the brass, the silver, the gold, were ground to powder, and became as chaff from the summer threshingfloor; and the violence of the wind carried them away, and no place was found for them: and the stone which had smitten the image became a great mountain, and filled all the earth.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "and no place was found for them:",
+          "greek": "καὶ τόπος οὐχ εὑρέθη αὐτοῖς",
+          "tag": "NT Link",
+          "tip": "Lifted into Revelation 12:8 (`οὔτε τόπος εὑρέθη αὐτῶν`, when Satan and his angels are evicted from heaven) and reproduced word-for-word in Revelation 20:11 (`καὶ τόπος οὐχ εὑρέθη αὐτοῖς`, when the old heaven and earth flee before the Great White Throne)."
+        }
+      ]
     },
     {
       "verse": 36,
