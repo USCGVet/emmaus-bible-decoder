@@ -94,7 +94,15 @@
       "verse": 10,
       "text": "The rich have become poor and hungry: but they that seek the Lord diligently shall not want any good thing. Pause.",
       "highlights": [],
-      "lxx_verse": 11
+      "lxx_verse": 11,
+      "glosses": [
+        {
+          "phrase": "The rich have become poor",
+          "greek": "Πλούσιοι ἐπτώχευσαν",
+          "tag": "2 Cor 8:9 LXX Lock",
+          "tip": "LXX-specific rendering where Masoretic Hebrew reads 'the young lions (כְּפִירִים) do lack and suffer hunger.' Paul lifts this exact Greek pairing (πλούσιος + the NT hapax ἐπτώχευσεν) in 2 Corinthians 8:9 ('though He was rich, yet for your sakes He became poor')—joining Peter (1 Peter 2:3; 3:10–12) and John (John 19:36) in echoing Greek Psalm 34."
+        }
+      ]
     },
     {
       "verse": 11,

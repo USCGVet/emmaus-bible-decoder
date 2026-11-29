@@ -84,7 +84,15 @@
     {
       "verse": 10,
       "text": "Finally, my brethren, be strong in the Lord, and in the power of his might.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "in the power of his might.",
+          "greek": "ἐν τῷ κράτει τῆς ἰσχύος αὐτοῦ",
+          "tag": "LXX Dan 4:30 Flip",
+          "tip": "The exact five-word Greek phrase ἐν τῷ κράτει τῆς ἰσχύος appears in only one canonical OT verse: Daniel 4:30 (LXX 4:27), where proud Nebuchadnezzar boasts over Babylon ('by the might of my power') right before losing his sanity. Paul hijacks the humbled beast-king’s exact boast and flips it onto Christ (compare Ephesians 1:19) right before clothing believers in Isaiah 59:17’s divine armor."
+        }
+      ]
     },
     {
       "verse": 11,

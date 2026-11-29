@@ -48,8 +48,8 @@
           "preview": "Tartarus Watchers (`Genesis 6` / `1 Enoch 10`), Noah’s 8-soul ark & lot’s pre-wrath rescue (vv. 4–9 → Genesis 6–8, 19; Jude 6; Luke 17:26–30) → Answering scoffers who doubt God will ever judge (`v. 3`), Peter lines up **_three_ chronological Genesis courtroom precedents**: (1) **Sinning Genesis 6 Watcher angels** hurled into **`Tartarus` (`ταρταρώσας` — the _only_ biblical use of this abyssal prison name, matching `1 Enoch 10:4–12` & `Jude 6`)** in gloomy pits awaiting judgment (`v. 4`); (2) **Noah “the eighth person” (`v. 5`, `1 Pet 3:20`)**, a herald of righteousness spared inside the Ark before the Flood struck; and (3) **Righteous Lot (`vv. 6–8`)**, whose soul was tormented daily by Sodom’s lawlessness — physically escorted _out_ before sulfur fell (`Gen 19:22`). Then **v. 9** locks the twin prophetic takeaway: **God knows how to rescue the godly out of trial (`ἐκ πειρασμοῦ`) _and_ keep the wicked for the Day of Judgment**.",
           "hebrew": "וַיִּרְאוּ בְנֵי־הָאֱלֹהִים אֶת־בְּנוֹת הָאָדָם [Gen 6:2] ... כִּי לֹא אוּכַל לַעֲשׂוֹת דָּבָר עַד־בֹּאֲךָ שָׁמָּה [Gen 19:22] (“The sons of God saw the daughters of men ... For I cannot do anything until you arrive there [Zoar]”)",
           "lxx_greek": "εἰ γὰρ ὁ θεὸς ἀγγέλων ἁμαρτησάντων οὐκ ἐφείσατο, ἀλλὰ σειραῖς ζόφου ταρταρώσας παρέδωκεν ... οἶδεν κύριος εὐσεβεῖς ἐκ πειρασμοῦ ῥύεσθαι [vv. 4, 9] (“For if God did not spare angels who sinned, but cast them into Tartarus in chains/pits of gloom ... the Lord knows how to rescue the godly out of trial”)",
-          "nt_key": "Genesis 6:1–4; 7:1–23; 19:15–25; Luke 17:26–30; 1 Peter 3:19–20; Jude 6–7; Revelation 3:10",
-          "note": "Look at **v. 9** right alongside **Genesis 19:22 & Luke 17:26–30**. Both Noah _and_ Lot picture God’s sovereign faithfulness to **deliver His righteous ones _before_ His final judicial wrath sweeps away the ungodly** — giving tremendous comfort to believers watching an increasingly Sodom-like world (`v. 8`).",
+          "nt_key": "Job 40:20; Job 41:32–34; Genesis 6:1–4; 7:1–23; 19:15–25; Luke 17:26–30; 1 Peter 3:19–20; Jude 6–7; Revelation 3:10; Revelation 9:1–11",
+          "note": "Look at **v. 9** right alongside **Genesis 19:22 & Luke 17:26–30**. Both Noah _and_ Lot picture God’s sovereign faithfulness to **deliver His righteous ones _before_ His final judicial wrath sweeps away the ungodly** — giving tremendous comfort to believers watching an increasingly Sodom-like world (v. 8).\n\nCatch the huge Septuagint root behind Peter’s NT *hapax* **`ταρταρώσας`** (“cast down to Tartarus”): across all 1,093 chapters of the Greek Old Testament, `τάρταρος` appears in only two verses—**Job 40:20** (Behemoth) and **Job 41:32 [LXX 41:24]** (Leviathan), where Greek Job calls the prison **`τὸν δὲ τάρταρον τῆς ἀβύσσου`** (“the Tartarus of the Abyss”) and adds in the very next line (**Job 41:33 [LXX 41:25]**) that Leviathan was *“formed to be sported with by My angels”* (`ὑπὸ τῶν ἀγγέλων μου`). Because the Masoretic Hebrew reads *“hoary hair”* and *“without fear”*, English OT Bibles hid the exact Septuagint link joining Peter’s Tartarus (2 Peter 2:4) directly to Leviathan and the Abyss-king of Revelation 9:1–11.",
           "confidence": "locked",
           "clock": "lot_rescue",
           "anchor": "nested_clocks",
@@ -146,7 +146,15 @@
     {
       "verse": 18,
       "text": "For when they speak great swelling words of vanity, they allure through the lusts of the flesh, through much wantonness, those that were clean escaped from them who live in error.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "great swelling words",
+          "greek": "ὑπέρογκα ... φθεγγόμενοι",
+          "tag": "LXX Dan 11:36",
+          "tip": "The rare Greek word ὑπέρογκα ('great swelling words') appears only twice in the NT—here and in Jude 1:16—echoing LXX Daniel 11:36 (where the final Willful King 'shall speak ὑπέρογκα,' rendered 'marvelous things' in MT/KJV). Notice 2 Peter 2 shares eight rare Greek stems with Greek Daniel 11."
+        }
+      ]
     },
     {
       "verse": 19,
@@ -216,13 +224,13 @@
         ],
         [
           "Tartarus, Flood & Sodom (vv. 4–9)",
-          "Gen 6–8, 19; 1 Enoch 10; Luke 17:26–30",
-          "God rescues the godly (Noah, Lot) while reserving the wicked for judgment"
+          "Job 40:20; Job 41:32–33 [LXX 41:24–25] (Tartarus of the Abyss); Gen 6–8, 19; 1 Enoch 10; Luke 17:26–30",
+          "God rescues the godly (Noah, Lot) while reserving fallen angels & rebels for judgment"
         ],
         [
-          "Balaam & Donkey (vv. 15–19)",
-          "Numbers 22–25; Jude 11; Rev 2:14",
-          "Greed blinds prophets; fake freedom enslaves its own preachers"
+          "Balaam, Donkey & Swelling Words (vv. 15–19)",
+          "Numbers 22–25; LXX Daniel 11:36 (ὑπέρογκα); Jude 11, 16; Rev 2:14",
+          "Greed blinds prophets; Antichrist-style boasts & fake freedom enslave their own preachers"
         ],
         [
           "Returning to Mire (vv. 20–22)",

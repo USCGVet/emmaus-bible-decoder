@@ -101,7 +101,15 @@
     {
       "verse": 12,
       "text": "Out of his nostrils proceeds smoke of a furnace burning with fire of coals.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "smoke of a furnace",
+          "greek": "καπνὸς καμίνου",
+          "tag": "Rev 9:2 Lock",
+          "tip": "Across all 1,093 chapters of the Greek OT, the exact phrase καπνὸς καμίνου ('smoke of a furnace') stands in only two verses: Exodus 19:18 (Sinai) and here at Job 41:20 [LXX 41:12] — reappearing in the NT only in Revelation 9:2 when the shaft of the Abyss is opened. Together with breastplates (vv. 5, 18), fire out of the mouth (vv. 11, 13), the Abyss (vv. 23–24), and royal title (v. 26), Greek Job 41 supplies Revelation 9’s darkest Abyss imagery."
+        }
+      ]
     },
     {
       "verse": 13,
@@ -174,7 +182,15 @@
     {
       "verse": 24,
       "text": "and the lowest part of the deep as a captive: he reckons the deep as [his] range.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the lowest part of the deep as a captive:",
+          "greek": "τὸν δὲ τάρταρον τῆς ἀβύσσου ὥσπερ αἰχμάλωτον",
+          "tag": "2 Peter 2:4 Lock",
+          "tip": "Literally 'the Tartarus of the Abyss'! Across all 1,093 chapters of the Greek OT, τάρταρος appears only twice—Job 40:20 and here at Job 41:32 [LXX 41:24]—supplying the exact Greek abyssal-prison vocabulary behind Peter’s NT hapax ταρταρώσας ('cast down to Tartarus', 2 Peter 2:4). Where MT reads 'hoary hair' (MT 41:32) and 'without fear' (MT 41:33), LXX preserves 'the Tartarus of the Abyss' right beside 'my angels' (v. 25)."
+        }
+      ]
     },
     {
       "verse": 25,
@@ -199,8 +215,8 @@
           "preview": "MT climax: “King over all the children of pride!” — yet an angelic plaything to God (`vv. 25–26` = `MT 41:33–34` ← `Psalm 104:26; Isaiah 27:1; Ephesians 2:2; Revelation 12:9; 20:2`) → **Look at the devastating final sentence of YHWH’s entire four-chapter whirlwind speech**. Hebrew MT `41:34` unmasks Leviathan’s spiritual crown: **`הוּא מֶלֶךְ עַל־כָּל־בְּנֵי־שָׁחַץ` (*“He is king over all the sons of pride!”*)** — directly pointing past the natural sea-monster straight to the **unseen Prince of Pride (`Job 1–2` Satan / `Isa 14:12–15` / `Ezek 28:17` / `Eph 2:2`)** who instigated Job’s entire catastrophe. Yet look at **LXX `v. 25`** one line earlier (`πεποιημένον ἐγκαταπαίζεσθαι ὑπὸ τῶν ἀγγέλων μου` = **`“formed to be SPORTED WITH BY MY ANGELS!”`** — matching `Ps 104:26`): even the terrifying King of Pride who overwhelms every mortal hero is **nothing more than a leashed creature God toys with and will slay forever in the Day of the Lord (`Isa 27:1; Rev 20:2, 10`)**.",
           "hebrew": "אֵת־כָּל־גָּבֹהַּ יִרְאֶה הוּא מֶלֶךְ עַל־כָּל־בְּנֵי־שָׁחַץ [MT Job 41:34] (“He surveys everything that is high; he is king over all the sons of pride”)",
           "lxx_greek": "πᾶν ὑψηλὸν ὁρᾷ, αὐτὸς δὲ βασιλεὺς πάντων τῶν ἐν τοῖς ὕδασιν [LXX Job 41:26] (“He beholds every high thing, and he is king of all that are in the waters”)",
-          "nt_key": "Ephesians 2:2; 6:12; Colossians 2:15; Revelation 12:9; 20:2, 10",
-          "note": "**Solving Job’s Secret Mystery:** Without ever naming Satan aloud to Job, YHWH’s final portrait of **the King of Pride (`41:34`)** silently confirms that cosmic evil _is_ real — _and_ totally under God’s sovereign thumb.",
+          "nt_key": "2 Peter 2:4; Revelation 9:1–17; Ephesians 2:2; 6:12; Colossians 2:15; Revelation 12:9; 20:2, 10",
+          "note": "**Solving Job’s Secret Mystery:** Without ever naming Satan aloud to Job, YHWH’s final portrait of **the King of Pride (MT 41:34)** silently confirms that cosmic evil _is_ real — _and_ totally under God’s sovereign thumb.\n\n**The Septuagint Abyss Bridge (2 Peter 2:4 & Revelation 9):** Notice how reading LXX Job 41 alongside Hebrew MT unlocks two major New Testament threads that Jerome’s Hebrew-based translation obscured. In LXX v. 24, Leviathan treats **`τὸν τάρταρον τῆς ἀβύσσου` (“the Tartarus of the Abyss”)** as his range (one of only two OT uses of `τάρταρος`, supplying Peter’s NT *hapax* `ταρταρώσας` in 2 Peter 2:4), right beside **`ὑπὸ τῶν ἀγγέλων μου`** (“by My angels,” v. 25). And across the whole chapter, LXX Job 41 shares Revelation 9’s darkest vocabulary: **`καπνὸς καμίνου`** (“smoke of a furnace,” v. 12 → Revelation 9:2), **breastplates** (`θώραξ`, vv. 5, 18 → Revelation 9:9, 17), **fire from the mouth** (vv. 11, 13 → Revelation 9:17), **the Abyss** (`ἄβυσσος`, vv. 23–24 → Revelation 9:1–2), and **a king** (`βασιλεύς`, v. 26 → Revelation 9:11).",
           "confidence": "locked",
           "anchor": "typology_clock",
           "exhibit_id": "job41_rom1135_fire_kingpride"
@@ -208,7 +224,7 @@
       ]
     }
   ],
-  "lxx_structural_note": "Brenton LXX tracks **Job 41 (`26 vv` = `MT Job 41:9–34`)** because `MT 41:1–8` stood at the end of `LXX Job 40:25–32`. Thus every verse here sits cleanly at `MT = LXX + 8` — watch how **`LXX v. 3` (`MT 41:11`)** feeds **`Romans 11:35`**, while **`vv. 25–26` (`MT 41:33–34`)** close YHWH’s entire whirlwind speech with **Leviathan, `“king over all the children of pride”` (LXX: *“king of all in the waters, formed to be sported with by My angels”*)**.",
+  "lxx_structural_note": "Brenton LXX tracks **Job 41 (`26 vv` = `MT Job 41:9–34`)** because `MT 41:1–8` stood at the end of `LXX Job 40:25–32`. Thus every verse here sits cleanly at `MT = LXX + 8` — watch how **`LXX v. 3` (`MT 41:11`)** feeds **`Romans 11:35`**, **`v. 12`** (`καπνὸς καμίνου`) feeds **Revelation 9:2**, and **`vv. 24–26` (`MT 41:32–34`)** close YHWH’s entire whirlwind speech with **“the Tartarus of the Abyss” (`2 Peter 2:4`)** and **Leviathan, `“king over all the children of pride”` (LXX: *“king of all in the waters, formed to be sported with by My angels”*)**.",
   "exhibits": [
     {
       "id": "job41_rom1135_fire_kingpride",
@@ -219,7 +235,9 @@
         3,
         10,
         11,
+        12,
         16,
+        24,
         25,
         26
       ],
@@ -235,9 +253,9 @@
           "**`Romans 11:35–36`**; `1 Cor 4:7`"
         ],
         [
-          "Burning Lamps & Furnace Breath (`vv. 10–13`)",
-          "LXX `v. 10` eyes like **`ἑωσφόρος`** (`LXX Isa 14:12`)",
-          "`Rev 12:9, 15`; `Rev 13:1–4`"
+          "Burning Lamps & Furnace Smoke (`vv. 10–13`)",
+          "LXX v. 10 eyes like `ἑωσφόρος` (LXX Isa 14:12); LXX v. 12 `καπνὸς καμίνου` (1 of 2 OT verses)",
+          "Revelation 9:2, 9, 17; Revelation 12:9, 15; Revelation 13:1–4"
         ],
         [
           "Heart Hard as Anvil (`v. 16` = `MT 41:24`)",
@@ -245,9 +263,9 @@
           "`2 Cor 3:3`; `Heb 3:13`"
         ],
         [
-          "**King Over Sons of Pride (`vv. 25–26` = `MT 41:33–34`)**",
-          "MT **`melekh al-kol-benei-shachats`** vs. LXX *sported with by angels*",
-          "`Eph 2:2`; **`Col 2:15`**; **`Rev 20:2, 10`**"
+          "**Tartarus of the Abyss & King Over Sons of Pride (vv. 24–26 = MT 41:32–34)**",
+          "LXX v. 24 `τὸν τάρταρον τῆς ἀβύσσου` + v. 25 `ὑπὸ τῶν ἀγγέλων μου`; MT `melekh al-kol-benei-shachats`",
+          "2 Peter 2:4; Revelation 9:1–11; Ephesians 2:2; Colossians 2:15; Revelation 20:2, 10"
         ]
       ]
     }

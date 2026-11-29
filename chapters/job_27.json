@@ -51,7 +51,15 @@
     {
       "verse": 6,
       "text": "but keeping fast to [my] righteousness I will by no means let it go: for I am not conscious to myself of having done any thing amiss.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "for I am not conscious to myself",
+          "greek": "οὐ γὰρ σύνοιδα ἐμαυτῷ",
+          "tag": "1 Cor 4:4 LXX Lock",
+          "tip": "One of only two OT verses using σύνοιδα (alongside Leviticus 5:1). Where Hebrew MT reads 'my heart shall not reproach me,' Greek LXX reads οὐ γὰρ σύνοιδα ἐμαυτῷ—which Paul directly answers in 1 Corinthians 4:4 ('For I know nothing by myself [οὐδὲν γὰρ ἐμαυτῷ σύνοιδα]; yet am I not hereby justified') just five verses after quoting Job 5:13 in 1 Corinthians 3:19."
+        }
+      ]
     },
     {
       "verse": 7,

@@ -59,8 +59,8 @@
           "preview": "Verbatim LXX `Proverbs 3:11–12` — loving fatherly discipline proves sonship (`vv. 5–11` ← `LXX Proverbs 3:11–12; Job 5:17`) → Spot the crisp **LXX ⇄ MT fingerprint** right inside **v. 6**. In Masoretic Hebrew (`Prov 3:12`), the second line reads *“even as a father [`וּכְאָב`] the son in whom he delights.”* Vocalizing those exact consonants as the verb **`יַכְאֵב` (“causes pain / scourges”)**, the ~200 BC Septuagint translated **`μαστιγοῖ δὲ πάντα υἱὸν ὃν παραδέχεται` (“and _scourges_ every son whom He receives”)** — which Hebrews quotes **_word-for-word_**. Hardship in a believer’s life isn’t proof that God abandoned you — it is **“God dealing with you as _sons_ (`v. 7`)”**, training us like athletes (`γεγυμνασμένοις`, `v. 11`) to yield the **“peaceable fruit of righteousness”** and share **“His holiness (`v. 10`)”**.",
           "hebrew": "כִּי אֶת אֲשֶׁר יֶאֱהַב יְהוָה יוֹכִיחַ וּכְאָב אֶת־בֵּן יִרְצֶה [Prov 3:12] (“For YHWH reproves him whom He loves, as a father the son in whom he delights [LXX: scourges every son He receives]”)",
           "lxx_greek": "ὃν γὰρ ἀγαπᾷ κύριος παιδεύει, μαστιγοῖ δὲ πάντα υἱὸν ὃν παραδέχεται [Verbatim LXX Prov 3:12] (“For the Lord disciplines the one He loves, and chastises/scourges every son whom He receives”)",
-          "nt_key": "Job 5:17; Proverbs 3:11–12; 1 Corinthians 11:32; Revelation 3:19",
-          "note": "Notice **v. 12–13** immediately quotes **`LXX Isaiah 35:3` (`“lift up drooping hands and weak knees”`) + `LXX Proverbs 4:26` (`“make straight paths for your feet”`)** — turning hard training into healing stride.",
+          "nt_key": "Job 5:17; Proverbs 3:11–12; Deuteronomy 32:36; Isaiah 35:3; Proverbs 4:26–27; 1 Corinthians 11:32; Revelation 3:19",
+          "note": "Notice **vv. 12–13** immediately fuse **Deuteronomy 32:36** (LXX `παραλελυμένους … παρειμένους`, paired with Isaiah 35:3) and **Proverbs 4:26–27** (including LXX-only Proverbs 4:27b `αὐτὸς δὲ ὀρθὰς ποιήσει τὰς τροχιάς σου`) — turning hard training into healing stride.",
           "confidence": "locked",
           "anchor": "legal_covenant",
           "exhibit_id": "heb12_zion_shaking"
@@ -95,12 +95,28 @@
     {
       "verse": 12,
       "text": "Wherefore lift up the hands which hang down, and the feeble knees;",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the hands which hang down, and the feeble knees;",
+          "greek": "τὰς παρειμένας χεῖρας καὶ τὰ παραλελυμένα γόνατα",
+          "tag": "LXX Deut 32:36 + Isa 35:3",
+          "tip": "English margins cite only Isaiah 35:3—yet LXX Isaiah 35:3 actually reads ἀνειμέναι ('relaxed'), not παρειμένας. The only verse in the entire Greek OT combining παραλελυμένους and παρειμένους together is LXX Deuteronomy 32:36 (the Song of Moses verse Hebrews already quoted in Hebrews 10:30), where Hebrew MT reads 'their power is gone, none shut up or left,' masking the verbal bridge."
+        }
+      ]
     },
     {
       "verse": 13,
       "text": "And make straight paths for your feet, lest that which is lame be turned out of the way; but let it rather be healed.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "make straight paths for your feet,",
+          "greek": "τροχιὰς ὀρθὰς ποιήσατε τοῖς ποσὶν ὑμῶν",
+          "tag": "LXX Prov 4:26–27b",
+          "tip": "Directly echoes LXX Proverbs 4:26 ('Ὀρθὰς τροχιὰς ποίει σοῖς ποσί') and LXX-only extra verse Proverbs 4:27b ('αὐτὸς δὲ ὀρθὰς ποιήσει τὰς τροχιάς σου', absent from the Masoretic Hebrew, where MT Proverbs 4:26 reads 'ponder the path of thy feet')."
+        }
+      ]
     },
     {
       "verse": 14,

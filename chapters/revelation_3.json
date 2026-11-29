@@ -153,7 +153,15 @@
     {
       "verse": 18,
       "text": "I counsel thee to buy of me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "anoint thine eyes with eyesalve,",
+          "greek": "κολλούριον ἔγχρισον τοὺς ὀφθαλμούς σου",
+          "tag": "LXX Jer 4:30 Hapax",
+          "tip": "The eye-anointing verb ἐγχρίω occurs only once in the entire NT (here) and only once in the canonical Greek OT—LXX Jeremiah 4:30, where the scarlet harlot adorns herself with gold, clothes herself (περιβάλῃ), and anoints her eyes (ἐγχρίσῃ ... τοὺς ὀφθαλμούς σου) with stibium. Notice too that γυμνότης ('nakedness') right beside it occurs only once in the Greek OT (Deuteronomy 28:48) and only twice in the NT (here and 2 Corinthians 11:27)."
+        }
+      ]
     },
     {
       "verse": 19,

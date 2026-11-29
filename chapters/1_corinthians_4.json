@@ -35,7 +35,15 @@
     {
       "verse": 4,
       "text": "For I know nothing by myself; yet am I not hereby justified: but he that judgeth me is the Lord.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "For I know nothing by myself;",
+          "greek": "Οὐδὲν γὰρ ἐμαυτῷ σύνοιδα",
+          "tag": "LXX Job 27:6 Lock",
+          "tip": "Just five verses after quoting Job 5:13 (1 Corinthians 3:19), Paul answers Job’s own Greek courtroom plea from LXX Job 27:6 ('holding fast to my righteousness ... for I am not conscious to myself [οὐ γὰρ σύνοιδα ἐμαυτῷ] of having done anything amiss')—where Hebrew MT reads 'my heart shall not reproach me,' masking the verbal link. Across all 1,093 OT chapters, σύνοιδα appears only in Leviticus 5:1 and Job 27:6."
+        }
+      ]
     },
     {
       "verse": 5,

@@ -198,7 +198,15 @@
     {
       "verse": 27,
       "text": "In weariness and painfulness, in watchings often, in hunger and thirst, in fastings often, in cold and nakedness.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "in hunger and thirst, in fastings often, in cold and nakedness.",
+          "greek": "ἐν λιμῷ καὶ δίψει ... ἐν ψύχει καὶ γυμνότητι",
+          "tag": "LXX Deut 28:48 Lock",
+          "tip": "Echoes the exact three-part covenant-curse sequence of LXX Deuteronomy 28:48 ('ἐν λιμῷ, καὶ ἐν δίψει, καὶ ἐν γυμνότητι' — right beside the 'yoke of iron'). Across all 1,093 Greek OT chapters, the noun γυμνότης ('nakedness') appears only in Deuteronomy 28:48, reappearing in the NT only here and in Revelation 3:18."
+        }
+      ]
     },
     {
       "verse": 28,

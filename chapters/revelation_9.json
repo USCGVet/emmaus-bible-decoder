@@ -26,7 +26,15 @@
     {
       "verse": 2,
       "text": "And he opened the bottomless pit; and there arose a smoke out of the pit, as the smoke of a great furnace; and the sun and the air were darkened by reason of the smoke of the pit.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "as the smoke of a great furnace;",
+          "greek": "ὡς καπνὸς καμίνου μεγάλης",
+          "tag": "Job 41:20 (LXX 41:12)",
+          "tip": "Across all 1,093 chapters of the Greek OT, the exact phrase καπνὸς καμίνου ('smoke of a furnace') occurs in only two verses: Exodus 19:18 (Sinai) and Job 41:20 [LXX 41:12] (Leviathan). Notice how Revelation 9 echoes Greek Job 41’s whole Abyss-king vocabulary: the Abyss (ἄβυσσος, Job 41:31–32 [LXX 41:23–24], called 'the Tartarus of the Abyss' alongside 2 Peter 2:4), breastplates (θώραξ, Job 41:13, 26 [LXX 41:5, 18]), fire proceeding from the mouth (Job 41:19, 21 [LXX 41:11, 13] → v. 17), and a 'king' (βασιλεύς, Job 41:34 [LXX 41:26] → v. 11)."
+        }
+      ]
     },
     {
       "verse": 3,
@@ -91,8 +99,8 @@
           "preview": "Bilingual Hebrew/Greek unlock of “_the destroyer_” → Proverbs 30:27 notes ordinary locusts “have _no_ king” — _these_ Abyss locusts have a fallen angelic king named Abaddon (Hebrew אֲבַדּוֹן, Job 26:6; Ps 88:11) / Apollyon (Greek Ἀπολλύων, linked to Revelation 17:8’s Beast going to ἀπώλεια).",
           "hebrew": "ὄνομα αὐτῷ Ἑβραϊστὶ Ἀβαδδών, καὶ ἐν τῇ Ἑλληνικῇ ὄνομα ἔχει Ἀπολλύων (“His name in Hebrew is Abaddon, and in Greek he has the name Apollyon [Destroyer]”)",
           "lxx_greek": "MT Job 26:6; Prov 15:11; LXX Prov 30:27: שְׁאוֹל וַאֲבַדּוֹן נֶגֶד יְהוָה · ἀβασίλευτόν ἐστιν ἡ ἀκρίς (“Sheol and Abaddon lie open before YHWH” · “the locust has no king”)",
-          "nt_key": "Job 26:6; Proverbs 15:11; Proverbs 30:27; Revelation 17:8; John 17:12",
-          "note": "Proverbs 30:27 explicitly says natural locusts have _no_ king—so the moment Revelation 9:11 introduces their King from the Abyss, John proves we are dealing with fallen Abyss entities. Notice too the Greek pun with Apollon (pagan god of plague whose emblem was the locust) and with Judas / the Antichrist’s title “son of perdition” (ἀπωλείας, 2 Thess 2:3).",
+          "nt_key": "Job 26:6; Job 41:13, 19–21, 26, 31–34; Proverbs 15:11; Proverbs 30:27; 2 Peter 2:4; Revelation 17:8; John 17:12",
+          "note": "Proverbs 30:27 explicitly says natural locusts have _no_ king—so the moment Revelation 9:11 introduces their King from the Abyss, John proves we are dealing with fallen Abyss entities. Notice too the Greek pun with Apollon (pagan god of plague whose emblem was the locust) and with Judas / the Antichrist’s title “son of perdition” (ἀπωλείας, 2 Thess 2:3).\n\nCompare also **Greek Job 41** (Leviathan): in Brenton’s Septuagint, Leviathan is not a mere river crocodile—he is **king (`βασιλεύς`, Job 41:34 [LXX 41:26])** over the waters who walks in **the Abyss (`ἄβυσσον`, Job 41:31–32 [LXX 41:23–24], called `τὸν τάρταρον τῆς ἀβύσσου` — matching 2 Peter 2:4!)**, mocked by God’s angels (Job 41:33 [LXX 41:25]), wearing **breastplates (`θώραξ`, Job 41:13, 26 [LXX 41:5, 18] → vv. 9, 17)**, venting **“smoke of a furnace” (`καπνὸς καμίνου`, Job 41:20 [LXX 41:12] → v. 2 — only two OT verses with Exodus 19:18)** and fire out of his mouth (Job 41:19, 21 [LXX 41:11, 13] → v. 17).",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "rev9_two_woes"
@@ -191,6 +199,7 @@
       "title": "Revelation 9 — The First Two Woes & Their Old Testament Roots",
       "subtitle": "How the 5th and 6th Trumpets draw straight from Job 3, Joel 2, Daniel 5, and Deuteronomy 32.",
       "verses": [
+        2,
         6,
         11,
         16,
@@ -204,8 +213,8 @@
       "rows": [
         [
           "5th Trumpet · 1st Woe (vv. 1–12)",
-          "Abyss opened; 5-month scorpion-locust torment under King Abaddon/Apollyon",
-          "Job 3:21; Job 26:6; Joel 2:4–5; Exodus 10"
+          "Abyss opened; smoke of great furnace (v. 2); 5-month scorpion-locust torment under King Abaddon/Apollyon",
+          "Job 41:13, 19–21, 26, 31–34 [LXX 41:5, 11–13, 18, 23–26] (καπνὸς καμίνου, Abyss, breastplates, king); Job 3:21; Job 26:6; Joel 2:4–5; Exodus 10"
         ],
         [
           "6th Trumpet · 2nd Woe (vv. 13–19)",

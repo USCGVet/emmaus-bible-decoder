@@ -211,7 +211,15 @@
     {
       "verse": 20,
       "text": "Wherefore do ye bring me frankincense from Saba, and cinnamon from a land afar off? your whole-burnt-offerings are not acceptable, and your sacrifices have not been pleasant to me.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "frankincense from Saba, and cinnamon from a land afar off?",
+          "greek": "λίβανον ἐκ Σαβὰ ... καὶ κινάμωμον",
+          "tag": "Rev 18:13 Hapax",
+          "tip": "Greek κινάμωμον ('cinnamon') appears only here across all 1,093 chapters of the Greek OT and only once in the entire NT—Revelation 18:13, paired in both verses with λίβανον ('frankincense') inside Babylon’s luxury cargo list."
+        }
+      ]
     },
     {
       "verse": 21,

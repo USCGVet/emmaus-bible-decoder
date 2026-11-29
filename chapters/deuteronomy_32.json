@@ -276,12 +276,20 @@
           "preview": "כִּי־אָזְלַת יָד / παραλελυμένους → Anchor A trigger: total exhaustion of human power before Ezek 37 resurrection",
           "hebrew": "כִּי יִרְאֶה כִּי־אָזְלַת יָד (ki yir'eh ki-azlat yad — 'the hand/strength is spent')",
           "lxx_greek": "ὅτι κρινεῖ κύριος τὸν λαὸν αὐτοῦ… εἶδεν γὰρ παραλελυμένους αὐτούς (paralelymenous — “For the Lord shall judge His people ... for He saw them utterly weakened/paralyzed”)",
-          "nt_key": "Hebrews 10:30; Isaiah 26:17; Hosea 6:2",
-          "note": "Crucial anchor distinguishing secular statehood from redeemed Israel: divine compassion triggers at the exact point human strength is 100% paralyzed (LXX παραλελυμένους — literally 'paralyzed/undone'). This aligns seamlessly with Isaiah 26:18 ('we brought forth wind') and Ezekiel 37:11 ('our bones are dried up, our hope is lost') right before physical resurrection.",
+          "nt_key": "Hebrews 10:30; Hebrews 12:12; Isaiah 26:17; Hosea 6:2",
+          "note": "Crucial anchor distinguishing secular statehood from redeemed Israel: divine compassion triggers at the exact point human strength is 100% paralyzed (LXX παραλελυμένους — literally 'paralyzed/undone'). This aligns seamlessly with Isaiah 26:18 ('we brought forth wind') and Ezekiel 37:11 ('our bones are dried up, our hope is lost') right before physical resurrection.\n\nNotice also a hidden Septuagint bridge into **Hebrews 12:12** (*“lift up the hands which hang down [`παρειμένας`], and the feeble [`παραλελυμένα`] knees”*): while English margins cite only Isaiah 35:3, LXX Isaiah 35:3 uses `ἀνειμέναι` rather than `παρειμένας`. LXX Deuteronomy 32:36 is the **only verse in the entire Greek Old Testament** pairing both `παραλελυμένους` and `παρειμένους` together—right in the same Song of Moses verse Hebrews already quoted in Hebrews 10:30.",
           "confidence": "locked",
           "clock": "core_3_5",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "deut32_prophetic_arc"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "and were become feeble:",
+          "greek": "παραλελυμένους ... καὶ παρειμένους",
+          "tag": "Heb 12:12 LXX Lock",
+          "tip": "The only verse in the entire Greek OT combining παραλελυμένους and παρειμένους together—echoed directly in Hebrews 12:12 ('παρειμένας χεῖρας καὶ παραλελυμένα γόνατα') alongside Isaiah 35:3 (where LXX has ἀνειμέναι instead of παρειμένας)."
         }
       ]
     },
