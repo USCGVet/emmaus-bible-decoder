@@ -151,6 +151,12 @@
       "highlights": [],
       "glosses": [
         {
+          "phrase": "And the city lieth foursquare,",
+          "greek": "Καὶ ἡ πόλις τετράγωνος κεῖται",
+          "tag": "LXX Breastplate Link",
+          "tip": "Exact Greek adjective `τετράγωνος` (“foursquare”) used for the High Priest’s 12-stone breastplate in Exodus 28:16 and Exodus 39:9 [LXX 36:16] (`τετράγωνον`) — linking New Jerusalem’s geometry to Israel’s priestly breastplate before vv. 19–20 list its 12 matching stones."
+        },
+        {
           "phrase": "The length and the breadth and the height of it are equal.",
           "greek": "τὸ μῆκος καὶ τὸ πλάτος καὶ τὸ ὕψος αὐτῆς ἴσα ἐστίν",
           "tag": "OT Link",
@@ -171,7 +177,15 @@
     {
       "verse": 19,
       "text": "And the foundations of the wall of the city were garnished with all manner of precious stones. The first foundation was jasper; the second, sapphire; the third, a chalcedony; the fourth, an emerald;",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The first foundation was jasper; the second, sapphire; the third, a chalcedony; the fourth, an emerald;",
+          "greek": "ἴασπις … σάπφειρος … χαλκηδών … σμάραγδος",
+          "tag": "Priest Breastplate + LXX Eden",
+          "tip": "Together with v. 20’s eight gems (sardius, chrysolite, beryl, topaz, jacinth, amethyst, etc.), these twelve foundation stones combine the High Priest’s foursquare 12-tribe breastplate (Exodus 28:17–20; Exodus 39:9–13 [LXX 36:16–20]) with Eden’s precious stones in Ezekiel 28:13 — where the Greek Septuagint uniquely lists all twelve stones (vs. nine in the Hebrew MT), fusing Israel’s priesthood and restored Eden into one eternal city."
+        }
+      ]
     },
     {
       "verse": 20,

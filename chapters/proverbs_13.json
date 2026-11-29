@@ -22,7 +22,15 @@
     {
       "verse": 3,
       "text": "He that keeps his own mouth keeps his own life: but he that is hasty with his lips shall bring terror upon himself.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "he that is hasty with his lips",
+          "greek": "ὁ δὲ προπετὴς χείλεσι",
+          "tag": "Rare NT Match — 2 Tim 3:4",
+          "tip": "Rare Greek adjective `προπετής` (“rash / reckless / heady”)—appearing only twice in the canonical Greek OT and echoed in Paul’s last-days catalog in 2 Timothy 3:4 (`προπετεῖς`) alongside a wider Proverbs 13 vocabulary cluster (`vv. 9, 11, 14, 18–19` ↔ 2 Timothy 2:26–3:16; possible working echo)."
+        }
+      ]
     },
     {
       "verse": 4,
@@ -126,7 +134,15 @@
     {
       "verse": 18,
       "text": "Instruction removes poverty and disgrace: but he that attends to reproofs shall be honoured.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Instruction removes poverty and disgrace: but he that attends to reproofs",
+          "greek": "παιδεία … ὁ δὲ φυλάσσων ἐλέγχους",
+          "tag": "NT Echo — 2 Tim 3:16",
+          "tip": "Pairs the exact two Greek wisdom terms—`παιδεία` (“instruction/discipline”) and `ἔλεγχος` (“reproof”)—that Paul gathers into his famous Scripture charter in 2 Timothy 3:16 (`πρὸς ἐλεγμόν … πρὸς παιδείαν`; compare also vv. 3, 9, 11, 14, 19 ↔ 2 Timothy 2:26–3:16)."
+        }
+      ]
     },
     {
       "verse": 19,

@@ -27,7 +27,15 @@
     {
       "verse": 4,
       "text": "Traitors, heady, highminded, lovers of pleasures more than lovers of God;",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "heady,",
+          "greek": "προπετεῖς",
+          "tag": "Rare LXX Prov 13:3 Match",
+          "tip": "Rare Greek adjective `προπετής` (“rash / reckless / hasty”)—occurring only twice in the canonical Greek OT, including Proverbs 13:3 (`ὁ δὲ προπετὴς χείλεσι`). Alongside the devil’s snare (`παγίδος`, 2 Timothy 2:26 ↔ Proverbs 13:14), going astray (`πλανῶντες`, v. 13 ↔ Proverbs 13:9), godliness (`εὐσεβείας`, vv. 5, 12 ↔ Proverbs 13:11, 19), and reproof + instruction (`v. 16` ↔ Proverbs 13:18), this forms a notable Greek Proverbs cluster (possible working echo)."
+        }
+      ]
     },
     {
       "verse": 5,
@@ -123,8 +131,8 @@
           "preview": "The supreme Scripture charter — `ΘΕΟΠΝΕΥΣΤΟΣ` (“God-breathed”) & _thoroughly equipped_ (`vv. 15–17` ← `Genesis 2:7; Deuteronomy 6:6–7; Psalm 19:7–11; 2 Peter 1:21`) → Look at **vv. 15–17** together as _one_ seamless Emmaus Charter. First (**v. 15**), the **“holy Scriptures (`ἱερὰ γράμματα`)”** Timothy learned from his Jewish mother and grandmother from infancy (`the Old Testament!`) are **“able to make thee wise unto salvation through faith which is in Christ Jesus”**. Second (**v. 16**), Paul uses the remarkable compound word **`θεόπνευστος`** — literally **“_God-breathed_”** (`not God breathing into dead human words later, but God EXHALING Scripture straight from His own mouth like Genesis 2:7’s breath of life!`) — profitable for **4 total life-tools**: **Doctrine** (*what is right*), **Reproof** (*what is wrong*), **Correction** (*how to get right*), and **Training in Righteousness** (*how to stay right*), making the believer **`ἐξηρτισμένος` (“completely outfitted,” `v. 17`)** for every good work.",
           "hebrew": "תּוֹרַת יְהוָה תְּמִימָה מְשִׁיבַת נָפֶשׁ [Ps 19:7] (“The Law of YHWH is perfect, reviving the soul”)",
           "lxx_greek": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν, πρὸς ἐλεγμόν, πρὸς ἐπανόρθωσιν, πρὸς παιδείαν τὴν ἐν δικαιοσύνῃ (“All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness”)",
-          "nt_key": "Genesis 2:7; Psalm 19:7–11; 119:105; Luke 24:27, 44; 1 Timothy 5:18; 2 Peter 1:21; 3:16",
-          "note": "Notice **v. 16 + v. 17** establishes **the sufficiency of Scripture**: we do _not_ need secret Gnostic revelations or extra-biblical traditions to make a servant of God **“perfect / complete (`ἄρτιος`), thoroughly furnished unto _all_ good works”** — God’s breathed-out Word suffices completely.",
+          "nt_key": "Genesis 2:7; Psalm 19:7–11; 119:105; Proverbs 13:18; Luke 24:27, 44; 1 Timothy 5:18; 2 Peter 1:21; 3:16",
+          "note": "Notice **v. 16 + v. 17** establishes **the sufficiency of Scripture**: we do _not_ need secret Gnostic revelations or extra-biblical traditions to make a servant of God **“perfect / complete (`ἄρτιος`), thoroughly furnished unto _all_ good works”** — God’s breathed-out Word suffices completely. Notice also how Paul’s pairing of **reproof (`ἐλεγμόν`)** and **instruction/discipline (`παιδείαν`)** mirrors Greek **Proverbs 13:18** (`παιδεία … ἐλέγχους`) right inside the same Greek Proverbs vocabulary thread spanning 2 Timothy 2:26–3:16 (`Proverbs 13:3, 9, 11, 14, 18–19`).",
           "confidence": "locked",
           "anchor": "legal_covenant",
           "exhibit_id": "2tim3_theopneustos"

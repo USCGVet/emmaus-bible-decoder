@@ -51,7 +51,15 @@
     {
       "verse": 6,
       "text": "But ye have despised the poor. Do not rich men oppress you, and draw you before the judgment seats?",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "But ye have despised the poor. Do not rich men oppress you,",
+          "greek": "ὑμεῖς δὲ ἠτιμάσατε τὸν πτωχόν. οὐχ οἱ πλούσιοι καταδυναστεύουσιν ὑμῶν",
+          "tag": "Possible LXX Psalm 9 Echo",
+          "tip": "In the Greek Septuagint James read, Psalms 9 and 10 are one unbroken psalm—linking James 1:24–27’s warning against forgetting the afflicted directly across the chapter break into James 2:2–6’s rich oppressors with evil thoughts (`διαλογισμῶν`) despising the poor (compare Psalm 9:9, 12, 18 and Psalm 10:2, 7–9; possible thematic/verbal echo)."
+        }
+      ]
     },
     {
       "verse": 7,

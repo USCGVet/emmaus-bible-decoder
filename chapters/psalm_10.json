@@ -81,7 +81,15 @@
       "verse": 8,
       "text": "He lies in wait with rich [men] in secret places, in order to slay the innocent: his eyes are set against the poor.",
       "highlights": [],
-      "lxx_verse": 29
+      "lxx_verse": 29,
+      "glosses": [
+        {
+          "phrase": "He lies in wait with rich [men] in secret places,",
+          "greek": "ἐγκάθηται ἐνέδρᾳ μετὰ πλουσίων ἐν ἀποκρύφοις",
+          "tag": "Possible NT Echo — James 1–2",
+          "tip": "Because Psalms 9 and 10 form one unbroken song in the Greek Septuagint, God’s refusal to forget the poor in affliction (Psalm 9:9, 12, 18) flows directly into vv. 2, 7–9’s portrait of rich men with crafty thoughts (`διαλογίζονται`) oppressing the poor—a possible scroll-wide background echo behind James 1:24–27 → James 2:2–6."
+        }
+      ]
     },
     {
       "verse": 9,

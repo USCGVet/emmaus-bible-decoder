@@ -49,7 +49,15 @@
     {
       "verse": 8,
       "text": "Let us crown ourselves with rosebuds, before they be withered:",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "before they be withered:",
+          "greek": "πρὶν ἢ μαρανθῆναι",
+          "tag": "NT Link — James 1:10–14",
+          "tip": "The verb `μαραίνομαι` (“wither/fade away”) occurs only here in the entire Greek OT/ST and only once in the NT—at James 1:11 (`μαρανθήσεται`), where James reuses vv. 4, 7–8’s exact five-image Greek chain (life passing away `παρελεύσεται`, sun’s burning heat, spring flower `ἄνθος`, fading away) to invert the rich scoffers’ slogan onto earthly wealth (followed by testing/tempting in James 1:13–14 ↔ vv. 17, 24)."
+        }
+      ]
     },
     {
       "verse": 9,

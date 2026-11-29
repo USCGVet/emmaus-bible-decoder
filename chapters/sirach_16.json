@@ -83,7 +83,15 @@
     {
       "verse": 13,
       "text": "The sinner shall not escape with his spoils: and the patience of the godly shall not be frustrate.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "The sinner shall not escape",
+          "greek": "οὐκ ἐκφεύξεται … ἁμαρτωλός",
+          "tag": "NT Echo — Romans 1:25–2:6",
+          "tip": "Part of a tight five-step Second Temple judgment chain across vv. 6, 10, 12–13, 17—inflamed disobedience (`ἐξεκαύθη / ἀπειθεῖ`), hardness of heart (`σκληροκαρδία`), judging each according to works (`κρίνει`), no escape (`ἐκφεύξεται`), and hiding among creation (`κτίσει`)—closely echoed across the Romans 1:25–30 → Romans 2:1–6 chapter boundary (working echo)."
+        }
+      ]
     },
     {
       "verse": 14,

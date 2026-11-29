@@ -78,7 +78,15 @@
     {
       "verse": 10,
       "text": "But the rich, in that he is made low: because as the flower of the grass he shall pass away.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "as the flower of the grass he shall pass away.",
+          "greek": "ὡς ἄνθος χόρτου παρελεύσεται",
+          "tag": "Wisdom 2:4–8 Echo",
+          "tip": "Paired with v. 11’s scorching sun and rare verb `μαρανθήσεται` (“fade away,” occurring only once in the entire Greek OT/ST at Wisdom of Solomon 2:8), James flips the rich scoffers’ own carpe-diem boast from Wisdom of Solomon 2:4, 7–8 (sun, heat, spring flower, pass away `παρελεύσεται`, wither `μαρανθῆναι`) straight back onto wealthy pride (followed by testing/temptation in v. 13 ↔ Wisdom of Solomon 2:17, 24)."
+        }
+      ]
     },
     {
       "verse": 11,
@@ -90,8 +98,8 @@
           "preview": "Verbatim LXX Isaiah 40:6–8 — wildflower wealth withering under the sirocco wind → James lifts LXX **Isaiah 40:6–7** straight off the scroll (`ἐξήρανεν τὸν χόρτον καὶ τὸ ἄνθος αὐτοῦ ἐξέπεσεν`, “withered the grass and its flower fell” — cf. `1 Pet 1:24`): earthly wealth scorches away in an afternoon under Palestine’s blistering east wind (`καύσων`), leaving _only_ the enduring Word of God (`v. 18, 21`) and the **Crown of Life (`v. 12`)** standing forever.",
           "hebrew": "יָבֵשׁ חָצִיר נָבֵל צִיץ כִּי רוּחַ יְהוָה נָשְׁבָה בוֹ [Isa 40:7; LXX: ἐξηράνθη ὁ χόρτος καὶ τὸ ἄνθος ἐξέπεσεν] (“The grass withers, the flower fades, when the breath/wind of YHWH blows on it”)",
           "lxx_greek": "ἀνέτειλεν γὰρ ὁ ἥλιος σὺν τῷ καύσωνι καὶ ἐξήρανεν τὸν χόρτον, καὶ τὸ ἄνθος αὐτοῦ ἐξέπεσεν (“For the sun rose with its scorching heat and withered the grass, and its flower fell off”)",
-          "nt_key": "Isaiah 40:6–8; Psalm 103:15–16; 1 Peter 1:24–25; Revelation 2:10",
-          "note": "Watch how James completes Isaiah 40:8’s contrast (`“but the WORD of our God shall stand forever”`) just seven verses later: fading wealth vanishes (`v. 11`), while God **births us with “the _word_ of truth” (`v. 18`)** and implants **“the engrafted _word_, able to save your souls” (`v. 21`)**.",
+          "nt_key": "Isaiah 40:6–8; Psalm 103:15–16; Wisdom of Solomon 2:4–8, 24; 1 Peter 1:24–25; Revelation 2:10",
+          "note": "Watch how James completes Isaiah 40:8’s contrast (`“but the WORD of our God shall stand forever”`) just seven verses later: fading wealth vanishes (`v. 11`), while God **births us with “the _word_ of truth” (`v. 18`)** and implants **“the engrafted _word_, able to save your souls” (`v. 21`)**. Notice also the closing verb **`μαρανθήσεται` (“fade away”)**—appearing only once in the entire Greek OT/ST at **Wisdom of Solomon 2:8** (`μαρανθῆναι`), where rich scoffers boast of life passing away (`παρελεύσεται`, v. 4) in the sun’s heat and picking flowers (`ἄνθος`, v. 7) before they wither; James turns their exact Greek vocabulary right back onto earthly wealth.",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "jas1_word_liberty"

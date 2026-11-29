@@ -23,7 +23,15 @@
     {
       "verse": 3,
       "text": "And thinkest thou this, O man, that judgest them which do such things, and doest the same, that thou shalt escape the judgment of God?",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "that thou shalt escape the judgment of God?",
+          "greek": "ὅτι σὺ ἐκφεύξῃ τὸ κρίμα τοῦ Θεοῦ;",
+          "tag": "Second Temple Echo — Sirach 16",
+          "tip": "Read continuously across the Romans 1→2 chapter break, Paul’s five-step courtroom sequence—creation (1:25), inflamed disobedience (1:27, 30), judging each person by works (2:1, 6), no escape (2:3, `ἐκφεύξῃ`), and hardness of heart (2:5, `σκληρότητα`)—closely parallels Sirach 16:6–17 (`ἐξεκαύθη`, `ἀπειθεῖ`, `σκληροκαρδία`, `κρίνει`, `ἐκφεύξεται`, `κτίσει`), reflecting shared Second Temple judgment-preaching vocabulary (working echo)."
+        }
+      ]
     },
     {
       "verse": 4,

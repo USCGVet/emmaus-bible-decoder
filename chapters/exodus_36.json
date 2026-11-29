@@ -109,12 +109,28 @@
     {
       "verse": 16,
       "text": "They made the oracle square [and] double, the length of a span, and the breadth of a span,—double.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "They made the oracle square",
+          "greek": "τετράγωνον ἐποίησαν τὸ λογεῖον",
+          "tag": "NT Link — Rev 21:16",
+          "tip": "MT Exodus 39:9. The breastplate’s exact Greek adjective `τετράγωνον` (“foursquare”) paired with vv. 17–20’s twelve precious stones reappears directly in New Jerusalem’s “foursquare” (`τετράγωνος`) city and twelve foundation jewels (Revelation 21:16, 19–20; compare Ezekiel 28:13)."
+        }
+      ]
     },
     {
       "verse": 17,
       "text": "And there was interwoven with it a woven work of four rows of stones, a series of stones, the first row, a sardius and topaz and emerald;",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "a sardius and topaz and emerald;",
+          "greek": "σάρδιον καὶ τοπάζιον καὶ σμάραγδος",
+          "tag": "12 Foundation Stones (Rev 21:19–20)",
+          "tip": "MT Exodus 39:10–13 (LXX 36:17–20). These twelve Greek breastplate gems (continuing through sapphire, jasper, amethyst, chrysolite, and beryl in vv. 18–20) mirror both Eden’s full twelve-stone list in LXX Ezekiel 28:13 and New Jerusalem’s twelve foundations in Revelation 21:19–20."
+        }
+      ]
     },
     {
       "verse": 18,
