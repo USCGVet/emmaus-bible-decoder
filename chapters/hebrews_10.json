@@ -187,8 +187,8 @@
           "hebrew": "μὴ ἐγκαταλείποντες τὴν ἐπισυναγωγὴν ἑαυτῶν ... βλέπετε ἐγγίζουσαν τὴν ἡμέραν (Lit. “Not forsaking the gathering together of ourselves ... as you see the Day drawing near”)",
           "lxx_greek": "2 Macc 2:7: ἕως ἂν συναγάγῃ ὁ θεὸς ἐπισυναγωγὴν τοῦ λαοῦ (“Until God gathers the final assembly/ingathering of the people”)",
           "second_temple_bridge": "2 Maccabees 2:7 uses ἐπισυναγωγή specifically for God’s end-time gathering of His people when Jeremiah’s hidden Temple vessels are disclosed",
-          "nt_key": "2 Thessalonians 2:1; Jeremiah 28:6; Isaiah 26:20",
-          "note": "The rare compound noun ἐπισυναγωγή occurs only twice in the entire New Testament—here (Heb 10:25) and 2 Thessalonians 2:1 (‘our gathering together to Him’). Believers gathering now rehearse the ultimate eschatological gathering as the Day draws near.",
+          "nt_key": "2 Thessalonians 2:1; 2 Thessalonians 2:6–7, 14; 1 Thessalonians 5:9, 21; Isaiah 57:1–2; Jeremiah 28:6; Isaiah 26:20; Habakkuk 2:3–5",
+          "note": "The rare compound noun ἐπισυναγωγή occurs only twice in the entire New Testament—here (Heb 10:25) and 2 Thessalonians 2:1 (‘our gathering together to Him’). Believers gathering now rehearse the ultimate eschatological gathering as the Day draws near.\n\nLook at the full **five-word vocabulary lock** shared between Hebrews 10:23–39 and Paul’s Thessalonian letters: **“hold fast” (`κατέχωμεν`, v. 23 → 1 Thessalonians 5:21; 2 Thessalonians 2:6–7)**, **“assembling together” (`ἐπισυναγωγήν`, v. 25 → 2 Thessalonians 2:1, the only two NT uses)**, **“the just” (`ὁ δίκαιος`, v. 38 ← Habakkuk 2:4)**, **“perdition” (`ἀπώλειαν`, v. 39 → 2 Thessalonians 2:3)**, and **“saving / obtaining” (`περιποίησιν`, v. 39 → 1 Thessalonians 5:9; 2 Thessalonians 2:14 — three of only five uses in the entire New Testament)**.",
           "confidence": "locked",
           "anchor": "jeremiah_28_blueprint"
         }
@@ -272,8 +272,8 @@
           "preview": "ἔτι γὰρ μικρὸν ὅσον ὅσον, ὁ ἐρχόμενος ἥξει → Verbatim LXX Isaiah 26:20 lift fused with Habakkuk 2:3 (Anchor E Key).",
           "hebrew": "ἔτι γὰρ μικρὸν ὅσον ὅσον, ὁ ἐρχόμενος ἥξει καὶ οὐ χρονίσει (Lit. “For yet a very, very little while, the Coming One will come and will not delay”)",
           "lxx_greek": "LXX Isa 26:20: μικρὸν ὅσον ὅσον + LXX Hab 2:3: ἐρχόμενος ἥξει καὶ οὐ μὴ χρονίσῃ (“Hide for a very little while” + “the Coming One will come and not delay”)",
-          "nt_key": "Isaiah 26:20; Isaiah 26:21; Hebrews 9:28; Ezekiel 21:27",
-          "note": "Anchor E’s signature Greek lock: the reduplicated intensive phrase μικρὸν ὅσον ὅσον (‘a very, very little while’) is lifted verbatim from LXX Isaiah 26:20 (the shut-door shelter right after resurrection and before wrath) and stitched straight onto Habakkuk 2:3’s ‘the Coming One will come’—linking the Second Coming inseparably to Isaiah 26’s resurrection-and-shelter song.",
+          "nt_key": "Isaiah 26:20; Isaiah 26:21; Habakkuk 2:3–4; Hebrews 9:28; Hebrews 11:4–7; 1 Thessalonians 5:9; 2 Thessalonians 2:1–14; Ezekiel 21:27",
+          "note": "Anchor E’s signature Greek lock: the reduplicated intensive phrase μικρὸν ὅσον ὅσον (‘a very, very little while’) is lifted verbatim from LXX Isaiah 26:20 (the shut-door shelter right after resurrection and before wrath) and stitched straight onto Habakkuk 2:3’s ‘the Coming One will come’—linking the Second Coming inseparably to Isaiah 26’s resurrection-and-shelter song.\n\nRead straight across the modern chapter break (there was no chapter division in the original letter): immediately after fusing **Isaiah 26:20** onto **Habakkuk 2:3–4** (vv. 37–38) and closing chapter 10 with `περιποίησιν` (“saving/obtaining of the soul,” v. 39 — shared with 1 Thessalonians 5:9 and 2 Thessalonians 2:14), the author walks directly into three pre-Flood witnesses of living by faith in **Hebrews 11:4–7**: **Abel** (martyred righteous, Hebrews 11:4), **Enoch** (translated so as not to see death, Hebrews 11:5 ← LXX Genesis 5:24), and **Noah** (sheltered in the Ark through the Flood, Hebrews 11:7 ↔ Isaiah 26:20).",
           "confidence": "locked",
           "clock": "wrath_1",
           "anchor": "nested_clocks"
@@ -288,7 +288,15 @@
     {
       "verse": 39,
       "text": "But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the saving of the soul.",
+          "greek": "εἰς περιποίησιν ψυχῆς",
+          "tag": "NT 5-Use Lock",
+          "tip": "Greek περιποίησις ('obtaining/preserving as a possession') occurs only five times in the entire New Testament (Ephesians 1:14; 1 Peter 2:9; plus 1 Thessalonians 5:9, 2 Thessalonians 2:14, and here in Hebrews 10:39) — completing a five-word cluster linking Hebrews 10:23–39 directly to 1–2 Thessalonians."
+        }
+      ]
     }
   ],
   "lxx_structural_note": "Hebrews 10 is an extraordinary showcase of Apostolic Septuagint dependence: v. 5 quotes LXX Psalm 39:7 (‘a body you prepared for me,’ where MT reads ‘ears’), v. 30 lifts Deuteronomy 32:35–36, and v. 37 fuses LXX Isaiah 26:20’s rare idiom μικρὸν ὅσον ὅσον verbatim with LXX Habakkuk 2:3.",

@@ -117,7 +117,15 @@
     {
       "verse": 15,
       "text": "We assembled for peace, but there was no prosperity; for a time of healing, but behold anxiety.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "We assembled for peace",
+          "greek": "Συνήχθημεν εἰς εἰρήνην ... εἰς καιρὸν ἰάσεως",
+          "tag": "LXX ⇄ MT",
+          "tip": "MT reads 'We looked/waited for peace' (qavveh); LXX reads 'We gathered/assembled for peace ... for an appointed time (καιρόν) of healing' — right before v. 16’s future-singular invader out of Dan."
+        }
+      ]
     },
     {
       "verse": 16,
@@ -126,11 +134,11 @@
         {
           "phrase": "We shall hear the neighing of his swift horses out of Dan: the whole land quaked at the sound of the neighing of his horses; and he shall come, and devour the land and the fulness of it; the city, and them that dwell in it.",
           "type": "prophetic_link",
-          "preview": "Horses snorting from Dan + _serpents in_ v. 17 — Irenaeus’s famous antichrist-from-Dan witness (*ADV. Haer.* 5.30.2) → Historically, Babylon’s armies entered northern Israel through Dan (Jer 4:15); patristically, your notes preserve Irenaeus’s famous link joining Jer 8:16–17, Gen 49:17 [Dan the serpent], 1 Thess 5:3 [“Peace & safety”], and Dan’s omission from the 144,000 in Revelation 7.",
-          "hebrew": "מִדָּן נִשְׁמַע נַחְרַת סוּסָיו מִקּוֹל מִצְהֲלוֹת אַבִּירָיו רָעֲשָׁה כָּל־הָאָרֶץ (“From Dan is heard the snorting of his horses; at the sound of the neighing of his stallions the whole land quakes”)",
-          "lxx_greek": "ἐκ Δαν ἀκουσόμεθα φωνὴν ὀξύτητος ἵππων αὐτοῦ, ἀπὸ φωνῆς χρεμετισμοῦ ἱππασίας ἵππων αὐτοῦ ἐσείσθη πᾶσα ἡ γῆ (“From Dan we shall hear the sound of the swiftness of his horses; at the sound of the neighing of his galloping horses all the earth shook”)",
-          "nt_key": "Genesis 49:16–17; Deuteronomy 33:22; Jeremiah 4:15; Revelation 7:5–8; 9:1–11",
-          "note": "Your notes preserve the exact 2nd-century quotation from Irenaeus (*Against Heresies* 5.30.2), who read Jeremiah 8:16’s “out of Dan” (following Jer 6:14 / 8:11’s “Peace, peace!”) alongside Genesis 49:17’s viper-tribe and Revelation 7’s omission of Dan from the 144,000. We hold _both_ levels cleanly: historically Babylon swept south past Dan into Judah in 586 BC, while Irenaeus’s Dan-origin Antichrist reading stands as one of early Christianity’s oldest prophetic hypotheses (Open Study — remember Dan still receives a restored gate in Ezek 48:1, 32).",
+          "preview": "LXX future-singular invader out of Dan + _serpents in_ v. 17 — Irenaeus’s *Adv. Haer.* 5.30.2 witness paired directly with 1 Thessalonians 5:3 → Where MT reads past-tense plural (“was heard … they came”), LXX switches to future singular (“we shall hear … *he* shall come and devour”), which Irenaeus quotes right after 1 Thessalonians 5:3.",
+          "hebrew": "מִדָּן נִשְׁמַע נַחְרַת סוּסָיו מִקּוֹל מִצְהֲלוֹת אַבִּירָיו רָעֲשָׁה כָּל־הָאָרֶץ וַיָּבוֹאוּ וַיֹּאכְלוּ אֶרֶץ (“From Dan is heard the snorting of his horses; at the sound of the neighing of his stallions the whole land quakes, and they come and devour the land”)",
+          "lxx_greek": "ἐκ Δὰν ἀκουσόμεθα φωνὴν ὀξύτητος ἵππων αὐτοῦ ... καὶ ἥξει καὶ καταφάγεται τὴν γῆν, καὶ τὸ πλήρωμα αὐτῆς (“From Dan we shall hear the sound of the swiftness of his horses ... and he shall come and devour the land and the fullness of it”)",
+          "nt_key": "1 Thessalonians 5:3; Genesis 49:16–17; Deuteronomy 33:22; Jeremiah 4:10–20; Jeremiah 6:14, 24, 26; Revelation 7:5–8; 9:1–11",
+          "note": "Notice the sharp grammar shift between Hebrew and Greek right here: MT uses past-tense plural (“was heard … *they* came and devoured”), whereas **LXX turns it into future singular**: `ἀκουσόμεθα … ἥξει καὶ καταφάγεται` (“we *shall* hear … *he* shall come and devour”). That exact LXX future singular is what 2nd-century bishop Irenaeus (*Against Heresies* 5.30.2, c. AD 180) quotes right after **1 Thessalonians 5:3**, writing: *“And Jeremiah does not merely point out his sudden coming, but he even indicates the tribe from which he shall come.”*\n\nLook at what Irenaeus’s comment quietly proves: the word *“suddenly”* never occurs anywhere in Jeremiah 8—in the Jeremiah 4–8 scroll it stands only at **Jeremiah 4:20** (`ἄφνω`) and **Jeremiah 6:26** (`ἐξαίφνης`), right beside LXX Jeremiah 8:21’s LXX-only birth-pangs (`ὠδῖνες ὡς τικτούσης`). Early Christians already read Jeremiah 4–8 as one continuous false-peace scroll behind Paul. We hold _both_ levels cleanly: historically Babylon swept south past Dan into Judah in 586 BC, while Irenaeus’s Dan-origin Antichrist reading stands as one of early Christianity’s oldest prophetic watches (Open Study — remember Dan still receives a restored gate in Ezekiel 48:1, 32).",
           "confidence": "working_echo",
           "anchor": "nested_clocks",
           "exhibit_id": "jer8_dan_harvest_gilead"
@@ -181,7 +189,15 @@
     {
       "verse": 21,
       "text": "For the breach of the daughter of my people I have been saddened: in my perplexity pangs have seized upon me as of a woman in travail.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "pangs have seized upon me as of a woman in travail.",
+          "greek": "ἐσκοτώθην· ἐν ἀπορίᾳ κατίσχυσάν με ὠδῖνες ὡς τικτούσης",
+          "tag": "LXX Only",
+          "tip": "LXX-only addition absent from MT/KJV! Repeats the exact birth-pang phrase of LXX Jeremiah 6:24 (ὠδῖνες ὡς τικτούσης) alongside 'darkened' (ἐσκοτώθην) and 'perplexity' (ἀπορίᾳ, cf. Luke 21:25), tying Jeremiah 8 straight back into Jeremiah 6 and 1 Thessalonians 5:3."
+        }
+      ]
     },
     {
       "verse": 22,
@@ -216,7 +232,7 @@
     }
   ],
   "lxx_chapter": 8,
-  "lxx_structural_note": "Two major structural deltas in Jeremiah 8: (1) Brenton’s Septuagint omits MT 8:10b–12 (“Peace, peace... could they blush?” — Hebrew idiom linking Adam/adom) because those exact verses already appear in Jeremiah 6:13–15 (matching DSS 4QJer^b’s shorter Hebrew text). (2) Both MT and LXX place “Who will give water to my head, and a fountain of tears” at Jeremiah 8:23 (whereas KJV shifts it to Jeremiah 9:1, causing a -1 verse offset throughout chapter 9).",
+  "lxx_structural_note": "Three major structural deltas in Jeremiah 8: (1) Brenton’s Septuagint omits MT 8:10b–12 (“Peace, peace... could they blush?” — Hebrew idiom linking Adam/adom) because those lines already appear in Jeremiah 6:13–15 (matching DSS 4QJer^b’s shorter Hebrew text). (2) In v. 16 LXX switches MT’s past plural to future singular (“we shall hear … he shall come and devour”), and in v. 21 LXX adds “pangs as of a woman in travail” (ὠδῖνες ὡς τικτούσης, absent from MT/KJV). (3) Both MT and LXX place “Who will give water to my head, and a fountain of tears” at Jeremiah 8:23 (whereas KJV shifts it to Jeremiah 9:1, causing a -1 verse offset throughout chapter 9).",
   "exhibits": [
     {
       "id": "jer8_dan_harvest_gilead",
@@ -226,8 +242,10 @@
       "verses": [
         8,
         13,
+        15,
         16,
         20,
+        21,
         22
       ],
       "columns": [
@@ -252,9 +270,14 @@
           "Matthew 21:19; Mark 11:13 barren fig tree"
         ],
         [
+          "vv. 15, 21 [LXX deltas]",
+          "LXX v. 15 “gathered for peace”; LXX-only v. 21 “pangs as of a woman in travail” (ὠδῖνες ὡς τικτούσης)",
+          "Ties ch. 8 back into LXX Jer 6:24 & 1 Thess 5:3 (plus ἀπορίᾳ, Luke 21:25)"
+        ],
+        [
           "vv. 16–17",
-          "Warhorses snorting from Dan + uncharmable serpents",
-          "Irenaeus *Adv. Haer.* 5.30.2; Gen 49:17; Rev 7"
+          "LXX future singular (“we shall hear … he shall come and devour” out of Dan) + uncharmable serpents",
+          "Irenaeus *Adv. Haer.* 5.30.2 links directly to 1 Thess 5:3 & “sudden coming” (Jer 4:20; 6:26); Gen 49:17; Rev 7"
         ],
         [
           "vv. 20, 22–23",

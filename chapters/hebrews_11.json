@@ -60,8 +60,9 @@
           "preview": "Key verbatim quotation of LXX Genesis 5:24 (εὐηρέστησεν “pleased God” + μετέθηκεν “_translated_”) → Where MT reads “Enoch walked with God, and he was not, for God took him,” Brenton LXX reads “Enoch _was well-pleasing_ to God, and _was not found_ because God _translated_ him” — and Hebrews 11:5–6 builds its entire theology (“without faith it is impossible to _please_ Him,” v. 6) straight off the Greek Septuagint.",
           "hebrew": "Πίστει Ἑνὼχ μετετέθη τοῦ μὴ ἰδεῖν θάνατον, καὶ οὐχ ηὑρίσκετο διότι μετέθηκεν αὐτὸν ὁ θεός· πρὸ γὰρ τῆς μεταθέσεως μεμαρτύρηται εὐαρεστηκέναι τῷ θεῷ (“By faith Enoch was translated so as not to see death, and was not found because God translated him; for before his translation he received testimony of having pleased God”)",
           "lxx_greek": "LXX Gen 5:24 [MT: וַיִּתְהַלֵּךְ “walked”]: καὶ εὐηρέστησεν Ενωχ τῷ θεῷ καὶ οὐχ ηὑρίσκετο, ὅτι μετέθηκεν αὐτὸν ὁ θεός (“And Enoch was well-pleasing to God, and was not found, because God translated him”)",
-          "nt_key": "Genesis 5:24; Jude 14–15; 2 Kings 2:11; 1 Thessalonians 4:17; Hebrews 11:5–6",
-          "note": "Look at how tightly v. 5 and v. 6 lock together _only_ in the Septuagint. Because LXX Genesis 5:24 says Enoch “_pleased_ [εὐηρέστησεν] God,” the author of Hebrews immediately deduces v. 6: “But without faith it is impossible to _please_ [εὐαρεστῆσαι] Him: for he that cometh to God must believe that He _is_, and that He is a rewarder of them that diligently seek Him” (as your note puts it: faith begins by rejecting atheism and trusting God’s goodness).",
+          "second_temple_bridge": "Wisdom 4:10–15 applies the exact same two LXX Genesis 5:24 words—εὐάρεστος (“pleased God”) and μετετέθη (“was translated”)—directly to Isaiah 57:1–2’s removal of the righteous before coming evil, immediately interpreting Enoch’s translation with ἡρπάγη (“snatched away,” 1 Thessalonians 4:17) lest “deceit beguile his soul” (δόλος ἀπατήσῃ, 2 Thessalonians 2:3, 10) and “out of the midst of wickedness” (ἐκ μέσου πονηρίας, 2 Thessalonians 2:7).",
+          "nt_key": "Genesis 5:24; Jude 14–15; 2 Kings 2:11; 1 Thessalonians 4:17; 2 Thessalonians 2:1–7; Hebrews 10:37–39; Habakkuk 2:3–4; Isaiah 26:20; Isaiah 57:1–2; Wisdom 4:10–15",
+          "note": "Look at how tightly v. 5 and v. 6 lock together _only_ in the Septuagint. Because LXX Genesis 5:24 says Enoch “_pleased_ [εὐηρέστησεν] God,” the author of Hebrews immediately deduces v. 6: “But without faith it is impossible to _please_ [εὐαρεστῆσαι] Him: for he that cometh to God must believe that He _is_, and that He is a rewarder of them that diligently seek Him” (as your note puts it: faith begins by rejecting atheism and trusting God’s goodness).\n\nRemember there was no original chapter break between Hebrews 10:37–39 and Hebrews 11:1–7. Right after fusing **Isaiah 26:20** and **Habakkuk 2:3–4** (“the just shall live by faith”) and closing with `περιποίησιν` (“saving of the soul,” Hebrews 10:39 — shared with 1 Thessalonians 5:9 and 2 Thessalonians 2:14), the author opens the Hall of Faith with a three-part pre-Flood triad: **Abel** (martyred righteous, v. 4), **Enoch** (translated before judgment so as not to see death, v. 5), and **Noah** (sheltered in the Ark through the Flood, v. 7 ↔ Isaiah 26:20). And in the Second Temple background, **Wisdom 4:10–15** had already fused Enoch’s exact LXX pair (`εὐάρεστος` + `μετετέθη`) straight onto Isaiah 57:1–2 and `ἡρπάγη` (“caught up,” 1 Thessalonians 4:17).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "heb11_lxx_hall_of_faith"
@@ -348,9 +349,9 @@
       ],
       "rows": [
         [
-          "Enoch (vv. 5–6)",
-          "Verbatim LXX Gen 5:24 (“pleased God” & “translated”)",
-          "Proof faith pleases God & anticipates catching up"
+          "Abel, Enoch & Noah (vv. 4–7)",
+          "LXX Gen 4:4 (“gifts”); verbatim LXX Gen 5:24 (“pleased God” & “translated”); Wis 4:10–11 (`μετετέθη` + `ἡρπάγη`)",
+          "Flows straight out of Heb 10:37–39 (Isa 26:20 + Hab 2:3–4 + `περιποίησιν`): slain righteous → translated before Flood → Ark shelter"
         ],
         [
           "Abraham’s City (vv. 8–16)",

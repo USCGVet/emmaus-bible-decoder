@@ -152,8 +152,8 @@
           "preview": "The six-and-seven deliverance poem (vv. 19–23) — linked in your notes to Psalm 91, Psalm 37:19, Isaiah 43 & 49, _and Revelation’s sevenfold sequence_ → Just as Hebrew poetry uses the ascending “six... yea, seven” idiom for complete, exhaustive rescue (Prov 6:16; Amos 1:3), vv. 20–23 promise supernatural shelter through famine, sword, slander, and wild beasts — directly echoing Ezekiel 5:17 & Revelation 6:8’s quartet overturned by God’s protection.",
           "hebrew": "בְּשֵׁשׁ צָרוֹת יַצִּילֶךָּ וּבְשֶׁבַע לֹא־יִגַּע בְּךָ רָע (“In six distresses He will deliver you, and in seven no harm shall touch you”)",
           "lxx_greek": "ἑξάκις ἐξ ἀναγκῶν σε ἐξελεῖται, ἐν δὲ τῷ ἑβδόμῳ οὐ μὴ ἅψηταί σου κακόν (“Six times out of distresses He shall rescue you, and in the seventh evil shall by no means touch you”)",
-          "nt_key": "Psalm 91:3–14; 37:19; Isaiah 43:1–5; 49:10; Revelation 3:10; 7:16",
-          "note": "Look at how closely your study notes weave Job 5:19–23 with Psalm 91:3–14 (“no evil shall befall thee... tread upon lion and adder”), Isaiah 43:2 (“through waters and fire”), Isaiah 49:10 (“neither hunger nor heat”), and the exact four threats of Ezekiel 5:17 / Revelation 6:8 (famine, sword, destruction, wild beasts). And notice v. 23’s striking Millennial harmony (“wild beasts of the field shall be at peace with thee” → Hos 2:18; Isa 11:6–9).",
+          "nt_key": "Ezekiel 34:25; Hosea 2:18; Isaiah 11:6–9; Isaiah 43:1–5; 49:10; Isaiah 57:1–4; Psalm 91:3–14; 37:19; 2 Thessalonians 2:8; Revelation 3:10; 7:16",
+          "note": "Look at how closely your study notes weave Job 5:19–23 with Psalm 91:3–14 (“no evil shall befall thee... tread upon lion and adder”), Isaiah 43:2 (“through waters and fire”), Isaiah 49:10 (“neither hunger nor heat”), and the exact four threats of Ezekiel 5:17 / Revelation 6:8 (famine, sword, destruction, wild beasts).\n\nLook closely at **vv. 22–23** across both Hebrew and Septuagint. In **v. 22**, where Hebrew MT reads *“At destruction and famine thou shalt laugh,”* **Brenton’s LXX** reads *“Thou shalt laugh at the unrighteous and the lawless”* (`Ἀδίκων καὶ ἀνόμων καταγελάσῃ` — sharing the exact `ἄδικος` + `ἄνομος` vocabulary of LXX Isaiah 57 and 2 Thessalonians 2). And in **v. 23**, MT opens with *“For thou shalt be in league/covenant with the stones of the field”* (omitted in LXX) right before *“and the beasts of the field shall be at peace with thee”*—matching **Ezekiel 34:25** and **Hosea 2:18 (LXX 2:20)** as the covenant of peace promised to restored Israel in the Ezekiel 34–39 restoration sequence.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "job5_chastening_seven_troubles"
@@ -173,12 +173,28 @@
     {
       "verse": 22,
       "text": "Thou shalt laugh at the unrighteous and the lawless: and thou shalt not be afraid of wild beasts.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Thou shalt laugh at the unrighteous and the lawless:",
+          "greek": "Ἀδίκων καὶ ἀνόμων καταγελάσῃ",
+          "tag": "LXX ⇄ MT",
+          "tip": "LXX-specific rendering where MT reads 'At destruction and famine thou shalt laugh.' Notice LXX shifts the threat to personal enemies—the 'unrighteous and lawless' (ἄδικοι καὶ ἄνομοι, matching the exact vocabulary of LXX Isaiah 57 and 2 Thessalonians 2)."
+        }
+      ]
     },
     {
       "verse": 23,
       "text": "For the wild beasts of the field shall be at peace with thee.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the wild beasts of the field shall be at peace with thee.",
+          "greek": "θῆρες γὰρ ἄγριοι εἰρηνεύσουσί σοι",
+          "tag": "MT + Covenant",
+          "tip": "Hebrew MT includes an opening clause omitted in LXX: 'For thou shalt be in covenant with the stones of the field' — aligning directly with Ezekiel 34:25 and Hosea 2:18 (LXX 2:20) as restored Israel’s covenant of peace in the Ezekiel 34–39 sequence."
+        }
+      ]
     },
     {
       "verse": 24,
@@ -215,7 +231,7 @@
     }
   ],
   "lxx_chapter": 5,
-  "lxx_structural_note": "Brenton LXX Job 5 matches MT across all 27 verses with two colorful lexical flavors: v. 1 explicitly translates Hebrew קְדֹשִׁים (“holy ones”) as “holy angels” (ἁγίων ἀγγέλων), and v. 7 renders MT’s “sparks fly upward” (literally “sons of Resheph/flame”) as “the vulture’s young seek the high places.”",
+  "lxx_structural_note": "Brenton LXX Job 5 matches MT across all 27 verses with notable lexical deltas: v. 1 explicitly translates Hebrew קְדֹשִׁים (“holy ones”) as “holy angels” (ἁγίων ἀγγέλων), v. 7 renders MT’s “sparks fly upward” (literally “sons of Resheph/flame”) as “the vulture’s young seek the high places,” v. 22 reads “laugh at the unrighteous and the lawless” (Ἀδίκων καὶ ἀνόμων, vs. MT “destruction and famine”), and v. 23 omits MT’s opening “covenant with the stones of the field” clause before the beasts at peace.",
   "exhibits": [
     {
       "id": "job5_chastening_seven_troubles",
@@ -226,6 +242,8 @@
         13,
         17,
         19,
+        22,
+        23,
         26
       ],
       "columns": [
@@ -246,8 +264,8 @@
         ],
         [
           "vv. 19–23",
-          "Delivered in 6 troubles; in 7th no harm; beasts at peace",
-          "Psalm 91; Isaiah 43:2; 49:10; Hosea 2:18; Rev 6:8 foil"
+          "Delivered in 6 troubles; in 7th no harm; LXX v. 22 “unrighteous & lawless” (`ἄδικοι καὶ ἄνομοι`); MT v. 23 covenant with stones + beasts at peace",
+          "Ezekiel 34:25; Hosea 2:18 (LXX 2:20); Psalm 91; Isaiah 43:2; 49:10; Ezekiel 34–39 restoration"
         ],
         [
           "vv. 24–26",

@@ -48,8 +48,8 @@
           "preview": "Key LXX + _Dead Sea Scrolls_ (1QpHab) quotation in Acts 13:41 → MT reads “among the nations” [בַּגּוֹיִם], whereas _both_ Brenton LXX (“ye despisers” οἱ καταφρονηταί) _and_ Qumran’s Pesher Habakkuk 1QpHab read “treacherous ones / despisers” — and Paul quotes LXX Habakkuk 1:5 verbatim in Acts 13:41 to warn unbelieving scoffers (echoing Isa 29:14 & Justin Martyr *Trypho* ch. 138 in your note).",
           "hebrew": "רְאוּ בַגּוֹיִם וְהַבִּיטוּ וְהִתַּמְּהוּ תְּמָהוּ כִּי־פֹעַל פֹּעֵל בִּימֵיכֶם לֹא תַאֲמִינוּ כִּי יְסֻפָּר (“Look among the nations [1QpHab: treacherous ones] and watch and be utterly astonished, for I am doing a work in your days that you would not believe if told”)",
           "lxx_greek": "Ἴδετε, οἱ καταφρονηταί, καὶ ἐπιβλέψατε καὶ θαυμάσατε θαυμάσια καὶ ἀφανίσθητε, διότι ἔργον ἐγὼ ἐργάζομαι ἐν ταῖς ἡμέραις ὑμῶν, ὃ οὐ μὴ πιστεύσητε ἐάν τις ἐκδιηγῆται (“Behold, you despisers, and look and marvel marvelously and vanish, because a work I am working in your days which you will never believe if anyone tells it”)",
-          "nt_key": "Acts 13:40–41; Isaiah 29:14; 28:14; 1 Thessalonians 5:9",
-          "note": "Notice how _one_ single Hebrew letter swap explains the entire MT vs. LXX/DSS difference: בַּגּוֹיִם (“among the nations”) vs. בּוֹגְדִים (“treacherous despisers,” which `1QpHab` explicitly reads and LXX translates οἱ καταφρονηταί). When Paul stood in Pisidian Antioch’s synagogue (Acts 13:41), he quoted LXX Habakkuk 1:5 word-for-word—warning that rejecting God’s saving work in Christ invites a judgment just as unthinkable as Babylon’s sudden rise was to Judah.",
+          "nt_key": "Acts 13:40–41; Habakkuk 1:9; Habakkuk 2:4–5; Hebrews 10:37–39; Isaiah 29:14; 28:14; 1 Thessalonians 5:9",
+          "note": "Notice how _one_ single Hebrew letter swap explains the entire MT vs. LXX/DSS difference: בַּגּוֹיִם (“among the nations”) vs. בּוֹגְדִים (“treacherous despisers,” which `1QpHab` explicitly reads and LXX translates οἱ καταφρονηταί). When Paul stood in Pisidian Antioch’s synagogue (Acts 13:41), he quoted LXX Habakkuk 1:5 word-for-word—warning that rejecting God’s saving work in Christ invites a judgment just as unthinkable as Babylon’s sudden rise was to Judah. Notice too how LXX v. 9 reinforces that exact target (“Destruction shall come upon ungodly men,” `Συντέλεια εἰς ἀσεβεῖς ἥξει`) and LXX Habakkuk 2:5 reuses `καταφρονητής` (“the scorner/despiser”) for the conquering power itself.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "hab1_chaldean_rod_and_net"
@@ -87,7 +87,15 @@
     {
       "verse": 9,
       "text": "Destruction shall come upon ungodly men, resisting with their adverse front, and he shall gather the captivity as the sand.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "Destruction shall come upon ungodly men,",
+          "greek": "Συντέλεια εἰς ἀσεβεῖς ἥξει",
+          "tag": "LXX Only",
+          "tip": "LXX-specific wording where MT reads 'They all come for violence' (kulloh le-chamas yavo). Notice LXX Habakkuk 1:9 explicitly directs coming destruction (συντέλεια) upon 'ungodly men' (εἰς ἀσεβεῖς), reinforcing Paul’s warning to unbelieving despisers in Acts 13:40–41 ('Beware therefore, lest that come upon you')."
+        }
+      ]
     },
     {
       "verse": 10,
@@ -117,8 +125,8 @@
           "preview": "Ancient scribal Tiqqun Soferim (“we shall not die” ← “thou shalt not die”) + the covenant anchor of survival → Habakkuk clings to God’s eternity (“my Holy One”) and declares two strong truths: (1) God’s covenant people “shall _not_ die” (your note pairs Jer 17:7–8 & LXX Isa 26:18 “we shall not fall”), and (2) Babylon is appointed _only_ for corrective discipline—never total extermination.",
           "hebrew": "הֲלוֹא אַתָּה מִקֶּדֶם יְהוָה אֱלֹהַי קְדֹשִׁי לֹא נָמוּת יְהוָה לְמִשְׁפָּט שַׂמְתּוֹ וְצוּר לְהוֹכִיחַ יְסַדְתּוֹ (“Are You not from everlasting, O YHWH my God, my Holy One? We shall not die! O YHWH, for judgment You appointed him, and O Rock, for correction You established him”)",
           "lxx_greek": "οὐχὶ σὺ ἀπ᾽ ἀρχῆς, κύριε ὁ θεὸς ὁ ἅγιός μου; καὶ οὐ μὴ ἀποθάνωμεν. κύριε, εἰς κρίμα τέταχας αὐτόν, καὶ ἔπλασέν με τοῦ ἐλέγχειν παιδείαν αὐτοῦ (“Are You not from the beginning, O Lord God my Holy One? And we shall surely not die! O Lord, for judgment You appointed him, and He formed me to reprove His chastening”)",
-          "nt_key": "Jeremiah 17:7–8; 30:11; Isaiah 26:18; Psalm 90:2; Romans 11:1–2; 1 Corinthians 11:32",
-          "note": "Check _two_ remarkable textual jewels in v. 12. First, Jewish Masoretic scribes preserved a famous marginal note (*Tiqqun Soferim* — “scribal reverence edit”) stating the earliest wording was לֹא תָמוּת (“You never die!”), adjusted to לֹא נָמוּת (“we shall not die!”) — _both_ true, because Israel cannot die precisely _because_ her covenant Rock never dies. Second, notice MT’s divine title צוּר (“O Rock” — Deut 32:4; 1 Cor 10:4), which LXX translates as a verb (“formed”).",
+          "nt_key": "Habakkuk 2:3–4; Hebrews 10:37–39; Hebrews 11:5; Jeremiah 17:7–8; 30:11; Isaiah 26:18; Psalm 90:2; Romans 11:1–2; 1 Corinthians 11:32",
+          "note": "Check _two_ remarkable textual jewels in v. 12. First, Jewish Masoretic scribes preserved a famous marginal note (*Tiqqun Soferim* — “scribal reverence edit”) stating the earliest wording was לֹא תָמוּת (“You never die!”), adjusted to לֹא נָמוּת (“we shall not die!”) — _both_ true, because Israel cannot die precisely _because_ her covenant Rock never dies. Second, notice MT’s divine title צוּר (“O Rock” — Deut 32:4; 1 Cor 10:4), which LXX translates as a verb (“formed”). Notice too how Habakkuk’s cry here (“surely we shall not die … ordained for correction”) sets up God’s answer in Habakkuk 2:3–4 (“the just shall live by faith”), which Hebrews 10:37–11:5 connects straight into Isaiah 26:20’s shelter and Enoch’s translation.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "hab1_chaldean_rod_and_net"
@@ -175,6 +183,7 @@
       "verses": [
         5,
         6,
+        9,
         12,
         16
       ],
@@ -196,8 +205,8 @@
         ],
         [
           "vv. 6–11",
-          "Fierce Chaldeans raised as temporary rod; might = god",
-          "Isaiah 10:5; Ezekiel 7:24; Daniel 11:38"
+          "Fierce Chaldeans raised as temporary rod; LXX v. 9 “Destruction shall come upon ungodly men” (`Συντέλεια εἰς ἀσεβεῖς ἥξει`); might = god",
+          "Acts 13:40–41; Isaiah 10:5; Ezekiel 7:24; Daniel 11:38"
         ],
         [
           "v. 12",

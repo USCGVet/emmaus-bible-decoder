@@ -21,7 +21,7 @@
           "hebrew": "הָעִזוּ בְּנֵי בִנְיָמִן מִקֶּרֶב יְרוּשָׁלִַם וּבִתְקוֹעַ תִּקְעוּ שׁוֹפָר (“Flee for safety, O sons of Benjamin, from the midst of Jerusalem, and blow the trumpet in Tekoa”)",
           "lxx_greek": "Ἐνισχύσατε, υἱοὶ Βενιαμιν, ἐκ μέσου τῆς Ιερουσαλημ, καὶ ἐν Θεκουε σημάνατε σάλπιγγι (“Strengthen yourselves, sons of Benjamin, [to flee] out of the midst of Jerusalem, and sound an alarm with a trumpet in Tekoa”)",
           "nt_key": "Luke 21:20–21; 1 Thessalonians 4:16; 2 Thessalonians 2:1, 7; Hosea 5:8; Philippians 3:5",
-          "note": "Jeremiah addresses his own territory—Benjamin (also the tribe of the Apostle Paul, Phil 3:5)—urging them at the trumpet blast to escape “out of the midst” (ἐκ μέσου) before the northern invader strikes and tears down the city’s foundations (v. 5). Jesus echoes this exact escape warning in Luke 21:21 (“let not them that are in the midst of it stay”), and students also note the striking vocabulary overlap across Jeremiah 6 (trumpet + “out of the midst” + “peace, peace” + “birth-pangs” + “sudden destruction”) with 1 Thessalonians 4–5 and 2 Thessalonians 2.",
+          "note": "Jeremiah addresses his own territory—Benjamin (also the tribe of the Apostle Paul, Phil 3:5)—urging them at the trumpet blast to escape “out of the midst” (ἐκ μέσου) before the northern invader strikes and tears down the city’s foundations (v. 5). Textual note: the Hebrew imperative means “gather / flee for safety” (while LXX reads `Ἐνισχύσατε`, “strengthen yourselves,” placing “gather yourselves together” at Jeremiah 4:5). Jesus echoes this exact escape warning in Luke 21:21 (“let not them that are in the midst of it stay”), and students also note the striking vocabulary overlap across Jeremiah 6 (trumpet + “out of the midst” + “peace, peace” + “birth-pangs” + “sudden destruction”) with 1 Thessalonians 4–5 and 2 Thessalonians 2.",
           "confidence": "echo",
           "anchor": "nested_clocks",
           "exhibit_id": "jer6_1thess5_matrix"
@@ -108,7 +108,15 @@
     {
       "verse": 11,
       "text": "And I allowed my wrath to come to the full, yet I kept [it] in, and did not utterly destroy them: I will pour it out on the children without, and on the assembly of young men together: for man and woman shall be taken together, the old man with him that is full of days.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "yet I kept [it] in",
+          "greek": "καὶ τὸν θυμόν μου ἔπλησα, καὶ ἐπέσχον",
+          "tag": "LXX ⇄ MT",
+          "tip": "Speaker shift: in Hebrew Jeremiah says he is weary of holding in YHWH’s wrath; in LXX YHWH Himself speaks — 'I allowed My wrath to come to the full, yet I held [it] back (ἐπέσχον)' — using the sister compound of Paul’s restraining verb κατέχω (2 Thessalonians 2:6–7)."
+        }
+      ]
     },
     {
       "verse": 12,
@@ -118,7 +126,15 @@
     {
       "verse": 13,
       "text": "For from the least of them even to the greatest they have all committed iniquity; from the priest even to the false prophet they have all wrought falsely.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "false prophet",
+          "greek": "πάντες συνετελέσαντο ἄνομα ... ἕως ψευδοπροφήτου πάντες ἐποίησαν ψευδῆ",
+          "tag": "First in Bible",
+          "tip": "The very first occurrence of ψευδοπροφήτης ('false prophet') in the entire Greek Bible — Hebrew has no separate word (simply navi, 'prophet'), and nine of the ten OT occurrences belong to LXX Jeremiah (alongside Zechariah 13:2). Notice LXX also reads 'committed lawless deeds' (ἄνομα, vs. MT 'covetousness') and 'wrought lies' (ψευδῆ) right before 'Peace, peace' in v. 14."
+        }
+      ]
     },
     {
       "verse": 14,
@@ -130,8 +146,8 @@
           "preview": "“Peace, peace: _And where is peace_?” → First leg of Jeremiah 6’s exact 3-part blueprint behind 1 Thessalonians 5:3 (“Peace and safety” → birth-pangs [v. 24] → sudden destruction [v. 26]).",
           "hebrew": "וַיְרַפְּאוּ אֶת־שֶׁבֶר עַמִּי עַל־נְקַלָּה לֵאמֹר שָׁלוֹם שָׁלוֹם וְאֵין שָׁלוֹם (“They have healed the wound of My people lightly, saying, ‘Peace, peace,’ when there is no peace”)",
           "lxx_greek": "καὶ ἰῶντο τὸ σύντριμμα τοῦ λαοῦ μου ἐξουθενοῦντες καὶ λέγοντες Εἰρήνη εἰρήνη· καὶ ποῦ ἐστιν εἰρήνη; (“And they healed the fracture of My people carelessly, saying, ‘Peace, peace’; and where is peace?”)",
-          "nt_key": "1 Thessalonians 5:3; Ezekiel 13:10; Jeremiah 8:11; Ezekiel 7:25",
-          "note": "Read Jeremiah 6:14, 24, and 26 together and watch 1 Thessalonians 5:3 come off the page verbatim: (1) False assurance of “Peace, peace” (v. 14); (2) “pangs as of a woman in travail” (v. 24); (3) “misery/destruction will come _suddenly_ upon you” (v. 26). Paul was reading the Prophets straight out of the Septuagint when he warned the Thessalonians against end-times false peace.",
+          "nt_key": "1 Thessalonians 5:3; 1 Thessalonians 5:20–21; 2 Thessalonians 2:6–11; Jeremiah 4:10–11; Jeremiah 8:15–16, 21; Ezekiel 13:10; Ezekiel 7:25",
+          "note": "Read Jeremiah 6:14, 24, and 26 together and watch 1 Thessalonians 5:3 come off the page step for step: (1) false assurance of “Peace, peace” (v. 14); (2) “pangs as of a woman in travail” (v. 24); (3) “misery will come *suddenly* upon you” (v. 26). Across all 1,093 chapters of the Greek Old Testament—even checking all five Greek words for *suddenly*—**only Jeremiah 4 and Jeremiah 6** bring *peace*, *birth-pangs*, and *suddenly* together.\n\nNotice also two quieter LXX links connecting the close of 1 Thessalonians 5 right back here: in v. 14 the false healers “make light of / despise” (`ἐξουθενοῦντες`, the same verb as Paul’s “despise not prophesyings” in 1 Thessalonians 5:20), and in vv. 27 and 30 God sets Jeremiah as a silver “assayer” (`δοκιμαστήν`, `ἀποδεδοκιμασμένον`, the same assaying root as Paul’s “prove all things” in 1 Thessalonians 5:21). Early church witness Irenaeus (*Adv. Haer.* 5.30.2, c. AD 180) already treated Jeremiah 4–8 as one scroll behind 1 Thessalonians 5:3, quoting LXX Jeremiah 8:16 right after Paul and noting that Jeremiah points out the invader’s “sudden coming”—a word that never appears in chapter 8 itself, only at Jeremiah 4:20 and Jeremiah 6:26.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "jer6_1thess5_matrix"
@@ -222,8 +238,8 @@
           "preview": "ὠδῖνες ὡς τικτούσης (“pangs as of a _woman in travail_”) → Second & third legs of 1 Thessalonians 5:3 (paired with v. 26’s “misery will come suddenly upon you”).",
           "hebrew": "צָרָה הֶחֱזִיקַתְנוּ חִיל כַּיּוֹלֵדָה ... v. 26: כִּי פִתְאֹם יָבֹא הַשֹּׁדֵד עָלֵינוּ (“anguish has taken hold of us, pain as of a woman in labor” ... v. 26: “for suddenly the destroyer will come upon us”)",
           "lxx_greek": "θλῖψις κατέσχεν ἡμᾶς, ὠδῖνες ὡς τικτούσης ... v. 26: ὅτι ἐξαίφνης ἥξει ταλαιπωρία ἐφ᾽ ὑμᾶς (“tribulation has laid hold of us, birth-pangs as of a woman giving birth” ... v. 26: “for suddenly misery shall come upon you”)",
-          "nt_key": "1 Thessalonians 5:3; Isaiah 26:17; Matthew 24:8; Jeremiah 4:31",
-          "note": "Watch the exact Greek vocabulary Paul lifts into 1 Thessalonians 5:3: ὠδῖνες (“birth-pangs,” v. 24) + ἐξαίφνης (“suddenly,” v. 26), right after the false-peace lullaby of v. 14—proving the Day of the Lord’s arrival follows the exact prophetic cadence laid down in Jeremiah 6.",
+          "nt_key": "1 Thessalonians 5:3; 2 Thessalonians 2:6–7; Isaiah 26:17; Matthew 24:8; Jeremiah 4:31; Jeremiah 8:21",
+          "note": "Watch the exact Greek vocabulary Paul lifts into 1 Thessalonians 5:3: ὠδῖνες (“birth-pangs,” v. 24) + ἐξαίφνης (“suddenly,” v. 26), right after the false-peace lullaby of v. 14—proving the Day of the Lord’s arrival follows the exact prophetic cadence laid down in Jeremiah 6. Notice too that LXX v. 24 reads `θλίψις κατέσχεν ἡμᾶς` (“anguish has laid hold of / held us,” using `κατέχω`, Paul’s verb in 1 Thessalonians 5:21 and 2 Thessalonians 2:6–7), and LXX Jeremiah 8:21 repeats the exact same `ὠδῖνες ὡς τικτούσης` line (absent from the Hebrew) to bind chapters 4–8 together.",
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "jer6_1thess5_matrix"
@@ -270,13 +286,14 @@
         {
           "phrase": "Call ye them reprobate silver, because the Lord has rejected them.",
           "type": "legal_covenant",
-          "preview": "ἀργύριον ἀποδεδοκιμασμένον (“reprobate / _rejected silver_”) → Crucible test fails when wickedness refuses to separate (vv. 29–30)—contrasted with Zechariah 13:9’s refined silver remnant & 2 Cor 13:5.",
+          "preview": "ἀργύριον ἀποδεδοκιμασμένον (“reprobate / _rejected silver_”) → Crucible test fails when wickedness refuses to separate (vv. 29–30)—contrasted with Zechariah 13:9’s refined silver remnant, 1 Thessalonians 5:21 (`δοκιμάζετε`), & 2 Cor 13:5.",
           "hebrew": "כֶּסֶף נִמְאָס קָרְאוּ לָהֶם כִּי־מָאַס יְהוָה בָּהֶם (“Rejected silver they are called, for YHWH has rejected them”)",
           "lxx_greek": "ἀργύριον ἀποδεδοκιμασμένον καλέσατε αὐτούς, ὅτι ἀπεδοκίμασεν αὐτοὺς κύριος (“Call them rejected/disapproved silver, because the Lord has rejected them”)",
-          "nt_key": "Zechariah 13:9; Malachi 3:3; 2 Corinthians 13:5–7; 1 Corinthians 3:13–15; Zechariah 3:2",
-          "note": "In ancient metallurgy, lead was added to silver ore in the furnace to draw out slag—yet here the bellows burn up and the lead melts away in vain (v. 29) because the dross clings inseparably to the ore. Notice the crucial covenant distinction: unrepentant chaff in Jerusalem is declared “reprobate/disapproved silver” (same Greek root as 2 Cor 13:5 ἀδόκιμος), _yet_ God never casts off Israel forever (Jer 31:35–37; Rom 11:1–2)—He refines the surviving third like pure silver in Zechariah 13:9 and plucks His own as a brand from the fire (Zech 3:2).",
+          "nt_key": "1 Thessalonians 5:21; Zechariah 13:9; Malachi 3:3; 2 Corinthians 13:5–7; 1 Corinthians 3:13–15; Zechariah 3:2",
+          "note": "In ancient metallurgy, lead was added to silver ore in the furnace to draw out slag—yet here the bellows burn up and the lead melts away in vain (v. 29) because the dross clings inseparably to the ore. Notice the assaying root `δοκιμ-` across v. 27 (`δοκιμαστήν`, “assayer”) and v. 30 (`ἀποδεδοκιμασμένον`, “rejected on assay”): the exact silver-testing root behind Paul’s “prove/assay all things” in **1 Thessalonians 5:21** (`δοκιμάζετε`) and **2 Corinthians 13:5** (`ἀδόκιμος`). Textual honesty note: in v. 29 the Hebrew reads “the wicked are not plucked away,” whereas Brenton’s Septuagint reads “their wickedness is not melted/consumed” (`οὐκ ἐτάκη`). And notice the covenant distinction: unrepentant chaff is declared rejected silver, _yet_ God never casts off Israel forever (Jeremiah 31:35–37; Romans 11:1–2)—He refines the surviving third like pure silver in Zechariah 13:9 and plucks His own as a brand from the fire (Zechariah 3:2).",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "jer6_1thess5_matrix"
         }
       ],
       "glosses": [
@@ -284,24 +301,27 @@
           "phrase": "reprobate silver",
           "greek": "ἀργύριον ἀποδεδοκιμασμένον",
           "tag": "Greek Nuance",
-          "tip": "Lit. 'silver that failed the assay/fire test' (root dokimazō — cf. 1 Cor 3:13; 2 Cor 13:5 'reprobates' vs. Zech 13:9 refined silver)."
+          "tip": "Lit. 'silver that failed the assay/fire test' (root dokimazō — cf. 1 Thess 5:21 'prove all things'; 1 Cor 3:13; 2 Cor 13:5 'reprobates' vs. Zech 13:9 refined silver)."
         }
       ]
     }
   ],
   "lxx_chapter": 6,
-  "lxx_structural_note": "MT 6 = LXX 6 (exact 30-verse alignment). Notice two notable LXX nuances: v. 5 reads “destroy her foundations” (θεμέλια αὐτῆς, vs. MT “palaces”); and v. 16 reads “ye shall find purification (ἁγνισμόν) for your souls” where MT reads “rest (מַרְגּוֹעַ) for your souls”—the exact Hebrew reading Jesus echoes in Matthew 11:29.",
+  "lxx_structural_note": "MT 6 = LXX 6 (exact 30-verse alignment). Notice key LXX nuances: v. 5 reads “destroy her foundations” (θεμέλια αὐτῆς, vs. MT “palaces”); v. 11 switches speaker from Jeremiah to YHWH (“I allowed My wrath to come to the full, yet I kept it in,” ἐπέσχον); v. 13 introduces the very first occurrence of ψευδοπροφήτης (“false prophet”) in the entire Greek Bible; and v. 16 reads “ye shall find purification (ἁγνισμόν) for your souls” where MT reads “rest (מַרְגּוֹעַ) for your souls”—the Hebrew reading Jesus echoes in Matthew 11:29.",
   "exhibits": [
     {
       "id": "jer6_1thess5_matrix",
       "type": "table",
-      "title": "Jeremiah 6 → 1 Thessalonians 5:3 & Matthew 11:29 Parallel Blueprint",
-      "subtitle": "How Jeremiah 6’s exact trumpet, false-peace, birth-pang, and sudden-misery chain powers Paul’s Day-of-the-Lord warning.",
+      "title": "Jeremiah 6 → 1 Thessalonians 5 & Matthew 11:29 Parallel Blueprint",
+      "subtitle": "How Jeremiah 6’s trumpet, restrained wrath, first “false prophet,” false-peace, birth-pang, sudden-misery, and silver-assay chain powers Paul’s Day-of-the-Lord warning.",
       "verses": [
         1,
+        11,
+        13,
         14,
         16,
-        24
+        24,
+        30
       ],
       "columns": [
         "Jeremiah 6 (LXX)",
@@ -310,24 +330,39 @@
       ],
       "rows": [
         [
-          "v. 1: Flee out of the midst + sound the trumpet",
+          "v. 1: Flee out of the midst + sound the trumpet (MT: gather/flee; LXX: strengthen)",
           "ἐκ μέσου ... σημάνατε σάλπιγγι",
           "Luke 21:21 (“depart out of the midst”); 1 Thess 4:16; 2 Thess 2:7"
         ],
         [
-          "v. 14: “Peace, peace: and where is peace?”",
-          "Εἰρήνη εἰρήνη· καὶ ποῦ ἐστιν εἰρήνη;",
-          "1 Thess 5:3a (“When they shall say, Peace and safety”)"
+          "v. 11: YHWH holds back His full wrath (LXX speaker shift)",
+          "καὶ τὸν θυμόν μου ἔπλησα, καὶ ἐπέσχον",
+          "Sister compound of Paul’s restraining verb κατέχω (2 Thess 2:6–7)"
         ],
         [
-          "v. 24: “Pangs as of a woman in travail”",
-          "ὠδῖνες ὡς τικτούσης",
-          "1 Thess 5:3c (“as travail upon a woman with child”)"
+          "v. 13: Lawless deeds + first “false prophet” in the Greek Bible + lies",
+          "συνετελέσαντο ἄνομα ... ψευδοπροφήτου ... ἐποίησαν ψευδῆ",
+          "9 of 10 OT uses of ψευδοπροφήτης are in LXX Jeremiah; pairs lawlessness & lies right before v. 14"
+        ],
+        [
+          "v. 14: Making light of the wound; “Peace, peace: and where is peace?”",
+          "ἐξουθενοῦντες ... Εἰρήνη εἰρήνη· καὶ ποῦ ἐστιν εἰρήνη;",
+          "1 Thess 5:3a (“Peace and safety”) & 1 Thess 5:20 (“despise not,” ἐξουθενεῖτε)"
+        ],
+        [
+          "v. 24: “Anguish has held us, pangs as of a woman in travail”",
+          "θλίψις κατέσχεν ἡμᾶς, ὠδῖνες ὡς τικτούσης",
+          "1 Thess 5:3c (“as travail upon a woman with child”); echoed in LXX Jer 8:21"
         ],
         [
           "v. 26: “Misery will come suddenly upon you”",
           "ἐξαίφνης ἥξει ταλαιπωρία ἐφ᾽ ὑμᾶς",
-          "1 Thess 5:3b (“then sudden destruction cometh upon them”)"
+          "1 Thess 5:3b (“sudden destruction”) — only Jer 4 & Jer 6 combine peace + birth-pangs + suddenly"
+        ],
+        [
+          "vv. 27, 30: Silver assayer & rejected silver",
+          "δοκιμαστήν ... ἀργύριον ἀποδεδοκιμασμένον",
+          "1 Thess 5:21 (“prove/assay all things,” δοκιμάζετε); 2 Cor 13:5"
         ],
         [
           "v. 16: “Ask for the old paths... rest/purification”",

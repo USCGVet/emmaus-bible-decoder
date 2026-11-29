@@ -5,9 +5,12 @@
   "st_category": "LXX APOCRYPHA",
   "translation": "LXX (Brenton 1851 · Public Domain)",
   "manifest_badge": "LXX 4",
-  "chapter_summary": "Wisdom of Solomon 4 (20 verses) traces personified Wisdom, divine Word, and revelation; covenant fidelity, Torah ordinances, and divine mercy; final courtroom judgment, Kingdom vindication, and the nations. Opening with “Better it is to have no…”, this Public Domain Second Temple witness provides intertestamental context and lexical echoes linked to Romans 1:19–32; Hebrews 1:3; Ephesians 6:13–17; Matthew 27:43.",
-  "lxx_structural_note": "Composed in Alexandrian Jewish Greek (~1st c. BC). One of the richest linguistic mirrors of the New Testament: Paul's Romans 1 idolatry indictment (Wis 13–14), Ephesians 6 armor of God (Wis 5:17–20), Hebrews 1:3 apaugasma ('radiance of glory', Wis 7:26), and Matthew 27:43 ('he trusted in God', Wis 2:18).",
-  "anchors": [],
+  "chapter_summary": "The Righteous Man Translated and Snatched Away Before Evil (vv. 10–15 → Genesis 5:24; Isaiah 57:1–2; 1 Thessalonians 4:17; 2 Thessalonians 2:7; Hebrews 11:5): Built directly on LXX Genesis 5:24 (Enoch) and LXX Isaiah 57:1–2, this pre-Christian Alexandrian witness shows how Greek-speaking Jews before Paul already read Isaiah’s removal of the righteous as a protective rescue—combining “pleased God” and “translated” (μετετέθη, v. 10 → Hebrews 11:5), “speedily taken away” (ἡρπάγη, v. 11 → 1 Thessalonians 4:17) lest “deceit beguile his soul” (δόλος ἀπατήσῃ, v. 11 → 2 Thessalonians 2:3, 10), and “out of the midst of wickedness” (ἐκ μέσου πονηρίας, v. 14 → 2 Thessalonians 2:7) while the onlookers “saw, and understood not” (v. 15 → Isaiah 57:1).",
+  "lxx_structural_note": "Composed in Alexandrian Jewish Greek (~1st c. BC). Wisdom 4:10–15 fuses LXX Genesis 5:24 (Enoch pleasing God and being translated, μετετέθη) directly with LXX Isaiah 57:1–2 (the righteous removed out of the midst before coming evil while nobody understands), supplying the pre-Christian bridge into 1 Thessalonians 4:17 (ἁρπάζω), 2 Thessalonians 2:3–10 (ἀπατ-, ἐκ μέσου), and Hebrews 11:5.",
+  "anchors": [
+    "nested_clocks",
+    "hebrews_9_trigger"
+  ],
   "verses": [
     {
       "verse": 1,
@@ -79,12 +82,38 @@
     {
       "verse": 10,
       "text": "He pleased God, and was beloved of him: so that living among sinners he was translated.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "He pleased God, and was beloved of him: so that living among sinners he was translated.",
+          "type": "second_temple",
+          "preview": "Enoch’s translation (`μετετέθη`, LXX Genesis 5:24) fused with Isaiah 57:1–2 → Shows how pre-Christian Greek Judaism paired Enoch’s “pleased God / translated” wording directly with Isaiah’s removal of the righteous before coming evil—the exact vocabulary later echoed in Hebrews 11:5.",
+          "hebrew": "LXX Gen 5:24: καὶ εὐηρέστησεν Ἐνὼχ τῷ θεῷ καὶ οὐχ ηὑρίσκετο, ὅτι μετέθηκεν αὐτὸν ὁ θεός (“And Enoch pleased God and was not found, because God translated him”)",
+          "lxx_greek": "Εὐάρεστος τῷ Θεῷ γενόμενος ἠγαπήθη, καὶ ζῶν μεταξὺ ἁμαρτωλῶν μετετέθη (“Having become well-pleasing to God he was loved, and living among sinners he was translated”)",
+          "nt_key": "Genesis 5:24; Hebrews 11:5; Isaiah 57:1–2; 1 Thessalonians 4:17; 2 Thessalonians 2:7",
+          "note": "Look at the two Septuagint words Wisdom 4:10 lifts straight from **LXX Genesis 5:24** without even needing to say Enoch’s name: **`εὐάρεστος`** (“well-pleasing to God”) and **`μετετέθη`** (“he was translated”). That is the exact two-word pair the writer of **Hebrews 11:5** uses immediately after quoting Isaiah 26:20 and Habakkuk 2:3–4 (Hebrews 10:37–39) to show what “the just shall live by faith” looks like in action before a coming global judgment.\n\nNotice also why Wisdom 4 places Enoch’s translation right here: vv. 7–15 are an extended Second Temple meditation on **Isaiah 57:1–2** (“the righteous is taken away out of the midst” before coming evil). Before the New Testament was even written, Greek-speaking Jewish readers already joined Genesis 5:24 and Isaiah 57:1–2 into a single protective-rescue motif.",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "wis4_enoch_isa57_bridge"
+        }
+      ]
     },
     {
       "verse": 11,
       "text": "Yea, speedily was he taken away, lest that wickedness should alter his understanding, or deceit beguile his soul.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Yea, speedily was he taken away, lest that wickedness should alter his understanding, or deceit beguile his soul.",
+          "type": "lxx_bridge",
+          "preview": "“Snatched away” (`ἡρπάγη` → 1 Thessalonians 4:17) lest “deceit beguile his soul” (`δόλος ἀπατήσῃ` → 2 Thessalonians 2:3, 10) → Right after Enoch’s `μετετέθη` (v. 10), Wisdom switches to Paul’s exact catching-up verb (`ἁρπάζω`) and states the protective reason: rescue before deception takes hold.",
+          "hebrew": "LXX Isa 57:1–2: ἀπὸ γὰρ προσώπου ἀδικίας ᾖρται ὁ δίκαιος ... ᾖρται ἐκ τοῦ μέσου (“For from before injustice the righteous man has been taken away ... he has been taken away out of the midst”)",
+          "lxx_greek": "Ἡρπάγη μὴ κακία ἀλλάξῃ σύνεσιν αὐτοῦ, ἢ δόλος ἀπατήσῃ ψυχὴν αὐτοῦ (“He was snatched away lest wickedness alter his understanding, or deceit beguile his soul”)",
+          "nt_key": "1 Thessalonians 4:17; 2 Thessalonians 2:3, 7, 10; Acts 23:10; Isaiah 57:1–2; Hebrews 11:5",
+          "note": "Watch every link click into place across vv. 10–15. In **v. 10**, the righteous one is *translated* (`μετετέθη`, Genesis 5:24 → Hebrews 11:5). In **v. 11**, the author immediately interprets that translation with **`ἡρπάγη`** (“he was snatched/caught away,” the exact verb Paul uses in **1 Thessalonians 4:17**, `ἁρπαγησόμεθα`) so that **`δόλος ἀπατήσῃ`** (“deceit” should not “beguile” his soul—matching Paul’s deceit root `ἀπατ-` in **2 Thessalonians 2:3, 10**).\n\nThen **v. 14** finishes the Isaiah 57:2 echo: the Lord hastened to take him **`ἐκ μέσου πονηρίας`** (“out of the midst of wickedness,” compare **2 Thessalonians 2:7** `ἐκ μέσου γένηται` and Luke’s rescue wording in **Acts 23:10**, `ἁρπάσαι … ἐκ μέσου`), while **v. 15** echoes Isaiah 57:1 (“the people saw, and understood not”). Wisdom of Solomon is not Scripture, yet as a 1st-century BC Alexandrian Jewish witness it proves that reading Isaiah 57:1–2 as a protective removal out of the midst of coming deceit was already standard Jewish thought before Paul ever wrote to Thessalonica.",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "wis4_enoch_isa57_bridge"
+        }
+      ]
     },
     {
       "verse": 12,
@@ -99,12 +128,28 @@
     {
       "verse": 14,
       "text": "for his soul pleased the Lord: therefore hasted he [to take him away] from among the wicked.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "from among the wicked",
+          "greek": "ἐκ μέσου πονηρίας",
+          "tag": "Isa 57:2 / 2 Thess 2:7",
+          "tip": "Literally 'out of the midst of wickedness' — expanding LXX Isaiah 57:2's standalone ἐκ τοῦ μέσου ('out of the midst') right alongside v. 11's ἡρπάγη ('snatched away', compare Acts 23:10 ἁρπάσαι … ἐκ μέσου and 2 Thessalonians 2:7 ἐκ μέσου γένηται)."
+        }
+      ]
     },
     {
       "verse": 15,
       "text": "This the people saw, and understood not, neither laid they up this in their minds, That his grace and mercy is with his saints, and that he hath respect unto his chosen.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "saw, and understood not",
+          "greek": "ἰδόντες καὶ μὴ νοήσαντες",
+          "tag": "Isa 57:1 Echo",
+          "tip": "Directly paraphrases LXX Isaiah 57:1 ('no one lays it to heart ... no one considers') — the surrounding world watches the righteous depart without grasping why God took them."
+        }
+      ]
     },
     {
       "verse": 16,
@@ -130,6 +175,52 @@
       "verse": 20,
       "text": "And when they cast up the account of their sins, they shall come with fear: and their own iniquities shall convince them to their face.",
       "highlights": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "wis4_enoch_isa57_bridge",
+      "type": "table",
+      "title": "Wisdom 4:10–15 — The Pre-Christian Bridge Linking Genesis 5:24, Isaiah 57:1–2 & Paul",
+      "subtitle": "How 1st-century BC Alexandrian Jewish Greek united Enoch’s translation with Isaiah 57’s removal of the righteous before Paul wrote to Thessalonica.",
+      "verses": [
+        10,
+        11,
+        14,
+        15
+      ],
+      "columns": [
+        "Wisdom 4 Phrase",
+        "OT Source (LXX)",
+        "New Testament Bridge"
+      ],
+      "rows": [
+        [
+          "v. 10 — “pleased God ... was translated” (`εὐάρεστος ... μετετέθη`)",
+          "LXX Genesis 5:24 (`εὐηρέστησεν ... μετέθηκεν`)",
+          "Hebrews 11:5 — Enoch “translated that he should not see death ... had pleased God”"
+        ],
+        [
+          "v. 11 — “speedily was he taken away” (`ἡρπάγη`)",
+          "Interprets LXX Isaiah 57:1–2 (`αἴρονται / ᾖρται`) as a rescue",
+          "1 Thessalonians 4:17 — “caught up (`ἁρπαγησόμεθα`) together with them in the clouds”"
+        ],
+        [
+          "v. 11 — “lest ... deceit beguile his soul” (`δόλος ἀπατήσῃ`)",
+          "Protective removal before injustice (`ἀδικίας`, Isaiah 57:1)",
+          "2 Thessalonians 2:3, 10 — “let no man deceive you” (`ἐξαπατήσῃ`), “deceivableness (`ἀπάτῃ`) of unrighteousness”"
+        ],
+        [
+          "v. 14 — “from among the wicked” (`ἐκ μέσου πονηρίας`)",
+          "LXX Isaiah 57:2 (`ᾖρται ἐκ τοῦ μέσου`)",
+          "2 Thessalonians 2:7 (`ἕως ἐκ μέσου γένηται`); Acts 23:10 (`ἁρπάσαι … ἐκ μέσου`)"
+        ],
+        [
+          "v. 15 — “saw, and understood not, neither laid they up this in their minds”",
+          "LXX Isaiah 57:1 (“no one lays it to heart ... no one considers”)",
+          "Blindness of those left behind when the righteous are removed before judgment (Luke 17:28–30)"
+        ]
+      ]
     }
   ]
 }

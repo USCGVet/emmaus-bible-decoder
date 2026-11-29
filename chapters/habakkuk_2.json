@@ -48,8 +48,8 @@
           "preview": "Quoted three times in the New Testament — Romans 1:17, Galatians 3:11 & Hebrews 10:38 → One single half-line of Habakkuk became the bedrock slogan of the apostolic Gospel and the Protestant Reformation. Notice the crisp three-way witness: MT reads “by _his_ faithfulness/faith” [בֶּאֱמוּנָתוֹ], LXX reads “by _my_ faith/faithfulness” [ἐκ πίστεώς μου], and Paul strips the pronoun to proclaim pure saving trust: “The righteous shall live _by faith_” [ἐκ πίστεως].",
           "hebrew": "הִנֵּה עֻפְּלָה לֹא־יָשְׁרָה נַפְשׁוֹ בּוֹ וְצַדִּיק בֶּאֱמוּנָתוֹ יִחְיֶה (“Behold, puffed up, his soul is not upright in him; but the righteous one by his faith/faithfulness shall live”)",
           "lxx_greek": "ἐὰν ὑποστείληται, οὐκ εὐδοκεῖ ἡ ψυχή μου ἐν αὐτῷ· ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται (“If he shrinks back, My soul takes no pleasure in him; but the righteous one shall live by My faithfulness/faith”)",
-          "nt_key": "Romans 1:17; Galatians 3:11; Hebrews 10:38; Genesis 15:6; Acts 13:39",
-          "note": "Look at how _all three NT_ citations of Habakkuk 2:4 illuminate one facet of the diamond: Romans 1:17 emphasizes _who_ is righteous (the one justified by faith), Galatians 3:11 emphasizes _how_ we live (by faith, _not_ by Law-works), and Hebrews 10:38 quotes the entire LXX verse (“if any man draw back, My soul shall have no pleasure in him; now the just shall live by faith”) to urge persevering trust until Messiah returns.",
+          "nt_key": "Romans 1:17; Galatians 3:11; Hebrews 10:38–39; Hebrews 11:4–7; 1 Thessalonians 5:9; 2 Thessalonians 2:14; Genesis 15:6; Acts 13:39",
+          "note": "Look at how _all three NT_ citations of Habakkuk 2:4 illuminate one facet of the diamond: Romans 1:17 emphasizes _who_ is righteous (the one justified by faith), Galatians 3:11 emphasizes _how_ we live (by faith, _not_ by Law-works), and Hebrews 10:38 quotes the entire LXX verse (“if any man draw back, My soul shall have no pleasure in him; now the just shall live by faith”) to urge persevering trust until Messiah returns—then flows straight across the modern chapter break through `περιποίησιν` (“saving of the soul,” Hebrews 10:39 ↔ 1 Thessalonians 5:9; 2 Thessalonians 2:14) into the pre-Flood faith triad of Abel, Enoch (translated so as not to see death, Hebrews 11:5), and Noah’s Ark (Hebrews 11:7).",
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "hab2_just_live_by_faith",
@@ -73,7 +73,15 @@
     {
       "verse": 5,
       "text": "But the arrogant man and the scorner, the boastful man, shall not finish anything; who has enlarged his desire as the grave, and like death he is never satisfied, and he will gather to himself all the nations, and will receive to himself all the peoples.",
-      "highlights": []
+      "highlights": [],
+      "glosses": [
+        {
+          "phrase": "the scorner, the boastful man, shall not finish anything; who has enlarged his desire as the grave, and like death he is never satisfied, and he will gather to himself all the nations,",
+          "greek": "καταφρονητής ... ἐπλάτυνε καθὼς ᾅδης τὴν ψυχὴν αὐτοῦ, καὶ οὗτος ὡς θάνατος οὐκ ἐμπιπλάμενος, καὶ ἐπισυνάξει ἐπʼ αὐτὸν πάντα τὰ ἔθνη",
+          "tag": "LXX ⇄ NT Foil",
+          "tip": "Three sharp Septuagint echoes right after v. 4: (1) LXX calls the conqueror καταφρονητής ('scorner/despiser', matching Habakkuk 1:5 and Acts 13:41 where MT speaks of 'wine'); (2) he enlarges his soul like Hades (ᾅδης) and Death (θάνατος), foreshadowing Revelation 6:8’s Pale Horse pair; and (3) he 'gathers to himself' (ἐπισυνάξει) all nations—a dark counterfeit of Christ’s ἐπισυναγωγή ('gathering together unto Him', 2 Thessalonians 2:1; Hebrews 10:25)."
+        }
+      ]
     },
     {
       "verse": 6,
@@ -204,6 +212,7 @@
       "verses": [
         3,
         4,
+        5,
         8,
         14
       ],
@@ -221,7 +230,12 @@
         [
           "v. 4 (Living by faith)",
           "LXX “if he draw back... live by My faith”",
-          "Romans 1:17; Galatians 3:11; Hebrews 10:38"
+          "Romans 1:17; Galatians 3:11; Hebrews 10:38 → flows straight into Abel, Enoch, & Noah (Hebrews 11:4–7)"
+        ],
+        [
+          "v. 5 (Counterfeit gatherer)",
+          "LXX `καταφρονητής` (“scorner/despiser”) + Hades & Death + `ἐπισυνάξει` (“gather to himself”)",
+          "Matches Habakkuk 1:5 / Acts 13:41; Revelation 6:8; foil to Christ’s `ἐπισυναγωγή` (2 Thess 2:1; Heb 10:25)"
         ],
         [
           "vv. 6–11, 15–17 (Woes)",
