@@ -112,6 +112,11 @@ MANUAL_KJV = {
     ('1_kings', 7, 12): (7, 49), ('1_kings', 7, 15): (7, 3), ('1_kings', 7, 16): (7, 4),
     # Proverbs 30:1-14 sits after 24:22 in the LXX (Brenton 24:22f-t, carried inside codex Prov 24:22)
     **{('proverbs', 30, v): (24, 22) for v in range(1, 15)},
+    # Merged / relocated verses that live in Brenton LXX (not omitted)
+    ('esther', 1, 1): (1, 1),        # KJV 1:1 sits at the end of codex Esther 1:1 after Addition A
+    ('job', 41, 1): (40, 25),        # KJV Job 41:1-2 ("draw out Leviathan with a hook") = Brenton 40:25
+    ('proverbs', 16, 4): (16, 9),    # KJV Prov 16:4 ("wicked for the day of evil") = Brenton 16:9
+    ('isaiah', 64, 1): (63, 19),     # KJV Isa 64:1 ("Oh that thou wouldest rend the heavens") = end of Brenton 63:19
 }
 
 

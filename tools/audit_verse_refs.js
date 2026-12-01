@@ -44,7 +44,7 @@ function* strings(obj, p = '') {
   else if (obj && typeof obj === 'object') for (const [k, v] of Object.entries(obj)) yield* strings(v, `${p}.${k}`);
 }
 
-const ANCHOR_RE = /<a href="#([^"]+)" class="([^"]+)" data-ref-chapter="([^"]+)" data-ref-start="(\d+)" data-ref-end="(\d+)" data-ref-label="([^"]*)"(?: data-ref-note="([^"]*)")?>([^<]*)<\/a>/g;
+const ANCHOR_RE = /<a href="#([^"]+)" class="([^"]+)" data-ref-chapter="([^"]+)" data-ref-start="(\d+)" data-ref-end="(\d+)" data-ref-label="([^"]*)"(?: data-ref-note="([^"]*)")?(?: data-ref-extra="([^"]*)")?>([^<]*)<\/a>/g;
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'chapters', 'manifest.json'), 'utf8')).chapters;
 const otSlugs = new Set(manifest.filter((m) => m.testament === 'OT').map((m) => m.book.toLowerCase().replace(/\s+/g, '_')));
 const chapterIds = new Set(manifest.map((m) => m.id));
@@ -65,7 +65,7 @@ for (const file of files) {
     let m;
     ANCHOR_RE.lastIndex = 0;
     while ((m = ANCHOR_RE.exec(html))) {
-      const [, , , chapterId, start, end, label, note, text] = m;
+      const [, , , chapterId, start, end, label, note, , text] = m;
       const slug = chapterId.replace(/_\d+$/, '');
       rows.push({
         file,

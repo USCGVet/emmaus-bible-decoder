@@ -455,8 +455,8 @@
   // Book tables, reference parsing/linking and the notes’ markdown renderer live in references.js
   const {
     BOOK_ALIASES, PATRIARCH_CHAPTER_MAP, CANON_66, SECOND_TEMPLE_23, ALL_BOOKS, BOOK_META_BY_NAME,
-    SINGLE_CHAPTER_BOOK_SET, escapeHtml, formatInlineMarkdown, linkifyVerseRefsInHtml, parseVerseReference,
-    englishVerseNumber, chapterUsesLxxVerseNumbers, mapToCodexVerse, resolveInlineVerseMatch
+    SINGLE_CHAPTER_BOOK_SET, getDivergenceNote, escapeHtml, formatInlineMarkdown, linkifyVerseRefsInHtml,
+    parseVerseReference, englishVerseNumber, chapterUsesLxxVerseNumbers, mapToCodexVerse, resolveInlineVerseMatch
   } = window.EmmausRefs;
 
   // A blank line inside a note starts a new paragraph (a block-level gap, so it works inside <p> and <div> alike)
@@ -1048,12 +1048,18 @@
   }
 
   function renderRefChips(refList = []) {
+    let lastBook = '';
     return refList
       .map((ref) => {
-        const parsed = parseVerseReference(ref);
+        const isBareChVerse = /^\d{1,3}:\d{1,3}/.test(ref);
+        const parsed = parseVerseReference(ref, isBareChVerse && lastBook ? { defaultBook: lastBook } : {});
         if (!parsed) {
           return `<span class="nt-chip" style="cursor:default;">${escapeHtml(ref)}</span>`;
         }
+        if (!isBareChVerse && parsed.canonicalBook) {
+          lastBook = parsed.canonicalBook;
+        }
+        const jumpRef = isBareChVerse && lastBook ? `${lastBook} ${ref}` : ref;
         const inCodex = hasChapterInCodex(parsed.chapterId);
         const isActivePeek = !inCodex && state.activePeekRef === parsed.raw;
         const cls = [
@@ -1065,7 +1071,7 @@
           .join(' ');
         const arrow = inCodex ? '↗' : isActivePeek ? '▾' : '▸';
         const tip = inCodex ? `Jump to ${parsed.label} in Decoder` : `Peek ${parsed.label}`;
-        return `<button class="${cls}" data-ref-jump="${escapeHtml(ref)}" title="${escapeHtml(tip)}"><span>${escapeHtml(ref)}</span><span class="chip-arrow" aria-hidden="true">${arrow}</span></button>`;
+        return `<button class="${cls}" data-ref-jump="${escapeHtml(jumpRef)}" title="${escapeHtml(tip)}"><span>${escapeHtml(ref)}</span><span class="chip-arrow" aria-hidden="true">${arrow}</span></button>`;
       })
       .join('');
   }
@@ -4226,7 +4232,7 @@
     for (const v of verses) {
       if (!v.text) continue;
       const r = M.findCluster(v.text, quotes.map((q) => q.text));
-      if (r && (!best || r.score > best.score)) best = { ...r, verse: v.verse };
+      if (r && (!best || r.score > best.score)) best = { ...r, verse: v.verse, key: v.key, chapterId: v.chapterId };
     }
     return best;
   }
@@ -4273,40 +4279,88 @@
     if (typeof CSS !== 'undefined' && CSS.highlights) CSS.highlights.delete('emmaus-cluster');
   }
 
-  function renderVerseRefPopoverBody(data, startVerse, endVerse, matches = {}) {
-    if (!data || !Array.isArray(data.verses)) {
-      return '<p class="vref-pop-line" style="color:#aba496;">Verse preview unavailable offline — click to open chapter.</p>';
-    }
-    const maxRange = Math.min(endVerse, startVerse + 7);
-    const matched = data.verses.filter((v) => v.verse >= startVerse && v.verse <= maxRange);
-    if (!matched.length) {
-      const fallback = data.verses.find((v) => v.verse >= startVerse) || data.verses[0];
-      if (!fallback) {
-        return '<p class="vref-pop-line" style="color:#aba496;">Click to open chapter.</p>';
-      }
-      return `<p class="vref-pop-line"><span class="vref-pop-vnum">${fallback.verse}</span>${renderLetteredMarkers(escapeHtml(fallback.text))}</p>`;
-    }
-    const { english, greek, greekText } = matches;
-    const lines = matched
-      .map((v) => {
-        let html = `<p class="vref-pop-line"><span class="vref-pop-vnum">${v.verse}</span>${markedVerseHtml(
-          v.text,
-          english && english.verse === v.verse ? english : null
-        )}</p>`;
-        if (greek && greek.verse === v.verse && greekText) {
-          html += `<p class="vref-pop-greek" lang="grc">${markedVerseHtml(greekText, greek)}</p>`;
-        }
-        return html;
+  function parseExtraRefRanges(str = '') {
+    if (!str) return [];
+    return String(str)
+      .split(',')
+      .map((item) => {
+        const m = item.trim().match(/^([a-z0-9_]+):(\d+)-(\d+)$/);
+        if (!m) return null;
+        return { chapterId: m[1], startVerse: parseInt(m[2], 10) || 1, endVerse: parseInt(m[3], 10) || 1 };
       })
-      .join('');
-    const remaining = Math.max(0, endVerse - maxRange);
-    const moreHtml = remaining
-      ? `<p class="vref-pop-more">+${remaining} more verse${remaining > 1 ? 's' : ''} in range — click to open full chapter</p>`
-      : '';
-    return lines + moreHtml;
+      .filter(Boolean);
   }
 
-  async function showVerseRefPopover(anchorEl, { chapterId, startVerse = 1, endVerse = 1, label = '', note = '' }) {
+  function renderVerseRefPopoverSegments(segments, matches = {}) {
+    if (!segments || !segments.length) {
+      return '<p class="vref-pop-line" style="color:#aba496;">Verse preview unavailable offline — click to open chapter.</p>';
+    }
+    const { english, greek, greekText } = matches;
+    const MAX_SHOWN = 8;
+    const htmlParts = [];
+    let shownCount = 0;
+    let remainingTotal = 0;
+    let lastChId = null;
+    let lastVNum = null;
+
+    for (const seg of segments) {
+      const { chapterId, data, startVerse, endVerse } = seg;
+      if (!data || !Array.isArray(data.verses)) {
+        if (shownCount === 0) {
+          return '<p class="vref-pop-line" style="color:#aba496;">Verse preview unavailable offline — click to open chapter.</p>';
+        }
+        continue;
+      }
+      const inRange = data.verses.filter((v) => v.verse >= startVerse && v.verse <= endVerse);
+      const list = inRange.length
+        ? inRange
+        : [data.verses.find((v) => v.verse >= startVerse) || data.verses[0]].filter(Boolean);
+      if (!list.length) continue;
+
+      const slots = Math.max(0, MAX_SHOWN - shownCount);
+      const take = list.slice(0, slots);
+      remainingTotal += Math.max(0, list.length - take.length);
+      if (!take.length) continue;
+
+      if (lastChId && lastChId !== chapterId) {
+        const chEntry = getManifestById(chapterId);
+        const chHeading = chEntry ? chEntry.label : chapterId.replace(/_/g, ' ');
+        htmlParts.push(`<p class="vref-pop-more" style="margin:6px 0 3px;opacity:0.85;">— ${escapeHtml(chHeading)} —</p>`);
+      } else if (lastChId === chapterId && lastVNum != null && take[0].verse > lastVNum + 1) {
+        htmlParts.push('<p class="vref-pop-more" style="margin:2px 0;opacity:0.65;">···</p>');
+      }
+
+      for (const v of take) {
+        const key = `${chapterId}:${v.verse}`;
+        let lineHtml = `<p class="vref-pop-line"><span class="vref-pop-vnum">${v.verse}</span>${markedVerseHtml(
+          v.text,
+          english && english.key === key ? english : null
+        )}</p>`;
+        if (greek && greek.key === key && greekText) {
+          lineHtml += `<p class="vref-pop-greek" lang="grc">${markedVerseHtml(greekText, greek)}</p>`;
+        }
+        htmlParts.push(lineHtml);
+        shownCount++;
+        lastChId = chapterId;
+        lastVNum = v.verse;
+      }
+    }
+
+    if (!htmlParts.length) {
+      return '<p class="vref-pop-line" style="color:#aba496;">Click to open chapter.</p>';
+    }
+    if (remainingTotal > 0) {
+      htmlParts.push(
+        `<p class="vref-pop-more">+${remainingTotal} more verse${remainingTotal > 1 ? 's' : ''} in range — click to open full chapter</p>`
+      );
+    }
+    return htmlParts.join('');
+  }
+
+  async function showVerseRefPopover(
+    anchorEl,
+    { chapterId, startVerse = 1, endVerse = 1, label = '', note = '', extraRanges = [] }
+  ) {
     if (!dom.vrefPopover || !chapterId) return;
     if (state.vrefHideTimer) {
       clearTimeout(state.vrefHideTimer);
@@ -4324,7 +4378,10 @@
 
     const vStart = Math.max(1, Number(startVerse) || 1);
     const vEnd = Math.max(vStart, Number(endVerse) || vStart);
-    const refKey = `${chapterId}:${vStart}-${vEnd}`;
+    const allRanges = [{ chapterId, startVerse: vStart, endVerse: vEnd }].concat(
+      Array.isArray(extraRanges) ? extraRanges : []
+    );
+    const refKey = allRanges.map((r) => `${r.chapterId}:${r.startVerse}-${r.endVerse}`).join(',');
     const alreadySame = state.activeVerseRefKey === refKey && dom.vrefPopover.classList.contains('visible');
     // mouseover repeats while the pointer moves inside the same link — nothing to redo
     if (alreadySame && state.activeVerseRefAnchor === anchorEl) return;
@@ -4352,26 +4409,72 @@
       dom.vrefPopGoBtn.textContent = `Open ${displayLabel} →`;
     }
 
-    const noteHtml = note ? `<p class="vref-pop-more">${escapeHtml(note)}</p>` : '';
+    let resolvedNote = note || '';
+    if (!resolvedNote) {
+      for (const r of allRanges) {
+        const divNote = getDivergenceNote(r.chapterId, r.startVerse, r.endVerse);
+        if (divNote) {
+          resolvedNote = divNote;
+          break;
+        }
+      }
+    }
+    const noteHtml = resolvedNote ? `<p class="vref-pop-more">${escapeHtml(resolvedNote)}</p>` : '';
     // Quoted wording around the link (inline links only; ref chips carry no quotations)
     const cluster = anchorEl.classList.contains('inline-verse-ref') ? collectNearbyQuotes(anchorEl) : null;
     const enQuotes = cluster ? cluster.quotes.filter((q) => !q.greek) : [];
     const grQuotes = cluster ? cluster.quotes.filter((q) => q.greek) : [];
     const isCurrent = () => state.activeVerseRefKey === refKey && state.activeVerseRefAnchor === anchorEl;
-    const paint = (data, greekVerses = null) => {
-      if (!data || !Array.isArray(data.verses)) {
-        dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverBody(data, vStart, vEnd);
+
+    const paint = (dataByCh, greekByCh = null) => {
+      const primaryData = dataByCh[chapterId];
+      if (!primaryData || !Array.isArray(primaryData.verses)) {
+        dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverSegments([]);
         return;
       }
-      const shown = data.verses.filter((v) => v.verse >= vStart && v.verse <= Math.min(vEnd, vStart + 7));
-      const english = bestClusterInVerses(shown, enQuotes);
+      const segments = allRanges.map((r) => ({
+        chapterId: r.chapterId,
+        data: dataByCh[r.chapterId],
+        startVerse: r.startVerse,
+        endVerse: r.endVerse
+      }));
+      const flatShown = [];
+      for (const seg of segments) {
+        if (!seg.data || !Array.isArray(seg.data.verses)) continue;
+        const rows = seg.data.verses.filter((v) => v.verse >= seg.startVerse && v.verse <= seg.endVerse);
+        for (const v of rows) {
+          if (flatShown.length >= 8) break;
+          flatShown.push({ key: `${seg.chapterId}:${v.verse}`, chapterId: seg.chapterId, verse: v.verse, text: v.text });
+        }
+      }
+      let english = null;
+      if (enQuotes.length && flatShown.length) {
+        const hit = bestClusterInVerses(flatShown, enQuotes);
+        if (hit) {
+          const matchedRow = flatShown.find((r) => r.verse === hit.verse && (!hit.chapterId || r.chapterId === hit.chapterId));
+          english = { ...hit, key: matchedRow ? matchedRow.key : `${chapterId}:${hit.verse}` };
+        }
+      }
       let greek = null;
       let greekText = '';
-      if (greekVerses && grQuotes.length) {
-        greek = bestClusterInVerses(shown.map((v) => ({ verse: v.verse, text: greekVerses[v.verse] || '' })), grQuotes);
-        if (greek) greekText = greekVerses[greek.verse];
+      if (greekByCh && grQuotes.length && flatShown.length) {
+        const grShown = flatShown.map((r) => ({
+          key: r.key,
+          chapterId: r.chapterId,
+          verse: r.verse,
+          text: (greekByCh[r.chapterId] && greekByCh[r.chapterId][r.verse]) || ''
+        }));
+        const hit = bestClusterInVerses(grShown, grQuotes);
+        if (hit) {
+          const matchedRow = grShown.find((r) => r.verse === hit.verse && r.text);
+          if (matchedRow) {
+            greek = { ...hit, key: matchedRow.key };
+            greekText = matchedRow.text;
+          }
+        }
       }
-      dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverBody(data, vStart, vEnd, { english, greek, greekText });
+      dom.vrefPopScroll.innerHTML =
+        noteHtml + renderVerseRefPopoverSegments(segments, { english, greek, greekText });
       const matchedQuotes = [];
       if (english) matchedQuotes.push(enQuotes[english.quoteIndex]);
       if (greek) matchedQuotes.push(grQuotes[greek.quoteIndex]);
@@ -4379,9 +4482,15 @@
     };
 
     clearParentClusterHighlight();
-    let data = state.cache[chapterId];
-    if (data) {
-      paint(data);
+    const uniqueChIds = Array.from(new Set(allRanges.map((r) => r.chapterId)));
+    const dataByCh = {};
+    const missingChIds = [];
+    for (const cid of uniqueChIds) {
+      if (state.cache[cid]) dataByCh[cid] = state.cache[cid];
+      else missingChIds.push(cid);
+    }
+    if (!missingChIds.length) {
+      paint(dataByCh);
     } else {
       dom.vrefPopScroll.innerHTML = noteHtml + '<p class="vref-pop-line" style="color:#aba496;">Loading verse…</p>';
     }
@@ -4391,17 +4500,29 @@
     dom.vrefPopover.setAttribute('aria-hidden', 'false');
     if (!alreadySame) positionVerseRefPopover(anchorEl);
 
-    if (!data) {
-      data = await fetchChapterDataForPreview(chapterId);
+    if (missingChIds.length) {
+      const loaded = await Promise.all(missingChIds.map((cid) => fetchChapterDataForPreview(cid)));
       if (!isCurrent()) return;
-      paint(data);
+      missingChIds.forEach((cid, idx) => {
+        dataByCh[cid] = loaded[idx];
+      });
+      paint(dataByCh);
       positionVerseRefPopover(anchorEl);
     }
     // Greek quote next to the link: add the verse’s Greek line with the quoted words highlighted
-    if (grQuotes.length && data && window.EmmausWordingMatch) {
-      const greekVerses = await fetchGreekChapter(chapterId);
-      if (!greekVerses || !isCurrent()) return;
-      paint(data, greekVerses);
+    if (grQuotes.length && dataByCh[chapterId] && window.EmmausWordingMatch) {
+      const grLoaded = await Promise.all(uniqueChIds.map((cid) => fetchGreekChapter(cid)));
+      if (!isCurrent()) return;
+      const greekByCh = {};
+      let anyGr = false;
+      uniqueChIds.forEach((cid, idx) => {
+        if (grLoaded[idx]) {
+          greekByCh[cid] = grLoaded[idx];
+          anyGr = true;
+        }
+      });
+      if (!anyGr) return;
+      paint(dataByCh, greekByCh);
       positionVerseRefPopover(anchorEl);
     }
   }
@@ -4842,7 +4963,8 @@
           startVerse: parseInt(inlineRef.dataset.refStart, 10) || 1,
           endVerse: parseInt(inlineRef.dataset.refEnd, 10) || 1,
           label: inlineRef.dataset.refLabel || inlineRef.textContent.trim(),
-          note: inlineRef.dataset.refNote || ''
+          note: inlineRef.dataset.refNote || '',
+          extraRanges: parseExtraRefRanges(inlineRef.dataset.refExtra || '')
         });
         return;
       }
@@ -4854,7 +4976,9 @@
             chapterId: parsed.chapterId,
             startVerse: parsed.codexVerse,
             endVerse: parsed.codexEndVerse || parsed.codexVerse,
-            label: parsed.label
+            label: parsed.label,
+            note: parsed.note || '',
+            extraRanges: parsed.extraRanges || []
           });
         }
       }
