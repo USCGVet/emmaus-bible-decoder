@@ -42,6 +42,14 @@
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "gen9_noahic_covenant_table"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "flesh with blood of life ye shall not eat",
+          "greek": "κρέας ἐν αἵματι ψυχῆς οὐ φάγεσθε",
+          "tag": "Noahic Blood Law",
+          "tip": "Basis of the Jerusalem Council’s Gentile decree in **Acts 15:20, 29** (“abstain from blood”), grounding the sanctity of life before Sinai."
+        }
       ]
     },
     {
@@ -64,6 +72,14 @@
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "gen9_noahic_covenant_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "in the image of God I made man",
+          "greek": "ἐν εἰκόνι Θεοῦ ἐποίησα τὸν ἄνθρωπον",
+          "tag": "Imago Dei",
+          "tip": "Restates Genesis 1:27 after the Flood — every human life bears God’s image (`εἰκών`), echoed in **James 3:9**."
         }
       ]
     },
@@ -112,6 +128,14 @@
           "confidence": "locked",
           "anchor": "job_ezekiel_shadows",
           "exhibit_id": "gen9_noahic_covenant_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "I set my bow in the cloud",
+          "greek": "Τὸ τόξον μου τίθημι ἐν τῇ νεφέλῃ",
+          "tag": "Throne Rainbow",
+          "tip": "Hebrew `קֶשֶׁת` (*war-bow* hung upward in peace); reappears as the emerald rainbow encircling God’s throne in **Ezekiel 1:28** & **Revelation 4:3**."
         }
       ]
     },

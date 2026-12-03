@@ -58,7 +58,20 @@
     {
       "verse": 6,
       "text": "Who gave himself a ransom for all, to be testified in due time.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Who gave himself a ransom for all, to be testified in due time.",
+          "type": "lxx_bridge",
+          "preview": "Unique NT substitution word `ἀντίλυτρον` (“counter-ransom / substitutionary price”) echoing Jesus’s `λύτρον ἀντὶ πολλῶν` (Mark 10:45 ← Isaiah 53:10–12) → Seals v. 5’s One Mediator between God and humanity with the exact blood-price paid on Calvary.",
+          "hebrew": "אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ [Isa 53:10; cf. Ps 49:7–8] (“When His soul makes a guilt-offering”)",
+          "lxx_greek": "ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων [cf. Mark 10:45 λύτρον ἀντὶ πολλῶν] (“Who gave Himself as a substitutionary ransom on behalf of all”)",
+          "nt_key": "Isaiah 53:10–12; Psalm 49:7–8; Mark 10:45; Matthew 20:28; Titus 2:14",
+          "note": "Paul fuses Jesus’s own words from **Mark 10:45** (`λύτρον ἀντί` — *ransom in place of*) into one emphatic compound **`ἀντίλυτρον`** (used nowhere else in the NT), pairing it with `ὑπὲρ πάντων` (*on behalf of all*) to prove the Cross is sufficient for every nation and ruler (vv. 1–4).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "1tim2_ransom"
+        }
+      ]
     },
     {
       "verse": 7,

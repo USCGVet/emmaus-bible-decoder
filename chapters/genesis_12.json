@@ -25,6 +25,14 @@
           "confidence": "locked",
           "anchor": "politeia_commonwealth"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "Go forth out of thy land",
+          "greek": "ἔξελθε ἐκ τῆς γῆς σου",
+          "tag": "Hebrew Lekh-Lekha",
+          "tip": "Hebrew `לֶךְ־לְךָ` (*“go for yourself”*), quoted verbatim in Stephen’s speech (**Acts 7:3**) and unpacked as pilgrim faith in **Hebrews 11:8**."
+        }
       ]
     },
     {
@@ -59,6 +67,14 @@
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "gen12_mini_exodus_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "in thee shall all the tribes of the earth be blessed",
+          "greek": "ἐνευλογηθήσονται ἐν σοὶ πᾶσαι αἱ φυλαὶ τῆς γῆς",
+          "tag": "Gospel Preached Beforehand",
+          "tip": "Paul calls this exact LXX sentence “the Gospel preached beforehand to Abraham” (**Galatians 3:8**; cf. **Acts 3:25**)."
         }
       ]
     },

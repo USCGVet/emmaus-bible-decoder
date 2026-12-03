@@ -37,7 +37,8 @@
           "nt_key": "John 12:27; Matthew 27:45; Luke 23:44",
           "note": "Job deliberately reverses God’s first creative decree (‘Let there be light’ → ‘Let there be darkness’), wishing his birth into mortal flesh had never occurred. Contrast Christ in John 12:27 (‘What shall I say? Father, save me from this hour? But for this purpose I came to this hour!’): the sinless Son never curses His Incarnation, yet steps willingly into the noon darkness (σκότος) Job invokes.",
           "confidence": "strong_echo",
-          "anchor": "job_ezekiel_shadows"
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "job3_lament_leviathan"
         }
       ]
     },
@@ -70,7 +71,8 @@
           "nt_key": "Matthew 12:40 (τοῦ κήτους); Revelation 12:9; Job 38:16",
           "note": "Where MT refers to those who rouse Leviathan, the Septuagint introduces a striking singular figure: ‘he who is about to subdue the great sea-monster (κῆτος).’ That exact Greek word κῆτος is used for Jonah’s sea-monster—which Jesus invokes in Matthew 12:40 as the sign of His three days in the heart of the earth conquering death and the Dragon.",
           "confidence": "locked",
-          "anchor": "job_ezekiel_shadows"
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "job3_lament_leviathan"
         }
       ],
       "glosses": [
@@ -100,7 +102,8 @@
           "nt_key": "Job 38:8; Job 38:17; Hebrews 10:5",
           "note": "Job’s bitter lament about his unshut womb-doors sets up the exact courtroom boomerang of Job 38:8–17, where Yahweh asks who controls the doors (דְּלָתַיִם / πύλαι) of the sea-womb and the gates of Death/Hades. Unlike Job, the eternal Son enters the Virgin’s womb willingly (‘a body you have prepared for me,’ Heb 10:5).",
           "confidence": "strong_echo",
-          "anchor": "job_ezekiel_shadows"
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "job3_lament_leviathan"
         }
       ]
     },
@@ -168,7 +171,8 @@
           "note": "Job’s image of bitter souls craving death while death refuses to arrive is lifted directly into Revelation 9:6 (‘people will seek death and will not find it; they will long to die, and death will flee from them’) during the 5-month Abyss judgment—underscoring that only Christ holds the keys of Death and Hades (Rev 1:18).",
           "confidence": "locked",
           "clock": "wrath_1",
-          "anchor": "job_ezekiel_shadows"
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "job3_lament_leviathan"
         }
       ]
     },
@@ -190,7 +194,8 @@
           "nt_key": "Matthew 26:38; Hebrews 5:7; Genesis 7:16",
           "note": "Job unwittingly uses the exact Hebrew verb (sakhakh) Satan used in the heavenly courtroom (Job 1:10): the protective ‘hedge’ now feels like a locked cell (LXX συνέκλεισεν). This previews Gethsemane’s crushing enclosure (‘My soul is exceedingly sorrowful, even to death,’ Matt 26:38), where the Son feels hedged into the cup of wrath.",
           "confidence": "strong_echo",
-          "anchor": "job_ezekiel_shadows"
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "job3_lament_leviathan"
         }
       ]
     },
@@ -207,7 +212,8 @@
           "nt_key": "Hebrews 5:7; Luke 22:44; Matthew 26:39",
           "note": "Notice the LXX rendering of v. 24: ‘I weep, gripped by fear (φόβῳ).’ It stands as a forensic mirror to Hebrews 5:7—where Jesus, ‘in the days of his flesh, offered up prayers and petitions with strong crying and tears to him who was able to save him from death, and was heard for his godly reverence’—transforming Job’s mortal panic into obedient victory.",
           "confidence": "strong_echo",
-          "anchor": "job_ezekiel_shadows"
+          "anchor": "job_ezekiel_shadows",
+          "exhibit_id": "job3_lament_leviathan"
         }
       ]
     },
@@ -223,5 +229,48 @@
     }
   ],
   "lxx_chapter": 3,
-  "lxx_structural_note": "LXX Job 3 makes a striking messianic turn in v. 8: where MT speaks of plural cursers who ‘rouse Leviathan,’ the Septuagint reads a singular champion—‘he who is about to subdue (χειρώσασθαι) the great sea-monster (τὸ μέγα κῆτος),’ linking directly to Jonah’s κῆτος (Matt 12:40) and Christ crushing the Dragon."
+  "lxx_structural_note": "LXX Job 3 makes a striking messianic turn in v. 8: where MT speaks of plural cursers who ‘rouse Leviathan,’ the Septuagint reads a singular champion—‘he who is about to subdue (χειρώσασθαι) the great sea-monster (τὸ μέγα κῆτος),’ linking directly to Jonah’s κῆτος (Matt 12:40) and Christ crushing the Dragon.",
+  "exhibits": [
+    {
+      "id": "job3_lament_leviathan",
+      "type": "table",
+      "title": "Job 3 — Darkness, Leviathan, and the Hedge of God’s Providence",
+      "subtitle": "Job’s raw lament introduces cosmic chaos imagery (Leviathan / darkness) that later Scripture turns into Christ’s triumph over death.",
+      "verses": [
+        4,
+        8,
+        10,
+        21,
+        23,
+        24
+      ],
+      "columns": [
+        "Job 3 Motif",
+        "LXX / Hebrew Witness",
+        "Canonical Echo & Resolution"
+      ],
+      "rows": [
+        [
+          "“Let that night be darkness” (v. 4)",
+          "Un-creation reversal of Genesis 1:3–5",
+          "Answered by John 1:5 — Light shining in darkness that cannot overcome it"
+        ],
+        [
+          "“Attack the great whale” (v. 8)",
+          "LXX τὸ μέγα κῆτος (MT Leviathan, לִוְיָתָן)",
+          "Same chaos-dragon vocabulary as Isa 27:1, Jonah 2:1 & Rev 12:9"
+        ],
+        [
+          "“Hedged him in” (v. 23)",
+          "Satan’s protective hedge (Job 1:10) felt as a prison",
+          "Reveals how divine boundaries guard even when unseen (2 Cor 12:9)"
+        ],
+        [
+          "“Desire death, obtain it not” (v. 21)",
+          "Exact anguish wording lifted into Revelation 9:6",
+          "Eschatological judgment contrasts with the hope of Job 19:25–27"
+        ]
+      ]
+    }
+  ]
 }

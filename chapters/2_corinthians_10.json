@@ -44,7 +44,20 @@
     {
       "verse": 5,
       "text": "Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ;",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "bringing into captivity every thought to the obedience of Christ;",
+          "type": "typology_clock",
+          "preview": "Siege-warfare verbs (`καθαιροῦντες`, `αἰχμαλωτίζοντες`) tearing down rebellious fortresses of the mind → Echoing Isaiah 2:11–17 & Proverbs 21:22, Paul reframes spiritual warfare not as carnal violence (v. 3) but as truth demolishing arrogant strongholds.",
+          "hebrew": "עִיר גִּבֹּרִים עָלָה חָכָם וַיֹּרֶד עֹז מִבְטֶחָה [Prov 21:22] (“A wise man scales the city of the mighty and brings down the stronghold in which they trust”)",
+          "lxx_greek": "λογισμοὺς καθαιροῦντες καὶ πᾶν ὕψωμα ἐπαιρόμενον κατὰ τῆς γνώσεως τοῦ θεοῦ, καὶ αἰχμαλωτίζοντες πᾶν νόημα (“Demolishing arguments and every lofty rampart raised against the knowledge of God, and taking every thought captive”)",
+          "nt_key": "Proverbs 21:22; Isaiah 2:11–17; Joshua 6:20; Ephesians 6:10–18",
+          "note": "Notice **`ὕψωμα`** (*high fortress-wall / rampart*, echoing **Isaiah 2:12–15**’s lofty towers humbled before the Lord). Paul’s weapons are not swords or political coercion, but the truth of Christ liberating captive minds into willing obedience.",
+          "confidence": "locked",
+          "anchor": "typology_clock",
+          "exhibit_id": "2cor10_strongholds"
+        }
+      ]
     },
     {
       "verse": 6,

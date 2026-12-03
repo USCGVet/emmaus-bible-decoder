@@ -116,7 +116,20 @@
     {
       "verse": 15,
       "text": "Thanks be unto God for his unspeakable gift.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Thanks be unto God for his unspeakable gift.",
+          "type": "lxx_bridge",
+          "preview": "Unique NT coinage `ἀνεκδιηγήτῳ δωρεᾷ` (“indescribable / untellable gift”) — anchoring human generosity in Christ Himself → After citing LXX Psalm 111:9 & Isaiah 55:10, Paul breaks off into sheer doxology over the Gospel gift words cannot exhaust.",
+          "hebrew": "מַתַּת אֱלֹהִים / חֶסֶד יְהוָה (mattat Elohim / chesed YHWH — “the gift of God / steadfast love of YHWH”)",
+          "lxx_greek": "Χάρις δὲ τῷ θεῷ ἐπὶ τῇ ἀνεκδιηγήτῳ αὐτοῦ δωρεᾷ (“Thanks be to God for His indescribable gift!”)",
+          "nt_key": "Isaiah 9:6; John 3:16; John 4:10; Romans 6:23; Ephesians 2:8",
+          "note": "The compound adjective **`ἀνεκδιήγητος`** (*cannot be narrated/expounded completely*) occurs **only here** in the entire New Testament. All Christian giving in chapters 8–9 is merely a tiny echo of the Father giving His Son (**2 Cor 8:9**; **John 3:16**).",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "2cor9_cheerful_gift"
+        }
+      ],
       "glosses": [
         {
           "phrase": "Thanks be unto God for his unspeakable gift.",

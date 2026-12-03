@@ -456,7 +456,8 @@
   const {
     BOOK_ALIASES, PATRIARCH_CHAPTER_MAP, CANON_66, SECOND_TEMPLE_23, ALL_BOOKS, BOOK_META_BY_NAME,
     SINGLE_CHAPTER_BOOK_SET, getDivergenceNote, escapeHtml, formatInlineMarkdown, linkifyVerseRefsInHtml,
-    parseVerseReference, englishVerseNumber, chapterUsesLxxVerseNumbers, mapToCodexVerse, resolveInlineVerseMatch
+    parseVerseReference, englishVerseNumber, chapterUsesLxxVerseNumbers, mapToCodexVerse, resolveInlineVerseMatch,
+    normalizeDssSiglumKey
   } = window.EmmausRefs;
 
   // A blank line inside a note starts a new paragraph (a block-level gap, so it works inside <p> and <div> alike)
@@ -876,6 +877,20 @@
     focusedNoteVerse: null,
     composerOpen: false,
     composerVerse: 1,
+    editingNoteId: null,
+    mtMode: localStorage.getItem('emmaus_mt_mode') || 'off', // 'off' | 'kjv' | 'both'
+    mtBookCache: {},
+    mtBookFetches: {},
+    omittedMap: null,
+    omittedFetch: null,
+    vrefPopShowMt: false,
+    vrefActivePayload: null,
+    prophecyTrack: 'daniel', // 'daniel' | 'macro'
+    searchScope: 'all',
+    searchQuery: '',
+    searchCache: {},
+    searchFetches: {},
+    searchDebounce: null,
     glossMap: {},
     activeGlossId: null,
     pinnedGlossId: null,
@@ -936,6 +951,8 @@
     clearTrailBtn: $('#clearTrailBtn'),
     metaTranslation: $('#metaTranslation'),
     metaMapping: $('#metaMapping'),
+    mtParallelToggle: $('#mtParallelToggle'),
+    mtParallelLabel: $('#mtParallelLabel'),
     chapterPagerTop: $('#chapterPagerTop'),
     chapterPagerBottom: $('#chapterPagerBottom'),
     chapterTitle: $('#chapterTitle'),
@@ -975,7 +992,17 @@
     vrefPopBadge: $('#vrefPopBadge'),
     vrefPopScroll: $('#vrefPopScroll'),
     vrefPopClose: $('#vrefPopClose'),
+    vrefPopMtBtn: $('#vrefPopMtBtn'),
+    vrefPopHint: $('#vrefPopHint'),
     vrefPopGoBtn: $('#vrefPopGoBtn'),
+    globalSearchBtn: $('#globalSearchBtn'),
+    mobileSearchBtn: $('#mobileSearchBtn'),
+    globalSearchModal: $('#globalSearchModal'),
+    closeGlobalSearchBtn: $('#closeGlobalSearchBtn'),
+    globalSearchInput: $('#globalSearchInput'),
+    globalSearchScopes: $('#globalSearchScopes'),
+    globalSearchStatus: $('#globalSearchStatus'),
+    globalSearchResults: $('#globalSearchResults'),
     themeToggleBtn: $('#themeToggleBtn'),
     themeIcon: $('#themeIcon'),
     themeLabel: $('#themeLabel'),
@@ -1138,6 +1165,14 @@
     syncCurrentTrailStop();
     const cur = state.trail[state.trailIndex];
     if (cur && cur.chapterId === snap.chapterId && cur.verseNum === snap.verseNum && cur.uid === snap.uid) {
+      if (pushBrowserHistory) {
+        const wantHash = `#${snap.chapterId}:${snap.verseNum}`;
+        try {
+          if (window.location.hash !== wantHash) {
+            window.history.replaceState({ trailIndex: state.trailIndex }, '', wantHash);
+          }
+        } catch {}
+      }
       renderTrailBar();
       return;
     }
@@ -1491,6 +1526,30 @@
       day: 'numeric',
       year: 'numeric'
     });
+
+    if (state.editingNoteId) {
+      const targetId = state.editingNoteId;
+      const localOnly = loadSavedLocalNotes().map((n) =>
+        n.id === targetId
+          ? { ...n, verse: vNum, ref: `${d.book} ${d.chapter}:${vNum}`, text: trimmed, date: `${nowStr} (edited)` }
+          : n
+      );
+      saveLocalNotesStore(localOnly);
+      state.personalNotes = state.personalNotes.map((n) =>
+        n.id === targetId
+          ? { ...n, verse: vNum, ref: `${d.book} ${d.chapter}:${vNum}`, text: trimmed, date: `${nowStr} (edited)` }
+          : n
+      );
+      state.editingNoteId = null;
+      state.composerOpen = false;
+      state.notesScope = 'chapter';
+      state.focusedNoteVerse = vNum;
+      updateNotesTabBadge();
+      renderVerses();
+      renderInspector();
+      return;
+    }
+
     const note = {
       id: `local_${state.currentId}_v${vNum}_${Date.now()}`,
       book: d.book,
@@ -1498,7 +1557,7 @@
       verse: vNum,
       chapterId: state.currentId,
       ref: `${d.book} ${d.chapter}:${vNum}`,
-      version: d.translation || 'WEB',
+      version: d.translation || 'LXX/KJV',
       date: nowStr,
       text: trimmed,
       source: 'EMMAUS Local Note',
@@ -1516,10 +1575,44 @@
     renderInspector();
   }
 
+  function startEditLocalNote(noteId) {
+    const target = state.personalNotes.find((n) => n.id === noteId && n.isLocal);
+    if (!target) return;
+    if (target.chapterId !== state.currentId && hasChapterInCodex(target.chapterId)) {
+      navigateToVerseBookmark({ chapterId: target.chapterId, verseNum: target.verse, pushHistory: true }).then(() => {
+        state.activeTab = 'notes';
+        state.notesScope = 'chapter';
+        state.editingNoteId = noteId;
+        state.composerOpen = true;
+        state.composerVerse = Number(target.verse) || 1;
+        renderInspector();
+        const ta = $('#noteComposerText');
+        if (ta) {
+          ta.value = target.text || '';
+          ta.focus();
+        }
+      });
+      return;
+    }
+    state.editingNoteId = noteId;
+    state.composerOpen = true;
+    state.composerVerse = Number(target.verse) || 1;
+    renderNotesTab();
+    const ta = $('#noteComposerText');
+    if (ta) {
+      ta.value = target.text || '';
+      ta.focus();
+    }
+  }
+
   function deleteLocalNote(noteId) {
     const localOnly = loadSavedLocalNotes().filter((n) => n.id !== noteId);
     saveLocalNotesStore(localOnly);
     state.personalNotes = state.personalNotes.filter((n) => n.id !== noteId);
+    if (state.editingNoteId === noteId) {
+      state.editingNoteId = null;
+      state.composerOpen = false;
+    }
     updateNotesTabBadge();
     renderVerses();
     renderInspector();
@@ -1546,6 +1639,91 @@
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function exportPersonalNotesMarkdown() {
+    const lines = [
+      `# EMMAUS — Personal Bible Study Notes`,
+      `_Exported ${new Date().toISOString().slice(0, 10)} · ${state.personalNotes.length} notes_`,
+      ''
+    ];
+    const byBook = new Map();
+    for (const n of state.personalNotes) {
+      const bk = n.book || 'General';
+      if (!byBook.has(bk)) byBook.set(bk, []);
+      byBook.get(bk).push(n);
+    }
+    for (const [bk, notes] of byBook.entries()) {
+      lines.push(`## ${bk}`, '');
+      notes
+        .slice()
+        .sort((a, b) => (Number(a.chapter) || 0) - (Number(b.chapter) || 0) || (Number(a.verse) || 0) - (Number(b.verse) || 0))
+        .forEach((n) => {
+          const meta = [n.version, n.date].filter(Boolean).join(' · ');
+          lines.push(`### ${n.ref || `${bk} ${n.chapter}:${n.verse}`}${meta ? ` _(${meta})_` : ''}`);
+          lines.push('');
+          lines.push(String(n.text || '').trim());
+          lines.push('');
+        });
+    }
+    const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `emmaus_study_notes_${new Date().toISOString().slice(0, 10)}.md`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function importPersonalNotesJsonText(rawText) {
+    try {
+      const parsed = JSON.parse(rawText);
+      const incoming = Array.isArray(parsed) ? parsed : Array.isArray(parsed.notes) ? parsed.notes : [];
+      if (!incoming.length) return { added: 0, error: 'No notes array found in JSON file.' };
+      const existingIds = new Set(state.personalNotes.map((n) => n.id));
+      const existingSigs = new Set(
+        state.personalNotes.map((n) => `${n.chapterId || ''}:${n.verse || ''}:${(n.text || '').trim()}`)
+      );
+      const localOnly = loadSavedLocalNotes();
+      let added = 0;
+      for (const item of incoming) {
+        const text = String(item.text || '').trim();
+        if (!text) continue;
+        const chId = item.chapterId || (item.book && item.chapter ? `${String(item.book).toLowerCase().replace(/\s+/g, '_')}_${item.chapter}` : '');
+        const verse = Math.max(1, parseInt(item.verse, 10) || 1);
+        const sig = `${chId}:${verse}:${text}`;
+        if ((item.id && existingIds.has(item.id)) || existingSigs.has(sig)) continue;
+        const note = {
+          id: item.id || `local_${chId || 'note'}_v${verse}_${Date.now()}_${added}`,
+          book: item.book || '',
+          chapter: Number(item.chapter) || 1,
+          verse,
+          chapterId: chId,
+          ref: item.ref || `${item.book || chId} ${item.chapter || 1}:${verse}`,
+          version: item.version || 'LXX/KJV',
+          date: item.date || new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }),
+          text,
+          source: item.source || 'EMMAUS Imported Note',
+          isLocal: true
+        };
+        localOnly.unshift(note);
+        state.personalNotes.unshift(note);
+        existingIds.add(note.id);
+        existingSigs.add(sig);
+        added++;
+      }
+      if (added > 0) {
+        saveLocalNotesStore(localOnly);
+        updateNotesTabBadge();
+        renderVerses();
+        renderInspector();
+      }
+      return { added, error: '' };
+    } catch (err) {
+      return { added: 0, error: 'Invalid JSON file.' };
+    }
   }
 
   const PICKER_SECTIONS = [
@@ -1712,6 +1890,14 @@
           script: 'Shorter Hebrew Edition · Nations Oracles at ch. 25',
           summary: 'Proves the Septuagint did NOT shorten or scramble Jeremiah — two distinct ancient Hebrew editions circulated side by side at Qumran!',
           jumps: [{ id: 'jeremiah_25', v: 11, label: 'Jeremiah 25:11' }]
+        },
+        {
+          siglum: '4QDanᵃ,ᶜ',
+          date: 'Cave 4 · ~125–100 BC',
+          title: 'Cave 4 Daniel Scrolls — Pre-Christian Bilingual Witness',
+          script: '4QDanᶜ (Dan 10–11) · 4QDanᵃ (Dan 2–11 Hebrew/Aramaic)',
+          summary: 'Copies of Daniel written within decades of the Maccabean era, preserving the exact Hebrew/Aramaic language switch and Daniel 9–11 prophetic sequence long before Christ.',
+          jumps: [{ id: 'daniel_9', v: 25, label: 'Daniel 9:25' }, { id: 'daniel_11', v: 31, label: 'Daniel 11:31' }]
         }
       ]
     },
@@ -1773,6 +1959,14 @@
           script: 'בְּנֵי אוֹר / בְּנֵי חוֹשֶׁךְ · בְּלִיַּעַל (Beliar)',
           summary: 'Unlocks why John 1:5 and 2 Corinthians 6:14–16 suddenly speak of “Light vs. Darkness,” “Christ vs. Beliar,” and a living Temple of God!',
           jumps: [{ id: '2_corinthians_6', v: 15, label: '2 Cor 6:15' }, { id: 'john_1', v: 5, label: 'John 1:5' }]
+        },
+        {
+          siglum: 'CD (Damascus Document)',
+          date: 'Cave 4 (4Q266–273) & Genizah · ~100 BC',
+          title: 'Damascus Document — Jannes Opposing Moses & The New Covenant',
+          script: 'יחנה ואת אחיהו (CD 5:18) · בְּרִית הַחֲדָשָׁה (New Covenant)',
+          summary: 'Earliest surviving pre-Christian witness naming Jannes and his brother opposing Moses (CD 5:17–19 → 2 Tim 3:8) and quoting Jeremiah’s New Covenant & Amos’s Star of Jacob!',
+          jumps: [{ id: '2_timothy_3', v: 8, label: '2 Tim 3:8' }, { id: 'acts_15', v: 16, label: 'Acts 15:16' }]
         }
       ]
     },
@@ -1798,6 +1992,111 @@
       ]
     }
   ];
+
+  function findDssVaultItem(siglumKey = '') {
+    const k = String(siglumKey || '').toLowerCase();
+    if (!k) return null;
+    for (const sec of DSS_VAULT_SECTIONS) {
+      for (const it of sec.items) {
+        const norm = normalizeDssSiglumKey(it.siglum.split(/[\s(]/)[0]);
+        if (norm && norm === k) return it;
+      }
+    }
+    return null;
+  }
+
+  /* ------------------------------------------------------------------------
+     6c. MASORETIC (KJV) + POINTED HEBREW PARALLEL & OMITTED-IN-LXX FALLBACK
+     ------------------------------------------------------------------------ */
+  function getBookSlugFromChapterId(chapterId = '') {
+    return String(chapterId).replace(/_\d+$/, '');
+  }
+
+  function fetchOmittedMap() {
+    if (state.omittedMap) return Promise.resolve(state.omittedMap);
+    if (!state.omittedFetch) {
+      state.omittedFetch = fetch('mt/omitted.json', { cache: 'no-cache' })
+        .then((res) => (res.ok ? res.json() : {}))
+        .catch(() => ({}))
+        .then((d) => {
+          state.omittedMap = d || {};
+          state.omittedFetch = null;
+          return state.omittedMap;
+        });
+    }
+    return state.omittedFetch;
+  }
+
+  function formatKjvText(str = '') {
+    return escapeHtml(str).replace(/\[([^\]]+)\]/g, '<em>$1</em>');
+  }
+
+  function fetchMtBook(slug) {
+    if (!slug) return Promise.resolve(null);
+    if (Object.prototype.hasOwnProperty.call(state.mtBookCache, slug)) {
+      return Promise.resolve(state.mtBookCache[slug]);
+    }
+    if (!state.mtBookFetches[slug]) {
+      state.mtBookFetches[slug] = fetch(`mt/${slug}.json`, { cache: 'no-cache' })
+        .then((res) => (res.ok ? res.json() : null))
+        .catch(() => null)
+        .then((d) => {
+          state.mtBookCache[slug] = d && (d.k || d.h) ? d : null;
+          delete state.mtBookFetches[slug];
+          return state.mtBookCache[slug];
+        });
+    }
+    return state.mtBookFetches[slug];
+  }
+
+  function getMtEntryFromBook(bookData, chKey, verseNum) {
+    if (!bookData) return null;
+    const vKey = String(verseNum);
+    const k = bookData.k && bookData.k[chKey] ? bookData.k[chKey][vKey] || '' : '';
+    const h = bookData.h && bookData.h[chKey] ? bookData.h[chKey][vKey] || '' : '';
+    const r = bookData.r && bookData.r[chKey] ? bookData.r[chKey][vKey] || '' : '';
+    if (!k && !h) return null;
+    return { k, h, r };
+  }
+
+  function getMtEntry(chapterId, verseNum) {
+    const slug = getBookSlugFromChapterId(chapterId);
+    const m = String(chapterId).match(/_(\d+)$/);
+    if (!slug || !m) return null;
+    return getMtEntryFromBook(state.mtBookCache[slug], m[1], verseNum);
+  }
+
+  function updateMtToggleUI() {
+    if (!dom.mtParallelToggle) return;
+    const isOT = state.chapterData && state.chapterData.testament === 'OT';
+    dom.mtParallelToggle.hidden = !isOT;
+    if (!isOT) return;
+    const mode = state.mtMode || 'off';
+    dom.mtParallelToggle.classList.toggle('is-active', mode !== 'off');
+    dom.mtParallelToggle.classList.toggle('is-both', mode === 'both');
+    if (dom.mtParallelLabel) {
+      dom.mtParallelLabel.textContent =
+        mode === 'both' ? 'LXX + MT + עב' : mode === 'kjv' ? 'LXX + MT/KJV' : 'MT Parallel: Off';
+    }
+  }
+
+  async function cycleMtMode() {
+    if (!state.chapterData || state.chapterData.testament !== 'OT') return;
+    const order = ['off', 'kjv', 'both'];
+    const idx = order.indexOf(state.mtMode);
+    state.mtMode = order[(idx + 1) % order.length];
+    try {
+      localStorage.setItem('emmaus_mt_mode', state.mtMode);
+    } catch {}
+    updateMtToggleUI();
+    if (state.mtMode !== 'off') {
+      const slug = getBookSlugFromChapterId(state.currentId);
+      if (slug && !state.mtBookCache[slug]) {
+        await fetchMtBook(slug);
+      }
+    }
+    renderVerses();
+  }
 
   function renderDssVaultHtml(ql = '') {
     const sections = DSS_VAULT_SECTIONS.map((sec) => {
@@ -2254,6 +2553,7 @@
 
     state.focusedNoteVerse = null;
     state.composerOpen = false;
+    state.editingNoteId = null;
     updateNotesTabBadge();
 
     renderChapterMasthead();
@@ -2262,6 +2562,23 @@
     renderVerses();
     renderInspector();
     updateStepper();
+
+    // Auto-fetch omitted-in-LXX fallback text or OT MT/KJV + Hebrew parallel book if active
+    const cid = state.currentId;
+    const hasOmitted = (data.verses || []).some((v) => String(v.text || '').includes('[Omitted in the Septuagint]'));
+    if (hasOmitted && !state.omittedMap) {
+      fetchOmittedMap().then(() => {
+        if (state.currentId === cid) renderVerses();
+      });
+    }
+    if (data.testament === 'OT' && state.mtMode !== 'off') {
+      const slug = getBookSlugFromChapterId(cid);
+      if (slug && !Object.prototype.hasOwnProperty.call(state.mtBookCache, slug)) {
+        fetchMtBook(slug).then(() => {
+          if (state.currentId === cid) renderVerses();
+        });
+      }
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -2291,6 +2608,7 @@
     dom.metaMapping.title = lxxVerseNums
       ? 'Verses here are numbered as in Brenton’s Septuagint; the small “Eng.” number under a verse number gives its English (KJV) verse.'
       : '';
+    updateMtToggleUI();
     updatePickerTrigger();
 
     const titleSuffix = d.chapter_subtitle ? ` — ${d.chapter_subtitle}` : '';
@@ -2689,11 +3007,36 @@
             )}">Eng.<br />${escapeHtml(engNum)}</span>`
           : '';
 
+        const isOT = state.chapterData.testament === 'OT';
+        const isOmitted = String(v.text || '').includes('[Omitted in the Septuagint]');
+        let omittedFallbackHtml = '';
+        if (isOmitted && state.omittedMap) {
+          const om = state.omittedMap[`${state.currentId}:${v.verse}`];
+          if (om && om.k) {
+            const refTag = om.r ? ` (${escapeHtml(om.r)})` : '';
+            omittedFallbackHtml = `<span class="omitted-mt-fallback"><span class="omitted-mt-tag">MT/KJV${refTag}:</span> ${formatKjvText(om.k)}${
+              state.mtMode === 'both' && om.h ? `<span class="verse-heb-inline" lang="he" dir="rtl">${escapeHtml(om.h)}</span>` : ''
+            }</span>`;
+          }
+        }
+
+        let mtParallelHtml = '';
+        if (isOT && state.mtMode !== 'off' && !isOmitted) {
+          const mtEntry = getMtEntry(state.currentId, v.verse);
+          if (mtEntry && (mtEntry.k || mtEntry.h)) {
+            const rLabel = mtEntry.r ? ` ${escapeHtml(mtEntry.r)}` : '';
+            mtParallelHtml = `<div class="verse-mt-parallel">
+              ${mtEntry.k ? `<div class="verse-mt-line"><span class="mt-tag">MT/KJV${rLabel}</span>${formatKjvText(mtEntry.k)}</div>` : ''}
+              ${state.mtMode === 'both' && mtEntry.h ? `<div class="verse-heb-line" lang="he" dir="rtl">${escapeHtml(mtEntry.h)}</div>` : ''}
+            </div>`;
+          }
+        }
+
         return `
           <div class="verse-row ${isActive ? 'is-active' : ''} ${hasVisible ? 'has-visible-hl' : ''}" data-verse="${v.verse}">
             <div class="verse-rail">${railHtml}</div>
             <div class="verse-num">${v.verse}${engHtml}</div>
-            <div class="verse-text">${renderLetteredMarkers(buildAnnotatedVerseHtml(v))}</div>
+            <div class="verse-text">${renderLetteredMarkers(buildAnnotatedVerseHtml(v))}${omittedFallbackHtml}${mtParallelHtml}</div>
           </div>
         `;
       })
@@ -3190,17 +3533,17 @@
     }
 
     const metaParts = [n.version, n.date].filter(Boolean).join(' · ');
-    const deleteBtnHtml = n.isLocal
-      ? `<button class="btn-ghost" data-delete-local-note="${escapeHtml(n.id)}" style="padding:2px 7px;font-size:10px;color:var(--ink-muted);" title="Delete local note">✕</button>`
+    const localActionsHtml = n.isLocal
+      ? `<button class="btn-ghost" data-edit-local-note="${escapeHtml(n.id)}" style="padding:2px 7px;font-size:10px;color:var(--accent-gold);" title="Edit local note">✎</button><button class="btn-ghost" data-delete-local-note="${escapeHtml(n.id)}" style="padding:2px 7px;font-size:10px;color:var(--ink-muted);" title="Delete local note">✕</button>`
       : '';
 
     return `
       <article class="personal-note-card ${focused ? 'is-focused' : ''}" data-note-verse="${n.verse}">
         <div class="personal-note-head">
           ${refControlHtml}
-          <div style="display:flex;align-items:center;gap:6px;">
+          <div style="display:flex;align-items:center;gap:5px;">
             <span class="personal-note-meta">${escapeHtml(metaParts)}</span>
-            ${deleteBtnHtml}
+            ${localActionsHtml}
           </div>
         </div>
         <div class="personal-note-body">${linkifyNoteText(n.text)}</div>
@@ -3462,19 +3805,23 @@
       return `<option value="${vNum}" ${sel}>${escapeHtml(d.book)} ${d.chapter}:${vNum}</option>`;
     }).join('');
 
+    const editingNote = state.editingNoteId
+      ? state.personalNotes.find((n) => n.id === state.editingNoteId)
+      : null;
+
     const composerHtml = state.composerOpen
       ? `
         <div class="note-composer">
           <div class="note-composer-row">
-            <label for="noteComposerVerse" class="section-kicker" style="margin:0;">Verse:</label>
+            <label for="noteComposerVerse" class="section-kicker" style="margin:0;">${editingNote ? 'Editing Verse:' : 'Verse:'}</label>
             <select id="noteComposerVerse" class="chapter-select" style="max-width:190px;padding:4px 8px;font-size:12px;">
               ${verseOptions}
             </select>
           </div>
-          <textarea id="noteComposerText" placeholder="Write your personal study reflection, cross-references, or links..."></textarea>
+          <textarea id="noteComposerText" placeholder="Write your personal study reflection, cross-references (e.g. Isaiah 53:11, 11Q13), or links...">${escapeHtml(editingNote ? editingNote.text : '')}</textarea>
           <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:8px;">
             <button class="btn-ghost" data-toggle-composer="1" style="padding:5px 11px;font-size:12px;">Cancel</button>
-            <button class="btn-primary" data-save-note="1" style="padding:5px 13px;font-size:12px;">Save Note</button>
+            <button class="btn-primary" data-save-note="1" style="padding:5px 13px;font-size:12px;">${editingNote ? 'Update Note' : 'Save Note'}</button>
           </div>
         </div>
       `
@@ -3494,11 +3841,15 @@
           <button class="lens-btn ${state.notesScope === 'all' ? 'active' : ''}" data-notes-scope="all">Notes (${totalNotes})</button>
           <button class="lens-btn ${state.notesScope === 'highlights' ? 'active' : ''}" data-notes-scope="highlights">Colors (${totalHls})</button>
         </div>
-        <div style="display:flex;align-items:center;gap:6px;">
-          <button class="btn-ghost" data-toggle-composer="1" style="padding:5px 10px;font-size:11.5px;border-color:var(--border-gold);color:var(--accent-gold);">+ Add</button>
-          <button class="btn-ghost" data-export-notes="1" style="padding:5px 10px;font-size:11.5px;" title="Download a complete local JSON backup of all your notes & highlights">↓ Backup</button>
+        <div class="notes-toolbar-actions">
+          <button class="btn-ghost" data-toggle-composer="1" style="padding:5px 9px;font-size:11px;border-color:var(--border-gold);color:var(--accent-gold);">+ Add</button>
+          <button class="btn-ghost" data-export-notes="1" style="padding:5px 8px;font-size:11px;" title="Download a complete local JSON backup of all your notes &amp; highlights">↓ JSON</button>
+          <button class="btn-ghost" data-export-notes-md="1" style="padding:5px 8px;font-size:11px;" title="Export all personal study notes as clean Markdown (.md)">↓ .md</button>
+          <button class="btn-ghost" data-import-notes="1" style="padding:5px 8px;font-size:11px;" title="Restore or merge a previously exported JSON notes backup">↑ Import</button>
+          <input id="notesImportFile" type="file" accept=".json,application/json" hidden />
         </div>
       </div>
+      <div id="notesImportStatus" class="notes-import-status" hidden></div>
 
       ${composerHtml}
 
@@ -3749,6 +4100,31 @@
     }
   }
 
+  const PROPHECY_MAP_TRACKS = {
+    daniel: {
+      label: 'Daniel & End-Time Pivots',
+      nodes: [
+        { era: 'Stage 1 · Head of Gold', title: 'Babylon & Seven Times', ref: 'Daniel 4:16', ch: 'daniel_4', v: 16, desc: 'Nebuchadnezzar’s “seven times” humbling establishes heaven’s rule over every empire (Dan 2:38; 4:25).' },
+        { era: 'Stage 2 · Silver & Ram', title: 'Medo-Persia & Cyrus’s Decree', ref: 'Daniel 8:20', ch: 'daniel_8', v: 20, desc: 'Medes and Persians topple Babylon; Cyrus’s decree unlocks the 70-Weeks countdown (Isa 45:1; Dan 9:25).' },
+        { era: 'Stage 3 · Bronze & 4 Horns', title: 'Greece → 4 Generals (North / South)', ref: 'Daniel 11:3–4', ch: 'daniel_11', v: 4, desc: 'Alexander’s empire fractures to the four winds; Seleucid North vs. Ptolemaic South frame Judea.' },
+        { era: 'Stage 4 · Raiser of Taxes', title: 'The Exactor Before the Vile Person', ref: 'Daniel 11:20', ch: 'daniel_11', v: 20, desc: 'Immediately preceding the contemptible ruler stands one sending a tax-collector through the glory of the kingdom.' },
+        { era: 'Stage 5 · Abomination Pivot', title: 'Lawless One & Restrained Hour', ref: '2 Thess 2:3–8', ch: '2_thessalonians_2', v: 3, desc: 'Antiochus IV (Dan 11:31) foreshadows the final man of lawlessness seated in the sanctuary (Matt 24:15; Dan 9:27).' },
+        { era: 'Stage 6 · Olivet & Regrafting', title: 'Times of the Gentiles Fulfilled', ref: 'Luke 21:24', ch: 'luke_21', v: 24, desc: 'Jerusalem’s treading down ends, the partial hardening lifts, and Judah looks on the Pierced One (Rom 11:25; Zech 12:10).' },
+        { era: 'Stage 7 · Stone Cut Without Hands', title: 'Son of Man & Iron-Rod Kingdom', ref: 'Daniel 7:13–14', ch: 'daniel_7', v: 13, desc: 'The Kingdom is given to the Son of Man and the saints forever, shattering the metallic image (Ps 2:9; Rev 19–20).' }
+      ]
+    },
+    macro: {
+      label: 'Macro-Clocks & Covenants',
+      nodes: [
+        { era: 'Clock 1 · 7-Day Blueprint', title: 'Creation Week & 1,000-Year Day', ref: 'Psalm 90:4', ch: 'psalm_90', v: 4, desc: 'A thousand years in God’s sight are as yesterday — echoed by 2 Peter 3:8 and the Sabbath Millennium (Rev 20).' },
+        { era: 'Clock 2 · Jubilee Mathematics', title: '490 Years & 11Q13 Tenth Jubilee', ref: 'Daniel 9:24', ch: 'daniel_9', v: 24, desc: 'Seventy weeks of years (10 Jubilees) decree the end of transgression, sealed atonement, and Messiah the Prince.' },
+        { era: 'Clock 3 · Two Days → Third Day', title: 'Hosea 6:2 & Road to Emmaus', ref: 'Luke 24:21', ch: 'luke_24', v: 21, desc: '“Today is the third day” — linking Jonah’s sign, Hosea 6:2, and Jeremiah 28’s “two full years” to Resurrection & national revival.' },
+        { era: 'Clock 4 · Dry Bones & Two Sticks', title: 'Israel’s Breath & Re-unification', ref: 'Ezekiel 37:11', ch: 'ezekiel_37', v: 11, desc: 'Bones assemble before breath enters — Israel’s physical return precedes national spiritual awakening under One Shepherd (Ezek 34:23).' },
+        { era: 'Clock 5 · Gog & Final Harvest', title: 'Latter-Years Invasion & Day of YHWH', ref: 'Ezekiel 38:8', ch: 'ezekiel_38', v: 8, desc: 'In the latter years a northern coalition moves against unwalled Israel, answered directly by the Lord’s own intervention (Isa 34; Rev 20).' }
+      ]
+    }
+  };
+
   function renderClocksTab() {
     const cx = 170;
     const cy = 170;
@@ -3844,6 +4220,39 @@
 
         ${matchesHtml}
       </div>
+
+      <section class="prophecy-map-section" aria-label="Interactive Prophetic Sequence Map">
+        <div class="prophecy-map-head">
+          <div class="section-kicker" style="margin:0;">Interactive Prophecy &amp; Typology Trail</div>
+          <div class="lens-switch prophecy-track-switch" role="group" aria-label="Prophecy track">
+            <button type="button" class="lens-btn ${state.prophecyTrack === 'daniel' ? 'active' : ''}" data-prophecy-track="daniel">Daniel &amp; End-Times</button>
+            <button type="button" class="lens-btn ${state.prophecyTrack === 'macro' ? 'active' : ''}" data-prophecy-track="macro">Macro-Clocks</button>
+          </div>
+        </div>
+        <div class="prophecy-timeline">
+          ${(PROPHECY_MAP_TRACKS[state.prophecyTrack] || PROPHECY_MAP_TRACKS.daniel).nodes
+            .map((node, idx) => {
+              const isHere = state.currentId === node.ch;
+              return `
+                <button type="button" class="prophecy-node ${isHere ? 'is-current' : ''}" data-prophecy-jump="${escapeHtml(node.ch)}" data-prophecy-verse="${node.v}">
+                  <span class="prophecy-node-rail" aria-hidden="true">
+                    <span class="prophecy-node-dot">${idx + 1}</span>
+                    <span class="prophecy-node-line"></span>
+                  </span>
+                  <span class="prophecy-node-body">
+                    <span class="prophecy-node-top">
+                      <span class="prophecy-node-era">${escapeHtml(node.era)}</span>
+                      <span class="prophecy-node-ref">${escapeHtml(node.ref)} ↗</span>
+                    </span>
+                    <span class="prophecy-node-title">${escapeHtml(node.title)}</span>
+                    <span class="prophecy-node-desc">${escapeHtml(node.desc)}</span>
+                  </span>
+                </button>
+              `;
+            })
+            .join('')}
+        </div>
+      </section>
     `;
   }
 
@@ -4295,7 +4704,7 @@
     if (!segments || !segments.length) {
       return '<p class="vref-pop-line" style="color:#aba496;">Verse preview unavailable offline — click to open chapter.</p>';
     }
-    const { english, greek, greekText } = matches;
+    const { english, greek, greekText, mtByCh } = matches;
     const MAX_SHOWN = 8;
     const htmlParts = [];
     let shownCount = 0;
@@ -4332,12 +4741,26 @@
 
       for (const v of take) {
         const key = `${chapterId}:${v.verse}`;
+        const isOmitted = String(v.text || '').includes('[Omitted in the Septuagint]');
+        let omittedHtml = '';
+        if (isOmitted && state.omittedMap && state.omittedMap[key] && state.omittedMap[key].k) {
+          const om = state.omittedMap[key];
+          omittedHtml = `<span class="vref-pop-omitted-mt"> · <em>MT/KJV${om.r ? ` (${escapeHtml(om.r)})` : ''}:</em> ${formatKjvText(om.k)}</span>`;
+        }
         let lineHtml = `<p class="vref-pop-line"><span class="vref-pop-vnum">${v.verse}</span>${markedVerseHtml(
           v.text,
           english && english.key === key ? english : null
-        )}</p>`;
+        )}${omittedHtml}</p>`;
         if (greek && greek.key === key && greekText) {
           lineHtml += `<p class="vref-pop-greek" lang="grc">${markedVerseHtml(greekText, greek)}</p>`;
+        }
+        if (mtByCh && mtByCh[chapterId]) {
+          const m = String(chapterId).match(/_(\d+)$/);
+          const mtRec = m ? getMtEntryFromBook(mtByCh[chapterId], m[1], v.verse) : null;
+          if (mtRec && (mtRec.k || mtRec.h)) {
+            const refBadge = mtRec.r ? ` ${escapeHtml(mtRec.r)}` : '';
+            lineHtml += `<div class="vref-pop-mt">${mtRec.k ? `<p class="vref-pop-mt-kjv"><span class="mt-tag">MT/KJV${refBadge}</span>${formatKjvText(mtRec.k)}</p>` : ''}${mtRec.h ? `<p class="vref-pop-mt-heb" lang="he" dir="rtl">${escapeHtml(mtRec.h)}</p>` : ''}</div>`;
+          }
         }
         htmlParts.push(lineHtml);
         shownCount++;
@@ -4359,7 +4782,7 @@
 
   async function showVerseRefPopover(
     anchorEl,
-    { chapterId, startVerse = 1, endVerse = 1, label = '', note = '', extraRanges = [] }
+    { chapterId, startVerse = 1, endVerse = 1, label = '', note = '', extraRanges = [], forceRepaint = false }
   ) {
     if (!dom.vrefPopover || !chapterId) return;
     if (state.vrefHideTimer) {
@@ -4384,16 +4807,19 @@
     const refKey = allRanges.map((r) => `${r.chapterId}:${r.startVerse}-${r.endVerse}`).join(',');
     const alreadySame = state.activeVerseRefKey === refKey && dom.vrefPopover.classList.contains('visible');
     // mouseover repeats while the pointer moves inside the same link — nothing to redo
-    if (alreadySame && state.activeVerseRefAnchor === anchorEl) return;
+    if (!forceRepaint && alreadySame && state.activeVerseRefAnchor === anchorEl) return;
 
     state.activeVerseRefKey = refKey;
     state.activeVerseRefAnchor = anchorEl;
     state.activeVerseRefTarget = { chapterId, verseNum: vStart, label };
+    state.vrefActivePayload = { anchorEl, chapterId, startVerse: vStart, endVerse: vEnd, label, note, extraRanges };
 
     const entry = getManifestById(chapterId);
     const isST = entry?.testament === 'ST';
+    const isOT = entry?.testament === 'OT';
     const displayLabel = label || (entry ? `${entry.label}:${vStart}${vEnd > vStart ? `–${vEnd}` : ''}` : chapterId);
 
+    dom.vrefPopover.classList.remove('is-dss');
     dom.vrefPopover.classList.toggle('is-st', isST);
     dom.vrefPopTitle.textContent = displayLabel;
     dom.vrefPopBadge.textContent = entry
@@ -4405,6 +4831,14 @@
         ? `MT ${entry.chapter} ⇄ ${entry.lxxLabel}`
         : `Brenton ${entry.lxxLabel || 'LXX'}${chapterUsesLxxVerseNumbers(entry.book, entry.chapter) ? ' · LXX verse nos.' : ''}`
       : 'Codex';
+    if (dom.vrefPopMtBtn) {
+      dom.vrefPopMtBtn.hidden = !isOT;
+      dom.vrefPopMtBtn.classList.toggle('is-active', Boolean(isOT && state.vrefPopShowMt));
+      dom.vrefPopMtBtn.textContent = state.vrefPopShowMt ? 'Hide MT / עב' : '+ MT / KJV';
+    }
+    if (dom.vrefPopHint) {
+      dom.vrefPopHint.textContent = isOT ? 'Click reference to jump' : 'Click reference to jump & bookmark trail';
+    }
     if (dom.vrefPopGoBtn) {
       dom.vrefPopGoBtn.textContent = `Open ${displayLabel} →`;
     }
@@ -4426,7 +4860,12 @@
     const grQuotes = cluster ? cluster.quotes.filter((q) => q.greek) : [];
     const isCurrent = () => state.activeVerseRefKey === refKey && state.activeVerseRefAnchor === anchorEl;
 
-    const paint = (dataByCh, greekByCh = null) => {
+    let lastGreekByCh = null;
+    let lastMtByCh = null;
+
+    const paint = (dataByCh, greekByCh = lastGreekByCh, mtByCh = lastMtByCh) => {
+      lastGreekByCh = greekByCh;
+      lastMtByCh = mtByCh;
       const primaryData = dataByCh[chapterId];
       if (!primaryData || !Array.isArray(primaryData.verses)) {
         dom.vrefPopScroll.innerHTML = noteHtml + renderVerseRefPopoverSegments([]);
@@ -4474,7 +4913,7 @@
         }
       }
       dom.vrefPopScroll.innerHTML =
-        noteHtml + renderVerseRefPopoverSegments(segments, { english, greek, greekText });
+        noteHtml + renderVerseRefPopoverSegments(segments, { english, greek, greekText, mtByCh });
       const matchedQuotes = [];
       if (english) matchedQuotes.push(enQuotes[english.quoteIndex]);
       if (greek) matchedQuotes.push(grQuotes[greek.quoteIndex]);
@@ -4509,6 +4948,33 @@
       paint(dataByCh);
       positionVerseRefPopover(anchorEl);
     }
+
+    // Auto-resolve any [Omitted in the Septuagint] verses via mt/omitted.json
+    const needsOmitted = uniqueChIds.some((cid) =>
+      (dataByCh[cid]?.verses || []).some((v) => String(v.text || '').includes('[Omitted in the Septuagint]'))
+    );
+    if (needsOmitted && !state.omittedMap) {
+      await fetchOmittedMap();
+      if (!isCurrent()) return;
+      paint(dataByCh);
+      positionVerseRefPopover(anchorEl);
+    }
+
+    // Inline MT/KJV + Pointed Hebrew expansion on OT popovers when toggled on
+    if (isOT && state.vrefPopShowMt) {
+      const slugs = Array.from(new Set(uniqueChIds.map((cid) => getBookSlugFromChapterId(cid))));
+      const loadedBooks = await Promise.all(slugs.map((sl) => fetchMtBook(sl)));
+      if (!isCurrent()) return;
+      const mtByCh = {};
+      uniqueChIds.forEach((cid) => {
+        const sl = getBookSlugFromChapterId(cid);
+        const bIdx = slugs.indexOf(sl);
+        if (bIdx >= 0 && loadedBooks[bIdx]) mtByCh[cid] = loadedBooks[bIdx];
+      });
+      paint(dataByCh, lastGreekByCh, mtByCh);
+      positionVerseRefPopover(anchorEl);
+    }
+
     // Greek quote next to the link: add the verse’s Greek line with the quoted words highlighted
     if (grQuotes.length && dataByCh[chapterId] && window.EmmausWordingMatch) {
       const grLoaded = await Promise.all(uniqueChIds.map((cid) => fetchGreekChapter(cid)));
@@ -4522,9 +4988,322 @@
         }
       });
       if (!anyGr) return;
-      paint(dataByCh, greekByCh);
+      paint(dataByCh, greekByCh, lastMtByCh);
       positionVerseRefPopover(anchorEl);
     }
+  }
+
+  function showDssPopover(anchorEl, siglumKey) {
+    const it = findDssVaultItem(siglumKey);
+    if (!dom.vrefPopover || !it) return;
+    if (state.vrefHideTimer) {
+      clearTimeout(state.vrefHideTimer);
+      state.vrefHideTimer = null;
+    }
+    if (state.tooltipHideTimer) {
+      clearTimeout(state.tooltipHideTimer);
+      state.tooltipHideTimer = null;
+    }
+    if (state.glossHideTimer) {
+      clearTimeout(state.glossHideTimer);
+      state.glossHideTimer = null;
+    }
+
+    const refKey = `dss:${siglumKey}`;
+    if (state.activeVerseRefKey === refKey && state.activeVerseRefAnchor === anchorEl && dom.vrefPopover.classList.contains('visible')) {
+      return;
+    }
+
+    clearParentClusterHighlight();
+    state.activeVerseRefKey = refKey;
+    state.activeVerseRefAnchor = anchorEl;
+    state.activeVerseRefTarget = { isDss: true, siglumKey };
+    state.vrefActivePayload = null;
+
+    dom.vrefPopover.classList.remove('is-st');
+    dom.vrefPopover.classList.add('is-dss');
+    dom.vrefPopTitle.textContent = `⛨ ${it.siglum}`;
+    dom.vrefPopBadge.textContent = it.date;
+    if (dom.vrefPopMtBtn) dom.vrefPopMtBtn.hidden = true;
+    if (dom.vrefPopHint) dom.vrefPopHint.textContent = 'Dead Sea Scrolls Vault Witness';
+    if (dom.vrefPopGoBtn) dom.vrefPopGoBtn.textContent = 'Open DSS Vault →';
+
+    const jumpsHtml = (it.jumps || [])
+      .map(
+        (j) =>
+          `<button type="button" class="dss-jump-chip" data-dss-pop-jump="${escapeHtml(j.id)}" data-dss-pop-verse="${j.v}">${escapeHtml(j.label)} →</button>`
+      )
+      .join('');
+
+    dom.vrefPopScroll.innerHTML = `
+      <div class="vref-dss-title">${escapeHtml(it.title)}</div>
+      <div class="vref-dss-script">${escapeHtml(it.script)}</div>
+      <p class="vref-dss-summary">${escapeHtml(it.summary)}</p>
+      ${jumpsHtml ? `<div class="vref-dss-jumps">${jumpsHtml}</div>` : ''}
+    `;
+    dom.vrefPopScroll.scrollTop = 0;
+    dom.vrefPopover.classList.add('visible');
+    dom.vrefPopover.setAttribute('aria-hidden', 'false');
+    positionVerseRefPopover(anchorEl);
+  }
+
+  /* ------------------------------------------------------------------------
+     9b. GLOBAL FULL-BIBLE CONCORDANCE SEARCH (All 89 Books + Decoder + Notes)
+     ------------------------------------------------------------------------ */
+  function stripSearchMarks(str = '') {
+    return String(str)
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f\u0591-\u05C7]/g, '')
+      .toLowerCase();
+  }
+
+  function fetchSearchShard(name) {
+    if (Object.prototype.hasOwnProperty.call(state.searchCache, name)) {
+      return Promise.resolve(state.searchCache[name]);
+    }
+    if (!state.searchFetches[name]) {
+      state.searchFetches[name] = fetch(`search/${name}.json`, { cache: 'no-cache' })
+        .then((res) => (res.ok ? res.json() : null))
+        .catch(() => null)
+        .then((d) => {
+          state.searchCache[name] = d;
+          delete state.searchFetches[name];
+          return d;
+        });
+    }
+    return state.searchFetches[name];
+  }
+
+  function buildSearchSnippet(rawText = '', tokens = []) {
+    const text = String(rawText || '').trim();
+    if (!text) return '';
+    const norm = stripSearchMarks(text);
+    let firstIdx = -1;
+    for (const tk of tokens) {
+      const idx = norm.indexOf(tk);
+      if (idx !== -1 && (firstIdx === -1 || idx < firstIdx)) firstIdx = idx;
+    }
+    let slice = text;
+    if (text.length > 210) {
+      const start = Math.max(0, (firstIdx > 45 ? firstIdx - 45 : 0));
+      slice = (start > 0 ? '…' : '') + text.slice(start, start + 210) + (start + 210 < text.length ? '…' : '');
+    }
+    // Lightweight exact ASCII/Unicode highlight on safe escaped string
+    let escaped = escapeHtml(slice);
+    tokens
+      .filter((t) => t.length >= 2 && /^[a-z0-9']+$/i.test(t))
+      .slice(0, 4)
+      .forEach((tk) => {
+        const re = new RegExp(`(${tk.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
+        escaped = escaped.replace(re, '<mark>$1</mark>');
+      });
+    return escaped;
+  }
+
+  function openGlobalSearch(prefill = '') {
+    if (!dom.globalSearchModal) return;
+    openModal(dom.globalSearchModal);
+    if (dom.globalSearchInput) {
+      if (prefill) {
+        dom.globalSearchInput.value = prefill;
+        state.searchQuery = prefill;
+      }
+      setTimeout(() => {
+        dom.globalSearchInput.focus();
+        dom.globalSearchInput.select();
+      }, 30);
+    }
+    // Pre-warm the Decoder index right as the modal opens
+    fetchSearchShard('decoder-index');
+    if ((state.searchQuery || '').trim().length >= 2) {
+      runGlobalSearch();
+    }
+  }
+
+  function closeGlobalSearch() {
+    if (!dom.globalSearchModal) return;
+    closeModal(dom.globalSearchModal);
+  }
+
+  async function runGlobalSearch() {
+    if (!dom.globalSearchStatus || !dom.globalSearchResults) return;
+    const raw = (state.searchQuery || '').trim();
+    const normQ = stripSearchMarks(raw);
+    const tokens = normQ.split(/\s+/).filter((t) => t.length >= 2);
+    if (!tokens.length) {
+      dom.globalSearchStatus.textContent =
+        'Type 2+ characters to search 41,774 verses, 5,515 Decoder cards, 1,245 Exhibits & personal notes.';
+      dom.globalSearchResults.innerHTML = '';
+      return;
+    }
+
+    const scope = state.searchScope || 'all';
+    dom.globalSearchStatus.textContent = 'Searching codex…';
+
+    const shardsNeeded = [];
+    if (scope === 'all' || scope === 'decoder') shardsNeeded.push('decoder-index');
+    if (scope === 'all' || scope === 'ot') shardsNeeded.push('verses-ot');
+    if (scope === 'all' || scope === 'nt') shardsNeeded.push('verses-nt');
+    if (scope === 'all' || scope === 'st') shardsNeeded.push('verses-st');
+
+    const loaded = await Promise.all(shardsNeeded.map((s) => fetchSearchShard(s)));
+    // Abort if query changed mid-fetch
+    if (stripSearchMarks((state.searchQuery || '').trim()) !== normQ || state.searchScope !== scope) return;
+
+    const shardMap = {};
+    shardsNeeded.forEach((s, i) => {
+      shardMap[s] = loaded[i];
+    });
+
+    const matchesAll = (hayNorm) => {
+      for (let i = 0; i < tokens.length; i++) {
+        if (!hayNorm.includes(tokens[i])) return false;
+      }
+      return true;
+    };
+
+    const hits = [];
+    const MAX_COLLECT = 400;
+
+    // 1. Personal Notes
+    if (scope === 'all' || scope === 'notes') {
+      for (const n of state.personalNotes) {
+        const hay = stripSearchMarks(`${n.ref || ''} ${n.text || ''}`);
+        if (matchesAll(hay)) {
+          const exact = hay.includes(normQ) ? 20 : 0;
+          hits.push({
+            kind: 'note',
+            badge: '✎ My Note',
+            score: 120 + exact,
+            chapterId: n.chapterId,
+            verse: Number(n.verse) || 1,
+            ref: n.ref || n.chapterId,
+            title: n.date || 'Personal Note',
+            snippet: n.text || ''
+          });
+          if (hits.length >= MAX_COLLECT) break;
+        }
+      }
+    }
+
+    // 2. Decoder Highlights & Exhibits (compact tuple schema: h=[ch,label,v,type,phrase,preview,body], e=[ch,label,title,sub,v])
+    const dec = shardMap['decoder-index'];
+    if (dec) {
+      for (const h of dec.h || []) {
+        const [cid, lbl, vNum, ty, phrase, preview, body] = h;
+        const hay = stripSearchMarks(`${lbl} ${phrase || ''} ${preview || ''} ${body || ''}`);
+        if (matchesAll(hay)) {
+          const phraseHit = stripSearchMarks(`${phrase || ''} ${preview || ''}`).includes(normQ) ? 35 : 0;
+          const exact = hay.includes(normQ) ? 15 : 0;
+          const cat = CATEGORY_META[ty] || CATEGORY_META.lxx_bridge;
+          const previewMatches = matchesAll(stripSearchMarks(preview || ''));
+          hits.push({
+            kind: 'hl',
+            badge: `${cat.glyph} ${cat.label}`,
+            hlType: ty,
+            score: 100 + phraseHit + exact,
+            chapterId: cid,
+            verse: vNum || 1,
+            ref: `${lbl}:${vNum || 1}`,
+            title: phrase || preview || lbl,
+            snippet: previewMatches ? (preview || body || '') : (body || preview || '')
+          });
+          if (hits.length >= MAX_COLLECT) break;
+        }
+      }
+      for (const ex of dec.e || []) {
+        const [cid, lbl, title, sub, vNum] = ex;
+        const hay = stripSearchMarks(`${lbl} ${title || ''} ${sub || ''}`);
+        if (matchesAll(hay)) {
+          const exact = hay.includes(normQ) ? 20 : 0;
+          hits.push({
+            kind: 'exhibit',
+            badge: '◫ Exhibit',
+            score: 95 + exact,
+            chapterId: cid,
+            verse: vNum || 1,
+            ref: lbl,
+            title: title || lbl,
+            snippet: sub || ''
+          });
+          if (hits.length >= MAX_COLLECT) break;
+        }
+      }
+    }
+
+    // 3. Scripture Verses (NT, OT, 2T — chapter-keyed dict: { chapterId: [label, [[vNum, text], ...]] })
+    const verseShards = [
+      { key: 'verses-nt', label: 'NT · KJV', kind: 'nt', base: 80 },
+      { key: 'verses-ot', label: 'OT · LXX', kind: 'ot', base: 78 },
+      { key: 'verses-st', label: '✦ 2T', kind: 'st', base: 72 }
+    ];
+    for (const vs of verseShards) {
+      const data = shardMap[vs.key];
+      if (!data || typeof data !== 'object') continue;
+      for (const [cid, entry] of Object.entries(data)) {
+        if (!Array.isArray(entry) || !Array.isArray(entry[1])) continue;
+        const lbl = entry[0] || cid;
+        for (const [vNum, vText] of entry[1]) {
+          const hay = stripSearchMarks(`${lbl}:${vNum} ${vText || ''}`);
+          if (matchesAll(hay)) {
+            const exact = hay.includes(normQ) ? 18 : 0;
+            hits.push({
+              kind: vs.kind,
+              badge: vs.label,
+              score: vs.base + exact,
+              chapterId: cid,
+              verse: vNum || 1,
+              ref: `${lbl}:${vNum || 1}`,
+              title: '',
+              snippet: vText || ''
+            });
+            if (hits.length >= MAX_COLLECT) break;
+          }
+        }
+        if (hits.length >= MAX_COLLECT) break;
+      }
+    }
+
+    hits.sort((a, b) => b.score - a.score);
+    const SHOWN_CAP = 80;
+    const shown = hits.slice(0, SHOWN_CAP);
+    const capNote = hits.length >= MAX_COLLECT ? `${MAX_COLLECT}+` : String(hits.length);
+    dom.globalSearchStatus.textContent = hits.length
+      ? `Showing ${shown.length} of ${capNote} matches for “${raw}”`
+      : `No matches found for “${raw}” in this scope.`;
+
+    if (!shown.length) {
+      dom.globalSearchResults.innerHTML = `
+        <div class="gsearch-empty">
+          Try a shorter keyword, switch scope to <strong>All</strong>, or search unaccented Greek (e.g. <code>κατεχω</code>) or Hebrew consonants (e.g. <code>שער</code>).
+        </div>
+      `;
+      return;
+    }
+
+    dom.globalSearchResults.innerHTML = shown
+      .map((item) => {
+        const badgeCls = item.hlType ? `type-${item.hlType}` : `kind-${item.kind}`;
+        return `
+          <button
+            type="button"
+            class="gsearch-item"
+            data-gsearch-ch="${escapeHtml(item.chapterId)}"
+            data-gsearch-v="${item.verse}"
+            data-gsearch-kind="${escapeHtml(item.kind)}"
+            ${item.uid ? `data-gsearch-uid="${escapeHtml(item.uid)}"` : ''}
+          >
+            <div class="gsearch-item-head">
+              <span class="gsearch-ref">${escapeHtml(item.ref)}</span>
+              <span class="gsearch-badge ${escapeHtml(badgeCls)}">${escapeHtml(item.badge)}</span>
+            </div>
+            ${item.title ? `<div class="gsearch-item-title">${buildSearchSnippet(item.title, tokens)}</div>` : ''}
+            ${item.script ? `<div class="gsearch-item-script">${escapeHtml(item.script)}</div>` : ''}
+            <div class="gsearch-item-snippet">${buildSearchSnippet(item.snippet, tokens)}</div>
+          </button>
+        `;
+      })
+      .join('');
   }
 
   function scheduleHideVerseRefPopover() {
@@ -4702,6 +5481,10 @@
           if (v === 0) applyScale(1.0);
           else stepScale(v);
         }
+      });
+      $('#mobileSearchBtn')?.addEventListener('click', () => {
+        dom.mobileToolsMenu.hidden = true;
+        openGlobalSearch();
       });
       $('#mobileThemeBtn')?.addEventListener('click', () => {
         applyTheme(state.theme === 'vigil' ? 'parchment' : 'vigil');
@@ -4968,6 +5751,11 @@
         });
         return;
       }
+      const dssRef = e.target.closest('.inline-dss-ref');
+      if (dssRef) {
+        showDssPopover(dssRef, dssRef.dataset.dssSiglum);
+        return;
+      }
       const chipRef = e.target.closest('.nt-chip[data-ref-jump]');
       if (chipRef) {
         const parsed = parseVerseReference(chipRef.dataset.refJump);
@@ -4986,10 +5774,17 @@
 
     document.addEventListener('mouseout', (e) => {
       if (!e.target || typeof e.target.closest !== 'function') return;
-      const refLeaving = e.target.closest('.inline-verse-ref, .nt-chip[data-ref-jump]');
+      const refLeaving = e.target.closest('.inline-verse-ref, .inline-dss-ref, .nt-chip[data-ref-jump]');
       if (!refLeaving) return;
       const nextEl = e.relatedTarget;
-      if (!nextEl || !nextEl.closest || (!nextEl.closest('#verseRefPopover') && !nextEl.closest('.inline-verse-ref') && !nextEl.closest('.nt-chip[data-ref-jump]'))) {
+      if (
+        !nextEl ||
+        !nextEl.closest ||
+        (!nextEl.closest('#verseRefPopover') &&
+          !nextEl.closest('.inline-verse-ref') &&
+          !nextEl.closest('.inline-dss-ref') &&
+          !nextEl.closest('.nt-chip[data-ref-jump]'))
+      ) {
         scheduleHideVerseRefPopover();
       }
     });
@@ -4997,6 +5792,13 @@
     document.addEventListener(
       'click',
       (e) => {
+        const dssRef = e.target.closest('.inline-dss-ref');
+        if (dssRef) {
+          e.preventDefault();
+          e.stopPropagation();
+          showDssPopover(dssRef, dssRef.dataset.dssSiglum);
+          return;
+        }
         const inlineRef = e.target.closest('.inline-verse-ref');
         if (!inlineRef) return;
         e.preventDefault();
@@ -5038,6 +5840,13 @@
 
       dom.vrefPopover.addEventListener('click', (e) => {
         e.stopPropagation();
+        const dssJump = e.target.closest('[data-dss-pop-jump]');
+        if (dssJump) {
+          const chId = dssJump.dataset.dssPopJump;
+          const vNum = parseInt(dssJump.dataset.dssPopVerse, 10) || 1;
+          hideVerseRefPopover(true);
+          jumpToVerseRefBookmark(chId, vNum);
+        }
       });
     }
 
@@ -5048,11 +5857,97 @@
       });
     }
 
+    if (dom.vrefPopMtBtn) {
+      dom.vrefPopMtBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        state.vrefPopShowMt = !state.vrefPopShowMt;
+        const p = state.vrefActivePayload;
+        if (p && p.anchorEl) {
+          showVerseRefPopover(p.anchorEl, { ...p, forceRepaint: true });
+        }
+      });
+    }
+
     if (dom.vrefPopGoBtn) {
       dom.vrefPopGoBtn.addEventListener('click', (e) => {
         e.stopPropagation();
         const t = state.activeVerseRefTarget;
+        if (t && t.isDss) {
+          hideVerseRefPopover(true);
+          state.canonFilter = 'DSS';
+          openBookPicker({ view: 'books' });
+          return;
+        }
         if (t && t.chapterId) jumpToVerseRefBookmark(t.chapterId, t.verseNum);
+      });
+    }
+
+    // Masthead OT MT/KJV + Pointed Hebrew parallel toggle
+    if (dom.mtParallelToggle) {
+      dom.mtParallelToggle.addEventListener('click', () => {
+        cycleMtMode();
+      });
+    }
+
+    // Global Concordance Search modal triggers
+    if (dom.globalSearchBtn) {
+      dom.globalSearchBtn.addEventListener('click', () => openGlobalSearch());
+    }
+    if (dom.closeGlobalSearchBtn) {
+      dom.closeGlobalSearchBtn.addEventListener('click', () => closeGlobalSearch());
+    }
+    if (dom.globalSearchModal) {
+      dom.globalSearchModal.addEventListener('click', (e) => {
+        if (e.target === dom.globalSearchModal) {
+          closeGlobalSearch();
+          return;
+        }
+        const scopeBtn = e.target.closest('[data-gsearch-scope]');
+        if (scopeBtn) {
+          state.searchScope = scopeBtn.dataset.gsearchScope;
+          dom.globalSearchScopes.querySelectorAll('[data-gsearch-scope]').forEach((b) => {
+            b.classList.toggle('active', b.dataset.gsearchScope === state.searchScope);
+          });
+          runGlobalSearch();
+          return;
+        }
+        const hitBtn = e.target.closest('[data-gsearch-ch]');
+        if (hitBtn) {
+          const chId = hitBtn.dataset.gsearchCh;
+          const vNum = parseInt(hitBtn.dataset.gsearchV, 10) || 1;
+          const kind = hitBtn.dataset.gsearchKind;
+          const uid = hitBtn.dataset.gsearchUid || null;
+          closeGlobalSearch();
+          navigateToVerseBookmark({ chapterId: chId, verseNum: vNum, uid, pushHistory: true }).then(() => {
+            if (kind === 'exhibit' && getChapterExhibits().length) {
+              state.activeTab = 'exhibits';
+              renderInspector();
+            } else if (kind === 'note') {
+              state.activeTab = 'notes';
+              state.notesScope = 'chapter';
+              state.focusedNoteVerse = vNum;
+              renderInspector();
+            }
+          });
+        }
+      });
+    }
+    if (dom.globalSearchInput) {
+      dom.globalSearchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        if (state.searchDebounce) clearTimeout(state.searchDebounce);
+        state.searchDebounce = setTimeout(() => runGlobalSearch(), 140);
+      });
+      dom.globalSearchInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeGlobalSearch();
+        } else if (e.key === 'Enter') {
+          const firstHit = dom.globalSearchResults?.querySelector('[data-gsearch-ch]');
+          if (firstHit) {
+            e.preventDefault();
+            firstHit.click();
+          }
+        }
       });
     }
 
@@ -5179,7 +6074,10 @@
 
       if (e.target.closest('[data-toggle-composer]')) {
         state.composerOpen = !state.composerOpen;
-        if (state.composerOpen) {
+        if (!state.composerOpen) {
+          state.editingNoteId = null;
+        } else {
+          state.editingNoteId = null;
           const curSig = getSignalByUid(state.selectedUid);
           state.composerVerse = curSig ? curSig.verseNum : 1;
         }
@@ -5200,6 +6098,12 @@
         return;
       }
 
+      const editNoteBtn = e.target.closest('[data-edit-local-note]');
+      if (editNoteBtn) {
+        startEditLocalNote(editNoteBtn.dataset.editLocalNote);
+        return;
+      }
+
       const delNoteBtn = e.target.closest('[data-delete-local-note]');
       if (delNoteBtn) {
         deleteLocalNote(delNoteBtn.dataset.deleteLocalNote);
@@ -5208,6 +6112,34 @@
 
       if (e.target.closest('[data-export-notes]')) {
         exportPersonalNotesJson();
+        return;
+      }
+
+      if (e.target.closest('[data-export-notes-md]')) {
+        exportPersonalNotesMarkdown();
+        return;
+      }
+
+      if (e.target.closest('[data-import-notes]')) {
+        const inp = $('#notesImportFile');
+        if (inp) inp.click();
+        return;
+      }
+
+      const propTrackBtn = e.target.closest('[data-prophecy-track]');
+      if (propTrackBtn) {
+        state.prophecyTrack = propTrackBtn.dataset.prophecyTrack;
+        renderClocksTab();
+        return;
+      }
+
+      const propJumpBtn = e.target.closest('[data-prophecy-jump]');
+      if (propJumpBtn) {
+        const targetCh = propJumpBtn.dataset.prophecyJump;
+        const targetV = parseInt(propJumpBtn.dataset.prophecyVerse, 10) || 1;
+        if (targetCh && hasChapterInCodex(targetCh)) {
+          navigateToVerseBookmark({ chapterId: targetCh, verseNum: targetV, pushHistory: true });
+        }
         return;
       }
 
@@ -5270,6 +6202,28 @@
         state.notesQuery = e.target.value;
         const listEl = $('#notesResultsList');
         if (listEl) listEl.innerHTML = renderNotesListContent();
+      }
+    });
+
+    // Import JSON backup inside My Notes tab
+    dom.inspectorBody.addEventListener('change', (e) => {
+      if (e.target && e.target.id === 'notesImportFile' && e.target.files && e.target.files[0]) {
+        const file = e.target.files[0];
+        const reader = new FileReader();
+        reader.onload = () => {
+          const res = importPersonalNotesJsonText(reader.result);
+          const statusEl = $('#notesImportStatus');
+          if (statusEl) {
+            statusEl.hidden = false;
+            statusEl.textContent = res.error
+              ? res.error
+              : res.added > 0
+              ? `Imported ${res.added} new note${res.added > 1 ? 's' : ''} into local storage.`
+              : 'All notes in that backup are already present.';
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = '';
       }
     });
 
@@ -5541,10 +6495,16 @@
 
     // Global Keyboard Shortcuts
     window.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) {
+        e.preventDefault();
+        openGlobalSearch();
+        return;
+      }
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
 
       if (e.key === 'Escape') {
         closeBookPicker();
+        closeGlobalSearch();
         closeModal(dom.exhibitLightbox);
         closeModal(dom.importModal);
         closeModal(dom.aboutModal);
@@ -5555,6 +6515,11 @@
         hideTooltip();
         hideGlossPopover(true);
         hideVerseRefPopover(true);
+      } else if (e.key === '/') {
+        e.preventDefault();
+        openGlobalSearch();
+      } else if (e.key === 'm' || e.key === 'M') {
+        cycleMtMode();
       } else if (e.key === 'Backspace' && state.trailIndex > 0) {
         e.preventDefault();
         goBackInTrail();

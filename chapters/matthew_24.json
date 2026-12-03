@@ -73,6 +73,14 @@
           "anchor": "nested_clocks",
           "exhibit_id": "matt24_rev6_matrix"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "the beginning of sorrows",
+          "greek": "ἀρχὴ ὠδίνων",
+          "tag": "Birth Pangs",
+          "tip": "Greek `ὠδίνων` (*labor pains*, not mere sadness) — exact LXX birth-pang idiom of **Isaiah 13:8**, **26:17**, **Micah 4:9–10**, and **1 Thessalonians 5:3**."
+        }
       ]
     },
     {
@@ -122,6 +130,14 @@
           "clock": "crisis_3_5",
           "anchor": "nested_clocks",
           "exhibit_id": "matt24_rev6_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the abomination of desolation",
+          "greek": "τὸ βδέλυγμα τῆς ἐρημώσεως",
+          "tag": "Daniel 9 / 11 / 12 Key",
+          "tip": "Verbatim LXX/Theodotion phrase from **Daniel 9:27**, **11:31**, and **12:11** — Jesus explicitly directs readers back to Daniel (“whoso readeth, let him understand”)."
         }
       ]
     },

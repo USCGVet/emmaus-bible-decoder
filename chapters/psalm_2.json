@@ -29,7 +29,13 @@
           "nt_key": "Acts 4:25–28; Revelation 11:15 (τοῦ κυρίου ἡμῶν καὶ τοῦ χριστοῦ αὐτοῦ)",
           "note": "Psalm 2:2 is the foundational source of the royal title Χριστός ('Anointed One'). The Jerusalem church quotes this exact LXX wording in Acts 4:25–26 to frame the crucifixion conspiracy, and Revelation 11:15 echoes the exact pair ('our Lord and His Christ') at the Seventh Trumpet.",
           "confidence": "locked",
-          "anchor": "hebrews_9_trigger"
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "psalm2_coronation_charter",
+          "dss_witness": {
+            "scroll": "4Q174 (Florilegium / Midrash on Eschatology)",
+            "date": "~50–25 BC (Qumran Cave 4)",
+            "text": "Quotes **Psalm 2:1–2** directly right after **2 Samuel 7:11–14** and interprets the raging nations as the **end-time war against “the Elect of Israel”** and the coming Branch of David — proving pre-Christian Jews read Psalm 2 messianically and eschatologically (just like **Acts 4:25–27**)."
+          }
         }
       ],
       "glosses": [
@@ -55,7 +61,8 @@
           "note": "Where modern MT-based English Bibles say 'cords,' the ~200 BC Septuagint explicitly renders the rebellion as throwing off God's _yoke_ (ζυγόν). That Greek bridge links the nations' rebellion here directly to Hananiah snapping Jeremiah's wooden yoke (Jer 28:10–13) and Jesus offering His easy yoke (Matt 11:29–30).",
           "confidence": "locked",
           "clock": "macro_2000",
-          "anchor": "jeremiah_28_blueprint"
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "psalm2_coronation_charter"
         }
       ]
     },
@@ -87,7 +94,8 @@
           "nt_key": "Acts 13:33; Hebrews 1:5; Hebrews 5:5; Isaiah 26:19",
           "note": "In ancient Near Eastern law, 'Today I have begotten you' is a formal royal adoption/coronation decree (חֹק). Crucially, Paul decodes 'Today' in Acts 13:33 not as Bethlehem, but as the Resurrection—and Hebrews 5:5 ties it to Christ's installation as eternal High Priest.",
           "confidence": "locked",
-          "anchor": "hebrews_9_trigger"
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "psalm2_coronation_charter"
         }
       ]
     },
@@ -110,7 +118,8 @@
           "note": "Classic MT vs. LXX vowel shift: the unpointed Hebrew consonants תרעם can be vocalized either tero'em ('break them,' MT) or tir'em ('shepherd them,' LXX ποιμανεῖς). Revelation 2:27, 12:5, and 19:15 _all_ follow the Septuagint ('shepherd them with a rod of iron')—connecting directly to Jeremiah 28:14's unbreakable Iron Yoke.",
           "confidence": "locked",
           "clock": "outer_7",
-          "anchor": "jeremiah_28_blueprint"
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "psalm2_coronation_charter"
         },
         {
           "phrase": "thou shalt dash them in pieces as a potter's vessel",
@@ -121,7 +130,8 @@
           "nt_key": "Romans 9:21–23; Revelation 2:27; Jeremiah 28:3; Jeremiah 28:13",
           "note": "Look at the twin Greek locks hidden here: σκεῦος ('vessel,' matching Jeremiah 28:3's temple σκεύη and Paul's potter-and-vessels argument in Rom 9:21–23) and συντρίβω ('shatter,' the exact verb in LXX Jer 35:13 for snapping the wooden bars). Rebel nations that shatter the wooden yoke become potter's vessels shattered under the rod of iron.",
           "confidence": "locked",
-          "anchor": "jeremiah_28_blueprint"
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "psalm2_coronation_charter"
         }
       ],
       "glosses": [
@@ -157,8 +167,56 @@
           "note": "Notice the Hebrew adverb כִּמְעַט ('in a little / suddenly')—the exact root behind Isaiah 26:20's כִּמְעַט־רֶגַע ('for a little moment,' LXX μικρὸν ὅσον ὅσον). The psalm closes with the same binary choice as Isaiah 26:20–21: shelter in the Son before His wrath flashes forth.",
           "confidence": "strong_echo",
           "clock": "wrath_1",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "psalm2_coronation_charter"
         }
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "psalm2_coronation_charter",
+      "type": "table",
+      "title": "Psalm 2 — The Coronation Charter of the Anointed Son",
+      "subtitle": "One of the most frequently quoted Psalms in the New Testament, uniting Messiah’s Sonship, resurrection vindication, and iron-scepter reign.",
+      "verses": [
+        2,
+        3,
+        7,
+        9,
+        12
+      ],
+      "columns": [
+        "Psalm 2 Verse",
+        "LXX / MT Feature",
+        "New Testament Fulfillment"
+      ],
+      "rows": [
+        [
+          "“Against the Lord & His Christ” (v. 2)",
+          "LXX κατὰ τοῦ χριστοῦ αὐτοῦ (MT מְשִׁיחוֹ)",
+          "Quoted verbatim in Acts 4:25–27 of Herod, Pilate & Gentiles; Rev 11:15"
+        ],
+        [
+          "“Cast away their yoke” (v. 3)",
+          "LXX ζυγόν (yoke) vs. MT “cords” (עֲבֹתֵימוֹ)",
+          "Inverted by Jesus’s gentle yoke (Matt 11:29–30) & Jer 28 yoke typology"
+        ],
+        [
+          "“Thou art My Son, today…” (v. 7)",
+          "Verbatim LXX υἱός μου εἶ σύ",
+          "Acts 13:33 (resurrection); Hebrews 1:5 & 5:5 (eternal Son & Priest)"
+        ],
+        [
+          "“Rule them with a rod of iron” (v. 9)",
+          "LXX ποιμανεῖς (shepherd/rule) vs. MT “break”",
+          "Verbatim LXX in Revelation 2:27, 12:5 & 19:15 (ῥάβδῳ σιδηρᾷ)"
+        ],
+        [
+          "“Blessed are all who trust in Him” (v. 12)",
+          "MT “Kiss the Son” (נַשְּׁקוּ־בַר) / LXX “lay hold of instruction”",
+          "Refuge in the Son before His wrath is kindled (John 3:36; Rev 6:16–17)"
+        ]
       ]
     }
   ]

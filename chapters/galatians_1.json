@@ -116,7 +116,20 @@
     {
       "verse": 15,
       "text": "But when it pleased God, who separated me from my mother’s womb, and called me by his grace,",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "who separated me from my mother’s womb, and called me by his grace,",
+          "type": "lxx_bridge",
+          "preview": "Direct Servant-Song & Jeremiah prophetic call (`ἐκ κοιλίας μητρός μου`, verbatim LXX Isaiah 49:1 & Jeremiah 1:5!) → Paul places his Gentile-apostle commission squarely inside the OT prophetic lineage — refuting every claim that his Gospel was second-hand.",
+          "hebrew": "מִבֶּטֶן אִמִּי קְרָאָנִי [Isa 49:1; cf. Jer 1:5] (“From my mother’s womb He called me”)",
+          "lxx_greek": "ὁ ἀφορίσας με ἐκ κοιλίας μητρός μου καὶ καλέσας διὰ τῆς χάριτος αὐτοῦ [LXX Isa 49:1 ἐκ κοιλίας μητρός μου ἐκάλεσεν] (“Who set me apart from my mother’s womb and called me by His grace”)",
+          "nt_key": "Isaiah 49:1–6; Jeremiah 1:5; Acts 9:15; Acts 13:47; Romans 1:1",
+          "note": "Look at the double OT lock in **vv. 15–16**: **`ἐκ κοιλίας μητρός μου`** lifts **LXX Isaiah 49:1** verbatim (the Servant called from the womb to be *“a light to the Gentiles,”* Isa 49:6) alongside **Jeremiah 1:5** (*“prophet to the nations”*). Even before Damascus, God’s sovereign call shaped Paul’s mission.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "gal1_one_gospel"
+        }
+      ]
     },
     {
       "verse": 16,

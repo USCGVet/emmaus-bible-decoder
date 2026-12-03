@@ -41,7 +41,20 @@
     {
       "verse": 4,
       "text": "For every creature of God is good, and nothing to be refused, if it be received with thanksgiving:",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "For every creature of God is good, and nothing to be refused, if it be received with thanksgiving:",
+          "type": "legal_covenant",
+          "preview": "Direct Genesis 1:31 creation verdict (`πᾶν κτίσμα θεοῦ καλόν`) overturning ascetic false teachers (v. 3) → False teachers who forbid marriage and foods attack the Creator’s own “very good” verdict (Gen 1:31; 2:18; 9:3).",
+          "hebrew": "וַיַּרְא אֱלֹהִים אֶת־כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה־טוֹב מְאֹד [Gen 1:31] (“And God saw everything that He had made, and behold, it was very good”)",
+          "lxx_greek": "πᾶν κτίσμα θεοῦ καλόν, καὶ οὐδὲν ἀπόβλητον [echoing LXX Gen 1:31 καλὰ λίαν & Ps 23:1] (“Every creature of God is good, and nothing is to be rejected”)",
+          "nt_key": "Genesis 1:31; Genesis 2:18; Genesis 9:3; Mark 7:19; Acts 10:15; Romans 14:14",
+          "note": "Notice how Paul refutes proto-Gnostic asceticism (**v. 3** — forbidding marriage and foods) using **Genesis 1–2** itself: matter is not evil, marriage is God’s own creation ordinance, and every meal received in thanksgiving and God’s Word (v. 5) honors the Creator.",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "1tim4_doctrine"
+        }
+      ]
     },
     {
       "verse": 5,

@@ -77,7 +77,8 @@
           "nt_key": "Matthew 13:32; Mark 4:32; Luke 13:19",
           "note": "Jesus borrows this exact imperial-tree image from Daniel 4:12 (and Ezek 17:23) when describing the Kingdom of Heaven starting as a tiny mustard seed yet outgrowing Babylon’s world-tree so the birds of the air nest in its branches—subverting worldly empire from below.",
           "confidence": "locked",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "daniel4_watchers_kingdom"
         }
       ]
     },
@@ -95,7 +96,8 @@
           "nt_key": "Deuteronomy 32:8; Job 38:7; 1 Timothy 5:21",
           "note": "Aramaic ‘ir (‘Watcher / Sleepless One’) reveals heavenly governance operating as a formal judicial council (v. 17: ‘by the decree of the Watchers’) that issues binding verdicts over earthly empires—matching the Divine Council framework of Deuteronomy 32:8 and Job 38:7.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "daniel4_watchers_kingdom"
         }
       ],
       "glosses": [
@@ -126,7 +128,8 @@
           "note": "The felled world-tree is _not_ uprooted—its root-stump stays banded in iron and bronze (the exact metals of Daniel 2’s 3rd and 4th world empires, Greece and Rome). Typologically, Babylon’s imperial root survives underground through subsequent empires until it resurfaces in the end-time Beast.",
           "confidence": "strong_echo",
           "clock": "outer_7",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "daniel4_watchers_kingdom"
         }
       ]
     },
@@ -144,7 +147,8 @@
           "note": "Directly establishes Anchor E’s 7-Year Outer Frame: imperial hubris loses human rationality and is handed the heart of a beast (θηρίον) for ‘seven times’ (ἑπτὰ καιροί—seven years, cf. Dan 7:25’s 3.5 ‘times’ = half of seven) until it acknowledges that ‘the heavens do rule’ (v. 26).",
           "confidence": "strong_echo",
           "clock": "outer_7",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "daniel4_watchers_kingdom"
         }
       ]
     },
@@ -226,7 +230,8 @@
           "nt_key": "Revelation 14:8; Revelation 17:5; Revelation 18:2",
           "note": "Daniel 4:30 is the sole Old Testament source of the exact phrase ‘Babylon the Great’ (Βαβυλὼν ἡ μεγάλη). John lifts this title verbatim throughout Revelation 14–18 to frame the final self-exalting world system that falls in a single hour while boasting in its own glory.",
           "confidence": "locked",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "daniel4_watchers_kingdom"
         }
       ]
     },
@@ -263,7 +268,8 @@
           "nt_key": "Romans 9:20; Romans 9:23; Exodus 9:16",
           "note": "After seven years of beast-humbling, the pagan emperor confesses absolute divine sovereignty—using the exact rhetorical challenge (‘Who can say to Him, What have you done?’) that Paul echoes in Romans 9:20 alongside Exodus 9:16 and Jeremiah 28:3’s clay vessels.",
           "confidence": "locked",
-          "anchor": "jeremiah_28_blueprint"
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "daniel4_watchers_kingdom"
         }
       ]
     },
@@ -279,5 +285,48 @@
     }
   ],
   "lxx_chapter": 4,
-  "lxx_structural_note": "Daniel 4 is preserved in Aramaic (MT) and two distinct Greek witnesses—Old Greek (OG) and Theodotion (which became the standard church LXX text). Notably, Theodotion transliterates Aramaic עִיר (‘Watcher’) directly as ιρ in v. 13 and supplies Jesus’ exact Mustard Seed phrase (κατασκηνοῦν ἐν τοῖς κλάδοις αὐτοῦ, v. 12) and Revelation’s title Βαβυλὼν ἡ μεγάλη (v. 30)."
+  "lxx_structural_note": "Daniel 4 is preserved in Aramaic (MT) and two distinct Greek witnesses—Old Greek (OG) and Theodotion (which became the standard church LXX text). Notably, Theodotion transliterates Aramaic עִיר (‘Watcher’) directly as ιρ in v. 13 and supplies Jesus’ exact Mustard Seed phrase (κατασκηνοῦν ἐν τοῖς κλάδοις αὐτοῦ, v. 12) and Revelation’s title Βαβυλὼν ἡ μεγάλη (v. 30).",
+  "exhibits": [
+    {
+      "id": "daniel4_watchers_kingdom",
+      "type": "table",
+      "title": "Daniel 4 — The Watchers’ Decree, Seven Times & Babylon’s Humbled Pride",
+      "subtitle": "Nebuchadnezzar’s own royal testimony declares that the Most High rules every earthly empire — introducing the “Watchers” motif and the boast Paul flips onto Christ.",
+      "verses": [
+        12,
+        13,
+        15,
+        16,
+        30,
+        35
+      ],
+      "columns": [
+        "Daniel 4 Detail",
+        "Aramaic / LXX Witness",
+        "NT & Second Temple Echo"
+      ],
+      "rows": [
+        [
+          "Birds lodging in the cosmic tree (v. 12)",
+          "World-empire canopy shading the nations",
+          "Matthew 13:32 — Jesus contrasts Nebuchadnezzar’s pride-tree with the humble Mustard Seed"
+        ],
+        [
+          "“A Watcher and a Holy One” (v. 13)",
+          "Aram. עִיר וְקַדִּישׁ (ir ve-qaddish) / LXX ἄγγελος / εἴρ",
+          "Heavenly council decree (expanded extensively in 1 Enoch 1–36; CD 2:18)"
+        ],
+        [
+          "“Is not this great Babylon… by the might of my power?” (v. 30)",
+          "LXX ἐν τῷ κράτει τῆς ἰσχύος μου",
+          "Paul hijacks this exact 5-word Greek boast and assigns it to Christ in Ephesians 6:10!"
+        ],
+        [
+          "“His dominion is an everlasting dominion” (vv. 34–35)",
+          "Gentile emperor confesses Israel’s God",
+          "Revelation 11:15 — earthly kingdoms become the Kingdom of our Lord and His Christ"
+        ]
+      ]
+    }
+  ]
 }

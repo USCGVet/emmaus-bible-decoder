@@ -76,6 +76,14 @@
           "anchor": "politeia_commonwealth",
           "exhibit_id": "1cor3_ps94_inheritance_table"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "other foundation can no man lay",
+          "greek": "Θεμέλιον ἄλλον οὐδεὶς δύναται θεῖναι",
+          "tag": "Isaiah 28:16 Cornerstone",
+          "tip": "Echoes **LXX Isaiah 28:16** (*“I lay for the foundations [θεμέλια] of Zion a precious cornerstone”*): Christ alone is the Temple’s bedrock."
+        }
       ]
     },
     {
@@ -98,6 +106,14 @@
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "1cor3_ps94_inheritance_table"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the fire shall try every man’s work",
+          "greek": "τὸ πῦρ δοκιμάσει",
+          "tag": "Refiner’s Assay",
+          "tip": "Greek `δοκιμάζω` (*assay/test metal in fire*, **LXX Zechariah 13:9**; **Malachi 3:2–3**; **Jeremiah 6:27**): tests the durability of a believer’s ministry, not their justification (v. 15)."
         }
       ]
     },

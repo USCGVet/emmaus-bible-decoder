@@ -68,7 +68,8 @@
           "nt_key": "Revelation 11:11; John 20:22 (ἐνεφύσησεν); Isaiah 26:19",
           "note": "Two exact LXX lifts converge here: v. 9’s imperative ‘breathe’ (ἐμφύσησον) reappears in John 20:22 when the risen Jesus breathes the Spirit onto the disciples, and v. 10’s ‘the Spirit entered them and they stood upon their feet’ is lifted almost word-for-word in Revelation 11:11 for the Two Witnesses’ resurrection.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel37_bones_two_sticks"
         }
       ],
       "glosses": [
@@ -93,7 +94,8 @@
           "nt_key": "Deuteronomy 32:36; Isaiah 26:17; Hosea 6:2",
           "note": "Anchor A’s decisive distinction: Ezekiel 37 does not picture a self-reliant secular military state—it pictures a slain people whose human strength is 100% spent (Deut 32:36) and whose hope is dead, forcing an unmistakable supernatural resurrection.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel37_bones_two_sticks"
         }
       ]
     },
@@ -111,7 +113,8 @@
           "note": "Notice the sequence locked explicitly in vv. 12–14: open the graves → raise the slain remnant → put God’s Spirit in them → settle them in their own Edenic land (Ezek 36:35). Matthew 27:52 (‘the tombs were opened’) gives the firstfruits preview right at Christ’s crucifixion/resurrection.",
           "confidence": "locked",
           "clock": "macro_2000",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel37_bones_two_sticks"
         }
       ]
     },
@@ -173,7 +176,8 @@
           "nt_key": "Ephesians 2:14; Ephesians 2:19; Romans 11:25",
           "note": "The reuniting of Judah and Ephraim (vv. 16–22) repairs the Solomonic split—and establishes the constitutional template Paul applies in Ephesians 2:14–19 when Gentile believers are naturalized as fellow citizens (συμπολῖται) into Israel’s single Messianic commonwealth.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel37_bones_two_sticks"
         }
       ],
       "glosses": [
@@ -203,7 +207,8 @@
           "nt_key": "John 10:16 (εἷς ποιμήν); Luke 1:32–33; Psalm 2:9",
           "note": "When Jesus announces in John 10:16 that He will bring ‘other sheep’ so there will be ‘one flock, one shepherd’ (εἷς ποιμήν), He lifts this exact phrase from Ezekiel 37:24—claiming the throne of ‘My servant David’ and binding Jew and Gentile under one Shepherd.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel37_bones_two_sticks"
         }
       ]
     },
@@ -225,7 +230,8 @@
           "nt_key": "2 Corinthians 6:16; Revelation 21:3; Hebrews 13:20; Jeremiah 28:9",
           "note": "Both Paul (2 Cor 6:16) and John (Rev 21:3, ‘Behold, the tabernacle/dwelling of God is with men… they will be His people’) quote v. 27 directly—tying the everlasting covenant of peace (διαθήκη εἰρήνης) to the permanent return of the Glory that departed in Ezekiel 8–11.",
           "confidence": "locked",
-          "anchor": "hebrews_9_trigger"
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "ezekiel37_bones_two_sticks"
         }
       ]
     },
@@ -241,5 +247,48 @@
     }
   ],
   "lxx_chapter": 37,
-  "lxx_structural_note": "MT Ezekiel 37 = LXX Ezekiel 37 (notably, the ~AD 200 Greek Papyrus 967 places ch. 38–39 before ch. 37, while MT/Codex Vaticanus keep the 37 → 38 → 39 order). LXX Ezekiel 37 directly supplies Jesus’ ‘one shepherd’ (ποιμὴν εἷς, John 10:16), John 20:22’s breathing of the Spirit (ἐμφυσάω), Revelation 11:11’s ‘stood on their feet,’ and Revelation 21:3’s dwelling tabernacle."
+  "lxx_structural_note": "MT Ezekiel 37 = LXX Ezekiel 37 (notably, the ~AD 200 Greek Papyrus 967 places ch. 38–39 before ch. 37, while MT/Codex Vaticanus keep the 37 → 38 → 39 order). LXX Ezekiel 37 directly supplies Jesus’ ‘one shepherd’ (ποιμὴν εἷς, John 10:16), John 20:22’s breathing of the Spirit (ἐμφυσάω), Revelation 11:11’s ‘stood on their feet,’ and Revelation 21:3’s dwelling tabernacle.",
+  "exhibits": [
+    {
+      "id": "ezekiel37_bones_two_sticks",
+      "type": "table",
+      "title": "Ezekiel 37 — Resurrection Breath & Two Sticks Made One",
+      "subtitle": "Pairs Israel’s national and bodily resurrection (vv. 1–14) with the reunification of Judah and Ephraim under an everlasting Covenant of Peace (vv. 15–28).",
+      "verses": [
+        10,
+        11,
+        12,
+        22,
+        24,
+        26
+      ],
+      "columns": [
+        "Ezekiel 37 Movement",
+        "LXX / Hebrew Key",
+        "New Testament Echo"
+      ],
+      "rows": [
+        [
+          "Breath enters slain; stand on feet (v. 10)",
+          "LXX εἰσῆλθεν εἰς αὐτοὺς τὸ πνεῦμα καὶ ἔζησαν",
+          "Revelation 11:11 — Breath of life enters the Two Witnesses verbatim"
+        ],
+        [
+          "“I will open your tombs” (v. 12)",
+          "LXX ἀνοίγω ὑμῶν τὰ μνήματα",
+          "Matthew 27:52 & John 5:28–29 (all in the tombs hear His voice)"
+        ],
+        [
+          "Two sticks made one nation (vv. 19–22)",
+          "Judah + Joseph united under King David",
+          "John 10:16 & Ephesians 2:14 (“made both one”)"
+        ],
+        [
+          "Everlasting Covenant of Peace & Sanctuary (vv. 26–28)",
+          "LXX διαθήκην εἰρήνης · ἡ κατασκήνωσίς μου",
+          "2 Corinthians 6:16 & Revelation 21:3 (“tabernacle of God with men”)"
+        ]
+      ]
+    }
+  ]
 }

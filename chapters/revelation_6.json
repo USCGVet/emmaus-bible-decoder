@@ -31,6 +31,14 @@
           "anchor": "nested_clocks",
           "exhibit_id": "rev6_seals_ot_matrix"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "behold a white horse: and he that sat on him had a bow",
+          "greek": "ἵππος λευκός, καὶ ὁ καθήμενος ἐπ᾿ αὐτῷ ἔχων τόξον",
+          "tag": "Zechariah 1 & 6 Patrol",
+          "tip": "Echoes **Zechariah 1:8** and **6:1–8** (colored horses patrolling the earth), wearing a victor’s `στέφανος` (wreath-crown) rather than Christ’s many royal `διαδήματα` (**Revelation 19:12**)."
+        }
       ]
     },
     {
@@ -75,6 +83,14 @@
           "note": "In 1st-century Rome, one denarius was a full day’s labor wage (Matt 20:2), and one choinix (~1 quart) of wheat was a single soldier’s daily ration—meaning a 10×–12× famine-inflation surge where working all day buys only survival grain (and barley for a family), echoing Ezekiel 4:16’s weighed siege-bread while sparing luxury oil and wine (or signaling partial restraint before total collapse).",
           "confidence": "locked",
           "anchor": "nested_clocks"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "A measure of wheat for a penny",
+          "greek": "Χοῖνιξ σίτου δηναρίου",
+          "tag": "Siege Rationing",
+          "tip": "A `χοῖνιξ` (~1 quart, one day’s survival ration) costing a full day’s wage (`δηνάριον`) — echoing the weighed famine-bread of **Ezekiel 4:10, 16** and **Leviticus 26:26**."
         }
       ]
     },

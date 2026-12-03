@@ -38,7 +38,8 @@
           "nt_key": "Luke 19:10; John 10:10–13; Zechariah 11:16–17; Isaiah 56:10–12",
           "note": "Notice the exact Greek participle in v. 4 & 16—τὸ ἀπολωλός (‘that which was lost’)—lifted verbatim in Luke 19:10 (‘the Son of Man came to seek and to save the lost,’ ζητῆσαι καὶ σῶσαι τὸ ἀπολωλός). The same checklist of neglected duties reappears in Zechariah 11:16 as the profile of the foolish/worthless Antichrist shepherd.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel34_one_shepherd"
         }
       ]
     },
@@ -85,7 +86,8 @@
           "nt_key": "John 10:11; Luke 15:4–6; Luke 19:10; John 1:14",
           "note": "God strips the corrupt leaders of authority and swears ‘I Myself, even I’ will personally search out and visit (LXX ἐπισκέψομαι — same visitation verb as Luke 1:68; 19:44) His scattered flock—proving Jesus’ claim ‘I am the Good Shepherd’ (John 10:11) is an explicit claim to be Yahweh incarnate.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel34_one_shepherd"
         }
       ]
     },
@@ -127,7 +129,8 @@
           "nt_key": "Matthew 25:31–33; Revelation 20:12",
           "note": "Jesus’ Olivet separation of the nations as a shepherd separates sheep from goats (Matt 25:32) draws directly on Ezekiel 34:17–22—showing Messiah exercises the exact judicial prerogative Yahweh claims for Himself here.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel34_one_shepherd"
         }
       ]
     },
@@ -169,7 +172,8 @@
           "nt_key": "John 10:16; Ezekiel 37:24; Psalm 2:9; Hebrews 13:20",
           "note": "Even though Yahweh says ‘I Myself will shepherd them’ in vv. 11 & 15, He simultaneously announces ‘I will raise up (ἀναστήσω — resurrection verb!) one shepherd, My servant David’—uniting Yahweh’s divine identity and the Davidic Messiah in one Person (John 10:11, 16, 30).",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel34_one_shepherd"
         }
       ],
       "glosses": [
@@ -209,7 +213,8 @@
           "nt_key": "Jeremiah 28:13; Jeremiah 28:14; Ezekiel 37:26; Ephesians 2:14",
           "note": "Uses the identical Hebrew (‘bars of their yoke,’ motot ul) and LXX Greek (συντρίβω + ζυγός) vocabulary as Jeremiah 28:13–14 and Psalm 2:3—paired with the everlasting ‘covenant of peace’ (v. 25, διαθήκη εἰρήνης) and secure Edenic dwelling (vv. 25–28, leading straight into Ezek 37–38).",
           "confidence": "locked",
-          "anchor": "jeremiah_28_blueprint"
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "ezekiel34_one_shepherd"
         }
       ]
     },
@@ -241,11 +246,55 @@
           "nt_key": "John 10:16; Ezekiel 37:27; Ephesians 2:19",
           "note": "Ezekiel closes the oracle by decoding his own metaphor in Hebrew: ‘you are Adam (mankind), and I am your God’—revealing that Israel’s restored flock stands as the covenant pattern for redeemed humanity.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel34_one_shepherd"
         }
       ]
     }
   ],
   "lxx_chapter": 34,
-  "lxx_structural_note": "MT Ezekiel 34 = LXX Ezekiel 34. The Septuagint bridges directly into Jesus’ Good Shepherd discourse (John 10:11–16, ποιμένα ἕνα in v. 23) and the Sheep & Goats verdict (Matt 25:32, κριῶν καὶ τράγων in v. 17). Notably in v. 31, MT explicitly decodes the metaphor (‘you are Adam/mankind,’ אָדָם אַתֶּם) where the LXX omits the word ‘men.’"
+  "lxx_structural_note": "MT Ezekiel 34 = LXX Ezekiel 34. The Septuagint bridges directly into Jesus’ Good Shepherd discourse (John 10:11–16, ποιμένα ἕνα in v. 23) and the Sheep & Goats verdict (Matt 25:32, κριῶν καὶ τράγων in v. 17). Notably in v. 31, MT explicitly decodes the metaphor (‘you are Adam/mankind,’ אָדָם אַתֶּם) where the LXX omits the word ‘men.’",
+  "exhibits": [
+    {
+      "id": "ezekiel34_one_shepherd",
+      "type": "table",
+      "title": "Ezekiel 34 — YHWH Himself as Shepherd & “My Servant David”",
+      "subtitle": "Exposes predatory shepherds and promises that God Himself will search out His scattered flock and set One Shepherd over them.",
+      "verses": [
+        4,
+        11,
+        17,
+        23,
+        27,
+        31
+      ],
+      "columns": [
+        "Ezekiel 34 Promise",
+        "Covenant Significance",
+        "Gospel Fulfillment"
+      ],
+      "rows": [
+        [
+          "Scattered sheep with no shepherd (vv. 4–6)",
+          "Indictment of Israel’s self-serving leaders",
+          "Matthew 9:36 — Jesus moved with compassion on shepherdless crowds"
+        ],
+        [
+          "“I Myself will seek out My sheep” (vv. 11–16)",
+          "YHWH personally comes to rescue the lost",
+          "Luke 15:4–7 & Luke 19:10 (“seek and to save that which was lost”)"
+        ],
+        [
+          "“Distinguish between sheep and goats” (v. 17)",
+          "Courtroom separation within the flock",
+          "Matthew 25:32–33 — Son of Man separating sheep from goats"
+        ],
+        [
+          "“One Shepherd… My servant David” (vv. 23–24)",
+          "Messianic Son of David unified with YHWH’s own care",
+          "John 10:11, 16 (“I am the good shepherd… one flock, one shepherd”)"
+        ]
+      ]
+    }
+  ]
 }

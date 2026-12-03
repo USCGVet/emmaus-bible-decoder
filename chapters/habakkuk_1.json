@@ -52,7 +52,12 @@
           "note": "Notice how _one_ single Hebrew letter swap explains the entire MT vs. LXX/DSS difference: בַּגּוֹיִם (“among the nations”) vs. בּוֹגְדִים (“treacherous despisers,” which `1QpHab` explicitly reads and LXX translates οἱ καταφρονηταί). When Paul stood in Pisidian Antioch’s synagogue (Acts 13:41), he quoted LXX Habakkuk 1:5 word-for-word—warning that rejecting God’s saving work in Christ invites a judgment just as unthinkable as Babylon’s sudden rise was to Judah. Notice too how LXX v. 9 reinforces that exact target (“Destruction shall come upon ungodly men,” `Συντέλεια εἰς ἀσεβεῖς ἥξει`) and LXX Habakkuk 2:5 reuses `καταφρονητής` (“the scorner/despiser”) for the conquering power itself.",
           "confidence": "locked",
           "anchor": "nested_clocks",
-          "exhibit_id": "hab1_chaldean_rod_and_net"
+          "exhibit_id": "hab1_chaldean_rod_and_net",
+          "dss_witness": {
+            "scroll": "1QpHab col. 2 (Pesher Habakkuk)",
+            "date": "~50–1 BC (Qumran Cave 1)",
+            "text": "Comments verse-by-verse on **Habakkuk 1:5–6**, applying the “unbelieving traitors” to covenant-breakers who reject the prophetic warning and decoding the swift **Chaldeans (`כַּשְׂדִּים`)** as the **Kittim** (Romans) — the exact same prophecy Paul warns synagogue skeptics with in **Acts 13:40–41**."
+          }
         }
       ]
     },

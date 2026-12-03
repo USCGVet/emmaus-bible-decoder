@@ -26,6 +26,14 @@
           "anchor": "politeia_commonwealth",
           "exhibit_id": "rom11_olive_joseph_table"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "Hath God cast away his people? God forbid",
+          "greek": "μὴ ἀπώσατο ὁ Θεὸς τὸν λαὸν αὐτοῦ; Μὴ γένοιτο",
+          "tag": "Verbatim LXX Ps 93:14",
+          "tip": "Lifts the exact verb `ἀπώσατο` from **LXX Psalm 93:14 [MT 94:14]** (*“the Lord will not cast off His people”*) & **1 Samuel 12:22**, shutting down Replacement Theology permanently."
+        }
       ]
     },
     {
@@ -69,6 +77,14 @@
           "note": "Notice the exact wording of 1 Kings 19:18 (quoted in v. 4): the text _never_ calls the 7,000 “faithful” or heroic—Elijah didn’t even know they existed. God simply says, “I have reserved for Myself (κατέλιπον ἐμαυτῷ) 7,000 men who have not bowed the knee to Baal [τῇ Βάαλ — LXX feminine article substituting ‘the Shame’].” They were kept untainted by Baal idolatry by God’s own sovereign preservation, _not_ saved by works—which is why Paul immediately hammers vv. 5–6 (“a remnant according to the election of _grace_; and if by grace, then is it _no more of works_!”) and concludes in v. 32 (“God hath concluded them _all_ in unbelief, that He might have _mercy_ upon all”). In vv. 7–10 Paul then cites LXX Deut 29:4, Isa 29:10, and Ps 68:23–24 to show that the judicial stupor over the rest of Israel is a temporary disciplinary hardening, never permanent abandonment.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "a remnant according to the election of grace",
+          "greek": "λεῖμμα κατ᾿ ἐκλογὴν χάριτος",
+          "tag": "Isaiah Remnant",
+          "tip": "Greek `λεῖμμα` (*surviving remnant*, cf. **LXX Isaiah 10:22**; **1 Kings 19:18**): Israel’s faithful core is preserved purely by divine grace, never merit."
         }
       ]
     },

@@ -60,8 +60,13 @@
       function fingerprint(url) {
         if (!online || !window.fetch) return Promise.resolve(online ? String(Date.now()) : '');
         return fetch(url, { method: 'HEAD', cache: 'no-store' })
-          .then(function (r) { var t = r.headers.get('ETag') || r.headers.get('Last-Modified'); return t ? hash(t) : String(Date.now()); })
-          .catch(function () { return String(Date.now()); });
+          .then(function (r) {
+            var t = r.headers.get('ETag') || r.headers.get('Last-Modified');
+            var tag = t ? hash(t) : String(Date.now());
+            store.set('emmaus_tag_' + url, tag);
+            return tag;
+          })
+          .catch(function () { return store.get('emmaus_tag_' + url) || ''; });
       }
       function versioned(url, v) { return v ? url + '?v=' + v : url; }
 
@@ -155,6 +160,15 @@
         <span id="canonBadgeText">66 Books</span>
       </button>
 
+      <button id="globalSearchBtn" class="btn-ghost btn-search-top" type="button" title="Search entire 89-book Bible, Decoder cards, Exhibits & Notes (Shortcut: Ctrl+K or /)">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7.5"/>
+          <line x1="20" y1="20" x2="16.4" y2="16.4"/>
+        </svg>
+        <span class="search-top-label">Search</span>
+        <kbd class="search-top-kbd">/</kbd>
+      </button>
+
       <button id="openImportBtn" class="btn-ghost desktop-only-btn" title="Load a custom chapter JSON file matching lens.md">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
@@ -236,6 +250,10 @@
             </div>
           </div>
           <div class="mobile-menu-actions">
+            <button id="mobileSearchBtn" class="mobile-menu-item" type="button">
+              <span aria-hidden="true">⌕</span>
+              <span>Search Whole Bible &amp; Decoder</span>
+            </button>
             <button id="mobileThemeBtn" class="mobile-menu-item" type="button">
               <span id="mobileThemeIcon" aria-hidden="true">☀</span>
               <span id="mobileThemeLabel">Switch to Parchment</span>
@@ -278,6 +296,10 @@
               <span id="metaTranslation">LXX (Brenton)</span>
               <span>·</span>
               <span id="metaMapping" class="mapping-pill">MT 28 ⇄ LXX 35</span>
+              <button id="mtParallelToggle" class="mt-parallel-toggle" type="button" hidden title="Toggle Masoretic Text (KJV) &amp; Pointed Hebrew parallel view beneath each OT verse (Shortcut: M)">
+                <span class="mt-toggle-dot" aria-hidden="true"></span>
+                <span id="mtParallelLabel">MT Parallel: Off</span>
+              </button>
             </div>
             <nav id="chapterPagerTop" class="chapter-pager-top" aria-label="Adjacent chapter navigation"></nav>
           </div>
@@ -404,7 +426,10 @@
     </div>
     <div id="vrefPopScroll" class="vref-pop-scroll"></div>
     <div class="vref-pop-foot">
-      <span class="vref-pop-hint">Click reference to jump &amp; bookmark trail</span>
+      <div class="vref-pop-foot-left">
+        <button id="vrefPopMtBtn" class="vref-pop-mt-btn" type="button" hidden title="Compare Masoretic Text (KJV) &amp; Hebrew inline">MT / KJV</button>
+        <span id="vrefPopHint" class="vref-pop-hint">Click reference to jump &amp; bookmark trail</span>
+      </div>
       <button id="vrefPopGoBtn" class="vref-pop-go-btn" type="button">Open Verse →</button>
     </div>
   </div>
@@ -434,7 +459,7 @@
             <button class="lens-btn" data-canon-filter="OT">OT (39)</button>
             <button class="lens-btn" data-canon-filter="NT">NT (27)</button>
             <button class="lens-btn is-st-tab" data-canon-filter="ST">✦ Apocrypha / 2T (23)</button>
-            <button class="lens-btn is-dss-tab" data-canon-filter="DSS">⛨ Dead Sea Scrolls (15)</button>
+            <button class="lens-btn is-dss-tab" data-canon-filter="DSS">⛨ Dead Sea Scrolls (17)</button>
           </div>
           <button id="pickerCurrentBookBtn" class="btn-ghost picker-cur-btn" type="button" hidden></button>
         </div>
@@ -561,14 +586,45 @@
     </div>
   </div>
 
+  <!-- GLOBAL CONCORDANCE SEARCH MODAL (All 89 Books, Decoder Cards, Exhibits & Personal Notes) -->
+  <div id="globalSearchModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card gsearch-card" role="dialog" aria-modal="true" aria-labelledby="gsearchModalTitle">
+      <div class="modal-head gsearch-head">
+        <div>
+          <div class="section-kicker" style="margin-bottom:3px;">Full-Codex Concordance · 89 Books · English · Greek · Hebrew</div>
+          <h2 id="gsearchModalTitle" class="modal-title">Search EMMAUS</h2>
+        </div>
+        <button id="closeGlobalSearchBtn" class="btn-ghost btn-icon" type="button" aria-label="Close global search">✕</button>
+      </div>
+      <div class="gsearch-controls">
+        <div class="picker-search-wrap gsearch-input-wrap">
+          <span class="picker-search-icon" aria-hidden="true">⌕</span>
+          <input id="globalSearchInput" class="picker-search-input" type="search" placeholder="Search English, Greek (e.g. κατεχω), Hebrew (שער), phrase, or note…" autocomplete="off" spellcheck="false" />
+        </div>
+        <div id="globalSearchScopes" class="lens-switch gsearch-scopes" role="group" aria-label="Search scope">
+          <button class="lens-btn active" type="button" data-gsearch-scope="all">All</button>
+          <button class="lens-btn" type="button" data-gsearch-scope="decoder">Decoder</button>
+          <button class="lens-btn" type="button" data-gsearch-scope="ot">OT · LXX</button>
+          <button class="lens-btn" type="button" data-gsearch-scope="nt">NT · KJV</button>
+          <button class="lens-btn is-st-tab" type="button" data-gsearch-scope="st">✦ 2T</button>
+          <button class="lens-btn" type="button" data-gsearch-scope="notes">My Notes</button>
+        </div>
+        <div id="globalSearchStatus" class="gsearch-status">Type 2+ characters to search 41,774 verses, 5,515 Decoder cards, 1,245 Exhibits &amp; personal notes.</div>
+      </div>
+      <div id="globalSearchResults" class="gsearch-results"></div>
+    </div>
+  </div>
+
   <!-- KEYBOARD SHORTCUTS MODAL -->
   <div id="shortcutsModal" class="modal-backdrop" aria-hidden="true">
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="shortcutsTitle" style="max-width:420px;">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="shortcutsTitle" style="max-width:440px;">
       <div class="modal-head">
         <h2 id="shortcutsTitle" class="modal-title">Codex Shortcuts</h2>
         <button id="closeShortcutsBtn" class="btn-ghost btn-icon" aria-label="Close">✕</button>
       </div>
       <div class="kbd-grid">
+        <span>Global Concordance Search (89 books)</span><span><kbd>Ctrl+K</kbd> / <kbd>/</kbd></span>
+        <span>Cycle OT Parallel (LXX ⇄ MT/KJV ⇄ Hebrew)</span><span><kbd>M</kbd></span>
         <span>Next decoded signal</span><span><kbd>J</kbd> / <kbd>→</kbd></span>
         <span>Previous decoded signal</span><span><kbd>K</kbd> / <kbd>←</kbd></span>
         <span>Previous / next chapter</span><span><kbd>[</kbd> / <kbd>]</kbd></span>
@@ -588,5 +644,12 @@
   </div>
 
   <!-- versification.js + app.js are loaded by the auto-update loader in <head> -->
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1' || location.hostname === 'localhost')) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      });
+    }
+  </script>
 </body>
 </html>

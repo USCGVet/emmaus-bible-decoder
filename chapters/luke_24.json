@@ -98,7 +98,16 @@
           "nt_key": "Matthew 13:10–17; 2 Corinthians 3:14–16; Daniel 9:24",
           "note": "God intentionally conceals prophetic mechanics inside historical scenes (lens.md §1). Even while walking face-to-face with the risen Messiah, the disciples’ eyes remain veiled until He first unlocks the Old Testament Scriptures (v. 27) and breaks the bread (v. 31).",
           "confidence": "locked",
-          "anchor": "hebrews_9_trigger"
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "luke24_emmaus_method"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "their eyes were holden",
+          "greek": "οἱ ὀφθαλμοὶ αὐτῶν ἐκρατοῦντο",
+          "tag": "Divine Veiling",
+          "tip": "Imperfect passive `ἐκρατοῦντο` (*were being kept/restrained*) — God deliberately held back recognition until Jesus opened the Scriptures (v. 27) and broke bread (v. 31)."
         }
       ]
     },
@@ -136,7 +145,8 @@
           "note": "Cleopas speaks the exact prophetic timestamp (‘the third day’) in despair without realizing Hosea 6:2 has just been fulfilled beside him—the literal firstfruits of the larger two-day / third-day macro-clock.",
           "confidence": "locked",
           "clock": "macro_2000",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "luke24_emmaus_method"
         }
       ]
     },
@@ -178,7 +188,16 @@
           "nt_key": "Deuteronomy 32:43; Genesis 7:1; Exodus 9:16; Isaiah 26:19",
           "note": "Luke uses the compound verb διερμηνεύω (‘thoroughly translate/decode’) to describe Jesus walking chronologically from Moses through all the Prophets—proving the Old Testament is not a collection of disconnected moral stories, but one unified, high-context blueprint of Christ.",
           "confidence": "locked",
-          "anchor": "hebrews_9_trigger"
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "luke24_emmaus_method"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "expounded unto them in all the scriptures",
+          "greek": "διηρμήνευεν αὐτοῖς ἐν πάσαις ταῖς γραφαῖς",
+          "tag": "Hermeneutics",
+          "tip": "Greek `διερμηνεύω` (root of *hermeneutics* — “to translate / decode thoroughly”): the Emmaus method reads every part of Moses and the Prophets toward Christ."
         }
       ]
     },
@@ -235,7 +254,8 @@
           "nt_key": "Jeremiah 28:9; Ephesians 2:14; Ezekiel 37:26",
           "note": "Christ’s first greeting to the gathered apostles echoes the Peace-Prophet signature of Jeremiah 28:9 and inaugurates Ezekiel 37:26’s everlasting covenant of peace (διαθήκη εἰρήνης).",
           "confidence": "strong_echo",
-          "anchor": "jeremiah_28_blueprint"
+          "anchor": "jeremiah_28_blueprint",
+          "exhibit_id": "luke24_emmaus_method"
         }
       ]
     },
@@ -287,7 +307,16 @@
           "nt_key": "Psalm 2:7; Psalm 102:25; Deuteronomy 32:39; Job 38:4",
           "note": "Jesus locks in the exact scope of the Luke 24 Decoder: the Law of Moses, the Prophets, and the Psalms all carry binding (δεῖ — ‘must be fulfilled’) Christological architecture that requires an opened mind (v. 45, διήνοιξεν αὐτῶν τὸν νοῦν) to perceive.",
           "confidence": "locked",
-          "anchor": "hebrews_9_trigger"
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "luke24_emmaus_method"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "in the law of Moses, and in the prophets, and in the psalms",
+          "greek": "ἐν τῷ νόμῳ Μωσέως καὶ προφήταις καὶ ψαλμοῖς",
+          "tag": "Threefold Canon",
+          "tip": "First-century confirmation of the complete three-part Hebrew Bible (*Torah, Prophets, Writings/Psalms*), all testifying to Messiah."
         }
       ]
     },
@@ -310,7 +339,8 @@
           "note": "Notice the exact verb ἀνίστημι (‘rise’) combined with ‘the third day’—directly unlocking Hosea 6:2 as a Christological resurrection prophecy first, before its wider national fulfillment.",
           "confidence": "locked",
           "clock": "macro_2000",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "luke24_emmaus_method"
         }
       ]
     },
@@ -350,5 +380,58 @@
       "highlights": []
     }
   ],
-  "lxx_structural_note": "NT Decoder Charter Chapter: Luke 24:27 and 24:44 establish the master hermeneutic of this entire Codex—reading the Law of Moses, the Prophets, and the Psalms as concealed blueprints of Christ and the end times."
+  "lxx_structural_note": "NT Decoder Charter Chapter: Luke 24:27 and 24:44 establish the master hermeneutic of this entire Codex—reading the Law of Moses, the Prophets, and the Psalms as concealed blueprints of Christ and the end times.",
+  "exhibits": [
+    {
+      "id": "luke24_emmaus_method",
+      "type": "table",
+      "title": "Luke 24 — The Road to Emmaus: Messiah’s Own Bible-Decoder Blueprint",
+      "subtitle": "Every movement of Luke 24 demonstrates how Moses, the Prophets, and the Psalms lock into Christ’s death, third-day resurrection, and mission to the nations.",
+      "verses": [
+        16,
+        21,
+        27,
+        36,
+        44,
+        46
+      ],
+      "columns": [
+        "Luke 24 Moment",
+        "OT / LXX Foundation",
+        "Apostolic Key Unlocked"
+      ],
+      "rows": [
+        [
+          "Holden eyes on the road (v. 16)",
+          "Isaiah 6:9–10; 29:10; Deut 29:4",
+          "Spiritual sight opens only when the risen Lord unveils the text (v. 31, 45)"
+        ],
+        [
+          "“Today is the third day” (v. 21)",
+          "Hosea 6:2; Jonah 1:17 [LXX 2:1]",
+          "Resurrection timing embedded in Torah & Prophets (1 Cor 15:4)"
+        ],
+        [
+          "Moses & all the Prophets (v. 27)",
+          "Gen 3:15; Deut 18:15; Isa 53; Ps 22",
+          "Whole-Bible Christocentric method — zero Marcionite split"
+        ],
+        [
+          "“Peace be unto you” (v. 36)",
+          "Jeremiah 28:9 [LXX 35:9]; Ezek 37:26",
+          "Risen Peace-Prophet inaugurating the everlasting covenant of peace (Eph 2:14)"
+        ],
+        [
+          "Law, Prophets & Psalms (v. 44)",
+          "Tripartite Tanakh (Torah · Nevi’im · Ketuvim)",
+          "Canon verified by Jesus Himself; every prophecy “must be fulfilled”"
+        ],
+        [
+          "Suffer & rise the third day (v. 46)",
+          "Isa 53:5–12; Ps 16:10; Isa 49:6",
+          "Repentance & forgiveness preached from Jerusalem to all nations (v. 47)"
+        ]
+      ]
+    }
+  ]
 }

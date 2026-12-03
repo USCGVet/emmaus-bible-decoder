@@ -39,7 +39,8 @@
           "note": "John lifts both exact images from LXX Isaiah 34:4 directly into the Sixth Seal (Rev 6:13–14): the sky rolled up like a scroll (βιβλίον + verb ἑλίσσω, matching LXX Ps 101:27 / Heb 1:12) and stars dropping like fig leaves/figs. Notice v. 5 immediately confirms God’s sword drinks first ‘in the heavens’—judging rebel cosmic powers before striking earth (cf. Deut 32:8).",
           "confidence": "locked",
           "clock": "wrath_1",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "isaiah34_sky_scroll"
         }
       ]
     },
@@ -62,7 +63,8 @@
           "note": "Edom/Bozrah represents the hostile brother-kingdom that gloated over Jerusalem’s fall—serving as the prophetic stage for the Warrior-Messiah’s blood-spattered return in Isaiah 63:1–6 and Revelation 19:13–15.",
           "confidence": "strong_echo",
           "clock": "wrath_1",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "isaiah34_sky_scroll"
         }
       ],
       "glosses": [
@@ -93,7 +95,8 @@
           "note": "Hebrew parallelism defines the prophetic ‘Day of Vengeance’ as a literal ‘Year of Recompense’ (shenat shillumim / ἐνιαυτὸς ἀνταποδόσεως—same recompense noun as Deut 32:35 & Heb 10:30). Crucially, in Luke 4:18–19 Jesus closes the Isaiah scroll right before ‘the day of vengeance of our God’ (Isa 61:2), leaving this 1-year final wrath interval reserved for His Second Coming—matching Noah’s 1-year deluge (Gen 7) and the Exodus 1-year agricultural plague cycle (Ex 9:31–32).",
           "confidence": "locked",
           "clock": "wrath_1",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "isaiah34_sky_scroll"
         }
       ]
     },
@@ -116,7 +119,8 @@
           "note": "John lifts this exact LXX wording verbatim in Revelation 19:3 (‘Hallelujah! The smoke from her goes up forever and ever’) to declare that the final Babylon shares the irreversible Sodom-and-Edom verdict of Isaiah 34:9–10.",
           "confidence": "locked",
           "clock": "wrath_1",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "isaiah34_sky_scroll"
         }
       ]
     },
@@ -133,7 +137,8 @@
           "nt_key": "Genesis 1:2; Jeremiah 4:23; 2 Peter 3:10",
           "note": "Isaiah uses the rare Genesis 1:2 word-pair tohu and bohu (‘formless and void’)—ironically measured out with an architect’s plumb line. Just as Genesis 7 unmade the pre-flood world, the Year of Recompense methodically deconstructs rebellious human kingdoms back to emptiness before Zion’s Edenic renewal (Isa 35).",
           "confidence": "locked",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "isaiah34_sky_scroll"
         }
       ]
     },
@@ -161,7 +166,8 @@
           "nt_key": "Revelation 18:2; Matthew 12:43; Deuteronomy 32:17",
           "note": "Hebrew sa’ir (‘goat-demon,’ cf. Lev 17:7) and lilit are translated by the LXX directly as δαιμόνια (‘demons’). John pulls this exact catalog of ruined palaces turned into a cage for demons and desert birds directly into Revelation 18:2’s dirge over Babylon.",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isaiah34_sky_scroll"
         }
       ],
       "glosses": [
@@ -190,5 +196,48 @@
     }
   ],
   "lxx_chapter": 34,
-  "lxx_structural_note": "MT Isaiah 34 = LXX Isaiah 34. The Septuagint directly supplies John’s Greek vocabulary for Revelation 6:13–14 (ἑλιγήσεται ὁ οὐρανὸς ὡς βιβλίον, rolling up the sky like a scroll), Revelation 14:11 / 19:3 (ὁ καπνὸς αὐτῆς ἀναβαίνει εἰς τὸν αἰῶνα), and Revelation 18:2 (haunt of δαιμόνια in v. 14)."
+  "lxx_structural_note": "MT Isaiah 34 = LXX Isaiah 34. The Septuagint directly supplies John’s Greek vocabulary for Revelation 6:13–14 (ἑλιγήσεται ὁ οὐρανὸς ὡς βιβλίον, rolling up the sky like a scroll), Revelation 14:11 / 19:3 (ὁ καπνὸς αὐτῆς ἀναβαίνει εἰς τὸν αἰῶνα), and Revelation 18:2 (haunt of δαιμόνια in v. 14).",
+  "exhibits": [
+    {
+      "id": "isaiah34_sky_scroll",
+      "type": "table",
+      "title": "Isaiah 34 — The Rolled-Up Sky Scroll & Day of Recompense",
+      "subtitle": "Supplies the exact apocalyptic vocabulary John lifts directly into the 6th Seal and the fall of Babylon in Revelation.",
+      "verses": [
+        4,
+        6,
+        8,
+        10,
+        11,
+        14
+      ],
+      "columns": [
+        "Isaiah 34 Image",
+        "LXX Greek Anchor",
+        "Revelation Parallel"
+      ],
+      "rows": [
+        [
+          "Sky rolled up like a scroll; stars fall (v. 4)",
+          "ἑλιγήσεται ὁ οὐρανὸς ὡς βιβλίον",
+          "Revelation 6:13–14 (6th Seal verbatim LXX parallel); Matt 24:29"
+        ],
+        [
+          "Great slaughter / sacrifice in Bozrah (v. 6)",
+          "θυσία τῷ κυρίῳ ἐν Βοσορ",
+          "Isaiah 63:1–3 & Revelation 19:13–18 (Great Supper of God)"
+        ],
+        [
+          "Smoke ascending forever (v. 10)",
+          "ἀναβήσεται ὁ καπνὸς αὐτῆς εἰς τὸν αἰῶνα",
+          "Revelation 14:11 & 19:3 — perpetual memorial of Babylon’s fall"
+        ],
+        [
+          "Haunt of wild beasts & demons (vv. 11–14)",
+          "LXX δαιμόνια / ὀνοκένταυροι (desert spirits)",
+          "Revelation 18:2 — fallen Babylon becomes a haunt of every unclean spirit"
+        ]
+      ]
+    }
+  ]
 }

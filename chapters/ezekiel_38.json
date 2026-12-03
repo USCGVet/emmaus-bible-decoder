@@ -27,7 +27,8 @@
           "nt_key": "Revelation 20:8; Revelation 19:17–18; Ezekiel 39:17",
           "note": "John lifts ‘Gog and Magog’ verbatim in Revelation 20:8 for the post-millennial uprising, while Revelation 19:17–18 echoes Ezekiel 39:17–20’s Birds’ Supper for Christ’s pre-millennial return. Honestly, whether Ezekiel 38–39 describes one invasion, a typological twin pattern, or spans both horizons should be tracked transparently rather than forced.",
           "confidence": "inconclusive",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel38_gog_magog"
         }
       ],
       "glosses": [
@@ -77,7 +78,8 @@
           "nt_key": "Ezekiel 37:12; Ezekiel 37:26; Ezekiel 39:25",
           "note": "Read in sequence after Ezekiel 37: the land Gog invades has already been ‘brought back from the sword’ and resettled into complete security and peace (LXX ἐν εἰρήνῃ)—a state achieved only after the resurrection and covenant of peace of Ezekiel 37:12–26.",
           "confidence": "strong_echo",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel38_gog_magog"
         }
       ]
     },
@@ -104,7 +106,8 @@
           "nt_key": "Zechariah 2:4–5; Ezekiel 37:25; Isaiah 26:1",
           "note": "Modern secular Israel relies on concrete separation walls, defense barriers, and missile shields. By contrast, Gog is lured by an Israel dwelling completely ‘without walls, bars, or gates’—the supernatural Edenic security promised only after Ezekiel 37’s resurrection and Zechariah 2:4–5 (‘Jerusalem shall be inhabited as villages without walls, for I will be a wall of fire around her’).",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel38_gog_magog"
         }
       ]
     },
@@ -146,7 +149,8 @@
           "nt_key": "Revelation 9:11; Revelation 20:8; Ezekiel 39:8",
           "note": "In MT-only Bibles, this rhetorical question puzzles readers because no pre-Ezekiel book mentions Gog. The Septuagint unlocks the missing links: LXX Numbers 24:7 predicts Israel’s Messiah will be ‘exalted higher than Gog (Γωγ)’ (MT reads ‘Agag’), and LXX Amos 7:1 names the apocalyptic locust leader ‘Gog the king’ (Γωγ ὁ βασιλεύς—echoing Rev 9:11).",
           "confidence": "locked",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "ezekiel38_gog_magog"
         }
       ]
     },
@@ -169,7 +173,8 @@
           "note": "Ezekiel’s ‘great shaking’ (σεισμὸς μέγας) toppling mountains and every wall (v. 20) directly feeds the Seventh Bowl earthquake of Revelation 16:18–20 (‘such a great earthquake as had never been since man was on earth’).",
           "confidence": "locked",
           "clock": "wrath_1",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezekiel38_gog_magog"
         }
       ]
     },
@@ -197,7 +202,8 @@
           "note": "Connects the full biblical hail-and-fire motif: stockpiled in Job 38:22–23 (‘reserved for the day of battle’), previewed in Exodus 9:24, poured upon Gog here, and consummated in Revelation 16:21 (100-lb hailstones) and 20:9 (fire from heaven).",
           "confidence": "locked",
           "clock": "wrath_1",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "ezekiel38_gog_magog"
         }
       ]
     },
@@ -208,5 +214,43 @@
     }
   ],
   "lxx_chapter": 38,
-  "lxx_structural_note": "MT Ezekiel 38 = LXX Ezekiel 38. Crucially, the Septuagint solves the long-standing puzzle of v. 17 (‘Are you he of whom I spoke in old time by my servants the prophets?’): whereas earlier MT books never name Gog, LXX Numbers 24:7 reads ‘higher than Gog (Γωγ)’ and LXX Amos 7:1 names the locust leader ‘Gog the king’ (Γωγ ὁ βασιλεύς)."
+  "lxx_structural_note": "MT Ezekiel 38 = LXX Ezekiel 38. Crucially, the Septuagint solves the long-standing puzzle of v. 17 (‘Are you he of whom I spoke in old time by my servants the prophets?’): whereas earlier MT books never name Gog, LXX Numbers 24:7 reads ‘higher than Gog (Γωγ)’ and LXX Amos 7:1 names the locust leader ‘Gog the king’ (Γωγ ὁ βασιλεύς).",
+  "exhibits": [
+    {
+      "id": "ezekiel38_gog_magog",
+      "type": "table",
+      "title": "Ezekiel 38 — Gog of Magog, the Unwalled Land & Cosmic Shaking",
+      "subtitle": "Sets the prophetic template of a northern coalition invading restored Israel “at the end of years,” shattered directly by God’s earthquake and fire.",
+      "verses": [
+        2,
+        8,
+        11,
+        17,
+        19,
+        22
+      ],
+      "columns": [
+        "Ezekiel 38 Feature",
+        "Textual Note (LXX / MT)",
+        "Canonical Parallel"
+      ],
+      "rows": [
+        [
+          "Gog, land of Magog, Rhos/chief prince (v. 2)",
+          "LXX ἄρχοντα Ῥώς vs. MT “chief prince” (נְשִׂיא רֹאשׁ)",
+          "Revelation 20:8 lifts “Gog and Magog” for the final post-millennial revolt"
+        ],
+        [
+          "Restored to unwalled land at end of years (vv. 8, 11)",
+          "People regathered from the nations onto Israel’s mountains",
+          "Zechariah 2:4–5 (unwalled Jerusalem guarded by a wall of fire)"
+        ],
+        [
+          "Great shaking & hailstones/fire/brimstone (vv. 19–22)",
+          "LXX σεισμὸς μέγας + λίθοις χαλάζης",
+          "Revelation 16:18–21 (7th Bowl great earthquake & talent-weight hail)"
+        ]
+      ]
+    }
+  ]
 }

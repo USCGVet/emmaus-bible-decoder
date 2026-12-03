@@ -26,6 +26,14 @@
           "anchor": "nested_clocks",
           "exhibit_id": "rev17_ot_source_matrix"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "sitteth upon many waters",
+          "greek": "τῆς καθημένης ἐπὶ τῶν ὑδάτων τῶν πολλῶν",
+          "tag": "Verbatim LXX Jer 28:13",
+          "tip": "Lifts **LXX Jeremiah 28:13 [MT 51:13]** (`ἐφʼ ὕδασι πολλοῖς`, ancient Babylon on the Euphrates) and decodes the waters in **v. 15** as *“peoples, multitudes, nations, and tongues.”*"
+        }
       ]
     },
     {
@@ -53,6 +61,14 @@
           "confidence": "locked",
           "anchor": "nested_clocks",
           "exhibit_id": "rev17_ot_source_matrix"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "arrayed in purple and scarlet colour, and decked with gold",
+          "greek": "περιβεβλημένη πορφύρᾳ καὶ κοκκίνῳ, καὶ κεχρυσωμένη χρυσῷ",
+          "tag": "Counterfeit Priesthood",
+          "tip": "Mimics the gold, purple, and scarlet of the High Priest’s vestments (**Exodus 28:5–8**) and **Jeremiah 51:7**’s golden cup — idolatrous splendor masking blasphemy."
         }
       ]
     },

@@ -26,6 +26,14 @@
           "confidence": "locked",
           "anchor": "job_ezekiel_shadows"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "In the beginning was the Word",
+          "greek": "Ἐν ἀρχῇ ἦν ὁ λόγος",
+          "tag": "Genesis 1:1 Echo",
+          "tip": "Opens with the exact first two Greek words of **LXX Genesis 1:1** (`Ἐν ἀρχῇ`), pairing imperfect **`ἦν`** (*was already eternally existing*) with **`Λόγος`** (Psalm 33:6; Targum *Memra*)."
+        }
       ]
     },
     {
@@ -74,6 +82,14 @@
             "text": "Scholars once claimed John's **Light vs. Darkness** and **Spirit of Truth vs. Spirit of Deceit** language came from late Greek Gnosticism—until Qumran's **Community Rule (`1QS` iii–iv)** proved those exact antitheses were thoroughly **First-Century Palestinian Jewish** decades before John's Gospel!"
           },
           "exhibit_id": "dss_john1_light"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "the darkness comprehended it not",
+          "greek": "ἡ σκοτία αὐτὸ οὐ κατέλαβεν",
+          "tag": "Double Edge Verb",
+          "tip": "Greek `καταλαμβάνω` carries a purposeful double meaning: darkness neither **understood** the Light nor **overtook/extinguished** it."
         }
       ]
     },

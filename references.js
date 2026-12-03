@@ -461,14 +461,40 @@
       const part = parts[i];
       if (!part) continue;
       if (part.startsWith('<')) {
-        if (/^<a\b/i.test(part)) insideAnchor++;
-        else if (/^<\/a\b/i.test(part) && insideAnchor > 0) insideAnchor--;
+        if (/^<(?:a|button)\b/i.test(part)) insideAnchor++;
+        else if (/^<\/(?:a|button)\b/i.test(part) && insideAnchor > 0) insideAnchor--;
         continue;
       }
       if (insideAnchor > 0) continue;
       parts[i] = linkifyTextPart(parts, i);
     }
     return parts.join('');
+  }
+
+  // Qumran Dead Sea Scrolls sigla linked inline to DSS Vault hover popovers
+  const DSS_SIGLUM_RE =
+    /(?<![A-Za-z0-9])(1QIsa(?:[ᵃᵇab]|(?:\^[ab]))?|4QDeut(?:[ʲᵠjq]|(?:\^[jq]))?|4QSam(?:[ᵃᵇab]|(?:\^[ab]))?|5\/6[ḤH]evPs|11QPs(?:[ᵃa])?|11Q5|4QJer(?:[ᵇᵈbd](?:,[ᵇᵈbd])?)?|4QDan(?:[ᵃᵇᶜabc](?:,[ᵃᵇᶜabc])?)?|4QMMT|4Q39[4-9](?:[–-]399)?|4Q521|4Q246|11Q13|11QMelch(?:izedek)?|4Q174|4Q175|1QpHab|1QSa?|1QM|4Q20[1-9](?:[–-]212)?|4Q21[0-2]|4Q21[6-9](?:[–-]224)?|4Q22[0-4]|CD(?:-[AB]|\s+(?:[IVX]+|\d{1,2})[:.,]\s*\d+(?:[–-]\d+)?))(?![A-Za-z0-9])/g;
+
+  function normalizeDssSiglumKey(raw = '') {
+    const s = String(raw).toLowerCase();
+    if (s.startsWith('1qisa')) return '1qisa';
+    if (s.startsWith('4qdeut')) return '4qdeut';
+    if (s.startsWith('4qsam')) return '4qsam';
+    if (s.includes('evps')) return '5/6hevps';
+    if (s.startsWith('11qps') || s === '11q5') return '11qps';
+    if (s.startsWith('4qjer')) return '4qjer';
+    if (s.startsWith('4qdan')) return '4qdan';
+    if (s.startsWith('4qmmt') || s.startsWith('4q39')) return '4qmmt';
+    if (s.startsWith('4q521')) return '4q521';
+    if (s.startsWith('4q246')) return '4q246';
+    if (s.startsWith('11q13') || s.startsWith('11qmelch')) return '11q13';
+    if (s.startsWith('4q174') || s.startsWith('4q175')) return '4q174';
+    if (s.startsWith('1qphab')) return '1qphab';
+    if (s.startsWith('1qs') || s.startsWith('1qm')) return '1qs';
+    if (s.startsWith('cd')) return 'cd';
+    if (/^4q2(?:0\d|1[0-2])/.test(s)) return '4q201';
+    if (/^4q2(?:1[6-9]|2[0-4])/.test(s)) return '4q216';
+    return '';
   }
 
   function verseRefAnchor(resolved, text) {
@@ -621,6 +647,21 @@
         pos += cm[0].length;
       }
       localRe.lastIndex = pos;
+    }
+
+    // 3. Dead Sea Scrolls sigla (outside verse references)
+    const dssRe = new RegExp(DSS_SIGLUM_RE.source, 'g');
+    while ((m = dssRe.exec(part))) {
+      const offset = m.index;
+      const pos = offset + m[0].length;
+      if (spans.some((s) => offset < s.end && pos > s.start)) continue;
+      const key = normalizeDssSiglumKey(m[1]);
+      if (!key) continue;
+      spans.push({
+        start: offset,
+        end: pos,
+        html: `<button type="button" class="inline-dss-ref" data-dss-siglum="${escapeHtml(key)}" title="Dead Sea Scrolls Witness: ${escapeHtml(m[1])}">${m[0]}</button>`
+      });
     }
 
     if (!spans.length) return part;
@@ -853,6 +894,7 @@
     LOCAL_VERSE_RE,
     isBookNumberPrefix,
     resolveLocalVerseRef,
+    normalizeDssSiglumKey,
     linkifyTextPart,
     setContext
   };

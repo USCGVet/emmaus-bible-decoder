@@ -49,7 +49,20 @@
     {
       "verse": 6,
       "text": "Nevertheless God, that comforteth those that are cast down, comforted us by the coming of Titus;",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Nevertheless God, that comforteth those that are cast down, comforted us by the coming of Titus;",
+          "type": "lxx_bridge",
+          "preview": "Direct Septuagint divine title `ὁ παρακαλῶν τοὺς ταπεινούς` (LXX Isaiah 49:13!) — God’s Servant-Song comfort arriving through a brother’s presence → Even in crushing Macedonia anxiety (v. 5), Paul recognizes Isaiah’s comforting YHWH acting through Titus’s arrival.",
+          "hebrew": "כִּי־נִחַם יְהוָה עַמּוֹ וַעֲנִיָּו יְרַחֵם [Isa 49:13] (“For YHWH has comforted His people and will have compassion on His afflicted”)",
+          "lxx_greek": "ὁ παρακαλῶν τοὺς ταπεινοὺς παρεκάλεσεν ἡμᾶς ὁ θεός [cf. LXX Isa 49:13 τοὺς ταπεινοὺς τοῦ λαοῦ αὐτοῦ παρεκάλεσεν] (“God, who comforts the downcast/humble, comforted us”)",
+          "nt_key": "Isaiah 49:13; Isaiah 61:2; 2 Corinthians 1:3–4; Matthew 5:4",
+          "note": "Notice how Paul applies **LXX Isaiah 49:13**’s exact wording (`τοὺς ταπεινοὺς παρεκάλεσεν` — *“comforted the humble/cast down”*) to ordinary Christian fellowship: God’s cosmic covenant comfort often walks through the door wearing a faithful friend’s sandals.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "2cor7_godly_sorrow"
+        }
+      ],
       "glosses": [
         {
           "phrase": "Nevertheless God, that comforteth those that are cast down, comforted us by the coming of Titus;",

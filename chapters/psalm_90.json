@@ -33,7 +33,8 @@
           "nt_key": "Romans 5:14; Hosea 6:7; 1 Corinthians 15:22",
           "note": "Moses invokes the Edenic sentence upon ‘sons of Adam’ (benei-Adam, Gen 3:19)—framing why human lifespans are measured in brief decades (v. 10) until the One who holds the keys of death reverses the curse (Deut 32:39; Isa 26:19).",
           "confidence": "locked",
-          "anchor": "hebrews_9_trigger"
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "psalm90_thousand_year_clock"
         }
       ],
       "glosses": [
@@ -60,7 +61,8 @@
           "note": "Peter lifts this exact verse in 2 Peter 3:8 right while answering scoffers who mock the ‘delay’ of Christ’s Second Coming—proving the apparent delay runs on divine millennial days. Paired with Hosea 6:2 (‘after two days… on the third day’) and Jeremiah 28:3 (‘two years of days’), it anchors the working 2,000-year macro-gap.",
           "confidence": "locked",
           "clock": "macro_2000",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "psalm90_thousand_year_clock"
         }
       ]
     },
@@ -82,7 +84,8 @@
           "nt_key": "1 Peter 1:24; James 1:10–11; Isaiah 40:6–8",
           "note": "Moses contrasts fleeting human generations—sprouting like grass at dawn and dry by nightfall—with the eternal God of vv. 1–2. Peter and James reuse this exact grass-withering motif to redirect believers from fragile earthly kingdoms toward the indestructible Word.",
           "confidence": "strong_echo",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "psalm90_thousand_year_clock"
         }
       ]
     },
@@ -130,7 +133,8 @@
           "note": "Notice Moses’ identical lexical fingerprint across both Deuteronomy 32:36 and Psalm 90:13: ‘have compassion on your servants’ (Hebrew nacham / LXX παρακαλέω). Paired with the urgent cry ‘Return, Lord—how long (ἕως πότε)?’, it anticipates the slain martyrs beneath the heavenly altar crying ‘How long?’ in Revelation 6:10.",
           "confidence": "locked",
           "clock": "macro_2000",
-          "anchor": "politeia_commonwealth"
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "psalm90_thousand_year_clock"
         }
       ]
     },
@@ -148,7 +152,8 @@
           "note": "In v. 4 a thousand years is ‘a watch in the night’; here Moses prays for the ‘morning’ of chesed / ἔλεος (mercy) to break—the exact prophetic dawn imagery of Hosea 6:2–3 (‘after two days… as surely as the dawn He will appear’).",
           "confidence": "strong_echo",
           "clock": "macro_2000",
-          "anchor": "nested_clocks"
+          "anchor": "nested_clocks",
+          "exhibit_id": "psalm90_thousand_year_clock"
         }
       ]
     },
@@ -169,5 +174,42 @@
     }
   ],
   "lxx_chapter": 89,
-  "lxx_structural_note": "Because the Septuagint merges MT Psalms 9–10 into one psalm, MT Psalm 90 is numbered LXX Psalm 89. Attributed to Moses (‘the man of God’), it directly echoes Moses’ covenant vocabulary from Deuteronomy 32—especially v. 13’s cry for compassion (παρακλήθητι ἐπὶ τοῖς δούλοις σου)."
+  "lxx_structural_note": "Because the Septuagint merges MT Psalms 9–10 into one psalm, MT Psalm 90 is numbered LXX Psalm 89. Attributed to Moses (‘the man of God’), it directly echoes Moses’ covenant vocabulary from Deuteronomy 32—especially v. 13’s cry for compassion (παρακλήθητι ἐπὶ τοῖς δούλοις σου).",
+  "exhibits": [
+    {
+      "id": "psalm90_thousand_year_clock",
+      "type": "table",
+      "title": "Psalm 90 (LXX 89) — Moses’s Prayer & the Thousand-Year Day Key",
+      "subtitle": "The oldest Psalm in the Psalter pairs human frailty with God’s eternal macro-clock and morning mercy.",
+      "verses": [
+        3,
+        4,
+        6,
+        13,
+        14
+      ],
+      "columns": [
+        "Psalm 90 Verse",
+        "Hebrew / LXX Signal",
+        "Apostolic Application"
+      ],
+      "rows": [
+        [
+          "“A thousand years… as yesterday” (v. 4)",
+          "LXX χίλια ἔτη ὡς ἡ ἡμέρα ἡ ἐχθές",
+          "2 Peter 3:8 macro-clock key framing God’s patience toward the Day of the Lord"
+        ],
+        [
+          "“In the morning let it flower, pass away” (v. 6)",
+          "Grass/flower fragility motif (cf. Isa 40:6–8)",
+          "James 1:10–11 & 1 Peter 1:24 — mortal glory fades, God’s Word abides"
+        ],
+        [
+          "“Return, O Lord, how long?” (v. 13)",
+          "Watchman cry (ἕως πότε, cf. Rev 6:10)",
+          "Answered by the “morning” satisfaction of resurrection mercy (v. 14)"
+        ]
+      ]
+    }
+  ]
 }

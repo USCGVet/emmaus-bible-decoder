@@ -147,7 +147,20 @@
     {
       "verse": 21,
       "text": "Providing for honest things, not only in the sight of the Lord, but also in the sight of men.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Providing for honest things, not only in the sight of the Lord, but also in the sight of men.",
+          "type": "lxx_bridge",
+          "preview": "Verbatim LXX Proverbs 3:4 quotation (`προνοοῦ καλὰ ἐνώπιον κυρίου καὶ ἀνθρώπων`) — transparent financial accountability in the church → Paul insists multiple vetted brothers carry the Jerusalem relief fund so no critic can smear the ministry (v. 20).",
+          "hebrew": "וּמְצָא־חֵן וְשֵׂכֶל־טוֹב בְּעֵינֵי אֱלֹהִים וְאָדָם [Prov 3:4] (“Find favor and good understanding in the sight of God and man”)",
+          "lxx_greek": "προνοούμενοι καλὰ οὐ μόνον ἐνώπιον κυρίου ἀλλὰ καὶ ἐνώπιον ἀνθρώπων [Verbatim LXX Prov 3:4!] (“Taking thought for honorable things not only before the Lord, but also before men”)",
+          "nt_key": "Proverbs 3:4; Romans 12:17; 1 Peter 2:12; 2 Corinthians 8:18–22",
+          "note": "Here is a classic **LXX-over-MT fingerprint**: Hebrew MT Proverbs 3:4 reads *“find favor and good insight,”* while **LXX Proverbs 3:4** renders **`προνοοῦ καλὰ ἐνώπιον κυρίου καὶ ἀνθρώπων`** (*“provide honorable things before the Lord and men”*) — and Paul quotes the LXX verbatim both here and in **Romans 12:17**.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "2cor8_manna_grace"
+        }
+      ],
       "glosses": [
         {
           "phrase": "Providing for honest things, not only in the sight of the Lord, but also in the sight of men.",

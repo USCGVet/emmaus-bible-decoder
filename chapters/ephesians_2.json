@@ -93,6 +93,14 @@
           "anchor": "politeia_commonwealth",
           "exhibit_id": "eph2_politeia_table"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "aliens from the commonwealth of Israel",
+          "greek": "ἀπηλλοτριωμένοι τῆς πολιτείας τοῦ Ἰσραήλ",
+          "tag": "Politeia Anchor",
+          "tip": "Greek `πολιτεία` (*citizenship / commonwealth*, cf. **2 Maccabees 4:11**; **3 Maccabees 3:21**): Gentiles are grafted *into* Israel’s covenant commonwealth (v. 19 `συμπολῖται`), never replacing Israel."
+        }
       ]
     },
     {
@@ -114,6 +122,14 @@
           "note": "Paul weaves three major OT strands into one sentence: Christ embodies the Peace-Prophet (Jer 28:9), fulfills Ezekiel 37’s reunification of two separated houses into one under a ‘covenant of peace’ (Ezek 37:22, 26), and creates (v. 15, κτίσῃ) the newly created people promised in Psalm 102:18 (LXX λαὸς ὁ κτιζόμενος).",
           "confidence": "locked",
           "anchor": "politeia_commonwealth"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "For he is our peace, who hath made both one",
+          "greek": "Αὐτὸς γάρ ἐστιν ἡ εἰρήνη ἡμῶν, ὁ ποιήσας τὰ ἀμφότερα ἕν",
+          "tag": "Ezekiel 37 & Jer 28:9",
+          "tip": "Unites the Peace-Prophet of **Jeremiah 28:9** and the Two-Sticks “covenant of peace” of **Ezekiel 37:22–26** in Christ’s flesh."
         }
       ]
     },

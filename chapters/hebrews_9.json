@@ -69,6 +69,14 @@
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "heb9_starting_gun"
         }
+      ],
+      "glosses": [
+        {
+          "phrase": "not without blood, which he offered",
+          "greek": "οὐ χωρὶς αἵματος, ὃ προσφέρει",
+          "tag": "Yom Kippur Type",
+          "tip": "Points directly to **Leviticus 16:14–16**: the annual Day of Atonement entry with animal blood foreshadowed Christ’s once-for-all heavenly entry with His own blood (v. 12)."
+        }
       ]
     },
     {
@@ -126,6 +134,14 @@
           "confidence": "locked",
           "anchor": "hebrews_9_trigger",
           "exhibit_id": "heb9_starting_gun"
+        }
+      ],
+      "glosses": [
+        {
+          "phrase": "where a testament is, there must also of necessity be the death of the testator",
+          "greek": "Ὅπου γὰρ διαθήκη, θάνατον ἀνάγκη φέρεσθαι τοῦ διαθεμένου",
+          "tag": "Diatheke Double Lock",
+          "tip": "Greek `διαθήκη` (the LXX word for Hebrew *berit* “covenant”) also meant *last will and testament* in Koine law — Christ’s death activates both the covenant sacrifice and the inheritance."
         }
       ]
     },

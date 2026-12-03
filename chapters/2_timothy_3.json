@@ -68,7 +68,26 @@
     {
       "verse": 8,
       "text": "Now as Jannes and Jambres withstood Moses, so do these also resist the truth: men of corrupt minds, reprobate concerning the faith.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Now as Jannes and Jambres withstood Moses, so do these also resist the truth:",
+          "type": "second_temple",
+          "preview": "Ancient Jewish & Dead Sea Scrolls preservation of Pharaoh’s chief magicians (Exodus 7:11 → `CD 5:18` Damascus Document!) → Paul cites the traditional names of Egypt’s court sorcerers to warn that end-times counterfeiters mimic signs while resisting truth.",
+          "hebrew": "יֹחֲנָה וְאֶת־אָחִיהוּ [CD 5:18–19 Qumran Damascus Document] (“Jannes [Yohanah] and his brother”)",
+          "lxx_greek": "ὃν τρόπον δὲ Ἰαννῆς καὶ Ἰαμβρῆς ἀντέστησαν Μωϋσεῖ [cf. Exod 7:11, 22] (“Just as Jannes and Jambres opposed Moses”)",
+          "nt_key": "Exodus 7:11–12; Exodus 7:22; Exodus 8:18–19; 2 Thessalonians 2:9; Revelation 13:13–14",
+          "second_temple_bridge": "Named in the Qumran Damascus Document (CD 5:17–19: Belial raised up “Yohanah and his brother” against Moses and Aaron), Targum Pseudo-Jonathan on Exod 7:11, and Pliny/Numenius — proving Paul drew from well-known Second Temple Jewish tradition.",
+          "dss_witness": {
+            "scroll": "CD 5:17–19 (Damascus Document)",
+            "date": "~100 BC (Qumran 4Q266–273)",
+            "text": "Explicitly preserves the pre-Christian tradition behind 2 Timothy 3:8: “For in former times Moses and Aaron arose by the hand of the Prince of Lights, and Belial in his cunning raised up **Yohanah [Jannes] and his brother**” — proving Paul’s reference reflects authentic Second Temple Jewish memory, not later legend."
+          },
+          "note": "Just as Egypt’s magicians counterfeited Moses’s early signs (`Exod 7:11, 22`) until their fraud hit a wall (`Exod 8:18–19`: *“this is the finger of God”*), Paul assures Timothy that end-times counterfeit religion will ultimately have its folly exposed before all (**v. 9**).",
+          "confidence": "locked",
+          "anchor": "second_temple",
+          "exhibit_id": "2tim3_theopneustos"
+        }
+      ],
       "glosses": [
         {
           "phrase": "Now as Jannes and Jambres withstood Moses, so do these also resist the truth: men of corrupt minds, reprobate concerning the faith.",
