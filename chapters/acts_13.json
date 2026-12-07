@@ -275,7 +275,20 @@
     {
       "verse": 40,
       "text": "Beware therefore, lest that come upon you, which is spoken of in the prophets;",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Beware therefore, lest that come upon you, which is spoken of in the prophets;",
+          "type": "typology_clock",
+          "preview": "Disjoint Set Logic (vv. 38–41) at Pisidian Antioch (~500 miles north of Jerusalem) → Paul draws a hard binary with zero overlap: “all that believe” (vv. 38–39) stand outside the concrete Habakkuk 1 invader-threat, while “ye despisers” (vv. 40–41) stand inside its scope—impossible to collapse into Titus/AD 70.",
+          "hebrew": "Βλέπετε οὖν μὴ ἐπέλθῃ ἐφ᾿ ὑμᾶς τὸ εἰρημένον ἐν τοῖς προφήταις (“Beware therefore, lest that which was spoken in the prophets come upon you”)",
+          "lxx_greek": "LXX Hab 1:9; Hab 2:3: Συντέλεια εἰς ἀσεβεῖς ἥξει · διότι ἔτι ὅρασις εἰς καιρὸν καὶ ἀνατελεῖ εἰς πέρας (“Destruction shall come upon ungodly men · for the vision is yet for an appointed time and shall rise toward the end”)",
+          "nt_key": "Acts 13:14, 17–39; Habakkuk 1:5–17; Habakkuk 2:3–5; Hebrews 10:37–39; 1 Thessalonians 5:9; 2 Thessalonians 2:1–12",
+          "note": "**Historical & geographical setting (~15 years after the Resurrection).** Paul is preaching in **Pisidian Antioch** (v. 14)—a peaceful Roman colony in central Anatolia roughly 500 miles north of Jerusalem. This warning cannot be collapsed into Titus and AD 70, because Roman legions did not march into Anatolia to crush peaceful Roman citizens as “the nations.”\n\n**Disjoint set logic (vv. 38–41) — hard binary with zero overlap.** Follow Paul’s “therefore” (`οὖν`): he divides his hearers into two mutually exclusive sets with zero overlap: (1) **Outside the Threat (vv. 38–39):** “all that believe” (`πᾶς ὁ πιστεύων`), forgiven and justified from all things in Christ; (2) **Inside the Threat (vv. 40–41):** “ye despisers” (`οἱ καταφρονηταί`)—“Beware therefore, lest *that* come upon you.” That boundary mirrors LXX Habakkuk 1:9 (`Συντέλεια εἰς ἀσεβεῖς ἥξει`, “destruction shall come upon ungodly men”) and Paul’s promise in 1 Thessalonians 5:9.\n\n**The actual “work” (Habakkuk 1:6–17; 2:3) & concrete, non-spiritualized history (vv. 17–37).** Verse 41 (Habakkuk 1:5) is only the hook; the threat itself is the rest of Habakkuk 1—an unstoppable end-times invader who scoffs at kings and strongholds (Habakkuk 1:10) and gathers the nations into his net without sparing (Habakkuk 1:14–17), while Habakkuk 2:3 explicitly assigns the vision to **“the end”** (`εἰς πέρας` / `לַקֵּץ`, quoted from the LXX in Hebrews 10:37–38). Because every historical anchor in Paul’s speech (vv. 17–37—Egypt, the wilderness, Canaan, the judges, Saul, David, the crucifixion, and Christ’s physical resurrection) is literal flesh-and-blood history, the closing Habakkuk 1 threat is equally concrete—placing believers cleanly outside its scope (while holding exact end-time chronology with textual honesty, 1 Corinthians 13:12).",
+          "confidence": "strong_echo",
+          "anchor": "nested_clocks",
+          "exhibit_id": "acts13_habakkuk_disjoint"
+        }
+      ]
     },
     {
       "verse": 41,
@@ -284,14 +297,14 @@
         {
           "phrase": "Behold, ye despisers, and wonder, and perish: for I work a work in your days, a work which ye shall in no wise believe, though a man declare it unto you.",
           "type": "lxx_bridge",
-          "preview": "Key LXX quotation of Habakkuk 1:5 → Where MT reads “Look among the _nations_ [בַּגּוֹיִם] and be amazed,” LXX reads “Look, you _despisers_ [οἱ καταφρονηταί], and marvel, and _perish_ [ἀφανίσθητε]” — and Paul quotes LXX Habakkuk 1:5 _word for word_ as a sober warning strictly to unbelieving scoffers (echoing your note on Hab 1:5, 12 & Isa 29:14).",
+          "preview": "Verbatim LXX Habakkuk 1:5 (“and perish,” `καὶ ἀφανίσθητε`, added vs. MT) → Where Hebrew only reads “among the nations … wonder and be astounded,” LXX Hab 1:5 adds “ye despisers” (`οἱ καταφρονηταί`, backed by `1QpHab`) and “and perish” (`καὶ ἀφανίσθητε`)—quoted verbatim by Paul at Pisidian Antioch to warn unbelieving despisers outside vv. 38–39’s justified believers.",
           "hebrew": "Ἴδετε, οἱ καταφρονηταί, καὶ θαυμάσατε καὶ ἀφανίσθητε, ὅτι ἔργον ἐργάζομαι ἐγὼ ἐν ταῖς ἡμέραις ὑμῶν, ἔργον ὃ οὐ μὴ πιστεύσητε ἐάν τις ἐκδιηγῆται ὑμῖν (“Behold, you despisers, and marvel and vanish/perish, for a work I am working in your days, a work which you will by no means believe even if someone declares it to you”)",
-          "lxx_greek": "LXX Hab 1:5 [MT: בַּגּוֹיִם “among nations”]: Ἴδετε, οἱ καταφρονηταί, καὶ ἐπιβλέψατε καὶ θαυμάσατε θαυμάσια καὶ ἀφανίσθητε, διότι ἔργον ἐγὼ ἐργάζομαι ἐν ταῖς ἡμέραις ὑμῶν, ὃ οὐ μὴ πιστεύσητε ἐάν τις ἐκδιηγῆται (“Behold, you despisers, and look and marvel marvelously and vanish, for a work I am working in your days which you will never believe even if someone tells it”)",
-          "nt_key": "Habakkuk 1:5–12; Habakkuk 2:3–5; Joel 2:7–11; Isaiah 13:3–5; Hebrews 10:37–39; 2 Thessalonians 2:1–12; Revelation 9:14–18; Isaiah 28:14; 29:14; Luke 19:44; 1 Thessalonians 5:9",
-          "note": "Look at why MT and LXX diverged in Habakkuk 1:5: Hebrew consonants בגוים (“among the nations”) look almost identical to בוגדים (“treacherous ones / despisers”) — and _both_ the Septuagint _and_ the Dead Sea Scrolls Pesher Habakkuk (`1QpHab`) read “treacherous ones / despisers” (`οἱ καταφρονηταί`), which Paul quotes straight from LXX. As your insightful note observes, Paul aims this prophetic warning directly at unbelieving scoffers—never at those who trust in Christ.\n\nNotice also the geography and timeline: Paul is not warning Judean rebels in Jerusalem about Roman legions—he is preaching in **Pisidian Antioch** (a Roman colony in central Anatolia over 500 miles north of Judea, v. 14) nearly 600 years after historical Babylon fell, using Habakkuk’s Chaldean oracle (`Habakkuk 1:5–10`: `ἐπιφανής`, rulers treated as toys `παίγνια`, mocking every stronghold, and LXX v. 9’s `Συντέλεια εἰς ἀσεβεῖς ἥξει`, “consummation upon ungodly men”). Because Hebrews 10:37–38 keeps the very next chapter (`Habakkuk 2:3–4`) open for the Messiah’s return, this warning naturally stretches beyond AD 70 to the still-future Day of the Lord—echoing Joel 2:7–8’s weapons-proof host, Isaiah 13:3–5’s LXX giants (`γίγαντες`), and Revelation 9:14–18’s four bound angels loosed at the Euphrates (ancient Chaldea), while Habakkuk 2:5’s `καταφρονητής` (“despiser”) gathers nations (`ἐπισυνάξει`) as a dark foil to Christ’s `ἐπισυναγωγή` (2 Thessalonians 2:1; Hebrews 10:25). Paul sets this judgment warning strictly over unbelieving scoffers—contrasted with believers justified “from all things” in v. 39—while leaving exact end-time chronology humbly open (1 Corinthians 13:12).",
+          "lxx_greek": "LXX Hab 1:5 [MT: בַּגּוֹיִם “among nations” + “wonder and be astounded”]: Ἴδετε, οἱ καταφρονηταί, καὶ ἐπιβλέψατε καὶ θαυμάσατε θαυμάσια καὶ ἀφανίσθητε, διότι ἔργον ἐγὼ ἐργάζομαι ἐν ταῖς ἡμέραις ὑμῶν, ὃ οὐ μὴ πιστεύσητε ἐάν τις ἐκδιηγῆται (“Behold, you despisers, and look and marvel marvelously and perish/vanish, for a work I am working in your days which you will never believe even if someone tells it”)",
+          "nt_key": "Habakkuk 1:5–17; Habakkuk 2:3–5; Acts 13:14, 17–40; Joel 2:7–11; Isaiah 13:3–5; Hebrews 10:37–39; 2 Thessalonians 2:1–12; Revelation 9:14–18; Isaiah 28:14; 29:14; Luke 19:44; 1 Thessalonians 5:9",
+          "note": "**LXX Habakkuk 1:5 verbatim quote (MT vs. LXX).** Look at _two_ decisive Septuagint upgrades Paul lifts straight into Pisidian Antioch’s synagogue: (1) where MT reads `בַּגּוֹיִם` (“among the nations”), the Septuagint and Dead Sea Scrolls Pesher Habakkuk (`1QpHab`, reading `בּוֹגְדִים`) both read **“ye despisers / treacherous ones”** (`οἱ καταφρονηταί`); and (2) where Hebrew only reads “wonder and be astounded” (`וְהִתַּמְּהוּ תְּמָהוּ`), LXX Habakkuk 1:5 adds **“and perish”** (`καὶ ἀφανίσθητε`), which Paul quotes **verbatim** right here.\n\n**Why it cannot collapse into AD 70 — & the actual “work” (Habakkuk 1:6–17; 2:3).** Paul speaks ~15 years after the Resurrection in **Pisidian Antioch** (v. 14)—a peaceful Roman colony ~500 miles north of Jerusalem, nearly 600 years after historical Babylon fell. Roman legions did not march into Anatolia to crush peaceful Roman citizens as “the nations.” And Habakkuk 1:5 is only the opening hook: the actual “work” is the rest of **Habakkuk 1:6–17**—an unstoppable end-times invader (`ἐπιφανής`, Hab 1:7) who scoffs at kings and strongholds (Hab 1:10: rulers as `παίγνια`, “toys”), brings `Συντέλεια εἰς ἀσεβεῖς` (“consummation upon ungodly men,” LXX Hab 1:9), and gathers the nations into his dragnet without sparing (Hab 1:14–17). Immediately next, **Habakkuk 2:3** explicitly assigns the vision to **“the end”** (quoted from the LXX in Hebrews 10:37–38), while Habakkuk 2:5’s `καταφρονητής` (“despiser”) gathers nations (`ἐπισυνάξει`) as a dark foil to Christ’s `ἐπισυναγωγή` (2 Thessalonians 2:1; Hebrews 10:25)—echoing Joel 2:7–8’s weapons-proof host, Isaiah 13:3–5’s LXX giants (`γίγαντες`), and Revelation 9:14–18’s four bound angels loosed at the Euphrates (ancient Chaldea).\n\n**Disjoint set logic & concrete history (vv. 17–41).** Paul sets up a clean binary with **zero overlap**: **Outside the Threat (vv. 38–39):** “all that believe,” forgiven and justified from all things in Christ; **Inside the Threat (vv. 40–41):** “ye despisers” (“Beware therefore, lest *that* come upon you”). Because every historical anchor in Paul’s speech (vv. 17–37—Egypt, wilderness, Canaan, judges, Saul, David, crucifixion, physical resurrection) is literal flesh-and-blood history, this closing Habakkuk 1 threat is equally concrete rather than “spiritualized,” placing believers outside its scope while leaving exact end-time chronology humbly open (1 Corinthians 13:12).",
           "confidence": "locked",
           "anchor": "nested_clocks",
-          "exhibit_id": "acts13_pauls_four_lxx_keys"
+          "exhibit_id": "acts13_habakkuk_disjoint"
         }
       ]
     },
@@ -374,6 +387,7 @@
         2,
         33,
         39,
+        40,
         41,
         47
       ],
@@ -399,14 +413,58 @@
           "Shared Greek root ὅσιος proves Christ never decayed"
         ],
         [
-          "v. 41",
-          "LXX Habakkuk 1:5 (+ 1QpHab DSS), paired with LXX Habakkuk 1:9 & 2:5",
-          "“Behold, ye despisers!” — solemn warning to unbelieving scoffers (contrasted with believers in v. 39)"
+          "vv. 40–41",
+          "Verbatim LXX Habakkuk 1:5 (`οἱ καταφρονηταί` + `καὶ ἀφανίσθητε`, + `1QpHab`), paired with Hab 1:6–17; 2:3",
+          "Pisidian Antioch warning: hard disjoint binary placing believers (vv. 38–39) outside a concrete end-times invader threat"
         ],
         [
           "v. 47",
           "Verbatim LXX Isaiah 49:6",
           "Gentile harvest fulfills Isaiah’s Servant commission"
+        ]
+      ]
+    },
+    {
+      "id": "acts13_habakkuk_disjoint",
+      "type": "table",
+      "title": "Acts 13:38–41 — Disjoint Set Logic & Pre-Trib Exemption via LXX Habakkuk 1",
+      "subtitle": "How Paul’s Pisidian Antioch warning sets justified believers cleanly outside Habakkuk 1’s concrete end-times threat.",
+      "verses": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "columns": [
+        "Analytical Pillar",
+        "Textual & Historical Witness",
+        "Why It Locks Believers Outside the Threat"
+      ],
+      "rows": [
+        [
+          "1. Historical & Geographical Setting",
+          "Paul speaks ~15 years post-Resurrection in **Pisidian Antioch** (v. 14)—a peaceful Roman colony ~500 miles north of Jerusalem",
+          "Cannot collapse into Titus/AD 70: Roman legions did not march into Anatolia to crush peaceful Roman citizens as “the nations”"
+        ],
+        [
+          "2. LXX Habakkuk 1:5 Verbatim Lift",
+          "MT reads “among the nations … wonder and be astounded”; **LXX Habakkuk 1:5** adds **“ye despisers”** (`οἱ καταφρονηταί`, backed by `1QpHab`) and **“and perish”** (`καὶ ἀφανίσθητε`), quoted verbatim in v. 41",
+          "Paul deliberately chooses the LXX wording that targets unbelieving despisers with concrete destruction (`ἀφανίσθητε`)"
+        ],
+        [
+          "3. The Actual “Work” (Hab 1:6–17; 2:3)",
+          "Hab 1:5 is the hook; **Habakkuk 1:6–17** unveils an unstoppable invader scoffing at kings & strongholds (Hab 1:10) and gathering nations in his net (Hab 1:14–17); **Habakkuk 2:3** assigns the vision to **“the end”**",
+          "Quoted from the LXX in **Hebrews 10:37–38** for Christ’s return—keeping Habakkuk’s threat open to the end times"
+        ],
+        [
+          "4. Disjoint Set Logic (vv. 38–41)",
+          "**Set A (vv. 38–39):** “all that believe” (forgiven & justified from all things) vs. **Set B (vv. 40–41):** “ye despisers” (“Beware therefore, lest *that* come upon you”)",
+          "Hard binary with **zero overlap**: believers stand outside the threat; despisers stand inside it (cf. 1 Thess 5:9; LXX Hab 1:9)"
+        ],
+        [
+          "5. Concrete History, Not Spiritualized",
+          "Every anchor in Paul’s speech (**vv. 17–37**—Egypt, wilderness, Canaan, judges, Saul, David, crucifixion, physical resurrection) is literal flesh-and-blood history",
+          "Because the whole speech operates on literal historical events, the closing Habakkuk 1 warning is equally concrete—not a mere metaphor"
         ]
       ]
     }
