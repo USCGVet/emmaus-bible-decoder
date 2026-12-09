@@ -79,7 +79,20 @@
     {
       "verse": 9,
       "text": "Every man who shall speak evil of his father or of his mother, let him die the death; has he spoken evil of his father or his mother? he shall be guilty.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Every man who shall speak evil of his father or of his mother, let him die the death;",
+          "type": "legal_covenant",
+          "preview": "Parallel statute to `Exodus 21:17 [LXX 21:16]` cited by Jesus in `Matthew 15:4` & `Mark 7:10` against the *Corban* loophole.",
+          "hebrew": "כִּי־אִישׁ אִישׁ אֲשֶׁר יְקַלֵּל אֶת־אָבִיו וְאֶת־אִמּוֹ מוֹת יוּמָת (“For anyone who curses his father or his mother shall surely be put to death”)",
+          "lxx_greek": "Ἄνθρωπος ἄνθρωπος, ὃς ἂν κακῶς εἴπῃ τὸν πατέρα αὐτοῦ ἢ τὴν μητέρα αὐτοῦ, θανάτῳ θανατούσθω (“Any person who speaks evil of his father or his mother, let him be put to death”)",
+          "nt_key": "Matthew 15:4; Mark 7:10; Exodus 21:17; Exodus 20:12; Proverbs 20:20",
+          "note": "Alongside `Exodus 21:17 [LXX 21:16]` (which supplies Jesus’s exact Greek verb `κακολογῶν` and ending `τελευτάτω`), `Leviticus 20:9` underscores how seriously Torah treats dishonoring parents—placing it right inside the holiness penalties of Leviticus 20.\n\nIn `Matthew 15:4–6` and `Mark 7:10–13`, Jesus pairs the Fifth Commandment with this death-penalty statute to dismantle Pharisaic *Corban* vows that left aging parents destitute.",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "lev20_moloch_john8_holy"
+        }
+      ],
       "glosses": [
         {
           "phrase": "Every man who shall speak evil of his father or of his mother, let him die the death;",

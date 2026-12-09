@@ -271,7 +271,20 @@
     {
       "verse": 27,
       "text": "And God made man, according to the image of God he made him, male and female he made them.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "male and female he made them.",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim by Jesus in `Matthew 19:4` & `Mark 10:6` (`ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς`) → Creation design overriding temporary divorce concessions.",
+          "hebrew": "וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ זָכָר וּנְקֵבָה בָּרָא אֹתָם (“And God created man in His image, in the image of God He created him; male and female He created them”)",
+          "lxx_greek": "Καὶ ἐποίησεν ὁ Θεὸς τὸν ἄνθρωπον· κατʼ εἰκόνα Θεοῦ ἐποίησεν αὐτόν· ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς (“And God made man; according to the image of God He made him; male and female He made them”)",
+          "nt_key": "Matthew 19:4; Mark 10:6; Genesis 2:24; Genesis 5:2; Galatians 3:28",
+          "note": "When the Pharisees tested Jesus on divorce (`Deut 24:1`), He reached straight back past Moses to the opening chapter of Scripture and quoted LXX Genesis 1:27 word-for-word (`ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς` — `Matt 19:4; Mark 10:6`), immediately joining it to `Genesis 2:24` (“the two shall become one flesh”).\n\nNotice how Jesus treats creation order as legally higher than later concessions to human hardness of heart (`Matt 19:8`): bearing God’s image (`κατʼ εἰκόνα Θεοῦ`) belongs equally to both male and female from Day Six onward.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "gen1_mt_lxx_matrix"
+        }
+      ]
     },
     {
       "verse": 28,

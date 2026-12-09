@@ -29,12 +29,38 @@
     {
       "verse": 4,
       "text": "[As for] God, his works [are] true, and all his ways [are] judgment: God [is] faithful, and there is no unrighteousness [in him]; just and holy [is] the Lord.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "[As for] God, his works [are] true, and all his ways [are] judgment: God [is] faithful, and there is no unrighteousness [in him]; just and holy [is] the Lord.",
+          "type": "lxx_bridge",
+          "preview": "Opening refrain of the Song of Moses (`ἀληθινὰ τὰ ἔργα ... δίκαιος καὶ ὅσιος`) → Sung beside the sea of glass in `Revelation 15:3–4`.",
+          "hebrew": "הַצּוּר תָּמִים פָּעֳלוֹ כִּי כָל־דְּרָכָיו מִשְׁפָּט אֵל אֱמוּנָה וְאֵין עָוֶל צַדִּיק וְיָשָׁר הוּא (“The Rock, His work is perfect, for all His ways are justice; a God of faithfulness and without iniquity, just and upright is He”)",
+          "lxx_greek": "Θεὸς, ἀληθινὰ τὰ ἔργα αὐτοῦ, καὶ πᾶσαι αἱ ὁδοὶ αὐτοῦ κρίσεις· Θεὸς πιστὸς, καὶ οὐκ ἔστιν ἀδικία· δίκαιος καὶ ὅσιος Κύριος (“God, true are His works, and all His ways are judgments; God is faithful, and there is no unrighteousness; righteous and holy is the Lord”)",
+          "nt_key": "Revelation 15:3–4; Revelation 16:5–7; Romans 9:14",
+          "note": "When the overcomers stand beside the sea of glass in `Revelation 15:3` singing “the song of Moses the servant of God, and the song of the Lamb,” their lyrics lift the exact vocabulary of LXX Deuteronomy 32:4: “Great and marvellous are Thy works (`τὰ ἔργα σου`) ... just and true are Thy ways (`δίκαιαι καὶ ἀληθιναὶ αἱ ὁδοί σου`) ... for Thou only art holy (`ὅσιος`).”\n\nNotice how Hebrew’s `הַצּוּר` (“the Rock”) is paraphrased simply as `Θεός` in the LXX, yet the moral bedrock remains identical: every end-times judgment of God is completely free of unrighteousness (`Rom 9:14; Rev 16:5–7`).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "deut32_prophetic_arc"
+        }
+      ]
     },
     {
       "verse": 5,
       "text": "They have sinned, not [pleasing] him; spotted children, a froward and perverse generation.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "a froward and perverse generation.",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim by Paul in `Philippians 2:15` (`γενεὰ σκολιὰ καὶ διεστραμμένη`) → Contrasting Israel’s wilderness grumbling with believers shining as lights.",
+          "hebrew": "שִׁחֵת לוֹ לֹא בָּנָיו מוּמָם דּוֹר עִקֵּשׁ וּפְתַלְתֹּל (“They have dealt corruptly with Him; they are no longer His children because they are blemished; they are a crooked and twisted generation”)",
+          "lxx_greek": "Ἡμάρτοσαν οὐκ αὐτῷ τέκνα μωμητά· γενεὰ σκολιὰ καὶ διεστραμμένη (“They have sinned, not to Him, blemished children; a crooked and perverse generation”)",
+          "nt_key": "Philippians 2:14–15; Matthew 17:17; Acts 2:40; Luke 9:41",
+          "note": "Look at `Philippians 2:14–15`: immediately after warning believers to do all things “without murmurings and disputings” (Israel’s classic wilderness sin), Paul lifts LXX Deuteronomy 32:5’s exact four-word indictment word-for-word (`γενεᾶς σκολιᾶς καὶ διεστραμμένης` — “in the midst of a crooked and perverse generation”), and even flips v. 5’s `τέκνα μωμητά` (“blemished children”) into `τέκνα θεοῦ ἄμωμα` (“blameless children of God”).\n\nJesus (`Matt 17:17; Luke 9:41`) and Peter at Pentecost (`Acts 2:40`, “save yourselves from this untoward [`σκολιᾶς`] generation”) echo this exact Song of Moses diagnosis.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "deut32_prophetic_arc"
+        }
+      ]
     },
     {
       "verse": 6,
@@ -175,8 +201,8 @@
           "preview": "παραζηλώσω αὐτοὺς ἐπ᾽ οὐκ ἔθνει → Paul's non-supersessionism key (Rom 10:19; 11:11, 14)",
           "hebrew": "וַאֲנִי אַקְנִיאֵם בְּלֹא־עָם בְּגוֹי נָבָל אַכְעִיסֵם (aqni’em be-lo-am — “And I will provoke them to jealousy with a ‘no-people’; with a foolish nation I will anger them”)",
           "lxx_greek": "κἀγὼ παραζηλώσω αὐτοὺς ἐπ᾽ οὐκ ἔθνει, ἐπ᾽ ἔθνει ἀσυνέτῳ παροργιῶ αὐτούς (“And I will provoke them to jealousy by a no-nation; by a nation without understanding I will anger them”)",
-          "nt_key": "Romans 10:19; Romans 11:11; Ephesians 2:12, 19 (πολιτεία)",
-          "note": "Paul quotes this exact LXX wording in Romans 10:19 and builds Romans 11 around the verb παραζηλόω ('provoke to jealousy'). Gentile grafting into Israel's commonwealth (πολιτεία) is explicitly designed to provoke Israel back to her own Messiah—shattering replacement theology at its root.",
+          "nt_key": "Romans 10:19; Romans 11:11; Ephesians 2:12, 19 (πολιτεία); 1 Corinthians 10:22",
+          "note": "Paul quotes this exact LXX wording in Romans 10:19 and builds Romans 11 around the verb παραζηλόω ('provoke to jealousy'). Gentile grafting into Israel's commonwealth (πολιτεία) is explicitly designed to provoke Israel back to her own Messiah—shattering replacement theology at its root.\n\nPaul also echoes v. 21a’s exact Greek verb (`παρεζήλωσάν με`) in `1 Corinthians 10:22` (“Do we provoke the Lord to jealousy [`παραζηλοῦμεν`]?”) right after quoting `Deuteronomy 32:17` against idol feasts in `1 Corinthians 10:20`.",
           "confidence": "locked",
           "anchor": "politeia_commonwealth",
           "exhibit_id": "deut32_prophetic_arc"

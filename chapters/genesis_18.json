@@ -145,7 +145,20 @@
     {
       "verse": 18,
       "text": "But Abraam shall become a great and populous nation, and in him shall all the nations of the earth be blest.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "and in him shall all the nations of the earth be blest.",
+          "type": "legal_covenant",
+          "preview": "“All the nations of the earth” (`πάντα τὰ ἔθνη`) blessed in Abraham → Fused by Paul with `Genesis 12:3` in `Galatians 3:8` as the Gospel preached beforehand.",
+          "hebrew": "וְנִבְרְכוּ בוֹ כֹּל גּוֹיֵי הָאָרֶץ (“And all the nations of the earth shall be blessed in him”)",
+          "lxx_greek": "καὶ ἐνευλογηθήσονται ἐν αὐτῷ πάντα τὰ ἔθνη τῆς γῆς (“And in him shall all the nations of the earth be blessed”)",
+          "nt_key": "Galatians 3:8; Genesis 12:3; Genesis 22:18; Acts 3:25",
+          "note": "In `Galatians 3:8`, Paul cites Scripture preaching the Gospel beforehand to Abraham: “In thee shall _all nations_ (`πάντα τὰ ἔθνη`) be blessed.” While `Genesis 12:3` LXX reads `πᾶσαι αἱ φυλαὶ τῆς γῆς` (“all the _tribes_ of the earth”), `Genesis 18:18` (and `22:18`) supplies Paul’s exact LXX phrase `πάντα τὰ ἔθνη` (“all the _Gentiles/nations_”).\n\nThat lexical fusion proves Paul’s Gentile mission was never a plan-B replacement of Israel, but the covenant promise spoken right at Mamre before Isaac was even born.",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "gen18_mamre_judge"
+        }
+      ]
     },
     {
       "verse": 19,

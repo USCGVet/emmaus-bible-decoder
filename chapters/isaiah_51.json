@@ -13,7 +13,19 @@
     {
       "verse": 1,
       "text": "Hearken to me, ye that follow after righteousness, and seek the Lord: look to the solid rock, which ye have hewn, and to the hole of the pit which ye have dug.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Hearken to me, ye that follow after righteousness, and seek the Lord: look to the solid rock, which ye have hewn,",
+          "type": "lxx_bridge",
+          "preview": "Following after righteousness (`vv. 1–2`) & looking to Abraham and Sarah → Echoed across Paul’s faith-righteousness argument (`Rom 4:1, 16–19; 9:30–31; Gal 4:22–28`) and John the Baptist’s stone/Abraham wordplay (`Matt 3:9; Luke 3:8`).",
+          "hebrew": "שִׁמְעוּ אֵלַי רֹדְפֵי צֶדֶק מְבַקְשֵׁי יְהוָה הַבִּיטוּ אֶל־צוּר חֻצַּבְתֶּם ... הַבִּיטוּ אֶל־אַבְרָהָם אֲבִיכֶם וְאֶל־שָׂרָה תְּחוֹלֶלְכֶם (“Listen to Me, you who pursue righteousness, who seek YHWH: look to the rock from which you were hewn ... look to Abraham your father and to Sarah who bore you”)",
+          "lxx_greek": "Ἀκούσατέ μου οἱ διώκοντες τὸ δίκαιον ... Ἐμβλέψατε εἰς Ἁβραὰμ τὸν πατέρα ὑμῶν, καὶ εἰς Σάῤῥαν τὴν ὠδίνουσαν ὑμᾶς· ὅτι εἷς ἦν (“Listen to Me, you who pursue righteousness ... look to Abraham your father and to Sarah who travailed with you; for he was one”)",
+          "nt_key": "Romans 4:1, 16–19; Romans 9:30–31; Galatians 4:22–28; Hebrews 11:11–12; Matthew 3:9; Luke 3:8",
+          "note": "While Paul never quotes Isaiah 51 word-for-word in a single proof-text, vv. 1–2 supply the exact vocabulary he builds across Romans and Galatians: pursuing righteousness (`διώκοντες τὸ δίκαιον` → `Rom 9:30–31`; `1 Tim 6:11`), looking to “Abraham our father” (`Ἁβραὰμ τὸν πατέρα` → `Rom 4:1, 16–19`), and Sarah bearing the children of promise (`Gal 4:22–28`, right before Paul quotes `Isa 54:1` verbatim).\n\nLook closely at v. 2’s LXX clause `ὅτι εἷς ἦν` (“for he was _one_ [alone] when I called him”): Hebrews 11:11–12 echoes this exact detail when noting that from Sarah and “even of _one_ (`ἀφ᾽ ἑνός`)” sprang a multitude like the stars, while John the Baptist flips v. 1’s “hewn rock” and v. 2’s “Abraham your father” against empty pedigree claims (`Matt 3:9; Luke 3:8`).",
+          "confidence": "strong_echo",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
     },
     {
       "verse": 2,
@@ -54,7 +66,19 @@
     {
       "verse": 5,
       "text": "My righteousness speedily draws nigh, and my salvation shall go forth as light, and on mine arm shall the Gentiles trust: the isles shall wait for me, and on mine arm shall they trust.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "My righteousness speedily draws nigh, and my salvation shall go forth as light, and on mine arm shall the Gentiles trust:",
+          "type": "lxx_bridge",
+          "preview": "Light of the nations (`v. 4`) & Gentiles trusting on YHWH’s Arm (`v. 5`) → Links directly to Paul’s Romans thesis (`Rom 1:16–17`), `Acts 13:47`, and `Rom 15:12`.",
+          "hebrew": "כִּי תוֹרָה מֵאִתִּי תֵצֵא וּמִשְׁפָּטִי לְאוֹר עַמִּים אַרְגִּיעַ · קָרוֹב צִדְקִי יָצָא יִשְׁעִי ... וְאֶל־זְרֹעִי יְיַחֵלוּן (“For a law will go out from Me, and My justice for a light to the peoples · My righteousness is near, My salvation has gone out ... and for My arm they will wait”)",
+          "lxx_greek": "ἡ κρίσις μου εἰς φῶς ἐθνῶν · Ἐγγίζει ταχὺ ἡ δικαιοσύνη μου, καὶ ἐξελεύσεται ὡς φῶς τὸ σωτήριόν μου, καὶ εἰς τὸν βραχίονά μου ἔθνη ἐλπιοῦσιν (“My judgment for a light of the Gentiles · My righteousness draws near speedily, and My salvation shall go forth as light, and in My arm the Gentiles shall hope”)",
+          "nt_key": "Romans 1:16–17; Acts 13:47; Romans 15:12; Matthew 12:21; Isaiah 49:6",
+          "note": "Read vv. 4–5 alongside Paul’s opening thesis in Romans 1:16–17: God’s “righteousness” (`δικαιοσύνη`) and “salvation” (`σωτήριον`) step onto the world stage together, not to replace Israel (`v. 4` “my people”) but to shine out “for a light of the Gentiles” (`εἰς φῶς ἐθνῶν`, the exact 3-word LXX phrase Paul and Barnabas quote from `Isa 49:6` in `Acts 13:47`).\n\nNotice also v. 5’s closing LXX cadence `ἔθνη ἐλπιοῦσιν` (“the Gentiles shall hope”): it pairs with `Isa 11:10` (quoted in `Rom 15:12`) and `Isa 42:4` (quoted in `Matt 12:21`), anchoring Gentile hope specifically in the “Arm of the Lord” unveiled in `Isaiah 53:1`.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
     },
     {
       "verse": 6,
@@ -134,7 +158,19 @@
     {
       "verse": 12,
       "text": "I, [even] I, am he that comforts thee: consider who thou art, that thou wast afraid of mortal man, and of the son of man, who are withered as grass.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "I, [even] I, am he that comforts thee: consider who thou art, that thou wast afraid of mortal man,",
+          "type": "lxx_bridge",
+          "preview": "“I, even I, am He that comforts thee” (`ὁ παρακαλῶν σε`) → Echoed by Paul as “the God of all comfort” (`2 Cor 1:3–4; 7:6`) and by Jesus against the fear of mortal man (`Matt 10:28`).",
+          "hebrew": "אָנֹכִי אָנֹכִי הוּא מְנַחֶמְכֶם מִי־אַתְּ וַתִּירְאִי מֵאֱנוֹשׁ יָמוּת (“I, I am He who comforts you; who are you that you are afraid of mortal man who dies?”)",
+          "lxx_greek": "Ἐγώ εἰμι, ἐγώ εἰμι ὁ παρακαλῶν σε· γνῶθι τίς οὖσα ἐφοβήθης ἀπὸ ἀνθρώπου θνητοῦ (“I am, I am He who comforts you; know who you are that you were afraid of mortal man”)",
+          "nt_key": "2 Corinthians 1:3–4; 2 Corinthians 7:6; Matthew 10:28; Proverbs 29:25; 1 Peter 1:24",
+          "note": "In Hebrew and Greek alike, God doubles the divine self-identification (`אָנֹכִי אָנֹכִי` / `Ἐγώ εἰμι, ἐγώ εἰμι`) and attaches the participle `ὁ παρακαλῶν` (“the One who comforts”). Paul lifts that exact divine title into the opening benediction of 2 Corinthians (`2 Cor 1:3–4` “the God of all comfort, who comforteth us [`ὁ παρακαλῶν ἡμᾶς`]”) and echoes it again in `2 Cor 7:6` (“God, that comforteth those that are cast down [`ὁ παρακαλῶν τοὺς ταπεινούς`]”).\n\nPaired with the contrast between the eternal Creator (`v. 13`) and mortal persecutors who wither like grass (`v. 12` → `1 Pet 1:24`), this verse also stands behind Jesus’s charge not to fear those who can kill only the body (`Matt 10:28; Prov 29:25`).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ]
     },
     {
       "verse": 13,
@@ -159,7 +195,20 @@
     {
       "verse": 17,
       "text": "Awake, awake, stand up, O Jerusalem, that hast drunk at the hand of the Lord the cup of his fury: for thou hast drunk out and drained the cup of calamity, the cup of wrath:",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Awake, awake, stand up, O Jerusalem, that hast drunk at the hand of the Lord the cup of his fury:",
+          "type": "lxx_bridge",
+          "preview": "“Awake, awake, stand up” (`Ἐξεγείρου ... ἀνάστηθι`) & the Cup of Wrath → Composite OT root behind Paul’s `Ephesians 5:14` wake-up citation to the Church (`Διὸ λέγει`) and Jesus’s Gethsemane cup (`Luke 22:42–44`).",
+          "hebrew": "הִתְעוֹרְרִי הִתְעוֹרְרִי קוּמִי יְרוּשָׁלִַם אֲשֶׁר שָׁתִית מִיַּד יְהוָה אֶת־כּוֹס חֲמָתוֹ (“Rouse yourself, rouse yourself, stand up, O Jerusalem, who have drunk from the hand of YHWH the cup of His wrath”)",
+          "lxx_greek": "Ἐξεγείρου ἐξεγείρου, ἀνάστηθι Ἱερουσαλὴμ, ἡ πιοῦσα ἐκ χειρὸς Κυρίου τὸ ποτήριον τοῦ θυμοῦ αὐτοῦ (“Awake, awake, arise O Jerusalem, who have drunk from the hand of the Lord the cup of His wrath”)",
+          "nt_key": "Ephesians 5:14; Isaiah 60:1–2; Isaiah 26:19; Matthew 26:39; Luke 22:42–44; Revelation 14:10",
+          "note": "Here is the closest bridge to a formal Pauline citation inside Isaiah 51. In `Ephesians 5:14`, Paul introduces an early church wake-up hymn with a citation formula (`Διὸ λέγει` — “Wherefore he saith: _Awake_ thou that sleepest, and _arise_ from the dead, and Christ shall give thee light”), fusing this double summons (`Ἐξεγείρου, ἐξεγείρου, ἀνάστηθι`, echoed again in `Isa 52:1`) with `Isaiah 26:19` (rising from the dead) and `Isaiah 60:1–2` (the Lord’s light dawning).\n\nNotice also the “cup of His wrath” (`τὸ ποτήριον τοῦ θυμοῦ αὐτοῦ`): the exact cup Jerusalem drains in judgment here (`v. 17`) is taken from her hand forever in `v. 22`—pointing forward to Messiah praying over the Father’s cup in Gethsemane (`Matt 26:39; Luke 22:42–44`) before the final cup of wrath passes to unrepentant Babylon (`Rev 14:10; 16:19`).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa51_cup_exchange"
+        }
+      ]
     },
     {
       "verse": 18,

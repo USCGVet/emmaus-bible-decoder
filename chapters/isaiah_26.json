@@ -77,7 +77,20 @@
     {
       "verse": 11,
       "text": "O Lord, thine arm is exalted, yet they knew it not: but when they know they shall be ashamed: jealousy shall seize upon an untaught nation, and now fire shall devour the adversaries.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "jealousy shall seize upon an untaught nation, and now fire shall devour the adversaries.",
+          "type": "lxx_bridge",
+          "preview": "“Jealousy ... fire shall devour the adversaries” (`ζῆλος ... πῦρ τοὺς ὑπεναντίους ἔδεται`) → Lifted directly in `Hebrews 10:27` right before `v. 20`’s `μικρὸν ὅσον ὅσον` (`Heb 10:37`).",
+          "hebrew": "קִנְאַת־עָם אַף־אֵשׁ צָרֶיךָ תֹאכְלֵם (“Zeal for Your people; indeed, let fire for Your adversaries consume them”)",
+          "lxx_greek": "ζῆλος λήψεται λαὸν ἀπαίδευτον, καὶ νῦν πῦρ τοὺς ὑπεναντίους ἔδεται (“Zealous fury shall seize an untaught people, and now fire shall devour the adversaries”)",
+          "nt_key": "Hebrews 10:26–27; Hebrews 10:37; Deuteronomy 32:35–36; Isaiah 26:20",
+          "note": "Watch how the author of Hebrews reads `Isaiah 26` as one continuous scroll inside `Hebrews 10`. Ten verses before quoting `LXX Isaiah 26:20`’s rare `μικρὸν ὅσον ὅσον` in `Heb 10:37`, he lifts LXX `Isaiah 26:11`’s exact cluster of `ζῆλος` (“zealous indignation”), `πῦρ` (“fire”), `ἔδεται / ἐσθίειν` (“devour”), and the rare noun `τοὺς ὑπεναντίους` (“the adversaries”) into `Hebrews 10:27`: “a certain fearful looking for of judgment and _fiery indignation, which shall devour the adversaries_ (`πυρὸς ζῆλος ἐσθίειν μέλλοντος τοὺς ὑπεναντίους`).”\n\nNotice how LXX turns MT’s “zeal for Your people” into a solemn warning against willfully trampling the blood of the covenant (`Heb 10:26–29`).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isaiah26_chiasm"
+        }
+      ]
     },
     {
       "verse": 12,
@@ -160,8 +173,8 @@
           "preview": "ἀναστήσονται οἱ νεκροί → Exact Greek resurrection vocabulary echoed in John 5:28 & Ezek 37",
           "hebrew": "יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן (yichyu metecha nevelati yequmun — “Your dead shall live; my dead body/corpses shall arise”)",
           "lxx_greek": "ἀναστήσονται οἱ νεκροί, καὶ ἐγερθήσονται οἱ ἐν τοῖς μνημείοις (“The dead shall rise, and those who are in the tombs shall be raised”)",
-          "nt_key": "John 5:28–29 (οἱ ἐν τοῖς μνημείοις); Matthew 27:52; Jeremiah 28:3; Psalm 2:7",
-          "note": "Notice the startling Hebrew pronoun shift: 'Your dead' → '_my_ corpse(s) shall rise'—binding Yahweh's own body to the slain remnant. The LXX amplifies 'dwellers in dust' into 'those in the tombs' (οἱ ἐν τοῖς μνημείοις), the exact phrase Jesus speaks in John 5:28 to describe the resurrection.",
+          "nt_key": "John 5:28–29 (οἱ ἐν τοῖς μνημείοις); Matthew 27:52; Jeremiah 28:3; Psalm 2:7; Ephesians 5:14",
+          "note": "Notice the startling Hebrew pronoun shift: 'Your dead' → '_my_ corpse(s) shall rise'—binding Yahweh's own body to the slain remnant. The LXX amplifies 'dwellers in dust' into 'those in the tombs' (οἱ ἐν τοῖς μνημείοις), the exact phrase Jesus speaks in John 5:28 to describe the resurrection.\n\nPaul’s baptismal citation in `Ephesians 5:14` (“Awake thou that sleepest, and arise from the dead, and Christ shall give thee light”) also draws directly on this resurrection cry (`v. 19`) fused with `Isaiah 51:17` and `Isaiah 60:1–2`.",
           "confidence": "locked",
           "clock": "macro_2000",
           "anchor": "politeia_commonwealth",

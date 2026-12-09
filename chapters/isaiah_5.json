@@ -82,7 +82,20 @@
     {
       "verse": 9,
       "text": "For these things have reached the ears of the Lord of hosts: for though many houses should be built, many and fair houses shall be desolate, and there shall be no inhabitants in them.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "For these things have reached the ears of the Lord of hosts:",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim by James in `James 5:4` (`εἰς τὰ ὦτα Κυρίου σαβαώθ`) → Warning wealthy exploiters that God hears defrauded laborers’ cries.",
+          "hebrew": "בְּאָזְנָי יְהוָה צְבָאוֹת אִם־לֹא בָּתִּים רַבִּים לְשַׁמָּה יִהְיוּ (“In my ears YHWH of hosts has sworn: surely many houses shall be desolate”)",
+          "lxx_greek": "Ἠκούσθη γὰρ εἰς τὰ ὦτα Κυρίου σαβαὼθ ταῦτα (“For these things were heard into the ears of the Lord of Sabaoth”)",
+          "nt_key": "James 5:4; Romans 9:29; Isaiah 1:9; Deuteronomy 24:14–15",
+          "note": "Look at the five-word Greek match between LXX Isaiah 5:9 and `James 5:4`: `εἰς τὰ ὦτα κυρίου σαβαώθ` (“into the ears of the Lord of Sabaoth”). Across the entire Greek New Testament, the Hebrew military title `σαβαώθ` (*Tseva’ot*, “Lord of Armies/Hosts”) appears _only twice_—once when Paul quotes `LXX Isaiah 1:9` (`Rom 9:29`), and once right here when James quotes `LXX Isaiah 5:9` (`Jas 5:4`).\n\nJust as Isaiah 5:8–9 pronounces woe on greedy land-monopolists joining house to house and field to field, James warns rich landlords who withhold harvesters’ wages that the Commander of heaven’s armies has already heard the cry.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa5_vineyard_woes"
+        }
+      ]
     },
     {
       "verse": 10,

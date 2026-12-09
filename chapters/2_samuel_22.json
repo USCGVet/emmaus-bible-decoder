@@ -29,7 +29,19 @@
     {
       "verse": 3,
       "text": "my God; he shall be to me my guard, I will trust in him: [he is] my protector, and the horn of my salvation, my helper, and my sure refuge; thou shalt save me from the unjust man.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "my God; he shall be to me my guard, I will trust in him:",
+          "type": "lxx_bridge",
+          "preview": "“I will trust in Him” (`πεποιθὼς ἔσομαι ἐπʼ αὐτῷ`) → Exact LXX phrase placed in Messiah’s mouth in `Hebrews 2:13` (shared with `Isa 8:17` & `Isa 12:2`).",
+          "hebrew": "אֱלֹהֵי צוּרִי אֶחֱסֶה־בּוֹ מָגִנִּי וְקֶרֶן יִשְׁעִי (“My God, my rock, in whom I take refuge, my shield, and the horn of my salvation”)",
+          "lxx_greek": "ὁ Θεός μου, φύλαξ μου ἔσται μοι, πεποιθὼς ἔσομαι ἐπʼ αὐτῷ (“My God, He shall be my guard; I will be trusting in Him”)",
+          "nt_key": "Hebrews 2:13; Isaiah 8:17; Isaiah 12:2; Psalm 18:2; Romans 15:9",
+          "note": "In `Hebrews 2:12–13`, the author puts three OT declarations of solidarity directly into the incarnate Son’s mouth: `Psalm 22:22`, then “And again, _I will put my trust in him_ (`Ἐγὼ ἔσομαι πεποιθὼς ἐπ᾽ αὐτῷ`),” followed by `Isaiah 8:18`.\n\nThe exact Greek wording `πεποιθὼς ἔσομαι ἐπʼ αὐτῷ` appears in three LXX passages—`2 Samuel 22:3`, `Isaiah 8:17`, and `Isaiah 12:2`—showing that Jesus truly walked the human life of faith-dependence on the Father right alongside David’s deliverance song (whose closing verse, `2 Sam 22:50`, Paul also puts in Messiah’s mouth in `Rom 15:9`).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger"
+        }
+      ]
     },
     {
       "verse": 4,

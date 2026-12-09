@@ -189,7 +189,20 @@
     {
       "verse": 18,
       "text": "They parted my garments [among] themselves, and cast lots upon my raiment.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "They parted my garments [among] themselves, and cast lots upon my raiment.",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim from LXX `Psalm 21:19` across all four Gospels (`John 19:24; Matt 27:35; Mark 15:24; Luke 23:34`) → Roman soldiers fulfilling David’s psalm to the syllable.",
+          "hebrew": "יְחַלְּקוּ בְגָדַי לָהֶם וְעַל־לְבוּשִׁי יַפִּילוּ גוֹרָל (“They divide my garments among them, and for my clothing they cast lots”)",
+          "lxx_greek": "Διεμερίσαντο τὰ ἱμάτιά μου ἑαυτοῖς, καὶ ἐπὶ τὸν ἱματισμόν μου ἔβαλον κλῆρον (“They divided my garments among themselves, and upon my vesture they cast a lot”)",
+          "nt_key": "John 19:23–24; Matthew 27:35; Mark 15:24; Luke 23:34",
+          "note": "John 19:24 (and Matthew 27:35 in the Textus Receptus) reproduces all twelve Greek words of LXX Psalm 21:19 word-for-word (`Διεμερίσαντο τὰ ἱμάτιά μου ἑαυτοῖς, καὶ ἐπὶ τὸν ἱματισμόν μου ἔβαλον κλῆρον`), while `Mark 15:24` and `Luke 23:34` record the same fulfillment.\n\nNotice how John 19:23–24 catches the subtle Hebrew poetic distinction between the plural outer garments (`τὰ ἱμάτιά μου`, split four ways among the execution squad) and the singular woven inner tunic (`τὸν ἱματισμόν μου`, too fine to tear, so they cast lots for it—mirroring the High Priest’s seamless robe in `Exod 28:32`).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "psa22_calvary_matrix"
+        }
+      ],
       "lxx_verse": 19,
       "glosses": [
         {
@@ -228,7 +241,20 @@
     {
       "verse": 21,
       "text": "Save me from the lion's mouth; and [regard] my lowliness from the horns of the unicorns.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Save me from the lion's mouth;",
+          "type": "lxx_bridge",
+          "preview": "“From the lion’s mouth” (`ἐκ στόματος λέοντος`) → Echoed directly by Paul on trial before Rome in `2 Timothy 4:17` right before David’s resurrection turn in `v. 22`.",
+          "hebrew": "הוֹשִׁיעֵנִי מִפִּי אַרְיֵה וּמִקַּרְנֵי רֵמִים עֲנִיתָנִי (“Save me from the mouth of the lion; You have rescued me from the horns of the wild oxen”)",
+          "lxx_greek": "Σῶσόν με ἐκ στόματος λέοντος, καὶ ἀπὸ κεράτων μονοκερώτων τὴν ταπείνωσίν μου (“Save me out of the lion’s mouth, and my lowliness from the horns of unicorns”)",
+          "nt_key": "2 Timothy 4:17; 1 Peter 5:8; Daniel 6:22; Hebrews 2:12",
+          "note": "Standing alone at his first imperial defense in Rome when every human friend deserted him, Paul reaches straight for the closing cry of Calvary’s Psalm (`2 Tim 4:17`): “Notwithstanding the Lord stood with me, and strengthened me ... and I was delivered _out of the mouth of the lion_ (`ἐρρύσθην ἐκ στόματος λέοντος`).”\n\nRight at the end of `v. 21`, Hebrew Psalm 22 flips instantaneously from desperate prayer to answered rescue (`עֲנִיתָנִי` — “You have answered me!”), launching the resurrection praise of `v. 22` (`Heb 2:12`).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "psa22_calvary_matrix"
+        }
+      ],
       "lxx_verse": 22
     },
     {

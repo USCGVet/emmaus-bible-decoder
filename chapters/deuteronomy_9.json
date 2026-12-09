@@ -145,7 +145,20 @@
     {
       "verse": 19,
       "text": "And I was greatly terrified because of the wrath and anger, because the Lord was provoked with you utterly to destroy you; yet the Lord hearkened to me at this time also.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "And I was greatly terrified because of the wrath and anger,",
+          "type": "lxx_bridge",
+          "preview": "“I am greatly terrified” (`ἔκφοβός εἰμι`) → Quoted directly in `Hebrews 12:21` to contrast Sinai’s dread with Mount Zion’s grace.",
+          "hebrew": "כִּי יָגֹרְתִּי מִפְּנֵי הָאַף וְהַחֵמָה אֲשֶׁר קָצַף יְהוָה עֲלֵיכֶם (“For I was afraid of the anger and hot displeasure that YHWH bore against you”)",
+          "lxx_greek": "Καὶ ἔκφοβός εἰμι διὰ τὸν θυμόν καὶ τὴν ὀργὴν (“And I am terrified because of the wrath and the anger”)",
+          "nt_key": "Hebrews 12:18–22; Exodus 19:16–19; Acts 7:32",
+          "note": "In `Hebrews 12:21`, the author notes how awesome the sight at Sinai was: “Moses said, _I exceedingly fear and quake_ (`ἔκφοβός εἰμι καὶ ἔντρομος`).” The rare Greek adjective `ἔκφοβός εἰμι` comes straight from LXX `Deuteronomy 9:19` (while `ἔντρομος` echoes Moses’s trembling at the burning bush in `Acts 7:32`).\n\nHebrews lifts Moses’s confession of terror under the broken Sinai tablets to highlight the breathtaking contrast of `Hebrews 12:22–24`: believers in Christ have come not to unapproachable fire, but to Mount Zion and the Mediator of the New Covenant.",
+          "confidence": "locked",
+          "anchor": "covenant_blood",
+          "exhibit_id": "deut9_grace_not_merit"
+        }
+      ]
     },
     {
       "verse": 20,

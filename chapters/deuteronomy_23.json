@@ -165,7 +165,20 @@
     {
       "verse": 22,
       "text": "And if thou wilt vow a vow to the Lord thy God, thou shalt not delay to pay it; for the Lord thy God will surely require it of thee, and [otherwise] it shall be sin in thee.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "And if thou wilt vow a vow to the Lord thy God, thou shalt not delay to pay it;",
+          "type": "legal_covenant",
+          "preview": "KJV `Deuteronomy 23:21` sits here as LXX `23:22` → Cited in `Matthew 5:33` (“perform unto the Lord thine oaths”) alongside `Num 30:2` & `Ps 50:14`.",
+          "hebrew": "כִּי־תִדֹּר נֶדֶר לַיהוָה אֱלֹהֶיךָ לֹא תְאַחֵר לְשַׁלְּמוֹ (“When you make a vow to YHWH your God, you shall not delay to pay it”)",
+          "lxx_greek": "Ἐὰν δὲ εὔξῃ εὐχὴν Κυρίῳ τῷ Θεῷ σου, οὐ χρονιεῖς ἀποδοῦναι αὐτὴν (“And if you vow a vow to the Lord your God, you shall not delay to pay it”)",
+          "nt_key": "Matthew 5:33–37; Numbers 30:2; Leviticus 19:12; Psalm 50:14; Ecclesiastes 5:4–5",
+          "note": "Because MT/LXX begin chapter 23 one verse earlier than KJV (`KJV 22:30` = `LXX/MT 23:1`), `KJV Deuteronomy 23:21` appears here as `v. 22`.\n\nNotice the exact Greek verb `ἀποδοῦναι` (“to pay/perform”): together with `Psalm 50:14` (`ἀπόδος τῷ ὑψίστῳ τὰς εὐχάς σου`) and `Numbers 30:2`, it supplies the second half of Jesus’s summary in `Matthew 5:33` (`ἀποδώσεις δὲ τῷ κυρίῳ τοὺς ὅρκους σου` — “thou shalt perform unto the Lord thine oaths”).",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "deut23_curse_asylum_gleaning"
+        }
+      ]
     },
     {
       "verse": 23,

@@ -80,7 +80,20 @@
     {
       "verse": 12,
       "text": "And ye shall not swear unjustly by my name, and ye shall not profane the holy name of your God: I am the Lord your God.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "And ye shall not swear unjustly by my name, and ye shall not profane the holy name of your God:",
+          "type": "legal_covenant",
+          "preview": "“Ye shall not swear falsely by My name” → Quoted by Jesus in the Sermon on the Mount (`Matthew 5:33`) and echoed in `James 5:12`.",
+          "hebrew": "וְלֹא־תִשָּׁבְעוּ בִשְׁמִי לַשָּׁקֶר וְחִלַּלְתָּ אֶת־שֵׁם אֱלֹהֶיךָ אֲנִי יְהוָה (“And you shall not swear by My name falsely, and so profane the name of your God: I am YHWH”)",
+          "lxx_greek": "Καὶ οὐκ ὀμεῖσθε τῷ ὀνόματί μου ἐπʼ ἀδίκῳ, καὶ οὐ βεβηλώσετε τὸ ὄνομα τὸ ἅγιον τοῦ Θεοῦ ὑμῶν (“And you shall not swear by My name unjustly, and you shall not profane the holy name of your God”)",
+          "nt_key": "Matthew 5:33–37; James 5:12; Numbers 30:2; Deuteronomy 23:21; Psalm 50:14",
+          "note": "In `Matthew 5:33`, Jesus summarizes Torah’s oath laws (“Thou shalt not forswear thyself [`οὐκ ἐπιορκήσεις`], but shalt perform unto the Lord thine oaths”) by joining `Leviticus 19:12` with `Numbers 30:2`, `Deuteronomy 23:21`, and `Psalm 50:14`.\n\nInstead of permitting clever oath tiers (swearing by Jerusalem or the Temple gold to dodge perjury, `Matt 23:16–22`), Jesus fulfills the true intent of Leviticus 19:12: God’s people should speak with such integrity that a plain “Yes” or “No” carries the weight of an oath (`Matt 5:37; Jas 5:12`).",
+          "confidence": "locked",
+          "anchor": "legal_covenant",
+          "exhibit_id": "lev19_royal_law_love"
+        }
+      ]
     },
     {
       "verse": 13,

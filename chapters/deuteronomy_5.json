@@ -109,7 +109,20 @@
     {
       "verse": 16,
       "text": "Honour thy father and thy mother, as the Lord thy God commanded thee; that it may be well with thee, and that thou mayest live long upon the land, which the Lord thy God gives thee.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Honour thy father and thy mother, as the Lord thy God commanded thee; that it may be well with thee, and that thou mayest live long upon the land,",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim in `Ephesians 6:2–3` & across the Gospels (`vv. 16–20` → `Matt 5:21, 27; 15:4; 19:18–19; Mark 7:10; 10:19; Luke 18:20; Rom 13:9; Jas 2:11`).",
+          "hebrew": "כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ ... לְמַעַן יַאֲרִיכֻן יָמֶיךָ וּלְמַעַן יִיטַב לָךְ עַל הָאֲדָמָה (“Honor your father and your mother ... that your days may be long, and that it may go well with you on the land”)",
+          "lxx_greek": "Τίμα τὸν πατέρα σου καὶ τὴν μητέρα σου ... ἵνα εὖ σοι γένηται, καὶ ἵνα μακροχρόνιος γένῃ ἐπὶ τῆς γῆς (“Honor your father and your mother ... that it may be well with you, and that you may live long upon the land”)",
+          "nt_key": "Ephesians 6:2–3; Matthew 5:21, 27; Matthew 15:4; Matthew 19:18–19; Mark 7:10; Mark 10:19; Luke 18:20; Romans 13:9; James 2:11",
+          "note": "Look closely at the wording of `v. 16`: in Hebrew MT, `Exodus 20:12` omits “that it may go well with you,” whereas `Deuteronomy 5:16` (and LXX `Exod 20:12`) includes `ἵνα εὖ σοι γένηται, καὶ ἵνα μακροχρόνιος γένῃ ἐπὶ τῆς γῆς`—the exact Greek wording Paul quotes in `Ephesians 6:2–3`, widening “the land” to “the earth” for believing Gentile and Jewish households alike.\n\nImmediately following in `vv. 17–20` come the Second-Table commands (`Οὐ φονεύσεις · Οὐ μοιχεύσεις · Οὐ κλέψεις · Οὐ ψευδομαρτυρήσεις`) cited directly by Jesus in the Sermon on the Mount (`Matt 5:21, 27`) and to the rich young ruler (`Matt 19:18–19; Mark 10:19; Luke 18:20`), as well as by Paul (`Rom 13:9`) and James (`Jas 2:11`).",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "deut5_decalogue_heart"
+        }
+      ],
       "glosses": [
         {
           "phrase": "Honour thy father and thy mother, as the Lord thy God commanded thee; that it may be well with thee, and that thou mayest live long upon the land,",
@@ -142,7 +155,20 @@
     {
       "verse": 21,
       "text": "Thou shalt not covet thy neighbour's wife; thou shalt not covet thy neighbour's house, nor his field, nor his man-servant, nor his maid, nor his ox, nor his ass, nor any beast of his, nor any thing that is thy neighbour's.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Thou shalt not covet thy neighbour's wife; thou shalt not covet thy neighbour's house,",
+          "type": "legal_covenant",
+          "preview": "“Thou shalt not covet” (`Οὐκ ἐπιθυμήσεις`) → Quoted directly by Paul in `Romans 7:7` & `13:9` as the heart-piercing command that exposed sin within.",
+          "hebrew": "וְלֹא תַחְמֹד אֵשֶׁת רֵעֶךָ וְלֹא תִתְאַוֶּה בֵּית רֵעֶךָ (“Neither shall you covet your neighbor’s wife, neither shall you desire your neighbor’s house”)",
+          "lxx_greek": "Οὐκ ἐπιθυμήσεις τὴν γυναῖκα τοῦ πλησίον σου· οὐκ ἐπιθυμήσεις τὴν οἰκίαν τοῦ πλησίον σου (“You shall not covet your neighbor’s wife; you shall not covet your neighbor’s house”)",
+          "nt_key": "Romans 7:7–8; Romans 13:9; Exodus 20:17; James 1:14–15",
+          "note": "Notice two crisp details in `Deuteronomy 5:21`: first, Moses places “your neighbor’s wife” ahead of “your neighbor’s house” (an order echoed in LXX `Exod 20:17`), and second, Hebrew uses two verbs (`חָמַד` covet + `אָוָה` desire) which the LXX unites under one Greek verb, `Οὐκ ἐπιθυμήσεις`.\n\nPaul quotes those exact two Greek words in `Romans 7:7` (“I had not known lust, except the law had said, _Thou shalt not covet_”) and `Romans 13:9`, proving that Torah was always spiritual (`Rom 7:14`), searching invisible desires of the heart rather than mere external compliance.",
+          "confidence": "locked",
+          "anchor": "covenant_blood",
+          "exhibit_id": "deut5_decalogue_heart"
+        }
+      ]
     },
     {
       "verse": 22,

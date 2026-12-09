@@ -199,7 +199,20 @@
     {
       "verse": 34,
       "text": "I will bring you out from the nations, and will take you out of the lands wherein ye were dispersed, with a strong hand, and with a high arm, and with outpoured wrath.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "I will bring you out from the nations, and will take you out of the lands wherein ye were dispersed,",
+          "type": "lxx_bridge",
+          "preview": "LXX-only catchword `καὶ εἰσδέξομαι ὑμᾶς` (“and I will _receive_ you”) → Lifted directly by Paul in `2 Corinthians 6:17` right after `Isaiah 52:11`.",
+          "hebrew": "וְהוֹצֵאתִי אֶתְכֶם מִן־הָעַמִּים וְקִבַּצְתִּי אֶתְכֶם מִן־הָאֲרָצוֹת אֲשֶׁר נְפוֹצֹתֶם בָּם (“And I will bring you out from the peoples and gather you out of the countries where you are scattered”)",
+          "lxx_greek": "καὶ ἐξάξω ὑμᾶς ἐκ τῶν λαῶν, καὶ εἰσδέξομαι ὑμᾶς ἐκ τῶν χωρῶν οὗ διεσκορπίσθητε ἐν αὐταῖς (“And I will bring you out from the peoples, and I will receive/welcome you from the lands where you were scattered”)",
+          "nt_key": "2 Corinthians 6:17; Isaiah 52:11; Leviticus 26:12; Ezekiel 37:27; Isaiah 43:6",
+          "note": "Here is a razor-sharp Septuagint fingerprint inside Paul’s `2 Corinthians 6:16–18` catena. Where Hebrew `Ezekiel 20:34` reads `וְקִבַּצְתִּי` (“and I will _gather_ you”), the Greek LXX translates it with the rare welcoming verb **`καὶ εἰσδέξομαι ὑμᾶς`** (“and I will _receive_ you” — Brenton translates the clause “and will take you out”).\n\nThat exact verb `εἰσδέχομαι` appears _only once_ in the entire New Testament: in `2 Corinthians 6:17` (`κἀγὼ εἰσδέξομαι ὑμᾶς` — “touch not the unclean thing; _and I will receive you_”), proving Paul stitched LXX Ezekiel 20:34 right onto `Isaiah 52:11` before closing with `2 Samuel 7:14` and `Isaiah 43:6`.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "ezek20_exodus_fire"
+        }
+      ]
     },
     {
       "verse": 35,

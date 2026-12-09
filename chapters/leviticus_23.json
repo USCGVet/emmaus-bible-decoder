@@ -225,7 +225,20 @@
     {
       "verse": 29,
       "text": "Every soul that shall not be humbled in that day, shall be cut off from among its people.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Every soul that shall not be humbled in that day, shall be cut off from among its people.",
+          "type": "lxx_bridge",
+          "preview": "Yom Kippur cutoff formula (`πᾶσα ψυχὴ ... ἐξολοθρευθήσεται ἐκ τοῦ λαοῦ`) → Fused verbatim by Peter into `Deuteronomy 18:19` in `Acts 3:23`.",
+          "hebrew": "כִּי כָל־הַנֶּפֶשׁ אֲשֶׁר לֹא־תְעֻנֶּה בְּעֶצֶם הַיּוֹם הַזֶּה וְנִכְרְתָה מֵעַמֶּיהָ (“For whoever is not afflicted on this very day shall be cut off from his people”)",
+          "lxx_greek": "Πᾶσα ψυχὴ, ἥτις μὴ ταπεινωθήσεται ἐν αὐτῇ τῇ ἡμέρᾳ ταύτῃ, ἐξολοθρευθήσεται ἐκ τοῦ λαοῦ αὐτῆς (“Every soul that shall not be humbled on that very day shall be utterly destroyed out of its people”)",
+          "nt_key": "Acts 3:22–23; Deuteronomy 18:15–19; Hebrews 10:28–29",
+          "note": "Look at Peter’s sermon at Solomon’s Porch in `Acts 3:22–23`: when quoting `Deuteronomy 18:15–19` about the Prophet like Moses, Peter replaces Deuteronomy’s mild ending (“I will require it of him”) with `Leviticus 23:29`’s exact four-word LXX Yom Kippur penalty: `πᾶσα ψυχὴ ἥτις ... ἐξολοθρευθήσεται ἐκ τοῦ λαοῦ` (“every soul that will not hear that Prophet _shall be utterly destroyed from among the people_”).\n\nThat deliberate fusion turns rejecting Messiah into refusing the true Day of Atonement (`Lev 23:27–29`), explaining why national Israel’s full restoration awaits the day they humble themselves before the Pierced One (`Zech 12:10`).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "lev23_seven_feasts"
+        }
+      ]
     },
     {
       "verse": 30,

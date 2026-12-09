@@ -225,7 +225,20 @@
     {
       "verse": 35,
       "text": "Then once for all the earthenware, the iron, the brass, the silver, the gold, were ground to powder, and became as chaff from the summer threshingfloor; and the violence of the wind carried them away, and no place was found for them: and the stone which had smitten the image became a great mountain, and filled all the earth.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "and the violence of the wind carried them away, and no place was found for them:",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim in `Revelation 20:11` (`καὶ τόπος οὐχ εὑρέθη αὐτοῖς`) & echoed in `Revelation 12:8` → World empires and the old cosmos vanishing before Christ’s eternal Kingdom.",
+          "hebrew": "Aramaic: וּנְשָׂא הִמּוֹן רוּחָא וְכָל־אֲתַר לָא־הִשְׁתֲּכַח לְהוֹן וְאַבְנָא דִּי־מְחָת לְצַלְמָא הֲוָת לְטוּר רַב וּמְלָת כָּל־אַרְעָא (“And the wind carried them away so that not a trace/place was found for them; and the stone that struck the image became a great mountain and filled the whole earth”)",
+          "lxx_greek": "καὶ ἐξῇρεν αὐτὰ τὸ πλῆθος τοῦ πνεύματος, καὶ τόπος οὐχ εὑρέθη αὐτοῖς· καὶ ὁ λίθος ὁ πατάξας τὴν εἰκόνα, ἐγενήθη ὄρος μέγα, καὶ ἐπλήρωσε πᾶσαν τὴν γῆν (“And the force of the wind carried them away, and no place was found for them; and the stone that struck the image became a great mountain and filled all the earth”)",
+          "nt_key": "Revelation 20:11; Revelation 12:8; Revelation 11:15; Matthew 21:44",
+          "note": "John reproduces the exact five-word Greek clause of Theodotion/Brenton Daniel 2:35 word-for-word at the climax of human history (`Rev 20:11`): when the old earth and heaven flee from the face of Him who sits on the Great White Throne, `καὶ τόπος οὐχ εὑρέθη αὐτοῖς` (“and _no place was found for them_”), mirroring Satan’s earlier eviction from heaven in `Revelation 12:8` (`οὔτε τόπος εὑρέθη αὐτῶν`).\n\nEvery Gentile beast-empire built on human pride blows away like summer chaff, leaving only the unhewn Stone cut without hands (`v. 34, 45` → `Matt 21:44`) filling the entire earth (`Rev 11:15`).",
+          "confidence": "locked",
+          "anchor": "nested_clocks",
+          "exhibit_id": "dan2_four_empires"
+        }
+      ],
       "glosses": [
         {
           "phrase": "and no place was found for them:",

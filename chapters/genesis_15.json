@@ -46,7 +46,20 @@
     {
       "verse": 5,
       "text": "And he brought him out and said to him, Look up now to heaven, and count the stars, if thou shalt be able to number them fully, and he said, Thus shall thy seed be.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "Look up now to heaven, and count the stars, if thou shalt be able to number them fully, and he said, Thus shall thy seed be.",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim by Paul in `Romans 4:18` (`οὕτως ἔσται τὸ σπέρμα σου`) → The starry oath immediately preceding `v. 6`’s justification by faith.",
+          "hebrew": "הַבֶּט־נָא הַשָּׁמַיְמָה וּסְפֹר הַכּוֹכָבִים אִם־תּוּכַל לִסְפֹּר אֹתָם וַיֹּאמֶר לוֹ כֹּה יִהְיֶה זַרְעֶךָ (“Look toward heaven and number the stars, if you are able to number them; and He said to him, ‘So shall your offspring be’”)",
+          "lxx_greek": "ἀνάβλεψον δὴ εἰς τὸν οὐρανὸν, καὶ ἀρίθμησον τοὺς ἀστέρας, εἰ δυνήσῃ ἐξαριθμῆσαι αὐτούς· καὶ εἶπεν, οὕτως ἔσται τὸ σπέρμα σου (“Look up now into heaven and number the stars, if you shall be able to number them; and He said, ‘So shall your seed be’”)",
+          "nt_key": "Romans 4:18; Hebrews 11:12; Genesis 22:17; Galatians 3:16",
+          "note": "Paul quotes the closing five words of LXX Genesis 15:5 word-for-word in `Romans 4:18` (`κατὰ τὸ εἰρημένον, Οὕτως ἔσται τὸ σπέρμα σου` — “according to that which was spoken, _So shall thy seed be_”) to show what Abraham actually believed in `v. 6`.\n\nStanding outside under the night sky while completely childless, Abraham trusted God’s naked spoken word against every physical impossibility (`Rom 4:18–21`), and `Hebrews 11:12` echoes this exact starry promise (“as the stars of the sky in multitude”).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen15_covenant_cut_table"
+        }
+      ]
     },
     {
       "verse": 6,

@@ -132,7 +132,20 @@
     {
       "verse": 14,
       "text": "Thus saith the Lord of hosts, Egypt has laboured [for thee]; and the merchandise of the Ethiopians, and the Sabeans, men of stature, shall pass over to thee, and shall be thy servants; and they shall follow after thee bound in fetters, and shall pass over to thee, and shall do obeisance to thee, and make supplication to thee: because God is in thee; and there is no God beside thee, [O Lord].",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "and shall do obeisance to thee, and make supplication to thee: because God is in thee;",
+          "type": "lxx_bridge",
+          "preview": "“Falling down ... because God is in thee” (`προσκυνήσουσί ... ὅτι ἐν σοὶ ὁ Θεός ἐστι`) → Echoed closely by Paul in `1 Corinthians 14:25` when intelligible prophecy convicts an unbeliever.",
+          "hebrew": "וְאֵלַיִךְ יִשְׁתַּחֲוּוּ אֵלַיִךְ יִתְפַּלָּלוּ אַךְ בָּךְ אֵל וְאֵין עוֹד אֶפֶס אֱלֹהִים (“They shall bow down to you and plead with you: ‘Surely God is in you, and there is no other, no god besides Him’”)",
+          "lxx_greek": "καὶ προσκυνήσουσί σοι, καὶ ἐν σοὶ προσεύξονται· ὅτι ἐν σοὶ ὁ Θεός ἐστι, καὶ οὐκ ἔστι Θεὸς πλήν σου (“And they shall worship before you, and in you they shall pray: ‘Because God is in you, and there is no God beside You’”)",
+          "nt_key": "1 Corinthians 14:24–25; Zechariah 8:23; Revelation 3:9",
+          "note": "Look at `1 Corinthians 14:25`: when an outsider enters the Christian assembly and hears clear, heart-searching prophecy rather than uninterpreted tongues, Paul describes his conversion with the exact confession of `Isaiah 45:14`: “falling down on his face he will worship God (`προσκυνήσει τῷ θεῷ`), and report that _God is in you of a truth_ (`ὅτι ὄντως ὁ θεὸς ἐν ὑμῖν ἐστιν`).”\n\nNotice also `Revelation 3:9`, where the risen Jesus promises the faithful church in Philadelphia that opponents will come and bow before their feet (`προσκυνήσουσιν`), echoing the same Isaianic vindication.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa45_every_knee_matrix"
+        }
+      ]
     },
     {
       "verse": 15,
@@ -187,7 +200,20 @@
     {
       "verse": 21,
       "text": "If they will declare, let them draw nigh, that they may know together, who has caused these things to be heard from the beginning: then was it told you. I am God, and there is not another beside me; a just [God] and a Saviour; there is none but me.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "I am God, and there is not another beside me; a just [God] and a Saviour; there is none but me.",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim in `Mark 12:32` (`ὁ Θεός, καὶ οὐκ ἔστιν ἄλλος πλήν`) → The scribe’s monotheism confession fused with the Shema (`Deut 6:4; 4:35`) right before `v. 23`’s “every knee shall bow”.",
+          "hebrew": "הֲלוֹא אֲנִי יְהוָה וְאֵין־עוֹד אֱלֹהִים מִבַּלְעָדַי אֵל־צַדִּיק וּמוֹשִׁיעַ אַיִן זוּלָתִי (“Is it not I, YHWH? And there is no other god besides Me, a righteous God and a Savior; there is none besides Me”)",
+          "lxx_greek": "ἐγὼ ὁ Θεὸς, καὶ οὐκ ἔστιν ἄλλος πλὴν ἐμοῦ· δίκαιος καὶ σωτὴρ, οὐκ ἔστι πάρεξ ἐμοῦ (“I am God, and there is not another beside Me; righteous and a Savior, there is none apart from Me”)",
+          "nt_key": "Mark 12:32; Deuteronomy 4:35; Deuteronomy 6:4; Romans 3:26; Philippians 2:9–11",
+          "note": "When the scribe in `Mark 12:32` responds to Jesus’s citation of the Shema (`Deut 6:4–5`), his six-word Greek confession `θεὸς καὶ οὐκ ἔστιν ἄλλος πλὴν αὐτοῦ` (“there is one God, and there is none other but He”) reproduces LXX `Isaiah 45:21` word-for-word (`ὁ Θεὸς, καὶ οὐκ ἔστιν ἄλλος πλὴν ἐμοῦ`).\n\nAnd look at the paired divine title right beside it: “a _just_ God and a _Saviour_” (`δίκαιος καὶ σωτήρ`)—the exact tension Paul resolves at the Cross in `Romans 3:26` (“that He might be _just_, and the _justifier_ of him which believeth in Jesus”), right before `v. 23` hands YHWH’s exclusive worship directly to Jesus (`Phil 2:10–11`).",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "isa45_every_knee_matrix"
+        }
+      ]
     },
     {
       "verse": 22,
@@ -241,7 +267,20 @@
     {
       "verse": 25,
       "text": "By the Lord shall they be justified, and in God shall all the seed of the children of Israel be glorified.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "By the Lord shall they be justified, and in God shall all the seed of the children of Israel be glorified.",
+          "type": "legal_covenant",
+          "preview": "MT “in YHWH shall all the seed of Israel be justified and _boast/glory_” → Paired with `Jeremiah 9:23–24` behind Paul’s `1 Corinthians 1:31` & `2 Corinthians 10:17`.",
+          "hebrew": "בַּיהוָה יִצְדְּקוּ וְיִתְהַלְלוּ כָּל־זֶרַע יִשְׂרָאֵל (“In YHWH all the offspring of Israel shall be justified and shall boast/glory”)",
+          "lxx_greek": "Ἀπὸ Κυρίου δικαιωθήσονται, καὶ ἐν τῷ Θεῷ ἐνδοξασθήσεται πᾶν τὸ σπέρμα τῶν υἱῶν Ἰσραήλ (“By the Lord they shall be justified, and in God shall all the seed of the children of Israel be glorified”)",
+          "nt_key": "1 Corinthians 1:30–31; 2 Corinthians 10:17; Jeremiah 9:23–24; Romans 3:24; Romans 11:26",
+          "note": "Read the closing verse of Isaiah 45 in Hebrew alongside `1 Corinthians 1:30–31`: in MT, “in YHWH” (`בַּיהוָה`) all Israel’s seed are both _justified_ (`יִצְדְּקוּ`, LXX `δικαιωθήσονται`) and _boast/glory_ (`וְיִתְהַלְלוּ`, from the same Hebrew root `הלל` as `Jeremiah 9:24`’s “let him that glories glory in this”).\n\nPaul weaves both passages together in `1 Corinthians 1:30–31`—declaring that Christ Himself has become our “righteousness (`δικαιοσύνη`)” so that “he that glorieth, let him glory _in the Lord_ (`ἐν κυρίῳ`)”—while LXX renders the second verb `ἐνδοξασθήσεται` (“be glorified,” echoing `Rom 8:30`’s chain from justified to glorified).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa45_every_knee_matrix"
+        }
+      ]
     }
   ],
   "lxx_chapter": 45,

@@ -63,7 +63,20 @@
     {
       "verse": 6,
       "text": "I will say to the north, Bring; and to the south, Keep not back; bring my sons from the [land] afar off, and my daughters from the ends of the earth;",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "bring my sons from the [land] afar off, and my daughters from the ends of the earth;",
+          "type": "legal_covenant",
+          "preview": "“My sons ... and my daughters” (`τοὺς υἱούς μου ... καὶ τὰς θυγατέρας μου`) → Woven by Paul into `2 Corinthians 6:18` to widen `2 Samuel 7:14`’s singular “son” to believing men and women alike.",
+          "hebrew": "הָבִיאִי בָנַי מֵרָחוֹק וּבְנוֹתַי מִקְצֵה הָאָרֶץ (“Bring My sons from afar and My daughters from the end of the earth”)",
+          "lxx_greek": "ἄγε τοὺς υἱούς μου ἀπὸ τῆς πόῤῥωθεν, καὶ τὰς θυγατέρας μου ἀπʼ ἄκρων τῆς γῆς (“Bring My sons from afar, and My daughters from the ends of the earth”)",
+          "nt_key": "2 Corinthians 6:18; 2 Samuel 7:14; Galatians 3:28; Isaiah 52:11; Ezekiel 20:34",
+          "note": "In `2 Corinthians 6:16–18`, Paul stitches five OT covenant promises into one seamless temple-adoption catena (`Lev 26:12; Ezek 37:27; Isa 52:11; Ezek 20:34; 2 Sam 7:14`). When he arrives at `2 Samuel 7:14` (“I will be to him a Father, and he shall be to Me a son”), Paul deliberately pluralizes and widens it with `Isaiah 43:6`’s exact pairing: “and ye shall be My _sons and daughters_ (`εἰς υἱοὺς καὶ θυγατέρας`), saith the Lord Almighty.”\n\nInside Christ—the singular royal Son of `2 Sam 7:14`—both believing men and believing women from the ends of the earth are adopted as full covenant heirs without displacing Israel’s restoration (`Isa 43:5–7`).",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa43_iam_exodus"
+        }
+      ]
     },
     {
       "verse": 7,

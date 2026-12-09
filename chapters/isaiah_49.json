@@ -13,7 +13,20 @@
     {
       "verse": 1,
       "text": "Hearken to me, ye islands; and attend, ye Gentiles; after a long time it shall come to pass, saith the Lord: from my mother's womb he has called my name:",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "from my mother's womb he has called my name:",
+          "type": "lxx_bridge",
+          "preview": "Quoted verbatim by Paul in `Galatians 1:15` (`ἐκ κοιλίας μητρός μου`) → Anchoring his Gentile apostleship directly inside the Second Servant Song (`vv. 1, 6, 8`).",
+          "hebrew": "יְהוָה מִבֶּטֶן קְרָאָנִי מִמְּעֵי אִמִּי הִזְכִּיר שְׁמִי (“YHWH called me from the womb; from the body of my mother He named my name”)",
+          "lxx_greek": "ἐκ κοιλίας μητρός μου ἐκάλεσε τὸ ὄνομά μου (“From my mother’s womb He called my name”)",
+          "nt_key": "Galatians 1:15–16; Jeremiah 1:5; Acts 13:47; 2 Corinthians 6:2",
+          "note": "Look at how Paul describes his conversion and Gentile call in `Galatians 1:15–16`: “when it pleased God, who separated me _from my mother’s womb_ (`ἐκ κοιλίας μητρός μου`), and called me (`καλέσας`) by His grace, to reveal His Son in me, that I might preach Him among the Gentiles.”\n\nPaul lifts those exact four LXX Greek words (`ἐκ κοιλίας μητρός μου`) straight from the opening verse of Isaiah’s Second Servant Song—the exact chapter he quotes verbatim again in `Acts 13:47` (`v. 6`, light to the Gentiles) and `2 Corinthians 6:2` (`v. 8`, day of salvation)—showing that his mission flows directly out of the Messiah-Servant’s own commission.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth",
+          "exhibit_id": "isa49_servant_nt_locks"
+        }
+      ]
     },
     {
       "verse": 2,

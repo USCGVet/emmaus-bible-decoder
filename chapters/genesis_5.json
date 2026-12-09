@@ -30,7 +30,20 @@
     {
       "verse": 2,
       "text": "male and female he made them, and blessed them; and he called his name Adam, in the day in which he made them.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "male and female he made them, and blessed them;",
+          "type": "lxx_bridge",
+          "preview": "Repeated verbatim from `Genesis 1:27` (`ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς`) → Cited by Jesus (`Matt 19:4; Mark 10:6`) alongside the shared human name `Adam` (`1 Cor 15:45`).",
+          "hebrew": "זָכָר וּנְקֵבָה בְּרָאָם וַיְבָרֶךְ אֹתָם וַיִּקְרָא אֶת־שְׁמָם אָדָם (“Male and female He created them, and He blessed them and named them Man [Adam]”)",
+          "lxx_greek": "Ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς· καὶ εὐλόγησεν αὐτούς· καὶ ἐπωνόμασε τὸ ὄνομα αὐτοῦ Ἀδὰμ (“Male and female He made them, and He blessed them, and called his name Adam”)",
+          "nt_key": "Matthew 19:4; Mark 10:6; Genesis 1:27; 1 Corinthians 15:45",
+          "note": "Genesis 5 opens humanity’s genealogy by repeating `Genesis 1:27`’s exact five-word LXX creation formula (`ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς`) quoted verbatim by Jesus in `Matthew 19:4` and `Mark 10:6`.\n\nNotice the subtle MT vs. LXX detail right after: Hebrew reads `אֶת־שְׁמָם אָדָם` (“called _their_ name Adam/Mankind”), whereas LXX renders `τὸ ὄνομα αὐτοῦ Ἀδάμ` (“called _his_ name Adam”), spotlighting Adam as the covenantal head of the entire human race—the exact headship Paul contrasts with the Last Adam in `1 Corinthians 15:45`.",
+          "confidence": "locked",
+          "anchor": "hebrews_9_trigger",
+          "exhibit_id": "gen5_mt_lxx_chronology"
+        }
+      ]
     },
     {
       "verse": 3,

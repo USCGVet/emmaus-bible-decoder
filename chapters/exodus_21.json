@@ -101,7 +101,20 @@
     {
       "verse": 16,
       "text": "He that reviles his father or his mother shall surely die.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "He that reviles his father or his mother shall surely die.",
+          "type": "lxx_bridge",
+          "preview": "KJV `Exodus 21:17` sits here as LXX `21:16` → Quoted directly by Jesus in `Matthew 15:4` & `Mark 7:10` to expose the *Corban* loophole.",
+          "hebrew": "וּמְקַלֵּל אָבִיו וְאִמּוֹ מוֹת יוּמָת (“And whoever curses his father or his mother shall surely be put to death”)",
+          "lxx_greek": "Ὁ κακολογῶν πατέρα αὐτοῦ ἢ μητέρα αὐτοῦ, τελευτήσει θανάτῳ (“He who speaks evil of his father or his mother shall end in death”)",
+          "nt_key": "Matthew 15:4; Mark 7:10; Leviticus 20:9; Exodus 20:12; Ephesians 6:2",
+          "note": "Watch the LXX verse swap here: Brenton’s Septuagint places the parent-cursing law at `v. 16` and kidnapping/man-stealing at `v. 17` (the reverse of Hebrew MT / KJV `21:16–17`).\n\nJesus quotes this exact LXX statute (`Ὁ κακολογῶν πατέρα ἢ μητέρα θανάτῳ τελευτάτω`) directly alongside the Fifth Commandment (`Exod 20:12`) in `Matthew 15:4` and `Mark 7:10`, proving that any religious tradition (*Corban*) that lets children evade supporting aging parents voids the written Word of God.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "exod21_bondservant_silver"
+        }
+      ]
     },
     {
       "verse": 17,

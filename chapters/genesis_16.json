@@ -89,7 +89,20 @@
     {
       "verse": 11,
       "text": "And the angel of the Lord said to her, Behold, thou art with child, and shalt bear a son, and shalt call his name Ismael, for the Lord hath hearkened to thy humiliation.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "Behold, thou art with child, and shalt bear a son, and shalt call his name Ismael,",
+          "type": "lxx_bridge",
+          "preview": "First prenatal annunciation formula in Scripture (`καὶ τέξῃ υἱόν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ`) → Reproduced verbatim by Gabriel to Mary in `Luke 1:31` (alongside `Isa 7:14`).",
+          "hebrew": "הִנָּךְ הָרָה וְיֹלַדְתְּ בֵּן וְקָרָאת שְׁמוֹ יִשְׁמָעֵאל כִּי־שָׁמַע יְהוָה אֶל־עָנְיֵךְ (“Behold, you are pregnant and shall bear a son, and you shall call his name Ishmael, because YHWH has listened to your affliction”)",
+          "lxx_greek": "ἰδοὺ σὺ ἐν γαστρὶ ἔχεις, καὶ τέξῃ υἱὸν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἰσμαὴλ (“Behold, you are with child, and shall bear a son, and shall call his name Ishmael”)",
+          "nt_key": "Luke 1:31; Luke 1:13; Matthew 1:21–23; Isaiah 7:14",
+          "note": "Compare Gabriel’s announcement to Mary in `Luke 1:31` (`ἰδοὺ συλλήμψῃ ἐν γαστρὶ καὶ τέξῃ υἱὸν καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν`) against LXX Genesis 16:11: the eight-word Greek cadence `καὶ τέξῃ υἱόν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ` matches word-for-word, uniting Hagar’s desert annunciation with `Isaiah 7:14` (`Matt 1:23`).\n\nNotice the remarkable grace of the Angel of YHWH: the very first prenatal naming in the Bible is given to an afflicted Egyptian maidservant in the wilderness, revealing the God who sees (`El Roi`, v. 13) and hears (`Ishmael`).",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "gen16_el_roi_angel"
+        }
+      ],
       "glosses": [
         {
           "phrase": "and shalt call his name Ismael, for the Lord hath hearkened to thy humiliation.",

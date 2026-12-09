@@ -244,7 +244,20 @@
     {
       "verse": 35,
       "text": "So that thou shouldest know that the Lord thy God he is God, and there is none beside him.",
-      "highlights": []
+      "highlights": [
+        {
+          "phrase": "the Lord thy God he is God, and there is none beside him.",
+          "type": "lxx_bridge",
+          "preview": "“There is none beside Him” (`οὐκ ἔστιν ἔτι πλὴν αὐτοῦ`) → Quoted directly by the scribe approved by Jesus in `Mark 12:32` (paired with `Deut 6:4` & `Isa 45:21`).",
+          "hebrew": "כִּי יְהוָה הוּא הָאֱלֹהִים אֵין עוֹד מִלְבַדּוֹ (“That YHWH, He is God; there is no other besides Him”)",
+          "lxx_greek": "ὅτι Κύριος ὁ Θεός σου οὗτος Θεός ἐστι, καὶ οὐκ ἔστιν ἔτι πλὴν αὐτοῦ (“That the Lord your God, He is God, and there is no other besides Him”)",
+          "nt_key": "Mark 12:32; Deuteronomy 6:4; Isaiah 45:21; 1 Corinthians 8:4–6",
+          "note": "After Jesus cites the Shema (`Deut 6:4–5`) as the greatest commandment, the scribe replies in `Mark 12:32` by fusing `Deuteronomy 6:4` directly with `Deuteronomy 4:35` and `Isaiah 45:21`: “there is one God, and there is none other but He (`καὶ οὐκ ἔστιν ἄλλος πλὴν αὐτοῦ`).”\n\nJesus commends his answer (“Thou art not far from the kingdom of God,” `Mark 12:34`), and Paul later unfolds this same confession Christologically in `1 Corinthians 8:6`—placing Jesus inside the Shema as the one `Κύριος` through whom all things exist.",
+          "confidence": "locked",
+          "anchor": "lxx_bridge",
+          "exhibit_id": "deut4_canon_council_fire"
+        }
+      ]
     },
     {
       "verse": 36,

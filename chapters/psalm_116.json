@@ -101,7 +101,19 @@
     {
       "verse": 11,
       "text": "And I said in mine amazement, Every man is a liar.",
-      "highlights": [],
+      "highlights": [
+        {
+          "phrase": "And I said in mine amazement, Every man is a liar.",
+          "type": "lxx_bridge",
+          "preview": "“Every man is a liar” (`πᾶς ἄνθρωπος ψεύστης`, LXX `115:2`) → Lifted directly by Paul in `Romans 3:4` to vindicate God’s covenant faithfulness.",
+          "hebrew": "אֲנִי אָמַרְתִּי בְחָפְזִי כָּל־הָאָדָם כֹּזֵב (“I said in my alarm, ‘All mankind are liars’”)",
+          "lxx_greek": "Ἐγὼ δὲ εἶπα ἐν τῇ ἐκστάσει μου, πᾶς ἄνθρωπος ψεύστης (“And I said in my astonishment, ‘Every man is a liar’”)",
+          "nt_key": "Romans 3:3–4; Psalm 51:4; 2 Corinthians 4:13; Numbers 23:19",
+          "note": "In `Romans 3:3–4`, Paul asks whether human unbelief can nullify the faithfulness of God (`τὴν πίστιν τοῦ θεοῦ`) and answers by pairing two Septuagint psalms side by side: first LXX `Psalm 115:2` (`πᾶς δὲ ἄνθρωπος ψεύστης` — “let God be true, but _every man a liar_”), then LXX `Psalm 50:6 [KJV 51:4]`.\n\nNotice the rich cluster here in LXX Psalm 115 (`KJV 116:10–11`): Paul quotes `v. 10` (`ἐπίστευσα, διὸ ἐλάλησα`) in `2 Corinthians 4:13` and lifts `v. 11` right here in `Romans 3:4`.",
+          "confidence": "locked",
+          "anchor": "politeia_commonwealth"
+        }
+      ],
       "lxx_verse": 2,
       "glosses": [
         {
